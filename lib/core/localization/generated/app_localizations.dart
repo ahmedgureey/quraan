@@ -106,12 +106,6 @@ abstract class AppLocalizations {
   /// **'Hanuunka Quraanka'**
   String get appTitle;
 
-  /// Banner shown on every Phase 2 placeholder screen.
-  ///
-  /// In en, this message translates to:
-  /// **'PLACEHOLDER: setup screen. Final design comes in Phase 4.'**
-  String get placeholderNotice;
-
   /// Generic loading label.
   ///
   /// In en, this message translates to:
@@ -154,18 +148,6 @@ abstract class AppLocalizations {
   /// **'Surahs'**
   String get surahListTitle;
 
-  /// Surah details screen title (placeholder).
-  ///
-  /// In en, this message translates to:
-  /// **'Surah {number}'**
-  String surahDetailsTitle(int number);
-
-  /// Navigation test button on the placeholder list screen.
-  ///
-  /// In en, this message translates to:
-  /// **'Open sample Surah (placeholder)'**
-  String get openSampleSurah;
-
   /// Search screen title and action tooltip.
   ///
   /// In en, this message translates to:
@@ -190,16 +172,16 @@ abstract class AppLocalizations {
   /// **'Language'**
   String get settingsLanguage;
 
-  /// Settings label for theme mode.
+  /// Settings group: theme mode.
   ///
   /// In en, this message translates to:
-  /// **'Theme'**
+  /// **'Appearance'**
   String get settingsTheme;
 
   /// Theme option following the device.
   ///
   /// In en, this message translates to:
-  /// **'System'**
+  /// **'System default'**
   String get themeSystem;
 
   /// Light theme option.
@@ -225,12 +207,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Your setting could not be saved and may not be remembered.'**
   String get saveFailed;
-
-  /// Diagnostic shown on placeholder About screen when the bundled setup asset loads.
-  ///
-  /// In en, this message translates to:
-  /// **'Offline asset check: OK'**
-  String get assetCheckPassed;
 
   /// Surah details section heading: summary of the Surah.
   ///
@@ -381,6 +357,240 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Selected'**
   String get selectedLabel;
+
+  /// Splash subtitle under the app name.
+  ///
+  /// In en, this message translates to:
+  /// **'Key teachings of the 114 Surahs'**
+  String get splashTagline;
+
+  /// First-run language screen heading.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome'**
+  String get languageWelcome;
+
+  /// First-run language screen description.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose the language for the app and its content. You can change it any time in Settings.'**
+  String get languageDescription;
+
+  /// Notice above the Surah list while only sample data exists.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample data: {count} of 114 Surahs. Descriptions are placeholders.'**
+  String sampleDataNotice(int count);
+
+  /// Notice on Surah details while content is placeholder.
+  ///
+  /// In en, this message translates to:
+  /// **'SAMPLE CONTENT: placeholder text for design testing, not religious teaching.'**
+  String get sampleContentBanner;
+
+  /// Shown when a section has no items for a Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'No items are listed in this section for this Surah.'**
+  String get emptySection;
+
+  /// Button to the previous Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous Surah'**
+  String get previousSurah;
+
+  /// Button to the next Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Next Surah'**
+  String get nextSurah;
+
+  /// Error when a Surah cannot be shown.
+  ///
+  /// In en, this message translates to:
+  /// **'This Surah\'s content could not be displayed.'**
+  String get surahNotFound;
+
+  /// Search screen before typing.
+  ///
+  /// In en, this message translates to:
+  /// **'Find a Surah'**
+  String get searchInitialTitle;
+
+  /// Search screen hint before typing.
+  ///
+  /// In en, this message translates to:
+  /// **'Type a Surah name in Somali, Arabic or English, or its number.'**
+  String get searchInitialMessage;
+
+  /// Search: no results title.
+  ///
+  /// In en, this message translates to:
+  /// **'No results'**
+  String get searchNoResultsTitle;
+
+  /// Search: no results message.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing matched “{query}”. Only sample Surahs can be searched for now.'**
+  String searchNoResultsMessage(String query);
+
+  /// Number of search results.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 result} other{{count} results}}'**
+  String searchResultsCount(int count);
+
+  /// Settings group: reading preferences.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading'**
+  String get settingsReading;
+
+  /// Settings group: app information.
+  ///
+  /// In en, this message translates to:
+  /// **'App information'**
+  String get settingsAppInfo;
+
+  /// Settings row: Tafsir sources.
+  ///
+  /// In en, this message translates to:
+  /// **'Tafsir sources'**
+  String get settingsSources;
+
+  /// Settings row: privacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy'**
+  String get settingsPrivacy;
+
+  /// Settings row / About: app version label.
+  ///
+  /// In en, this message translates to:
+  /// **'Version'**
+  String get settingsVersion;
+
+  /// About: heading.
+  ///
+  /// In en, this message translates to:
+  /// **'Purpose'**
+  String get aboutPurposeTitle;
+
+  /// About: purpose text.
+  ///
+  /// In en, this message translates to:
+  /// **'Hanuunka Quraanka helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.'**
+  String get aboutPurposeBody;
+
+  /// About: heading for the three sections.
+  ///
+  /// In en, this message translates to:
+  /// **'What each Surah contains'**
+  String get aboutSectionsTitle;
+
+  /// About: overview section description.
+  ///
+  /// In en, this message translates to:
+  /// **'A short summary of the Surah\'s main subject and teachings.'**
+  String get aboutOverviewDesc;
+
+  /// About: commands section description.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to 10 of the most important commands and guidance in the Surah.'**
+  String get aboutCommandsDesc;
+
+  /// About: prohibitions section description.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to 10 of the most important prohibitions and warnings in the Surah.'**
+  String get aboutProhibitionsDesc;
+
+  /// About: explicit vs derived explanation.
+  ///
+  /// In en, this message translates to:
+  /// **'Each item shows whether it is stated explicitly in the verses or derived from trusted Tafsir, with verse numbers as references. Verse text is not displayed.'**
+  String get aboutKindsBody;
+
+  /// About: heading.
+  ///
+  /// In en, this message translates to:
+  /// **'Tafsir methodology'**
+  String get aboutMethodTitle;
+
+  /// About: methodology text (intended sources).
+  ///
+  /// In en, this message translates to:
+  /// **'Content is to be prepared from these trusted works of Tafsir, and every point will cite its sources:'**
+  String get aboutMethodBody;
+
+  /// Tafsir source name.
+  ///
+  /// In en, this message translates to:
+  /// **'Tafsir al-Sa\'di'**
+  String get sourceSaadi;
+
+  /// Tafsir source name.
+  ///
+  /// In en, this message translates to:
+  /// **'Tafsir Ibn Kathir'**
+  String get sourceIbnKathir;
+
+  /// Tafsir source name.
+  ///
+  /// In en, this message translates to:
+  /// **'Al-Tafsir al-Muyassar'**
+  String get sourceMuyassar;
+
+  /// Tafsir source name.
+  ///
+  /// In en, this message translates to:
+  /// **'Al-Mukhtasar fi Tafsir al-Quran'**
+  String get sourceMukhtasar;
+
+  /// About: heading.
+  ///
+  /// In en, this message translates to:
+  /// **'Content verification'**
+  String get aboutVerificationTitle;
+
+  /// About: verification policy and honest current status.
+  ///
+  /// In en, this message translates to:
+  /// **'Religious content is published only after it has been checked against its sources and reviewed by a qualified scholar of Tafsir. This version contains sample placeholder text only; no religious content has been reviewed yet.'**
+  String get aboutVerificationBody;
+
+  /// About: heading.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline and private'**
+  String get aboutOfflineTitle;
+
+  /// About: offline and privacy text.
+  ///
+  /// In en, this message translates to:
+  /// **'The app works fully without an internet connection. It has no accounts, ads, tracking or analytics, and it collects no personal data. Your settings stay on your device.'**
+  String get aboutOfflineBody;
+
+  /// About: heading.
+  ///
+  /// In en, this message translates to:
+  /// **'Important'**
+  String get aboutDisclaimerTitle;
+
+  /// About: disclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'This app provides summarized teachings. It is not a replacement for the Quran, complete books of Tafsir, or qualified scholars.'**
+  String get aboutDisclaimerBody;
+
+  /// About: button opening open-source licenses.
+  ///
+  /// In en, this message translates to:
+  /// **'Open-source licenses'**
+  String get aboutLicenses;
 }
 
 class _AppLocalizationsDelegate

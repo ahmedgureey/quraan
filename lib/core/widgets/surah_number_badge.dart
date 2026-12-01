@@ -29,7 +29,7 @@ class SurahNumberBadge extends StatelessWidget {
       child: SizedBox.square(
         dimension: size,
         child: CustomPaint(
-          painter: _EightPointStarPainter(color: colors.accentDecorative),
+          painter: EightPointStarPainter(color: colors.accentDecorative),
           child: Center(
             child: Padding(
               padding: EdgeInsets.all(size * 0.2),
@@ -52,9 +52,10 @@ class SurahNumberBadge extends StatelessWidget {
   }
 }
 
-/// Two overlapping squares rotated 45° (rub el hizb outline).
-class _EightPointStarPainter extends CustomPainter {
-  const _EightPointStarPainter({required this.color});
+/// Two overlapping squares rotated 45° (rub el hizb outline). Shared by the
+/// Surah number badge and the brand mark.
+class EightPointStarPainter extends CustomPainter {
+  const EightPointStarPainter({required this.color});
 
   final Color color;
 
@@ -82,6 +83,6 @@ class _EightPointStarPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_EightPointStarPainter oldDelegate) =>
+  bool shouldRepaint(EightPointStarPainter oldDelegate) =>
       oldDelegate.color != color;
 }

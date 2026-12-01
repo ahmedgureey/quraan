@@ -31,6 +31,9 @@ class SettingsGroupLabel extends StatelessWidget {
 /// A settings row: leading icon, title, optional current value, and either a
 /// chevron (navigates) or a custom trailing widget. Values wrap under the
 /// title on narrow screens or with large text instead of clipping.
+///
+/// A row without [onTap] is a plain information row (e.g. app version).
+/// Disabled styling only appears when [enabled] is explicitly false.
 class SettingsRow extends StatelessWidget {
   const SettingsRow({
     super.key,
@@ -39,6 +42,7 @@ class SettingsRow extends StatelessWidget {
     this.value,
     this.onTap,
     this.trailing,
+    this.enabled = true,
   });
 
   final IconData icon;
@@ -46,12 +50,13 @@ class SettingsRow extends StatelessWidget {
   final String? value;
   final VoidCallback? onTap;
   final Widget? trailing;
+  final bool enabled;
 
   @override
   Widget build(BuildContext context) {
     final type = context.typography;
     final colors = context.colors;
-    final enabled = onTap != null || trailing != null;
+    final onTap = enabled ? this.onTap : null;
 
     return MergeSemantics(
       child: InkWell(

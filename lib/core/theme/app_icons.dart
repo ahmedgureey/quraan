@@ -30,6 +30,15 @@ abstract final class AppIcons {
   static const IconData expand = Icons.expand_more;
   static const IconData selected = Icons.check_circle;
   static const IconData unselected = Icons.radio_button_unchecked;
+  static const IconData verification = Icons.fact_check_outlined;
+  static const IconData offline = Icons.cloud_off_outlined;
+  static const IconData privacy = Icons.lock_outline;
+  static const IconData licenses = Icons.policy_outlined;
+  static const IconData version = Icons.tag;
+
+  /// Previous / next Surah. Both mirror automatically in RTL.
+  static const IconData previous = Icons.arrow_back;
+  static const IconData next = Icons.arrow_forward;
   static const IconData error = Icons.error_outline;
   static const IconData empty = Icons.inbox_outlined;
   static const IconData warning = Icons.warning_amber_outlined;

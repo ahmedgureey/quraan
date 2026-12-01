@@ -13,10 +13,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get appTitle => 'هداية القرآن';
 
   @override
-  String get placeholderNotice =>
-      'مؤقت: شاشة إعداد. التصميم النهائي في المرحلة الرابعة.';
-
-  @override
   String get loading => 'جارٍ التحميل…';
 
   @override
@@ -37,14 +33,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get surahListTitle => 'السور';
-
-  @override
-  String surahDetailsTitle(int number) {
-    return 'السورة $number';
-  }
-
-  @override
-  String get openSampleSurah => 'فتح سورة تجريبية (مؤقت)';
 
   @override
   String get searchTitle => 'بحث';
@@ -75,9 +63,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get saveFailed => 'تعذّر حفظ الإعداد وقد لا يُحفظ.';
-
-  @override
-  String get assetCheckPassed => 'فحص الملفات المحلية: ناجح';
 
   @override
   String get sectionOverview => 'نظرة عامة';
@@ -182,4 +167,148 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get selectedLabel => 'محدد';
+
+  @override
+  String get splashTagline => 'أبرز تعاليم السور المئة والأربع عشرة';
+
+  @override
+  String get languageWelcome => 'مرحبًا بك';
+
+  @override
+  String get languageDescription =>
+      'اختر لغة التطبيق ومحتواه. يمكنك تغييرها في أي وقت من الإعدادات.';
+
+  @override
+  String sampleDataNotice(int count) {
+    return 'بيانات تجريبية: $count من 114 سورة. الأوصاف نصوص مؤقتة.';
+  }
+
+  @override
+  String get sampleContentBanner =>
+      'محتوى تجريبي: نص مؤقت لاختبار التصميم، وليس تعليمًا دينيًا.';
+
+  @override
+  String get emptySection => 'لا توجد عناصر مدرجة في هذا القسم لهذه السورة.';
+
+  @override
+  String get previousSurah => 'السورة السابقة';
+
+  @override
+  String get nextSurah => 'السورة التالية';
+
+  @override
+  String get surahNotFound => 'تعذّر عرض محتوى هذه السورة.';
+
+  @override
+  String get searchInitialTitle => 'ابحث عن سورة';
+
+  @override
+  String get searchInitialMessage =>
+      'اكتب اسم السورة بالعربية أو الصومالية أو الإنجليزية، أو رقمها.';
+
+  @override
+  String get searchNoResultsTitle => 'لا توجد نتائج';
+
+  @override
+  String searchNoResultsMessage(String query) {
+    return 'لا توجد نتائج مطابقة لـ «$query». البحث متاح حاليًا في السور التجريبية فقط.';
+  }
+
+  @override
+  String searchResultsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count نتيجة',
+      many: '$count نتيجة',
+      few: '$count نتائج',
+      two: 'نتيجتان',
+      one: 'نتيجة واحدة',
+      zero: 'لا نتائج',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get settingsReading => 'القراءة';
+
+  @override
+  String get settingsAppInfo => 'معلومات التطبيق';
+
+  @override
+  String get settingsSources => 'مصادر التفسير';
+
+  @override
+  String get settingsPrivacy => 'الخصوصية';
+
+  @override
+  String get settingsVersion => 'الإصدار';
+
+  @override
+  String get aboutPurposeTitle => 'الهدف';
+
+  @override
+  String get aboutPurposeBody =>
+      'يساعدك «هداية القرآن» على فهم أبرز تعاليم كل سورة من سور القرآن الكريم المئة والأربع عشرة بصورة موجزة وواضحة، بالصومالية والعربية والإنجليزية.';
+
+  @override
+  String get aboutSectionsTitle => 'ما تحتويه كل سورة';
+
+  @override
+  String get aboutOverviewDesc => 'ملخص قصير لموضوع السورة الرئيس وتعاليمها.';
+
+  @override
+  String get aboutCommandsDesc =>
+      'حتى عشرة من أهم الأوامر والتوجيهات في السورة.';
+
+  @override
+  String get aboutProhibitionsDesc =>
+      'حتى عشرة من أهم النواهي والتحذيرات في السورة.';
+
+  @override
+  String get aboutKindsBody =>
+      'يوضّح كل عنصر هل هو منصوص عليه صراحة في الآيات أو مستنبط من كتب التفسير المعتمدة، مع أرقام الآيات مرجعًا. ولا يُعرض نص الآيات.';
+
+  @override
+  String get aboutMethodTitle => 'منهج التفسير';
+
+  @override
+  String get aboutMethodBody =>
+      'سيُعدّ المحتوى اعتمادًا على كتب التفسير المعتمدة الآتية، مع ذكر المصدر لكل عنصر:';
+
+  @override
+  String get sourceSaadi => 'تفسير السعدي (تيسير الكريم الرحمن)';
+
+  @override
+  String get sourceIbnKathir => 'تفسير ابن كثير';
+
+  @override
+  String get sourceMuyassar => 'التفسير الميسر';
+
+  @override
+  String get sourceMukhtasar => 'المختصر في تفسير القرآن الكريم';
+
+  @override
+  String get aboutVerificationTitle => 'التحقق من المحتوى';
+
+  @override
+  String get aboutVerificationBody =>
+      'لا يُنشر المحتوى الديني إلا بعد مطابقته بمصادره ومراجعته من قِبَل عالم مؤهل في التفسير. يحتوي هذا الإصدار على نصوص تجريبية مؤقتة فقط، ولم يُراجَع أي محتوى ديني بعد.';
+
+  @override
+  String get aboutOfflineTitle => 'يعمل دون إنترنت ويحفظ خصوصيتك';
+
+  @override
+  String get aboutOfflineBody =>
+      'يعمل التطبيق بالكامل دون اتصال بالإنترنت. لا يتطلب حسابًا، ولا يحتوي على إعلانات أو تتبع أو تحليلات، ولا يجمع أي بيانات شخصية. تبقى إعداداتك على جهازك.';
+
+  @override
+  String get aboutDisclaimerTitle => 'تنبيه مهم';
+
+  @override
+  String get aboutDisclaimerBody =>
+      'يقدّم هذا التطبيق تعاليم ملخّصة، وليس بديلًا عن القرآن الكريم ولا عن كتب التفسير الكاملة ولا عن العلماء المؤهلين.';
+
+  @override
+  String get aboutLicenses => 'تراخيص البرمجيات مفتوحة المصدر';
 }

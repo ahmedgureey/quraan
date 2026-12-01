@@ -58,6 +58,8 @@ class TeachingItem extends StatelessWidget {
               padding: const EdgeInsetsDirectional.only(top: 3),
               child: Text(
                 '$index.',
+                // Keep "3." from rendering as ".3" in RTL.
+                textDirection: TextDirection.ltr,
                 style: type.number.copyWith(color: colors.accent),
                 textScaler: MediaQuery.textScalerOf(context)
                     .clamp(maxScaleFactor: 1.5),

@@ -4,19 +4,22 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/routes.dart';
+import '../../core/constants/app_constants.dart';
 import '../../core/constants/build_flags.dart';
 import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/app_top_bar.dart';
+import '../../core/widgets/language_option_tile.dart';
 import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/settings_row.dart';
 import '../../core/widgets/text_size_control.dart';
 import '../../core/widgets/theme_mode_selector.dart';
+import '../about/about_screen.dart';
 
-/// Settings built from design-system components. Final polish (reset
-/// option, copy) happens with the production screens in a later phase.
+/// Settings (SCREEN_FLOW.md §2.6): language, appearance, reading size and
+/// app information. Every change applies immediately and is saved locally.
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
 
@@ -24,9 +27,13 @@ class SettingsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final controller = AppScope.of(context).settingsController;
     final l10n = AppLocalizations.of(context);
+    void openAbout([AboutSection? section]) =>
+        Navigator.of(context).pushNamed(AppRoutes.about, arguments: section);
+
     return Scaffold(
       appBar: AppTopBar(title: l10n.settingsTitle),
       body: SafeArea(
+        top: false,
         child: ListenableBuilder(
           listenable: controller,
           builder: (context, _) {
@@ -50,35 +57,64 @@ class SettingsScreen extends StatelessWidget {
                             ),
                           ),
                         ),
+
                       SettingsGroupLabel(l10n.settingsLanguage),
-                      SettingsRow(
-                        key: const ValueKey('settings-language'),
-                        icon: AppIcons.language,
-                        title: l10n.settingsLanguage,
-                        value: settings.language?.nativeName,
-                        onTap: () => Navigator.of(context).pushNamed(
-                          AppRoutes.language,
-                          arguments: LanguageScreenMode.change,
+                      for (final language in AppLanguage.values)
+                        Padding(
+                          padding: const EdgeInsetsDirectional.only(
+                            bottom: AppSpacing.xs,
+                          ),
+                          child: LanguageOptionTile(
+                            key: ValueKey('settings-language-${language.code}'),
+                            language: language,
+                            selected: settings.language == language,
+                            onTap: () =>
+                                unawaited(controller.setLanguage(language)),
+                          ),
                         ),
-                      ),
+
                       SettingsGroupLabel(l10n.settingsTheme),
                       ThemeModeSelector(
                         value: settings.themeMode,
                         onChanged: (mode) =>
                             unawaited(controller.setThemeMode(mode)),
                       ),
-                      SettingsGroupLabel(l10n.settingsTextSize),
+
+                      SettingsGroupLabel(l10n.settingsReading),
+                      SettingsRow(
+                        icon: AppIcons.textSize,
+                        title: l10n.settingsTextSize,
+                        value: '${(settings.textScale * 100).round()}%',
+                      ),
                       TextSizeControl(
                         value: settings.textScale,
                         onChanged: (scale) =>
                             unawaited(controller.setTextScale(scale)),
                       ),
-                      const Divider(height: AppSpacing.xl),
+
+                      SettingsGroupLabel(l10n.settingsAppInfo),
                       SettingsRow(
+                        key: const ValueKey('settings-about'),
                         icon: AppIcons.info,
                         title: l10n.aboutTitle,
-                        onTap: () =>
-                            Navigator.of(context).pushNamed(AppRoutes.about),
+                        onTap: openAbout,
+                      ),
+                      SettingsRow(
+                        key: const ValueKey('settings-sources'),
+                        icon: AppIcons.references,
+                        title: l10n.settingsSources,
+                        onTap: () => openAbout(AboutSection.sources),
+                      ),
+                      SettingsRow(
+                        key: const ValueKey('settings-privacy'),
+                        icon: AppIcons.privacy,
+                        title: l10n.settingsPrivacy,
+                        onTap: () => openAbout(AboutSection.privacy),
+                      ),
+                      SettingsRow(
+                        icon: AppIcons.version,
+                        title: l10n.settingsVersion,
+                        value: '$kAppVersion ($kAppBuildNumber)',
                       ),
                       if (kDesignShowcaseEnabled)
                         SettingsRow(

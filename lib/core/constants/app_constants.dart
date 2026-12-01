@@ -29,6 +29,13 @@ enum AppLanguage {
   }
 }
 
+/// Must match `version:` in pubspec.yaml (checked by test/unit/app_version_test.dart).
+const String kAppVersion = '0.1.0';
+const String kAppBuildNumber = '1';
+
+/// Total number of Surahs in the Quran.
+const int kSurahCount = 114;
+
 /// Default language when the device locale is unsupported (decision D-05).
 const AppLanguage kFallbackLanguage = AppLanguage.so;
 

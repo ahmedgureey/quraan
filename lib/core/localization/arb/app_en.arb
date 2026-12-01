@@ -1,115 +1,374 @@
 {
   "@@locale": "en",
   "appTitle": "Hanuunka Quraanka",
-  "@appTitle": { "description": "Temporary app name (decision D-01 pending)." },
-  "placeholderNotice": "PLACEHOLDER: setup screen. Final design comes in Phase 4.",
-  "@placeholderNotice": { "description": "Banner shown on every Phase 2 placeholder screen." },
-  "loading": "Loading…",
-  "@loading": { "description": "Generic loading label." },
-  "contentLoadError": "The app content could not be loaded. Please reinstall the app.",
-  "@contentLoadError": { "description": "Splash error when bundled assets fail to load." },
-  "retry": "Retry",
-  "@retry": { "description": "Retry button." },
-  "languageTitle": "Choose language",
-  "@languageTitle": { "description": "Language selection screen title." },
-  "continueAction": "Continue",
-  "@continueAction": { "description": "Confirm button on first-run language selection." },
-  "saveAction": "Save",
-  "@saveAction": { "description": "Confirm button when changing language from Settings." },
-  "surahListTitle": "Surahs",
-  "@surahListTitle": { "description": "Surah list screen title." },
-  "surahDetailsTitle": "Surah {number}",
-  "@surahDetailsTitle": {
-    "description": "Surah details screen title (placeholder).",
-    "placeholders": { "number": { "type": "int" } }
+  "@appTitle": {
+    "description": "Temporary app name (decision D-01 pending)."
   },
-  "openSampleSurah": "Open sample Surah (placeholder)",
-  "@openSampleSurah": { "description": "Navigation test button on the placeholder list screen." },
+  "loading": "Loading…",
+  "@loading": {
+    "description": "Generic loading label."
+  },
+  "contentLoadError": "The app content could not be loaded. Please reinstall the app.",
+  "@contentLoadError": {
+    "description": "Splash error when bundled assets fail to load."
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button."
+  },
+  "languageTitle": "Choose language",
+  "@languageTitle": {
+    "description": "Language selection screen title."
+  },
+  "continueAction": "Continue",
+  "@continueAction": {
+    "description": "Confirm button on first-run language selection."
+  },
+  "saveAction": "Save",
+  "@saveAction": {
+    "description": "Confirm button when changing language from Settings."
+  },
+  "surahListTitle": "Surahs",
+  "@surahListTitle": {
+    "description": "Surah list screen title."
+  },
   "searchTitle": "Search",
-  "@searchTitle": { "description": "Search screen title and action tooltip." },
+  "@searchTitle": {
+    "description": "Search screen title and action tooltip."
+  },
   "settingsTitle": "Settings",
-  "@settingsTitle": { "description": "Settings screen title and action tooltip." },
+  "@settingsTitle": {
+    "description": "Settings screen title and action tooltip."
+  },
   "aboutTitle": "About",
-  "@aboutTitle": { "description": "About screen title." },
+  "@aboutTitle": {
+    "description": "About screen title."
+  },
   "settingsLanguage": "Language",
-  "@settingsLanguage": { "description": "Settings row label for language." },
-  "settingsTheme": "Theme",
-  "@settingsTheme": { "description": "Settings label for theme mode." },
-  "themeSystem": "System",
-  "@themeSystem": { "description": "Theme option following the device." },
+  "@settingsLanguage": {
+    "description": "Settings row label for language."
+  },
+  "settingsTheme": "Appearance",
+  "@settingsTheme": {
+    "description": "Settings group: theme mode."
+  },
+  "themeSystem": "System default",
+  "@themeSystem": {
+    "description": "Theme option following the device."
+  },
   "themeLight": "Light",
-  "@themeLight": { "description": "Light theme option." },
+  "@themeLight": {
+    "description": "Light theme option."
+  },
   "themeDark": "Dark",
-  "@themeDark": { "description": "Dark theme option." },
+  "@themeDark": {
+    "description": "Dark theme option."
+  },
   "settingsTextSize": "Text size",
-  "@settingsTextSize": { "description": "Settings label for text size." },
+  "@settingsTextSize": {
+    "description": "Settings label for text size."
+  },
   "saveFailed": "Your setting could not be saved and may not be remembered.",
-  "@saveFailed": { "description": "Warning when local preferences fail to persist." },
-  "assetCheckPassed": "Offline asset check: OK",
-  "@assetCheckPassed": { "description": "Diagnostic shown on placeholder About screen when the bundled setup asset loads." },
+  "@saveFailed": {
+    "description": "Warning when local preferences fail to persist."
+  },
   "sectionOverview": "General overview",
-  "@sectionOverview": { "description": "Surah details section heading: summary of the Surah." },
+  "@sectionOverview": {
+    "description": "Surah details section heading: summary of the Surah."
+  },
   "sectionCommands": "Commands and guidance",
-  "@sectionCommands": { "description": "Surah details section heading: commands." },
+  "@sectionCommands": {
+    "description": "Surah details section heading: commands."
+  },
   "sectionProhibitions": "Prohibitions and warnings",
-  "@sectionProhibitions": { "description": "Surah details section heading: prohibitions." },
+  "@sectionProhibitions": {
+    "description": "Surah details section heading: prohibitions."
+  },
   "itemCount": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
   "@itemCount": {
     "description": "Number of teachings in a section (screen-reader label and visible count).",
-    "placeholders": { "count": { "type": "int" } }
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
   "teachingExplicit": "Stated explicitly",
-  "@teachingExplicit": { "description": "Badge: the teaching is stated directly in the cited verses." },
+  "@teachingExplicit": {
+    "description": "Badge: the teaching is stated directly in the cited verses."
+  },
   "teachingDerived": "Derived from Tafsir",
-  "@teachingDerived": { "description": "Badge: the teaching is a lesson drawn by the cited Tafsir." },
+  "@teachingDerived": {
+    "description": "Badge: the teaching is a lesson drawn by the cited Tafsir."
+  },
   "ayahSingle": "Āyah {number}",
   "@ayahSingle": {
     "description": "Single verse-number reference (numbers only, never verse text).",
-    "placeholders": { "number": { "type": "int" } }
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
   },
   "ayahRange": "Āyāt {from}–{to}",
   "@ayahRange": {
     "description": "Verse-number range reference.",
-    "placeholders": { "from": { "type": "int" }, "to": { "type": "int" } }
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
   },
   "ayahCount": "{count, plural, =1{1 āyah} other{{count} āyāt}}",
   "@ayahCount": {
     "description": "Number of verses in a Surah (metadata line).",
-    "placeholders": { "count": { "type": "int" } }
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
   "revelationMakki": "Makki",
-  "@revelationMakki": { "description": "Revealed in Makkah." },
+  "@revelationMakki": {
+    "description": "Revealed in Makkah."
+  },
   "revelationMadani": "Madani",
-  "@revelationMadani": { "description": "Revealed in Madinah." },
+  "@revelationMadani": {
+    "description": "Revealed in Madinah."
+  },
   "surahNumberLabel": "Surah {number}",
   "@surahNumberLabel": {
     "description": "Screen-reader label for the Surah number badge.",
-    "placeholders": { "number": { "type": "int" } }
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
   },
   "sourcesLabel": "Sources",
-  "@sourcesLabel": { "description": "Label for Tafsir source references." },
+  "@sourcesLabel": {
+    "description": "Label for Tafsir source references."
+  },
   "showSources": "Show sources",
-  "@showSources": { "description": "Expand control for source references." },
+  "@showSources": {
+    "description": "Expand control for source references."
+  },
   "hideSources": "Hide sources",
-  "@hideSources": { "description": "Collapse control for source references." },
+  "@hideSources": {
+    "description": "Collapse control for source references."
+  },
   "searchHint": "Search by Surah name, number or topic",
-  "@searchHint": { "description": "Search field placeholder." },
+  "@searchHint": {
+    "description": "Search field placeholder."
+  },
   "clearSearch": "Clear search",
-  "@clearSearch": { "description": "Tooltip for the clear button in the search field." },
+  "@clearSearch": {
+    "description": "Tooltip for the clear button in the search field."
+  },
   "emptyTitle": "Nothing here yet",
-  "@emptyTitle": { "description": "Generic empty-state title." },
+  "@emptyTitle": {
+    "description": "Generic empty-state title."
+  },
   "errorTitle": "Something went wrong",
-  "@errorTitle": { "description": "Generic error-state title." },
+  "@errorTitle": {
+    "description": "Generic error-state title."
+  },
   "cancelAction": "Cancel",
-  "@cancelAction": { "description": "Dialog cancel button." },
+  "@cancelAction": {
+    "description": "Dialog cancel button."
+  },
   "confirmAction": "Confirm",
-  "@confirmAction": { "description": "Dialog confirm button." },
+  "@confirmAction": {
+    "description": "Dialog confirm button."
+  },
   "textSizeDecrease": "Smaller text",
-  "@textSizeDecrease": { "description": "Tooltip: decrease text size." },
+  "@textSizeDecrease": {
+    "description": "Tooltip: decrease text size."
+  },
   "textSizeIncrease": "Larger text",
-  "@textSizeIncrease": { "description": "Tooltip: increase text size." },
+  "@textSizeIncrease": {
+    "description": "Tooltip: increase text size."
+  },
   "textSizePreview": "This is how reading text will look.",
-  "@textSizePreview": { "description": "Preview sentence under the text-size control." },
+  "@textSizePreview": {
+    "description": "Preview sentence under the text-size control."
+  },
   "selectedLabel": "Selected",
-  "@selectedLabel": { "description": "Screen-reader hint for the selected option." }
+  "@selectedLabel": {
+    "description": "Screen-reader hint for the selected option."
+  },
+  "splashTagline": "Key teachings of the 114 Surahs",
+  "@splashTagline": {
+    "description": "Splash subtitle under the app name."
+  },
+  "languageWelcome": "Welcome",
+  "@languageWelcome": {
+    "description": "First-run language screen heading."
+  },
+  "languageDescription": "Choose the language for the app and its content. You can change it any time in Settings.",
+  "@languageDescription": {
+    "description": "First-run language screen description."
+  },
+  "sampleDataNotice": "Sample data: {count} of 114 Surahs. Descriptions are placeholders.",
+  "@sampleDataNotice": {
+    "description": "Notice above the Surah list while only sample data exists.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sampleContentBanner": "SAMPLE CONTENT: placeholder text for design testing, not religious teaching.",
+  "@sampleContentBanner": {
+    "description": "Notice on Surah details while content is placeholder."
+  },
+  "emptySection": "No items are listed in this section for this Surah.",
+  "@emptySection": {
+    "description": "Shown when a section has no items for a Surah."
+  },
+  "previousSurah": "Previous Surah",
+  "@previousSurah": {
+    "description": "Button to the previous Surah."
+  },
+  "nextSurah": "Next Surah",
+  "@nextSurah": {
+    "description": "Button to the next Surah."
+  },
+  "surahNotFound": "This Surah's content could not be displayed.",
+  "@surahNotFound": {
+    "description": "Error when a Surah cannot be shown."
+  },
+  "searchInitialTitle": "Find a Surah",
+  "@searchInitialTitle": {
+    "description": "Search screen before typing."
+  },
+  "searchInitialMessage": "Type a Surah name in Somali, Arabic or English, or its number.",
+  "@searchInitialMessage": {
+    "description": "Search screen hint before typing."
+  },
+  "searchNoResultsTitle": "No results",
+  "@searchNoResultsTitle": {
+    "description": "Search: no results title."
+  },
+  "searchNoResultsMessage": "Nothing matched “{query}”. Only sample Surahs can be searched for now.",
+  "@searchNoResultsMessage": {
+    "description": "Search: no results message.",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchResultsCount": "{count, plural, =1{1 result} other{{count} results}}",
+  "@searchResultsCount": {
+    "description": "Number of search results.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsReading": "Reading",
+  "@settingsReading": {
+    "description": "Settings group: reading preferences."
+  },
+  "settingsAppInfo": "App information",
+  "@settingsAppInfo": {
+    "description": "Settings group: app information."
+  },
+  "settingsSources": "Tafsir sources",
+  "@settingsSources": {
+    "description": "Settings row: Tafsir sources."
+  },
+  "settingsPrivacy": "Privacy",
+  "@settingsPrivacy": {
+    "description": "Settings row: privacy."
+  },
+  "settingsVersion": "Version",
+  "@settingsVersion": {
+    "description": "Settings row / About: app version label."
+  },
+  "aboutPurposeTitle": "Purpose",
+  "@aboutPurposeTitle": {
+    "description": "About: heading."
+  },
+  "aboutPurposeBody": "Hanuunka Quraanka helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.",
+  "@aboutPurposeBody": {
+    "description": "About: purpose text."
+  },
+  "aboutSectionsTitle": "What each Surah contains",
+  "@aboutSectionsTitle": {
+    "description": "About: heading for the three sections."
+  },
+  "aboutOverviewDesc": "A short summary of the Surah's main subject and teachings.",
+  "@aboutOverviewDesc": {
+    "description": "About: overview section description."
+  },
+  "aboutCommandsDesc": "Up to 10 of the most important commands and guidance in the Surah.",
+  "@aboutCommandsDesc": {
+    "description": "About: commands section description."
+  },
+  "aboutProhibitionsDesc": "Up to 10 of the most important prohibitions and warnings in the Surah.",
+  "@aboutProhibitionsDesc": {
+    "description": "About: prohibitions section description."
+  },
+  "aboutKindsBody": "Each item shows whether it is stated explicitly in the verses or derived from trusted Tafsir, with verse numbers as references. Verse text is not displayed.",
+  "@aboutKindsBody": {
+    "description": "About: explicit vs derived explanation."
+  },
+  "aboutMethodTitle": "Tafsir methodology",
+  "@aboutMethodTitle": {
+    "description": "About: heading."
+  },
+  "aboutMethodBody": "Content is to be prepared from these trusted works of Tafsir, and every point will cite its sources:",
+  "@aboutMethodBody": {
+    "description": "About: methodology text (intended sources)."
+  },
+  "sourceSaadi": "Tafsir al-Sa'di",
+  "@sourceSaadi": {
+    "description": "Tafsir source name."
+  },
+  "sourceIbnKathir": "Tafsir Ibn Kathir",
+  "@sourceIbnKathir": {
+    "description": "Tafsir source name."
+  },
+  "sourceMuyassar": "Al-Tafsir al-Muyassar",
+  "@sourceMuyassar": {
+    "description": "Tafsir source name."
+  },
+  "sourceMukhtasar": "Al-Mukhtasar fi Tafsir al-Quran",
+  "@sourceMukhtasar": {
+    "description": "Tafsir source name."
+  },
+  "aboutVerificationTitle": "Content verification",
+  "@aboutVerificationTitle": {
+    "description": "About: heading."
+  },
+  "aboutVerificationBody": "Religious content is published only after it has been checked against its sources and reviewed by a qualified scholar of Tafsir. This version contains sample placeholder text only; no religious content has been reviewed yet.",
+  "@aboutVerificationBody": {
+    "description": "About: verification policy and honest current status."
+  },
+  "aboutOfflineTitle": "Offline and private",
+  "@aboutOfflineTitle": {
+    "description": "About: heading."
+  },
+  "aboutOfflineBody": "The app works fully without an internet connection. It has no accounts, ads, tracking or analytics, and it collects no personal data. Your settings stay on your device.",
+  "@aboutOfflineBody": {
+    "description": "About: offline and privacy text."
+  },
+  "aboutDisclaimerTitle": "Important",
+  "@aboutDisclaimerTitle": {
+    "description": "About: heading."
+  },
+  "aboutDisclaimerBody": "This app provides summarized teachings. It is not a replacement for the Quran, complete books of Tafsir, or qualified scholars.",
+  "@aboutDisclaimerBody": {
+    "description": "About: disclaimer."
+  },
+  "aboutLicenses": "Open-source licenses",
+  "@aboutLicenses": {
+    "description": "About: button opening open-source licenses."
+  }
 }

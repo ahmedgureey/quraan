@@ -13,7 +13,7 @@ void main() {
     await tester.pumpAndSettle(const Duration(seconds: 2));
 
     final onLanguage = find.byKey(const ValueKey('language-confirm'));
-    final onHome = find.byKey(const ValueKey('open-sample-surah'));
+    final onHome = find.byKey(const ValueKey('surah-1'));
     expect(
       onLanguage.evaluate().isNotEmpty || onHome.evaluate().isNotEmpty,
       isTrue,

@@ -13,10 +13,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get appTitle => 'Hanuunka Quraanka';
 
   @override
-  String get placeholderNotice =>
-      'KU-MEEL-GAAR: shaashad diyaarin. Naqshadda kama dambaysta ah waa Wajiga 4aad.';
-
-  @override
   String get loading => 'Waa la soo rarayaa…';
 
   @override
@@ -39,14 +35,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get surahListTitle => 'Suuradaha';
 
   @override
-  String surahDetailsTitle(int number) {
-    return 'Suuradda $number';
-  }
-
-  @override
-  String get openSampleSurah => 'Fur suurad tusaale ah (ku-meel-gaar)';
-
-  @override
   String get searchTitle => 'Raadi';
 
   @override
@@ -62,7 +50,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get settingsTheme => 'Muuqaalka';
 
   @override
-  String get themeSystem => 'Nidaamka';
+  String get themeSystem => 'Sida nidaamka';
 
   @override
   String get themeLight => 'Iftiin';
@@ -76,9 +64,6 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String get saveFailed =>
       'Dejintaada lama kaydin karin, waxaa laga yaabaa in aan la xasuusan.';
-
-  @override
-  String get assetCheckPassed => 'Hubinta faylasha gudaha: way shaqaysaa';
 
   @override
   String get sectionOverview => 'Guudmar';
@@ -177,4 +162,145 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get selectedLabel => 'La doortay';
+
+  @override
+  String get splashTagline => 'Casharrada muhiimka ah ee 114-ka suuradood';
+
+  @override
+  String get languageWelcome => 'Soo dhawoow';
+
+  @override
+  String get languageDescription =>
+      'Dooro luqadda app-ka iyo waxa ku jira. Wakhti kasta waad ka beddeli kartaa Dejinta.';
+
+  @override
+  String sampleDataNotice(int count) {
+    return 'Xog tusaale ah: $count ka mid ah 114 suuradood. Sharraxaaddu waa ku-meel-gaar.';
+  }
+
+  @override
+  String get sampleContentBanner =>
+      'WAXYAABO TUSAALE AH: qoraal ku-meel-gaar ah oo naqshadda lagu tijaabinayo, ma aha cashar diini ah.';
+
+  @override
+  String get emptySection => 'Qaybtan wax qodob ah looguma qorin suuraddan.';
+
+  @override
+  String get previousSurah => 'Suuradda hore';
+
+  @override
+  String get nextSurah => 'Suuradda xigta';
+
+  @override
+  String get surahNotFound => 'Waxa suuraddan ku jira lama soo bandhigi karo.';
+
+  @override
+  String get searchInitialTitle => 'Raadi suurad';
+
+  @override
+  String get searchInitialMessage =>
+      'Qor magaca suuradda (Af-Soomaali, Carabi ama Ingiriis) ama lambarkeeda.';
+
+  @override
+  String get searchNoResultsTitle => 'Natiijo lama helin';
+
+  @override
+  String searchNoResultsMessage(String query) {
+    return 'Waxba kuma habboonayn “$query”. Hadda suuradaha tusaalaha ah oo keliya ayaa la raadin karaa.';
+  }
+
+  @override
+  String searchResultsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count natiijo',
+      one: '1 natiijo',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get settingsReading => 'Akhriska';
+
+  @override
+  String get settingsAppInfo => 'Macluumaadka app-ka';
+
+  @override
+  String get settingsSources => 'Tixraacyada tafsiirka';
+
+  @override
+  String get settingsPrivacy => 'Sir-ilaalinta';
+
+  @override
+  String get settingsVersion => 'Nuqulka';
+
+  @override
+  String get aboutPurposeTitle => 'Ujeeddada';
+
+  @override
+  String get aboutPurposeBody =>
+      'Hanuunka Quraanka wuxuu kaa caawinayaa inaad fahanto casharrada ugu muhiimsan ee mid kasta oo ka mid ah 114-ka suuradood ee Qur\'aanka Kariimka ah, si kooban oo cad, Af-Soomaali, Carabi iyo Ingiriis.';
+
+  @override
+  String get aboutSectionsTitle => 'Waxa suurad kastaa ka kooban tahay';
+
+  @override
+  String get aboutOverviewDesc =>
+      'Soo koobid gaaban oo ku saabsan mawduuca guud iyo casharrada suuradda.';
+
+  @override
+  String get aboutCommandsDesc =>
+      'Ilaa 10 ka mid ah amarrada iyo hanuunka ugu muhiimsan ee suuradda.';
+
+  @override
+  String get aboutProhibitionsDesc =>
+      'Ilaa 10 ka mid ah reebitaannada iyo digniinaha ugu muhiimsan ee suuradda.';
+
+  @override
+  String get aboutKindsBody =>
+      'Qodob kastaa wuxuu muujinayaa haddii si cad loogu sheegay aayadaha iyo haddii laga soo dheegtay tafsiir la isku halleyn karo, iyadoo lambarrada aayadaha loo adeegsanayo tixraac. Qoraalka aayadaha lama soo bandhigo.';
+
+  @override
+  String get aboutMethodTitle => 'Habka tafsiirka';
+
+  @override
+  String get aboutMethodBody =>
+      'Waxyaabaha waxaa laga diyaarin doonaa kutubta tafsiirka ee la isku halleyn karo ee soo socda, qodob kastana wuxuu sheegi doonaa tixraaciisa:';
+
+  @override
+  String get sourceSaadi => 'Tafsiirka As-Sacdi';
+
+  @override
+  String get sourceIbnKathir => 'Tafsiirka Ibnu Kathiir';
+
+  @override
+  String get sourceMuyassar => 'At-Tafsiir Al-Muyassar';
+
+  @override
+  String get sourceMukhtasar => 'Al-Mukhtasar fii Tafsiir Al-Qur\'aan';
+
+  @override
+  String get aboutVerificationTitle => 'Hubinta waxyaabaha';
+
+  @override
+  String get aboutVerificationBody =>
+      'Waxyaabaha diiniga ah waxaa la daabacaa oo keliya marka la barbardhigo tixraacyadooda oo uu dib u eego aqoonyahan u qalma tafsiirka. Nuqulkan wuxuu ka kooban yahay qoraal tusaale ah oo ku-meel-gaar ah oo keliya; weli waxyaabo diini ah dib looma eegin.';
+
+  @override
+  String get aboutOfflineTitle => 'Internet la\'aan iyo sir-ilaalin';
+
+  @override
+  String get aboutOfflineBody =>
+      'App-ku si buuxda ayuu u shaqeeyaa internet la\'aan. Ma laha akoon, xayeysiis, raadraac ama falanqayn, mana ururiyo xog shakhsi ah. Dejintaadu waxay ku jirtaa qalabkaaga.';
+
+  @override
+  String get aboutDisclaimerTitle => 'Muhiim';
+
+  @override
+  String get aboutDisclaimerBody =>
+      'App-kan wuxuu bixiyaa casharro la soo koobay. Ma aha beddelka Qur\'aanka Kariimka ah, kutubta tafsiirka oo dhammaystiran, ama culimada u qalma.';
+
+  @override
+  String get aboutLicenses => 'Shatiyada software-ka furan';
 }

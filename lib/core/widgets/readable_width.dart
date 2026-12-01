@@ -21,7 +21,11 @@ class ReadableWidth extends StatelessWidget {
     alignment: AlignmentDirectional.topCenter,
     child: ConstrainedBox(
       constraints: const BoxConstraints(maxWidth: AppLayout.maxContentWidth),
-      child: Padding(padding: padding, child: child),
+      // Fill the column so short children start-align instead of centring.
+      child: SizedBox(
+        width: double.infinity,
+        child: Padding(padding: padding, child: child),
+      ),
     ),
   );
 }

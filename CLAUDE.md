@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`.
-Current phase: **Phase 3 (Design System) implemented, awaiting approval for Phase 4 (Data Layer).** On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 4 (Application Screens, sample data) implemented, awaiting approval for Phase 5 (Data Layer).** On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 

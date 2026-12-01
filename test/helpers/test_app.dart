@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/app/app.dart';
 import 'package:hanuunkaquraanka/data/repositories/settings_repository.dart';
@@ -24,4 +25,46 @@ Future<void> settle(WidgetTester tester) async {
     );
     await tester.pumpAndSettle();
   }
+}
+
+/// Common phone sizes (logical px).
+const Size kSmallAndroid = Size(320, 640);
+const Size kLargeAndroid = Size(412, 915);
+const Size kIphoneSe = Size(375, 667);
+const Size kIphonePro = Size(393, 852);
+
+void setScreenSize(WidgetTester tester, Size size) {
+  tester.view.physicalSize = size;
+  tester.view.devicePixelRatio = 1;
+  addTearDown(tester.view.reset);
+}
+
+/// Starts the app (past the splash) with the given saved preferences.
+Future<void> launchApp(
+  WidgetTester tester, {
+  Map<String, Object> prefs = const {},
+  Size size = kIphonePro,
+}) async {
+  setScreenSize(tester, size);
+  await tester.pumpWidget(await buildTestApp(prefs: prefs));
+  await settle(tester);
+}
+
+/// Scrolls the current screen's list until [key] is built, then taps it.
+Future<void> tapListRow(WidgetTester tester, String key) async {
+  final target = find.byKey(ValueKey(key));
+  await tester.scrollUntilVisible(
+    target,
+    200,
+    scrollable: find.byType(Scrollable).first,
+  );
+  await tester.ensureVisible(target);
+  await tester.pumpAndSettle();
+  await tester.tap(target);
+}
+
+/// Taps the app-bar back button in any language (`pageBack()` only finds
+/// the English "Back" tooltip).
+Future<void> tapBack(WidgetTester tester) async {
+  await tester.tap(find.byType(BackButton));
 }

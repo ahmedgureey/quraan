@@ -10,7 +10,8 @@ import '../features/splash/splash_screen.dart';
 import '../features/surah_details/surah_details_screen.dart';
 import '../features/surah_list/surah_list_screen.dart';
 
-/// Route names. See SCREEN_FLOW.md §1 (route table).
+/// Route names. See SCREEN_FLOW.md §1. A single flat stack rooted at the
+/// Surah list: no tabs, no bottom navigation.
 abstract final class AppRoutes {
   static const String splash = '/';
   static const String language = '/language';
@@ -24,35 +25,48 @@ abstract final class AppRoutes {
   static const String designShowcase = '/dev/design-system';
 }
 
-enum LanguageScreenMode { firstRun, change }
-
 @immutable
 final class SurahRouteArgs {
   const SurahRouteArgs({required this.number, this.focusItemId});
 
   final int number;
+
+  /// Reserved for opening a specific teaching from search (search phase).
   final String? focusItemId;
 }
 
-Route<void> onGenerateRoute(RouteSettings settings) {
-  final Widget page = switch (settings.name) {
-    AppRoutes.splash => const SplashScreen(),
-    AppRoutes.language => LanguageScreen(
-      mode: settings.arguments is LanguageScreenMode
-          ? settings.arguments! as LanguageScreenMode
-          : LanguageScreenMode.firstRun,
-    ),
-    AppRoutes.surahs => const SurahListScreen(),
-    AppRoutes.surah when settings.arguments is SurahRouteArgs =>
-      SurahDetailsScreen(args: settings.arguments! as SurahRouteArgs),
-    AppRoutes.search => const SearchScreen(),
-    AppRoutes.settings => const SettingsScreen(),
-    AppRoutes.about => const AboutScreen(),
-    // Compile-time guard: removed from release builds by tree shaking.
-    AppRoutes.designShowcase when kDesignShowcaseEnabled =>
-      const DesignShowcaseScreen(),
-    // Unknown routes or missing arguments fall back to the home list.
-    _ => const SurahListScreen(),
-  };
-  return MaterialPageRoute<void>(builder: (_) => page, settings: settings);
-}
+Widget _pageFor(RouteSettings settings) => switch (settings.name) {
+  AppRoutes.splash => const SplashScreen(),
+  AppRoutes.language => const LanguageScreen(),
+  AppRoutes.surahs => const SurahListScreen(),
+  AppRoutes.surah when settings.arguments is SurahRouteArgs =>
+    SurahDetailsScreen(args: settings.arguments! as SurahRouteArgs),
+  AppRoutes.search => const SearchScreen(),
+  AppRoutes.settings => const SettingsScreen(),
+  AppRoutes.about => AboutScreen(
+    initialSection: settings.arguments is AboutSection
+        ? settings.arguments! as AboutSection
+        : null,
+  ),
+  // Compile-time guard: removed from release builds by tree shaking.
+  AppRoutes.designShowcase when kDesignShowcaseEnabled =>
+    const DesignShowcaseScreen(),
+  // Unknown routes or missing arguments fall back to the home list.
+  _ => const SurahListScreen(),
+};
+
+/// Platform-native transitions: Android back gesture/predictive back and the
+/// iOS edge-swipe come from [MaterialPageRoute].
+Route<void> onGenerateRoute(RouteSettings settings) => MaterialPageRoute<void>(
+  builder: (_) => _pageFor(settings),
+  settings: settings,
+);
+
+/// Subtle cross-fade used once, when leaving the splash screen.
+Route<void> fadeRouteTo(String name) => PageRouteBuilder<void>(
+  settings: RouteSettings(name: name),
+  transitionDuration: const Duration(milliseconds: 300),
+  pageBuilder: (_, _, _) => _pageFor(RouteSettings(name: name)),
+  transitionsBuilder: (context, animation, _, child) =>
+      FadeTransition(opacity: animation, child: child),
+);

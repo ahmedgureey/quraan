@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 
+import '../data/repositories/surah_repository.dart';
 import '../data/services/asset_json_loader.dart';
 import '../features/settings/settings_controller.dart';
 
@@ -10,11 +11,13 @@ class AppScope extends InheritedWidget {
     super.key,
     required this.settingsController,
     required this.assetLoader,
+    required this.surahRepository,
     required super.child,
   });
 
   final SettingsController settingsController;
   final AssetJsonLoader assetLoader;
+  final SurahRepository surahRepository;
 
   static AppScope of(BuildContext context) {
     final scope = context.dependOnInheritedWidgetOfExactType<AppScope>();
@@ -25,5 +28,6 @@ class AppScope extends InheritedWidget {
   @override
   bool updateShouldNotify(AppScope oldWidget) =>
       settingsController != oldWidget.settingsController ||
-      assetLoader != oldWidget.assetLoader;
+      assetLoader != oldWidget.assetLoader ||
+      surahRepository != oldWidget.surahRepository;
 }

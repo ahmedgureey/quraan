@@ -13,10 +13,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get appTitle => 'Hanuunka Quraanka';
 
   @override
-  String get placeholderNotice =>
-      'PLACEHOLDER: setup screen. Final design comes in Phase 4.';
-
-  @override
   String get loading => 'Loading…';
 
   @override
@@ -39,14 +35,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get surahListTitle => 'Surahs';
 
   @override
-  String surahDetailsTitle(int number) {
-    return 'Surah $number';
-  }
-
-  @override
-  String get openSampleSurah => 'Open sample Surah (placeholder)';
-
-  @override
   String get searchTitle => 'Search';
 
   @override
@@ -59,10 +47,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsLanguage => 'Language';
 
   @override
-  String get settingsTheme => 'Theme';
+  String get settingsTheme => 'Appearance';
 
   @override
-  String get themeSystem => 'System';
+  String get themeSystem => 'System default';
 
   @override
   String get themeLight => 'Light';
@@ -76,9 +64,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get saveFailed =>
       'Your setting could not be saved and may not be remembered.';
-
-  @override
-  String get assetCheckPassed => 'Offline asset check: OK';
 
   @override
   String get sectionOverview => 'General overview';
@@ -177,4 +162,146 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get selectedLabel => 'Selected';
+
+  @override
+  String get splashTagline => 'Key teachings of the 114 Surahs';
+
+  @override
+  String get languageWelcome => 'Welcome';
+
+  @override
+  String get languageDescription =>
+      'Choose the language for the app and its content. You can change it any time in Settings.';
+
+  @override
+  String sampleDataNotice(int count) {
+    return 'Sample data: $count of 114 Surahs. Descriptions are placeholders.';
+  }
+
+  @override
+  String get sampleContentBanner =>
+      'SAMPLE CONTENT: placeholder text for design testing, not religious teaching.';
+
+  @override
+  String get emptySection =>
+      'No items are listed in this section for this Surah.';
+
+  @override
+  String get previousSurah => 'Previous Surah';
+
+  @override
+  String get nextSurah => 'Next Surah';
+
+  @override
+  String get surahNotFound => 'This Surah\'s content could not be displayed.';
+
+  @override
+  String get searchInitialTitle => 'Find a Surah';
+
+  @override
+  String get searchInitialMessage =>
+      'Type a Surah name in Somali, Arabic or English, or its number.';
+
+  @override
+  String get searchNoResultsTitle => 'No results';
+
+  @override
+  String searchNoResultsMessage(String query) {
+    return 'Nothing matched “$query”. Only sample Surahs can be searched for now.';
+  }
+
+  @override
+  String searchResultsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count results',
+      one: '1 result',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get settingsReading => 'Reading';
+
+  @override
+  String get settingsAppInfo => 'App information';
+
+  @override
+  String get settingsSources => 'Tafsir sources';
+
+  @override
+  String get settingsPrivacy => 'Privacy';
+
+  @override
+  String get settingsVersion => 'Version';
+
+  @override
+  String get aboutPurposeTitle => 'Purpose';
+
+  @override
+  String get aboutPurposeBody =>
+      'Hanuunka Quraanka helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.';
+
+  @override
+  String get aboutSectionsTitle => 'What each Surah contains';
+
+  @override
+  String get aboutOverviewDesc =>
+      'A short summary of the Surah\'s main subject and teachings.';
+
+  @override
+  String get aboutCommandsDesc =>
+      'Up to 10 of the most important commands and guidance in the Surah.';
+
+  @override
+  String get aboutProhibitionsDesc =>
+      'Up to 10 of the most important prohibitions and warnings in the Surah.';
+
+  @override
+  String get aboutKindsBody =>
+      'Each item shows whether it is stated explicitly in the verses or derived from trusted Tafsir, with verse numbers as references. Verse text is not displayed.';
+
+  @override
+  String get aboutMethodTitle => 'Tafsir methodology';
+
+  @override
+  String get aboutMethodBody =>
+      'Content is to be prepared from these trusted works of Tafsir, and every point will cite its sources:';
+
+  @override
+  String get sourceSaadi => 'Tafsir al-Sa\'di';
+
+  @override
+  String get sourceIbnKathir => 'Tafsir Ibn Kathir';
+
+  @override
+  String get sourceMuyassar => 'Al-Tafsir al-Muyassar';
+
+  @override
+  String get sourceMukhtasar => 'Al-Mukhtasar fi Tafsir al-Quran';
+
+  @override
+  String get aboutVerificationTitle => 'Content verification';
+
+  @override
+  String get aboutVerificationBody =>
+      'Religious content is published only after it has been checked against its sources and reviewed by a qualified scholar of Tafsir. This version contains sample placeholder text only; no religious content has been reviewed yet.';
+
+  @override
+  String get aboutOfflineTitle => 'Offline and private';
+
+  @override
+  String get aboutOfflineBody =>
+      'The app works fully without an internet connection. It has no accounts, ads, tracking or analytics, and it collects no personal data. Your settings stay on your device.';
+
+  @override
+  String get aboutDisclaimerTitle => 'Important';
+
+  @override
+  String get aboutDisclaimerBody =>
+      'This app provides summarized teachings. It is not a replacement for the Quran, complete books of Tafsir, or qualified scholars.';
+
+  @override
+  String get aboutLicenses => 'Open-source licenses';
 }

@@ -38,6 +38,7 @@ class SurahListItem extends StatelessWidget {
     final colors = context.colors;
     // Hide the Arabic duplicate when the UI is already Arabic.
     final showArabic = name != arabicName;
+    final isUiRtl = Directionality.of(context) == TextDirection.rtl;
 
     return MergeSemantics(
       child: InkWell(
@@ -57,7 +58,29 @@ class SurahListItem extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(name, style: type.surahName),
+                      // Arabic name shares the title line, so metadata gets
+                      // the full width and chevrons stay aligned.
+                      Row(
+                        // Name at the start, Arabic name at the end.
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        crossAxisAlignment: CrossAxisAlignment.center,
+                        children: [
+                          Flexible(child: Text(name, style: type.surahName)),
+                          if (showArabic) ...[
+                            const SizedBox(width: AppSpacing.sm),
+                            Flexible(
+                              child: Text(
+                                arabicName,
+                                style: type.surahNameArabic,
+                                textDirection: TextDirection.rtl,
+                                textAlign: isUiRtl
+                                    ? TextAlign.left
+                                    : TextAlign.right,
+                              ),
+                            ),
+                          ],
+                        ],
+                      ),
                       if (metadata != null) ...[
                         const SizedBox(height: AppSpacing.xxs),
                         Text(metadata!, style: type.supporting),
@@ -72,18 +95,7 @@ class SurahListItem extends StatelessWidget {
                     ],
                   ),
                 ),
-                if (showArabic) ...[
-                  const SizedBox(width: AppSpacing.sm),
-                  Flexible(
-                    child: Text(
-                      arabicName,
-                      style: type.surahNameArabic,
-                      textDirection: TextDirection.rtl,
-                      textAlign: TextAlign.end,
-                    ),
-                  ),
-                ],
-                const SizedBox(width: AppSpacing.xs),
+                const SizedBox(width: AppSpacing.sm),
                 Icon(
                   AppIcons.chevron,
                   size: AppIconSize.md,

@@ -317,7 +317,11 @@ class _ShowcaseBodyState extends State<_ShowcaseBody> {
                 value: _languageChoice.nativeName,
                 onTap: () {},
               ),
-              const SettingsRow(icon: AppIcons.info, title: 'Disabled row'),
+              const SettingsRow(
+                icon: AppIcons.info,
+                title: 'Disabled row',
+                enabled: false,
+              ),
               SettingsGroupLabel(l10n.settingsTheme),
               ThemeModeSelector(
                 value: _themeMode,

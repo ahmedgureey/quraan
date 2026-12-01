@@ -25,6 +25,7 @@ class LanguageOptionTile extends StatelessWidget {
     final colors = context.colors;
     final scheme = Theme.of(context).colorScheme;
     final type = context.typography;
+    final isUiRtl = Directionality.of(context) == TextDirection.rtl;
 
     return Semantics(
       inMutuallyExclusiveGroup: true,
@@ -58,6 +59,9 @@ class LanguageOptionTile extends StatelessWidget {
                       textDirection: language.isRtl
                           ? TextDirection.rtl
                           : TextDirection.ltr,
+                      // …but all names line up on the interface's start
+                      // side, so "العربية" doesn't hug the radio icon in LTR.
+                      textAlign: isUiRtl ? TextAlign.right : TextAlign.left,
                       style: type.surahName.copyWith(
                         fontFamily: language.isRtl
                             ? AppFonts.arabicUi
