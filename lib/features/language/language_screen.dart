@@ -6,10 +6,15 @@ import '../../app/app_scope.dart';
 import '../../app/routes.dart';
 import '../../core/constants/app_constants.dart';
 import '../../core/localization/generated/app_localizations.dart';
-import '../../core/widgets/placeholder_scaffold.dart';
+import '../../core/theme/app_spacing.dart';
+import '../../core/theme/app_theme.dart';
+import '../../core/widgets/app_buttons.dart';
+import '../../core/widgets/app_top_bar.dart';
+import '../../core/widgets/language_option_tile.dart';
+import '../../core/widgets/readable_width.dart';
 
 /// Language selection (first run or change from Settings). SCREEN_FLOW.md §2.2.
-/// Phase 2 placeholder layout; the selection logic is final.
+/// Built from design-system components; the selection logic is final.
 class LanguageScreen extends StatefulWidget {
   const LanguageScreen({super.key, required this.mode});
 
@@ -47,48 +52,60 @@ class _LanguageScreenState extends State<LanguageScreen> {
   @override
   Widget build(BuildContext context) {
     final selected = _selected!;
-    // Preview the screen in the highlighted language before it is saved.
-    return Localizations.override(
-      context: context,
-      locale: selected.locale,
-      child: Builder(
-        builder: (context) {
-          final l10n = AppLocalizations.of(context);
-          return PlaceholderScaffold(
-            title: l10n.languageTitle,
-            children: [
-              for (final language in AppLanguage.values)
-                Semantics(
-                  inMutuallyExclusiveGroup: true,
-                  selected: language == selected,
-                  child: ListTile(
-                    key: ValueKey('language-${language.code}'),
-                    title: Text(
-                      language.nativeName,
-                      textDirection: language.isRtl
-                          ? TextDirection.rtl
-                          : TextDirection.ltr,
-                    ),
-                    trailing: language == selected
-                        ? const Icon(Icons.check_circle)
-                        : const Icon(Icons.circle_outlined),
-                    selected: language == selected,
-                    onTap: () => setState(() => _selected = language),
+    final isDark = Theme.of(context).brightness == Brightness.dark;
+    // Preview the screen (strings, direction and fonts) in the highlighted
+    // language before it is saved.
+    return Theme(
+      data: isDark ? AppTheme.dark(selected) : AppTheme.light(selected),
+      child: Localizations.override(
+        context: context,
+        locale: selected.locale,
+        child: Builder(
+          builder: (context) {
+            final l10n = AppLocalizations.of(context);
+            return Scaffold(
+              appBar: AppTopBar(title: l10n.languageTitle),
+              body: SafeArea(
+                child: ListView(
+                  padding: const EdgeInsetsDirectional.symmetric(
+                    vertical: AppSpacing.md,
                   ),
-                ),
-              const SizedBox(height: 24),
-              FilledButton(
-                key: const ValueKey('language-confirm'),
-                onPressed: () => unawaited(_confirm()),
-                child: Text(
-                  widget.mode == LanguageScreenMode.firstRun
-                      ? l10n.continueAction
-                      : l10n.saveAction,
+                  children: [
+                    ReadableWidth(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          for (final language in AppLanguage.values)
+                            Padding(
+                              padding: const EdgeInsetsDirectional.only(
+                                bottom: AppSpacing.sm,
+                              ),
+                              child: LanguageOptionTile(
+                                key: ValueKey('language-${language.code}'),
+                                language: language,
+                                selected: language == selected,
+                                onTap: () =>
+                                    setState(() => _selected = language),
+                              ),
+                            ),
+                          const SizedBox(height: AppSpacing.md),
+                          AppPrimaryButton(
+                            key: const ValueKey('language-confirm'),
+                            expand: true,
+                            label: widget.mode == LanguageScreenMode.firstRun
+                                ? l10n.continueAction
+                                : l10n.saveAction,
+                            onPressed: () => unawaited(_confirm()),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
                 ),
               ),
-            ],
-          );
-        },
+            );
+          },
+        ),
       ),
     );
   }

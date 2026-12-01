@@ -4,88 +4,100 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/routes.dart';
-import '../../core/constants/app_constants.dart';
+import '../../core/constants/build_flags.dart';
 import '../../core/localization/generated/app_localizations.dart';
-import '../../core/widgets/placeholder_scaffold.dart';
+import '../../core/theme/app_icons.dart';
+import '../../core/theme/app_spacing.dart';
+import '../../core/theme/app_theme.dart';
+import '../../core/widgets/app_top_bar.dart';
+import '../../core/widgets/readable_width.dart';
+import '../../core/widgets/settings_row.dart';
+import '../../core/widgets/text_size_control.dart';
+import '../../core/widgets/theme_mode_selector.dart';
 
-/// Phase 2 placeholder layout with working preference controls, used to verify
-/// persistence, locale/RTL switching, theme and text scaling. Final UI: Phase 4.
+/// Settings built from design-system components. Final polish (reset
+/// option, copy) happens with the production screens in a later phase.
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     final controller = AppScope.of(context).settingsController;
-    return ListenableBuilder(
-      listenable: controller,
-      builder: (context, _) {
-        final l10n = AppLocalizations.of(context);
-        final settings = controller.settings;
-        return PlaceholderScaffold(
-          title: l10n.settingsTitle,
-          children: [
-            if (controller.lastSaveFailed)
-              Padding(
-                padding: const EdgeInsetsDirectional.only(bottom: 12),
-                child: Text(
-                  l10n.saveFailed,
-                  style: TextStyle(color: Theme.of(context).colorScheme.error),
-                ),
-              ),
-            ListTile(
-              key: const ValueKey('settings-language'),
-              title: Text(l10n.settingsLanguage),
-              subtitle: Text(settings.language?.nativeName ?? ''),
-              trailing: const Icon(Icons.chevron_right),
-              onTap: () => Navigator.of(context).pushNamed(
-                AppRoutes.language,
-                arguments: LanguageScreenMode.change,
-              ),
-            ),
-            const SizedBox(height: 8),
-            Text(l10n.settingsTheme),
-            const SizedBox(height: 8),
-            SegmentedButton<ThemeMode>(
-              segments: [
-                ButtonSegment(
-                  value: ThemeMode.system,
-                  label: Text(l10n.themeSystem),
-                ),
-                ButtonSegment(
-                  value: ThemeMode.light,
-                  label: Text(l10n.themeLight),
-                ),
-                ButtonSegment(
-                  value: ThemeMode.dark,
-                  label: Text(l10n.themeDark),
+    final l10n = AppLocalizations.of(context);
+    return Scaffold(
+      appBar: AppTopBar(title: l10n.settingsTitle),
+      body: SafeArea(
+        child: ListenableBuilder(
+          listenable: controller,
+          builder: (context, _) {
+            final settings = controller.settings;
+            return ListView(
+              padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.xl),
+              children: [
+                ReadableWidth(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      if (controller.lastSaveFailed)
+                        Padding(
+                          padding: const EdgeInsetsDirectional.only(
+                            top: AppSpacing.sm,
+                          ),
+                          child: Text(
+                            l10n.saveFailed,
+                            style: context.typography.supporting.copyWith(
+                              color: context.colors.error,
+                            ),
+                          ),
+                        ),
+                      SettingsGroupLabel(l10n.settingsLanguage),
+                      SettingsRow(
+                        key: const ValueKey('settings-language'),
+                        icon: AppIcons.language,
+                        title: l10n.settingsLanguage,
+                        value: settings.language?.nativeName,
+                        onTap: () => Navigator.of(context).pushNamed(
+                          AppRoutes.language,
+                          arguments: LanguageScreenMode.change,
+                        ),
+                      ),
+                      SettingsGroupLabel(l10n.settingsTheme),
+                      ThemeModeSelector(
+                        value: settings.themeMode,
+                        onChanged: (mode) =>
+                            unawaited(controller.setThemeMode(mode)),
+                      ),
+                      SettingsGroupLabel(l10n.settingsTextSize),
+                      TextSizeControl(
+                        value: settings.textScale,
+                        onChanged: (scale) =>
+                            unawaited(controller.setTextScale(scale)),
+                      ),
+                      const Divider(height: AppSpacing.xl),
+                      SettingsRow(
+                        icon: AppIcons.info,
+                        title: l10n.aboutTitle,
+                        onTap: () =>
+                            Navigator.of(context).pushNamed(AppRoutes.about),
+                      ),
+                      if (kDesignShowcaseEnabled)
+                        SettingsRow(
+                          key: const ValueKey('settings-design-showcase'),
+                          icon: AppIcons.textSize,
+                          // Developer tool: intentionally not localized.
+                          title: 'Design system (DEV ONLY)',
+                          onTap: () =>
+                              Navigator.of(context)
+                                  .pushNamed(AppRoutes.designShowcase),
+                        ),
+                    ],
+                  ),
                 ),
               ],
-              selected: {settings.themeMode},
-              onSelectionChanged: (selection) =>
-                  unawaited(controller.setThemeMode(selection.first)),
-            ),
-            const SizedBox(height: 16),
-            Text(l10n.settingsTextSize),
-            Slider(
-              value: kTextScaleSteps
-                  .indexOf(settings.textScale)
-                  .clamp(0, kTextScaleSteps.length - 1)
-                  .toDouble(),
-              max: (kTextScaleSteps.length - 1).toDouble(),
-              divisions: kTextScaleSteps.length - 1,
-              label: '${(settings.textScale * 100).round()}%',
-              onChanged: (value) => unawaited(
-                controller.setTextScale(kTextScaleSteps[value.round()]),
-              ),
-            ),
-            ListTile(
-              title: Text(l10n.aboutTitle),
-              trailing: const Icon(Icons.chevron_right),
-              onTap: () => Navigator.of(context).pushNamed(AppRoutes.about),
-            ),
-          ],
-        );
-      },
+            );
+          },
+        ),
+      ),
     );
   }
 }

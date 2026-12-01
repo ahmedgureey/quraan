@@ -1,0 +1,104 @@
+import 'package:flutter/material.dart';
+
+import '../theme/app_icons.dart';
+import '../theme/app_spacing.dart';
+import '../theme/app_theme.dart';
+
+/// Small uppercase-free group label above a set of settings rows.
+class SettingsGroupLabel extends StatelessWidget {
+  const SettingsGroupLabel(this.text, {super.key});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    header: true,
+    child: Padding(
+      padding: const EdgeInsetsDirectional.only(
+        top: AppSpacing.lg,
+        bottom: AppSpacing.xs,
+      ),
+      child: Text(
+        text,
+        style: context.typography.label.copyWith(
+          color: Theme.of(context).colorScheme.primary,
+        ),
+      ),
+    ),
+  );
+}
+
+/// A settings row: leading icon, title, optional current value, and either a
+/// chevron (navigates) or a custom trailing widget. Values wrap under the
+/// title on narrow screens or with large text instead of clipping.
+class SettingsRow extends StatelessWidget {
+  const SettingsRow({
+    super.key,
+    required this.icon,
+    required this.title,
+    this.value,
+    this.onTap,
+    this.trailing,
+  });
+
+  final IconData icon;
+  final String title;
+  final String? value;
+  final VoidCallback? onTap;
+  final Widget? trailing;
+
+  @override
+  Widget build(BuildContext context) {
+    final type = context.typography;
+    final colors = context.colors;
+    final enabled = onTap != null || trailing != null;
+
+    return MergeSemantics(
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: AppRadius.mdAll,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 56),
+          child: Padding(
+            padding: const EdgeInsetsDirectional.symmetric(
+              horizontal: AppSpacing.xs,
+              vertical: AppSpacing.sm,
+            ),
+            child: Row(
+              children: [
+                Icon(icon, color: enabled ? colors.icon : colors.disabled),
+                const SizedBox(width: AppSpacing.md),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        title,
+                        style: type.surahName.copyWith(
+                          fontWeight: FontWeight.w500,
+                          color: enabled ? colors.textPrimary : colors.disabled,
+                        ),
+                      ),
+                      if (value != null) ...[
+                        const SizedBox(height: 2),
+                        Text(value!, style: type.supporting),
+                      ],
+                    ],
+                  ),
+                ),
+                if (trailing != null)
+                  trailing!
+                else if (onTap != null)
+                  Icon(
+                    AppIcons.chevron,
+                    size: AppIconSize.md,
+                    color: colors.icon,
+                  ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

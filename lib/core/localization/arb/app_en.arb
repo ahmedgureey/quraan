@@ -46,5 +46,70 @@
   "saveFailed": "Your setting could not be saved and may not be remembered.",
   "@saveFailed": { "description": "Warning when local preferences fail to persist." },
   "assetCheckPassed": "Offline asset check: OK",
-  "@assetCheckPassed": { "description": "Diagnostic shown on placeholder About screen when the bundled setup asset loads." }
+  "@assetCheckPassed": { "description": "Diagnostic shown on placeholder About screen when the bundled setup asset loads." },
+  "sectionOverview": "General overview",
+  "@sectionOverview": { "description": "Surah details section heading: summary of the Surah." },
+  "sectionCommands": "Commands and guidance",
+  "@sectionCommands": { "description": "Surah details section heading: commands." },
+  "sectionProhibitions": "Prohibitions and warnings",
+  "@sectionProhibitions": { "description": "Surah details section heading: prohibitions." },
+  "itemCount": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
+  "@itemCount": {
+    "description": "Number of teachings in a section (screen-reader label and visible count).",
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "teachingExplicit": "Stated explicitly",
+  "@teachingExplicit": { "description": "Badge: the teaching is stated directly in the cited verses." },
+  "teachingDerived": "Derived from Tafsir",
+  "@teachingDerived": { "description": "Badge: the teaching is a lesson drawn by the cited Tafsir." },
+  "ayahSingle": "Āyah {number}",
+  "@ayahSingle": {
+    "description": "Single verse-number reference (numbers only, never verse text).",
+    "placeholders": { "number": { "type": "int" } }
+  },
+  "ayahRange": "Āyāt {from}–{to}",
+  "@ayahRange": {
+    "description": "Verse-number range reference.",
+    "placeholders": { "from": { "type": "int" }, "to": { "type": "int" } }
+  },
+  "ayahCount": "{count, plural, =1{1 āyah} other{{count} āyāt}}",
+  "@ayahCount": {
+    "description": "Number of verses in a Surah (metadata line).",
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "revelationMakki": "Makki",
+  "@revelationMakki": { "description": "Revealed in Makkah." },
+  "revelationMadani": "Madani",
+  "@revelationMadani": { "description": "Revealed in Madinah." },
+  "surahNumberLabel": "Surah {number}",
+  "@surahNumberLabel": {
+    "description": "Screen-reader label for the Surah number badge.",
+    "placeholders": { "number": { "type": "int" } }
+  },
+  "sourcesLabel": "Sources",
+  "@sourcesLabel": { "description": "Label for Tafsir source references." },
+  "showSources": "Show sources",
+  "@showSources": { "description": "Expand control for source references." },
+  "hideSources": "Hide sources",
+  "@hideSources": { "description": "Collapse control for source references." },
+  "searchHint": "Search by Surah name, number or topic",
+  "@searchHint": { "description": "Search field placeholder." },
+  "clearSearch": "Clear search",
+  "@clearSearch": { "description": "Tooltip for the clear button in the search field." },
+  "emptyTitle": "Nothing here yet",
+  "@emptyTitle": { "description": "Generic empty-state title." },
+  "errorTitle": "Something went wrong",
+  "@errorTitle": { "description": "Generic error-state title." },
+  "cancelAction": "Cancel",
+  "@cancelAction": { "description": "Dialog cancel button." },
+  "confirmAction": "Confirm",
+  "@confirmAction": { "description": "Dialog confirm button." },
+  "textSizeDecrease": "Smaller text",
+  "@textSizeDecrease": { "description": "Tooltip: decrease text size." },
+  "textSizeIncrease": "Larger text",
+  "@textSizeIncrease": { "description": "Tooltip: increase text size." },
+  "textSizePreview": "This is how reading text will look.",
+  "@textSizePreview": { "description": "Preview sentence under the text-size control." },
+  "selectedLabel": "Selected",
+  "@selectedLabel": { "description": "Screen-reader hint for the selected option." }
 }

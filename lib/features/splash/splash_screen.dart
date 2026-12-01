@@ -6,6 +6,7 @@ import '../../app/app_scope.dart';
 import '../../app/routes.dart';
 import '../../core/constants/app_constants.dart';
 import '../../core/localization/generated/app_localizations.dart';
+import '../../core/widgets/state_views.dart';
 
 /// Initialises the app and routes to first-run language selection or home.
 /// See SCREEN_FLOW.md §2.1.
@@ -50,26 +51,13 @@ class _SplashScreenState extends State<SplashScreen> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
-      body: Center(
-        child: Padding(
-          padding: const EdgeInsetsDirectional.all(24),
-          child: _failed
-              ? Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(l10n.contentLoadError, textAlign: TextAlign.center),
-                    const SizedBox(height: 16),
-                    FilledButton(
-                      onPressed: () => unawaited(_start()),
-                      child: Text(l10n.retry),
-                    ),
-                  ],
-                )
-              : Semantics(
-                  label: l10n.loading,
-                  child: const CircularProgressIndicator(),
-                ),
-        ),
+      body: SafeArea(
+        child: _failed
+            ? ErrorView(
+                message: l10n.contentLoadError,
+                onRetry: () => unawaited(_start()),
+              )
+            : const LoadingView(),
       ),
     );
   }

@@ -65,7 +65,8 @@ lib/
   data/              models, repositories (settings), services (asset JSON loader)
   features/          splash, language, surah_list, surah_details, search, settings, about
 assets/data/         bundled JSON (currently only a setup-check placeholder)
-assets/fonts|icons|images/   reserved (empty until Phase 4)
+assets/fonts/        bundled Inter + Noto Arabic fonts and OFL licenses
+assets/icons|images/ reserved
 test/                unit + widget tests
 integration_test/    on-device launch test
 ```

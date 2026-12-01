@@ -2,8 +2,8 @@
 
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
-Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`.
-Current phase: **Phase 2 complete except on-device launch (no emulator/device available), awaiting approval for Phase 3.** Never start a new phase without explicit owner approval.
+Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`.
+Current phase: **Phase 3 (Design System) implemented, awaiting approval for Phase 4 (Data Layer).** On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -42,7 +42,7 @@ lib/
     app_scope.dart              # InheritedWidget exposing controllers/services
   core/
     constants/                  # AppLanguage, pref keys, asset paths, text-scale steps
-    theme/                      # design tokens + ThemeData (placeholder until Phase 4)
+    theme/                      # tokens (colors, typography, spacing, icons) + AppTheme (see DESIGN_SYSTEM.md)
     utils/                      # pure helpers (text scaling; later: search normalizer, bidi)
     localization/
       arb/                      # app_en.arb (template), app_ar.arb, app_so.arb
@@ -109,7 +109,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - gen-l10n with `lib/core/localization/arb/app_en.arb` as the template. Every key needs a `@key` description for translators.
 - The ARB parity test must pass: same keys and placeholders in all three, with no empty values.
 - Somali: Flutter lacks `so` Material/Cupertino localizations, so use the custom fallback delegates in `core/localization/somali_fallback_localizations.dart` (verified missing in Flutter 3.47.7).
-- Fonts: Noto Naskh Arabic for Arabic script, Noto Sans for Latin (D-13), bundled locally with OFL licenses.
+- Fonts (D-13, decided in Phase 3): Inter for Somali/English, Noto Sans Arabic for Arabic UI, Noto Naskh Arabic for Arabic reading text and Arabic Surah names. All bundled in `assets/fonts/` with OFL licenses. Never add `google_fonts`.
 - Religious terminology must follow the content style-guide glossary. Don't freely re-translate religious terms in UI strings.
 
 ## 7. Content and data
@@ -160,3 +160,14 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 | R-07 | Risk | Store review: religious apps may need accurate content claims; privacy labels must match behaviour | Accurate listings; no-network verification |
 | R-08 | Risk | AI-generated drafts may contain plausible but unsupported claims or invented references | AI content stays `ai_draft`; source check by a human against the actual book |
 | R-09 | Risk | Content track much longer than engineering (114 Surahs × 3 languages × multi-stage review) | Start the Content Track right after the P3 schema freeze; batch by length |
+
+## 11. Design system rules (Phase 3)
+
+- Read `DESIGN_SYSTEM.md` before building UI. Use components from `lib/core/widgets/` before writing new ones.
+- **No hard-coded colours, font sizes, spacing or icons in screens.** Use `Theme.of(context).colorScheme`, `context.colors`, `context.typography`, `AppSpacing`/`AppRadius`/`AppLayout` and `AppIcons`.
+- Themes are per language: `AppTheme.light(language)` / `AppTheme.dark(language)`.
+- No cards around paragraphs or teachings. Structure comes from headings, spacing and hairline dividers.
+- Meaning is never carried by colour alone (icon + text as well).
+- Every new component gets a widget test, including the overflow matrix (`expectNoOverflowEverywhere` in `test/helpers/component_harness.dart`: 320dp × 2.0× × so/ar/en × light/dark).
+- New colour tokens must be added to `test/unit/color_contrast_test.dart`.
+- The design showcase (`features/dev_showcase/`) is guarded by `kDesignShowcaseEnabled`. Never reference it outside that guard, so release builds keep tree-shaking it.

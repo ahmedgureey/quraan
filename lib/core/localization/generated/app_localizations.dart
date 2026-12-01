@@ -231,6 +231,156 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Offline asset check: OK'**
   String get assetCheckPassed;
+
+  /// Surah details section heading: summary of the Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'General overview'**
+  String get sectionOverview;
+
+  /// Surah details section heading: commands.
+  ///
+  /// In en, this message translates to:
+  /// **'Commands and guidance'**
+  String get sectionCommands;
+
+  /// Surah details section heading: prohibitions.
+  ///
+  /// In en, this message translates to:
+  /// **'Prohibitions and warnings'**
+  String get sectionProhibitions;
+
+  /// Number of teachings in a section (screen-reader label and visible count).
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{No items} =1{1 item} other{{count} items}}'**
+  String itemCount(int count);
+
+  /// Badge: the teaching is stated directly in the cited verses.
+  ///
+  /// In en, this message translates to:
+  /// **'Stated explicitly'**
+  String get teachingExplicit;
+
+  /// Badge: the teaching is a lesson drawn by the cited Tafsir.
+  ///
+  /// In en, this message translates to:
+  /// **'Derived from Tafsir'**
+  String get teachingDerived;
+
+  /// Single verse-number reference (numbers only, never verse text).
+  ///
+  /// In en, this message translates to:
+  /// **'Āyah {number}'**
+  String ayahSingle(int number);
+
+  /// Verse-number range reference.
+  ///
+  /// In en, this message translates to:
+  /// **'Āyāt {from}–{to}'**
+  String ayahRange(int from, int to);
+
+  /// Number of verses in a Surah (metadata line).
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 āyah} other{{count} āyāt}}'**
+  String ayahCount(int count);
+
+  /// Revealed in Makkah.
+  ///
+  /// In en, this message translates to:
+  /// **'Makki'**
+  String get revelationMakki;
+
+  /// Revealed in Madinah.
+  ///
+  /// In en, this message translates to:
+  /// **'Madani'**
+  String get revelationMadani;
+
+  /// Screen-reader label for the Surah number badge.
+  ///
+  /// In en, this message translates to:
+  /// **'Surah {number}'**
+  String surahNumberLabel(int number);
+
+  /// Label for Tafsir source references.
+  ///
+  /// In en, this message translates to:
+  /// **'Sources'**
+  String get sourcesLabel;
+
+  /// Expand control for source references.
+  ///
+  /// In en, this message translates to:
+  /// **'Show sources'**
+  String get showSources;
+
+  /// Collapse control for source references.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide sources'**
+  String get hideSources;
+
+  /// Search field placeholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Search by Surah name, number or topic'**
+  String get searchHint;
+
+  /// Tooltip for the clear button in the search field.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear search'**
+  String get clearSearch;
+
+  /// Generic empty-state title.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing here yet'**
+  String get emptyTitle;
+
+  /// Generic error-state title.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong'**
+  String get errorTitle;
+
+  /// Dialog cancel button.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancelAction;
+
+  /// Dialog confirm button.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm'**
+  String get confirmAction;
+
+  /// Tooltip: decrease text size.
+  ///
+  /// In en, this message translates to:
+  /// **'Smaller text'**
+  String get textSizeDecrease;
+
+  /// Tooltip: increase text size.
+  ///
+  /// In en, this message translates to:
+  /// **'Larger text'**
+  String get textSizeIncrease;
+
+  /// Preview sentence under the text-size control.
+  ///
+  /// In en, this message translates to:
+  /// **'This is how reading text will look.'**
+  String get textSizePreview;
+
+  /// Screen-reader hint for the selected option.
+  ///
+  /// In en, this message translates to:
+  /// **'Selected'**
+  String get selectedLabel;
 }
 
 class _AppLocalizationsDelegate

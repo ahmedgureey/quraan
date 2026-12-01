@@ -79,4 +79,102 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get assetCheckPassed => 'Hubinta faylasha gudaha: way shaqaysaa';
+
+  @override
+  String get sectionOverview => 'Guudmar';
+
+  @override
+  String get sectionCommands => 'Amarrada iyo hanuunka';
+
+  @override
+  String get sectionProhibitions => 'Reebitaannada iyo digniinaha';
+
+  @override
+  String itemCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count qodob',
+      one: '1 qodob',
+      zero: 'Waxba ma jiraan',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get teachingExplicit => 'Si cad ayaa loo sheegay';
+
+  @override
+  String get teachingDerived => 'Laga soo dheegtay tafsiirka';
+
+  @override
+  String ayahSingle(int number) {
+    return 'Aayadda $number';
+  }
+
+  @override
+  String ayahRange(int from, int to) {
+    return 'Aayadaha $from–$to';
+  }
+
+  @override
+  String ayahCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count aayadood',
+      one: '1 aayad',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get revelationMakki => 'Makki';
+
+  @override
+  String get revelationMadani => 'Madani';
+
+  @override
+  String surahNumberLabel(int number) {
+    return 'Suuradda $number';
+  }
+
+  @override
+  String get sourcesLabel => 'Tixraacyada';
+
+  @override
+  String get showSources => 'Muuji tixraacyada';
+
+  @override
+  String get hideSources => 'Qari tixraacyada';
+
+  @override
+  String get searchHint => 'Ku raadi magaca suuradda, lambarka ama mawduuc';
+
+  @override
+  String get clearSearch => 'Tirtir raadinta';
+
+  @override
+  String get emptyTitle => 'Weli waxba ma jiraan';
+
+  @override
+  String get errorTitle => 'Khalad ayaa dhacay';
+
+  @override
+  String get cancelAction => 'Jooji';
+
+  @override
+  String get confirmAction => 'Xaqiiji';
+
+  @override
+  String get textSizeDecrease => 'Qoraal yar';
+
+  @override
+  String get textSizeIncrease => 'Qoraal weyn';
+
+  @override
+  String get textSizePreview => 'Sidan ayuu u muuqan doonaa qoraalka akhriska.';
+
+  @override
+  String get selectedLabel => 'La doortay';
 }

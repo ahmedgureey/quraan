@@ -78,4 +78,108 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get assetCheckPassed => 'فحص الملفات المحلية: ناجح';
+
+  @override
+  String get sectionOverview => 'نظرة عامة';
+
+  @override
+  String get sectionCommands => 'الأوامر والتوجيهات';
+
+  @override
+  String get sectionProhibitions => 'النواهي والتحذيرات';
+
+  @override
+  String itemCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count عنصر',
+      many: '$count عنصرًا',
+      few: '$count عناصر',
+      two: 'عنصران',
+      one: 'عنصر واحد',
+      zero: 'لا توجد عناصر',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get teachingExplicit => 'منصوص عليه صراحة';
+
+  @override
+  String get teachingDerived => 'مستنبط من التفسير';
+
+  @override
+  String ayahSingle(int number) {
+    return 'الآية $number';
+  }
+
+  @override
+  String ayahRange(int from, int to) {
+    return 'الآيات $from–$to';
+  }
+
+  @override
+  String ayahCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count آية',
+      many: '$count آية',
+      few: '$count آيات',
+      two: 'آيتان',
+      one: 'آية واحدة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get revelationMakki => 'مكية';
+
+  @override
+  String get revelationMadani => 'مدنية';
+
+  @override
+  String surahNumberLabel(int number) {
+    return 'السورة $number';
+  }
+
+  @override
+  String get sourcesLabel => 'المصادر';
+
+  @override
+  String get showSources => 'عرض المصادر';
+
+  @override
+  String get hideSources => 'إخفاء المصادر';
+
+  @override
+  String get searchHint => 'ابحث باسم السورة أو رقمها أو موضوع';
+
+  @override
+  String get clearSearch => 'مسح البحث';
+
+  @override
+  String get emptyTitle => 'لا يوجد شيء بعد';
+
+  @override
+  String get errorTitle => 'حدث خطأ ما';
+
+  @override
+  String get cancelAction => 'إلغاء';
+
+  @override
+  String get confirmAction => 'تأكيد';
+
+  @override
+  String get textSizeDecrease => 'تصغير الخط';
+
+  @override
+  String get textSizeIncrease => 'تكبير الخط';
+
+  @override
+  String get textSizePreview => 'هكذا سيظهر نص القراءة.';
+
+  @override
+  String get selectedLabel => 'محدد';
 }

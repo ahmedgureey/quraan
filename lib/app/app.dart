@@ -31,11 +31,19 @@ class HanuunkaApp extends StatelessWidget {
         listenable: settingsController,
         builder: (context, _) {
           final settings = settingsController.settings;
+          // Fonts depend on language; before first selection use the
+          // language the locale resolution below will pick.
+          final themeLanguage =
+              settings.language ??
+              AppLanguage.fromCode(
+                WidgetsBinding.instance.platformDispatcher.locale.languageCode,
+              ) ??
+              kFallbackLanguage;
           return MaterialApp(
             onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
             debugShowCheckedModeBanner: false,
-            theme: AppTheme.light(),
-            darkTheme: AppTheme.dark(),
+            theme: AppTheme.light(themeLanguage),
+            darkTheme: AppTheme.dark(themeLanguage),
             themeMode: settings.themeMode,
             // null on first launch: resolved from the device locale below.
             locale: settings.language?.locale,

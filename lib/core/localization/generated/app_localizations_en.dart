@@ -79,4 +79,102 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get assetCheckPassed => 'Offline asset check: OK';
+
+  @override
+  String get sectionOverview => 'General overview';
+
+  @override
+  String get sectionCommands => 'Commands and guidance';
+
+  @override
+  String get sectionProhibitions => 'Prohibitions and warnings';
+
+  @override
+  String itemCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count items',
+      one: '1 item',
+      zero: 'No items',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get teachingExplicit => 'Stated explicitly';
+
+  @override
+  String get teachingDerived => 'Derived from Tafsir';
+
+  @override
+  String ayahSingle(int number) {
+    return 'Āyah $number';
+  }
+
+  @override
+  String ayahRange(int from, int to) {
+    return 'Āyāt $from–$to';
+  }
+
+  @override
+  String ayahCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count āyāt',
+      one: '1 āyah',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get revelationMakki => 'Makki';
+
+  @override
+  String get revelationMadani => 'Madani';
+
+  @override
+  String surahNumberLabel(int number) {
+    return 'Surah $number';
+  }
+
+  @override
+  String get sourcesLabel => 'Sources';
+
+  @override
+  String get showSources => 'Show sources';
+
+  @override
+  String get hideSources => 'Hide sources';
+
+  @override
+  String get searchHint => 'Search by Surah name, number or topic';
+
+  @override
+  String get clearSearch => 'Clear search';
+
+  @override
+  String get emptyTitle => 'Nothing here yet';
+
+  @override
+  String get errorTitle => 'Something went wrong';
+
+  @override
+  String get cancelAction => 'Cancel';
+
+  @override
+  String get confirmAction => 'Confirm';
+
+  @override
+  String get textSizeDecrease => 'Smaller text';
+
+  @override
+  String get textSizeIncrease => 'Larger text';
+
+  @override
+  String get textSizePreview => 'This is how reading text will look.';
+
+  @override
+  String get selectedLabel => 'Selected';
 }

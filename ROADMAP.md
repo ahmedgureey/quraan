@@ -1,12 +1,13 @@
 # ROADMAP — Hanuunka Quraanka
 
-> Status (2026-12-01): **Phase 1 approved. Phase 2 complete except on-device launch (pending: no emulator or device available). Awaiting approval for Phase 3.**
+> Status (2026-12-01): **Phases 1–2 approved. Phase 3 (Design System) implemented, awaiting approval for Phase 4.** On-device launch is still pending (no emulator or device).
+> Phase order changed by the owner in Phase 3: the design system moved before the data layer. Production screens and search are combined in Phase 5. Later phase numbers are unchanged.
 > Each phase ends with an owner review. No phase starts without approval of the previous one.
 
 ## Overview
 
 ```
-P1 Audit & Architecture ──► P2 Foundation ──► P3 Data Layer ──► P4 Design System & Screens ──► P5 Search
+P1 Audit & Architecture ──► P2 Foundation ──► P3 Design System ──► P4 Data Layer ──► P5 Screens & Search
                                                    │                                              │
                                                    ▼                                              ▼
                                    C  Content Track (114 Surahs, long-running) ─────► P6 Quality, A11y & RTL hardening
@@ -15,7 +16,7 @@ P1 Audit & Architecture ──► P2 Foundation ──► P3 Data Layer ──�
                                                                                    P7 Release Preparation ──► P8 Release
 ```
 
-The **Content Track (C)** runs in parallel with engineering once the schema is frozen (end of P3). It is usually the **critical path**, because it depends on qualified human reviewers.
+The **Content Track (C)** runs in parallel with engineering once the schema is frozen (end of P4). It is usually the **critical path**, because it depends on qualified human reviewers.
 
 ---
 
@@ -44,7 +45,7 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 ### Phase 2 actual status (2026-12-01). Details in PROJECT_SETUP_REPORT.md
 | Item | Status |
 |------|--------|
-| git init (`main`) | ✅ done. No commits yet (awaiting owner instruction). |
+| git init (`main`) | ✅ done. Baseline commit `556eba9` pushed to github.com/ahmedgureey/quraan |
 | Replace counter template | ✅ done |
 | applicationId / bundle ID (D-12) | ⏸ temporary `com.example.hanuunkaquraanka` kept (branding not approved) |
 | Remove `web/`, `windows/` (D-02) | ⏸ kept (not approved; preserved per instructions) |
@@ -52,9 +53,9 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Dependencies | ✅ `shared_preferences`, `flutter_localizations`, `intl`, `integration_test` added; `cupertino_icons` removed |
 | Stricter lints | ✅ done; `flutter analyze`: 0 issues |
 | gen-l10n + Somali fallback | ✅ done; verified that Flutter 3.47.7 lacks `so` Widgets/Material/Cupertino localizations; fallback tested |
-| Fonts (D-13) | ⏸ moved to Phase 4 (design system); no font files downloaded yet |
+| Fonts (D-13) | ✅ done in Phase 3 (Inter + Noto Sans Arabic + Noto Naskh Arabic) |
 | App shell, settings, routes, placeholder screens | ✅ done |
-| Release manifest without INTERNET (D-03) | ✅ already true: only debug/profile manifests declare it |
+| Release manifest without INTERNET (D-03) | ✅ verified in the Phase 3 release APK (no `uses-permission INTERNET`) |
 | Native launch screens | ⏸ template defaults kept; branded splash in Phase 7 |
 | CI script | ⏸ deferred: no git remote yet; validator arrives in Phase 3 |
 | Unit and widget tests | ✅ 17/17 pass |
@@ -62,8 +63,30 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Launch on Android emulator/device | ❌ **pending**: no AVD/device; SDK manager cannot reach Google's repository from this machine |
 | iOS build / simulator | ❌ **pending**: requires macOS + Xcode |
 
-## Phase 3 — Data Layer & Validator
-**Depends on:** P2.
+## Phase 3 — UI/UX Design System & Visual Identity ✅ (implemented, awaiting approval)
+**Depends on:** P2. **Deliverables:** tokens, light/dark themes, bundled fonts, reusable components, dev-only showcase, DESIGN_SYSTEM.md.
+
+### Phase 3 actual status (2026-12-01)
+| Item | Status |
+|------|--------|
+| Colour tokens (light/dark, semantic, `ThemeExtension`) | ✅ `core/theme/app_colors.dart`; WCAG AA verified by an automated test |
+| Typography (so/ar/en, Arabic metrics) | ✅ `core/theme/app_typography.dart`; language-specific themes |
+| Fonts bundled offline | ✅ Inter (3), Noto Sans Arabic (3), Noto Naskh Arabic (2), about 2.5 MB, OFL licenses bundled and registered; loading tested |
+| Spacing, radius, icon, border, elevation, layout tokens | ✅ `core/theme/app_spacing.dart` |
+| Icon system | ✅ `core/theme/app_icons.dart` (Material outlined only) |
+| Material 3 themes with component themes | ✅ `core/theme/app_theme.dart` |
+| Reusable components (18) | ✅ `core/widgets/` (see DESIGN_SYSTEM.md §6) |
+| Existing screens restyled (Splash, Language, Settings, placeholders) | ✅ same behaviour and test keys |
+| Dev-only showcase | ✅ `/dev/design-system`, via Settings in debug/profile; **absent from release binary** (checked in `libapp.so`) |
+| New UI strings (so/ar/en) | ✅ 26 keys added; Somali/Arabic provisional (native review pending) |
+| Tests | ✅ 118/118 pass (contrast, fonts, 20 component tests incl. a 320dp × 2.0× × 3 languages × 2 themes overflow matrix, showcase matrix) |
+| `flutter analyze` | ✅ 0 issues |
+| Release APK (arm64) | ✅ 17.7 MB; no INTERNET permission |
+| Visual check on a real device / emulator | ❌ **pending**: no device available |
+| iOS rendering | ❌ **pending**: needs macOS |
+
+## Phase 4 — Data Layer & Validator
+**Depends on:** P3.
 - Immutable models and strict `fromJson` (DATA_MODEL.md §11).
 - `ContentRepository` (asset loading, lazy per-Surah loading, isolate parsing, caching).
 - Release/dev content gating (FR-V2/V3) via `--dart-define=ALLOW_UNVERIFIED=true` for dev only, plus a release-script guard.
@@ -75,18 +98,18 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 **Tests:** model parsing (valid/invalid), repository (missing file, corrupt file, unapproved filtered in release mode), validator rules E01–E15, R01–R05 and warnings against fixtures.
 **Done when:** the validator catches every rule in fixtures, the repository is covered by tests, and the **schema is frozen at v1** (unblocks the Content Track).
 
-## Phase 4 — Design System & Screens
-**Depends on:** P3. The design direction is approved at the start of this phase (mockups or a design artifact first).
-- Design tokens: colour schemes (light/dark, AA verified), typography scale for Arabic and Latin, spacing, radii, elevation.
-- Shared components: section header, teaching item card, explicit/derived badge, verse-ref chip, sources expander, state views (loading/empty/error), unverified banner.
-- Screens: Splash, Language Selection, Surah List, Surah Details, Settings, About (Search in P5).
+## Phase 5 — Production Screens & Search
+**Depends on:** P3 (design system) and P4 (data layer).
+- Screens from design-system components: Splash, Language Selection, Surah List, Surah Details, Settings (incl. reset), About (sources, policy, versions, licenses).
+- Unverified-content banner component (FR-V3) and the "in preparation" states.
 - Responsive max-width reading column; landscape/tablet layout.
+- Search (see the former Phase 5 tasks below).
 
 **Tests:** widget tests per screen × {so, ar, en} × {light, dark} × {1.0, 2.0 text scale}, with overflow checks; optional golden tests for key screens (decision: goldens are platform-font sensitive; run on one CI OS only).
 **Done when:** all screens work with fixture content, with no overflow at 200 %, and RTL is visually correct (manual check on device).
 
-## Phase 5 — Search
-**Depends on:** P4.
+### Phase 5b — Search
+**Depends on:** P5 screens.
 - Text normalizer (Arabic diacritics/letter variants; Latin case/diacritic folding for Somali and English).
 - In-memory index built on an isolate after start-up; name/number search available immediately from `index.json` and `surah_meta.json`.
 - Search screen with grouped results, highlighting and `focusItemId` deep scroll.
@@ -94,7 +117,7 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 **Tests:** normalizer unit tests (Arabic variants, Somali apostrophe/ʼ handling, English); index tests; Search widget tests (empty, no results, results, RTL).
 **Done when:** queries return in under 50 ms on fixture-scale data plus a synthetic 114-Surah fixture, and journey J3 passes.
 
-## Phase C — Content Track (parallel, starts after the P3 schema freeze)
+## Phase C — Content Track (parallel, starts after the P4 schema freeze)
 **Depends on:** the frozen schema, confirmed source editions, and assigned reviewers (B-01).
 Per Surah, following the lifecycle in DATA_MODEL.md §6:
 1. Draft in the master language (Arabic) from the four sources. Record AI assistance honestly (`ai_draft`).
@@ -142,8 +165,8 @@ Per Surah, following the lifecycle in DATA_MODEL.md §6:
 |-----------|-----------|
 | M1 Architecture approved | P1 docs approved; D-11, D-12 resolved |
 | M2 Running shell | P2 done |
-| M3 Schema frozen | P3 done → Content Track unblocked |
-| M4 Feature complete (fixtures) | P4 + P5 done |
+| M3 Schema frozen | P4 done → Content Track unblocked |
+| M4 Feature complete (fixtures) | P5 done |
 | M5 Content pilot | 10 approved Surahs of varied length rendered in the app |
 | M6 Content complete | 114/114 approved |
 | M7 Release candidate | P6 + P7 done |

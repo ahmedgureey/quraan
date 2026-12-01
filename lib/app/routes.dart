@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
+import '../core/constants/build_flags.dart';
 import '../features/about/about_screen.dart';
+import '../features/dev_showcase/design_showcase_screen.dart';
 import '../features/language/language_screen.dart';
 import '../features/search/search_screen.dart';
 import '../features/settings/settings_screen.dart';
@@ -17,6 +19,9 @@ abstract final class AppRoutes {
   static const String search = '/search';
   static const String settings = '/settings';
   static const String about = '/about';
+
+  /// Development only (see [kDesignShowcaseEnabled]).
+  static const String designShowcase = '/dev/design-system';
 }
 
 enum LanguageScreenMode { firstRun, change }
@@ -43,6 +48,9 @@ Route<void> onGenerateRoute(RouteSettings settings) {
     AppRoutes.search => const SearchScreen(),
     AppRoutes.settings => const SettingsScreen(),
     AppRoutes.about => const AboutScreen(),
+    // Compile-time guard: removed from release builds by tree shaking.
+    AppRoutes.designShowcase when kDesignShowcaseEnabled =>
+      const DesignShowcaseScreen(),
     // Unknown routes or missing arguments fall back to the home list.
     _ => const SurahListScreen(),
   };

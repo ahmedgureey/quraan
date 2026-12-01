@@ -166,7 +166,7 @@ The product is accepted for release when **all** of these are true and have been
 | D-10 | Name reviewers publicly | Only with written consent; otherwise a generic credit |
 | D-11 | Partial release (fewer than 114 approved Surahs) | **Owner decision.** Recommendation: no partial release. Ship only when all 114 are approved, or ship with a clearly labelled "in preparation" state, which needs explicit approval. |
 | D-12 | Bundle ID / applicationId (currently `com.example.hanuunkaquraanka`) | Must change before any store build; owner supplies the reverse domain |
-| D-13 | Fonts | Noto Naskh Arabic (Arabic UI) + Noto Sans (Latin), both SIL OFL, bundled locally |
+| D-13 | Fonts | **Decided in Phase 3:** Inter (so/en), Noto Sans Arabic (Arabic UI), Noto Naskh Arabic (Arabic reading); SIL OFL, bundled locally. See DESIGN_SYSTEM.md §3 |
 | D-14 | Digits in the Arabic UI (Western 0-9 vs Eastern Arabic ٠-٩) | Western digits everywhere; owner to confirm |
 | D-15 | Error-report contact shown in About (email as plain text, or none) | Plain-text contact address supplied by the owner |
 | D-16 | Location of these docs | Placed in the Flutter project root (`hanuunkaquraanka/`), the de-facto project root; move if the owner prefers the outer folder |
