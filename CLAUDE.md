@@ -1,0 +1,162 @@
+# CLAUDE.md — Permanent Project Instructions
+
+Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
+
+Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`.
+Current phase: **Phase 2 complete except on-device launch (no emulator/device available), awaiting approval for Phase 3.** Never start a new phase without explicit owner approval.
+
+---
+
+## 1. Non-negotiable rules
+
+1. **Never display Quranic verse text** (Arabic or translated). Verse **numbers** only.
+2. **Never fabricate religious content**: teachings, verse references, Tafsir references, page numbers, quotations or reviewer sign-offs.
+3. **Never write or generate the 114 Surahs' religious content** unless the owner explicitly asks. Any AI-produced religious text must be marked `"status": "ai_draft"` and `"aiAssisted": true`, and is unverified until humans complete the lifecycle in DATA_MODEL.md §6. Never set a status beyond `ai_draft` on your own.
+4. **Never change a verification status** or edit `verification.history` to claim a review happened.
+5. **Unverified content never ships.** Do not weaken `validate_content --release`, the `ALLOW_UNVERIFIED` gating or the release-script guard.
+6. **Offline only.** No network calls, no backend, no Firebase/Supabase, no remote APIs, no analytics, ads or tracking, no crash reporters that send data. No `google_fonts` (it fetches at runtime), so bundle fonts as assets.
+7. **No database** (no SQLite, sqflite, drift, Hive, Isar, ObjectBox). Content = bundled JSON. Settings = `shared_preferences`.
+8. **No auth/accounts.** No features outside REQUIREMENTS.md §2.1 without approval.
+9. **Never claim a check passed that you did not run.** Report the actual command output. If something wasn't run (no device, no simulator on Windows), say so.
+10. Test fixtures use obvious placeholder text (`PLACEHOLDER`, lorem-style). Never put real-looking religious statements in fixtures.
+
+## 2. Project facts
+
+- Flutter project root: `D:\hanuunka quraanka\hanuunkaquraanka` (package `hanuunkaquraanka`).
+- Flutter 3.47.7 stable, Dart SDK `^3.13.5`. Dev machine: Windows (iOS builds need a Mac, see R-06).
+- Targets: Android, iOS (min iOS 15.0). `web/` and `windows/` exist from the template but are **not supported targets** (D-02).
+- Package ID is currently `com.example.hanuunkaquraanka` and must change before any store build (D-12).
+- Git initialised in Phase 2 (branch `main`). Commit only when the owner asks.
+- Windows build environment quirks (see PROJECT_SETUP_REPORT.md): Developer Mode needed for plugin symlinks; `kotlin.incremental=false` in `android/gradle.properties` (pub cache on C:, project on D:); Java/Gradle cannot open loopback sockets inside Claude's own shell, so Android builds must run in the user's Terminal panel or their own terminal.
+
+## 3. Architecture
+
+Feature-first, with thin layers. Plain Flutter state management: `ChangeNotifier` + `ListenableBuilder`, and a small `InheritedWidget` scope (`app/app_scope.dart`) for dependency access. **No state-management or DI package** unless approved. Folders exist only when they contain real code: no empty boilerplate.
+
+```
+lib/
+  main.dart                     # bootstrap: prefs → SettingsController → HanuunkaApp
+  app/
+    app.dart                    # MaterialApp: locale, delegates, theme, textScaler, routes
+    routes.dart                 # AppRoutes names + onGenerateRoute + typed args
+    app_scope.dart              # InheritedWidget exposing controllers/services
+  core/
+    constants/                  # AppLanguage, pref keys, asset paths, text-scale steps
+    theme/                      # design tokens + ThemeData (placeholder until Phase 4)
+    utils/                      # pure helpers (text scaling; later: search normalizer, bidi)
+    localization/
+      arb/                      # app_en.arb (template), app_ar.arb, app_so.arb
+      generated/                # gen-l10n output (committed; do not edit by hand)
+      somali_fallback_localizations.dart
+    widgets/                    # shared widgets (badges, section headers, state views, banner)
+  data/
+    models/                     # immutable models, hand-written fromJson
+    repositories/               # settings_repository (Phase 2), content_repository (Phase 3)
+    services/                   # asset_json_loader (Phase 2), search index (Phase 5)
+  features/
+    splash/  language/  surah_list/  surah_details/  search/  settings/  about/
+      <feature>_screen.dart
+      <feature>_controller.dart # only if the screen has logic beyond simple state
+      widgets/                  # only when the feature needs private widgets
+assets/
+  data/     surah_meta.json  sources.json  index.json  surahs/001.json…114.json
+  fonts/    (+ OFL license files)   icons/   images/
+tool/       validate_content.dart  build_index.dart        (Phase 3)
+test/       unit/  widget/  helpers/  (Phase 3: content/  fixtures/content/)
+integration_test/
+```
+
+Layer rules:
+- `features/*` may depend on `data/`, `core/` and `app/`. A feature never depends on another feature's internals, except the app-wide `features/settings/settings_controller.dart`. Navigate only through `app/routes.dart`.
+- `data/` never builds widgets. It may import `foundation.dart` and `services.dart`, and `material.dart` only for value types such as `ThemeMode`.
+- Asset loading uses `AssetJsonLoader` (`loadString(cache: false)`). Repositories cache parsed results.
+- Business logic lives in controllers/repositories, not in `build()` methods.
+- JSON parsing of large files runs on an isolate (`compute` / `Isolate.run`).
+
+## 4. Dependencies
+
+**Allowed (justified):**
+| Package | Why |
+|---------|-----|
+| `flutter_localizations` (SDK) | Material/Cupertino localizations, RTL |
+| `intl` | required by gen-l10n; version pinned by the Flutter SDK |
+| `shared_preferences` | local settings persistence |
+| `flutter_lints` (dev) | lints |
+| `flutter_test`, `integration_test` (SDK, dev) | testing |
+
+(`cupertino_icons` was removed in Phase 2 as unused.)
+
+Adding **any** other package needs owner approval and a row in this table. It must: work offline, make no network calls, collect no data, be actively maintained and support Android and iOS. Prefer writing 50 lines of code over adding a dependency.
+
+## 5. Coding standards
+
+- Lints: `flutter_lints` plus stricter rules (to be added in Phase 2): `prefer_const_constructors`, `prefer_final_locals`, `always_declare_return_types`, `avoid_print`, `require_trailing_commas`, `directives_ordering`, `prefer_single_quotes`, `unawaited_futures`, `use_build_context_synchronously`.
+- `flutter analyze` must report **0 issues** before any task is called done.
+- Format with `dart format .`.
+- Null-safe, immutable models (`final` fields, `const` constructors, `final class` / `sealed` where useful).
+- Naming: files `snake_case.dart`, one public widget per file for screens.
+- No hard-coded user-facing strings. Everything goes through `AppLocalizations`. Content text comes from JSON.
+- Use **directional** APIs only: `EdgeInsetsDirectional`, `AlignmentDirectional`, `PositionedDirectional`, `TextAlign.start/end`, `BorderRadiusDirectional`. Never `left/right` for layout. Use `Icons` with `matchTextDirection` where direction matters (arrows, chevrons).
+- Wrap mixed-direction strings (Arabic names inside LTR text, user queries) with bidi isolation (`Directionality` or `\u2068…\u2069`).
+- Accessibility: `Semantics(header: true)` for section titles, labels on icon buttons and badges, 48 dp targets, and never colour-only meaning.
+- Text scaling: never fix heights on text containers. Test at 2.0.
+- No `print`. Use `debugPrint` only in debug-guarded code.
+- Comments explain *why*, not *what*. No dead code or commented-out blocks.
+
+## 6. Localization
+
+- Languages: `so` (Somali), `ar` (Arabic, RTL), `en` (English). One setting controls UI and content language.
+- gen-l10n with `lib/core/localization/arb/app_en.arb` as the template. Every key needs a `@key` description for translators.
+- The ARB parity test must pass: same keys and placeholders in all three, with no empty values.
+- Somali: Flutter lacks `so` Material/Cupertino localizations, so use the custom fallback delegates in `core/localization/somali_fallback_localizations.dart` (verified missing in Flutter 3.47.7).
+- Fonts: Noto Naskh Arabic for Arabic script, Noto Sans for Latin (D-13), bundled locally with OFL licenses.
+- Religious terminology must follow the content style-guide glossary. Don't freely re-translate religious terms in UI strings.
+
+## 7. Content and data
+
+- Schema: `DATA_MODEL.md`, currently **v1**. A schema change requires a version bump, a validator update, a fixture update and owner approval.
+- Content is edited only as JSON in `assets/data/`. Never hard-code content in Dart.
+- After any content or fixture change, run `dart run tool/validate_content.dart`. Release builds run it with `--release`.
+- `index.json` is generated (`tool/build_index.dart`), never hand-edited.
+- Verse references are numbers validated against `surah_meta.json` ayah counts. `surah_meta.json` itself must come from a cited standard reference, never memory.
+- Tafsir references: source ID plus optional edition volume/page, filled in only when a human has confirmed them. No verbatim quotations from Tafsir works.
+
+## 8. Testing
+
+- Unit: models, repositories, settings, normalizer, search index, validator.
+- Widget: every screen in so/ar/en, light/dark, text scale 1.0 and 2.0. Check for no overflow (`tester.takeException()` is null) and correct `Directionality`.
+- Content: validator against good and bad fixtures.
+- Integration: journeys J1–J5 (SCREEN_FLOW.md §3).
+- Commands:
+  ```
+  flutter analyze
+  flutter test
+  dart run tool/validate_content.dart
+  flutter test integration_test   # needs a device/emulator
+  ```
+- When a test can't be run in the current environment (e.g. iOS on Windows), state it explicitly in the report.
+
+## 9. Workflow
+
+1. Work phase by phase as in ROADMAP.md. **Stop at the end of each phase and wait for owner approval.**
+2. Before coding, re-read the relevant section of REQUIREMENTS / SCREEN_FLOW / DATA_MODEL.
+3. Small, focused changes. Commit only when the owner asks (git is set up in Phase 2).
+4. Definition of done for any task: analyze clean, tests pass (actually run), validator passes, the docs are updated if behaviour or schema changed, and the report lists anything unverified.
+5. Record new decisions in REQUIREMENTS.md §8 and new risks below.
+
+## 10. Risks and blockers (maintained list)
+
+| ID | Type | Description | Mitigation |
+|----|------|-------------|-----------|
+| B-01 | Blocker | No qualified Tafsir reviewer and bilingual (so/en) reviewers identified. Content cannot be approved, so no production release. | Owner to recruit; start with a pilot of short Surahs |
+| B-02 | Blocker (release) | Package ID and app name not decided (D-01, D-12) | Decide before Phase 7; ideally Phase 2 |
+| B-03 | Blocker (release) | Exact Tafsir editions not identified, so page references and the About screen can't be completed | Owner selects editions |
+| R-01 | Risk | Scholarly disagreement on the "most important" selection or explicit/derived classification | Style guide + scholar has final say; document criteria |
+| R-02 | Risk | Translation drift: Somali/English meaning diverges from the Arabic master | Bilingual review stage; glossary; W05 warning |
+| R-03 | Risk | No Somali in `GlobalMaterialLocalizations`/`Cupertino`; `intl` date/number data for `so` may be incomplete | Custom fallback delegates; avoid locale-specific date formatting; verify in Phase 2 |
+| R-04 | Risk | Arabic font rendering/line-height differs across Android and iOS | Bundle the font; test on real devices |
+| R-05 | Risk | Accidental inclusion of verse text in content | W03 heuristic + mandatory human review |
+| R-06 | Risk | Dev machine is Windows, so iOS builds/tests need macOS (local Mac or CI macOS runner) | Arrange Mac access before Phase 6 |
+| R-07 | Risk | Store review: religious apps may need accurate content claims; privacy labels must match behaviour | Accurate listings; no-network verification |
+| R-08 | Risk | AI-generated drafts may contain plausible but unsupported claims or invented references | AI content stays `ai_draft`; source check by a human against the actual book |
+| R-09 | Risk | Content track much longer than engineering (114 Surahs × 3 languages × multi-stage review) | Start the Content Track right after the P3 schema freeze; batch by length |

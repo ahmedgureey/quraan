@@ -1,0 +1,164 @@
+# ROADMAP — Hanuunka Quraanka
+
+> Status (2026-12-01): **Phase 1 approved. Phase 2 complete except on-device launch (pending: no emulator or device available). Awaiting approval for Phase 3.**
+> Each phase ends with an owner review. No phase starts without approval of the previous one.
+
+## Overview
+
+```
+P1 Audit & Architecture ──► P2 Foundation ──► P3 Data Layer ──► P4 Design System & Screens ──► P5 Search
+                                                   │                                              │
+                                                   ▼                                              ▼
+                                   C  Content Track (114 Surahs, long-running) ─────► P6 Quality, A11y & RTL hardening
+                                                                                                  │
+                                                                                                  ▼
+                                                                                   P7 Release Preparation ──► P8 Release
+```
+
+The **Content Track (C)** runs in parallel with engineering once the schema is frozen (end of P3). It is usually the **critical path**, because it depends on qualified human reviewers.
+
+---
+
+## Phase 1 — Audit, Requirements & Architecture ✅ (approved)
+**Deliverables:** REQUIREMENTS.md, SCREEN_FLOW.md, DATA_MODEL.md, ROADMAP.md, CLAUDE.md.
+**Completion criteria:** the owner approves the documents and settles the blocking decisions (D-11, D-12; others can wait until their phase).
+
+## Phase 2 — Project Foundation
+**Depends on:** P1 approved; decisions D-02, D-03, D-12, D-13.
+- `git init` and an initial commit of the untouched template (baseline), then work on branches.
+- Replace the counter template (`lib/main.dart`, `test/widget_test.dart`).
+- Set applicationId / bundle ID (D-12) and display names per platform.
+- Remove `web/` and `windows/` if D-02 is approved.
+- Create the folder structure from CLAUDE.md §Architecture.
+- Add dependencies: `shared_preferences`, `flutter_localizations` (SDK), `intl`. Dev: `flutter_lints` (present), `integration_test` (SDK).
+- Configure stricter lints (`analysis_options.yaml`).
+- gen-l10n setup (`l10n.yaml`, three ARB files with the initial keys) plus the Somali Material/Cupertino fallback delegates. **Verify on the installed Flutter version** (R-03).
+- Bundle fonts (D-13) under `assets/fonts/` with license files.
+- App shell: `MaterialApp` with locale, theme and text scale driven by `SettingsController` (ChangeNotifier). Route table with placeholder screens.
+- Release manifest without `INTERNET` (D-03). Native launch screens.
+- CI script (local or GitHub Actions, once a remote exists): `flutter analyze`, `flutter test`, `dart run tool/validate_content.dart`.
+
+**Tests:** settings persistence unit tests; locale switching and RTL widget test; ARB key-parity test.
+**Done when:** the app launches on an Android emulator and an iOS simulator, switches among the three languages including RTL, persists settings, and analyze and test are clean.
+
+### Phase 2 actual status (2026-12-01). Details in PROJECT_SETUP_REPORT.md
+| Item | Status |
+|------|--------|
+| git init (`main`) | ✅ done. No commits yet (awaiting owner instruction). |
+| Replace counter template | ✅ done |
+| applicationId / bundle ID (D-12) | ⏸ temporary `com.example.hanuunkaquraanka` kept (branding not approved) |
+| Remove `web/`, `windows/` (D-02) | ⏸ kept (not approved; preserved per instructions) |
+| Folder structure | ✅ done (`core/{constants,theme,utils,localization,widgets}`, `data/{models,repositories,services}`, 7 features, `assets/{data,fonts,icons,images}`) |
+| Dependencies | ✅ `shared_preferences`, `flutter_localizations`, `intl`, `integration_test` added; `cupertino_icons` removed |
+| Stricter lints | ✅ done; `flutter analyze`: 0 issues |
+| gen-l10n + Somali fallback | ✅ done; verified that Flutter 3.47.7 lacks `so` Widgets/Material/Cupertino localizations; fallback tested |
+| Fonts (D-13) | ⏸ moved to Phase 4 (design system); no font files downloaded yet |
+| App shell, settings, routes, placeholder screens | ✅ done |
+| Release manifest without INTERNET (D-03) | ✅ already true: only debug/profile manifests declare it |
+| Native launch screens | ⏸ template defaults kept; branded splash in Phase 7 |
+| CI script | ⏸ deferred: no git remote yet; validator arrives in Phase 3 |
+| Unit and widget tests | ✅ 17/17 pass |
+| `flutter build apk --debug` | ✅ built (in the Terminal panel; see report for environment workarounds) |
+| Launch on Android emulator/device | ❌ **pending**: no AVD/device; SDK manager cannot reach Google's repository from this machine |
+| iOS build / simulator | ❌ **pending**: requires macOS + Xcode |
+
+## Phase 3 — Data Layer & Validator
+**Depends on:** P2.
+- Immutable models and strict `fromJson` (DATA_MODEL.md §11).
+- `ContentRepository` (asset loading, lazy per-Surah loading, isolate parsing, caching).
+- Release/dev content gating (FR-V2/V3) via `--dart-define=ALLOW_UNVERIFIED=true` for dev only, plus a release-script guard.
+- `tool/validate_content.dart` (all rules in DATA_MODEL.md §7) and `tool/build_index.dart`.
+- Test fixtures (valid and invalid) containing **placeholder text only**.
+- `surah_meta.json` compiled from a recognised reference (Tanzil metadata, recorded in `metaSource`) and checked: 114 entries, 6236 ayāt. A human verifies names in all three languages.
+- `sources.json` skeleton with the four sources (edition fields pending until the editions are confirmed).
+
+**Tests:** model parsing (valid/invalid), repository (missing file, corrupt file, unapproved filtered in release mode), validator rules E01–E15, R01–R05 and warnings against fixtures.
+**Done when:** the validator catches every rule in fixtures, the repository is covered by tests, and the **schema is frozen at v1** (unblocks the Content Track).
+
+## Phase 4 — Design System & Screens
+**Depends on:** P3. The design direction is approved at the start of this phase (mockups or a design artifact first).
+- Design tokens: colour schemes (light/dark, AA verified), typography scale for Arabic and Latin, spacing, radii, elevation.
+- Shared components: section header, teaching item card, explicit/derived badge, verse-ref chip, sources expander, state views (loading/empty/error), unverified banner.
+- Screens: Splash, Language Selection, Surah List, Surah Details, Settings, About (Search in P5).
+- Responsive max-width reading column; landscape/tablet layout.
+
+**Tests:** widget tests per screen × {so, ar, en} × {light, dark} × {1.0, 2.0 text scale}, with overflow checks; optional golden tests for key screens (decision: goldens are platform-font sensitive; run on one CI OS only).
+**Done when:** all screens work with fixture content, with no overflow at 200 %, and RTL is visually correct (manual check on device).
+
+## Phase 5 — Search
+**Depends on:** P4.
+- Text normalizer (Arabic diacritics/letter variants; Latin case/diacritic folding for Somali and English).
+- In-memory index built on an isolate after start-up; name/number search available immediately from `index.json` and `surah_meta.json`.
+- Search screen with grouped results, highlighting and `focusItemId` deep scroll.
+
+**Tests:** normalizer unit tests (Arabic variants, Somali apostrophe/ʼ handling, English); index tests; Search widget tests (empty, no results, results, RTL).
+**Done when:** queries return in under 50 ms on fixture-scale data plus a synthetic 114-Surah fixture, and journey J3 passes.
+
+## Phase C — Content Track (parallel, starts after the P3 schema freeze)
+**Depends on:** the frozen schema, confirmed source editions, and assigned reviewers (B-01).
+Per Surah, following the lifecycle in DATA_MODEL.md §6:
+1. Draft in the master language (Arabic) from the four sources. Record AI assistance honestly (`ai_draft`).
+2. Source check by a second person against the cited Tafsir at the cited ayāt.
+3. Scholarly review (qualified in Tafsir).
+4. Translation into Somali and English, then bilingual meaning-equivalence review.
+5. Approval. The validator `--release` passes for that file.
+
+- Suggested batching: start with short Surahs (Juzʾ ʿAmma) to calibrate the process and style guide, then medium, then long Surahs.
+- Maintain a **content style guide** (tone, sentence length, terminology glossary for so/ar/en, e.g. consistent Somali terms for taqwā, ṣalāh, zakāh).
+- Track progress in `index.json` statuses, reported by the validator (a `--report` flag).
+
+**Done when:** 114/114 `approved`, with the review history complete.
+> Engineering cannot speed up this track. Without reviewers it is blocked indefinitely.
+
+## Phase 6 — Quality, Accessibility & RTL Hardening
+**Depends on:** P5, plus a meaningful amount of real content (at least 10 approved Surahs of varied length).
+- Integration test (`integration_test`) of journeys J1–J5 on Android and iOS.
+- TalkBack and VoiceOver passes (J6), contrast audit, and a 200 % text audit with real content.
+- Performance profiling: cold start, list scroll, details open, index build (NFR-03/04).
+- Offline/no-network verification and a traffic inspection (acceptance criteria 4–5).
+- Device matrix: a small Android phone (≈ 320–360 dp), a large Android phone, an Android tablet, iPhone SE-class, a current iPhone, an iPad.
+
+**Done when:** every NFR is measured and met, with the results recorded in a test report (no unmeasured "pass").
+
+## Phase 7 — Release Preparation
+**Depends on:** P6 and the Content Track complete (or the D-11 decision).
+- App icons and the final native splash. Store listings in so/ar/en, screenshots.
+- Privacy policy (states that no data is collected). Data Safety form and App Privacy label.
+- Release signing (Android keystore stored securely outside the repo; Apple certificates). Obfuscation with symbols stored privately.
+- Release script: `validate_content --release` → `flutter analyze` → `flutter test` → build. It refuses to build if `ALLOW_UNVERIFIED` is set.
+- Version and content-version bump; About screen check.
+
+**Done when:** signed release builds pass the full checklist in REQUIREMENTS.md §6.
+
+## Phase 8 — Release & Maintenance
+- Internal testing track / TestFlight, then a closed beta with reviewers and target users, then production.
+- An error-report intake process (offline app: a contact shown in About, D-15). Content corrections go through the full lifecycle again.
+
+---
+
+## Milestones
+
+| Milestone | Exit gate |
+|-----------|-----------|
+| M1 Architecture approved | P1 docs approved; D-11, D-12 resolved |
+| M2 Running shell | P2 done |
+| M3 Schema frozen | P3 done → Content Track unblocked |
+| M4 Feature complete (fixtures) | P4 + P5 done |
+| M5 Content pilot | 10 approved Surahs of varied length rendered in the app |
+| M6 Content complete | 114/114 approved |
+| M7 Release candidate | P6 + P7 done |
+| M8 Store release | P8 |
+
+## Testing requirements summary
+
+| Level | Tooling | Scope | Gate |
+|-------|---------|-------|------|
+| Static | `flutter analyze` | all Dart | 0 issues |
+| Unit | `flutter test` | models, repository, settings, normalizer, search index, validator | all pass |
+| Widget | `flutter test` | every screen × 3 languages × 2 themes × text scales; state views | all pass |
+| Content | `tool/validate_content.dart` | all content JSON | 0 errors (dev); 0 errors in `--release` for release |
+| Integration | `integration_test` | journeys J1–J5 | pass on Android and iOS |
+| Manual | device matrix, screen readers, airplane mode, traffic inspection | NFRs and acceptance criteria | recorded test report |
+
+## Risks affecting the schedule
+See CLAUDE.md §Risks for the maintained list. The top ones: reviewer availability (B-01), Somali localization gaps in Flutter (R-03), and translation-equivalence review capacity.

@@ -1,0 +1,37 @@
+name: hanuunkaquraanka
+description: "Hanuunka Quraanka — offline summaries of the key teachings of the 114 Surahs (Somali, Arabic, English)."
+# Private app; never published to pub.dev.
+publish_to: 'none'
+
+# versionName+versionCode (Android) / CFBundleShortVersionString+CFBundleVersion (iOS).
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.5
+
+# Every dependency must be justified in CLAUDE.md §4 (Dependencies).
+# Offline only: no network, analytics, ads, backend or database packages.
+dependencies:
+  flutter:
+    sdk: flutter
+  # Material/Cupertino/Widgets localizations and RTL support.
+  flutter_localizations:
+    sdk: flutter
+  # Required by gen-l10n; version is pinned by the Flutter SDK.
+  intl: any
+  # Local persistence of user settings (language, theme, text size).
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  # Generates AppLocalizations from lib/core/localization/arb (see l10n.yaml).
+  generate: true
+  assets:
+    - assets/data/
