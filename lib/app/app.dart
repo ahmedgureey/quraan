@@ -7,7 +7,6 @@ import '../core/localization/somali_fallback_localizations.dart';
 import '../core/theme/app_theme.dart';
 import '../core/utils/text_scale.dart';
 import '../data/repositories/surah_repository.dart';
-import '../data/services/asset_json_loader.dart';
 import '../features/settings/settings_controller.dart';
 import 'app_scope.dart';
 import 'routes.dart';
@@ -17,19 +16,16 @@ class HanuunkaApp extends StatelessWidget {
   const HanuunkaApp({
     super.key,
     required this.settingsController,
-    required this.assetLoader,
-    this.surahRepository = const SampleSurahRepository(),
+    required this.surahRepository,
   });
 
   final SettingsController settingsController;
-  final AssetJsonLoader assetLoader;
   final SurahRepository surahRepository;
 
   @override
   Widget build(BuildContext context) {
     return AppScope(
       settingsController: settingsController,
-      assetLoader: assetLoader,
       surahRepository: surahRepository,
       child: ListenableBuilder(
         listenable: settingsController,

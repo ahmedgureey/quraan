@@ -1,0 +1,590 @@
+import 'dart:convert';
+
+import '../../core/constants/app_language.dart';
+import '../content_exception.dart';
+import '../models/content_metadata.dart';
+import '../models/localized_text.dart';
+import '../models/reference.dart';
+import '../models/surah.dart';
+import '../models/surah_summary.dart';
+import '../models/teaching.dart';
+import '../models/verification.dart';
+
+/// Development allows labelled placeholder data and a partial collection.
+/// Production requires the complete, verified, placeholder-free dataset.
+enum ValidationMode { development, production }
+
+enum IssueSeverity { error, warning }
+
+final class ValidationIssue {
+  const ValidationIssue(this.severity, this.code, this.location, this.message);
+
+  final IssueSeverity severity;
+
+  /// Stable code, e.g. `DUPLICATE_SURAH_ID` (documented in DATA_MODEL.md §7).
+  final String code;
+  final String location;
+  final String message;
+
+  bool get isError => severity == IssueSeverity.error;
+
+  @override
+  String toString() =>
+      '${isError ? 'ERROR  ' : 'WARNING'} $code  $location: $message';
+}
+
+final class ValidationReport {
+  const ValidationReport(this.issues, this.surahCount);
+
+  final List<ValidationIssue> issues;
+  final int surahCount;
+
+  List<ValidationIssue> get errors => [...issues.where((i) => i.isError)];
+  List<ValidationIssue> get warnings => [...issues.where((i) => !i.isError)];
+  bool get passed => errors.isEmpty;
+
+  bool has(String code) => issues.any((i) => i.code == code);
+}
+
+/// Raw file contents (null = file missing), keyed by path relative to
+/// assets/data. Kept I/O-free so tests can validate in-memory fixtures.
+final class ContentFiles {
+  const ContentFiles({
+    required this.metadata,
+    required this.index,
+    required this.surahFiles,
+  });
+
+  final String? metadata;
+  final String? index;
+
+  /// e.g. `{'surahs/001.json': '{...}'}`.
+  final Map<String, String> surahFiles;
+}
+
+/// Checks structural integrity of bundled content. It cannot judge whether a
+/// teaching is correct: human Tafsir review remains mandatory.
+final class ContentValidator {
+  ContentValidator(this.mode);
+
+  final ValidationMode mode;
+
+  static const int maxItemsPerSection = 10;
+  static const int surahCount = 114;
+  static const int totalAyat = 6236;
+  static const Set<String> tafsirSourceIds = {
+    'saadi',
+    'ibn-kathir',
+    'muyassar',
+    'mukhtasar',
+  };
+  static const String sampleSourceId = 'sample';
+
+  /// Markers that label placeholder text (allowed only in development).
+  /// Matched case-insensitively.
+  static const List<String> placeholderMarkers = [
+    'placeholder',
+    'ku-meel-gaar',
+    'مؤقت',
+    'todo',
+    'tbd',
+    'lorem',
+  ];
+
+  static bool isLabelledPlaceholder(String text) {
+    final lower = text.toLowerCase();
+    return placeholderMarkers.any(lower.contains);
+  }
+
+  static final RegExp _teachingId = RegExp(r'^(\d{3})-([cp])(\d{2})$');
+
+  bool get _production => mode == ValidationMode.production;
+
+  late List<ValidationIssue> _issues;
+
+  void _error(String code, String location, String message) => _issues.add(
+    ValidationIssue(IssueSeverity.error, code, location, message),
+  );
+
+  void _warn(String code, String location, String message) => _issues.add(
+    ValidationIssue(IssueSeverity.warning, code, location, message),
+  );
+
+  /// Error in production, warning in development.
+  void _prodError(String code, String location, String message) => _production
+      ? _error(code, location, message)
+      : _warn(code, location, message);
+
+  ValidationReport validate(ContentFiles files) {
+    _issues = [];
+    final metadata = _parse(
+      'metadata.json',
+      files.metadata,
+      ContentMetadata.fromJson,
+    );
+    if (metadata != null) _checkMetadata(metadata);
+
+    final index = _parse('surah_index.json', files.index, SurahIndex.fromJson);
+    if (index == null) return ValidationReport(_issues, 0);
+    _checkIndex(index, files);
+
+    final teachingIds = <String, String>{};
+    for (final entry in index.surahs) {
+      final raw = files.surahFiles[entry.path];
+      if (raw == null) continue; // reported by _checkIndex
+      final surah = _parse(entry.path, raw, Surah.fromJson);
+      if (surah != null) {
+        _checkSurah(surah, entry, index, metadata, teachingIds);
+      }
+    }
+    return ValidationReport(_issues, index.surahs.length);
+  }
+
+  /// Decodes and parses a file, turning any failure into an issue.
+  T? _parse<T>(String path, String? raw, T Function(Object?, String) parse) {
+    if (raw == null) {
+      _error('MISSING_FILE', path, 'file not found');
+      return null;
+    }
+    final Object? json;
+    try {
+      json = jsonDecode(raw);
+    } on FormatException catch (e) {
+      _error('INVALID_JSON', path, e.message);
+      return null;
+    }
+    try {
+      return parse(json, path);
+    } on UnsupportedSchemaException catch (e) {
+      _error(
+        'UNSUPPORTED_SCHEMA',
+        e.path ?? path,
+        'schemaVersion ${e.found} (supported: $kContentSchemaVersion)',
+      );
+    } on ContentException catch (e) {
+      final where = e.path ?? path;
+      final code = where.endsWith('.type')
+          ? 'INVALID_CLASSIFICATION'
+          : where.endsWith('.status') || where.contains('.translations.')
+          ? 'INVALID_VERIFICATION_STATE'
+          : e.message == 'missing required field'
+          ? 'MISSING_FIELD'
+          : 'INVALID_FIELD';
+      _error(code, where, e.message);
+    }
+    return null;
+  }
+
+  void _checkMetadata(ContentMetadata m) {
+    const where = 'metadata.json';
+    final codes = AppLanguage.values.map((l) => l.code).toSet();
+    if (m.languages.toSet().length != m.languages.length ||
+        !m.languages.toSet().containsAll(codes) ||
+        m.languages.length != codes.length) {
+      _error('LANGUAGES', '$where.languages', 'must be exactly so, ar, en');
+    }
+    if (m.expectedSurahCount != surahCount) {
+      _error('INVALID_FIELD', '$where.expectedSurahCount', 'must be 114');
+    }
+    final seen = <String>{};
+    for (final s in m.sources) {
+      final at = '$where.sources[${s.id}]';
+      if (!seen.add(s.id)) _error('DUPLICATE_SOURCE_ID', at, 'duplicate ID');
+      final known = tafsirSourceIds.contains(s.id) || s.id == sampleSourceId;
+      if (!known) _error('UNKNOWN_SOURCE', at, 'not an approved source ID');
+      if (s.isPlaceholder != (s.id == sampleSourceId)) {
+        _error('INVALID_FIELD', at, 'only "sample" may be a placeholder');
+      }
+      _checkTranslations(s.title, '$at.title', strict: true);
+      if (s.isPlaceholder) {
+        _prodError('PLACEHOLDER_SOURCE', at, 'placeholder source present');
+      } else if (s.edition == null) {
+        _prodError('SOURCE_EDITION', at, 'edition not recorded yet');
+      }
+    }
+    for (final id in tafsirSourceIds) {
+      if (!seen.contains(id)) {
+        _error('MISSING_SOURCE', '$where.sources', '"$id" is missing');
+      }
+    }
+  }
+
+  void _checkIndex(SurahIndex index, ContentFiles files) {
+    const where = 'surah_index.json';
+    final ids = <String>{};
+    final numbers = <int>{};
+    var previous = 0;
+    var ayat = 0;
+    for (final (i, s) in index.surahs.indexed) {
+      final at = '$where.surahs[$i]';
+      if (s.number < 1 || s.number > surahCount) {
+        _error('INVALID_SURAH_NUMBER', at, '${s.number} is not 1–114');
+      }
+      if (!numbers.add(s.number)) {
+        _error('DUPLICATE_SURAH_NUMBER', at, 'number ${s.number} repeated');
+      }
+      if (!ids.add(s.id)) {
+        _error('DUPLICATE_SURAH_ID', at, 'ID ${s.id} repeated');
+      }
+      if (s.id != SurahSummary.idFor(s.number)) {
+        _error(
+          'ID_MISMATCH',
+          at,
+          'ID ${s.id} does not match number ${s.number}',
+        );
+      }
+      if (s.number <= previous) {
+        _error(
+          'SURAH_ORDER',
+          at,
+          'Surah ${s.number} is out of canonical order',
+        );
+      }
+      previous = s.number;
+      final expectedPath = 'surahs/${SurahSummary.idFor(s.number)}.json';
+      if (s.path != expectedPath) {
+        _error(
+          'INVALID_PATH',
+          at,
+          'path "${s.path}" should be "$expectedPath"',
+        );
+      } else if (!files.surahFiles.containsKey(s.path)) {
+        _error('MISSING_FILE', at, '${s.path} does not exist');
+      }
+      if (s.ayahCount < 3 || s.ayahCount > 286) {
+        _error(
+          'INVALID_FIELD',
+          '$at.ayahCount',
+          '${s.ayahCount} is impossible',
+        );
+      }
+      ayat += s.ayahCount;
+      _checkTranslations(s.names, '$at.names', strict: true);
+    }
+
+    final referenced = index.surahs.map((s) => s.path).toSet();
+    for (final path in files.surahFiles.keys) {
+      if (!referenced.contains(path)) {
+        _prodError('ORPHAN_FILE', path, 'file is not listed in the index');
+      }
+    }
+
+    if (_production) {
+      final complete =
+          index.surahs.length == surahCount &&
+          numbers.length == surahCount &&
+          numbers.every((n) => n >= 1 && n <= surahCount);
+      if (!complete) {
+        _error(
+          'INCOMPLETE_COLLECTION',
+          where,
+          '${index.surahs.length} of $surahCount Surahs',
+        );
+      } else if (ayat != totalAyat) {
+        _error('AYAH_TOTAL', where, 'ayah counts sum to $ayat, not $totalAyat');
+      }
+    }
+  }
+
+  void _checkSurah(
+    Surah surah,
+    SurahSummary entry,
+    SurahIndex index,
+    ContentMetadata? metadata,
+    Map<String, String> teachingIds,
+  ) {
+    final file = entry.path;
+    final verified = surah.status.isVerified;
+
+    // Consistency with the index.
+    if (surah.id != entry.id || surah.number != entry.number) {
+      _error('INDEX_MISMATCH', file, 'ID/number differ from the index entry');
+    }
+    for (final l in AppLanguage.values) {
+      if (surah.names.of(l) != entry.names.of(l)) {
+        _error('INDEX_MISMATCH', '$file.names.${l.code}', 'differs from index');
+      }
+    }
+    if (surah.ayahCount != entry.ayahCount ||
+        surah.revelation != entry.revelation) {
+      _error('INDEX_MISMATCH', file, 'ayahCount/revelation differ from index');
+    }
+    if (surah.status != entry.status) {
+      _error(
+        'STATUS_MISMATCH',
+        file,
+        'file is ${surah.status.json}, index says ${entry.status.json}',
+      );
+    }
+
+    // Verification record.
+    final v = surah.verification;
+    if (_production && !verified) {
+      _error(
+        'NOT_VERIFIED',
+        '$file.verification',
+        'status is ${surah.status.json}',
+      );
+    }
+    if (verified) {
+      if (v.reviewedBy == null || v.reviewedAt == null) {
+        _error(
+          'REVIEW_RECORD',
+          '$file.verification',
+          'reviewedBy/reviewedAt required',
+        );
+      }
+      for (final e in v.translations.entries) {
+        if (!e.value.isVerified) {
+          _error(
+            'TRANSLATION_NOT_VERIFIED',
+            '$file.verification.translations.${e.key.code}',
+            'is ${e.value.json}',
+          );
+        }
+      }
+      if (surah.overview.references.isEmpty) {
+        _error(
+          'MISSING_REFERENCES',
+          '$file.overview',
+          'verified overview needs a reference',
+        );
+      }
+    }
+
+    // Overview.
+    _checkText(surah.overview.text, '$file.overview.text', surah.status);
+    _checkReferences(
+      surah.overview.references,
+      '$file.overview',
+      surah,
+      index,
+      metadata,
+      verified,
+    );
+
+    // Teachings.
+    for (final (key, items, commands) in [
+      ('commands', surah.commands, true),
+      ('prohibitions', surah.prohibitions, false),
+    ]) {
+      if (items.length > maxItemsPerSection) {
+        _error(
+          'TOO_MANY_ITEMS',
+          '$file.$key',
+          '${items.length} items (max 10)',
+        );
+      }
+      for (final (i, t) in items.indexed) {
+        final at = '$file.$key[$i]';
+        if (t.order != i + 1) {
+          _error(
+            'TEACHING_ORDER',
+            '$at.order',
+            'expected ${i + 1}, found ${t.order}',
+          );
+        }
+        _checkTeaching(t, at, surah, commands, index, metadata, teachingIds);
+      }
+    }
+  }
+
+  void _checkTeaching(
+    Teaching t,
+    String at,
+    Surah surah,
+    bool commands,
+    SurahIndex index,
+    ContentMetadata? metadata,
+    Map<String, String> teachingIds,
+  ) {
+    final match = _teachingId.firstMatch(t.id);
+    if (match == null ||
+        match.group(1) != surah.id ||
+        match.group(2) != (commands ? 'c' : 'p')) {
+      _error(
+        'INVALID_TEACHING_ID',
+        '$at.id',
+        '"${t.id}" should look like ${surah.id}-${commands ? 'c' : 'p'}01',
+      );
+    }
+    final firstUse = teachingIds[t.id];
+    if (firstUse != null) {
+      _error(
+        'DUPLICATE_TEACHING_ID',
+        '$at.id',
+        '"${t.id}" also used at $firstUse',
+      );
+    } else {
+      teachingIds[t.id] = at;
+    }
+
+    if (t.verses.isEmpty) {
+      _error(
+        'MISSING_VERSES',
+        '$at.verses',
+        'at least one verse reference is required',
+      );
+    }
+    for (final (i, r) in t.verses.indexed) {
+      if (!r.fitsWithin(surah.ayahCount)) {
+        _error(
+          'INVALID_VERSE_REF',
+          '$at.verses[$i]',
+          '${r.from}–${r.to} is outside 1–${surah.ayahCount}',
+        );
+      }
+    }
+
+    final itemVerified = t.status.isVerified || surah.status.isVerified;
+    if (surah.status.isVerified && !t.status.isVerified) {
+      _error(
+        'UNVERIFIED_ITEM',
+        '$at.verification',
+        'item is ${t.status.json} in a verified Surah',
+      );
+    }
+    if (_production && !t.status.isVerified) {
+      _error('NOT_VERIFIED', '$at.verification', 'status is ${t.status.json}');
+    }
+    if (t.references.isEmpty) {
+      if (itemVerified || _production) {
+        _error(
+          'MISSING_REFERENCES',
+          '$at.references',
+          'verified content needs a Tafsir reference',
+        );
+      } else if (!t.type.isExplicit) {
+        _warn(
+          'MISSING_REFERENCES',
+          '$at.references',
+          'derived item has no Tafsir reference yet',
+        );
+      }
+    }
+    final status = t.status.isVerified ? t.status : surah.status;
+    _checkText(t.title, '$at.title', status);
+    _checkText(t.explanation, '$at.explanation', status);
+    _checkReferences(t.references, at, surah, index, metadata, itemVerified);
+  }
+
+  void _checkReferences(
+    List<TafsirReference> refs,
+    String at,
+    Surah surah,
+    SurahIndex index,
+    ContentMetadata? metadata,
+    bool verified,
+  ) {
+    for (final (i, r) in refs.indexed) {
+      final where = '$at.references[$i]';
+      final source = metadata?.source(r.sourceId);
+      if (metadata != null && source == null) {
+        _error(
+          'UNKNOWN_SOURCE',
+          '$where.sourceId',
+          '"${r.sourceId}" is not in metadata.json',
+        );
+      }
+      // The sample pseudo-source is for unverified development data only.
+      if (source != null && source.isPlaceholder && (_production || verified)) {
+        _error(
+          'PLACEHOLDER_SOURCE',
+          where,
+          'sample source used in ${_production ? 'production' : 'verified'} content',
+        );
+      }
+      if (r.surah < 1 || r.surah > surahCount) {
+        _error(
+          'INVALID_SURAH_NUMBER',
+          '$where.surah',
+          '${r.surah} is not 1–114',
+        );
+      } else if (r.verses != null) {
+        final ayat = r.surah == surah.number
+            ? surah.ayahCount
+            : index.byNumber(r.surah)?.ayahCount;
+        if (ayat == null) {
+          _warn(
+            'UNCHECKED_VERSE_REF',
+            '$where.verses',
+            'Surah ${r.surah} not in index',
+          );
+        } else if (!r.verses!.fitsWithin(ayat)) {
+          _error(
+            'INVALID_VERSE_REF',
+            '$where.verses',
+            '${r.verses!.from}–${r.verses!.to} is outside 1–$ayat',
+          );
+        }
+      }
+      if (verified && !r.status.isVerified) {
+        _error('UNVERIFIED_REFERENCE', where, 'reference is ${r.status.json}');
+      }
+      if (_production && !r.status.isVerified) {
+        _error('NOT_VERIFIED', where, 'reference is ${r.status.json}');
+      }
+    }
+  }
+
+  /// Translation completeness, placeholder labelling and a verse-text guard
+  /// for one localized text, judged against the content's [status].
+  void _checkText(LocalizedText text, String at, VerificationStatus status) {
+    final strictTranslations = _production || status.isVerified;
+    _checkTranslations(text, at, strict: strictTranslations);
+
+    for (final l in AppLanguage.values) {
+      final value = text.of(l);
+      if (value == null) continue;
+      final where = '$at.${l.code}';
+      final labelled = isLabelledPlaceholder(value);
+      if (labelled && (_production || status.isVerified)) {
+        _error(
+          'PLACEHOLDER_TEXT',
+          where,
+          'placeholder text in ${_production ? 'production' : 'verified'} content',
+        );
+      } else if (!labelled && status == VerificationStatus.placeholder) {
+        _warn(
+          'UNLABELLED_PLACEHOLDER',
+          where,
+          'placeholder content should be labelled',
+        );
+      }
+      if (_looksLikeVerseText(value)) {
+        _warn(
+          'POSSIBLE_VERSE_TEXT',
+          where,
+          'heavily vocalised Arabic: check that no Quranic verse text is included',
+        );
+      }
+    }
+  }
+
+  void _checkTranslations(
+    LocalizedText text,
+    String at, {
+    required bool strict,
+  }) {
+    for (final l in text.missing) {
+      final where = '$at.${l.code}';
+      if (strict) {
+        _error('MISSING_TRANSLATION', where, 'translation missing');
+      } else {
+        _warn('MISSING_TRANSLATION', where, 'translation missing');
+      }
+    }
+  }
+
+  /// Heuristic: many Arabic letters with dense tashkeel suggests quoted verse
+  /// text. A human decides; this only warns.
+  static bool _looksLikeVerseText(String s) {
+    var letters = 0;
+    var marks = 0;
+    for (final r in s.runes) {
+      if (r >= 0x0621 && r <= 0x064A) letters++;
+      if (r >= 0x064B && r <= 0x0652) marks++;
+    }
+    return letters >= 30 && marks / letters > 0.5;
+  }
+}

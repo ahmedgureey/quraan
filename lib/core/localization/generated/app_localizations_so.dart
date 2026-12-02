@@ -303,4 +303,36 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get aboutLicenses => 'Shatiyada software-ka furan';
+
+  @override
+  String get errorSurahUnavailable =>
+      'Waxa suuraddan ku jira weli lama heli karo.';
+
+  @override
+  String get errorContentInvalid =>
+      'Waxyaabahan lama akhrin karo. Fadlan cusboonaysii ama dib u rakib app-ka.';
+
+  @override
+  String get errorContentVersion =>
+      'Waxyaabahan waxay u baahan yihiin nooc ka cusub oo app-ka ah.';
+
+  @override
+  String get translationUnavailable => 'Weli laguma heli karo luqaddan.';
+
+  @override
+  String get unverifiedContentBanner =>
+      'WELI DIB LOOMA EEGIN: waxyaabahan waa qabyo, mana uusan hubin aqoonyahan u qalma.';
+
+  @override
+  String get contentInPreparation => 'Waa la diyaarinayaa';
+
+  @override
+  String sourceLocationVolumePage(int volume, int page) {
+    return 'mug $volume, bog $page';
+  }
+
+  @override
+  String sourceLocationPage(int page) {
+    return 'bog $page';
+  }
 }

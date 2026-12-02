@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2026.12.02-sample",
+  "languages": [
+    "so",
+    "ar",
+    "en"
+  ],
+  "numberingStandard": "hafs",
+  "expectedSurahCount": 114,
+  "sources": [
+    {
+      "id": "saadi",
+      "title": {
+        "so": "Tafsiirka As-Sacdi",
+        "ar": "تيسير الكريم الرحمن في تفسير كلام المنان (تفسير السعدي)",
+        "en": "Tafsir al-Sa'di"
+      },
+      "author": {
+        "so": "Cabdiraxmaan bin Naasir As-Sacdi",
+        "ar": "عبد الرحمن بن ناصر السعدي",
+        "en": "Abd al-Rahman ibn Nasir al-Sa'di"
+      },
+      "edition": null
+    },
+    {
+      "id": "ibn-kathir",
+      "title": {
+        "so": "Tafsiirka Ibnu Kathiir",
+        "ar": "تفسير القرآن العظيم (تفسير ابن كثير)",
+        "en": "Tafsir Ibn Kathir"
+      },
+      "author": {
+        "so": "Ismaaciil bin Cumar Ibnu Kathiir",
+        "ar": "إسماعيل بن عمر بن كثير",
+        "en": "Isma'il ibn 'Umar ibn Kathir"
+      },
+      "edition": null
+    },
+    {
+      "id": "muyassar",
+      "title": {
+        "so": "At-Tafsiir Al-Muyassar",
+        "ar": "التفسير الميسر",
+        "en": "Al-Tafsir al-Muyassar"
+      },
+      "author": null,
+      "edition": null
+    },
+    {
+      "id": "mukhtasar",
+      "title": {
+        "so": "Al-Mukhtasar fii Tafsiir Al-Qur'aan",
+        "ar": "المختصر في تفسير القرآن الكريم",
+        "en": "Al-Mukhtasar fi Tafsir al-Quran"
+      },
+      "author": null,
+      "edition": null
+    },
+    {
+      "id": "sample",
+      "placeholder": true,
+      "title": {
+        "so": "Tixraac tusaale (ku-meel-gaar)",
+        "ar": "مصدر تجريبي (مؤقت)",
+        "en": "Sample source (placeholder)"
+      },
+      "author": null,
+      "edition": null
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": "001",
+  "number": 1,
+  "names": {
+    "so": "Al-Faatixah",
+    "ar": "الفاتحة",
+    "en": "Al-Fatihah"
+  },
+  "revelation": "makki",
+  "ayahCount": 7,
+  "overview": {
+    "text": {
+      "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah. KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah. KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
+      "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا. نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا. نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
+      "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching. PLACEHOLDER sample text for layout testing only; not a religious teaching. PLACEHOLDER sample text for layout testing only; not a religious teaching."
+    },
+    "references": [
+      {
+        "sourceId": "sample",
+        "surah": 1,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": null,
+        "edition": null,
+        "status": "placeholder"
+      }
+    ]
+  },
+  "commands": [
+    {
+      "id": "001-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "title": {
+        "so": "Amar tusaale 1 (ku-meel-gaar)",
+        "ar": "أمر تجريبي 1 (مؤقت)",
+        "en": "Sample command 1 (placeholder)"
+      },
+      "explanation": {
+        "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
+        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
+        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+      },
+      "verses": [
+        {
+          "from": 2,
+          "to": 2
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sample",
+          "surah": 1,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": null,
+          "edition": null,
+          "status": "placeholder"
+        }
+      ],
+      "verification": {
+        "status": "placeholder"
+      }
+    },
+    {
+      "id": "001-c02",
+      "order": 2,
+      "type": "explicit_command",
+      "title": {
+        "so": "Amar tusaale 2 (ku-meel-gaar)",
+        "ar": "أمر تجريبي 2 (مؤقت)",
+        "en": "Sample command 2 (placeholder)"
+      },
+      "explanation": {
+        "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah. KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
+        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا. نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
+        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching. PLACEHOLDER sample text for layout testing only; not a religious teaching."
+      },
+      "verses": [
+        {
+          "from": 5,
+          "to": 5
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sample",
+          "surah": 1,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": null,
+          "edition": null,
+          "status": "placeholder"
+        }
+      ],
+      "verification": {
+        "status": "placeholder"
+      }
+    },
+    {
+      "id": "001-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "title": {
+        "so": "Amar tusaale 3 (ku-meel-gaar)",
+        "ar": "أمر تجريبي 3 (مؤقت)",
+        "en": "Sample command 3 (placeholder)"
+      },
+      "explanation": {
+        "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
+        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
+        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+      },
+      "verses": [
+        {
+          "from": 6,
+          "to": 7
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sample",
+          "surah": 1,
+          "verses": {
+            "from": 6,
+            "to": 7
+          },
+          "location": null,
+          "edition": null,
+          "status": "placeholder"
+        }
+      ],
+      "verification": {
+        "status": "placeholder"
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "001-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "title": {
+        "so": "Reebitaan tusaale 1 (ku-meel-gaar)",
+        "ar": "نهي تجريبي 1 (مؤقت)",
+        "en": "Sample prohibition 1 (placeholder)"
+      },
+      "explanation": {
+        "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
+        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
+        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+      },
+      "verses": [
+        {
+          "from": 7,
+          "to": 7
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sample",
+          "surah": 1,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": null,
+          "edition": null,
+          "status": "placeholder"
+        }
+      ],
+      "verification": {
+        "status": "placeholder"
+      }
+    }
+  ],
+  "verification": {
+    "status": "placeholder",
+    "aiAssisted": false,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "translations": {
+      "so": "placeholder",
+      "ar": "placeholder",
+      "en": "placeholder"
+    }
+  }
+}

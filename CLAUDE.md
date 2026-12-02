@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`.
-Current phase: **Phase 4 (Application Screens, sample data) implemented, awaiting approval for Phase 5 (Data Layer).** On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 5 (Offline Data Architecture) implemented, awaiting approval for Phase 6.** On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -11,9 +11,9 @@ Current phase: **Phase 4 (Application Screens, sample data) implemented, awaitin
 
 1. **Never display Quranic verse text** (Arabic or translated). Verse **numbers** only.
 2. **Never fabricate religious content**: teachings, verse references, Tafsir references, page numbers, quotations or reviewer sign-offs.
-3. **Never write or generate the 114 Surahs' religious content** unless the owner explicitly asks. Any AI-produced religious text must be marked `"status": "ai_draft"` and `"aiAssisted": true`, and is unverified until humans complete the lifecycle in DATA_MODEL.md §6. Never set a status beyond `ai_draft` on your own.
+3. **Never write or generate the 114 Surahs' religious content** unless the owner explicitly asks. Any AI-produced religious text must be marked `"status": "draft"` with `"aiAssisted": true`, and is unverified until humans complete the lifecycle in DATA_MODEL.md §6. Never set a status beyond `draft` on your own, and never fill `reviewedBy`/`reviewedAt`.
 4. **Never change a verification status** or edit `verification.history` to claim a review happened.
-5. **Unverified content never ships.** Do not weaken `validate_content --release`, the `ALLOW_UNVERIFIED` gating or the release-script guard.
+5. **Unverified content never ships.** Do not weaken `scripts/validate_content.dart --production`, the `kAllowUnverifiedContent` gate (`ALLOW_UNVERIFIED` dart-define) or the release-script guard. Store builds must never pass `--dart-define=ALLOW_UNVERIFIED=true`.
 6. **Offline only.** No network calls, no backend, no Firebase/Supabase, no remote APIs, no analytics, ads or tracking, no crash reporters that send data. No `google_fonts` (it fetches at runtime), so bundle fonts as assets.
 7. **No database** (no SQLite, sqflite, drift, Hive, Isar, ObjectBox). Content = bundled JSON. Settings = `shared_preferences`.
 8. **No auth/accounts.** No features outside REQUIREMENTS.md §2.1 without approval.
@@ -50,18 +50,20 @@ lib/
       somali_fallback_localizations.dart
     widgets/                    # shared widgets (badges, section headers, state views, banner)
   data/
-    models/                     # immutable models, hand-written fromJson
-    repositories/               # settings_repository (Phase 2), content_repository (Phase 3)
-    services/                   # asset_json_loader (Phase 2), search index (Phase 5)
+    content_exception.dart      # typed content errors (pure Dart)
+    models/                     # immutable pure-Dart models, strict hand-written fromJson
+    repositories/               # settings_repository, surah_repository (JsonSurahRepository + search)
+    services/                   # local_json_service (asset bundle + jsonDecode)
+    validators/                 # surah_validator (pure Dart, used by scripts/ and tests)
   features/
     splash/  language/  surah_list/  surah_details/  search/  settings/  about/
       <feature>_screen.dart
       <feature>_controller.dart # only if the screen has logic beyond simple state
       widgets/                  # only when the feature needs private widgets
 assets/
-  data/     surah_meta.json  sources.json  index.json  surahs/001.json…114.json
+  data/     metadata.json  surah_index.json  surahs/001.json…114.json
   fonts/    (+ OFL license files)   icons/   images/
-tool/       validate_content.dart  build_index.dart        (Phase 3)
+scripts/    validate_content.dart   (pure-Dart validator CLI; see DATA_MODEL.md §7)
 test/       unit/  widget/  helpers/  (Phase 3: content/  fixtures/content/)
 integration_test/
 ```
@@ -69,9 +71,9 @@ integration_test/
 Layer rules:
 - `features/*` may depend on `data/`, `core/` and `app/`. A feature never depends on another feature's internals, except the app-wide `features/settings/settings_controller.dart`. Navigate only through `app/routes.dart`.
 - `data/` never builds widgets. It may import `foundation.dart` and `services.dart`, and `material.dart` only for value types such as `ThemeMode`.
-- Asset loading uses `AssetJsonLoader` (`loadString(cache: false)`). Repositories cache parsed results.
+- Asset loading uses `LocalJsonService` (`loadString(cache: false)`). `JsonSurahRepository` caches the index and up to 8 parsed Surahs (LRU).
 - Business logic lives in controllers/repositories, not in `build()` methods.
-- JSON parsing of large files runs on an isolate (`compute` / `Isolate.run`).
+- Surah files are parsed on the main isolate (largest is ~31 KB). Move parsing to an isolate (`Isolate.run`) only if real files exceed ~200 KB.
 
 ## 4. Dependencies
 
@@ -116,9 +118,11 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 
 - Schema: `DATA_MODEL.md`, currently **v1**. A schema change requires a version bump, a validator update, a fixture update and owner approval.
 - Content is edited only as JSON in `assets/data/`. Never hard-code content in Dart.
-- After any content or fixture change, run `dart run tool/validate_content.dart`. Release builds run it with `--release`.
-- `index.json` is generated (`tool/build_index.dart`), never hand-edited.
-- Verse references are numbers validated against `surah_meta.json` ayah counts. `surah_meta.json` itself must come from a cited standard reference, never memory.
+- After any content or fixture change, run `dart run scripts/validate_content.dart`. Release builds run it with `--production`.
+- `surah_index.json` must stay in sync with the Surah files (the validator checks names, ayah counts, revelation and status).
+- Verse references are numbers validated against the index ayah counts, which must come from a cited standard reference, never memory.
+- Screens never parse JSON: content comes only through `SurahRepository` (`lib/data/repositories/surah_repository.dart`). Models and the validator are pure Dart (no Flutter import), so the CLI can reuse them.
+- Sample/placeholder data may cite only the `sample` pseudo-source, never a real Tafsir work.
 - Tafsir references: source ID plus optional edition volume/page, filled in only when a human has confirmed them. No verbatim quotations from Tafsir works.
 
 ## 8. Testing
@@ -131,7 +135,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
   ```
   flutter analyze
   flutter test
-  dart run tool/validate_content.dart
+  dart run scripts/validate_content.dart          # add --production for the release gate
   flutter test integration_test   # needs a device/emulator
   ```
 - When a test can't be run in the current environment (e.g. iOS on Windows), state it explicitly in the report.
@@ -158,7 +162,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 | R-05 | Risk | Accidental inclusion of verse text in content | W03 heuristic + mandatory human review |
 | R-06 | Risk | Dev machine is Windows, so iOS builds/tests need macOS (local Mac or CI macOS runner) | Arrange Mac access before Phase 6 |
 | R-07 | Risk | Store review: religious apps may need accurate content claims; privacy labels must match behaviour | Accurate listings; no-network verification |
-| R-08 | Risk | AI-generated drafts may contain plausible but unsupported claims or invented references | AI content stays `ai_draft`; source check by a human against the actual book |
+| R-08 | Risk | AI-generated drafts may contain plausible but unsupported claims or invented references | AI content stays `draft` with `aiAssisted: true`; source check by a human against the actual book |
 | R-09 | Risk | Content track much longer than engineering (114 Surahs × 3 languages × multi-stage review) | Start the Content Track right after the P3 schema freeze; batch by length |
 
 ## 11. Design system rules (Phase 3)

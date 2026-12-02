@@ -12,7 +12,7 @@ import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/state_views.dart';
 import '../../core/widgets/surah_list_item.dart';
-import '../../data/models/surah.dart';
+import '../../data/models/surah_summary.dart';
 import '../../data/repositories/surah_repository.dart';
 import '../surah_list/surah_formatting.dart';
 
@@ -137,8 +137,8 @@ class _Results extends StatelessWidget {
           child: SurahListItem(
             key: ValueKey('result-${surah.number}'),
             number: surah.number,
-            name: surah.names.of(language),
-            arabicName: surah.names.ar,
+            name: surahName(surah, language),
+            arabicName: surah.names.ar ?? '',
             metadata: surahMetadata(l10n, surah),
             onTap: () => Navigator.of(context).pushNamed(
               AppRoutes.surah,

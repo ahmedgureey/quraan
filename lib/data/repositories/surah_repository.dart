@@ -1,32 +1,138 @@
-import '../../core/utils/text_normalizer.dart';
-import '../models/surah.dart';
-import '../sample/sample_surahs.dart';
+import 'dart:async';
+import 'dart:collection';
 
-/// Source of Surah data for the screens. Phase 4 uses [SampleSurahRepository];
-/// the data-layer phase adds a JSON-backed implementation with the same API.
+import '../../core/utils/text_normalizer.dart';
+import '../content_exception.dart';
+import '../models/content_metadata.dart';
+import '../models/surah.dart';
+import '../models/surah_summary.dart';
+import '../models/verification.dart';
+import '../services/local_json_service.dart';
+
+/// The only way screens get content. Screens never read or parse JSON.
 abstract interface class SurahRepository {
+  /// Whether this build may display unverified content (dev builds only).
+  bool get allowsUnverified;
+
+  /// All Surahs in the index, in canonical order (index file only).
   Future<List<SurahSummary>> listSurahs();
 
-  /// `null` when the Surah is not available in this build.
-  Future<SurahDetail?> surah(int number);
+  /// Full content of one Surah. Throws [ContentNotFoundException] when it is
+  /// not in this build, [ContentUnverifiedException] when gated, and
+  /// [ContentFormatException]/[UnsupportedSchemaException] for bad files.
+  Future<Surah> surah(int number);
+
+  /// True when the Surah is bundled and may be opened in this build.
+  Future<bool> isAvailable(int number);
+
+  /// Verification status from the index, or null if not bundled.
+  Future<VerificationStatus?> verificationStatus(int number);
+
+  /// Tafsir sources from metadata.json, by ID.
+  Future<TafsirSource?> source(String id);
 }
 
-/// In-memory sample data: four real Surah names/numbers with clearly labelled
-/// placeholder teachings. Never presented as religious content.
-class SampleSurahRepository implements SurahRepository {
-  const SampleSurahRepository();
+/// [SurahRepository] backed by bundled JSON assets.
+///
+/// Performance: start-up reads only the small index and metadata files.
+/// Surah files load on demand and are cached in a small LRU cache;
+/// concurrent requests for the same Surah share one load.
+class JsonSurahRepository implements SurahRepository {
+  JsonSurahRepository({
+    required this.service,
+    required this.allowsUnverified,
+    this.cacheSize = 8,
+  });
+
+  final LocalJsonService service;
 
   @override
-  Future<List<SurahSummary>> listSurahs() async => [
-    for (final s in sampleSurahs) s.summary,
-  ];
+  final bool allowsUnverified;
+
+  /// Maximum number of parsed Surahs kept in memory.
+  final int cacheSize;
+
+  Future<SurahIndex>? _index;
+  Future<ContentMetadata>? _metadata;
+  final LinkedHashMap<int, Future<Surah>> _surahs = LinkedHashMap();
+
+  // Small files loaded once; a failed load is forgotten so Retry works.
+  Future<SurahIndex> _loadIndex() => _index ??= service.loadIndex().then(
+    (index) => index,
+    onError: (Object e, StackTrace s) {
+      _index = null;
+      Error.throwWithStackTrace(e, s);
+    },
+  );
+
+  Future<ContentMetadata> _loadMetadata() =>
+      _metadata ??= service.loadMetadata().then(
+        (metadata) => metadata,
+        onError: (Object e, StackTrace s) {
+          _metadata = null;
+          Error.throwWithStackTrace(e, s);
+        },
+      );
+
+  bool _canOpen(SurahSummary s) => allowsUnverified || s.status.isVerified;
 
   @override
-  Future<SurahDetail?> surah(int number) async {
-    for (final s in sampleSurahs) {
-      if (s.summary.number == number) return s;
+  Future<List<SurahSummary>> listSurahs() async => (await _loadIndex()).surahs;
+
+  @override
+  Future<bool> isAvailable(int number) async {
+    final entry = (await _loadIndex()).byNumber(number);
+    return entry != null && _canOpen(entry);
+  }
+
+  @override
+  Future<VerificationStatus?> verificationStatus(int number) async =>
+      (await _loadIndex()).byNumber(number)?.status;
+
+  @override
+  Future<TafsirSource?> source(String id) async =>
+      (await _loadMetadata()).source(id);
+
+  @override
+  Future<Surah> surah(int number) async {
+    final entry = (await _loadIndex()).byNumber(number);
+    if (entry == null) {
+      throw ContentNotFoundException('Surah $number is not in this build');
     }
-    return null;
+    if (!_canOpen(entry)) {
+      throw ContentUnverifiedException(
+        'Surah $number is ${entry.status.json}; this build shows only '
+        'verified content',
+        path: entry.path,
+      );
+    }
+
+    final cached = _surahs.remove(number);
+    if (cached != null) {
+      _surahs[number] = cached; // mark as most recently used
+      return cached;
+    }
+    final future = service.loadSurah(entry);
+    _surahs[number] = future;
+    if (_surahs.length > cacheSize) {
+      // Evict the least recently used entry (its future is simply dropped).
+      _surahs.remove(_surahs.keys.first)?.ignore();
+    }
+    try {
+      final surah = await future;
+      // The index status must match; never show content as more verified
+      // than its file says.
+      if (!allowsUnverified && !surah.status.isVerified) {
+        throw ContentUnverifiedException(
+          'Surah $number file is ${surah.status.json}',
+          path: entry.path,
+        );
+      }
+      return surah;
+    } on Object {
+      _surahs.remove(number)?.ignore(); // do not cache failures
+      rethrow;
+    }
   }
 }
 
@@ -40,7 +146,7 @@ List<SurahSummary> searchSurahs(List<SurahSummary> surahs, String query) {
     for (final s in surahs)
       if (number != null
           ? s.number == number
-          : s.names.all.any((n) => normalizeForSearch(n).contains(q)))
+          : s.names.present.any((n) => normalizeForSearch(n).contains(q)))
         s,
   ];
 }

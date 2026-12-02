@@ -1,35 +1,14 @@
 import 'package:flutter/widgets.dart';
 
-/// Languages supported by the app (interface and content). See REQUIREMENTS.md FR-L1.
-enum AppLanguage {
-  so('so'),
-  ar('ar'),
-  en('en');
+import 'app_language.dart';
 
-  const AppLanguage(this.code);
+export 'app_language.dart';
 
-  final String code;
-
+extension AppLanguageLocale on AppLanguage {
   Locale get locale => Locale(code);
-
-  bool get isRtl => this == AppLanguage.ar;
-
-  /// The language's own name, always written in its own script.
-  String get nativeName => switch (this) {
-    AppLanguage.so => 'Af-Soomaali',
-    AppLanguage.ar => 'العربية',
-    AppLanguage.en => 'English',
-  };
-
-  static AppLanguage? fromCode(String? code) {
-    for (final language in values) {
-      if (language.code == code) return language;
-    }
-    return null;
-  }
 }
 
-/// Must match `version:` in pubspec.yaml (checked by test/unit/app_version_test.dart).
+/// Must match `version:` in pubspec.yaml (checked by a unit test).
 const String kAppVersion = '0.1.0';
 const String kAppBuildNumber = '1';
 
@@ -51,11 +30,4 @@ abstract final class PrefKeys {
   static const String languageCode = 'pref.v1.languageCode';
   static const String themeMode = 'pref.v1.themeMode';
   static const String textScale = 'pref.v1.textScale';
-}
-
-/// Bundled asset paths.
-abstract final class AssetPaths {
-  /// Setup-only asset proving that bundled JSON loads offline.
-  /// Contains no religious content. Replaced by real content files in Phase 3.
-  static const String setupCheck = 'assets/data/setup_check.json';
 }

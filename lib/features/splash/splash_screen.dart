@@ -1,15 +1,16 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/routes.dart';
-import '../../core/constants/app_constants.dart';
 import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/brand_mark.dart';
 import '../../core/widgets/state_views.dart';
+import '../../data/content_exception.dart';
 
 /// Brand mark + app name on a clean background, with a short fade-in.
 /// Navigates as soon as start-up work is done: no artificial delay.
@@ -23,7 +24,7 @@ class SplashScreen extends StatefulWidget {
 
 class _SplashScreenState extends State<SplashScreen> {
   static const Duration _timeout = Duration(seconds: 5);
-  bool _failed = false;
+  Object? _error;
 
   @override
   void initState() {
@@ -32,16 +33,14 @@ class _SplashScreenState extends State<SplashScreen> {
   }
 
   Future<void> _start() async {
-    setState(() => _failed = false);
+    setState(() => _error = null);
     final scope = AppScope.of(context);
     try {
-      // Proves bundled assets load offline. The data-layer phase loads the
-      // content index here instead.
-      await scope.assetLoader
-          .loadObject(AssetPaths.setupCheck)
-          .timeout(_timeout);
-    } on Object {
-      if (mounted) setState(() => _failed = true);
+      // Only the small Surah index is read at start-up; Surah files load on
+      // demand when opened.
+      await scope.surahRepository.listSurahs().timeout(_timeout);
+    } on Object catch (e) {
+      if (mounted) setState(() => _error = e);
       return;
     }
     if (!mounted) return;
@@ -54,11 +53,15 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    if (_failed) {
+    final error = _error;
+    if (error != null) {
       return Scaffold(
         body: SafeArea(
           child: ErrorView(
-            message: l10n.contentLoadError,
+            message: error is UnsupportedSchemaException
+                ? l10n.errorContentVersion
+                : l10n.contentLoadError,
+            technicalDetails: kDebugMode ? '$error' : null,
             onRetry: () => unawaited(_start()),
           ),
         ),

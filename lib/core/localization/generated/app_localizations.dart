@@ -591,6 +591,54 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Open-source licenses'**
   String get aboutLicenses;
+
+  /// A Surah is not bundled or not yet approved for this build.
+  ///
+  /// In en, this message translates to:
+  /// **'This Surah\'s content is not available yet.'**
+  String get errorSurahUnavailable;
+
+  /// A content file could not be read (malformed or invalid).
+  ///
+  /// In en, this message translates to:
+  /// **'This content could not be read. Please update or reinstall the app.'**
+  String get errorContentInvalid;
+
+  /// A content file uses a newer schema than this app supports.
+  ///
+  /// In en, this message translates to:
+  /// **'This content needs a newer version of the app.'**
+  String get errorContentVersion;
+
+  /// Shown instead of text that has no translation in the current language (no fallback to another language).
+  ///
+  /// In en, this message translates to:
+  /// **'Not yet available in this language.'**
+  String get translationUnavailable;
+
+  /// Notice on content with status draft or under review.
+  ///
+  /// In en, this message translates to:
+  /// **'NOT YET REVIEWED: this content is a draft and has not been verified by a qualified scholar.'**
+  String get unverifiedContentBanner;
+
+  /// Note on a Surah row whose content cannot be opened in this build.
+  ///
+  /// In en, this message translates to:
+  /// **'In preparation'**
+  String get contentInPreparation;
+
+  /// Location in a Tafsir book.
+  ///
+  /// In en, this message translates to:
+  /// **'vol. {volume}, p. {page}'**
+  String sourceLocationVolumePage(int volume, int page);
+
+  /// Page in a Tafsir book (single volume).
+  ///
+  /// In en, this message translates to:
+  /// **'p. {page}'**
+  String sourceLocationPage(int page);
 }
 
 class _AppLocalizationsDelegate

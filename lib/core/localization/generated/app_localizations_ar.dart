@@ -311,4 +311,35 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get aboutLicenses => 'تراخيص البرمجيات مفتوحة المصدر';
+
+  @override
+  String get errorSurahUnavailable => 'محتوى هذه السورة غير متاح بعد.';
+
+  @override
+  String get errorContentInvalid =>
+      'تعذّرت قراءة هذا المحتوى. يُرجى تحديث التطبيق أو إعادة تثبيته.';
+
+  @override
+  String get errorContentVersion =>
+      'يحتاج هذا المحتوى إلى إصدار أحدث من التطبيق.';
+
+  @override
+  String get translationUnavailable => 'غير متوفر بهذه اللغة بعد.';
+
+  @override
+  String get unverifiedContentBanner =>
+      'لم تتم مراجعته بعد: هذا المحتوى مسودة ولم يتحقق منه عالم مؤهل.';
+
+  @override
+  String get contentInPreparation => 'قيد الإعداد';
+
+  @override
+  String sourceLocationVolumePage(int volume, int page) {
+    return 'ج $volume، ص $page';
+  }
+
+  @override
+  String sourceLocationPage(int page) {
+    return 'ص $page';
+  }
 }

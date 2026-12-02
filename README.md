@@ -2,7 +2,7 @@
 
 Offline Android/iOS app summarising the key teachings (overview, commands, prohibitions) of the 114 Surahs of the Holy Quran in **Somali, Arabic and English**.
 
-> Status: **Phase 2 (project setup)**. All screens are labelled placeholders. No religious content is included yet.
+> Status: **Phase 5 (offline data architecture)**. Screens read bundled JSON sample data (placeholder text). No religious content is included yet.
 > Project documents: [REQUIREMENTS](REQUIREMENTS.md) · [SCREEN_FLOW](SCREEN_FLOW.md) · [DATA_MODEL](DATA_MODEL.md) · [ROADMAP](ROADMAP.md) · [CLAUDE](CLAUDE.md) · [PROJECT_SETUP_REPORT](PROJECT_SETUP_REPORT.md)
 
 ## Principles
@@ -46,6 +46,14 @@ flutter analyze
 flutter test
 ```
 ```powershell
+dart run scripts/validate_content.dart
+```
+```powershell
+dart run scripts/validate_content.dart --production
+```
+(Content validation: development mode allows labelled placeholder data; production mode is the release gate. See DATA_MODEL.md §7.)
+
+```powershell
 flutter test integration_test
 ```
 (The integration test needs a running emulator or device.)
@@ -62,9 +70,9 @@ lib/
   main.dart          bootstrap (prefs → controller → app)
   app/               root widget, routes, AppScope (dependency access)
   core/              constants, theme (placeholder), utils, localization (ARB + Somali fallback), shared widgets
-  data/              models, repositories (settings), services (asset JSON loader)
+  data/              pure-Dart models + validator, LocalJsonService, repositories
   features/          splash, language, surah_list, surah_details, search, settings, about
-assets/data/         bundled JSON (currently only a setup-check placeholder)
+assets/data/         bundled content: metadata.json, surah_index.json, surahs/NNN.json (4 sample Surahs)
 assets/fonts/        bundled Inter + Noto Arabic fonts and OFL licenses
 assets/icons|images/ reserved
 test/                unit + widget tests

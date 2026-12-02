@@ -67,12 +67,17 @@ class ErrorView extends StatelessWidget {
     this.title,
     this.onRetry,
     this.retryLabel,
+    this.technicalDetails,
   });
 
   final String? title;
   final String message;
   final VoidCallback? onRetry;
   final String? retryLabel;
+
+  /// Developer-only detail (pass it only in debug builds). Shown small and
+  /// selectable under the message; never pass it in release builds.
+  final String? technicalDetails;
 
   @override
   Widget build(BuildContext context) {
@@ -82,6 +87,7 @@ class ErrorView extends StatelessWidget {
       iconColor: context.colors.error,
       title: title ?? l10n.errorTitle,
       message: message,
+      details: technicalDetails,
       action: onRetry == null
           ? null
           : AppPrimaryButton(
@@ -99,6 +105,7 @@ class _StateLayout extends StatelessWidget {
     required this.title,
     required this.message,
     this.action,
+    this.details,
   });
 
   final IconData icon;
@@ -106,6 +113,7 @@ class _StateLayout extends StatelessWidget {
   final String title;
   final String message;
   final Widget? action;
+  final String? details;
 
   @override
   Widget build(BuildContext context) {
@@ -137,6 +145,15 @@ class _StateLayout extends StatelessWidget {
               if (action != null) ...[
                 const SizedBox(height: AppSpacing.lg),
                 action!,
+              ],
+              if (details != null) ...[
+                const SizedBox(height: AppSpacing.lg),
+                SelectableText(
+                  details!,
+                  textDirection: TextDirection.ltr,
+                  textAlign: TextAlign.center,
+                  style: type.reference.copyWith(fontFamily: 'monospace'),
+                ),
               ],
             ],
           ),

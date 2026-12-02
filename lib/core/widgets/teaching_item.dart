@@ -20,13 +20,24 @@ class TeachingItem extends StatelessWidget {
     required this.text,
     required this.kind,
     required this.verses,
+    this.title,
     this.sources = const [],
     this.highlighted = false,
+    this.textIsNotice = false,
   });
 
   /// 1-based position in its section.
   final int index;
+
+  /// Optional short heading shown above [text].
+  final String? title;
+
+  /// Explanation text (or a notice such as "not yet available in this
+  /// language" when [textIsNotice] is true).
   final String text;
+
+  /// Renders [text] as a muted notice instead of reading text.
+  final bool textIsNotice;
   final TeachingKind kind;
   final List<VerseRange> verses;
   final List<String> sources;
@@ -71,7 +82,19 @@ class TeachingItem extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(text, style: type.teaching),
+                if (title != null) ...[
+                  Text(
+                    title!,
+                    style: type.teaching.copyWith(fontWeight: FontWeight.w600),
+                  ),
+                  const SizedBox(height: AppSpacing.xxs),
+                ],
+                Text(
+                  text,
+                  style: textIsNotice
+                      ? type.supporting.copyWith(fontStyle: FontStyle.italic)
+                      : type.teaching,
+                ),
                 const SizedBox(height: AppSpacing.xs),
                 Wrap(
                   spacing: AppSpacing.sm,

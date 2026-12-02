@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
@@ -12,7 +13,7 @@ import '../../core/widgets/content_notice.dart';
 import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/state_views.dart';
 import '../../core/widgets/surah_list_item.dart';
-import '../../data/models/surah.dart';
+import '../../data/models/surah_summary.dart';
 import 'surah_formatting.dart';
 
 /// Home: a compact list of Surahs (SCREEN_FLOW.md §2.3). The list itself is
@@ -66,11 +67,20 @@ class _SurahListScreenState extends State<SurahListScreen> {
           future: _surahs,
           builder: (context, snapshot) {
             if (snapshot.hasError) {
-              return ErrorView(message: l10n.contentLoadError, onRetry: _retry);
+              return ErrorView(
+                message: l10n.contentLoadError,
+                technicalDetails: kDebugMode ? '${snapshot.error}' : null,
+                onRetry: _retry,
+              );
             }
             final surahs = snapshot.data;
             if (surahs == null) return const LoadingView();
             if (surahs.isEmpty) return EmptyView(message: l10n.emptyTitle);
+            final repository = AppScope.of(context).surahRepository;
+            // Shown until the full, verified collection is bundled.
+            final showNotice =
+                surahs.length < kSurahCount ||
+                surahs.any((s) => !s.status.isVerified);
 
             return ListView.separated(
               padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.xl),
@@ -79,6 +89,9 @@ class _SurahListScreenState extends State<SurahListScreen> {
                   index == 0 ? const SizedBox.shrink() : const _RowDivider(),
               itemBuilder: (context, index) {
                 if (index == 0) {
+                  if (!showNotice) {
+                    return const SizedBox(height: AppSpacing.xs);
+                  }
                   return Padding(
                     padding: const EdgeInsetsDirectional.only(
                       top: AppSpacing.xs,
@@ -97,9 +110,14 @@ class _SurahListScreenState extends State<SurahListScreen> {
                   child: SurahListItem(
                     key: ValueKey('surah-${surah.number}'),
                     number: surah.number,
-                    name: surah.names.of(language),
-                    arabicName: surah.names.ar,
+                    name: surahName(surah, language),
+                    arabicName: surah.names.ar ?? '',
                     metadata: surahMetadata(l10n, surah),
+                    // Release builds cannot open unverified content.
+                    trailingNote:
+                        repository.allowsUnverified || surah.status.isVerified
+                        ? null
+                        : l10n.contentInPreparation,
                     onTap: () => Navigator.of(context).pushNamed(
                       AppRoutes.surah,
                       arguments: SurahRouteArgs(number: surah.number),

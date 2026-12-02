@@ -304,4 +304,36 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutLicenses => 'Open-source licenses';
+
+  @override
+  String get errorSurahUnavailable =>
+      'This Surah\'s content is not available yet.';
+
+  @override
+  String get errorContentInvalid =>
+      'This content could not be read. Please update or reinstall the app.';
+
+  @override
+  String get errorContentVersion =>
+      'This content needs a newer version of the app.';
+
+  @override
+  String get translationUnavailable => 'Not yet available in this language.';
+
+  @override
+  String get unverifiedContentBanner =>
+      'NOT YET REVIEWED: this content is a draft and has not been verified by a qualified scholar.';
+
+  @override
+  String get contentInPreparation => 'In preparation';
+
+  @override
+  String sourceLocationVolumePage(int volume, int page) {
+    return 'vol. $volume, p. $page';
+  }
+
+  @override
+  String sourceLocationPage(int page) {
+    return 'p. $page';
+  }
 }

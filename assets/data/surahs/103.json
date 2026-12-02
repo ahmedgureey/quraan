@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "id": "103",
+  "number": 103,
+  "names": {
+    "so": "Al-Casr",
+    "ar": "العصر",
+    "en": "Al-Asr"
+  },
+  "revelation": "makki",
+  "ayahCount": 3,
+  "overview": {
+    "text": {
+      "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
+      "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
+      "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+    },
+    "references": [
+      {
+        "sourceId": "sample",
+        "surah": 103,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": null,
+        "edition": null,
+        "status": "placeholder"
+      }
+    ]
+  },
+  "commands": [
+    {
+      "id": "103-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "title": {
+        "so": "Amar tusaale 1 (ku-meel-gaar)",
+        "ar": "أمر تجريبي 1 (مؤقت)",
+        "en": "Sample command 1 (placeholder)"
+      },
+      "explanation": {
+        "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
+        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
+        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sample",
+          "surah": 103,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": null,
+          "edition": null,
+          "status": "placeholder"
+        }
+      ],
+      "verification": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "103-c02",
+      "order": 2,
+      "type": "explicit_command",
+      "title": {
+        "so": "Amar tusaale 2 (ku-meel-gaar)",
+        "ar": "أمر تجريبي 2 (مؤقت)",
+        "en": "Sample command 2 (placeholder)"
+      },
+      "explanation": {
+        "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
+        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
+        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "sample",
+          "surah": 103,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": null,
+          "edition": null,
+          "status": "placeholder"
+        }
+      ],
+      "verification": {
+        "status": "draft"
+      }
+    }
+  ],
+  "prohibitions": [],
+  "verification": {
+    "status": "draft",
+    "aiAssisted": false,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "translations": {
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    }
+  }
+}

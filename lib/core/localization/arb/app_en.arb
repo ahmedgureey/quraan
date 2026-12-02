@@ -370,5 +370,50 @@
   "aboutLicenses": "Open-source licenses",
   "@aboutLicenses": {
     "description": "About: button opening open-source licenses."
+  },
+  "errorSurahUnavailable": "This Surah's content is not available yet.",
+  "@errorSurahUnavailable": {
+    "description": "A Surah is not bundled or not yet approved for this build."
+  },
+  "errorContentInvalid": "This content could not be read. Please update or reinstall the app.",
+  "@errorContentInvalid": {
+    "description": "A content file could not be read (malformed or invalid)."
+  },
+  "errorContentVersion": "This content needs a newer version of the app.",
+  "@errorContentVersion": {
+    "description": "A content file uses a newer schema than this app supports."
+  },
+  "translationUnavailable": "Not yet available in this language.",
+  "@translationUnavailable": {
+    "description": "Shown instead of text that has no translation in the current language (no fallback to another language)."
+  },
+  "unverifiedContentBanner": "NOT YET REVIEWED: this content is a draft and has not been verified by a qualified scholar.",
+  "@unverifiedContentBanner": {
+    "description": "Notice on content with status draft or under review."
+  },
+  "contentInPreparation": "In preparation",
+  "@contentInPreparation": {
+    "description": "Note on a Surah row whose content cannot be opened in this build."
+  },
+  "sourceLocationVolumePage": "vol. {volume}, p. {page}",
+  "@sourceLocationVolumePage": {
+    "description": "Location in a Tafsir book.",
+    "placeholders": {
+      "volume": {
+        "type": "int"
+      },
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "sourceLocationPage": "p. {page}",
+  "@sourceLocationPage": {
+    "description": "Page in a Tafsir book (single volume).",
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
   }
 }

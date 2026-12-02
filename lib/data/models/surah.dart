@@ -1,98 +1,85 @@
-import 'package:flutter/foundation.dart';
+import 'content_metadata.dart';
+import 'json_reader.dart';
+import 'localized_text.dart';
+import 'reference.dart';
+import 'surah_summary.dart';
+import 'teaching.dart';
+import 'verification.dart';
 
-import '../../core/constants/app_constants.dart';
+/// General overview of a Surah with its supporting references.
+final class Overview {
+  const Overview({required this.text, required this.references});
 
-/// Text in the three supported languages.
-@immutable
-final class LocalizedText {
-  const LocalizedText({required this.so, required this.ar, required this.en});
+  factory Overview.fromJson(Object? json, String path) {
+    final r = JsonReader(json, path);
+    return Overview(
+      text: LocalizedText.fromJson(r.raw('text'), '$path.text'),
+      references: r.list('references', TafsirReference.fromJson),
+    );
+  }
 
-  final String so;
-  final String ar;
-  final String en;
-
-  String of(AppLanguage language) => switch (language) {
-    AppLanguage.so => so,
-    AppLanguage.ar => ar,
-    AppLanguage.en => en,
-  };
-
-  Iterable<String> get all => [so, ar, en];
-}
-
-enum RevelationType { makki, madani }
-
-/// Explicit = stated by the verses; derived = lesson drawn by Tafsir.
-/// See DATA_MODEL.md §5.2.
-enum TeachingType { explicit, derived }
-
-/// A verse-number reference (never verse text).
-@immutable
-final class VerseRef {
-  const VerseRef(this.from, [int? to]) : to = to ?? from;
-
-  final int from;
-  final int to;
-}
-
-@immutable
-final class Teaching {
-  const Teaching({
-    required this.id,
-    required this.type,
-    required this.text,
-    required this.verses,
-    this.sources = const [],
-  });
-
-  final String id;
-  final TeachingType type;
+  /// Paragraphs separated by a blank line.
   final LocalizedText text;
-  final List<VerseRef> verses;
-  final List<LocalizedText> sources;
+  final List<TafsirReference> references;
 }
 
-/// What the Surah list and search need.
-@immutable
-final class SurahSummary {
-  const SurahSummary({
+/// A full Surah file (assets/data/surahs/NNN.json), schema version 1.
+/// See DATA_MODEL.md §5 for the JSON shape.
+final class Surah {
+  const Surah({
+    required this.id,
     required this.number,
     required this.names,
     required this.revelation,
     required this.ayahCount,
+    required this.overview,
+    required this.commands,
+    required this.prohibitions,
+    required this.verification,
   });
 
-  final int number;
+  factory Surah.fromJson(Object? json, String path) {
+    final r = JsonReader(json, path);
+    checkSchemaVersion(r);
+    List<Teaching> section(String key, {required bool commands}) {
+      final items = r.list(
+        key,
+        (v, p) => Teaching.fromJson(v, p, commandSection: commands),
+      );
+      return items..sort((a, b) => a.order.compareTo(b.order));
+    }
 
-  /// `names.ar` is the Arabic name; `so`/`en` are transliterations.
+    return Surah(
+      id: r.string('id'),
+      number: r.integer('number'),
+      names: LocalizedText.fromJson(r.raw('names'), '$path.names'),
+      revelation: r.enumValue('revelation', RevelationType.byJson),
+      ayahCount: r.integer('ayahCount'),
+      overview: Overview.fromJson(r.raw('overview'), '$path.overview'),
+      commands: section('commands', commands: true),
+      prohibitions: section('prohibitions', commands: false),
+      verification: Verification.fromJson(
+        r.raw('verification'),
+        '$path.verification',
+      ),
+    );
+  }
+
+  final String id;
+  final int number;
   final LocalizedText names;
   final RevelationType revelation;
   final int ayahCount;
-}
+  final Overview overview;
 
-/// Everything shown on the Surah details screen.
-///
-/// Temporary in-memory shape for Phase 4. The final JSON-backed model
-/// (DATA_MODEL.md §11) replaces it in the data-layer phase.
-@immutable
-final class SurahDetail {
-  const SurahDetail({
-    required this.summary,
-    required this.overview,
-    required this.overviewSources,
-    required this.commands,
-    required this.prohibitions,
-    required this.isSample,
-  });
-
-  final SurahSummary summary;
-
-  /// Paragraphs separated by a blank line.
-  final LocalizedText overview;
-  final List<LocalizedText> overviewSources;
+  /// Commands and guidance, 0–10, in display order.
   final List<Teaching> commands;
-  final List<Teaching> prohibitions;
 
-  /// True for placeholder content; the UI then shows a sample-content notice.
-  final bool isSample;
+  /// Prohibitions and warnings, 0–10, in display order.
+  final List<Teaching> prohibitions;
+  final Verification verification;
+
+  VerificationStatus get status => verification.status;
+
+  Iterable<Teaching> get teachings => [...commands, ...prohibitions];
 }

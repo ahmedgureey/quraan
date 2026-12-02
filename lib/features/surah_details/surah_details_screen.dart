@@ -1,6 +1,8 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
+import '../../app/content_error_message.dart';
 import '../../app/routes.dart';
 import '../../core/constants/app_constants.dart';
 import '../../core/localization/generated/app_localizations.dart';
@@ -17,11 +19,17 @@ import '../../core/widgets/section_header.dart';
 import '../../core/widgets/state_views.dart';
 import '../../core/widgets/surah_number_badge.dart';
 import '../../core/widgets/teaching_item.dart';
+import '../../data/models/content_metadata.dart';
+import '../../data/models/reference.dart';
 import '../../data/models/surah.dart';
+import '../../data/models/surah_summary.dart';
+import '../../data/models/teaching.dart';
+import '../../data/models/verification.dart';
 import '../surah_list/surah_formatting.dart';
 
 /// The main reading screen (SCREEN_FLOW.md §2.4): header, then Overview,
 /// Commands and Prohibitions as one continuous scroll. Never shows verse text.
+/// All content comes from the repository; this screen never parses JSON.
 class SurahDetailsScreen extends StatefulWidget {
   const SurahDetailsScreen({super.key, required this.args});
 
@@ -31,8 +39,15 @@ class SurahDetailsScreen extends StatefulWidget {
   State<SurahDetailsScreen> createState() => _SurahDetailsScreenState();
 }
 
+/// Everything the screen needs, loaded together.
+typedef _DetailsData = ({
+  Surah surah,
+  List<SurahSummary> all,
+  Map<String, TafsirSource> sources,
+});
+
 class _SurahDetailsScreenState extends State<SurahDetailsScreen> {
-  Future<(SurahDetail?, List<SurahSummary>)>? _data;
+  Future<_DetailsData>? _data;
 
   @override
   void didChangeDependencies() {
@@ -40,45 +55,61 @@ class _SurahDetailsScreenState extends State<SurahDetailsScreen> {
     _data ??= _load();
   }
 
-  Future<(SurahDetail?, List<SurahSummary>)> _load() async {
+  Future<_DetailsData> _load() async {
     final repository = AppScope.of(context).surahRepository;
-    return (
-      await repository.surah(widget.args.number),
-      await repository.listSurahs(),
-    );
+    final surah = await repository.surah(widget.args.number);
+    final all = await repository.listSurahs();
+    final ids = {
+      for (final r in surah.overview.references) r.sourceId,
+      for (final t in surah.teachings)
+        for (final r in t.references) r.sourceId,
+    };
+    final sources = <String, TafsirSource>{};
+    for (final id in ids) {
+      final source = await repository.source(id);
+      if (source != null) sources[id] = source;
+    }
+    return (surah: surah, all: all, sources: sources);
   }
+
+  void _retry() => setState(() => _data = _load());
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    return FutureBuilder<(SurahDetail?, List<SurahSummary>)>(
+    return FutureBuilder<_DetailsData>(
       future: _data,
       builder: (context, snapshot) {
-        final data = snapshot.data;
-        final detail = data?.$1;
-        if (snapshot.hasError || (data != null && detail == null)) {
+        final error = snapshot.error;
+        if (error != null) {
           return Scaffold(
             appBar: const AppTopBar(title: ''),
-            body: SafeArea(child: ErrorView(message: l10n.surahNotFound)),
+            body: SafeArea(
+              child: ErrorView(
+                message: contentErrorMessage(l10n, error),
+                technicalDetails: kDebugMode ? '$error' : null,
+                onRetry: _retry,
+              ),
+            ),
           );
         }
-        if (detail == null) {
+        final data = snapshot.data;
+        if (data == null) {
           return const Scaffold(
             appBar: AppTopBar(title: ''),
             body: LoadingView(),
           );
         }
-        return _DetailsView(detail: detail, all: data!.$2);
+        return _DetailsView(data: data);
       },
     );
   }
 }
 
 class _DetailsView extends StatelessWidget {
-  const _DetailsView({required this.detail, required this.all});
+  const _DetailsView({required this.data});
 
-  final SurahDetail detail;
-  final List<SurahSummary> all;
+  final _DetailsData data;
 
   @override
   Widget build(BuildContext context) {
@@ -86,15 +117,26 @@ class _DetailsView extends StatelessWidget {
     final language = AppLanguage.fromCode(
       Localizations.localeOf(context).languageCode,
     )!;
-    final summary = detail.summary;
-    final name = summary.names.of(language);
-    final index = all.indexWhere((s) => s.number == summary.number);
+    final surah = data.surah;
+    final all = data.all;
+    final index = all.indexWhere((s) => s.number == surah.number);
+    final summary = index >= 0 ? all[index] : null;
+    final name = surah.names.of(language) ?? surah.names.ar ?? surah.id;
     final previous = index > 0 ? all[index - 1] : null;
     final next = index >= 0 && index < all.length - 1 ? all[index + 1] : null;
 
-    List<String> sourceNames(List<LocalizedText> sources) => [
-      for (final s in sources) s.of(language),
+    List<String> sourceLabels(Iterable<TafsirReference> refs) => [
+      for (final r in refs)
+        referenceLabel(l10n, r, data.sources[r.sourceId], language),
     ];
+
+    final overviewText = surah.overview.text.of(language);
+    final notice = switch (surah.status) {
+      VerificationStatus.placeholder => l10n.sampleContentBanner,
+      VerificationStatus.draft ||
+      VerificationStatus.underReview => l10n.unverifiedContentBanner,
+      VerificationStatus.verified => null,
+    };
 
     return Scaffold(
       appBar: AppTopBar(title: name, showDivider: true),
@@ -111,13 +153,17 @@ class _DetailsView extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   _Header(
+                    surah: surah,
                     summary: summary,
                     name: name,
                     showArabic: language != AppLanguage.ar,
                   ),
-                  if (detail.isSample) ...[
+                  if (notice != null) ...[
                     const SizedBox(height: AppSpacing.lg),
-                    ContentNotice(message: l10n.sampleContentBanner),
+                    ContentNotice(
+                      key: const ValueKey('content-status-notice'),
+                      message: notice,
+                    ),
                   ],
                   const SizedBox(height: AppSpacing.xl),
 
@@ -127,14 +173,17 @@ class _DetailsView extends StatelessWidget {
                     icon: AppIcons.overview,
                     title: l10n.sectionOverview,
                   ),
-                  ReadingBlock(
-                    paragraphs: detail.overview.of(language).split('\n\n'),
-                    footer: detail.overviewSources.isEmpty
-                        ? null
-                        : SourcesDisclosure(
-                            sources: sourceNames(detail.overviewSources),
-                          ),
-                  ),
+                  if (overviewText == null)
+                    _Notice(l10n.translationUnavailable)
+                  else
+                    ReadingBlock(
+                      paragraphs: overviewText.split('\n\n'),
+                      footer: surah.overview.references.isEmpty
+                          ? null
+                          : SourcesDisclosure(
+                              sources: sourceLabels(surah.overview.references),
+                            ),
+                    ),
                   const _SectionDivider(),
 
                   // 2 — Commands and guidance
@@ -142,9 +191,9 @@ class _DetailsView extends StatelessWidget {
                     sectionKey: const ValueKey('section-commands'),
                     icon: AppIcons.commands,
                     title: l10n.sectionCommands,
-                    items: detail.commands,
+                    items: surah.commands,
                     language: language,
-                    sourceNames: sourceNames,
+                    sourceLabels: sourceLabels,
                   ),
                   const _SectionDivider(),
 
@@ -153,9 +202,9 @@ class _DetailsView extends StatelessWidget {
                     sectionKey: const ValueKey('section-prohibitions'),
                     icon: AppIcons.prohibitions,
                     title: l10n.sectionProhibitions,
-                    items: detail.prohibitions,
+                    items: surah.prohibitions,
                     language: language,
-                    sourceNames: sourceNames,
+                    sourceLabels: sourceLabels,
                   ),
 
                   if (previous != null || next != null) ...[
@@ -178,12 +227,14 @@ class _DetailsView extends StatelessWidget {
 
 class _Header extends StatelessWidget {
   const _Header({
+    required this.surah,
     required this.summary,
     required this.name,
     required this.showArabic,
   });
 
-  final SurahSummary summary;
+  final Surah surah;
+  final SurahSummary? summary;
   final String name;
   final bool showArabic;
 
@@ -191,29 +242,32 @@ class _Header extends StatelessWidget {
   Widget build(BuildContext context) {
     final type = context.typography;
     final l10n = AppLocalizations.of(context);
+    final arabic = surah.names.ar;
     return Column(
       children: [
-        SurahNumberBadge(number: summary.number, size: 56),
+        SurahNumberBadge(number: surah.number, size: 56),
         const SizedBox(height: AppSpacing.md),
         Semantics(
           header: true,
           child: Text(name, style: type.pageTitle, textAlign: TextAlign.center),
         ),
-        if (showArabic) ...[
+        if (showArabic && arabic != null) ...[
           const SizedBox(height: AppSpacing.xxs),
           Text(
-            summary.names.ar,
+            arabic,
             style: type.surahNameArabic.copyWith(fontSize: 26),
             textDirection: TextDirection.rtl,
             textAlign: TextAlign.center,
           ),
         ],
-        const SizedBox(height: AppSpacing.xs),
-        Text(
-          surahMetadata(l10n, summary),
-          style: type.supporting,
-          textAlign: TextAlign.center,
-        ),
+        if (summary != null) ...[
+          const SizedBox(height: AppSpacing.xs),
+          Text(
+            surahMetadata(l10n, summary!),
+            style: type.supporting,
+            textAlign: TextAlign.center,
+          ),
+        ],
       ],
     );
   }
@@ -226,7 +280,7 @@ class _TeachingSection extends StatelessWidget {
     required this.title,
     required this.items,
     required this.language,
-    required this.sourceNames,
+    required this.sourceLabels,
   });
 
   final Key sectionKey;
@@ -234,7 +288,7 @@ class _TeachingSection extends StatelessWidget {
   final String title;
   final List<Teaching> items;
   final AppLanguage language;
-  final List<String> Function(List<LocalizedText>) sourceNames;
+  final List<String> Function(Iterable<TafsirReference>) sourceLabels;
 
   @override
   Widget build(BuildContext context) {
@@ -249,30 +303,41 @@ class _TeachingSection extends StatelessWidget {
           countLabel: l10n.itemCount(items.length),
         ),
         if (items.isEmpty)
-          Padding(
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: AppSpacing.xs,
-            ),
-            child: Text(
-              l10n.emptySection,
-              style: context.typography.supporting,
-            ),
-          )
+          _Notice(l10n.emptySection)
         else
-          for (final (i, t) in items.indexed)
-            TeachingItem(
-              key: ValueKey(t.id),
-              index: i + 1,
-              text: t.text.of(language),
-              kind: t.type == TeachingType.explicit
-                  ? TeachingKind.explicit
-                  : TeachingKind.derived,
-              verses: [for (final v in t.verses) VerseRange(v.from, v.to)],
-              sources: sourceNames(t.sources),
-            ),
+          for (final (i, t) in items.indexed) _teaching(l10n, i, t),
       ],
     );
   }
+
+  Widget _teaching(AppLocalizations l10n, int i, Teaching t) {
+    final explanation = t.explanation.of(language);
+    return TeachingItem(
+      key: ValueKey(t.id),
+      index: i + 1,
+      title: t.title.of(language),
+      // A missing translation is shown as missing, never replaced by
+      // another language.
+      text: explanation ?? l10n.translationUnavailable,
+      textIsNotice: explanation == null,
+      kind: t.type.isExplicit ? TeachingKind.explicit : TeachingKind.derived,
+      verses: t.verses,
+      sources: sourceLabels(t.references),
+    );
+  }
+}
+
+/// Muted explanatory line (empty section, missing translation).
+class _Notice extends StatelessWidget {
+  const _Notice(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsetsDirectional.symmetric(horizontal: AppSpacing.xs),
+    child: Text(text, style: context.typography.supporting),
+  );
 }
 
 /// Subtle separation between the three reading sections.
@@ -314,7 +379,7 @@ class _PrevNext extends StatelessWidget {
                   key: const ValueKey('surah-previous'),
                   icon: AppIcons.previous,
                   label:
-                      '${l10n.previousSurah}\n${previous!.names.of(language)}',
+                      '${l10n.previousSurah}\n${surahName(previous!, language)}',
                   onPressed: () => _open(context, previous!),
                 ),
         ),
@@ -331,7 +396,7 @@ class _PrevNext extends StatelessWidget {
                     children: [
                       Flexible(
                         child: Text(
-                          '${l10n.nextSurah}\n${next!.names.of(language)}',
+                          '${l10n.nextSurah}\n${surahName(next!, language)}',
                           textAlign: TextAlign.center,
                         ),
                       ),

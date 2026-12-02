@@ -1,305 +1,262 @@
 # DATA_MODEL — Hanuunka Quraanka
 
-> Status: **Phase 1 draft — awaiting owner approval.** Schema version proposed: **1**.
-> All examples below use **placeholder text**. They are illustrative structure only and contain **no religious content**.
+> Status: **Implemented in Phase 5** (schema version **1**). Last updated: 2026-12-02.
+> Code: `lib/data/` (models, service, repository, validator) · Content: `assets/data/` · Validator CLI: `scripts/validate_content.dart`.
+> Examples below are **structure only, not religious content**.
 
 ## 1. Storage overview
 
-| Data | Format | Location | Mutable at runtime? |
-|------|--------|----------|---------------------|
-| Surah metadata (names, ayah counts, revelation type) | JSON | `assets/data/surah_meta.json` | No |
-| Content index (list + status + content version) | JSON | `assets/data/index.json` | No |
-| Per-Surah teachings | JSON, one file per Surah | `assets/data/surahs/001.json` … `114.json` | No |
-| Tafsir source register | JSON | `assets/data/sources.json` | No |
-| UI strings | ARB (gen-l10n) | `lib/core/localization/arb/app_{so,ar,en}.arb` | No |
-| User settings | key-value | `shared_preferences` | Yes |
+| Data | Format | Location | Loaded |
+|------|--------|----------|--------|
+| Dataset metadata and Tafsir source register | JSON | `assets/data/metadata.json` | lazily, when a reference is first shown |
+| Surah index (list, search, availability) | JSON | `assets/data/surah_index.json` | at start-up (small) |
+| Per-Surah content | JSON, one file per Surah | `assets/data/surahs/001.json` … `114.json` | on demand, LRU-cached |
+| UI strings | ARB (gen-l10n) | `lib/core/localization/arb/app_{so,ar,en}.arb` | compiled in |
+| User settings | key-value | `shared_preferences` | at start-up |
 
-**Why one file per Surah:** reviewers work on Surahs independently, git diffs stay small, the app loads Surahs lazily, and one corrupt file can't break the others.
+- **No database of any kind** (no SQLite, Hive, Isar, ObjectBox), no backend, no remote fetching (CLAUDE.md §1). A static test (`test/unit/offline_guard_test.dart`) fails if network APIs or database/backend packages appear.
+- **One file per Surah**: reviewers work independently, diffs stay small, files load lazily, and a broken file only affects one Surah.
+- Phase 5 bundles **4 sample Surahs** (1, 2, 103, 112) with labelled placeholder text. The complete 114-entry index is populated in Phase 6.
 
-No database is used (constraint C-05). The total content size is expected to be well under 5 MB, so in-memory loading is fine.
+## 2. Conventions
 
-## 2. Common conventions
+- UTF-8 without BOM, LF, 2-space indent, `camelCase` keys. Arabic is stored as real characters (not `\u` escapes).
+- **Surah ID** = zero-padded number: `"001"` … `"114"`.
+- **Teaching ID** = `NNN-cNN` (commands) or `NNN-pNN` (prohibitions), e.g. `002-c03`. IDs are stable and never reused.
+- **LocalizedText** = `{"so": …, "ar": …, "en": …}`. All three keys are **required** (structure stays aligned); a value may be `null` or `""` = *not translated yet*. The app never falls back to another language for content; it shows "not yet available in this language". Surah names fall back to the canonical Arabic name.
+- **Verse references are numbers only.** No Quranic verse text is stored for display. The validator warns on heavily vocalised Arabic (`POSSIBLE_VERSE_TEXT`).
+- Every file carries `"schemaVersion": 1`. Any other value is rejected (`UnsupportedSchemaException` in the app, `UNSUPPORTED_SCHEMA` in the validator).
 
-- Encoding: UTF-8, no BOM, LF line endings, 2-space indent. Keys are `camelCase`.
-- **Localized text** is always an object with exactly these keys: `{ "so": "...", "ar": "...", "en": "..." }`. An empty string is invalid. Dev builds may contain `null` for a translation that doesn't exist yet. Release validation rejects `null`.
-- **IDs** are stable, lowercase, and never reused:
-  - Surah ID: `"s001"` … `"s114"`
-  - Item ID: `"s002-c01"` (command), `"s002-p03"` (prohibition). Order numbers are 2 digits.
-  - Source ID: `"saadi"`, `"ibn-kathir"`, `"muyassar"`, `"mukhtasar"`.
-- Dates: ISO 8601 `YYYY-MM-DD`.
-- **No Quranic verse text anywhere** in content files. Verse references are numbers only.
-
-## 3. `surah_meta.json`
-
-The canonical metadata. It must be compiled from a recognised standard (for example the Tanzil Quran metadata, Hafs numbering) and checked by a reviewer. **It must not be typed from memory.** The total ayah count must equal **6,236**.
+## 3. `metadata.json`
 
 ```json
 {
   "schemaVersion": 1,
+  "contentVersion": "2026.12.02-sample",
+  "languages": ["so", "ar", "en"],
   "numberingStandard": "hafs",
-  "metaSource": "Name and version of the reference this file was compiled from",
-  "surahs": [
-    {
-      "id": "s001",
-      "number": 1,
-      "ayahCount": 0,
-      "revelationType": "makki",
-      "names": {
-        "ar": "<Arabic name>",
-        "so": "<Somali name/transliteration>",
-        "en": "<English transliteration>"
-      },
-      "nameMeaning": { "so": "...", "ar": "...", "en": "..." }
-    }
-  ]
-}
-```
-
-| Field | Type | Rules |
-|-------|------|-------|
-| `id` | string | `^s\d{3}$`, unique, matches `number` |
-| `number` | int | 1–114, unique, array strictly ascending with no gaps |
-| `ayahCount` | int | ≥ 3; sum over all = 6236 |
-| `revelationType` | enum | `makki` \| `madani` (follows the chosen mushaf convention; note that classifications differ for some Surahs) |
-| `names` | LocalizedText | all three required |
-| `nameMeaning` | LocalizedText? | optional |
-
-## 4. `sources.json` — Tafsir source register
-
-```json
-{
-  "schemaVersion": 1,
+  "expectedSurahCount": 114,
   "sources": [
     {
       "id": "saadi",
-      "title": { "ar": "تيسير الكريم الرحمن في تفسير كلام المنان", "so": "Tafsiirka Al-Sacdi", "en": "Tafsir al-Sa'di" },
-      "author": { "ar": "...", "so": "...", "en": "..." },
-      "edition": "Publisher, city, year, edition no. (filled in from the physical/digital copy actually used)",
-      "volumes": 1
+      "title":  {"so": "…", "ar": "…", "en": "Tafsir al-Sa'di"},
+      "author": {"so": "…", "ar": "…", "en": "…"},
+      "edition": null
+    },
+    { "id": "sample", "placeholder": true, "title": {"so": "…", "ar": "…", "en": "Sample source (placeholder)"}, "author": null, "edition": null }
+  ]
+}
+```
+
+| Field | Rules |
+|-------|-------|
+| `languages` | exactly `so`, `ar`, `en` |
+| `expectedSurahCount` | 114 |
+| `sources[].id` | one of `saadi`, `ibn-kathir`, `muyassar`, `mukhtasar`, plus the development-only `sample` |
+| `sources[].placeholder` | `true` only for `sample`, which may be cited only by **unverified** content in development |
+| `sources[].edition` | publisher, place and year of the copy reviewers actually used. **Required for production** (blocker B-03) |
+
+## 4. `surah_index.json`
+
+Lightweight list used by the Surah list, search and availability checks, **without loading any Surah file**.
+
+```json
+{
+  "schemaVersion": 1,
+  "surahs": [
+    {
+      "id": "001", "number": 1,
+      "names": {"so": "Al-Faatixah", "ar": "الفاتحة", "en": "Al-Fatihah"},
+      "revelation": "makki", "ayahCount": 7,
+      "path": "surahs/001.json",
+      "status": "placeholder"
     }
   ]
 }
 ```
 
-Allowed source IDs (closed list, extended only with owner approval): `saadi`, `ibn-kathir`, `muyassar`, `mukhtasar`.
-Edition fields are **mandatory before release** and must describe the copy the reviewers actually used.
+| Field | Rules |
+|-------|-------|
+| `number` | 1–114, unique, **strictly ascending** (canonical order) |
+| `id` | `pad3(number)`, unique |
+| `path` | exactly `surahs/<id>.json`, and the file must exist |
+| `names` | all three required |
+| `ayahCount` | 3–286; production: the 114 counts must sum to **6,236** (Hafs). Must come from a cited reference, never from memory |
+| `revelation` | `makki` \| `madani` |
+| `status` | must equal the Surah file's `verification.status` |
 
-## 5. Per-Surah file `surahs/NNN.json`
+## 5. Surah file `surahs/NNN.json`
 
 ```json
 {
   "schemaVersion": 1,
-  "id": "s002",
+  "id": "002",
   "number": 2,
-  "contentVersion": 3,
+  "names": {"so": "Al-Baqarah", "ar": "البقرة", "en": "Al-Baqarah"},
+  "revelation": "madani",
+  "ayahCount": 286,
   "overview": {
-    "text": {
-      "so": "PLACEHOLDER overview text.",
-      "ar": "نص تجريبي.",
-      "en": "PLACEHOLDER overview text."
-    },
-    "sourceRefs": [
-      { "sourceId": "saadi", "ayahRange": null, "volume": 1, "page": 0, "note": null }
-    ]
+    "text": {"so": "[PLACEHOLDER]", "ar": "[PLACEHOLDER]", "en": "[PLACEHOLDER]"},
+    "references": [ /* TafsirReference */ ]
   },
-  "commands": [
-    {
-      "id": "s002-c01",
-      "order": 1,
-      "teachingType": "explicit",
-      "text": { "so": "PLACEHOLDER", "ar": "تجريبي", "en": "PLACEHOLDER" },
-      "verseRefs": [ { "from": 1, "to": 1 } ],
-      "sourceRefs": [ { "sourceId": "muyassar", "ayahRange": { "from": 1, "to": 1 }, "volume": null, "page": null, "note": null } ]
-    }
-  ],
-  "prohibitions": [
-    {
-      "id": "s002-p01",
-      "order": 1,
-      "teachingType": "derived",
-      "text": { "so": "PLACEHOLDER", "ar": "تجريبي", "en": "PLACEHOLDER" },
-      "verseRefs": [ { "from": 1, "to": 2 } ],
-      "sourceRefs": [ { "sourceId": "saadi", "ayahRange": { "from": 1, "to": 2 }, "volume": null, "page": null, "note": null } ]
-    }
-  ],
-  "emptyNotes": {
-    "commands": null,
-    "prohibitions": null
-  },
+  "commands": [ /* Teaching, 0–10 */ ],
+  "prohibitions": [ /* Teaching, 0–10 */ ],
   "verification": {
-    "status": "draft",
+    "status": "placeholder",
     "aiAssisted": false,
-    "masterLanguage": "ar",
-    "translations": {
-      "so": "pending",
-      "en": "pending"
-    },
-    "history": [
-      {
-        "date": "2026-12-01",
-        "fromStatus": null,
-        "toStatus": "draft",
-        "reviewerId": "R-01",
-        "role": "author",
-        "note": "Initial draft"
-      }
-    ]
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "translations": {"so": "placeholder", "ar": "placeholder", "en": "placeholder"}
   }
 }
 ```
 
-### 5.1 Field reference
+`overview.text` holds paragraphs separated by a blank line (`\n\n`). `id`, `number`, `names`, `revelation`, `ayahCount` and status must match the index entry.
 
-| Path | Type | Required | Rules |
-|------|------|----------|-------|
-| `schemaVersion` | int | yes | equals the app's supported schema version |
-| `id` / `number` | string / int | yes | consistent with the filename and `surah_meta.json` |
-| `contentVersion` | int | yes | ≥ 1, incremented on every content change |
-| `overview.text` | LocalizedText | yes | non-empty; length 150–1500 chars per language (soft limits, warn only) |
-| `overview.sourceRefs` | SourceRef[] | yes | ≥ 1 |
-| `commands` / `prohibitions` | Teaching[] | yes (may be `[]`) | **0–10 items**; `order` is 1..n contiguous; no artificial padding |
-| `Teaching.id` | string | yes | `^s\d{3}-[cp]\d{2}$`; prefix matches the Surah; `c` in commands, `p` in prohibitions; unique globally |
-| `Teaching.teachingType` | enum | yes | `explicit` (stated directly by the wording of the cited verse(s)) \| `derived` (a lesson drawn by the cited Tafsir) |
-| `Teaching.text` | LocalizedText | yes | 1–3 sentences; soft max 300 chars |
-| `Teaching.verseRefs` | VerseRef[] | yes | ≥ 1 |
-| `Teaching.sourceRefs` | SourceRef[] | explicit: recommended ≥ 1; **derived: required ≥ 1** | |
-| `VerseRef.from` / `to` | int | yes | 1 ≤ from ≤ to ≤ `ayahCount` of **this** Surah |
-| `SourceRef.sourceId` | string | yes | must exist in `sources.json` |
-| `SourceRef.ayahRange` | VerseRef? | no | within the Surah's ayah count when present |
-| `SourceRef.volume` / `page` | int? | no | page reference to the edition in `sources.json`. Only filled in after the reviewer has physically confirmed it. Never guessed. |
-| `SourceRef.note` | LocalizedText? or string? | no | short paraphrase note for reviewers; **no verbatim quotations** from Tafsir works |
-| `emptyNotes.commands/prohibitions` | LocalizedText? | no | reviewer-approved explanation shown when the list is empty; falls back to a generic l10n string |
-| `verification` | object | yes | see §6 |
-
-### 5.2 Explicit vs derived
-
-| Type | Meaning | Minimum evidence |
-|------|---------|------------------|
-| `explicit` | The verse's own wording contains the command or prohibition (e.g. an imperative or a direct "do not"), as the cited Tafsir confirms. | verse ref ≥ 1 (source ref strongly recommended) |
-| `derived` | Not stated as a direct command or prohibition. It is a lesson, implication or warning that the cited Tafsir draws from the verse(s). | verse ref ≥ 1 **and** source ref ≥ 1 that discusses that lesson |
-
-Warnings (e.g. descriptions of punishment for a behaviour) count as **prohibitions/warnings**. If they aren't phrased as a direct prohibition, they are `derived`.
-
-## 6. Content verification lifecycle
-
-```
- draft ──┐
-         ├──► source_checked ──► scholar_reviewed ──► translation_reviewed ──► approved
- ai_draft┘          ▲                    ▲                     ▲                  │
-                    └────────────────────┴─────────────────────┴──── any edit ────┘
-                                                                  (returns to draft/ai_draft)
-```
-
-| Status | Meaning | Who sets it | Exit criteria |
-|--------|---------|-------------|---------------|
-| `draft` | Written by a human author from the sources | Author | Every item has refs; validator passes structurally |
-| `ai_draft` | Any part was generated or suggested by AI. `aiAssisted: true` is permanent, even after approval (for audit). | Author | Same as draft. **Treated as unverified, with no exceptions.** |
-| `source_checked` | Every item and overview statement checked against the cited Tafsir at the cited ayāt; refs confirmed; fabricated or unsupported items removed | Source checker (not the author) | Checker signs the history entry |
-| `scholar_reviewed` | A qualified person with Tafsir knowledge confirms correctness, selection ("most important"), explicit/derived classification and wording in the master language | Qualified reviewer | Reviewer signs |
-| `translation_reviewed` | Somali and English translations reviewed against the master for **meaning equivalence** by bilingual reviewers with religious literacy | Translation reviewer(s) | `translations.so` and `translations.en` = `reviewed` |
-| `approved` | Final sign-off; eligible for production | Content lead / owner | All of the above in `history` |
-
-Rules:
-- Any change to text or refs after `source_checked` resets the status to `draft` (or `ai_draft` if AI was involved in the change) and increments `contentVersion`. Changes to typo-level punctuation **also** reset the status, because there are no exceptions to keep the process simple and auditable.
-- `reviewerId` is a pseudonymous ID (`R-01`…). The ID-to-person mapping is kept **outside the repo/app** for privacy, unless consent is given (D-10).
-- Production builds load only `approved` files (FR-V2).
-
-## 7. Validation rules (`tool/validate_content.dart`)
-
-A plain Dart CLI script with no extra dependencies (`dart:io`, `dart:convert`). It is run locally, in CI and by a unit test wrapper.
-
-```
-dart run tool/validate_content.dart            # dev mode: errors + warnings
-dart run tool/validate_content.dart --release  # release gate: stricter
-```
-
-### 7.1 Errors (always fail)
-| Code | Rule |
-|------|------|
-| E01 | File not valid JSON / not UTF-8 |
-| E02 | Missing required field or wrong type |
-| E03 | `schemaVersion` not supported |
-| E04 | Duplicate Surah ID or number; duplicate item ID (global) |
-| E05 | `surah_meta.json` not exactly 114 entries, numbers not 1..114 ascending, or ayah sum ≠ 6236 |
-| E06 | Filename ≠ `number` (e.g. `002.json` must be number 2); `id` ≠ `s` + zero-padded number |
-| E07 | More than 10 commands or 10 prohibitions; `order` not contiguous 1..n |
-| E08 | Item ID prefix/section mismatch |
-| E09 | Verse ref out of range (`from < 1`, `to < from`, `to > ayahCount`) |
-| E10 | `sourceId` not in `sources.json` |
-| E11 | `derived` item without a source ref |
-| E12 | Unknown `teachingType` or `verification.status` |
-| E13 | Localized text has missing or extra language keys, or an empty string |
-| E14 | Status/history inconsistency (latest history `toStatus` ≠ `status`; `approved` without the full chain) |
-| E15 | Index (`index.json`) disagrees with the Surah files (missing file, status mismatch, version mismatch) |
-
-### 7.2 Release-only errors (`--release`)
-| Code | Rule |
-|------|------|
-| R01 | Any of the 114 Surah files missing (unless D-11 allows partial release) |
-| R02 | Any Surah `status` ≠ `approved` |
-| R03 | Any `null` translation; any `translations.*` ≠ `reviewed` |
-| R04 | Any source in `sources.json` lacks `edition` |
-| R05 | Text contains placeholder markers (`PLACEHOLDER`, `TODO`, `TBD`, `lorem`) |
-
-### 7.3 Warnings
-| Code | Rule |
-|------|------|
-| W01 | Overview or item text outside the soft length limits |
-| W02 | `explicit` item with no source ref |
-| W03 | Possible verse text: Arabic segment in content with Quranic-style diacritics longer than a threshold (heuristic; human review decides) |
-| W04 | Same verse ref used by more than 3 items in one Surah (possible duplication) |
-| W05 | Large length disparity between languages for the same item (possible incomplete translation) |
-
-The validator prints `file:path → code: message` and exits non-zero on any error. A test (`test/content/validator_test.dart`) runs it against good and bad **fixtures** in `test/fixtures/content/`, which hold placeholder text only.
-
-## 8. `index.json`
-
-Generated from the Surah files (by a `tool/build_index.dart` script, or validated by the validator). It is never hand-edited.
+### 5.1 Teaching
 
 ```json
 {
-  "schemaVersion": 1,
-  "contentVersion": "2026.12.01-1",
-  "generatedAt": "2026-12-01",
-  "surahs": [
-    { "number": 1, "file": "surahs/001.json", "status": "approved", "contentVersion": 2, "commandCount": 3, "prohibitionCount": 1 }
-  ]
+  "id": "002-c01",
+  "order": 1,
+  "type": "explicit_command",
+  "title":       {"so": "…", "ar": "…", "en": "…"},
+  "explanation": {"so": "…", "ar": "…", "en": "…"},
+  "verses": [{"from": 20, "to": 20}],
+  "references": [ /* TafsirReference, ≥ 1 before verification */ ],
+  "verification": {"status": "placeholder"}
 }
 ```
 
+| `type` | Section | Meaning |
+|--------|---------|---------|
+| `explicit_command` | commands | The cited verses' own wording commands it |
+| `derived_guidance` | commands | Guidance the cited Tafsir draws from the verses |
+| `explicit_prohibition` | prohibitions | The cited verses' own wording prohibits it |
+| `derived_warning` | prohibitions | A warning the cited Tafsir draws from the verses |
+
+- **An inferred lesson must never be classified as explicit.** A command type in the prohibitions array (or vice versa) is rejected.
+- 0–10 items per section. Short Surahs are never padded. `order` is contiguous 1..n.
+- `verses` is required (≥ 1, within `1..ayahCount`). `references` is required (≥ 1) before an item can be verified; derived items without a reference produce a warning even in drafts.
+
+### 5.2 TafsirReference
+
+```json
+{
+  "sourceId": "saadi",
+  "surah": 2,
+  "verses": {"from": 4, "to": 6},
+  "location": {"volume": 1, "page": 34, "section": null},
+  "edition": null,
+  "status": "placeholder"
+}
+```
+
+| Field | Rules |
+|-------|-------|
+| `sourceId` | must exist in `metadata.json` |
+| `surah` | 1–114 (normally the same Surah) |
+| `verses` | optional. Range is checked against that Surah's ayah count when it is in the index |
+| `location` | optional `volume`/`page`/`section`, **filled in only after a reviewer checked the actual book; never guessed** |
+| `edition` | optional override of the source's default edition |
+| `status` | verification state of this reference |
+
+Several references may support one item. No verbatim Tafsir quotations are stored.
+
+## 6. Verification lifecycle
+
+```
+placeholder ─(real draft written)─► draft ──► under_review ──► verified
+                                       ▲            │              │
+                                       └──── any content edit ─────┘
+```
+
+| Status | Meaning | Allowed in |
+|--------|---------|-----------|
+| `placeholder` | Clearly labelled sample text (`PLACEHOLDER` / `KU-MEEL-GAAR` / `نص مؤقت`), not religious content | development only |
+| `draft` | Real content written by a person, or AI-assisted (`aiAssisted: true`, permanent), not yet checked | development only |
+| `under_review` | Being checked against the cited Tafsir and by a qualified reviewer | development only |
+| `verified` | Checked against sources and approved by a qualified reviewer (`reviewedBy` pseudonymous ID + `reviewedAt` date) | development and production |
+
+Rules (enforced by the validator):
+- A `verified` Surah needs `reviewedBy` and `reviewedAt`, all three translations `verified`, an overview reference, and **every** teaching and reference `verified`. No placeholder text and no `sample` source anywhere.
+- AI involvement never verifies anything. `aiAssisted` is an audit flag; verification always needs a human reviewer.
+- Any change to verified text or references returns the Surah to `draft`.
+
+**Runtime gate (FR-V2):** `kAllowUnverifiedContent` (`lib/core/constants/build_flags.dart`) is `true` in debug/profile and `false` in release. When false, the repository refuses to open non-verified Surahs (`ContentUnverifiedException`), the list marks them "In preparation", and no placeholder text is ever shown. `--dart-define=ALLOW_UNVERIFIED=true` exists only for local release-mode previews; store builds must never set it (Phase 7 release script guard).
+
+## 7. Validation (`scripts/validate_content.dart`)
+
+```
+dart run scripts/validate_content.dart                # development mode
+dart run scripts/validate_content.dart --production   # release gate (exit code 1 on any error)
+```
+
+The validator (`lib/data/validators/surah_validator.dart`) is pure Dart: the CLI, the unit tests and any CI share it. Type and shape errors come from the same strict parsers the app uses (first error per file), then the rules below apply.
+
+| Code | Severity | Rule |
+|------|----------|------|
+| `MISSING_FILE` | error | metadata, index or an indexed Surah file is missing |
+| `INVALID_JSON` | error | JSON syntax error |
+| `MISSING_FIELD` / `INVALID_FIELD` | error | required field missing / wrong type or value |
+| `UNSUPPORTED_SCHEMA` | error | `schemaVersion` ≠ 1 |
+| `LANGUAGES` | error | metadata languages ≠ so, ar, en |
+| `UNKNOWN_SOURCE` / `MISSING_SOURCE` / `DUPLICATE_SOURCE_ID` | error | source register problems; reference to an unknown source |
+| `DUPLICATE_SURAH_ID` / `DUPLICATE_SURAH_NUMBER` | error | repeated in the index |
+| `INVALID_SURAH_NUMBER` | error | outside 1–114 (index or reference) |
+| `ID_MISMATCH` / `INDEX_MISMATCH` / `STATUS_MISMATCH` | error | ID ≠ pad3(number); file ≠ index entry |
+| `SURAH_ORDER` | error | index not in canonical ascending order |
+| `INVALID_PATH` | error | path ≠ `surahs/<id>.json` |
+| `INVALID_CLASSIFICATION` | error | unknown teaching type, or wrong section |
+| `INVALID_TEACHING_ID` / `DUPLICATE_TEACHING_ID` | error | bad format/prefix; ID used twice (across all files) |
+| `TOO_MANY_ITEMS` | error | more than 10 commands or prohibitions |
+| `TEACHING_ORDER` | error | `order` not contiguous 1..n |
+| `MISSING_VERSES` / `INVALID_VERSE_REF` | error | no verse reference; range outside the Surah |
+| `INVALID_VERIFICATION_STATE` | error | status not one of the four states |
+| `REVIEW_RECORD` / `TRANSLATION_NOT_VERIFIED` / `UNVERIFIED_ITEM` / `UNVERIFIED_REFERENCE` | error | incomplete verification of `verified` content |
+| `MISSING_REFERENCES` | error (verified/production) · warning (unverified derived item) | no Tafsir reference |
+| `MISSING_TRANSLATION` | error (verified/production, names, source titles) · warning (unverified dev content) | `null`/empty translation |
+| `PLACEHOLDER_TEXT` | error (verified/production) | text contains a placeholder marker |
+| `PLACEHOLDER_SOURCE` | error (verified/production) · warning (sample source present in dev metadata) | `sample` source |
+| `UNLABELLED_PLACEHOLDER` | warning | `placeholder` content without a marker |
+| `ORPHAN_FILE` | warning (dev) · error (production) | Surah file not listed in the index |
+| `UNCHECKED_VERSE_REF` | warning | reference to a Surah not yet in the index |
+| `POSSIBLE_VERSE_TEXT` | warning | heavily vocalised Arabic; a human must confirm no verse text |
+| `SOURCE_EDITION` | warning (dev) · error (production) | source edition not recorded |
+| `INCOMPLETE_COLLECTION` / `AYAH_TOTAL` | error (production) | not exactly Surahs 1–114; ayah total ≠ 6,236 |
+| `NOT_VERIFIED` | error (production) | any Surah, teaching or reference not `verified` |
+
+> Automated validation checks structural integrity only. It **does not replace** human verification against the Tafsir sources by a qualified reviewer.
+
+## 8. Dart models (`lib/data/models/`, pure Dart)
+
+| File | Types |
+|------|-------|
+| `localized_text.dart` | `LocalizedText` (`of(language)` → `String?`, `missing`, `isComplete`) |
+| `verification.dart` | `VerificationStatus` (placeholder, draft, underReview, verified), `Verification` |
+| `reference.dart` | `VerseRange`, `SourceLocation`, `TafsirReference` |
+| `teaching.dart` | `TeachingType` (4 classifications with `isCommand`/`isExplicit`), `Teaching` |
+| `surah_summary.dart` | `RevelationType`, `SurahSummary`, `SurahIndex` |
+| `surah.dart` | `Overview`, `Surah` |
+| `content_metadata.dart` | `ContentMetadata`, `TafsirSource`, `kContentSchemaVersion`, `checkSchemaVersion` |
+| `json_reader.dart` | internal typed, path-aware JSON accessor |
+| `../content_exception.dart` | `ContentNotFoundException`, `ContentFormatException`, `UnsupportedSchemaException`, `ContentUnverifiedException` |
+
+Hand-written `fromJson` (no code generation). Parsing is strict and reports the exact field path, e.g. `surahs/002.json.commands[3].type`.
+
 ## 9. Localization structure (UI strings)
 
-- Flutter `gen-l10n` (SDK feature, configured via `l10n.yaml`), with ARB files `lib/core/localization/arb/app_en.arb` (template), `app_ar.arb` and `app_so.arb`.
-- Requires the `flutter_localizations` (SDK) and `intl` packages. `intl` is pinned to the version Flutter requires.
-- **Somali fallback:** `GlobalMaterialLocalizations` / `GlobalCupertinoLocalizations` have no `so` entry. Plan: a custom `LocalizationsDelegate<MaterialLocalizations>` and `<CupertinoLocalizations>` for `so` that supplies Somali strings for the few Material/Cupertino widget strings the app actually uses, falling back to English for the rest. This has to be verified in Phase 2 against the installed Flutter version (risk R-03).
-- Numerals: Western digits (0-9) in all languages by default. Eastern Arabic digits for `ar` are decision D-14 (recommend Western for consistency with mushaf references in Somali/English, but owner to confirm).
-- A test ensures every key in `app_en.arb` exists and is non-empty in `ar` and `so`, and that placeholders match.
+- Flutter `gen-l10n` with `lib/core/localization/arb/app_en.arb` as the template, plus `app_ar.arb` and `app_so.arb`. Uses `flutter_localizations` (SDK) and `intl` (pinned by the SDK).
+- **Somali fallback:** Flutter has no `so` Material/Cupertino/Widgets localizations (verified in Flutter 3.47.7). Custom delegates in `core/localization/somali_fallback_localizations.dart` supply English framework strings and LTR direction.
+- Numerals: Western digits in all languages (D-14, owner to confirm).
+- A test ensures every key in `app_en.arb` exists, non-empty, in `ar` and `so`, with matching placeholders. Full localization review happens in Phase 7.
 
 ## 10. User preferences (`shared_preferences`)
 
 | Key | Type | Default | Notes |
 |-----|------|---------|-------|
-| `pref.v1.languageCode` | String? | `null` → triggers first-run | `so` \| `ar` \| `en` |
+| `pref.v1.languageCode` | String? | `null` → first run | `so` \| `ar` \| `en` |
 | `pref.v1.themeMode` | String | `system` | `system` \| `light` \| `dark` |
 | `pref.v1.textScale` | double | `1.0` | one of the discrete steps |
 
-Keys are versioned (`v1`) so later migrations are possible. Unknown or invalid values fall back to the defaults. No other data is stored.
-
-## 11. Dart model sketch (Phase 3 implementation guide)
-
-```dart
-enum AppLanguage { so, ar, en }
-enum TeachingType { explicit, derived }
-enum VerificationStatus { draft, aiDraft, sourceChecked, scholarReviewed, translationReviewed, approved }
-
-final class LocalizedText { final String? so, ar, en; String resolve(AppLanguage l); }
-final class VerseRef { final int from, to; }
-final class SourceRef { final String sourceId; final VerseRef? ayahRange; final int? volume, page; }
-final class Teaching { final String id; final int order; final TeachingType type;
-                       final LocalizedText text; final List<VerseRef> verseRefs; final List<SourceRef> sourceRefs; }
-final class SurahContent { final int number; final int contentVersion; final LocalizedText overview;
-                           final List<SourceRef> overviewRefs; final List<Teaching> commands, prohibitions;
-                           final Verification verification; }
-```
-
-Models are immutable, hand-written `fromJson` (no codegen dependency), and parsing is strict: an unknown enum value throws a `ContentFormatException` that the UI renders as the error state.
+Religious content is never stored in preferences.

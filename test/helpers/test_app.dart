@@ -2,18 +2,29 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/app/app.dart';
 import 'package:hanuunkaquraanka/data/repositories/settings_repository.dart';
-import 'package:hanuunkaquraanka/data/services/asset_json_loader.dart';
+import 'package:hanuunkaquraanka/data/repositories/surah_repository.dart';
+import 'package:hanuunkaquraanka/data/services/local_json_service.dart';
 import 'package:hanuunkaquraanka/features/settings/settings_controller.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Builds the real app with in-memory preferences.
-Future<HanuunkaApp> buildTestApp({Map<String, Object> prefs = const {}}) async {
+/// Builds the real app with in-memory preferences and the real bundled
+/// JSON content (assets/data), unless another [repository] is given.
+Future<HanuunkaApp> buildTestApp({
+  Map<String, Object> prefs = const {},
+  SurahRepository? repository,
+  bool allowsUnverified = true,
+}) async {
   SharedPreferences.resetStatic();
   SharedPreferences.setMockInitialValues(prefs);
   final instance = await SharedPreferences.getInstance();
   return HanuunkaApp(
     settingsController: SettingsController(SettingsRepository(instance)),
-    assetLoader: AssetJsonLoader(),
+    surahRepository:
+        repository ??
+        JsonSurahRepository(
+          service: LocalJsonService(),
+          allowsUnverified: allowsUnverified,
+        ),
   );
 }
 
@@ -44,9 +55,17 @@ Future<void> launchApp(
   WidgetTester tester, {
   Map<String, Object> prefs = const {},
   Size size = kIphonePro,
+  SurahRepository? repository,
+  bool allowsUnverified = true,
 }) async {
   setScreenSize(tester, size);
-  await tester.pumpWidget(await buildTestApp(prefs: prefs));
+  await tester.pumpWidget(
+    await buildTestApp(
+      prefs: prefs,
+      repository: repository,
+      allowsUnverified: allowsUnverified,
+    ),
+  );
   await settle(tester);
 }
 
@@ -67,4 +86,10 @@ Future<void> tapListRow(WidgetTester tester, String key) async {
 /// the English "Back" tooltip).
 Future<void> tapBack(WidgetTester tester) async {
   await tester.tap(find.byType(BackButton));
+}
+
+/// Opens Surah [number] from the list and waits for it to load.
+Future<void> openSurah(WidgetTester tester, int number) async {
+  await tapListRow(tester, 'surah-$number');
+  await settle(tester);
 }

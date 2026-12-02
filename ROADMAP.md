@@ -1,6 +1,6 @@
 # ROADMAP — Hanuunka Quraanka
 
-> Status (2026-12-01): **Phases 1–3 approved. Phase 4 (Application Screens, sample data) implemented, awaiting approval for Phase 5.** On-device checks are still pending (no emulator or device).
+> Status (2026-12-02): **Phases 1–4 approved. Phase 5 (Offline Data Architecture) implemented, awaiting approval for Phase 6.** On-device checks are still pending (no emulator or device).
 > Phase order set by the owner: P3 design system, P4 screens with sample data, P5 data layer (+ full search). Later phase numbers are unchanged.
 > Each phase ends with an owner review. No phase starts without approval of the previous one.
 
@@ -85,7 +85,7 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Visual check on a real device / emulator | ❌ **pending**: no device available |
 | iOS rendering | ❌ **pending**: needs macOS |
 
-## Phase 4 — Application Screens with Sample Data ✅ (implemented, awaiting approval)
+## Phase 4 — Application Screens with Sample Data ✅ (approved)
 **Depends on:** P3. Details: SCREEN_IMPLEMENTATION_REPORT.md.
 
 ### Phase 4 actual status (2026-12-01)
@@ -109,18 +109,33 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 - Reset settings (D-09), branded native launch screens (Phase 7), tablet/landscape check.
 - Manual device check: RTL, safe areas, Arabic line heights (R-04).
 
-## Phase 5 — Data Layer & Validator
+## Phase 5 — Offline Data Architecture & Validator ✅ (implemented, awaiting approval)
 **Depends on:** P4 (screens consume the `SurahRepository` interface; a JSON-backed implementation replaces `SampleSurahRepository`).
 - Immutable models and strict `fromJson` (DATA_MODEL.md §11).
 - `ContentRepository` (asset loading, lazy per-Surah loading, isolate parsing, caching).
 - Release/dev content gating (FR-V2/V3) via `--dart-define=ALLOW_UNVERIFIED=true` for dev only, plus a release-script guard.
-- `tool/validate_content.dart` (all rules in DATA_MODEL.md §7) and `tool/build_index.dart`.
+- `scripts/validate_content.dart` (all rules in DATA_MODEL.md §7).
 - Test fixtures (valid and invalid) containing **placeholder text only**.
-- `surah_meta.json` compiled from a recognised reference (Tanzil metadata, recorded in `metaSource`) and checked: 114 entries, 6236 ayāt. A human verifies names in all three languages.
-- `sources.json` skeleton with the four sources (edition fields pending until the editions are confirmed).
+- (Moved to Phase 6) complete `surah_index.json`: 114 entries from a cited reference, 6,236 ayāt; a human verifies names in all three languages.
+- Source register in `metadata.json` with the four sources (editions pending until confirmed).
 
 **Tests:** model parsing (valid/invalid), repository (missing file, corrupt file, unapproved filtered in release mode), validator rules E01–E15, R01–R05 and warnings against fixtures.
 **Done when:** the validator catches every rule in fixtures, the repository is covered by tests, and the **schema is frozen at v1** (unblocks the Content Track).
+
+### Phase 5 actual status (2026-12-02). Details in OFFLINE_DATA_REPORT.md
+| Item | Status |
+|------|--------|
+| JSON assets: `metadata.json`, `surah_index.json`, `surahs/NNN.json` (schema v1) | ✅ 4 sample Surahs (1, 2, 103, 112), placeholder text, UTF-8 |
+| Strongly typed pure-Dart models with strict parsing | ✅ `lib/data/models/` |
+| `LocalJsonService` (asset bundle + jsonDecode, typed errors) | ✅ |
+| `JsonSurahRepository` (index once, lazy Surahs, LRU 8, verification gate) | ✅ screens connected; Phase 4 Dart mock data removed |
+| Reference architecture (4 Tafsir source IDs, location, edition, status) | ✅ editions not recorded yet (B-03) |
+| Validator + CLI (`scripts/validate_content.dart`, dev/production) | ✅ dev PASSED (0 errors), production FAILED as designed (273 errors) |
+| Error and status states (unavailable, invalid, version, missing translation, unverified, empty) | ✅ tested |
+| Tests | ✅ 222/222 pass; `flutter analyze` 0 issues |
+| Debug APK | ✅ built |
+| Offline run on a device/emulator | ❌ **pending** (no device) |
+| Complete 114-entry index | ⏸ Phase 6 (by design) |
 
 ### Phase 5b — Full Search
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.

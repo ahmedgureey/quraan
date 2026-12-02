@@ -1,20 +1,16 @@
 import 'package:flutter/material.dart';
 
+import '../../data/models/reference.dart';
 import '../localization/generated/app_localizations.dart';
 import '../theme/app_icons.dart';
 import '../theme/app_spacing.dart';
 import '../theme/app_theme.dart';
 
-/// A verse-number reference. Displays numbers only, never verse text.
-@immutable
-final class VerseRange {
-  const VerseRange(this.from, [int? to]) : to = to ?? from;
+export '../../data/models/reference.dart' show VerseRange;
 
-  final int from;
-  final int to;
-
-  bool get isSingle => from == to;
-
+/// Localized label for a verse-number reference (numbers only, never verse
+/// text). [VerseRange] is the pure data value type shared with the models.
+extension VerseRangeLabel on VerseRange {
   String label(AppLocalizations l10n) =>
       isSingle ? l10n.ayahSingle(from) : l10n.ayahRange(from, to);
 }

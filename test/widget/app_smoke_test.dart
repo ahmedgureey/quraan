@@ -60,7 +60,7 @@ void main() {
     final context = tester.element(find.text('Suuradaha'));
     expect(Directionality.of(context), TextDirection.ltr);
     expect(MaterialLocalizations.of(context), isNotNull);
-    expect(find.text('Al-Faatixa'), findsOneWidget);
+    expect(find.text('Al-Faatixah'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }
