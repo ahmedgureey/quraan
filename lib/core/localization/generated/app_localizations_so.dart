@@ -23,13 +23,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get retry => 'Isku day mar kale';
 
   @override
-  String get languageTitle => 'Dooro luqadda';
-
-  @override
   String get continueAction => 'Sii wad';
-
-  @override
-  String get saveAction => 'Kaydi';
 
   @override
   String get surahListTitle => 'Suuradaha';
@@ -41,7 +35,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get settingsTitle => 'Dejinta';
 
   @override
-  String get aboutTitle => 'Ku saabsan';
+  String get aboutTitle => 'Ku saabsan app-ka';
 
   @override
   String get settingsLanguage => 'Luqadda';
@@ -66,10 +60,10 @@ class AppLocalizationsSo extends AppLocalizations {
       'Dejintaada lama kaydin karin, waxaa laga yaabaa in aan la xasuusan.';
 
   @override
-  String get sectionOverview => 'Guudmar';
+  String get sectionOverview => 'Macnaha guud';
 
   @override
-  String get sectionCommands => 'Amarrada iyo hanuunka';
+  String get sectionCommands => 'Amarrada iyo tilmaamaha';
 
   @override
   String get sectionProhibitions => 'Reebitaannada iyo digniinaha';
@@ -125,9 +119,6 @@ class AppLocalizationsSo extends AppLocalizations {
   }
 
   @override
-  String get sourcesLabel => 'Tixraacyada';
-
-  @override
   String get showSources => 'Muuji tixraacyada';
 
   @override
@@ -146,16 +137,16 @@ class AppLocalizationsSo extends AppLocalizations {
   String get errorTitle => 'Khalad ayaa dhacay';
 
   @override
-  String get cancelAction => 'Jooji';
+  String get cancelAction => 'Ka noqo';
 
   @override
   String get confirmAction => 'Xaqiiji';
 
   @override
-  String get textSizeDecrease => 'Qoraal yar';
+  String get textSizeDecrease => 'Yaree qoraalka';
 
   @override
-  String get textSizeIncrease => 'Qoraal weyn';
+  String get textSizeIncrease => 'Weynee qoraalka';
 
   @override
   String get textSizePreview => 'Sidan ayuu u muuqan doonaa qoraalka akhriska.';
@@ -192,9 +183,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get nextSurah => 'Suuradda xigta';
 
   @override
-  String get surahNotFound => 'Waxa suuraddan ku jira lama soo bandhigi karo.';
-
-  @override
   String get searchInitialTitle => 'Raadi suurad';
 
   @override
@@ -206,7 +194,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String searchNoResultsMessage(String query) {
-    return 'Waxba kuma habboonayn “$query”. Hadda suuradaha tusaalaha ah oo keliya ayaa la raadin karaa.';
+    return 'Waxba kuma habboonayn “$query”. Isku day magaca suuradda (Af-Soomaali, Carabi ama Ingiriis) ama lambarkeeda.';
   }
 
   @override
@@ -251,7 +239,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get aboutCommandsDesc =>
-      'Ilaa 10 ka mid ah amarrada iyo hanuunka ugu muhiimsan ee suuradda.';
+      'Ilaa 10 ka mid ah amarrada iyo tilmaamaha ugu muhiimsan ee suuradda.';
 
   @override
   String get aboutProhibitionsDesc =>
@@ -292,7 +280,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get aboutOfflineBody =>
-      'App-ku si buuxda ayuu u shaqeeyaa internet la\'aan. Ma laha akoon, xayeysiis, raadraac ama falanqayn, mana ururiyo xog shakhsi ah. Dejintaadu waxay ku jirtaa qalabkaaga.';
+      'App-ku si buuxda ayuu u shaqeeyaa internet la\'aan. Uma baahna isdiiwaangelin, ma laha xayeysiis, raadraac ama falanqayn, mana ururiyo xog shakhsi ah. Dejintaadu waxay ku jirtaa qalabkaaga.';
 
   @override
   String get aboutDisclaimerTitle => 'Muhiim';
@@ -302,7 +290,7 @@ class AppLocalizationsSo extends AppLocalizations {
       'App-kan wuxuu bixiyaa casharro la soo koobay. Ma aha beddelka Qur\'aanka Kariimka ah, kutubta tafsiirka oo dhammaystiran, ama culimada u qalma.';
 
   @override
-  String get aboutLicenses => 'Shatiyada software-ka furan';
+  String get aboutLicenses => 'Ruqsadaha barnaamijyada furan';
 
   @override
   String get errorSurahUnavailable =>

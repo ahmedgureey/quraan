@@ -256,7 +256,7 @@ Hand-written `fromJson` (no code generation). Parsing is strict and reports the 
 - Flutter `gen-l10n` with `lib/core/localization/arb/app_en.arb` as the template, plus `app_ar.arb` and `app_so.arb`. Uses `flutter_localizations` (SDK) and `intl` (pinned by the SDK).
 - **Somali fallback:** Flutter has no `so` Material/Cupertino/Widgets localizations (verified in Flutter 3.47.7). Custom delegates in `core/localization/somali_fallback_localizations.dart` supply English framework strings and LTR direction.
 - Numerals: Western digits in all languages (D-14, owner to confirm).
-- A test ensures every key in `app_en.arb` exists, non-empty, in `ar` and `so`, with matching placeholders. Full localization review happens in Phase 7.
+- `scripts/validate_l10n.dart` (pure-Dart `lib/core/localization/arb_validator.dart`) checks keys, empty values, placeholders, ICU syntax, locale identifiers, untranslated values and hard-coded strings; production mode is strict. Locale rules: `lib/core/localization/app_locales.dart`. Details and glossary: LOCALIZATION_REPORT.md.
 
 ## 10. User preferences (`shared_preferences`)
 

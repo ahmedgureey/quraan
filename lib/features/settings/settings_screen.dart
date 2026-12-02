@@ -120,7 +120,7 @@ class SettingsScreen extends StatelessWidget {
                         SettingsRow(
                           key: const ValueKey('settings-design-showcase'),
                           icon: AppIcons.textSize,
-                          // Developer tool: intentionally not localized.
+                          // l10n-ignore: debug-only developer tool (kDesignShowcaseEnabled).
                           title: 'Design system (DEV ONLY)',
                           onTap: () =>
                               Navigator.of(context)

@@ -16,17 +16,9 @@
   "@retry": {
     "description": "Retry button."
   },
-  "languageTitle": "Choose language",
-  "@languageTitle": {
-    "description": "Language selection screen title."
-  },
   "continueAction": "Continue",
   "@continueAction": {
     "description": "Confirm button on first-run language selection."
-  },
-  "saveAction": "Save",
-  "@saveAction": {
-    "description": "Confirm button when changing language from Settings."
   },
   "surahListTitle": "Surahs",
   "@surahListTitle": {
@@ -148,15 +140,11 @@
       }
     }
   },
-  "sourcesLabel": "Sources",
-  "@sourcesLabel": {
-    "description": "Label for Tafsir source references."
-  },
-  "showSources": "Show sources",
+  "showSources": "Show references",
   "@showSources": {
     "description": "Expand control for source references."
   },
-  "hideSources": "Hide sources",
+  "hideSources": "Hide references",
   "@hideSources": {
     "description": "Collapse control for source references."
   },
@@ -184,11 +172,11 @@
   "@confirmAction": {
     "description": "Dialog confirm button."
   },
-  "textSizeDecrease": "Smaller text",
+  "textSizeDecrease": "Decrease text size",
   "@textSizeDecrease": {
     "description": "Tooltip: decrease text size."
   },
-  "textSizeIncrease": "Larger text",
+  "textSizeIncrease": "Increase text size",
   "@textSizeIncrease": {
     "description": "Tooltip: increase text size."
   },
@@ -237,10 +225,6 @@
   "@nextSurah": {
     "description": "Button to the next Surah."
   },
-  "surahNotFound": "This Surah's content could not be displayed.",
-  "@surahNotFound": {
-    "description": "Error when a Surah cannot be shown."
-  },
   "searchInitialTitle": "Find a Surah",
   "@searchInitialTitle": {
     "description": "Search screen before typing."
@@ -253,7 +237,7 @@
   "@searchNoResultsTitle": {
     "description": "Search: no results title."
   },
-  "searchNoResultsMessage": "Nothing matched “{query}”. Only sample Surahs can be searched for now.",
+  "searchNoResultsMessage": "Nothing matched “{query}”. Try a Surah name in Somali, Arabic or English, or its number.",
   "@searchNoResultsMessage": {
     "description": "Search: no results message.",
     "placeholders": {

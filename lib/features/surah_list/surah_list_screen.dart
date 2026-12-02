@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../app/routes.dart';
 import '../../core/constants/app_constants.dart';
+import '../../core/localization/app_locales.dart';
 import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
@@ -41,9 +42,7 @@ class _SurahListScreenState extends State<SurahListScreen> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final language = AppLanguage.fromCode(
-      Localizations.localeOf(context).languageCode,
-    )!;
+    final language = AppLocales.of(context);
 
     return Scaffold(
       appBar: AppTopBar(

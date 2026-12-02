@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
 import '../core/constants/app_constants.dart';
+import '../core/localization/app_locales.dart';
 import '../core/localization/generated/app_localizations.dart';
 import '../core/localization/somali_fallback_localizations.dart';
 import '../core/theme/app_theme.dart';
@@ -35,10 +36,9 @@ class HanuunkaApp extends StatelessWidget {
           // language the locale resolution below will pick.
           final themeLanguage =
               settings.language ??
-              AppLanguage.fromCode(
-                WidgetsBinding.instance.platformDispatcher.locale.languageCode,
-              ) ??
-              kFallbackLanguage;
+              AppLocales.resolve(
+                WidgetsBinding.instance.platformDispatcher.locales,
+              );
           return MaterialApp(
             onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
             debugShowCheckedModeBanner: false,
@@ -47,7 +47,7 @@ class HanuunkaApp extends StatelessWidget {
             themeMode: settings.themeMode,
             // null on first launch: resolved from the device locale below.
             locale: settings.language?.locale,
-            supportedLocales: [for (final l in AppLanguage.values) l.locale],
+            supportedLocales: AppLocales.supported,
             localizationsDelegates: const [
               AppLocalizations.delegate,
               ...somaliFallbackDelegates,
@@ -55,10 +55,10 @@ class HanuunkaApp extends StatelessWidget {
               GlobalWidgetsLocalizations.delegate,
               GlobalCupertinoLocalizations.delegate,
             ],
-            localeResolutionCallback: (deviceLocale, _) =>
-                (AppLanguage.fromCode(deviceLocale?.languageCode) ??
-                        kFallbackLanguage)
-                    .locale,
+            // First run only (no saved language): the first supported device
+            // language, in the user's order of preference.
+            localeListResolutionCallback: (deviceLocales, _) =>
+                AppLocales.resolve(deviceLocales).locale,
             builder: (context, child) {
               final mediaQuery = MediaQuery.of(context);
               return MediaQuery(

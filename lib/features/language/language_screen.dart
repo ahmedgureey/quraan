@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../app/routes.dart';
 import '../../core/constants/app_constants.dart';
+import '../../core/localization/app_locales.dart';
 import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
@@ -31,8 +32,7 @@ class _LanguageScreenState extends State<LanguageScreen> {
     // Preselect the saved language, else the resolved app locale (FR-L2).
     _selected ??=
         AppScope.of(context).settingsController.settings.language ??
-        AppLanguage.fromCode(Localizations.localeOf(context).languageCode) ??
-        kFallbackLanguage;
+        AppLocales.of(context);
   }
 
   Future<void> _confirm() async {

@@ -23,13 +23,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get retry => 'Retry';
 
   @override
-  String get languageTitle => 'Choose language';
-
-  @override
   String get continueAction => 'Continue';
-
-  @override
-  String get saveAction => 'Save';
 
   @override
   String get surahListTitle => 'Surahs';
@@ -125,13 +119,10 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get sourcesLabel => 'Sources';
+  String get showSources => 'Show references';
 
   @override
-  String get showSources => 'Show sources';
-
-  @override
-  String get hideSources => 'Hide sources';
+  String get hideSources => 'Hide references';
 
   @override
   String get searchHint => 'Search by Surah name, number or topic';
@@ -152,10 +143,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get confirmAction => 'Confirm';
 
   @override
-  String get textSizeDecrease => 'Smaller text';
+  String get textSizeDecrease => 'Decrease text size';
 
   @override
-  String get textSizeIncrease => 'Larger text';
+  String get textSizeIncrease => 'Increase text size';
 
   @override
   String get textSizePreview => 'This is how reading text will look.';
@@ -193,9 +184,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get nextSurah => 'Next Surah';
 
   @override
-  String get surahNotFound => 'This Surah\'s content could not be displayed.';
-
-  @override
   String get searchInitialTitle => 'Find a Surah';
 
   @override
@@ -207,7 +195,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String searchNoResultsMessage(String query) {
-    return 'Nothing matched “$query”. Only sample Surahs can be searched for now.';
+    return 'Nothing matched “$query”. Try a Surah name in Somali, Arabic or English, or its number.';
   }
 
   @override

@@ -1,6 +1,6 @@
 # ROADMAP — Hanuunka Quraanka
 
-> Status (2026-12-02): **Phases 1–5 approved. Phase 6 (Complete 114-Surah Index & Navigation) implemented, awaiting approval for Phase 7.** On-device checks are still pending (no emulator or device).
+> Status (2026-12-02): **Phases 1–6 approved. Phase 7 (Multilingual System & Arabic RTL) implemented, awaiting approval for Phase 8.** On-device checks are still pending (no emulator or device).
 > Phase numbering is set by the owner's phase briefs and now supersedes the original plan: P3 design system, P4 screens (sample data), P5 offline data layer, P6 complete 114-Surah index. Announced next: P7 full localization; advanced search is planned as P15. The original "Quality / Release" phases below keep their content and will be renumbered when the owner schedules them.
 > Each phase ends with an owner review. No phase starts without approval of the previous one.
 
@@ -137,7 +137,7 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Offline run on a device/emulator | ❌ **pending** (no device) |
 | Complete 114-entry index | ⏸ Phase 6 (by design) |
 
-## Phase 6 — Complete 114-Surah Index & Navigation ✅ (implemented, awaiting approval)
+## Phase 6 — Complete 114-Surah Index & Navigation ✅ (approved)
 **Depends on:** P5. Details: SURAH_INDEX_REPORT.md.
 
 | Item | Status |
@@ -150,6 +150,20 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Validator: dev PASSED; production FAILED as designed (no structural errors left) | ✅ |
 | Tests 245/245, analyze clean, debug APK | ✅ |
 | Offline run on a device | ❌ pending (no device) |
+
+## Phase 7 — Multilingual System & Complete Arabic RTL ✅ (implemented, awaiting approval)
+**Depends on:** P6. Details: LOCALIZATION_REPORT.md.
+
+| Item | Status |
+|------|--------|
+| so / ar / en: 87/87 strings each, identical keys, terminology glossary | ✅ native-speaker review pending |
+| Centralized locale rules (`AppLocales`), device-language first run, persistence, invalid-value recovery | ✅ |
+| Instant switching in Settings (screen, theme, text size preserved) | ✅ |
+| Arabic RTL audit (no left/right layout code; intentional exceptions documented) | ✅ |
+| Screen-reader locale tags for Arabic names / language names | ✅ |
+| `scripts/validate_l10n.dart` (dev + production) incl. hard-coded string scan | ✅ both PASSED |
+| Tests 277/277, analyze clean, gen-l10n, debug APK | ✅ |
+| Device test (switching, offline) | ❌ pending (no device) |
 
 ### Phase 5b — Full Search (owner: Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.
@@ -176,7 +190,7 @@ Per Surah, following the lifecycle in DATA_MODEL.md §6:
 **Done when:** 114/114 `approved`, with the review history complete.
 > Engineering cannot speed up this track. Without reviewers it is blocked indefinitely.
 
-## Phase 6 — Quality, Accessibility & RTL Hardening
+## Later phase — Quality, Accessibility & RTL Hardening (number set by the owner)
 **Depends on:** P5, plus a meaningful amount of real content (at least 10 approved Surahs of varied length).
 - Integration test (`integration_test`) of journeys J1–J5 on Android and iOS.
 - TalkBack and VoiceOver passes (J6), contrast audit, and a 200 % text audit with real content.
@@ -186,7 +200,7 @@ Per Surah, following the lifecycle in DATA_MODEL.md §6:
 
 **Done when:** every NFR is measured and met, with the results recorded in a test report (no unmeasured "pass").
 
-## Phase 7 — Release Preparation
+## Later phase — Release Preparation (number set by the owner)
 **Depends on:** P6 and the Content Track complete (or the D-11 decision).
 - App icons and the final native splash. Store listings in so/ar/en, screenshots.
 - Privacy policy (states that no data is collected). Data Safety form and App Privacy label.
@@ -196,7 +210,7 @@ Per Surah, following the lifecycle in DATA_MODEL.md §6:
 
 **Done when:** signed release builds pass the full checklist in REQUIREMENTS.md §6.
 
-## Phase 8 — Release & Maintenance
+## Later phase — Release & Maintenance (number set by the owner)
 - Internal testing track / TestFlight, then a closed beta with reviewers and target users, then production.
 - An error-report intake process (offline app: a contact shown in About, D-15). Content corrections go through the full lifecycle again.
 

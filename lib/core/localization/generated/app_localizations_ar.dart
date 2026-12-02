@@ -23,19 +23,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get retry => 'إعادة المحاولة';
 
   @override
-  String get languageTitle => 'اختر اللغة';
-
-  @override
   String get continueAction => 'متابعة';
-
-  @override
-  String get saveAction => 'حفظ';
 
   @override
   String get surahListTitle => 'السور';
 
   @override
-  String get searchTitle => 'بحث';
+  String get searchTitle => 'البحث';
 
   @override
   String get settingsTitle => 'الإعدادات';
@@ -65,7 +59,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get saveFailed => 'تعذّر حفظ الإعداد وقد لا يُحفظ.';
 
   @override
-  String get sectionOverview => 'نظرة عامة';
+  String get sectionOverview => 'المعنى العام';
 
   @override
   String get sectionCommands => 'الأوامر والتوجيهات';
@@ -130,13 +124,10 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get sourcesLabel => 'المصادر';
+  String get showSources => 'عرض المراجع';
 
   @override
-  String get showSources => 'عرض المصادر';
-
-  @override
-  String get hideSources => 'إخفاء المصادر';
+  String get hideSources => 'إخفاء المراجع';
 
   @override
   String get searchHint => 'ابحث باسم السورة أو رقمها أو موضوع';
@@ -197,9 +188,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get nextSurah => 'السورة التالية';
 
   @override
-  String get surahNotFound => 'تعذّر عرض محتوى هذه السورة.';
-
-  @override
   String get searchInitialTitle => 'ابحث عن سورة';
 
   @override
@@ -211,7 +199,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String searchNoResultsMessage(String query) {
-    return 'لا توجد نتائج مطابقة لـ «$query». البحث متاح حاليًا في السور التجريبية فقط.';
+    return 'لا توجد نتائج مطابقة لـ «$query». جرّب اسم السورة بالعربية أو الصومالية أو الإنجليزية، أو رقمها.';
   }
 
   @override

@@ -6,6 +6,7 @@ import '../theme/app_icons.dart';
 import '../theme/app_spacing.dart';
 import '../theme/app_theme.dart';
 import '../theme/app_typography.dart';
+import 'locale_tagged.dart';
 
 /// A selectable language, always written in its own language and script.
 class LanguageOptionTile extends StatelessWidget {
@@ -53,22 +54,26 @@ class LanguageOptionTile extends StatelessWidget {
               child: Row(
                 children: [
                   Expanded(
-                    child: Text(
-                      language.nativeName,
-                      // Each name renders in its own script and direction.
-                      textDirection: language.isRtl
-                          ? TextDirection.rtl
-                          : TextDirection.ltr,
-                      // …but all names line up on the interface's start
-                      // side, so "العربية" doesn't hug the radio icon in LTR.
-                      textAlign: isUiRtl ? TextAlign.right : TextAlign.left,
-                      style: type.surahName.copyWith(
-                        fontFamily: language.isRtl
-                            ? AppFonts.arabicUi
-                            : AppFonts.latin,
-                        color: selected
-                            ? colors.onSelected
-                            : colors.textPrimary,
+                    child: LocaleTagged(
+                      text: language.nativeName,
+                      locale: language.locale,
+                      child: Text(
+                        language.nativeName,
+                        // Each name renders in its own script and direction.
+                        textDirection: language.isRtl
+                            ? TextDirection.rtl
+                            : TextDirection.ltr,
+                        // …but all names line up on the interface's start
+                        // side, so "العربية" doesn't hug the radio icon in LTR.
+                        textAlign: isUiRtl ? TextAlign.right : TextAlign.left,
+                        style: type.surahName.copyWith(
+                          fontFamily: language.isRtl
+                              ? AppFonts.arabicUi
+                              : AppFonts.latin,
+                          color: selected
+                              ? colors.onSelected
+                              : colors.textPrimary,
+                        ),
                       ),
                     ),
                   ),

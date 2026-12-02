@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../theme/app_icons.dart';
 import '../theme/app_spacing.dart';
 import '../theme/app_theme.dart';
+import 'locale_tagged.dart';
 import 'surah_number_badge.dart';
 
 /// One row of the Surah list: number badge, localized name, metadata and the
@@ -69,13 +70,17 @@ class SurahListItem extends StatelessWidget {
                           if (showArabic) ...[
                             const SizedBox(width: AppSpacing.sm),
                             Flexible(
-                              child: Text(
-                                arabicName,
-                                style: type.surahNameArabic,
-                                textDirection: TextDirection.rtl,
-                                textAlign: isUiRtl
-                                    ? TextAlign.left
-                                    : TextAlign.right,
+                              child: LocaleTagged(
+                                text: arabicName,
+                                locale: const Locale('ar'),
+                                child: Text(
+                                  arabicName,
+                                  style: type.surahNameArabic,
+                                  textDirection: TextDirection.rtl,
+                                  textAlign: isUiRtl
+                                      ? TextAlign.left
+                                      : TextAlign.right,
+                                ),
                               ),
                             ),
                           ],

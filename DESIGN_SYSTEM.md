@@ -231,6 +231,7 @@ Sections differ by **icon + heading text**, plus a consistent gold rule. They do
 - The Arabic theme switches font families and increases size/line height (§3.2).
 - Mixed text: Arabic names inside Latin rows render in their own `Text` with `TextDirection.rtl`. User queries will be bidi-isolated in the search phase.
 - Verified by tests: section-header icon on the start side in LTR and RTL, the app switching to RTL immediately, and the showcase content RTL in Arabic.
+- Phase 7: Arabic text inside LTR screens (Surah names, the "العربية" option) is wrapped in `LocaleTagged` (`core/widgets/locale_tagged.dart`) so screen readers use an Arabic voice. Item numbers are forced LTR ("1."). Opposite-direction text aligns to the interface's start/end (the only `TextAlign.left/right` uses in `lib/`). Full audit in LOCALIZATION_REPORT.md §5.
 
 ## 11. Development-only showcase
 

@@ -160,10 +160,10 @@ void main() {
     testWidgets('sources are collapsed until expanded', (tester) async {
       await pumpComponent(tester, item(TeachingKind.explicit));
       expect(find.text('Sample source A'), findsNothing);
-      await tester.tap(find.text('Show sources'));
+      await tester.tap(find.text('Show references'));
       await tester.pumpAndSettle();
       expect(find.text('Sample source A'), findsOneWidget);
-      expect(find.text('Hide sources'), findsOneWidget);
+      expect(find.text('Hide references'), findsOneWidget);
     });
 
     testWidgets('localized verse labels in Arabic and Somali', (tester) async {

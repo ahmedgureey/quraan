@@ -124,23 +124,11 @@ abstract class AppLocalizations {
   /// **'Retry'**
   String get retry;
 
-  /// Language selection screen title.
-  ///
-  /// In en, this message translates to:
-  /// **'Choose language'**
-  String get languageTitle;
-
   /// Confirm button on first-run language selection.
   ///
   /// In en, this message translates to:
   /// **'Continue'**
   String get continueAction;
-
-  /// Confirm button when changing language from Settings.
-  ///
-  /// In en, this message translates to:
-  /// **'Save'**
-  String get saveAction;
 
   /// Surah list screen title.
   ///
@@ -280,22 +268,16 @@ abstract class AppLocalizations {
   /// **'Surah {number}'**
   String surahNumberLabel(int number);
 
-  /// Label for Tafsir source references.
-  ///
-  /// In en, this message translates to:
-  /// **'Sources'**
-  String get sourcesLabel;
-
   /// Expand control for source references.
   ///
   /// In en, this message translates to:
-  /// **'Show sources'**
+  /// **'Show references'**
   String get showSources;
 
   /// Collapse control for source references.
   ///
   /// In en, this message translates to:
-  /// **'Hide sources'**
+  /// **'Hide references'**
   String get hideSources;
 
   /// Search field placeholder.
@@ -337,13 +319,13 @@ abstract class AppLocalizations {
   /// Tooltip: decrease text size.
   ///
   /// In en, this message translates to:
-  /// **'Smaller text'**
+  /// **'Decrease text size'**
   String get textSizeDecrease;
 
   /// Tooltip: increase text size.
   ///
   /// In en, this message translates to:
-  /// **'Larger text'**
+  /// **'Increase text size'**
   String get textSizeIncrease;
 
   /// Preview sentence under the text-size control.
@@ -406,12 +388,6 @@ abstract class AppLocalizations {
   /// **'Next Surah'**
   String get nextSurah;
 
-  /// Error when a Surah cannot be shown.
-  ///
-  /// In en, this message translates to:
-  /// **'This Surah\'s content could not be displayed.'**
-  String get surahNotFound;
-
   /// Search screen before typing.
   ///
   /// In en, this message translates to:
@@ -433,7 +409,7 @@ abstract class AppLocalizations {
   /// Search: no results message.
   ///
   /// In en, this message translates to:
-  /// **'Nothing matched “{query}”. Only sample Surahs can be searched for now.'**
+  /// **'Nothing matched “{query}”. Try a Surah name in Somali, Arabic or English, or its number.'**
   String searchNoResultsMessage(String query);
 
   /// Number of search results.
