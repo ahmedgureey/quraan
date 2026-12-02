@@ -2,8 +2,8 @@
 
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
-Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`.
-Current phase: **Phase 7 (Multilingual System & Arabic RTL) implemented, awaiting approval for Phase 8.** On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
+Current phase: **Phase 8 (Religious Content Guidelines & Tafsir Methodology) implemented, awaiting approval for Phase 9 (four-Surah pilot).** On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -12,7 +12,7 @@ Current phase: **Phase 7 (Multilingual System & Arabic RTL) implemented, awaitin
 1. **Never display Quranic verse text** (Arabic or translated). Verse **numbers** only.
 2. **Never fabricate religious content**: teachings, verse references, Tafsir references, page numbers, quotations or reviewer sign-offs.
 3. **Never write or generate the 114 Surahs' religious content** unless the owner explicitly asks. Any AI-produced religious text must be marked `"status": "draft"` with `"aiAssisted": true`, and is unverified until humans complete the lifecycle in DATA_MODEL.md §6. Never set a status beyond `draft` on your own, and never fill `reviewedBy`/`reviewedAt`.
-4. **Never change a verification status** or edit `verification.history` to claim a review happened.
+4. **Never change a verification status** or edit `verification.history` to claim a review happened. Never fill `approvedContentVersion`/`approvedContentHash`, never recompute a hash to silence `APPROVAL_INVALIDATED`, and never invent reviewer IDs (`R-NN`) or dates.
 5. **Unverified content never ships.** Do not weaken `scripts/validate_content.dart --production`, the `kAllowUnverifiedContent` gate (`ALLOW_UNVERIFIED` dart-define) or the release-script guard. Store builds must never pass `--dart-define=ALLOW_UNVERIFIED=true`.
 6. **Offline only.** No network calls, no backend, no Firebase/Supabase, no remote APIs, no analytics, ads or tracking, no crash reporters that send data. No `google_fonts` (it fetches at runtime), so bundle fonts as assets.
 7. **No database** (no SQLite, sqflite, drift, Hive, Isar, ObjectBox). Content = bundled JSON. Settings = `shared_preferences`.
@@ -190,3 +190,12 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Locale rules live in `AppLocales` (`lib/core/localization/app_locales.dart`); screens get the language with `AppLocales.of(context)`. `SettingsController` owns the chosen language.
 - Never fall back to another language for religious content; show `translationUnavailable`.
 - Arabic text inside LTR screens: wrap in `LocaleTagged` (locale `ar`) for screen readers, render with `TextDirection.rtl`.
+
+## 14. Religious content rules (Phase 8)
+
+- Content follows `CONTENT_GUIDELINES.md` (selection, explicit vs derived classification, `nature`, flags, style, AI policy), `TAFSIR_SOURCES.md` (only `saadi`, `ibn-kathir`, `muyassar`, `mukhtasar`) and `ISLAMIC_TERMINOLOGY_GLOSSARY.md`. Start new files from `SURAH_CONTENT_TEMPLATE.json`.
+- The lifecycle is `placeholder → draft → under_review ⇄ revision_required → verified`, recorded append-only in `verification.history` (`CONTENT_VERIFICATION_WORKFLOW.md`). Only a human scholar sets `verified`.
+- Every change to reviewable content increments `contentVersion` and clears the approval fields. The content fingerprint (`lib/data/validators/content_hash.dart`) makes edits after approval fail validation.
+- An empty section is "In preparation" unless declared in `emptySections` by a reviewer. Never declare one without a real review, and never pad short Surahs.
+- Edition details stay `null` until a person confirms them from the actual book. The candidates in TAFSIR_SOURCES.md §4 are not facts.
+- Placeholder or sample data must stay labelled (`PLACEHOLDER` / `KU-MEEL-GAAR` / `مؤقت`) and must never claim a review.

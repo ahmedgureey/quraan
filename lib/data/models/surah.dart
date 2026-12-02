@@ -1,3 +1,4 @@
+import '../content_exception.dart';
 import 'content_metadata.dart';
 import 'json_reader.dart';
 import 'localized_text.dart';
@@ -36,7 +37,9 @@ final class Surah {
     required this.commands,
     required this.prohibitions,
     required this.verification,
+    required this.contentVersion,
     this.contentStatus = ContentStatus.available,
+    this.reviewedEmptySections = const {},
   });
 
   factory Surah.fromJson(Object? json, String path) {
@@ -63,11 +66,21 @@ final class Surah {
         r.raw('verification'),
         '$path.verification',
       ),
+      contentVersion: r.integer('contentVersion'),
       contentStatus: r.optEnum(
         'contentStatus',
         ContentStatus.byJson,
         ContentStatus.available,
       ),
+      reviewedEmptySections: {
+        ...r.optList('emptySections', (v, p) {
+          if (v == 'commands' || v == 'prohibitions') return v! as String;
+          throw ContentFormatException(
+            'expected "commands" or "prohibitions"',
+            path: p,
+          );
+        }),
+      },
     );
   }
 
@@ -85,8 +98,17 @@ final class Surah {
   final List<Teaching> prohibitions;
   final Verification verification;
 
+  /// Incremented on every content change (text, references, items). An
+  /// approval is valid only for the version it names.
+  final int contentVersion;
+
   /// `pending`: no teachings written yet (see [ContentStatus]).
   final ContentStatus contentStatus;
+
+  /// Sections a reviewer examined and found to contain no teachings of that
+  /// kind (`"emptySections": ["prohibitions"]`). An empty section that is
+  /// not listed here is unfinished, not "none".
+  final Set<String> reviewedEmptySections;
 
   bool get isPending => contentStatus == ContentStatus.pending;
 

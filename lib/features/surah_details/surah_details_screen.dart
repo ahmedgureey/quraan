@@ -136,7 +136,8 @@ class _DetailsView extends StatelessWidget {
         : switch (surah.status) {
             VerificationStatus.placeholder => l10n.sampleContentBanner,
             VerificationStatus.draft ||
-            VerificationStatus.underReview => l10n.unverifiedContentBanner,
+            VerificationStatus.underReview ||
+            VerificationStatus.revisionRequired => l10n.unverifiedContentBanner,
             VerificationStatus.verified => null,
           };
 
@@ -197,6 +198,9 @@ class _DetailsView extends StatelessWidget {
                     title: l10n.sectionCommands,
                     items: surah.commands,
                     pending: pending,
+                    reviewedEmpty: surah.reviewedEmptySections.contains(
+                      'commands',
+                    ),
                     language: language,
                     sourceLabels: sourceLabels,
                   ),
@@ -209,6 +213,9 @@ class _DetailsView extends StatelessWidget {
                     title: l10n.sectionProhibitions,
                     items: surah.prohibitions,
                     pending: pending,
+                    reviewedEmpty: surah.reviewedEmptySections.contains(
+                      'prohibitions',
+                    ),
                     language: language,
                     sourceLabels: sourceLabels,
                   ),
@@ -288,6 +295,7 @@ class _TeachingSection extends StatelessWidget {
     required this.language,
     required this.sourceLabels,
     required this.pending,
+    required this.reviewedEmpty,
   });
 
   final Key sectionKey;
@@ -300,9 +308,14 @@ class _TeachingSection extends StatelessWidget {
   /// Teachings not written yet: say so instead of "no items".
   final bool pending;
 
+  /// A reviewer confirmed this section has no applicable teachings. An
+  /// empty section without this flag is unfinished, not "none".
+  final bool reviewedEmpty;
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
+    final unfinished = pending || (items.isEmpty && !reviewedEmpty);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -310,9 +323,9 @@ class _TeachingSection extends StatelessWidget {
           key: sectionKey,
           icon: icon,
           title: title,
-          countLabel: pending ? null : l10n.itemCount(items.length),
+          countLabel: unfinished ? null : l10n.itemCount(items.length),
         ),
-        if (pending)
+        if (unfinished)
           _Notice(l10n.contentInPreparation)
         else if (items.isEmpty)
           _Notice(l10n.emptySection)

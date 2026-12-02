@@ -1,7 +1,9 @@
 import 'dart:convert';
 
+import 'package:hanuunkaquraanka/data/validators/content_hash.dart';
+
 /// Builders for in-memory content fixtures. Placeholder text only — never
-/// religious content in tests.
+/// religious content in tests. Reviewer IDs and dates are fictional.
 
 Map<String, Object?> lt(String text) => {'so': text, 'ar': text, 'en': text};
 
@@ -29,6 +31,8 @@ Map<String, Object?> teaching(
   List<Map<String, Object?>>? verses,
   List<Map<String, Object?>>? references,
   int surah = 1,
+  String? nature,
+  List<String>? flags,
 }) => {
   'id': id,
   'order': order,
@@ -41,7 +45,8 @@ Map<String, Object?> teaching(
         {'from': 1, 'to': 1},
       ],
   'references': references ?? [ref(surah: surah)],
-  'verification': {'status': status},
+  'nature': ?nature,
+  'verification': {'status': status, 'flags': ?flags},
 };
 
 Map<String, Object?> surah({
@@ -52,15 +57,19 @@ Map<String, Object?> surah({
   List<Map<String, Object?>>? commands,
   List<Map<String, Object?>>? prohibitions,
   Object? schemaVersion = 1,
+  int contentVersion = 1,
+  List<String>? emptySections,
 }) {
   final id = number.toString().padLeft(3, '0');
-  return {
+  final s = <String, Object?>{
     'schemaVersion': schemaVersion,
     'id': id,
     'number': number,
     'names': {'so': 'Name $number', 'ar': 'اسم $number', 'en': 'Name $number'},
     'revelation': 'makki',
     'ayahCount': ayahCount,
+    'contentVersion': contentVersion,
+    'emptySections': ?emptySections,
     'overview': {
       'text': lt(text),
       'references': [ref(surah: number)],
@@ -89,15 +98,63 @@ Map<String, Object?> surah({
             text: text,
           ),
         ],
-    'verification': {
-      'status': status,
-      'aiAssisted': false,
-      'reviewedBy': status == 'verified' ? 'R-01' : null,
-      'reviewedAt': status == 'verified' ? '2026-12-01' : null,
-      'translations': {'so': status, 'ar': status, 'en': status},
-    },
+  };
+  s['verification'] = status == 'verified'
+      ? approvedRecord(s)
+      : {
+          'status': status,
+          'aiAssisted': false,
+          'reviewedBy': null,
+          'reviewedAt': null,
+          'translations': {'so': status, 'ar': status, 'en': status},
+        };
+  return s;
+}
+
+/// A complete, internally consistent approval record for fixture [s]: three
+/// language reviews, then the scholar's approval of the current version.
+Map<String, Object?> approvedRecord(Map<String, Object?> s) {
+  final version = s['contentVersion'];
+  return {
+    'status': 'verified',
+    'aiAssisted': false,
+    'reviewedBy': 'R-01',
+    'reviewedAt': '2026-12-01',
+    'approvedContentVersion': version,
+    'approvedContentHash': contentHash(s),
+    'translations': {'so': 'verified', 'ar': 'verified', 'en': 'verified'},
+    'history': [
+      {
+        'date': '2026-11-29',
+        'status': 'under_review',
+        'reviewerId': 'R-03',
+        'role': 'source_checker',
+        'contentVersion': version,
+      },
+      for (final l in ['so', 'ar', 'en'])
+        {
+          'date': '2026-11-30',
+          'status': 'verified',
+          'reviewerId': 'R-02',
+          'role': 'language_reviewer',
+          'contentVersion': version,
+          'language': l,
+        },
+      {
+        'date': '2026-12-01',
+        'status': 'verified',
+        'reviewerId': 'R-01',
+        'role': 'scholar',
+        'contentVersion': version,
+      },
+    ],
   };
 }
+
+/// Re-signs a verified fixture after a test edits its content, as a real
+/// re-approval would. Use only to build *valid* fixtures.
+Map<String, Object?> reapprove(Map<String, Object?> s) =>
+    s..['verification'] = approvedRecord(s);
 
 Map<String, Object?> indexEntry(Map<String, Object?> s) => {
   'id': s['id'],

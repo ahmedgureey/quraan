@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "000",
+  "number": 0,
+  "names": {
+    "so": "KU-MEEL-GAAR: magaca suuradda (ka soo qaado surah_index.json)",
+    "ar": "مؤقت: اسم السورة (من surah_index.json)",
+    "en": "PLACEHOLDER: Surah name (copy from surah_index.json)"
+  },
+  "revelation": "makki",
+  "ayahCount": 7,
+  "contentVersion": 1,
+  "emptySections": [],
+  "overview": {
+    "text": {
+      "so": "KU-MEEL-GAAR: 2–4 jumlo oo kooban oo ku saleysan tafsiirka la tixraacay.",
+      "ar": "مؤقت: من جملتين إلى أربع جمل مبنية على التفسير المرجعي.",
+      "en": "PLACEHOLDER: 2–4 sentences based on the cited Tafsir."
+    },
+    "references": [
+      {
+        "sourceId": "saadi",
+        "surah": 0,
+        "verses": { "from": 1, "to": 1 },
+        "location": { "volume": null, "page": null, "section": null },
+        "edition": null,
+        "digitalReference": null,
+        "status": "placeholder"
+      }
+    ]
+  },
+  "commands": [
+    {
+      "id": "000-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "KU-MEEL-GAAR: cinwaan gaaban (amar cad oo aayadda ku qoran)",
+        "ar": "مؤقت: عنوان قصير (أمر صريح في نص الآية)",
+        "en": "PLACEHOLDER: short title (command stated in the verse wording)"
+      },
+      "explanation": {
+        "so": "KU-MEEL-GAAR: 1–3 jumlo oo sharraxaad ah.",
+        "ar": "مؤقت: شرح من جملة إلى ثلاث جمل.",
+        "en": "PLACEHOLDER: 1–3 sentence explanation."
+      },
+      "verses": [{ "from": 1, "to": 1 }],
+      "references": [
+        {
+          "sourceId": "saadi",
+          "surah": 0,
+          "verses": { "from": 1, "to": 1 },
+          "location": { "volume": null, "page": null, "section": null },
+          "edition": null,
+          "digitalReference": null,
+          "status": "placeholder"
+        }
+      ],
+      "verification": { "status": "placeholder", "flags": [], "notes": null }
+    },
+    {
+      "id": "000-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "KU-MEEL-GAAR: cinwaan gaaban (tilmaan ka soo baxday tafsiirka)",
+        "ar": "مؤقت: عنوان قصير (توجيه مستنبط من التفسير)",
+        "en": "PLACEHOLDER: short title (guidance drawn by the cited Tafsir)"
+      },
+      "explanation": {
+        "so": "KU-MEEL-GAAR: 1–3 jumlo oo sharraxaad ah.",
+        "ar": "مؤقت: شرح من جملة إلى ثلاث جمل.",
+        "en": "PLACEHOLDER: 1–3 sentence explanation."
+      },
+      "verses": [{ "from": 1, "to": 2 }],
+      "references": [
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 0,
+          "verses": { "from": 1, "to": 2 },
+          "location": { "volume": null, "page": null, "section": null },
+          "edition": null,
+          "digitalReference": null,
+          "status": "placeholder"
+        }
+      ],
+      "verification": { "status": "placeholder", "flags": [], "notes": null }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "000-p01",
+      "order": 1,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "KU-MEEL-GAAR: cinwaan gaaban (reebid cad oo aayadda ku qoran)",
+        "ar": "مؤقت: عنوان قصير (نهي صريح في نص الآية)",
+        "en": "PLACEHOLDER: short title (prohibition stated in the verse wording)"
+      },
+      "explanation": {
+        "so": "KU-MEEL-GAAR: 1–3 jumlo oo sharraxaad ah.",
+        "ar": "مؤقت: شرح من جملة إلى ثلاث جمل.",
+        "en": "PLACEHOLDER: 1–3 sentence explanation."
+      },
+      "verses": [{ "from": 3, "to": 3 }],
+      "references": [
+        {
+          "sourceId": "muyassar",
+          "surah": 0,
+          "verses": { "from": 3, "to": 3 },
+          "location": { "volume": null, "page": null, "section": null },
+          "edition": null,
+          "digitalReference": null,
+          "status": "placeholder"
+        }
+      ],
+      "verification": { "status": "placeholder", "flags": [], "notes": null }
+    },
+    {
+      "id": "000-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "KU-MEEL-GAAR: cinwaan gaaban (digniin ka soo baxday tafsiirka)",
+        "ar": "مؤقت: عنوان قصير (تحذير مستنبط من التفسير)",
+        "en": "PLACEHOLDER: short title (warning drawn by the cited Tafsir)"
+      },
+      "explanation": {
+        "so": "KU-MEEL-GAAR: 1–3 jumlo oo sharraxaad ah.",
+        "ar": "مؤقت: شرح من جملة إلى ثلاث جمل.",
+        "en": "PLACEHOLDER: 1–3 sentence explanation."
+      },
+      "verses": [{ "from": 4, "to": 5 }],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 0,
+          "verses": { "from": 4, "to": 5 },
+          "location": { "volume": null, "page": null, "section": null },
+          "edition": null,
+          "digitalReference": null,
+          "status": "placeholder"
+        }
+      ],
+      "verification": { "status": "placeholder", "flags": [], "notes": null }
+    }
+  ],
+  "verification": {
+    "status": "placeholder",
+    "aiAssisted": false,
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
+    "translations": { "so": "placeholder", "ar": "placeholder", "en": "placeholder" },
+    "history": []
+  }
+}

@@ -370,10 +370,10 @@ abstract class AppLocalizations {
   /// **'SAMPLE CONTENT: placeholder text for design testing, not religious teaching.'**
   String get sampleContentBanner;
 
-  /// Shown when a section has no items for a Surah.
+  /// Shown only when a reviewer confirmed that a section has no applicable teachings for this Surah (not for unfinished sections).
   ///
   /// In en, this message translates to:
-  /// **'No items are listed in this section for this Surah.'**
+  /// **'No teachings of this type were identified for this Surah.'**
   String get emptySection;
 
   /// Button to the previous Surah.

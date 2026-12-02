@@ -175,7 +175,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get emptySection =>
-      'No items are listed in this section for this Surah.';
+      'No teachings of this type were identified for this Surah.';
 
   @override
   String get previousSurah => 'Previous Surah';

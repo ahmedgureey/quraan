@@ -174,7 +174,7 @@ class AppLocalizationsSo extends AppLocalizations {
       'WAXYAABO TUSAALE AH: qoraal ku-meel-gaar ah oo naqshadda lagu tijaabinayo, ma aha cashar diini ah.';
 
   @override
-  String get emptySection => 'Qaybtan wax qodob ah looguma qorin suuraddan.';
+  String get emptySection => 'Suuraddan laguma helin casharro noocan ah.';
 
   @override
   String get previousSurah => 'Suuradda hore';

@@ -80,7 +80,7 @@ void main() {
     }
     expect(find.text('In preparation'), findsNWidgets(3));
     expect(
-      find.text('No items are listed in this section for this Surah.'),
+      find.text('No teachings of this type were identified for this Surah.'),
       findsNothing,
     );
   });
@@ -167,6 +167,54 @@ void main() {
     expect(find.byType(ErrorView), findsOneWidget);
     expect(find.text('Retry'), findsOneWidget);
     expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('a reviewed-empty section says so; it is not "in preparation"', (
+    tester,
+  ) async {
+    final short = reapprove(
+      surah(prohibitions: [], emptySections: ['prohibitions']),
+    );
+    await launchWithFiles(tester, {
+      'metadata.json': enc(metadata()),
+      'surah_index.json': enc(index([short])),
+      'surahs/001.json': enc(short),
+    });
+    await openSurah(tester, 1);
+    await tester.scrollUntilVisible(
+      find.text('No teachings of this type were identified for this Surah.'),
+      200,
+    );
+    expect(
+      find.text('No teachings of this type were identified for this Surah.'),
+      findsOneWidget,
+    );
+    expect(find.text('In preparation'), findsNothing);
+  });
+
+  testWidgets('revision_required content shows the "not yet reviewed" notice', (
+    tester,
+  ) async {
+    final s = surah(status: 'draft');
+    (s['verification']! as Map<String, Object?>)
+      ..['status'] = 'revision_required'
+      ..['history'] = [
+        {
+          'date': '2026-12-01',
+          'status': 'revision_required',
+          'reviewerId': 'R-01',
+          'role': 'scholar',
+          'contentVersion': 1,
+          'corrections': ['PLACEHOLDER correction'],
+        },
+      ];
+    await launchWithFiles(tester, {
+      'metadata.json': enc(metadata()),
+      'surah_index.json': enc(index([s])),
+      'surahs/001.json': enc(s),
+    });
+    await openSurah(tester, 1);
+    expect(find.textContaining('NOT YET REVIEWED'), findsOneWidget);
   });
 
   testWidgets('verified content shows no status notice', (tester) async {

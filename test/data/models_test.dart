@@ -172,11 +172,12 @@ void main() {
   });
 
   group('Verification status', () {
-    test('parses all four states', () {
+    test('parses all five states', () {
       expect(VerificationStatus.byJson.keys, [
         'placeholder',
         'draft',
         'under_review',
+        'revision_required',
         'verified',
       ]);
       expect(VerificationStatus.verified.isVerified, isTrue);

@@ -100,6 +100,7 @@ Map<String, Object?> _pendingSurah(
   'names': names,
   'revelation': revelation,
   'ayahCount': ayahCount,
+  'contentVersion': 1,
   'contentStatus': 'pending',
   'overview': {
     'text': {'so': null, 'ar': null, 'en': null},

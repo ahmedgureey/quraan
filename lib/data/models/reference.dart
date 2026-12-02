@@ -56,6 +56,7 @@ final class TafsirReference {
     this.verses,
     this.location,
     this.edition,
+    this.digitalReference,
   });
 
   factory TafsirReference.fromJson(Object? json, String path) {
@@ -70,6 +71,7 @@ final class TafsirReference {
           ? null
           : SourceLocation.fromJson(r.raw('location'), '$path.location'),
       edition: r.optString('edition'),
+      digitalReference: r.optString('digitalReference'),
       status: r.enumValue('status', VerificationStatus.byJson),
     );
   }
@@ -84,5 +86,9 @@ final class TafsirReference {
 
   /// Overrides the source's default edition, when a different copy was used.
   final String? edition;
+
+  /// Digital copy used (title + URL or identifier), when the reviewer
+  /// worked from an authentic digital edition. Never a guessed link.
+  final String? digitalReference;
   final VerificationStatus status;
 }

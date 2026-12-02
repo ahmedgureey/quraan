@@ -9,6 +9,16 @@ import '../models/surah.dart';
 import '../models/surah_summary.dart';
 import '../models/teaching.dart';
 import '../models/verification.dart';
+import 'content_hash.dart';
+
+extension<T> on List<T> {
+  T? lastWhereOrNull(bool Function(T) test) {
+    for (var i = length - 1; i >= 0; i--) {
+      if (test(this[i])) return this[i];
+    }
+    return null;
+  }
+}
 
 /// Development allows labelled placeholder data and a partial collection.
 /// Production requires the complete, verified, placeholder-free dataset.
@@ -135,6 +145,13 @@ final class ContentValidator {
       final surah = _parse(entry.path, raw, Surah.fromJson);
       if (surah != null) {
         _checkSurah(surah, entry, index, metadata, teachingIds);
+        if (!surah.isPending) {
+          _checkReviewRecord(
+            surah,
+            entry.path,
+            jsonDecode(raw) as Map<String, Object?>,
+          );
+        }
       }
     }
     return ValidationReport(_issues, index.surahs.length);
@@ -382,6 +399,25 @@ final class ContentValidator {
       ('commands', surah.commands, true),
       ('prohibitions', surah.prohibitions, false),
     ]) {
+      // An empty section is "unfinished" unless a reviewer declared that no
+      // teachings of this kind apply (short Surahs have no minimum).
+      final declaredEmpty = surah.reviewedEmptySections.contains(key);
+      if (items.isEmpty && !declaredEmpty) {
+        const msg =
+            'section is empty but not declared in "emptySections": '
+            'unfinished, or reviewed with nothing applicable?';
+        if (verified || _production) {
+          _error('EMPTY_SECTION_UNDECLARED', '$file.$key', msg);
+        } else {
+          _warn('EMPTY_SECTION_UNDECLARED', '$file.$key', msg);
+        }
+      } else if (items.isNotEmpty && declaredEmpty) {
+        _error(
+          'EMPTY_SECTION_CONFLICT',
+          '$file.emptySections',
+          '"$key" is declared empty but has ${items.length} item(s)',
+        );
+      }
       if (items.length > maxItemsPerSection) {
         _error(
           'TOO_MANY_ITEMS',
@@ -403,6 +439,233 @@ final class ContentValidator {
     }
   }
 
+  static final RegExp _reviewerId = RegExp(r'^R-\d{2,}$');
+
+  static bool _isIsoDate(String s) {
+    if (!RegExp(r'^\d{4}-\d{2}-\d{2}$').hasMatch(s)) return false;
+    final d = DateTime.tryParse(s);
+    // Rejects dates DateTime would roll over, e.g. 2026-02-30.
+    return d != null &&
+        '${d.year.toString().padLeft(4, '0')}-'
+                '${d.month.toString().padLeft(2, '0')}-'
+                '${d.day.toString().padLeft(2, '0')}' ==
+            s;
+  }
+
+  /// Review history, versions and approval (CONTENT_VERIFICATION_WORKFLOW.md
+  /// §5–§7). Detects approvals that a later edit invalidated.
+  void _checkReviewRecord(Surah surah, String file, Map<String, Object?> raw) {
+    final v = surah.verification;
+    final at = '$file.verification';
+    final version = surah.contentVersion;
+    if (version < 1) {
+      _error('INCONSISTENT_VERSION', '$file.contentVersion', 'must be ≥ 1');
+    }
+
+    void checkId(String id, String where) {
+      if (!_reviewerId.hasMatch(id)) {
+        _error(
+          'INVALID_REVIEWER_ID',
+          where,
+          '"$id" must be a pseudonymous ID like R-01, never a name',
+        );
+      }
+    }
+
+    void checkDate(String date, String where) {
+      if (!_isIsoDate(date)) {
+        _error('INVALID_DATE', where, '"$date" is not a valid YYYY-MM-DD');
+      }
+    }
+
+    if (v.reviewedBy != null) checkId(v.reviewedBy!, '$at.reviewedBy');
+    if (v.reviewedAt != null) checkDate(v.reviewedAt!, '$at.reviewedAt');
+
+    // History entries: append-only, in order, never ahead of the content.
+    var lastVersion = 0;
+    var lastDate = '';
+    for (final (i, e) in v.history.indexed) {
+      final where = '$at.history[$i]';
+      checkId(e.reviewerId, '$where.reviewerId');
+      checkDate(e.date, '$where.date');
+      if (e.contentVersion < 1 || e.contentVersion > version) {
+        _error(
+          'INCONSISTENT_VERSION',
+          '$where.contentVersion',
+          'v${e.contentVersion} does not exist (current is v$version)',
+        );
+      }
+      if (e.contentVersion < lastVersion) {
+        _error(
+          'INCONSISTENT_VERSION',
+          '$where.contentVersion',
+          'history goes back from v$lastVersion to v${e.contentVersion}',
+        );
+      }
+      if (e.date.compareTo(lastDate) < 0) {
+        _error('HISTORY_ORDER', '$where.date', 'earlier than the entry before');
+      }
+      lastVersion = e.contentVersion;
+      lastDate = e.date;
+      if (e.status == VerificationStatus.placeholder) {
+        _error(
+          'INVALID_VERIFICATION_STATE',
+          '$where.status',
+          'a review cannot result in placeholder',
+        );
+      }
+      if (e.status == VerificationStatus.revisionRequired &&
+          e.corrections.isEmpty) {
+        _error(
+          'MISSING_CORRECTIONS',
+          '$where.corrections',
+          'revision_required must list the required corrections',
+        );
+      }
+      final languageRole =
+          e.role == ReviewerRole.translator ||
+          e.role == ReviewerRole.languageReviewer;
+      if (languageRole != (e.language != null)) {
+        _error(
+          'INVALID_FIELD',
+          '$where.language',
+          'translation steps (and only they) name a language',
+        );
+      }
+    }
+
+    // The latest Surah-level step must match the current status.
+    final surahSteps = [...v.history.where((e) => e.language == null)];
+    if (surahSteps.isNotEmpty && surahSteps.last.status != v.status) {
+      _error(
+        'STATUS_HISTORY_MISMATCH',
+        '$at.status',
+        'status is ${v.status.json}, last review step says '
+            '${surahSteps.last.status.json}',
+      );
+    }
+    if (v.status == VerificationStatus.revisionRequired && surahSteps.isEmpty) {
+      _error(
+        'MISSING_CORRECTIONS',
+        '$at.history',
+        'revision_required needs a history entry listing the corrections',
+      );
+    }
+
+    // Per-language translation review.
+    for (final l in AppLanguage.values) {
+      final steps = [...v.history.where((e) => e.language == l)];
+      final status = v.translations[l]!;
+      final where = '$at.translations.${l.code}';
+      if (steps.isNotEmpty && steps.last.status != status) {
+        _error(
+          'STATUS_HISTORY_MISMATCH',
+          where,
+          'is ${status.json}, last review step says ${steps.last.status.json}',
+        );
+      }
+      if (status.isVerified) {
+        final approval = steps.lastWhereOrNull((e) => e.status.isVerified);
+        if (approval == null) {
+          _error(
+            'MISSING_APPROVAL_RECORD',
+            where,
+            'verified translation has no review entry for this language',
+          );
+        } else if (approval.contentVersion != version) {
+          _error(
+            'APPROVAL_OUTDATED',
+            where,
+            'translation was reviewed for v${approval.contentVersion}, '
+                'content is now v$version',
+          );
+        }
+      }
+    }
+
+    if (!v.status.isVerified) {
+      if (v.reviewedBy != null ||
+          v.reviewedAt != null ||
+          v.approvedContentVersion != null ||
+          v.approvedContentHash != null) {
+        _error(
+          'STALE_APPROVAL',
+          at,
+          'approval fields set while status is ${v.status.json}; clear them '
+              '(the history keeps the earlier approval)',
+        );
+      }
+      return;
+    }
+
+    // Verified: the approval must name this exact version and content.
+    if (v.approvedContentVersion == null || v.approvedContentHash == null) {
+      _error(
+        'MISSING_APPROVAL_RECORD',
+        at,
+        'approvedContentVersion and approvedContentHash are required',
+      );
+    } else {
+      if (v.approvedContentVersion != version) {
+        _error(
+          'APPROVAL_OUTDATED',
+          '$at.approvedContentVersion',
+          'approved v${v.approvedContentVersion}, content is now v$version',
+        );
+      }
+      final actual = contentHash(raw);
+      if (v.approvedContentHash != actual) {
+        _error(
+          'APPROVAL_INVALIDATED',
+          '$at.approvedContentHash',
+          'content changed after approval (now $actual); it must be '
+              're-reviewed and contentVersion incremented',
+        );
+      }
+    }
+    final approval = surahSteps.lastWhereOrNull(
+      (e) =>
+          e.status.isVerified &&
+          e.role == ReviewerRole.scholar &&
+          e.reviewerId == v.reviewedBy &&
+          e.date == v.reviewedAt &&
+          e.contentVersion == version,
+    );
+    if (approval == null) {
+      _error(
+        'MISSING_APPROVAL_RECORD',
+        '$at.history',
+        'no scholar "verified" entry matching reviewedBy, reviewedAt and '
+            'contentVersion v$version',
+      );
+    }
+    final sourceChecked = surahSteps.any(
+      (e) =>
+          e.role == ReviewerRole.sourceChecker &&
+          e.contentVersion == version &&
+          e.status != VerificationStatus.revisionRequired,
+    );
+    if (!sourceChecked) {
+      _error(
+        'MISSING_SOURCE_CHECK',
+        '$at.history',
+        'no source-check entry for v$version',
+      );
+    }
+    final authors = {
+      for (final e in v.history)
+        if (e.role == ReviewerRole.author && e.contentVersion == version)
+          e.reviewerId,
+    };
+    if (v.reviewedBy != null && authors.contains(v.reviewedBy)) {
+      _error(
+        'SELF_APPROVAL',
+        '$at.reviewedBy',
+        'the approving scholar wrote this version',
+      );
+    }
+  }
+
   /// A `pending` Surah must be empty (no overview text, references or
   /// teachings) and can never be verified. Production rejects it.
   void _checkPending(Surah surah, String file) {
@@ -411,12 +674,24 @@ final class ContentValidator {
         o.text.present.isNotEmpty ||
         o.references.isNotEmpty ||
         surah.commands.isNotEmpty ||
-        surah.prohibitions.isNotEmpty;
+        surah.prohibitions.isNotEmpty ||
+        surah.reviewedEmptySections.isNotEmpty;
     if (hasContent) {
       _error(
         'PENDING_HAS_CONTENT',
         file,
-        'a pending Surah must have no overview text, references or teachings',
+        'a pending Surah must have no overview text, references, teachings '
+            'or reviewed-empty sections',
+      );
+    }
+    final v = surah.verification;
+    if (v.history.isNotEmpty ||
+        v.reviewedBy != null ||
+        v.approvedContentHash != null) {
+      _error(
+        'INVALID_VERIFICATION_STATE',
+        '$file.verification',
+        'pending content has nothing to review or approve',
       );
     }
     if (surah.status.isVerified ||
@@ -505,6 +780,31 @@ final class ContentValidator {
         );
       }
     }
+    final nature = t.nature;
+    if (nature != null &&
+        nature.commands != null &&
+        nature.commands != commands) {
+      _error(
+        'INVALID_NATURE',
+        '$at.nature',
+        '"${nature.json}" does not belong in '
+            '${commands ? 'commands' : 'prohibitions'}',
+      );
+    }
+    // Disputed points and legal rulings need two independent sources.
+    final needsCrossCheck =
+        t.reviewFlags.contains(ReviewFlag.disputed) ||
+        t.reviewFlags.contains(ReviewFlag.legalRuling);
+    final distinctSources = t.references.map((r) => r.sourceId).toSet();
+    if (needsCrossCheck && distinctSources.length < 2) {
+      const msg = 'flagged item needs references from 2+ different sources';
+      if (itemVerified || _production) {
+        _error('CROSS_CHECK_REQUIRED', '$at.references', msg);
+      } else {
+        _warn('CROSS_CHECK_REQUIRED', '$at.references', msg);
+      }
+    }
+
     final status = t.status.isVerified ? t.status : surah.status;
     _checkText(t.title, '$at.title', status);
     _checkText(t.explanation, '$at.explanation', status);

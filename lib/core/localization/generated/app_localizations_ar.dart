@@ -179,7 +179,7 @@ class AppLocalizationsAr extends AppLocalizations {
       'محتوى تجريبي: نص مؤقت لاختبار التصميم، وليس تعليمًا دينيًا.';
 
   @override
-  String get emptySection => 'لا توجد عناصر مدرجة في هذا القسم لهذه السورة.';
+  String get emptySection => 'لم تُحدَّد تعاليم من هذا النوع في هذه السورة.';
 
   @override
   String get previousSurah => 'السورة السابقة';

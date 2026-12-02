@@ -151,7 +151,7 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Tests 245/245, analyze clean, debug APK | ✅ |
 | Offline run on a device | ❌ pending (no device) |
 
-## Phase 7 — Multilingual System & Complete Arabic RTL ✅ (implemented, awaiting approval)
+## Phase 7 — Multilingual System & Complete Arabic RTL ✅ (approved)
 **Depends on:** P6. Details: LOCALIZATION_REPORT.md.
 
 | Item | Status |
@@ -165,6 +165,26 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Tests 277/277, analyze clean, gen-l10n, debug APK | ✅ |
 | Device test (switching, offline) | ❌ pending (no device) |
 
+## Phase 8 — Religious Content Guidelines & Tafsir Methodology ✅ (implemented, awaiting approval)
+**Depends on:** P7. No Surah content written; the pilot is Phase 9.
+
+| Item | Status |
+|------|--------|
+| CONTENT_GUIDELINES.md: selection, classification, nature, sensitive matters, style per language, AI policy | ✅ draft, owner + scholar approval pending |
+| TAFSIR_SOURCES.md: four sources, usage, edition requirements | ✅ editions **not confirmed** (B-03) |
+| SURAH_CONTENT_TEMPLATE.md + .json (placeholders, schema-compatible, tested) | ✅ |
+| CONTENT_VERIFICATION_WORKFLOW.md: roles, 5 states, history, versions, fingerprint, approval, changes | ✅ draft |
+| CONTENT_REVIEW_CHECKLIST.md | ✅ draft |
+| ISLAMIC_TERMINOLOGY_GLOSSARY.md (15 terms, so/ar/en) | ✅ all `proposed`, review pending |
+| Schema: `contentVersion`, `emptySections`, `revision_required`, review history, approval version + fingerprint, `nature`, flags, `digitalReference` | ✅ additive within v1 |
+| Validator: 15 new rule codes (DATA_MODEL.md §7); `scripts/content_hash.dart` | ✅ |
+| Details screen: "none identified" only for reviewed-empty sections | ✅ |
+
+## Phase 9 — Pilot: four Surahs (not started; owner approval required)
+**Depends on:** P8 approval, reviewers appointed (B-01), editions confirmed (B-03), glossary approved.
+- Owner selects the four pilot Surahs.
+- Each goes through CONTENT_VERIFICATION_WORKFLOW.md end to end; the guidelines, template, checklist and glossary are revised from what the pilot teaches.
+
 ### Phase 5b — Full Search (owner: Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.
 - Text normalizer (Arabic diacritics/letter variants; Latin case/diacritic folding for Somali and English).
@@ -176,18 +196,18 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 
 ## Phase C — Content Track (parallel, starts after the P5 schema freeze)
 **Depends on:** the frozen schema, confirmed source editions, and assigned reviewers (B-01).
-Per Surah, following the lifecycle in DATA_MODEL.md §6:
-1. Draft in the master language (Arabic) from the four sources. Record AI assistance honestly (`ai_draft`).
-2. Source check by a second person against the cited Tafsir at the cited ayāt.
+Per Surah, following CONTENT_VERIFICATION_WORKFLOW.md (Phase 8) and CONTENT_GUIDELINES.md:
+1. Draft in the master language (Arabic) from the four sources. Record AI assistance honestly (`aiAssisted: true`).
+2. Source check by a second person against the selected edition at the cited ayāt.
 3. Scholarly review (qualified in Tafsir).
-4. Translation into Somali and English, then bilingual meaning-equivalence review.
-5. Approval. The validator `--release` passes for that file.
+4. Translation into Somali and English, then per-language review against the Arabic master.
+5. Scholar's final approval with version + fingerprint. `validate_content.dart --production` reports no errors for that file.
 
-- Suggested batching: start with short Surahs (Juzʾ ʿAmma) to calibrate the process and style guide, then medium, then long Surahs.
-- Maintain a **content style guide** (tone, sentence length, terminology glossary for so/ar/en, e.g. consistent Somali terms for taqwā, ṣalāh, zakāh).
-- Track progress in `index.json` statuses, reported by the validator (a `--report` flag).
+- Suggested batching: after the Phase 9 pilot, short Surahs (Juzʾ ʿAmma), then medium, then long Surahs.
+- Terminology: ISLAMIC_TERMINOLOGY_GLOSSARY.md. Checklist: CONTENT_REVIEW_CHECKLIST.md.
+- Track progress through the `surah_index.json` statuses reported by the validator.
 
-**Done when:** 114/114 `approved`, with the review history complete.
+**Done when:** 114/114 `verified`, with the review history complete.
 > Engineering cannot speed up this track. Without reviewers it is blocked indefinitely.
 
 ## Later phase — Quality, Accessibility & RTL Hardening (number set by the owner)

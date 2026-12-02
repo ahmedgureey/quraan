@@ -50,17 +50,22 @@ void main() {
     expect(find.textContaining('3 items'), findsOneWidget);
   });
 
-  testWidgets('empty sections show an explanation', (tester) async {
+  testWidgets('an empty section that was not reviewed says "In preparation"', (
+    tester,
+  ) async {
+    // Surah 103 (sample draft) has no prohibitions and no emptySections
+    // declaration: unfinished, so never "none".
     await launchApp(tester, prefs: _en);
     await tapListRow(tester, 'surah-103');
     await tester.pumpAndSettle();
     await tester.scrollUntilVisible(
-      find.text('No items are listed in this section for this Surah.'),
+      find.byKey(const ValueKey('section-prohibitions')),
       200,
     );
+    expect(find.text('In preparation'), findsOneWidget);
     expect(
-      find.text('No items are listed in this section for this Surah.'),
-      findsOneWidget,
+      find.text('No teachings of this type were identified for this Surah.'),
+      findsNothing,
     );
   });
 

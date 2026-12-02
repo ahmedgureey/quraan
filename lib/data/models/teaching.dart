@@ -39,6 +39,56 @@ enum TeachingType {
   };
 }
 
+/// What kind of instruction a teaching is, as established by the cited
+/// Tafsir (CONTENT_GUIDELINES.md §7). Separate from [TeachingType]: an
+/// explicit command in the text is not automatically an obligation.
+/// Optional; filled in only when the sources make it clear.
+enum TeachingNature {
+  obligation('obligation', commands: true),
+  recommendation('recommendation', commands: true),
+  belief('belief', commands: true),
+  prohibition('prohibition', commands: false),
+  disliked('disliked', commands: false),
+  warning('warning', commands: false),
+  moralLesson('moral_lesson', commands: null);
+
+  const TeachingNature(this.json, {required this.commands});
+
+  final String json;
+
+  /// true: commands section only; false: prohibitions only; null: either.
+  final bool? commands;
+
+  static const Map<String, TeachingNature> byJson = {
+    'obligation': obligation,
+    'recommendation': recommendation,
+    'belief': belief,
+    'prohibition': prohibition,
+    'disliked': disliked,
+    'warning': warning,
+    'moral_lesson': moralLesson,
+  };
+}
+
+/// Marks a teaching that needs extra scrutiny before approval
+/// (CONTENT_GUIDELINES.md §9). Flagged items need references from at least
+/// two different approved sources and a qualified scholar's review.
+enum ReviewFlag {
+  disputed('disputed'),
+  legalRuling('legal_ruling'),
+  contextSensitive('context_sensitive');
+
+  const ReviewFlag(this.json);
+
+  final String json;
+
+  static const Map<String, ReviewFlag> byJson = {
+    'disputed': disputed,
+    'legal_ruling': legalRuling,
+    'context_sensitive': contextSensitive,
+  };
+}
+
 /// One command/guidance or prohibition/warning.
 final class Teaching {
   const Teaching({
@@ -50,6 +100,9 @@ final class Teaching {
     required this.verses,
     required this.references,
     required this.status,
+    this.nature,
+    this.reviewFlags = const {},
+    this.reviewNotes,
   });
 
   /// Parses an item of the `commands` or `prohibitions` array; the type must
@@ -60,6 +113,7 @@ final class Teaching {
     required bool commandSection,
   }) {
     final r = JsonReader(json, path);
+    final v = r.object('verification');
     return Teaching(
       id: r.string('id'),
       order: r.integer('order'),
@@ -74,9 +128,16 @@ final class Teaching {
       ),
       verses: r.list('verses', VerseRange.fromJson),
       references: r.list('references', TafsirReference.fromJson),
-      status: r
-          .object('verification')
-          .enumValue('status', VerificationStatus.byJson),
+      status: v.enumValue('status', VerificationStatus.byJson),
+      nature: r.optEnum<TeachingNature?>('nature', TeachingNature.byJson, null),
+      reviewFlags: {
+        ...v.optList(
+          'flags',
+          (f, p) =>
+              JsonReader({'flag': f}, p).enumValue('flag', ReviewFlag.byJson),
+        ),
+      },
+      reviewNotes: v.optString('notes'),
     );
   }
 
@@ -99,4 +160,13 @@ final class Teaching {
   /// Tafsir references (required for derived items before verification).
   final List<TafsirReference> references;
   final VerificationStatus status;
+
+  /// Ruling/kind per the cited Tafsir, when clear (optional).
+  final TeachingNature? nature;
+
+  /// Items needing extra scrutiny (two-source cross-check, scholar review).
+  final Set<ReviewFlag> reviewFlags;
+
+  /// Reviewer notes for this item (not shown to users).
+  final String? reviewNotes;
 }
