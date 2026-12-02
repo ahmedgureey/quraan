@@ -29,6 +29,18 @@ void main() {
     }
   });
 
+  test('app code never uses the development research tools', () {
+    // tool/research/ downloads Tafsir texts during research (Phase 10);
+    // it must never become part of the app.
+    for (final f in dartFiles) {
+      expect(
+        f.readAsStringSync().contains('tool/research'),
+        isFalse,
+        reason: '${f.path} references tool/research',
+      );
+    }
+  });
+
   test('no database, backend or tracking packages are declared', () {
     // Ignore comment lines; only declarations matter.
     final pubspec = File('pubspec.yaml')

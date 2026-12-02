@@ -180,7 +180,7 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Validator: 15 new rule codes (DATA_MODEL.md §7); `scripts/content_hash.dart` | ✅ |
 | Details screen: "none identified" only for reviewed-empty sections | ✅ |
 
-## Phase 9 — Pilot Content Preparation & Four-Surah Testing ✅ (technically complete, awaiting approval; NOT religiously approved)
+## Phase 9 — Pilot Content Preparation & Four-Surah Testing ✅ (owner moved on to Phase 10; NOT religiously reviewed)
 **Depends on:** P8. Details: PILOT_CONTENT_REPORT.md, PILOT_REVIEW_MATRIX.md, content/pilot/.
 
 | Item | Status |
@@ -194,8 +194,35 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Methodology refined (supplication, addressee, long-Surah survey, digital references) | ✅ |
 | Device, offline and iOS testing | ❌ not performed (no device/emulator; no Mac) |
 
-## Phase 10 — (to be defined by the owner; not started)
-**Depends on:** P9 approval and the pilot's human review (reviewers appointed, editions confirmed, scholar answers to the pilot questions).
+## Phase 10 — Complete Quran Content Production (set up; no batch authorized yet)
+**Depends on:** P9. Tracker: CONTENT_PRODUCTION_TRACKER.md (generated). Output: drafts only. Religious verification is Phase 11.
+
+### Readiness check (2026-12-02)
+
+| Gate | Status |
+|------|--------|
+| Owner moved from Phase 9 to Phase 10 | ✅ (owner request) |
+| Pilot methodology reviewed by a qualified scholar | ❌ **not done** (no reviewer appointed, B-01). The pilot questions are unanswered. Batches can produce drafts only, and pilot-level risks carry into every batch |
+| Tafsir sources reachable (Quran.com resources 91/14/16; QuranEnc `arabic_mokhtasar`) | ✅ re-checked 2026-12-02 |
+| Research tools in the repo (`tool/research/`; downloads are git-ignored) | ✅ |
+| Schema, validator, tracker and release gate ready | ✅ dev validation passes; production rejects drafts |
+| Editions confirmed (B-03) | ❌ references use digital copies (`digitalReference`) |
+
+### Batches (process only the batch the owner authorizes; one Surah at a time)
+
+10.1: 001–010 · 10.2: 011–020 · 10.3: 021–030 · 10.4: 031–040 · 10.5: 041–050 · 10.6: 051–060 · 10.7: 061–070 · 10.8: 071–080 · 10.9: 081–090 · 10.10: 091–100 · 10.11: 101–114
+
+### Per-Surah procedure
+
+1. `dart run tool/research/fetch_tafsir.dart <n>`, then read the commentary (`tool/research/verses.dart`).
+2. **Short Surahs:** read all four works in full. **Long Surahs:** read al-Mukhtasar and al-Muyassar for every verse (whole-Surah survey); re-read every selected verse directly; check al-Saʿdi for every selected item; check Ibn Kathir for flagged legal, theological or disputed items.
+3. Write `content/research/NNN-<name>.md` (pilot format), then the JSON draft (`draft`, `aiAssisted: true`, no history). Arabic is canonical; Somali and English are provisional drafts.
+4. Run `validate_content.dart` and `content_tracker.dart`, then record open questions.
+5. After the batch: `reports/content/BATCH_10_XX_REPORT.md`.
+
+Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch 10.1, Al-Baqarah gets the missing Ibn Kathir check, and any change is documented. The final deliverables are CONTENT_PRODUCTION_REPORT.md and 11 batch reports.
+
+## Phase 11 — Independent Religious Content Verification (not started; owner authorization required)
 
 ### Phase 5b — Full Search (owner: Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.

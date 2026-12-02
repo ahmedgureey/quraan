@@ -1,0 +1,155 @@
+# CONTENT_PRODUCTION_TRACKER — Hanuunka Quraanka
+
+> **Generated** by `dart run scripts/content_tracker.dart` from `assets/data/` and the development validator. Do not edit by hand; hand-written outstanding issues live in `content/tracker_notes.json`. A test fails if this file is out of date.
+>
+> **"Draft" is not "verified".** Religious review status comes only from each file's `verification` record, written by human reviewers. No AI-produced content is ever verified.
+
+## Summary
+
+| Measure | Value |
+|---------|-------|
+| Surahs with drafted content | 4 / 114 |
+| Surahs religiously verified | 0 / 114 |
+| Drafted Surahs with a research document | 4 / 4 |
+| Commands and guidance (drafted) | 22 |
+| Prohibitions and warnings (drafted) | 16 |
+| Files failing development validation | 0 |
+
+## Batches (Phase 10)
+
+| Batch | Surahs | Drafted | State |
+|-------|--------|---------|-------|
+| 10.1 | 001–010 | 2/10 | pilot Surahs only / partial |
+| 10.2 | 011–020 | 0/10 | not started (awaiting authorization) |
+| 10.3 | 021–030 | 0/10 | not started (awaiting authorization) |
+| 10.4 | 031–040 | 0/10 | not started (awaiting authorization) |
+| 10.5 | 041–050 | 0/10 | not started (awaiting authorization) |
+| 10.6 | 051–060 | 0/10 | not started (awaiting authorization) |
+| 10.7 | 061–070 | 0/10 | not started (awaiting authorization) |
+| 10.8 | 071–080 | 0/10 | not started (awaiting authorization) |
+| 10.9 | 081–090 | 0/10 | not started (awaiting authorization) |
+| 10.10 | 091–100 | 0/10 | not started (awaiting authorization) |
+| 10.11 | 101–114 | 2/14 | pilot Surahs only / partial |
+
+Batches are processed only when the owner authorizes them, one Surah at a time.
+
+## All Surahs
+
+Columns: Research · Overview (status, languages) · Cmd = commands and guidance · Proh = prohibitions and warnings · References · JSON = development validation · Religious review · Translations · Outstanding issues · Ver = contentVersion.
+
+| # | Surah (so / en) | Batch | Research | Overview | Cmd | Proh | References | JSON | Religious review | Translations | Outstanding issues | Ver |
+|---|-----------------|-------|----------|----------|-----|------|------------|------|------------------|--------------|--------------------|-----|
+| 1 | Al-Faatixah / Al-Fatihah | 10.1 | Draft research | draft (3 lang.) | 6 | 3 | 37 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Phase 9 pilot: 5 open scholar questions (content/pilot/001-al-fatihah.md §6); 2 flagged item(s) | 1 |
+| 2 | Al-Baqarah / Al-Baqarah | 10.1 | Draft research | draft (3 lang.) | 10 | 10 | 63 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Phase 9 pilot: Ibn Kathir not consulted; fidya difference (2:184) unresolved; fighting, 2:256, 2:280 deliberately not selected; 6 open scholar questions (content/pilot/002-al-baqarah.md §6); 8 flagged item(s) | 1 |
+| 3 | Aali-Cimraan / Ali 'Imran | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 4 | An-Nisaa / An-Nisa | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 5 | Al-Maa'idah / Al-Ma'idah | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 6 | Al-Ancaam / Al-An'am | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 7 | Al-Acraaf / Al-A'raf | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 8 | Al-Anfaal / Al-Anfal | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 9 | At-Tawbah / At-Tawbah | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 10 | Yuunus / Yunus | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 11 | Huud / Hud | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 12 | Yuusuf / Yusuf | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 13 | Ar-Racd / Ar-Ra'd | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 14 | Ibraahiim / Ibrahim | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 15 | Al-Xijr / Al-Hijr | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 16 | An-Naxl / An-Nahl | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 17 | Al-Israa / Al-Isra | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 18 | Al-Kahf / Al-Kahf | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 19 | Maryam / Maryam | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 20 | Taahaa / Taha | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 21 | Al-Anbiyaa / Al-Anbya | 10.3 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 22 | Al-Xajj / Al-Hajj | 10.3 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 23 | Al-Mu'minuun / Al-Mu'minun | 10.3 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 24 | An-Nuur / An-Nur | 10.3 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 25 | Al-Furqaan / Al-Furqan | 10.3 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 26 | Ash-Shucaraa / Ash-Shu'ara | 10.3 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 27 | An-Naml / An-Naml | 10.3 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 28 | Al-Qasas / Al-Qasas | 10.3 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 29 | Al-Cankabuut / Al-'Ankabut | 10.3 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 30 | Ar-Ruum / Ar-Rum | 10.3 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 31 | Luqmaan / Luqman | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 32 | As-Sajdah / As-Sajdah | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 33 | Al-Axzaab / Al-Ahzab | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 34 | Saba / Saba | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 35 | Faatir / Fatir | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 36 | Yaa-Siin / Ya-Sin | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 37 | As-Saaffaat / As-Saffat | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 38 | Saad / Sad | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 39 | Az-Zumar / Az-Zumar | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 40 | Ghaafir / Ghafir | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 41 | Fussilat / Fussilat | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 42 | Ash-Shuuraa / Ash-Shuraa | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 43 | Az-Zukhruf / Az-Zukhruf | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 44 | Ad-Dukhaan / Ad-Dukhan | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 45 | Al-Jaathiyah / Al-Jathiyah | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 46 | Al-Axqaaf / Al-Ahqaf | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 47 | Muxammad / Muhammad | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 48 | Al-Fatx / Al-Fath | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 49 | Al-Xujuraat / Al-Hujurat | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 50 | Qaaf / Qaf | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 51 | Adh-Dhaariyaat / Adh-Dhariyat | 10.6 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 52 | At-Tuur / At-Tur | 10.6 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 53 | An-Najm / An-Najm | 10.6 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 54 | Al-Qamar / Al-Qamar | 10.6 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 55 | Ar-Raxmaan / Ar-Rahman | 10.6 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 56 | Al-Waaqicah / Al-Waqi'ah | 10.6 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 57 | Al-Xadiid / Al-Hadid | 10.6 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 58 | Al-Mujaadilah / Al-Mujadila | 10.6 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 59 | Al-Xashr / Al-Hashr | 10.6 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 60 | Al-Mumtaxanah / Al-Mumtahanah | 10.6 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 61 | As-Saf / As-Saf | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 62 | Al-Jumucah / Al-Jumu'ah | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 63 | Al-Munaafiquun / Al-Munafiqun | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 64 | At-Taghaabun / At-Taghabun | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 65 | At-Talaaq / At-Talaq | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 66 | At-Taxriim / At-Tahrim | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 67 | Al-Mulk / Al-Mulk | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 68 | Al-Qalam / Al-Qalam | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 69 | Al-Xaaqqah / Al-Haqqah | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 70 | Al-Macaarij / Al-Ma'arij | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 71 | Nuux / Nuh | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 72 | Al-Jinn / Al-Jinn | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 73 | Al-Muzzammil / Al-Muzzammil | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 74 | Al-Muddaththir / Al-Muddaththir | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 75 | Al-Qiyaamah / Al-Qiyamah | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 76 | Al-Insaan / Al-Insan | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 77 | Al-Mursalaat / Al-Mursalat | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 78 | An-Naba / An-Naba | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 79 | An-Naazicaat / An-Nazi'at | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 80 | Cabasa / 'Abasa | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 81 | At-Takwiir / At-Takwir | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 82 | Al-Infitaar / Al-Infitar | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 83 | Al-Mutaffifiin / Al-Mutaffifin | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 84 | Al-Inshiqaaq / Al-Inshiqaq | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 85 | Al-Buruuj / Al-Buruj | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 86 | At-Taariq / At-Tariq | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 87 | Al-Aclaa / Al-A'la | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 88 | Al-Ghaashiyah / Al-Ghashiyah | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 89 | Al-Fajr / Al-Fajr | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 90 | Al-Balad / Al-Balad | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 91 | Ash-Shams / Ash-Shams | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 92 | Al-Layl / Al-Layl | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 93 | Ad-Duxaa / Ad-Duhaa | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 94 | Ash-Sharx / Ash-Sharh | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 95 | At-Tiin / At-Tin | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 96 | Al-Calaq / Al-'Alaq | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 97 | Al-Qadr / Al-Qadr | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 98 | Al-Bayyinah / Al-Bayyinah | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 99 | Az-Zalzalah / Az-Zalzalah | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 100 | Al-Caadiyaat / Al-'Adiyat | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 101 | Al-Qaaricah / Al-Qari'ah | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 102 | At-Takaathur / At-Takathur | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 103 | Al-Casr / Al-'Asr | 10.11 | Draft research | draft (3 lang.) | 4 | 1 | 19 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Phase 9 pilot: 4 open scholar questions (content/pilot/103-al-asr.md §5) | 1 |
+| 104 | Al-Humazah / Al-Humazah | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 105 | Al-Fiil / Al-Fil | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 106 | Quraysh / Quraysh | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 107 | Al-Maacuun / Al-Ma'un | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 108 | Al-Kawthar / Al-Kawthar | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 109 | Al-Kaafiruun / Al-Kafirun | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 110 | An-Nasr / An-Nasr | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 111 | Al-Masad / Al-Masad | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 112 | Al-Ikhlaas / Al-Ikhlas | 10.11 | Draft research | draft (3 lang.) | 2 | 2 | 17 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Phase 9 pilot: 4 open scholar questions (content/pilot/112-al-ikhlas.md §5) | 1 |
+| 113 | Al-Falaq / Al-Falaq | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 114 | An-Naas / An-Nas | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |

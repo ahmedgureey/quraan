@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 9 (four-Surah pilot: 001, 002, 103, 112 as AI-assisted drafts) implemented, awaiting approval for Phase 10.** Pilot drafts are NOT reviewed or approved (see PILOT_CONTENT_REPORT.md). On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 10 (content production) set up: tracker and research tools ready, NO batch authorized yet.** Process only the batch the owner names (10.1–10.11), one Surah at a time; drafts only. Pilot drafts are NOT reviewed or approved (see PILOT_CONTENT_REPORT.md). On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -206,3 +206,10 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Research evidence lives in `content/pilot/` and PILOT_REVIEW_MATRIX.md, never in `assets/`. Every new claim needs a source passage actually read (record the copy and access date); never draft from model knowledge alone.
 - References from digital copies use `digitalReference` (provider, URL, verse, access date) and leave `location` empty; `UNTRACEABLE_REFERENCE` guards this.
 - Do not prepare content for other Surahs until the owner approves Phase 10.
+
+## 16. Content production rules (Phase 10)
+
+- Work only on the batch the owner explicitly authorizes (ROADMAP.md Phase 10). Never start the next batch on your own.
+- Research tools: `tool/research/fetch_tafsir.dart` (downloads the four Tafsir texts into the git-ignored `tool/research/cache/`) and `tool/research/verses.dart`. Development only; `lib/` must never use them (guarded by `offline_guard_test.dart`). Never commit downloaded Tafsir text.
+- Per Surah: research document in `content/research/NNN-<name>.md`, JSON draft, validation, then `dart run scripts/content_tracker.dart`. CONTENT_PRODUCTION_TRACKER.md is generated; edit only `content/tracker_notes.json` by hand. A test fails if the tracker is stale.
+- Batch report: `reports/content/BATCH_10_XX_REPORT.md`. Report only research actually done and sources actually read.
