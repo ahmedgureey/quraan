@@ -3,6 +3,24 @@ import 'json_reader.dart';
 import 'localized_text.dart';
 import 'verification.dart';
 
+/// Whether a Surah's teachings have been written yet. `pending` files hold
+/// no religious text at all (empty overview and sections); the UI shows
+/// "being prepared" instead of "no items", so missing content is never read
+/// as "this Surah has no commands or prohibitions".
+enum ContentStatus {
+  available('available'),
+  pending('pending');
+
+  const ContentStatus(this.json);
+
+  final String json;
+
+  static const Map<String, ContentStatus> byJson = {
+    'available': available,
+    'pending': pending,
+  };
+}
+
 enum RevelationType {
   makki('makki'),
   madani('madani');
@@ -28,6 +46,7 @@ final class SurahSummary {
     required this.ayahCount,
     required this.path,
     required this.status,
+    this.contentStatus = ContentStatus.available,
   });
 
   factory SurahSummary.fromJson(Object? json, String path) {
@@ -40,6 +59,11 @@ final class SurahSummary {
       ayahCount: r.integer('ayahCount'),
       path: r.string('path'),
       status: r.enumValue('status', VerificationStatus.byJson),
+      contentStatus: r.optEnum(
+        'contentStatus',
+        ContentStatus.byJson,
+        ContentStatus.available,
+      ),
     );
   }
 
@@ -58,6 +82,11 @@ final class SurahSummary {
   /// Copy of the Surah file's verification status (kept in sync by the
   /// validator) so the list can show availability without loading files.
   final VerificationStatus status;
+
+  /// Copy of the file's `contentStatus` (defaults to `available`).
+  final ContentStatus contentStatus;
+
+  bool get isPending => contentStatus == ContentStatus.pending;
 
   static String idFor(int number) => number.toString().padLeft(3, '0');
 }

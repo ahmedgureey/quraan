@@ -376,10 +376,10 @@ abstract class AppLocalizations {
   /// **'Choose the language for the app and its content. You can change it any time in Settings.'**
   String get languageDescription;
 
-  /// Notice above the Surah list while only sample data exists.
+  /// Notice above the Surah list until all content is verified. {count} = Surahs that currently contain sample text.
   ///
   /// In en, this message translates to:
-  /// **'Sample data: {count} of 114 Surahs. Descriptions are placeholders.'**
+  /// **'Summaries are being prepared. {count} Surahs contain sample text for testing; nothing here is reviewed religious content yet.'**
   String sampleDataNotice(int count);
 
   /// Notice on Surah details while content is placeholder.
@@ -639,6 +639,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'p. {page}'**
   String sourceLocationPage(int page);
+
+  /// Notice on a Surah whose teachings have not been written yet.
+  ///
+  /// In en, this message translates to:
+  /// **'The summary of this Surah is being prepared. It will appear here after it has been checked against its sources and reviewed.'**
+  String get contentPendingNotice;
 }
 
 class _AppLocalizationsDelegate

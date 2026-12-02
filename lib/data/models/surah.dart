@@ -36,6 +36,7 @@ final class Surah {
     required this.commands,
     required this.prohibitions,
     required this.verification,
+    this.contentStatus = ContentStatus.available,
   });
 
   factory Surah.fromJson(Object? json, String path) {
@@ -62,6 +63,11 @@ final class Surah {
         r.raw('verification'),
         '$path.verification',
       ),
+      contentStatus: r.optEnum(
+        'contentStatus',
+        ContentStatus.byJson,
+        ContentStatus.available,
+      ),
     );
   }
 
@@ -78,6 +84,11 @@ final class Surah {
   /// Prohibitions and warnings, 0–10, in display order.
   final List<Teaching> prohibitions;
   final Verification verification;
+
+  /// `pending`: no teachings written yet (see [ContentStatus]).
+  final ContentStatus contentStatus;
+
+  bool get isPending => contentStatus == ContentStatus.pending;
 
   VerificationStatus get status => verification.status;
 

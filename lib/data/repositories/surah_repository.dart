@@ -74,7 +74,11 @@ class JsonSurahRepository implements SurahRepository {
         },
       );
 
-  bool _canOpen(SurahSummary s) => allowsUnverified || s.status.isVerified;
+  /// Verified content opens everywhere. Pending Surahs contain no religious
+  /// text, so they open everywhere too (showing "being prepared"). Other
+  /// unverified content opens only when [allowsUnverified].
+  bool _canOpen(SurahSummary s) =>
+      allowsUnverified || s.status.isVerified || s.isPending;
 
   @override
   Future<List<SurahSummary>> listSurahs() async => (await _loadIndex()).surahs;
@@ -122,7 +126,7 @@ class JsonSurahRepository implements SurahRepository {
       final surah = await future;
       // The index status must match; never show content as more verified
       // than its file says.
-      if (!allowsUnverified && !surah.status.isVerified) {
+      if (!allowsUnverified && !surah.status.isVerified && !surah.isPending) {
         throw ContentUnverifiedException(
           'Surah $number file is ${surah.status.json}',
           path: entry.path,

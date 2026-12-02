@@ -72,9 +72,11 @@ Future<void> launchApp(
 /// Scrolls the current screen's list until [key] is built, then taps it.
 Future<void> tapListRow(WidgetTester tester, String key) async {
   final target = find.byKey(ValueKey(key));
+  // The full list has 114 rows: scroll in large steps.
   await tester.scrollUntilVisible(
     target,
-    200,
+    400,
+    maxScrolls: 300,
     scrollable: find.byType(Scrollable).first,
   );
   await tester.ensureVisible(target);

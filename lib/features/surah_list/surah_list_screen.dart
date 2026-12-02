@@ -82,7 +82,10 @@ class _SurahListScreenState extends State<SurahListScreen> {
                 surahs.length < kSurahCount ||
                 surahs.any((s) => !s.status.isVerified);
 
+            // Lazy list: only visible rows are built. The PageStorageKey keeps
+            // the scroll position (also across route rebuilds).
             return ListView.separated(
+              key: const PageStorageKey<String>('surah-list'),
               padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.xl),
               itemCount: surahs.length + 1,
               separatorBuilder: (_, index) =>
@@ -99,7 +102,9 @@ class _SurahListScreenState extends State<SurahListScreen> {
                     ),
                     child: ReadableWidth(
                       child: ContentNotice(
-                        message: l10n.sampleDataNotice(surahs.length),
+                        message: l10n.sampleDataNotice(
+                          surahs.where((s) => !s.isPending).length,
+                        ),
                       ),
                     ),
                   );
@@ -113,11 +118,14 @@ class _SurahListScreenState extends State<SurahListScreen> {
                     name: surahName(surah, language),
                     arabicName: surah.names.ar ?? '',
                     metadata: surahMetadata(l10n, surah),
-                    // Release builds cannot open unverified content.
+                    // Pending teachings, or unverified content in a release
+                    // build: the Surah opens, but its summary is not ready.
                     trailingNote:
-                        repository.allowsUnverified || surah.status.isVerified
-                        ? null
-                        : l10n.contentInPreparation,
+                        surah.isPending ||
+                            !(repository.allowsUnverified ||
+                                surah.status.isVerified)
+                        ? l10n.contentInPreparation
+                        : null,
                     onTap: () => Navigator.of(context).pushNamed(
                       AppRoutes.surah,
                       arguments: SurahRouteArgs(number: surah.number),

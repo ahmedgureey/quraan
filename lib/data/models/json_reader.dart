@@ -74,6 +74,10 @@ final class JsonReader {
   List<T> optList<T>(String key, T Function(Object? item, String path) parse) =>
       !has(key) || _map[key] == null ? <T>[] : list(key, parse);
 
+  /// Like [enumValue] but a missing key or null means [orElse].
+  T optEnum<T>(String key, Map<String, T> values, T orElse) =>
+      !has(key) || _map[key] == null ? orElse : enumValue(key, values);
+
   /// Parses an enum value from its JSON spelling.
   T enumValue<T>(String key, Map<String, T> values) {
     final v = raw(key);

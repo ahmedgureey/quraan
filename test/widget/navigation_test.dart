@@ -52,7 +52,7 @@ void main() {
 
   testWidgets('empty sections show an explanation', (tester) async {
     await launchApp(tester, prefs: _en);
-    await tester.tap(find.byKey(const ValueKey('surah-103')));
+    await tapListRow(tester, 'surah-103');
     await tester.pumpAndSettle();
     await tester.scrollUntilVisible(
       find.text('No items are listed in this section for this Surah.'),

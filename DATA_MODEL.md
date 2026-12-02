@@ -1,6 +1,6 @@
 # DATA_MODEL — Hanuunka Quraanka
 
-> Status: **Implemented in Phase 5** (schema version **1**). Last updated: 2026-12-02.
+> Status: **Implemented in Phase 5, extended in Phase 6** (schema version **1**, full 114-Surah index). Last updated: 2026-12-02.
 > Code: `lib/data/` (models, service, repository, validator) · Content: `assets/data/` · Validator CLI: `scripts/validate_content.dart`.
 > Examples below are **structure only, not religious content**.
 
@@ -16,7 +16,7 @@
 
 - **No database of any kind** (no SQLite, Hive, Isar, ObjectBox), no backend, no remote fetching (CLAUDE.md §1). A static test (`test/unit/offline_guard_test.dart`) fails if network APIs or database/backend packages appear.
 - **One file per Surah**: reviewers work independently, diffs stay small, files load lazily, and a broken file only affects one Surah.
-- Phase 5 bundles **4 sample Surahs** (1, 2, 103, 112) with labelled placeholder text. The complete 114-entry index is populated in Phase 6.
+- Phase 6: the index holds **all 114 Surahs** (metadata verified against Tanzil and Quran.com, see SURAH_INDEX_REPORT.md). Surahs 1, 2, 103 and 112 hold labelled sample text; the other 110 are `pending` (no religious text).
 
 ## 2. Conventions
 
@@ -69,7 +69,8 @@ Lightweight list used by the Surah list, search and availability checks, **witho
       "names": {"so": "Al-Faatixah", "ar": "الفاتحة", "en": "Al-Fatihah"},
       "revelation": "makki", "ayahCount": 7,
       "path": "surahs/001.json",
-      "status": "placeholder"
+      "status": "placeholder",
+      "contentStatus": "available"
     }
   ]
 }
@@ -84,6 +85,7 @@ Lightweight list used by the Surah list, search and availability checks, **witho
 | `ayahCount` | 3–286; production: the 114 counts must sum to **6,236** (Hafs). Must come from a cited reference, never from memory |
 | `revelation` | `makki` \| `madani` |
 | `status` | must equal the Surah file's `verification.status` |
+| `contentStatus` | optional, default `available`; must equal the file's `contentStatus` |
 
 ## 5. Surah file `surahs/NNN.json`
 
@@ -111,7 +113,9 @@ Lightweight list used by the Surah list, search and availability checks, **witho
 }
 ```
 
-`overview.text` holds paragraphs separated by a blank line (`\n\n`). `id`, `number`, `names`, `revelation`, `ayahCount` and status must match the index entry.
+`overview.text` holds paragraphs separated by a blank line (`\n\n`). `id`, `number`, `names`, `revelation`, `ayahCount`, status and `contentStatus` must match the index entry.
+
+**`contentStatus`** (optional, default `"available"`): `"pending"` means the teachings are not written yet. A pending file must have overview text `null` in all three languages, no references, empty `commands` and `prohibitions`, and can never be verified. The UI then shows "In preparation" (never "no items", which would wrongly suggest the Surah has no commands or prohibitions). Pending files contain no religious text, so they may be opened in every build. Phase 6 ships 110 pending files.
 
 ### 5.1 Teaching
 
@@ -223,6 +227,9 @@ The validator (`lib/data/validators/surah_validator.dart`) is pure Dart: the CLI
 | `UNCHECKED_VERSE_REF` | warning | reference to a Surah not yet in the index |
 | `POSSIBLE_VERSE_TEXT` | warning | heavily vocalised Arabic; a human must confirm no verse text |
 | `SOURCE_EDITION` | warning (dev) · error (production) | source edition not recorded |
+| `CONTENT_STATUS_MISMATCH` | error | index `contentStatus` ≠ file |
+| `PENDING_HAS_CONTENT` | error | a pending Surah holds text, references or teachings (a pending Surah marked verified → `INVALID_VERIFICATION_STATE`) |
+| `CONTENT_PENDING` | error (production) | a Surah's teachings are not written yet |
 | `INCOMPLETE_COLLECTION` / `AYAH_TOTAL` | error (production) | not exactly Surahs 1–114; ayah total ≠ 6,236 |
 | `NOT_VERIFIED` | error (production) | any Surah, teaching or reference not `verified` |
 
@@ -236,7 +243,7 @@ The validator (`lib/data/validators/surah_validator.dart`) is pure Dart: the CLI
 | `verification.dart` | `VerificationStatus` (placeholder, draft, underReview, verified), `Verification` |
 | `reference.dart` | `VerseRange`, `SourceLocation`, `TafsirReference` |
 | `teaching.dart` | `TeachingType` (4 classifications with `isCommand`/`isExplicit`), `Teaching` |
-| `surah_summary.dart` | `RevelationType`, `SurahSummary`, `SurahIndex` |
+| `surah_summary.dart` | `ContentStatus`, `RevelationType`, `SurahSummary`, `SurahIndex` |
 | `surah.dart` | `Overview`, `Surah` |
 | `content_metadata.dart` | `ContentMetadata`, `TafsirSource`, `kContentSchemaVersion`, `checkSchemaVersion` |
 | `json_reader.dart` | internal typed, path-aware JSON accessor |

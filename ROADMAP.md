@@ -1,7 +1,7 @@
 # ROADMAP — Hanuunka Quraanka
 
-> Status (2026-12-02): **Phases 1–4 approved. Phase 5 (Offline Data Architecture) implemented, awaiting approval for Phase 6.** On-device checks are still pending (no emulator or device).
-> Phase order set by the owner: P3 design system, P4 screens with sample data, P5 data layer (+ full search). Later phase numbers are unchanged.
+> Status (2026-12-02): **Phases 1–5 approved. Phase 6 (Complete 114-Surah Index & Navigation) implemented, awaiting approval for Phase 7.** On-device checks are still pending (no emulator or device).
+> Phase numbering is set by the owner's phase briefs and now supersedes the original plan: P3 design system, P4 screens (sample data), P5 offline data layer, P6 complete 114-Surah index. Announced next: P7 full localization; advanced search is planned as P15. The original "Quality / Release" phases below keep their content and will be renumbered when the owner schedules them.
 > Each phase ends with an owner review. No phase starts without approval of the previous one.
 
 ## Overview
@@ -109,7 +109,7 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 - Reset settings (D-09), branded native launch screens (Phase 7), tablet/landscape check.
 - Manual device check: RTL, safe areas, Arabic line heights (R-04).
 
-## Phase 5 — Offline Data Architecture & Validator ✅ (implemented, awaiting approval)
+## Phase 5 — Offline Data Architecture & Validator ✅ (approved)
 **Depends on:** P4 (screens consume the `SurahRepository` interface; a JSON-backed implementation replaces `SampleSurahRepository`).
 - Immutable models and strict `fromJson` (DATA_MODEL.md §11).
 - `ContentRepository` (asset loading, lazy per-Surah loading, isolate parsing, caching).
@@ -137,7 +137,21 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Offline run on a device/emulator | ❌ **pending** (no device) |
 | Complete 114-entry index | ⏸ Phase 6 (by design) |
 
-### Phase 5b — Full Search
+## Phase 6 — Complete 114-Surah Index & Navigation ✅ (implemented, awaiting approval)
+**Depends on:** P5. Details: SURAH_INDEX_REPORT.md.
+
+| Item | Status |
+|------|--------|
+| `surah_index.json`: 114 entries, canonical order, verified against Tanzil + Quran.com (0 differences, 6,236 ayāt) | ✅ |
+| 114 Surah files (4 sample, 110 `pending` with no religious text) | ✅ |
+| Naming conventions (Arabic from Tanzil, English from Quran.com, Somali by documented rule) | ✅ Somali pending native review |
+| `contentStatus` (available/pending) in schema, models, validator, UI | ✅ |
+| List, details, search, prev/next over all 114; scroll position kept | ✅ |
+| Validator: dev PASSED; production FAILED as designed (no structural errors left) | ✅ |
+| Tests 245/245, analyze clean, debug APK | ✅ |
+| Offline run on a device | ❌ pending (no device) |
+
+### Phase 5b — Full Search (owner: Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.
 - Text normalizer (Arabic diacritics/letter variants; Latin case/diacritic folding for Somali and English).
 - In-memory index built on an isolate after start-up; name/number search available immediately from `index.json` and `surah_meta.json`.

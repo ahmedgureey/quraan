@@ -301,14 +301,14 @@ void main() {
     test('pass development validation', () {
       final r = ContentValidator(dev).validate(load());
       expect(r.errors, isEmpty, reason: r.errors.join('\n'));
-      expect(r.surahCount, 4);
+      expect(r.surahCount, 114);
     });
 
-    test('fail production validation (sample data, incomplete)', () {
+    test('fail production validation (pending and sample content)', () {
       final r = ContentValidator(prod).validate(load());
       expect(r.passed, isFalse);
       for (final code in [
-        'INCOMPLETE_COLLECTION',
+        'CONTENT_PENDING',
         'NOT_VERIFIED',
         'PLACEHOLDER_TEXT',
         'PLACEHOLDER_SOURCE',

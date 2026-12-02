@@ -50,7 +50,8 @@ void main() {
     tester,
   ) async {
     await launchApp(tester, prefs: _en, allowsUnverified: false);
-    expect(find.text('In preparation'), findsNWidgets(4));
+    // No Surah is verified yet, so every visible row is "In preparation".
+    expect(find.text('In preparation'), findsWidgets);
     await openSurah(tester, 1);
     expect(find.byType(ErrorView), findsOneWidget);
     expect(
@@ -58,6 +59,30 @@ void main() {
       findsOneWidget,
     );
     expect(find.textContaining('PLACEHOLDER'), findsNothing);
+  });
+
+  testWidgets('pending Surahs open in every build and say "being prepared"', (
+    tester,
+  ) async {
+    // Pending files hold no religious text, so even release gating opens them.
+    await launchApp(tester, prefs: _en, allowsUnverified: false);
+    await openSurah(tester, 3);
+    expect(find.byType(ErrorView), findsNothing);
+    expect(find.text('Ali \'Imran'), findsWidgets);
+    expect(find.text('آل عمران'), findsOneWidget);
+    expect(find.textContaining('is being prepared'), findsOneWidget);
+    // Each of the three sections says "In preparation", never "no items".
+    for (final key in ['overview', 'commands', 'prohibitions']) {
+      await tester.scrollUntilVisible(
+        find.byKey(ValueKey('section-$key')),
+        200,
+      );
+    }
+    expect(find.text('In preparation'), findsNWidgets(3));
+    expect(
+      find.text('No items are listed in this section for this Surah.'),
+      findsNothing,
+    );
   });
 
   Future<void> launchWithFiles(

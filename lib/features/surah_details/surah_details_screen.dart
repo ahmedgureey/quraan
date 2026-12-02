@@ -131,12 +131,15 @@ class _DetailsView extends StatelessWidget {
     ];
 
     final overviewText = surah.overview.text.of(language);
-    final notice = switch (surah.status) {
-      VerificationStatus.placeholder => l10n.sampleContentBanner,
-      VerificationStatus.draft ||
-      VerificationStatus.underReview => l10n.unverifiedContentBanner,
-      VerificationStatus.verified => null,
-    };
+    final pending = surah.isPending;
+    final notice = pending
+        ? l10n.contentPendingNotice
+        : switch (surah.status) {
+            VerificationStatus.placeholder => l10n.sampleContentBanner,
+            VerificationStatus.draft ||
+            VerificationStatus.underReview => l10n.unverifiedContentBanner,
+            VerificationStatus.verified => null,
+          };
 
     return Scaffold(
       appBar: AppTopBar(title: name, showDivider: true),
@@ -173,7 +176,9 @@ class _DetailsView extends StatelessWidget {
                     icon: AppIcons.overview,
                     title: l10n.sectionOverview,
                   ),
-                  if (overviewText == null)
+                  if (pending)
+                    _Notice(l10n.contentInPreparation)
+                  else if (overviewText == null)
                     _Notice(l10n.translationUnavailable)
                   else
                     ReadingBlock(
@@ -192,6 +197,7 @@ class _DetailsView extends StatelessWidget {
                     icon: AppIcons.commands,
                     title: l10n.sectionCommands,
                     items: surah.commands,
+                    pending: pending,
                     language: language,
                     sourceLabels: sourceLabels,
                   ),
@@ -203,6 +209,7 @@ class _DetailsView extends StatelessWidget {
                     icon: AppIcons.prohibitions,
                     title: l10n.sectionProhibitions,
                     items: surah.prohibitions,
+                    pending: pending,
                     language: language,
                     sourceLabels: sourceLabels,
                   ),
@@ -281,6 +288,7 @@ class _TeachingSection extends StatelessWidget {
     required this.items,
     required this.language,
     required this.sourceLabels,
+    required this.pending,
   });
 
   final Key sectionKey;
@@ -289,6 +297,9 @@ class _TeachingSection extends StatelessWidget {
   final List<Teaching> items;
   final AppLanguage language;
   final List<String> Function(Iterable<TafsirReference>) sourceLabels;
+
+  /// Teachings not written yet: say so instead of "no items".
+  final bool pending;
 
   @override
   Widget build(BuildContext context) {
@@ -300,9 +311,11 @@ class _TeachingSection extends StatelessWidget {
           key: sectionKey,
           icon: icon,
           title: title,
-          countLabel: l10n.itemCount(items.length),
+          countLabel: pending ? null : l10n.itemCount(items.length),
         ),
-        if (items.isEmpty)
+        if (pending)
+          _Notice(l10n.contentInPreparation)
+        else if (items.isEmpty)
           _Notice(l10n.emptySection)
         else
           for (final (i, t) in items.indexed) _teaching(l10n, i, t),

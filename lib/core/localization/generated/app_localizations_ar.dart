@@ -180,7 +180,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String sampleDataNotice(int count) {
-    return 'بيانات تجريبية: $count من 114 سورة. الأوصاف نصوص مؤقتة.';
+    return 'الملخصات قيد الإعداد. تحتوي $count سور على نص تجريبي للاختبار، ولا يوجد هنا محتوى ديني تمت مراجعته بعد.';
   }
 
   @override
@@ -342,4 +342,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String sourceLocationPage(int page) {
     return 'ص $page';
   }
+
+  @override
+  String get contentPendingNotice =>
+      'ملخص هذه السورة قيد الإعداد، وسيظهر هنا بعد مطابقته بمصادره ومراجعته.';
 }

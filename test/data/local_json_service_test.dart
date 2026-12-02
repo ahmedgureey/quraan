@@ -102,9 +102,11 @@ void main() {
   });
 
   group('with the real bundled assets', () {
-    test('index lists the four sample Surahs in order', () async {
+    test('index lists all 114 Surahs in canonical order', () async {
       final idx = await LocalJsonService().loadIndex();
-      expect(idx.surahs.map((s) => s.number), [1, 2, 103, 112]);
+      expect(idx.surahs.map((s) => s.number), [
+        for (var n = 1; n <= 114; n++) n,
+      ]);
       expect(idx.surahs.first.names.so, 'Al-Faatixah');
       expect(idx.surahs.first.names.ar, 'الفاتحة');
     });

@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026.12.02-sample",
+  "contentVersion": "2026.12.02-index114",
+  "surahMetadataSources": [
+    {
+      "name": "Tanzil Quran metadata (quran-data.xml v1.0, CC BY)",
+      "url": "https://tanzil.net/res/text/metadata/quran-data.xml",
+      "usedFor": "numbers, ayah counts, Arabic names, Makki/Madani"
+    },
+    {
+      "name": "Quran.com API v4 chapters",
+      "url": "https://api.quran.com/api/v4/chapters?language=en",
+      "usedFor": "cross-check of all Tanzil fields; English and scholarly transliterations"
+    }
+  ],
+  "surahMetadataVerifiedAt": "2026-12-02",
   "languages": [
     "so",
     "ar",

@@ -212,9 +212,9 @@
   "@languageDescription": {
     "description": "First-run language screen description."
   },
-  "sampleDataNotice": "Sample data: {count} of 114 Surahs. Descriptions are placeholders.",
+  "sampleDataNotice": "Summaries are being prepared. {count} Surahs contain sample text for testing; nothing here is reviewed religious content yet.",
   "@sampleDataNotice": {
-    "description": "Notice above the Surah list while only sample data exists.",
+    "description": "Notice above the Surah list until all content is verified. {count} = Surahs that currently contain sample text.",
     "placeholders": {
       "count": {
         "type": "int"
@@ -415,5 +415,9 @@
         "type": "int"
       }
     }
+  },
+  "contentPendingNotice": "The summary of this Surah is being prepared. It will appear here after it has been checked against its sources and reviewed.",
+  "@contentPendingNotice": {
+    "description": "Notice on a Surah whose teachings have not been written yet."
   }
 }

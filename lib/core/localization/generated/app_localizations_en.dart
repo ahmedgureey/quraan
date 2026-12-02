@@ -175,7 +175,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sampleDataNotice(int count) {
-    return 'Sample data: $count of 114 Surahs. Descriptions are placeholders.';
+    return 'Summaries are being prepared. $count Surahs contain sample text for testing; nothing here is reviewed religious content yet.';
   }
 
   @override
@@ -336,4 +336,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String sourceLocationPage(int page) {
     return 'p. $page';
   }
+
+  @override
+  String get contentPendingNotice =>
+      'The summary of this Surah is being prepared. It will appear here after it has been checked against its sources and reviewed.';
 }

@@ -316,6 +316,20 @@ final class ContentValidator {
         'file is ${surah.status.json}, index says ${entry.status.json}',
       );
     }
+    if (surah.contentStatus != entry.contentStatus) {
+      _error(
+        'CONTENT_STATUS_MISMATCH',
+        file,
+        'file is ${surah.contentStatus.json}, '
+            'index says ${entry.contentStatus.json}',
+      );
+    }
+
+    // Pending Surahs hold no religious text at all; nothing else to check.
+    if (surah.isPending) {
+      _checkPending(surah, file);
+      return;
+    }
 
     // Verification record.
     final v = surah.verification;
@@ -386,6 +400,35 @@ final class ContentValidator {
         }
         _checkTeaching(t, at, surah, commands, index, metadata, teachingIds);
       }
+    }
+  }
+
+  /// A `pending` Surah must be empty (no overview text, references or
+  /// teachings) and can never be verified. Production rejects it.
+  void _checkPending(Surah surah, String file) {
+    final o = surah.overview;
+    final hasContent =
+        o.text.present.isNotEmpty ||
+        o.references.isNotEmpty ||
+        surah.commands.isNotEmpty ||
+        surah.prohibitions.isNotEmpty;
+    if (hasContent) {
+      _error(
+        'PENDING_HAS_CONTENT',
+        file,
+        'a pending Surah must have no overview text, references or teachings',
+      );
+    }
+    if (surah.status.isVerified ||
+        surah.verification.translations.values.any((s) => s.isVerified)) {
+      _error(
+        'INVALID_VERIFICATION_STATE',
+        '$file.verification',
+        'pending content cannot be verified',
+      );
+    }
+    if (_production) {
+      _error('CONTENT_PENDING', file, 'teachings not written yet');
     }
   }
 

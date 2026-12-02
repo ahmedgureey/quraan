@@ -175,7 +175,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String sampleDataNotice(int count) {
-    return 'Xog tusaale ah: $count ka mid ah 114 suuradood. Sharraxaaddu waa ku-meel-gaar.';
+    return 'Soo koobidyada waa la diyaarinayaa. $count suuradood waxay leeyihiin qoraal tusaale ah oo tijaabo ah; weli halkan ma jiraan waxyaabo diini ah oo dib loo eegay.';
   }
 
   @override
@@ -335,4 +335,8 @@ class AppLocalizationsSo extends AppLocalizations {
   String sourceLocationPage(int page) {
     return 'bog $page';
   }
+
+  @override
+  String get contentPendingNotice =>
+      'Soo koobidda suuraddan waa la diyaarinayaa. Halkan ayay ka soo muuqan doontaa marka la barbardhigo tixraacyadeeda oo dib loo eego.';
 }
