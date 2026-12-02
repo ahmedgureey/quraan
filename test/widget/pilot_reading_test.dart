@@ -51,4 +51,30 @@ void main() {
       expect(tester.takeException(), isNull);
     });
   }
+
+  // Batch 10.1: long drafts in Arabic RTL on the smallest phone at 2.0x text.
+  for (final n in [3, 4, 7, 9]) {
+    testWidgets('Surah $n draft reads to the end: ar, 320dp, 2.0x', (
+      tester,
+    ) async {
+      tester.platformDispatcher.textScaleFactorTestValue = 2.0;
+      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+      await launchApp(
+        tester,
+        prefs: {PrefKeys.languageCode: 'ar'},
+        size: kSmallAndroid,
+      );
+      await openSurah(tester, n);
+      expect(
+        Directionality.of(tester.element(find.byType(Scaffold).last)),
+        TextDirection.rtl,
+      );
+      await tester.scrollUntilVisible(
+        find.byKey(const ValueKey('surah-next')),
+        600,
+        maxScrolls: 400,
+      );
+      expect(tester.takeException(), isNull);
+    });
+  }
 }

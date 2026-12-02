@@ -444,6 +444,17 @@ void main() {
     expect(s.verification.history.first.role, ReviewerRole.sourceChecker);
   });
 
+  test('the same teaching title twice in one section is rejected', () {
+    final s = surah(
+      status: 'draft',
+      commands: [
+        teaching('001-c01', 1, 'explicit_command', status: 'draft'),
+        teaching('001-c02', 2, 'derived_guidance', status: 'draft'),
+      ],
+    );
+    expectCode(check([s]), 'DUPLICATE_TEACHING');
+  });
+
   group('traceable references (Phase 9)', () {
     Map<String, Object?> untraceable() => {
       ...ref(status: 'draft'),

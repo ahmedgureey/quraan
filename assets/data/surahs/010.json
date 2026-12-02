@@ -10,26 +10,1131 @@
   "revelation": "makki",
   "ayahCount": 109,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Yuunus waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku xaq yahay iyo in Alle keligiis yahay Abuuraha iyo Maamulaha, waxayna ka jawaabaysaa shakiga mushrikiinta ee waxyiga, soo-bixinta iyo shafeecada. Waxay muujinaysaa sida insaanku Alle u baryo marka uu dhib galo oo u illoobo marka laga dulqaado, iyo degdegga dhammaadka adduunka. Waxay ka sheekaynaysaa Nuux, Muuse iyo Fircoon, iyo qoomkii Yuunus oo iimaankoodu anfacay. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة يونس سورة مكية. تقرر صدق القرآن وأن الله وحده الخالق المدبر، وتردّ شبهات المشركين في الوحي والبعث والشفاعة، وتصف حال الإنسان يدعو الله في الضر وينساه بعد كشفه، وسرعة زوال الدنيا، وتقص خبر نوح وموسى وفرعون، وقوم يونس الذين نفعهم إيمانهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Yunus is a Makkan Surah. It affirms that the Quran is true and that Allah alone creates and governs, answers the polytheists' doubts about revelation, resurrection and intercession, describes how people call on Allah in hardship and forget Him once relieved, and how quickly this world passes. It tells of Nuh, of Musa and Pharaoh, and of the people of Yunus whose faith benefited them. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 10,
+        "verses": {
+          "from": 1,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verses 10:1-6; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 10,
+        "verses": {
+          "from": 15,
+          "to": 18
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:15/tafsirs/ar-tafsir-muyassar (verses 10:15-18; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 10,
+        "verses": {
+          "from": 12,
+          "to": 12
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:12/tafsirs/ar-tafseer-al-saddi (verse 10:12; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 10,
+        "verses": {
+          "from": 71,
+          "to": 92
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verses 10:71-92; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 10,
+        "verses": {
+          "from": 98,
+          "to": 98
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:98/tafsirs/ar-tafsir-muyassar (verse 10:98; accessed 2026-12-02)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "010-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": "belief",
+      "title": {
+        "so": "Caabudidda Alle keligiis, Abuuraha iyo Maamulaha",
+        "ar": "عبادة الله وحده الخالق المدبر",
+        "en": "Worshipping Allah alone, the Creator and Disposer"
+      },
+      "explanation": {
+        "so": "Rabbigiin waa Alle, kan abuuray samooyinka iyo dhulka oo arrimaha maamula; shafeeco ma jirto idinkiisa la'aan — sidaas darteed Isaga caabuda oo waano qaata.",
+        "ar": "ربكم الله الذي خلق السماوات والأرض ويدبر الأمر، لا شفيع إلا من بعد إذنه، فاعبدوه وتذكّروا.",
+        "en": "Your Lord is Allah, who created the heavens and the earth and governs all affairs; there is no intercessor except by His permission — so worship Him and take heed."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verse 10:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:3/tafsirs/ar-tafsir-muyassar (verse 10:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:3/tafsirs/ar-tafseer-al-saddi (verse 10:3; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative (\"so worship Him\")."
+      }
+    },
+    {
+      "id": "010-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Waxaa laydinka dhigay kuwo la imtixaanayo",
+        "ar": "الاستخلاف في الأرض ابتلاء للعمل",
+        "en": "Made successors on earth, to be tested by our deeds"
+      },
+      "explanation": {
+        "so": "Dadka waxaa laga dhigay kuwo ku xiga ummadihii la halaagay, si loo eego sida ay u camal falaan — khayr iyo shar — loogana abaal mariyo.",
+        "ar": "جعل الله الناس خلائف في الأرض بعد الأمم المهلكة لينظر كيف يعملون خيرًا أو شرًا فيجازيهم.",
+        "en": "Allah made people successors on earth after the destroyed nations to see how they act, good or evil, and to repay them."
+      },
+      "verses": [
+        {
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verse 10:14; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:14/tafsirs/ar-tafsir-muyassar (verse 10:14; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:14/tafsirs/ar-tafseer-al-saddi (verse 10:14; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a statement addressed to \"O people\"; al-Sa'di: take lessons from those before you."
+      }
+    },
+    {
+      "id": "010-c03",
+      "order": 3,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Ku farxidda Qur'aanka: waano, daawo, hanuun iyo naxariis",
+        "ar": "الفرح بفضل الله ورحمته: القرآن موعظة وشفاء وهدى",
+        "en": "Rejoicing in the Quran: admonition, healing, guidance and mercy"
+      },
+      "explanation": {
+        "so": "Qur'aanku waa waano, daawo u ah shakiga qalbiga, hanuun iyo naxariis mu'miniinta; waxaa la faray in lagu farxo fadliga iyo naxariista Alle ee Qur'aanka, oo ka khayr badan xoolaha la ururiyo.",
+        "ar": "القرآن موعظة وشفاء لما في الصدور وهدى ورحمة للمؤمنين، وأُمر الناس أن يفرحوا بفضل الله ورحمته، فهو خير مما يجمعون.",
+        "en": "The Quran is admonition, healing for what is in hearts, guidance and mercy for believers; people are told to rejoice in Allah's bounty and mercy, which is better than what they amass."
+      },
+      "verses": [
+        {
+          "from": 57,
+          "to": 58
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 57,
+            "to": 58
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verses 10:57-58; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 57,
+            "to": 58
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:57/tafsirs/ar-tafsir-muyassar (verses 10:57-58; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 57,
+            "to": 58
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:57/tafsirs/ar-tafseer-al-saddi (verses 10:57-58; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative (\"let them rejoice\") within \"Say\". Bounty and mercy: the Quran (al-Mukhtasar, al-Sa'di); Islam and the Quran (al-Muyassar)."
+      }
+    },
+    {
+      "id": "010-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Awliyada Alle: iimaan iyo taqwo",
+        "ar": "أولياء الله هم المؤمنون المتقون",
+        "en": "Allah's allies are those with faith and piety"
+      },
+      "explanation": {
+        "so": "Awliyada Alle cabsi iyo murugo midna ma qabaan; waa kuwa rumeeyey oo Alle ka cabsada iyagoo fulinaya amarradiisa kana fogaanaya waxa uu reebay.",
+        "ar": "أولياء الله لا خوف عليهم ولا هم يحزنون، وهم الذين آمنوا وكانوا يتقون بامتثال الأوامر واجتناب النواهي.",
+        "en": "Allah's allies have no fear and no grief; they are those who believe and are mindful of Him, doing what He commands and avoiding what He forbids."
+      },
+      "verses": [
+        {
+          "from": 62,
+          "to": 63
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 62,
+            "to": 63
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verses 10:62-63; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 62,
+            "to": 63
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:62/tafsirs/ar-tafsir-muyassar (verses 10:62-63; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 62,
+            "to": 63
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:62/tafsirs/ar-tafseer-al-saddi (verses 10:62-63; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a description with a promise."
+      }
+    },
+    {
+      "id": "010-c05",
+      "order": 5,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Iimaanka qasab laguma keeno",
+        "ar": "لا إكراه على الإيمان",
+        "en": "Faith is not brought about by compulsion"
+      },
+      "explanation": {
+        "so": "Haddii Alle doono dadka dhulka oo dhan way rumayn lahaayeen; Rasuulka ﷺ awood uma laha inuu dadka ku qasbo inay mu'miniin noqdaan.",
+        "ar": "لو شاء الله لآمن من في الأرض كلهم، وليس في وسع الرسول ﷺ أن يكره الناس على الإيمان.",
+        "en": "Had Allah willed, all on earth would have believed; it is not within the Messenger's ﷺ power to compel people to believe."
+      },
+      "verses": [
+        {
+          "from": 99,
+          "to": 99
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 99,
+            "to": 99
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verse 10:99; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 99,
+            "to": 99
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:99/tafsirs/ar-tafsir-muyassar (verse 10:99; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 99,
+            "to": 99
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:99/tafsirs/ar-tafseer-al-saddi (verse 10:99; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): derived — a statement to the Messenger ﷺ about Allah's will; how it relates to other verses is for the scholar."
+      }
+    },
+    {
+      "id": "010-c06",
+      "order": 6,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Ku-toosnaanta diinta si daacad ah",
+        "ar": "إقامة الوجه للدين حنيفًا",
+        "en": "Standing upright in the religion, sincerely"
+      },
+      "explanation": {
+        "so": "Rasuulka ﷺ waxaa la faray inuu ku toosnaado diinta Islaamka isagoo ka leexday wax kasta oo kale; al-Muyassar: amarkani waa ummadda oo dhan.",
+        "ar": "أُمر الرسول ﷺ أن يقيم وجهه للدين حنيفًا مستقيمًا عليه، وفي الميسر أن الخطاب للأمة كلها.",
+        "en": "The Messenger ﷺ is commanded to set his face firmly to the religion, turning from all else; al-Muyassar: this is addressed to the whole community."
+      },
+      "verses": [
+        {
+          "from": 105,
+          "to": 105
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 105,
+            "to": 105
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verse 10:105; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 105,
+            "to": 105
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:105/tafsirs/ar-tafsir-muyassar (verse 10:105; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 105,
+            "to": 105
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:105/tafsirs/ar-tafseer-al-saddi (verse 10:105; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative to the Messenger ﷺ; extension to the community from al-Muyassar."
+      }
+    },
+    {
+      "id": "010-c07",
+      "order": 7,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Raacidda waxyiga iyo samir",
+        "ar": "اتباع الوحي والصبر",
+        "en": "Following revelation with patience"
+      },
+      "explanation": {
+        "so": "Rasuulka ﷺ waxaa la faray inuu raaco waxa loo waxyoodo oo ku camal falo, kuna samro adeecidda Alle, ka fogaanshaha macsiyadda iyo dhibka dadka, ilaa Alle xukumo.",
+        "ar": "أُمر الرسول ﷺ باتباع الوحي والعمل به، والصبر على الطاعة وعن المعصية وعلى أذى الناس، حتى يحكم الله.",
+        "en": "The Messenger ﷺ is commanded to follow and act on what is revealed to him, and to be patient in obedience, in avoiding sin and with people's harm, until Allah judges."
+      },
+      "verses": [
+        {
+          "from": 109,
+          "to": 109
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 109,
+            "to": 109
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verse 10:109; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 109,
+            "to": 109
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:109/tafsirs/ar-tafsir-muyassar (verse 10:109; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 109,
+            "to": 109
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:109/tafsirs/ar-tafseer-al-saddi (verse 10:109; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative to the Messenger ﷺ; neither tafsir explicitly extends it — scholar."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "010-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: illoobidda Alle kadib dhibka",
+        "ar": "التحذير من نسيان الله بعد كشف الضر",
+        "en": "Warning against forgetting Allah once hardship is lifted"
+      },
+      "explanation": {
+        "so": "Insaanka marka dhib ku dhaco ayuu Alle baryaa xaalad kasta, marka laga dulqaadona wuu iska socdaa sidii aanu u bariyin; tani waxay ka digaysaa mahad-la'aanta.",
+        "ar": "إذا مسّ الإنسان الضر دعا الله في كل أحواله، فلما كشفه مضى كأن لم يدعه، وفي هذا تحذير من الجحود.",
+        "en": "When harm touches a person they call on Allah in every state, but once it is removed they carry on as if they had never called; this warns against ingratitude."
+      },
+      "verses": [
+        {
+          "from": 12,
+          "to": 12
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 12,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verse 10:12; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 12,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:12/tafsirs/ar-tafsir-muyassar (verse 10:12; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 12,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:12/tafsirs/ar-tafseer-al-saddi (verse 10:12; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a description of human behaviour."
+      }
+    },
+    {
+      "id": "010-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: xadgudubkiinnu idinkuu soo noqonayaa",
+        "ar": "التحذير من البغي فإنه على أنفسكم",
+        "en": "Warning: your transgression rebounds on yourselves"
+      },
+      "explanation": {
+        "so": "Kadib markii Alle badbaadiyo, qaarkood dhulka fasaad ayay ka sameeyaan; dadka waxaa loo sheegay in xadgudubkoodu iyaga ku soo noqonayo.",
+        "ar": "بعد أن ينجيهم الله يبغون في الأرض بغير الحق، فقيل للناس: إنما بغيكم على أنفسكم.",
+        "en": "After Allah rescues them, some transgress on earth unjustly; people are told that their transgression is only against themselves."
+      },
+      "verses": [
+        {
+          "from": 23,
+          "to": 23
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verse 10:23; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:23/tafsirs/ar-tafsir-muyassar (verse 10:23; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:23/tafsirs/ar-tafseer-al-saddi (verse 10:23; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning; direct address \"O people\" in both tafsirs."
+      }
+    },
+    {
+      "id": "010-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: ha ku khiyaamoobin adduunka degdegga ah",
+        "ar": "التحذير من الاغترار بالدنيا الزائلة",
+        "en": "Warning against being deceived by this fleeting world"
+      },
+      "explanation": {
+        "so": "Nolosha adduunku waa sida dhir roob ka baxday oo qurxoonaatay, kadibna si lama filaan ah u baabba'day — sidaas ayay u dhammaataa.",
+        "ar": "مثل الحياة الدنيا كنبات أخرجه المطر فازدان، ثم أتاه أمر الله فجأة فصار حصيدًا، فهكذا تزول.",
+        "en": "The life of this world is like plants brought out by rain that flourish and then are suddenly destroyed — so it passes away."
+      },
+      "verses": [
+        {
+          "from": 24,
+          "to": 24
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 24,
+            "to": 24
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verse 10:24; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 24,
+            "to": 24
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:24/tafsirs/ar-tafsir-muyassar (verse 10:24; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 24,
+            "to": 24
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:24/tafsirs/ar-tafseer-al-saddi (verse 10:24; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a parable."
+      }
+    },
+    {
+      "id": "010-p04",
+      "order": 4,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: raacidda male aan cilmi ahayn",
+        "ar": "التحذير من اتباع الظن",
+        "en": "Warning against following conjecture instead of knowledge"
+      },
+      "explanation": {
+        "so": "Mushrikiinta badankood waxay raacaan male iyo shaki; malehu wax kama tari karo xaqa iyo hubaasha.",
+        "ar": "أكثر المشركين لا يتبعون إلا ظنًا، والظن لا يغني من الحق شيئًا.",
+        "en": "Most of the polytheists follow only conjecture, and conjecture is of no use in place of truth."
+      },
+      "verses": [
+        {
+          "from": 36,
+          "to": 36
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 36,
+            "to": 36
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verse 10:36; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 36,
+            "to": 36
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:36/tafsirs/ar-tafsir-muyassar (verse 10:36; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 36,
+            "to": 36
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:36/tafsirs/ar-tafseer-al-saddi (verse 10:36; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a description, with a general principle stated."
+      }
+    },
+    {
+      "id": "010-p05",
+      "order": 5,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: xalaaleynta iyo xarrimidda aan Alle oggolaan",
+        "ar": "التحذير من التحليل والتحريم بغير إذن الله",
+        "en": "Warning against declaring things lawful or unlawful without Allah's leave"
+      },
+      "explanation": {
+        "so": "Alle wuxuu canaantay kuwa risiqiisa qaar xarrima qaarna xalaaleeya hawadooda; taasi waa been Alle loo nisbeeyo.",
+        "ar": "أنكر الله على من حرّم بعض رزقه وأحلّ بعضه بهواه، وذلك افتراء على الله.",
+        "en": "Allah rebukes those who forbid some of His provision and permit some by their own desire; that is inventing lies about Allah."
+      },
+      "verses": [
+        {
+          "from": 59,
+          "to": 59
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 59,
+            "to": 59
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verse 10:59; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 59,
+            "to": 59
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:59/tafsirs/ar-tafsir-muyassar (verse 10:59; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 59,
+            "to": 59
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:59/tafsirs/ar-tafseer-al-saddi (verse 10:59; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning — a rhetorical rebuke through \"Say\" to the polytheists; al-Sa'di: those who innovated forbidding what Allah made lawful."
+      }
+    },
+    {
+      "id": "010-p06",
+      "order": 6,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Ha baryin wax aan Alle ahayn",
+        "ar": "النهي عن دعاء غير الله",
+        "en": "Do not call on anything besides Allah"
+      },
+      "explanation": {
+        "so": "Rasuulka ﷺ waxaa loo diiday inuu noqdo mid shirki sameeya ama baryo waxa aan anfacayn waxna yeelayn; al-Muyassar: ummadda oo dhan ayaa loola jeedaa.",
+        "ar": "نُهي الرسول ﷺ أن يكون من المشركين أو يدعو من دون الله ما لا ينفعه ولا يضره، وفي الميسر أن الخطاب للأمة كلها.",
+        "en": "The Messenger ﷺ is forbidden to be among those who associate partners or to call on what neither benefits nor harms; al-Muyassar: addressed to the whole community."
+      },
+      "verses": [
+        {
+          "from": 105,
+          "to": 106
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 106,
+            "to": 106
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verse 10:106; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 10,
+          "verses": {
+            "from": 106,
+            "to": 106
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/10:106/tafsirs/ar-tafsir-muyassar (verse 10:106; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 10,
+          "verses": {
+            "from": 106,
+            "to": 106
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/10:106/tafsirs/ar-tafseer-al-saddi (verse 10:106; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 10,
+          "verses": {
+            "from": 105,
+            "to": 105
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/10 (verse 10:105; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive) to the Messenger ﷺ; al-Sa'di: no creature benefits or harms, only Allah."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

@@ -147,16 +147,16 @@ void main() {
             expect(surah.prohibitions, isEmpty);
           }
         }
-        expect(pending, 110);
+        expect(pending, 102); // 114 minus 12 drafted (pilot + batch 10.1)
       },
     );
 
-    test('only the four pilot Surahs have content', () {
+    test('only the drafted Surahs have content (pilot + batch 10.1)', () {
       final available = [
         for (final s in index)
           if (!s.isPending) s.number,
       ];
-      expect(available, [1, 2, 103, 112]);
+      expect(available, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 103, 112]);
     });
 
     test('pending Surahs open even with release gating', () async {

@@ -8,18 +8,18 @@
 
 | Measure | Value |
 |---------|-------|
-| Surahs with drafted content | 4 / 114 |
+| Surahs with drafted content | 12 / 114 |
 | Surahs religiously verified | 0 / 114 |
-| Drafted Surahs with a research document | 4 / 4 |
-| Commands and guidance (drafted) | 22 |
-| Prohibitions and warnings (drafted) | 16 |
+| Drafted Surahs with a research document | 12 / 12 |
+| Commands and guidance (drafted) | 90 |
+| Prohibitions and warnings (drafted) | 80 |
 | Files failing development validation | 0 |
 
 ## Batches (Phase 10)
 
 | Batch | Surahs | Drafted | State |
 |-------|--------|---------|-------|
-| 10.1 | 001–010 | 2/10 | pilot Surahs only / partial |
+| 10.1 | 001–010 | 10/10 | drafted, not reviewed |
 | 10.2 | 011–020 | 0/10 | not started (awaiting authorization) |
 | 10.3 | 021–030 | 0/10 | not started (awaiting authorization) |
 | 10.4 | 031–040 | 0/10 | not started (awaiting authorization) |
@@ -40,15 +40,15 @@ Columns: Research · Overview (status, languages) · Cmd = commands and guidance
 | # | Surah (so / en) | Batch | Research | Overview | Cmd | Proh | References | JSON | Religious review | Translations | Outstanding issues | Ver |
 |---|-----------------|-------|----------|----------|-----|------|------------|------|------------------|--------------|--------------------|-----|
 | 1 | Al-Faatixah / Al-Fatihah | 10.1 | Draft research | draft (3 lang.) | 6 | 3 | 37 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Phase 9 pilot: 5 open scholar questions (content/pilot/001-al-fatihah.md §6); 2 flagged item(s) | 1 |
-| 2 | Al-Baqarah / Al-Baqarah | 10.1 | Draft research | draft (3 lang.) | 10 | 10 | 63 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Phase 9 pilot: Ibn Kathir not consulted; fidya difference (2:184) unresolved; fighting, 2:256, 2:280 deliberately not selected; 6 open scholar questions (content/pilot/002-al-baqarah.md §6); 8 flagged item(s) | 1 |
-| 3 | Aali-Cimraan / Ali 'Imran | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 4 | An-Nisaa / An-Nisa | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 5 | Al-Maa'idah / Al-Ma'idah | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 6 | Al-Ancaam / Al-An'am | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 7 | Al-Acraaf / Al-A'raf | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 8 | Al-Anfaal / Al-Anfal | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 9 | At-Tawbah / At-Tawbah | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 10 | Yuunus / Yunus | 10.1 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 2 | Al-Baqarah / Al-Baqarah | 10.1 | Draft research | draft (3 lang.) | 10 | 10 | 85 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | fidya difference (2:184) unresolved; fighting, 2:256, 2:280 deliberately not selected; 6 open scholar questions (content/pilot/002-al-baqarah.md §6); 8 flagged item(s) | 1 |
+| 3 | Aali-Cimraan / Ali 'Imran | 10.1 | Draft research | draft (3 lang.) | 10 | 10 | 68 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; 4 open scholar questions (content/research/003-aal-imran.md §6); 7 flagged item(s) | 1 |
+| 4 | An-Nisaa / An-Nisa | 10.1 | Draft research | draft (3 lang.) | 10 | 10 | 69 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; 4:34 deliberately not selected; 4 open scholar questions (content/research/004-an-nisa.md §6); 8 flagged item(s) | 1 |
+| 5 | Al-Maa'idah / Al-Ma'idah | 10.1 | Draft research | draft (3 lang.) | 8 | 7 | 50 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; 3 open scholar questions (content/research/005-al-maidah.md §6); 6 flagged item(s) | 1 |
+| 6 | Al-Ancaam / Al-An'am | 10.1 | Draft research | draft (3 lang.) | 8 | 10 | 63 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; 3 open scholar questions (content/research/006-al-anam.md §6); 3 flagged item(s) | 1 |
+| 7 | Al-Acraaf / Al-A'raf | 10.1 | Draft research | draft (3 lang.) | 10 | 8 | 60 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; 3 open scholar questions (content/research/007-al-araf.md §6) | 1 |
+| 8 | Al-Anfaal / Al-Anfal | 10.1 | Draft research | draft (3 lang.) | 6 | 9 | 52 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; battle-specific verses not generalised; 3 open scholar questions (content/research/008-al-anfal.md §6); 5 flagged item(s) | 1 |
+| 9 | At-Tawbah / At-Tawbah | 10.1 | Draft research | draft (3 lang.) | 9 | 4 | 46 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; treaty and expedition verses not generalised; 4 open scholar questions (content/research/009-at-tawbah.md §6); 5 flagged item(s) | 1 |
+| 10 | Yuunus / Yunus | 10.1 | Draft research | draft (3 lang.) | 7 | 6 | 45 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; 3 open scholar questions (content/research/010-yunus.md §6); 1 flagged item(s) | 1 |
 | 11 | Huud / Hud | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
 | 12 | Yuusuf / Yusuf | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
 | 13 | Ar-Racd / Ar-Ra'd | 10.2 | Not started | — | — | — | — | ✅ | — | — |  | 1 |

@@ -10,26 +10,1279 @@
   "revelation": "madani",
   "ayahCount": 120,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Maa'idah waa suurad Madani ah. Waxay ku bilaabantaa amarka oofinta ballamada, waxayna caddaynaysaa cuntada xalaasha iyo xaaraanta, xukunnada ixraamka, daahirnimada salaadda, caddaaladda xataa cadowga, iyo xukumidda waxa Alle soo dejiyey. Waxay ka sheekaynaysaa ballamadii Banii Israa'iil iyo Nasaarada, labadii wiil ee Aadam, khamriga iyo khamaarka, kafaaradda dhaarta, iyo qisadii miiska (al-maa'idah) ee Ciise. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة المائدة سورة مدنية. تبدأ بالأمر بالوفاء بالعقود، وتبيّن الحلال والحرام من الطعام، وأحكام الإحرام والطهارة للصلاة، والعدل حتى مع العدو، والحكم بما أنزل الله، وتذكر مواثيق بني إسرائيل والنصارى، وابني آدم، والخمر والميسر، وكفارة اليمين، وقصة المائدة مع عيسى. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Ma'idah is a Madinan Surah. It opens with the command to fulfil covenants and sets out lawful and forbidden food, the rules of ihram, purification for prayer, justice even towards enemies, and judging by what Allah revealed. It recalls the covenants of the Children of Israel and the Christians, the two sons of Adam, wine and gambling, expiation for oaths, and the story of the table spread for Isa. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "saadi",
+        "surah": 5,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:1/tafsirs/ar-tafseer-al-saddi (verse 5:1; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 5,
+        "verses": {
+          "from": 3,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:3; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 5,
+        "verses": {
+          "from": 6,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:6/tafsirs/ar-tafsir-muyassar (verse 5:6; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 5,
+        "verses": {
+          "from": 48,
+          "to": 48
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:48; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 5,
+        "verses": {
+          "from": 112,
+          "to": 115
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:112/tafsirs/ar-tafsir-muyassar (verses 5:112-115; accessed 2026-12-02)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "005-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Oofinta ballamada iyo heshiisyada",
+        "ar": "الوفاء بالعقود",
+        "en": "Fulfilling covenants and contracts"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa la faray inay dhammaystiraan ballan kasta oo u dhexeeya iyaga iyo Alle, iyo kuwa u dhexeeya iyaga iyo dadka.",
+        "ar": "أُمر المؤمنون بإتمام كل العهود بينهم وبين ربهم، وبينهم وبين الخلق.",
+        "en": "Believers are commanded to fulfil every covenant between them and their Lord, and between them and people."
+      },
+      "verses": [
+        {
+          "from": 1,
+          "to": 1
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:1; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:1/tafsirs/ar-tafsir-muyassar (verse 5:1; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:1/tafsirs/ar-tafseer-al-saddi (verse 5:1; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative. al-Muyassar adds mutual contracts (trusts, sales) that do not contradict the Quran and Sunnah."
+      }
+    },
+    {
+      "id": "005-c02",
+      "order": 2,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Iska kaalmaynta wanaagga iyo taqwada",
+        "ar": "التعاون على البر والتقوى",
+        "en": "Cooperating in righteousness and piety"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa la faray inay isku kaalmeeyaan wanaagga iyo taqwada, Allena ka cabsadaan.",
+        "ar": "أُمر المؤمنون بالتعاون على البر والتقوى، وبتقوى الله.",
+        "en": "Believers are commanded to help one another in righteousness and piety, and to be mindful of Allah."
+      },
+      "verses": [
+        {
+          "from": 2,
+          "to": 2
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:2; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:2/tafsirs/ar-tafsir-muyassar (verse 5:2; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:2/tafsirs/ar-tafseer-al-saddi (verse 5:2; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative (part of 5:2)."
+      }
+    },
+    {
+      "id": "005-c03",
+      "order": 3,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Wuduu', qubays iyo tayammum salaadda ka hor",
+        "ar": "الوضوء والغسل والتيمم للصلاة",
+        "en": "Ablution, bathing and dry ablution before prayer"
+      },
+      "explanation": {
+        "so": "Ka hor salaadda, qofka aan daahirka ahayn waa inuu wuduu' qaato; qofka janaabada qaba waa inuu qubaysto; marka biyo la waayo ama la isticmaali waayo waxaa la sameeyaa tayammum ciid nadiif ah.",
+        "ar": "قبل الصلاة يتوضأ المحدث، ويغتسل الجنب، ويتيمم بالصعيد الطيب من لم يجد الماء أو عجز عن استعماله.",
+        "en": "Before prayer, one not in a state of purity performs ablution; one in major impurity bathes; and one who finds no water, or cannot use it, performs dry ablution with clean earth."
+      },
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:6; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:6/tafsirs/ar-tafsir-muyassar (verse 5:6; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:6/tafsirs/ar-tafseer-al-saddi (verse 5:6; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "legal_ruling"
+        ],
+        "notes": "AI research note (unreviewed): explicit imperatives. Details of the washed parts and of illness/travel conditions not summarised."
+      }
+    },
+    {
+      "id": "005-c04",
+      "order": 4,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Caddaalad xataa marka cadow la necebyahay",
+        "ar": "العدل حتى مع من تبغضه",
+        "en": "Justice even towards those you dislike"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa la faray inay Alle dartiis u taagnaadaan oo si caddaalad ah u markhaati furaan; nacaybka qoom kale yaanu ku riixin caddaalad-darro, maxaa yeelay caddaaladdu waa u dhowdahay taqwada.",
+        "ar": "أُمر المؤمنون أن يكونوا قوامين لله شهداء بالعدل، وألا يحملهم بغض قوم على ترك العدل؛ فالعدل أقرب للتقوى.",
+        "en": "Believers are commanded to stand firm for Allah and testify with justice, and not to let hatred of a people lead them to injustice; justice is nearer to piety."
+      },
+      "verses": [
+        {
+          "from": 8,
+          "to": 8
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:8; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:8/tafsirs/ar-tafsir-muyassar (verse 5:8; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:8/tafsirs/ar-tafseer-al-saddi (verse 5:8; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative and prohibition."
+      }
+    },
+    {
+      "id": "005-c05",
+      "order": 5,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Taqwo iyo u-dhowaanshaha Alle",
+        "ar": "التقوى وابتغاء الوسيلة إلى الله",
+        "en": "Mindfulness and seeking nearness to Allah"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan, una dhowaadaan adeecitaankiisa, kuna dadaalaan jidkiisa si ay u liibaanaan.",
+        "ar": "أُمر المؤمنون بتقوى الله، والتقرب إليه بطاعته، والجهاد في سبيله لعلهم يفلحون.",
+        "en": "Believers are commanded to be mindful of Allah, draw near to Him through obedience, and strive in His way so that they may succeed."
+      },
+      "verses": [
+        {
+          "from": 35,
+          "to": 35
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 35,
+            "to": 35
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:35; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 35,
+            "to": 35
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:35/tafsirs/ar-tafsir-muyassar (verse 5:35; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 35,
+            "to": 35
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:35/tafsirs/ar-tafseer-al-saddi (verse 5:35; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperatives. \"Means\" (wasila) = nearness through obedience (all three)."
+      }
+    },
+    {
+      "id": "005-c06",
+      "order": 6,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "U tartamidda khayrka",
+        "ar": "الاستباق إلى الخيرات",
+        "en": "Racing to good deeds"
+      },
+      "explanation": {
+        "so": "Alle wuxuu u yeelay umad kasta shareeco iyo jid, wuxuuna faray in loo tartamo khayrka, maxaa yeelay dhammaan Isaga ayaa loo noqonayaa.",
+        "ar": "جعل الله لكل أمة شريعة ومنهاجًا، وأمر بالمسابقة إلى الخيرات، فإليه المرجع جميعًا.",
+        "en": "Allah gave each community a law and a way, and commands racing to good deeds, for all will return to Him."
+      },
+      "verses": [
+        {
+          "from": 48,
+          "to": 48
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 48,
+            "to": 48
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:48; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 48,
+            "to": 48
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:48/tafsirs/ar-tafsir-muyassar (verse 5:48; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 48,
+            "to": 48
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:48/tafsirs/ar-tafseer-al-saddi (verse 5:48; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative (plural). al-Muyassar: by acting on the Quran."
+      }
+    },
+    {
+      "id": "005-c07",
+      "order": 7,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Kafaaradda dhaarta la jebiyey iyo ilaalinta dhaarta",
+        "ar": "كفارة اليمين وحفظ الأيمان",
+        "en": "Expiation for broken oaths, and guarding oaths"
+      },
+      "explanation": {
+        "so": "Dhaarta la ula jeedo ee la jebiyo waxaa kafaaro u ah quudinta toban masaakiin, ama dharkooda, ama xorayn addoon; haddii aan la helin, saddex maalmood ayaa la soomaa. Dhaarta aan ula jeedo lagu xisaabin.",
+        "ar": "كفارة اليمين المعقودة إذا حُنث فيها إطعام عشرة مساكين أو كسوتهم أو تحرير رقبة، فمن لم يجد فصيام ثلاثة أيام، ولا مؤاخذة باللغو.",
+        "en": "The expiation for a deliberate oath that is broken is feeding ten poor people, clothing them or freeing a slave; whoever cannot, fasts three days. Unintended oaths are not held against anyone."
+      },
+      "verses": [
+        {
+          "from": 89,
+          "to": 89
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 89,
+            "to": 89
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:89; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 89,
+            "to": 89
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:89/tafsirs/ar-tafsir-muyassar (verse 5:89; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 89,
+            "to": 89
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:89/tafsirs/ar-tafseer-al-saddi (verse 5:89; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "legal_ruling"
+        ],
+        "notes": "AI research note (unreviewed): explicit (obligation and imperative \"guard your oaths\"). How to guard oaths differs slightly between the two tafsirs."
+      }
+    },
+    {
+      "id": "005-c08",
+      "order": 8,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Hagaajinta nafta iyo amar-bil-macruuf",
+        "ar": "إصلاح النفس مع الأمر بالمعروف",
+        "en": "Reforming oneself, while enjoining good"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa la faray inay naftooda hagaajiyaan; qofka lumay ma dhibi karo haddii ay hanuunsan yihiin — hanuunkaasna waxaa ka mid ah farista wanaagga iyo reebista xumaha.",
+        "ar": "أُمر المؤمنون بإصلاح أنفسهم، فلا يضرهم من ضلّ إذا اهتدوا، ومن الاهتداء الأمر بالمعروف والنهي عن المنكر.",
+        "en": "Believers are commanded to take care of their own souls; those who stray cannot harm them if they are guided — and being guided includes enjoining good and forbidding evil."
+      },
+      "verses": [
+        {
+          "from": 105,
+          "to": 105
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 105,
+            "to": 105
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:105; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 105,
+            "to": 105
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:105/tafsirs/ar-tafsir-muyassar (verse 5:105; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 105,
+            "to": 105
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:105/tafsirs/ar-tafseer-al-saddi (verse 5:105; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative. The qualification (guidance includes enjoining good) is stated by al-Mukhtasar and al-Muyassar; it prevents misreading the verse as permission to stop enjoining good."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "005-p01",
+      "order": 1,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Ha xadgudbina xurmooyinka Alle, hana iska kaalmaynina dambiga",
+        "ar": "النهي عن إحلال شعائر الله والتعاون على الإثم",
+        "en": "Do not violate Allah's sanctities or cooperate in sin"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa loo diiday inay xalaaleeyaan xurmooyinka Alle — sida waxa ixraamka iyo Xaramka laga reebay — iyo inay isku kaalmeeyaan dambiga iyo xadgudubka.",
+        "ar": "نُهي المؤمنون عن استحلال حرمات الله كمحظورات الإحرام والحرم، وعن التعاون على الإثم والعدوان.",
+        "en": "Believers are forbidden to treat Allah's sanctities as lawful — such as what is forbidden in ihram and in the Sanctuary — and to cooperate in sin and aggression."
+      },
+      "verses": [
+        {
+          "from": 2,
+          "to": 2
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:2; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:2/tafsirs/ar-tafsir-muyassar (verse 5:2; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:2/tafsirs/ar-tafseer-al-saddi (verse 5:2; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive). The sacred months clause is omitted; al-Muyassar says it was in early Islam."
+      }
+    },
+    {
+      "id": "005-p02",
+      "order": 2,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Cuntooyinka xaaraanta ah",
+        "ar": "المحرمات من الأطعمة",
+        "en": "Forbidden foods"
+      },
+      "explanation": {
+        "so": "Alle wuxuu xarrimay bakhtiga, dhiigga daadanaya, hilibka doofaarka, wixii magac aan Alle ahayn lagu gawracay, iyo xayawaanka u dhinta ceejin, garaacis, dhicid, gees ama bahal cunay — marka laga reebo kan la gawraco isagoo nool.",
+        "ar": "حرّم الله الميتة والدم المسفوح ولحم الخنزير وما أُهل لغير الله به، والمنخنقة والموقوذة والمتردية والنطيحة وما أكل السبع إلا ما ذُكّي.",
+        "en": "Allah has forbidden carrion, flowing blood, pork, what is slaughtered in another name than Allah's, and animals killed by strangling, a blow, a fall, goring or a wild beast — unless slaughtered while alive."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:3/tafsirs/ar-tafsir-muyassar (verse 5:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:3/tafsirs/ar-tafseer-al-saddi (verse 5:3; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "legal_ruling"
+        ],
+        "notes": "AI research note (unreviewed): explicit (hurrimat). The necessity concession at the end of 5:3 is in both tafsirs; see also 002-p05."
+      }
+    },
+    {
+      "id": "005-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: dilka naf aan xaq ahayn",
+        "ar": "التحذير من قتل النفس بغير حق",
+        "en": "Warning against taking a life unjustly"
+      },
+      "explanation": {
+        "so": "Ka dib dilkii labadii wiil ee Aadam, Alle wuxuu Banii Israa'iil u qoray in qofka naf xaq darro u dila uu la mid yahay mid dadka oo dhan dilay, kii naf badbaadiyana mid dadka oo dhan badbaadiyey.",
+        "ar": "بعد قتل أحد ابني آدم أخاه كتب الله على بني إسرائيل أن من قتل نفسًا بغير حق فكأنما قتل الناس جميعًا، ومن أحياها فكأنما أحيا الناس جميعًا.",
+        "en": "After one of Adam's sons killed his brother, Allah decreed for the Children of Israel that whoever kills a soul unjustly is as if they had killed all people, and whoever saves one as if they had saved all."
+      },
+      "verses": [
+        {
+          "from": 32,
+          "to": 32
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 32,
+            "to": 32
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:32; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 32,
+            "to": 32
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:32/tafsirs/ar-tafsir-muyassar (verse 5:32; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 32,
+            "to": 32
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:32/tafsirs/ar-tafseer-al-saddi (verse 5:32; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): derived warning — the ruling was prescribed for the Children of Israel; the draft presents it as such. Whether to present it as applying to this community: scholar."
+      }
+    },
+    {
+      "id": "005-p04",
+      "order": 4,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Reebista isbahaysiga ka dhan ah mu'miniinta",
+        "ar": "النهي عن موالاة اليهود والنصارى",
+        "en": "Do not take Jews and Christians as allies"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa loo diiday inay Yahuudda iyo Nasaarada ka dhigtaan awliyo iyo xulafo ay u gargaaraan — al-Muyassar: ka dhan ah mu'miniinta.",
+        "ar": "نُهي المؤمنون عن اتخاذ اليهود والنصارى أولياء وحلفاء يوالونهم، وقيّده الميسر بالنصرة على أهل الإيمان.",
+        "en": "Believers are forbidden to take Jews and Christians as allies and confederates — al-Muyassar specifies: as supporters against the believers."
+      },
+      "verses": [
+        {
+          "from": 51,
+          "to": 51
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 51,
+            "to": 51
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:51; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 51,
+            "to": 51
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:51/tafsirs/ar-tafsir-muyassar (verse 5:51; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 51,
+            "to": 51
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:51/tafsirs/ar-tafseer-al-saddi (verse 5:51; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive). context_sensitive: meaning of wilaya (alliance, support, intimacy) needs the scholar's precise wording; it does not concern just dealings or kindness."
+      }
+    },
+    {
+      "id": "005-p05",
+      "order": 5,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Ha xarriminina wanaagga Alle xalaaleeyey",
+        "ar": "النهي عن تحريم الطيبات",
+        "en": "Do not forbid the good things Allah made lawful"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa loo diiday inay naftooda ka xarrimaan cuntada, cabbitaanka iyo guurka xalaasha ah iyagoo cibaado u arka, iyo inay xadgudbaan xuduudda Alle.",
+        "ar": "نُهي المؤمنون عن تحريم الطيبات المباحة من الطعام والشراب والنكاح تزهدًا أو تعبدًا، وعن تجاوز حدود الله.",
+        "en": "Believers are forbidden to deny themselves lawful food, drink and marriage as a form of devotion, and to transgress Allah's limits."
+      },
+      "verses": [
+        {
+          "from": 87,
+          "to": 87
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 87,
+            "to": 87
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:87; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 87,
+            "to": 87
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:87/tafsirs/ar-tafsir-muyassar (verse 5:87; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 87,
+            "to": 87
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:87/tafsirs/ar-tafseer-al-saddi (verse 5:87; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive)."
+      }
+    },
+    {
+      "id": "005-p06",
+      "order": 6,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Khamriga, khamaarka, taagaha iyo fallaadhaha faalka",
+        "ar": "اجتناب الخمر والميسر والأنصاب والأزلام",
+        "en": "Avoid intoxicants, gambling, idol-stones and divining arrows"
+      },
+      "explanation": {
+        "so": "Khamriga, khamaarka, dhagxaanta loo gawraco iyo fallaadhaha faalka waa wasakh ka mid ah camalka Shaydaanka; waa in laga fogaado. Shaydaanku wuxuu doonayaa cadaawad iyo inuu dadka ka celiyo xusidda Alle iyo salaadda.",
+        "ar": "الخمر والميسر والأنصاب والأزلام رجس من عمل الشيطان فاجتنبوه، يريد به الشيطان العداوة والصد عن ذكر الله وعن الصلاة.",
+        "en": "Intoxicants, gambling, idol-stones and divining arrows are filth from Satan's work and must be avoided; through them Satan seeks enmity and to turn people from remembering Allah and from prayer."
+      },
+      "verses": [
+        {
+          "from": 90,
+          "to": 91
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 90,
+            "to": 91
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verses 5:90-91; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 90,
+            "to": 91
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:90/tafsirs/ar-tafsir-muyassar (verses 5:90-91; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 90,
+            "to": 91
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:90/tafsirs/ar-tafseer-al-saddi (verses 5:90-91; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "legal_ruling"
+        ],
+        "notes": "AI research note (unreviewed): explicit (fa-jtanibuhu). Khamr = every intoxicant; maysir includes wagers with stakes on both sides (al-Mukhtasar, al-Muyassar)."
+      }
+    },
+    {
+      "id": "005-p07",
+      "order": 7,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Ha weyddiinina waxaan loo baahnayn",
+        "ar": "النهي عن السؤال عما لا حاجة إليه",
+        "en": "Do not ask about needless matters"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa loo diiday inay weyddiiyaan waxyaabo aan loo baahnayn oo haddii la caddeeyo dhib ku keeni lahaa.",
+        "ar": "نُهي المؤمنون عن السؤال عن أشياء لا حاجة لهم بها، إن تُبدَ لهم تسؤهم.",
+        "en": "Believers are forbidden to ask about things they do not need which, if disclosed, would burden them."
+      },
+      "verses": [
+        {
+          "from": 101,
+          "to": 101
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 5,
+          "verses": {
+            "from": 101,
+            "to": 101
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/5 (verse 5:101; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 5,
+          "verses": {
+            "from": 101,
+            "to": 101
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/5:101/tafsirs/ar-tafsir-muyassar (verse 5:101; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 5,
+          "verses": {
+            "from": 101,
+            "to": 101
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/5:101/tafsirs/ar-tafseer-al-saddi (verse 5:101; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive). Scope differs: questions to the Messenger (al-Mukhtasar); hypothetical or unrevealed religious matters (al-Muyassar)."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

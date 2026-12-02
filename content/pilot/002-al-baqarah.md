@@ -11,7 +11,7 @@ Same four digital copies as for Surah 103 (see `103-al-asr.md` §1), for 2:1–2
 | 1. Whole-Surah survey | The complete text of **al-Mukhtasar** and **al-Muyassar** for all 286 verses was read in chunks, with no verse missing in either file. This produced a thematic map and an exhaustive list of every command, prohibition, warning and supplication as the two works explain them, with conditions, exceptions and the points where they differ. The survey was done by a research subagent working only from the downloaded files. |
 | 2. Selection | 10 + 10 items were chosen across the Surah's themes (faith, worship, guidance, social, family, financial, justice, obedience) by the criteria in CONTENT_GUIDELINES §4.1. Selection was not by order of appearance. |
 | 3. Verification of each selected item | For every selected verse, the al-Mukhtasar and al-Muyassar commentary was re-read directly (not taken from the survey). For 2:153, 2:173, 2:188, 2:208, 2:229, 2:264, 2:275, 2:282 and 2:283, al-Saʿdi's commentary was also read. All matched the survey. |
-| Not done | Ibn Kathir's commentary on Al-Baqarah (about 2 MB of text) was **not** read for this pilot. No item cites it. |
+| Batch 10.1 addition (2026-12-02) | Ibn Kathir's commentary was read at the start of each selected verse (2:8, 21, 22, 110, 136, 152, 153, 159, 168, 173, 183–184, 188, 208, 229, 231, 254, 264, 267, 275, 278, 282, 283). It supports every item, and 22 Ibn Kathir references were added. Findings: on 2:184 Ibn Kathir gives the same view as al-Mukhtasar (an early option, later replaced); on 2:282 he reports a difference over whether writing is a command, guidance or abrogated, so 002-c10 is now also flagged `disputed`. On 2:8 he distinguishes hypocrisy of belief from hypocrisy of action. No text was changed, so contentVersion stays 1 (never reviewed). |
 
 ## 2. Thematic map (from al-Mukhtasar and al-Muyassar)
 
@@ -80,5 +80,5 @@ Same four digital copies as for Surah 103 (see `103-al-asr.md` §1), for 2:1–2
 2. c06: mention the fidya, and which view?
 3. c10: is "are to write" acceptable, given the difference over whether writing is obligatory?
 4. p03: describe by trait only (current), or mention the People of the Book as both tafsirs do?
-5. Should Ibn Kathir be consulted for every Al-Baqarah item before the source check?
+5. (Resolved in Batch 10.1: Ibn Kathir now cited for all 20 items.) Should Ibn Kathir's distinction between the two kinds of hypocrisy (2:8) be reflected in 002-p01?
 6. Honorifics and the term "riba" (left untranslated, with "usury" in English).

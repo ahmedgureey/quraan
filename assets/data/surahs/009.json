@@ -10,26 +10,1156 @@
   "revelation": "madani",
   "ayahCount": 129,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda At-Tawbah waa suurad Madani ah oo aan ku bilaabmin \"Bismillaah\". Waxay ka hadlaysaa heshiisyadii mushrikiinta iyo waqtiga loo qabtay, duullaankii Tabuuk, iyo sifooyinka munaafiqiinta iyo marmarsiyooyinkooda. Waxay caddaynaysaa kuwa sakada mutaysta, sifooyinka mu'miniinta, qaddarinta jacaylka Alle iyo Rasuulka, iyo in Alle aqbalo toobadda — sida saddexdii dib u dhacday. Inta badan xukunnadeeda dagaalku waxay ku xidhan yihiin xaalado gaar ah. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة التوبة سورة مدنية لم تبدأ بالبسملة. تتناول عهود المشركين وأجلها، وغزوة تبوك، وصفات المنافقين وأعذارهم، وتبيّن مصارف الزكاة، وصفات المؤمنين، وتقديم محبة الله ورسوله، وقبول الله التوبة كتوبة الثلاثة الذين خُلّفوا. وكثير من أحكام القتال فيها مرتبط بأحوال خاصة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "At-Tawbah is a Madinan Surah that does not open with the basmalah. It deals with the treaties with the polytheists and their term, the Tabuk expedition, and the traits and excuses of the hypocrites. It sets out who may receive zakah, the qualities of the believers, putting the love of Allah and His Messenger first, and Allah's acceptance of repentance, as with the three who stayed behind. Many of its rulings on fighting are tied to particular circumstances. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 9,
+        "verses": {
+          "from": 1,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verses 9:1-4; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 9,
+        "verses": {
+          "from": 42,
+          "to": 42
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:42/tafsirs/ar-tafsir-muyassar (verse 9:42; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 9,
+        "verses": {
+          "from": 60,
+          "to": 60
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:60/tafsirs/ar-tafseer-al-saddi (verse 9:60; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 9,
+        "verses": {
+          "from": 71,
+          "to": 71
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:71; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 9,
+        "verses": {
+          "from": 117,
+          "to": 118
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:117/tafsirs/ar-tafsir-muyassar (verses 9:117-118; accessed 2026-12-02)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "009-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Oofinta heshiiska kuwa oofiyey",
+        "ar": "الوفاء بالعهد لمن وفى",
+        "en": "Keeping treaties with those who keep them"
+      },
+      "explanation": {
+        "so": "Mushrikiintii heshiis la galay ee aan waxba ka dhimin kana caawin cadow, waxaa la faray in heshiiskooda loo dhammaystiro ilaa muddadiisa; Alle wuxuu jecel yahay kuwa taqwada leh.",
+        "ar": "أُمر المسلمون بإتمام العهد إلى مدته لمن عاهدوهم من المشركين فلم ينقصوهم شيئًا ولم يظاهروا عليهم أحدًا، إن الله يحب المتقين.",
+        "en": "Muslims are commanded to complete the treaty to its term with polytheists who kept it, neither reducing it nor helping any enemy against them; Allah loves the mindful."
+      },
+      "verses": [
+        {
+          "from": 4,
+          "to": 4
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:4; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:4/tafsirs/ar-tafsir-muyassar (verse 9:4; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:4/tafsirs/ar-tafseer-al-saddi (verse 9:4; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): explicit imperative; an exception to 9:1–3. al-Mukhtasar: keeping covenants is part of taqwa."
+      }
+    },
+    {
+      "id": "009-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Sifooyinka kuwa masaajidda cammira",
+        "ar": "صفات عمار المساجد",
+        "en": "Qualities of those who tend the mosques"
+      },
+      "explanation": {
+        "so": "Masaajidda Alle waxaa cammira kuwa rumeeya Alle iyo Maalinta Aakhiro, salaadda ooga, sakada bixiya, oo aan cid kale ka cabsan Alle mooyee.",
+        "ar": "إنما يعمر مساجد الله من آمن بالله واليوم الآخر، وأقام الصلاة، وآتى الزكاة، ولم يخش إلا الله.",
+        "en": "Allah's mosques are tended by those who believe in Allah and the Last Day, establish prayer, give zakah and fear none but Allah."
+      },
+      "verses": [
+        {
+          "from": 18,
+          "to": 18
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 18,
+            "to": 18
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:18; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 18,
+            "to": 18
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:18/tafsirs/ar-tafsir-muyassar (verse 9:18; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 18,
+            "to": 18
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:18/tafsirs/ar-tafseer-al-saddi (verse 9:18; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a description, not an imperative."
+      }
+    },
+    {
+      "id": "009-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ka hormarinta jacaylka Alle iyo Rasuulka",
+        "ar": "تقديم محبة الله ورسوله",
+        "en": "Putting the love of Allah and His Messenger first"
+      },
+      "explanation": {
+        "so": "Jacaylka Alle, Rasuulkiisa iyo dadaalka jidkiisa waa in laga hormariyo qaraabada, xoolaha, ganacsiga iyo guryaha; kuwa ka hormariya waxaa loo sheegay inay sugaan amarka Alle.",
+        "ar": "تجب محبة الله ورسوله والجهاد في سبيله فوق محبة الأقارب والأموال والتجارة والمساكن، ومن قدّمها عليها فليتربص أمر الله.",
+        "en": "Love of Allah, His Messenger and striving in His way must come before love of family, wealth, trade and homes; those who put these first are told to await Allah's command."
+      },
+      "verses": [
+        {
+          "from": 24,
+          "to": 24
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 24,
+            "to": 24
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:24; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 24,
+            "to": 24
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:24/tafsirs/ar-tafsir-muyassar (verse 9:24; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 24,
+            "to": 24
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:24/tafsirs/ar-tafseer-al-saddi (verse 9:24; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a \"Say\" verse with a threat; al-Sa'di: love of Allah and His Messenger must be put before everything."
+      }
+    },
+    {
+      "id": "009-c04",
+      "order": 4,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Isku hallaynta Alle iyo qadarka",
+        "ar": "التوكل على الله والرضا بقدره",
+        "en": "Relying on Allah and accepting His decree"
+      },
+      "explanation": {
+        "so": "Waxba nama gaadhaan marka laga reebo waxa Alle noo qoray; Isaga ayaa gargaarahayaga ah, mu'miniintuna Isaga keligiis ha isku halleeyaan.",
+        "ar": "لن يصيب المؤمنين إلا ما كتب الله لهم، هو مولاهم، وعليه وحده فليتوكل المؤمنون.",
+        "en": "Nothing befalls the believers except what Allah has written for them; He is their protector, and on Him alone let the believers rely."
+      },
+      "verses": [
+        {
+          "from": 51,
+          "to": 51
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 51,
+            "to": 51
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:51; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 51,
+            "to": 51
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:51/tafsirs/ar-tafsir-muyassar (verse 9:51; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 51,
+            "to": 51
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:51/tafsirs/ar-tafseer-al-saddi (verse 9:51; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (jussive \"let them rely\"), within a \"Say\" reply to the hypocrites."
+      }
+    },
+    {
+      "id": "009-c05",
+      "order": 5,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Kuwa sakada mutaysta",
+        "ar": "مصارف الزكاة",
+        "en": "Those entitled to zakah"
+      },
+      "explanation": {
+        "so": "Sakada waajibka ah waxaa la siiyaa siddeed kooxood oo keliya: fuqarada, masaakiinta, shaqaalaha ururiya, kuwa qalbigooda la soo jiidanayo, xoraynta addoonta, deynlayaasha, jidka Alle, iyo musaafurka go'ay.",
+        "ar": "تُصرف الزكاة الواجبة لثمانية أصناف فقط: الفقراء والمساكين والعاملين عليها والمؤلفة قلوبهم وفي الرقاب والغارمين وفي سبيل الله وابن السبيل.",
+        "en": "Obligatory zakah goes only to eight groups: the poor, the needy, those who collect it, those whose hearts are to be reconciled, freeing slaves, debtors, the cause of Allah, and stranded travellers."
+      },
+      "verses": [
+        {
+          "from": 60,
+          "to": 60
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 60,
+            "to": 60
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:60; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 60,
+            "to": 60
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:60/tafsirs/ar-tafsir-muyassar (verse 9:60; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 60,
+            "to": 60
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:60/tafsirs/ar-tafseer-al-saddi (verse 9:60; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "legal_ruling"
+        ],
+        "notes": "AI research note (unreviewed): explicit ruling (\"an obligation from Allah\"). Definitions of poor and needy differ between al-Mukhtasar and al-Muyassar; not stated."
+      }
+    },
+    {
+      "id": "009-c06",
+      "order": 6,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Mu'miniintu waa isu-gargaarayaal",
+        "ar": "المؤمنون بعضهم أولياء بعض",
+        "en": "Believers support one another"
+      },
+      "explanation": {
+        "so": "Mu'miniinta ragga iyo dumarkuba waa isu-gargaarayaal: wanaagga ayay faraan, xumaha ayay reebaan, salaadda ayay oogaan, Alle iyo Rasuulkana way adeecaan.",
+        "ar": "المؤمنون والمؤمنات بعضهم أولياء بعض، يأمرون بالمعروف وينهون عن المنكر، ويقيمون الصلاة، ويطيعون الله ورسوله.",
+        "en": "Believing men and women support one another: they enjoin what is right, forbid what is wrong, establish prayer and obey Allah and His Messenger."
+      },
+      "verses": [
+        {
+          "from": 71,
+          "to": 71
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 71,
+            "to": 71
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:71; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 71,
+            "to": 71
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:71/tafsirs/ar-tafsir-muyassar (verse 9:71; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 71,
+            "to": 71
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:71/tafsirs/ar-tafseer-al-saddi (verse 9:71; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a description of the believers, set against the hypocrites' traits (9:67). Zakah is named in al-Muyassar."
+      }
+    },
+    {
+      "id": "009-c07",
+      "order": 7,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Alle wuu aqbalaa toobadda iyo sadaqada",
+        "ar": "قبول الله التوبة والصدقة",
+        "en": "Allah accepts repentance and charity"
+      },
+      "explanation": {
+        "so": "Alle ayaa keligiis aqbala toobadda addoomihiisa oo qaata sadaqooyinka, wuuna ku abaal mariyaa; waa toobad-aqbale naxariis badan.",
+        "ar": "الله وحده يقبل التوبة عن عباده، ويأخذ الصدقات ويثيب عليها، وهو التواب الرحيم.",
+        "en": "Allah alone accepts His servants' repentance and takes charity and rewards it; He is the Accepter of repentance, the Merciful."
+      },
+      "verses": [
+        {
+          "from": 104,
+          "to": 104
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 104,
+            "to": 104
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:104; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 104,
+            "to": 104
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:104/tafsirs/ar-tafsir-muyassar (verse 9:104; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 104,
+            "to": 104
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:104/tafsirs/ar-tafseer-al-saddi (verse 9:104; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — encouragement to repent and give."
+      }
+    },
+    {
+      "id": "009-c08",
+      "order": 8,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Taqwo iyo la jirka kuwa runta ah",
+        "ar": "تقوى الله والكون مع الصادقين",
+        "en": "Being mindful of Allah and staying with the truthful"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan oo la jiraan kuwa runta ku sugan iimaankooda, hadalkooda iyo camalladooda.",
+        "ar": "أُمر المؤمنون بتقوى الله والكون مع الصادقين في إيمانهم وأقوالهم وأعمالهم.",
+        "en": "Believers are commanded to be mindful of Allah and to be with those who are truthful in their faith, words and deeds."
+      },
+      "verses": [
+        {
+          "from": 119,
+          "to": 119
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 119,
+            "to": 119
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:119; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 119,
+            "to": 119
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:119/tafsirs/ar-tafsir-muyassar (verse 9:119; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 119,
+            "to": 119
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:119/tafsirs/ar-tafseer-al-saddi (verse 9:119; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative, after the forgiveness of the three who stayed behind."
+      }
+    },
+    {
+      "id": "009-c09",
+      "order": 9,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Koox barata diinta oo dadkeeda u gudbisa",
+        "ar": "التفقه في الدين وإنذار القوم",
+        "en": "A group learning the religion and teaching their people"
+      },
+      "explanation": {
+        "so": "Mu'miniintu dhammaan ma wada bixi karaan; koox ayaa haray si ay diinta u bartaan oo dadkooda u digaan marka ay soo noqdaan.",
+        "ar": "لا ينبغي للمؤمنين أن ينفروا جميعًا، بل تنفر طائفة وتبقى طائفة تتفقه في الدين وتنذر قومها إذا رجعوا.",
+        "en": "Believers should not all go out at once; a group should remain to gain understanding of the religion and warn their people when they return."
+      },
+      "verses": [
+        {
+          "from": 122,
+          "to": 122
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 122,
+            "to": 122
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:122; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 122,
+            "to": 122
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:122/tafsirs/ar-tafsir-muyassar (verse 9:122; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 122,
+            "to": 122
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:122/tafsirs/ar-tafseer-al-saddi (verse 9:122; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — \"why not…\" exhortation; al-Mukhtasar ties it to the expeditions the Prophet ﷺ sent."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "009-p01",
+      "order": 1,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Ha ka dhigina qaraabada gaalnimada doorbiday sir-hayaal",
+        "ar": "النهي عن موالاة الأقارب المؤثرين للكفر",
+        "en": "Do not take relatives who prefer disbelief as confidants"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa loo diiday inay aabbayaashood iyo walaalahood — haddii ay gaalnimada iimaanka ka doorbideen — ka dhigaan awliyo ay sirta muslimiinta u sheegaan oo la tashadaan.",
+        "ar": "نُهي المؤمنون عن اتخاذ آبائهم وإخوانهم أولياء — إن استحبوا الكفر على الإيمان — يفشون إليهم أسرار المسلمين ويشاورونهم.",
+        "en": "Believers are forbidden to take their fathers and brothers — if they prefer disbelief to faith — as allies to whom they reveal Muslims' secrets and whom they consult."
+      },
+      "verses": [
+        {
+          "from": 23,
+          "to": 23
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:23; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:23/tafsirs/ar-tafsir-muyassar (verse 9:23; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:23/tafsirs/ar-tafseer-al-saddi (verse 9:23; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive); both tafsirs explain wilaya here as sharing secrets and consulting. context_sensitive; kinship duties are not cancelled by this verse (scholar to word)."
+      }
+    },
+    {
+      "id": "009-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: kaydinta dahabka iyo lacagta oo aan xaqa laga bixin",
+        "ar": "التحذير من كنز الذهب والفضة ومنع حقها",
+        "en": "Warning against hoarding wealth without paying its due"
+      },
+      "explanation": {
+        "so": "Kuwa kaydiya dahab iyo lacag oo aan ku bixin jidka Alle waxaa loogu goodiyey cadaab xanuun badan; sidoo kale culimada iyo caabidiinta xoolaha dadka si baadil ah u cuna.",
+        "ar": "توعّد الله الذين يكنزون الذهب والفضة ولا ينفقونها في سبيله بعذاب أليم، وحذّر من الأحبار والرهبان الذين يأكلون أموال الناس بالباطل.",
+        "en": "Allah threatens painful punishment for those who hoard gold and silver and do not spend it in His way, and warns of scholars and devotees who consume people's wealth wrongfully."
+      },
+      "verses": [
+        {
+          "from": 34,
+          "to": 34
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 34,
+            "to": 34
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:34; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 34,
+            "to": 34
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:34/tafsirs/ar-tafsir-muyassar (verse 9:34; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 34,
+            "to": 34
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:34/tafsirs/ar-tafseer-al-saddi (verse 9:34; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "legal_ruling"
+        ],
+        "notes": "AI research note (unreviewed): derived warning (threat). Hoarding = withholding zakah (al-Mukhtasar; al-Muyassar adds other dues) — scholar to confirm wording."
+      }
+    },
+    {
+      "id": "009-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: ku jeesjeesidda Alle, aayadihiisa iyo Rasuulka",
+        "ar": "التحذير من الاستهزاء بالله وآياته ورسوله",
+        "en": "Warning against mocking Allah, His verses and His Messenger"
+      },
+      "explanation": {
+        "so": "Munaafiqiintii ku jeesjeesay Alle, aayadihiisa iyo Rasuulka waxay yidhaahdeen \"kaftan ayaan ahayn\"; Alle wuxuu caddeeyey in taasi tahay gaalnimo, cudurdaarkuna aanu waxba tarin.",
+        "ar": "المنافقون الذين استهزؤوا بالله وآياته ورسوله وقالوا: كنا نخوض ونلعب، بيّن الله أن ذلك كفر لا ينفع فيه الاعتذار.",
+        "en": "The hypocrites who mocked Allah, His verses and His Messenger said they were only joking; Allah made clear this is disbelief and the excuse does not help."
+      },
+      "verses": [
+        {
+          "from": 65,
+          "to": 66
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 65,
+            "to": 65
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:65; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 65,
+            "to": 65
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:65/tafsirs/ar-tafsir-muyassar (verse 9:65; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 65,
+            "to": 65
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:65/tafsirs/ar-tafseer-al-saddi (verse 9:65; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 66,
+            "to": 66
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:66; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 66,
+            "to": 66
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:66/tafsirs/ar-tafsir-muyassar (verse 9:66; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a description of the hypocrites at Tabuk (al-Sa'di); stated generally by both tafsirs."
+      }
+    },
+    {
+      "id": "009-p04",
+      "order": 4,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Dambi-dhaaf weyddiisi maayo mushrik shirki ku dhintay",
+        "ar": "النهي عن الاستغفار للمشركين",
+        "en": "No seeking forgiveness for those who died associating partners"
+      },
+      "explanation": {
+        "so": "Ma habboona Nebiga ﷺ iyo mu'miniinta inay dambi-dhaaf u weyddiistaan mushrikiinta, xataa qaraabo, kadib markii ay caddaatay inay shirki ku dhinteen.",
+        "ar": "ما كان للنبي ﷺ والمؤمنين أن يستغفروا للمشركين ولو كانوا أقرباء، من بعد ما تبيّن موتهم على الشرك.",
+        "en": "It is not for the Prophet ﷺ and the believers to ask forgiveness for polytheists, even relatives, once it is clear they died associating partners with Allah."
+      },
+      "verses": [
+        {
+          "from": 113,
+          "to": 113
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 9,
+          "verses": {
+            "from": 113,
+            "to": 113
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/9 (verse 9:113; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 9,
+          "verses": {
+            "from": 113,
+            "to": 113
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/9:113/tafsirs/ar-tafsir-muyassar (verse 9:113; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 9,
+          "verses": {
+            "from": 113,
+            "to": 113
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/9:113/tafsirs/ar-tafseer-al-saddi (verse 9:113; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "legal_ruling",
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): explicit (\"it is not for…\"). The condition \"after it became clear they died on shirk\" is kept (all three)."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

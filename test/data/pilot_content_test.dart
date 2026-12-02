@@ -23,10 +23,24 @@ void main() {
 
   Surah parse(int n) => Surah.fromJson(raw(n), '$n');
 
-  const counts = {1: (6, 3), 2: (10, 10), 103: (4, 1), 112: (2, 2)};
+  // Phase 9 pilot (1, 2, 103, 112) and Batch 10.1 drafts (3–10).
+  const counts = {
+    1: (6, 3),
+    2: (10, 10),
+    3: (10, 10),
+    4: (10, 10),
+    5: (8, 7),
+    6: (8, 10),
+    7: (10, 8),
+    8: (6, 9),
+    9: (9, 4),
+    10: (7, 6),
+    103: (4, 1),
+    112: (2, 2),
+  };
 
   for (final n in counts.keys) {
-    group('Surah $n pilot draft', () {
+    group('Surah $n draft', () {
       test('is a draft with an honest, empty review record', () {
         final s = parse(n);
         final v = s.verification;

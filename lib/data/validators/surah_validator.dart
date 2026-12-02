@@ -404,7 +404,30 @@ final class ContentValidator {
       verified,
     );
 
-    // Teachings.
+    // Teachings. The same title twice in one section (any language) means a
+    // repeated teaching (Phase 10: no duplicated teachings within a Surah).
+    for (final (key, items) in [
+      ('commands', surah.commands),
+      ('prohibitions', surah.prohibitions),
+    ]) {
+      final titles = <String, String>{};
+      for (final (i, t) in items.indexed) {
+        for (final l in AppLanguage.values) {
+          final title = t.title.of(l)?.trim().toLowerCase();
+          if (title == null || title.isEmpty) continue;
+          final first = titles['${l.code}:$title'];
+          if (first != null) {
+            _error(
+              'DUPLICATE_TEACHING',
+              '$file.$key[$i].title.${l.code}',
+              'same title as $first',
+            );
+          } else {
+            titles['${l.code}:$title'] = '$key[$i]';
+          }
+        }
+      }
+    }
     for (final (key, items, commands) in [
       ('commands', surah.commands, true),
       ('prohibitions', surah.prohibitions, false),
