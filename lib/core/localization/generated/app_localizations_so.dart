@@ -166,7 +166,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String sampleDataNotice(int count) {
-    return 'Soo koobidyada waa la diyaarinayaa. $count suuradood waxay leeyihiin qoraal tusaale ah oo tijaabo ah; weli halkan ma jiraan waxyaabo diini ah oo dib loo eegay.';
+    return 'Soo koobidyada waa la diyaarinayaa. $count suuradood waxay leeyihiin qoraal qabyo ah oo sugaya dib-u-eegis culimo; weli wax nuxur ah lama ansixin.';
   }
 
   @override
@@ -309,7 +309,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get unverifiedContentBanner =>
-      'WELI DIB LOOMA EEGIN: waxyaabahan waa qabyo, mana uusan hubin aqoonyahan u qalma.';
+      'QABYO, WAA LA DIYAARINAYAA: weli si madax-bannaan uma ansixin caalim u qalma, diyaarna uma aha in la faafiyo.';
 
   @override
   String get contentInPreparation => 'Waa la diyaarinayaa';

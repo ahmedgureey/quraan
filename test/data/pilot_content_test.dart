@@ -1,0 +1,133 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:hanuunkaquraanka/data/content_exception.dart';
+import 'package:hanuunkaquraanka/data/models/surah.dart';
+import 'package:hanuunkaquraanka/data/models/teaching.dart';
+import 'package:hanuunkaquraanka/data/models/verification.dart';
+import 'package:hanuunkaquraanka/data/repositories/surah_repository.dart';
+import 'package:hanuunkaquraanka/data/services/local_json_service.dart';
+import 'package:hanuunkaquraanka/data/validators/surah_validator.dart';
+
+/// Phase 9 pilot drafts (Surahs 1, 2, 103, 112): structure, honesty of the
+/// review record, and release gating. These tests cannot judge religious
+/// accuracy; that needs the human review in PILOT_REVIEW_MATRIX.md.
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  Map<String, Object?> raw(int n) => jsonDecode(
+    File('assets/data/surahs/${n.toString().padLeft(3, '0')}.json')
+        .readAsStringSync(),
+  ) as Map<String, Object?>;
+
+  Surah parse(int n) => Surah.fromJson(raw(n), '$n');
+
+  const counts = {1: (6, 3), 2: (10, 10), 103: (4, 1), 112: (2, 2)};
+
+  for (final n in counts.keys) {
+    group('Surah $n pilot draft', () {
+      test('is a draft with an honest, empty review record', () {
+        final s = parse(n);
+        final v = s.verification;
+        expect(s.status, VerificationStatus.draft);
+        expect(v.aiAssisted, isTrue);
+        expect(v.reviewedBy, isNull);
+        expect(v.reviewedAt, isNull);
+        expect(v.approvedContentVersion, isNull);
+        expect(v.approvedContentHash, isNull);
+        expect(v.history, isEmpty, reason: 'no review has taken place');
+        expect(v.translations.values.toSet(), {
+          VerificationStatus.draft,
+        }, reason: 'translations are provisional drafts');
+        for (final t in s.teachings) {
+          expect(t.status, VerificationStatus.draft, reason: t.id);
+          for (final r in t.references) {
+            expect(r.status, VerificationStatus.draft, reason: t.id);
+          }
+        }
+      });
+
+      test('has the drafted number of items, all three languages', () {
+        final s = parse(n);
+        expect((s.commands.length, s.prohibitions.length), counts[n]);
+        expect(s.overview.text.isComplete, isTrue);
+        for (final t in s.teachings) {
+          expect(t.title.isComplete, isTrue, reason: t.id);
+          expect(t.explanation.isComplete, isTrue, reason: t.id);
+        }
+      });
+
+      test('every item and the overview cite approved, traceable sources', () {
+        final s = parse(n);
+        const approved = {'saadi', 'ibn-kathir', 'muyassar', 'mukhtasar'};
+        final refs = [
+          ...s.overview.references,
+          for (final t in s.teachings) ...t.references,
+        ];
+        expect(s.overview.references, isNotEmpty);
+        for (final t in s.teachings) {
+          expect(t.references, isNotEmpty, reason: t.id);
+        }
+        for (final r in refs) {
+          expect(approved, contains(r.sourceId));
+          expect(r.surah, n);
+          expect(r.digitalReference, contains('accessed 2026-12-02'));
+          // Never a guessed printed location.
+          expect(r.location?.isEmpty ?? true, isTrue);
+        }
+      });
+
+      test('flagged items name at least two different sources', () {
+        for (final t in parse(n).teachings) {
+          if (t.reviewFlags.contains(ReviewFlag.legalRuling) ||
+              t.reviewFlags.contains(ReviewFlag.disputed)) {
+            expect(
+              t.references.map((r) => r.sourceId).toSet().length,
+              greaterThanOrEqualTo(2),
+              reason: t.id,
+            );
+          }
+        }
+      });
+
+      test('contains no placeholder markers', () {
+        final text = jsonEncode([
+          raw(n)['overview'],
+          raw(n)['commands'],
+          raw(n)['prohibitions'],
+        ]);
+        expect(ContentValidator.isLabelledPlaceholder(text), isFalse);
+      });
+    });
+  }
+
+  test('classification follows the pilot research', () {
+    bool anyExplicit(int n) => parse(n).teachings.any((t) => t.type.isExplicit);
+    // Al-Fatihah: verse 6 is a supplication, not a command to people.
+    expect(anyExplicit(1), isFalse);
+    // Al-'Asr: descriptive verses only.
+    expect(anyExplicit(103), isFalse);
+    // Al-Ikhlas: one explicit command (verse 1); its negations are
+    // derived warnings, never explicit prohibitions.
+    final ikhlas = parse(112);
+    expect(ikhlas.commands.first.type, TeachingType.explicitCommand);
+    expect(ikhlas.prohibitions.map((t) => t.type).toSet(), {
+      TeachingType.derivedWarning,
+    });
+  });
+
+  test('release gating refuses every pilot draft', () async {
+    final strict = JsonSurahRepository(
+      service: LocalJsonService(),
+      allowsUnverified: false,
+    );
+    for (final n in counts.keys) {
+      expect(await strict.isAvailable(n), isFalse, reason: '$n');
+      await expectLater(
+        strict.surah(n),
+        throwsA(isA<ContentUnverifiedException>()),
+      );
+    }
+  });
+}

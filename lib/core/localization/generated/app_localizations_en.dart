@@ -166,7 +166,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sampleDataNotice(int count) {
-    return 'Summaries are being prepared. $count Surahs contain sample text for testing; nothing here is reviewed religious content yet.';
+    return 'Summaries are being prepared. $count Surahs have draft content awaiting scholarly review; no content has been approved yet.';
   }
 
   @override
@@ -310,7 +310,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get unverifiedContentBanner =>
-      'NOT YET REVIEWED: this content is a draft and has not been verified by a qualified scholar.';
+      'DRAFT, IN PREPARATION: not yet independently approved by a qualified scholar and not ready for distribution.';
 
   @override
   String get contentInPreparation => 'In preparation';

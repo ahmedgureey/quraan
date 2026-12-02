@@ -54,7 +54,7 @@ Status exists at three levels: the Surah (`verification.status`), each translati
 ## 4. Procedure for one Surah
 
 1. **Prepare.** The author copies SURAH_CONTENT_TEMPLATE.json (or the pending file), keeps `id`, `number`, `names`, `revelation` and `ayahCount` exactly as generated, and sets `contentVersion: 1`, or keeps the current version if it was never reviewed.
-2. **Draft (author).** Write the Arabic master, the overview and the items following CONTENT_GUIDELINES.md. Add verses and references. Set the Surah and items to `draft`, `aiAssisted` if applicable, and add a history entry `{role: author, status: draft}`. Run `dart run scripts/validate_content.dart`.
+2. **Research and draft (author).** Write a research note in `content/pilot/` (later `content/research/`): sources and copies consulted with access dates, findings per verse (paraphrased, never quoted), interpretation differences, each teaching's classification reason, items considered and left out, and questions for the scholar (format: the Phase 9 pilot notes). Then write the Arabic master, the overview and the items following CONTENT_GUIDELINES.md. Add verses and references. Set the Surah and items to `draft`, `aiAssisted` if applicable, and add a history entry `{role: author, status: draft}`. Run `dart run scripts/validate_content.dart`.
 3. **Source check (source checker).** For every reference, open the selected edition, confirm the passage, verse numbers and classification, and fill `location`. Record the result:
    - all good → entry `{role: source_checker, status: under_review, notes: "<summary of what was checked>"}` and Surah status `under_review`;
    - problems → entry `{status: revision_required, corrections: [...]}` and the Surah status `revision_required`, back to the author.

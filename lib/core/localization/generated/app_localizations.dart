@@ -358,10 +358,10 @@ abstract class AppLocalizations {
   /// **'Choose the language for the app and its content. You can change it any time in Settings.'**
   String get languageDescription;
 
-  /// Notice above the Surah list until all content is verified. {count} = Surahs that currently contain sample text.
+  /// Notice above the Surah list until all content is verified. {count} = Surahs that have unverified (draft or sample) content.
   ///
   /// In en, this message translates to:
-  /// **'Summaries are being prepared. {count} Surahs contain sample text for testing; nothing here is reviewed religious content yet.'**
+  /// **'Summaries are being prepared. {count} Surahs have draft content awaiting scholarly review; no content has been approved yet.'**
   String sampleDataNotice(int count);
 
   /// Notice on Surah details while content is placeholder.
@@ -592,10 +592,10 @@ abstract class AppLocalizations {
   /// **'Not yet available in this language.'**
   String get translationUnavailable;
 
-  /// Notice on content with status draft or under review.
+  /// Notice on religious content that is not verified (draft, under review or revision required). Must say it is in preparation, not independently approved and not ready for distribution.
   ///
   /// In en, this message translates to:
-  /// **'NOT YET REVIEWED: this content is a draft and has not been verified by a qualified scholar.'**
+  /// **'DRAFT, IN PREPARATION: not yet independently approved by a qualified scholar and not ready for distribution.'**
   String get unverifiedContentBanner;
 
   /// Note on a Surah row whose content cannot be opened in this build.

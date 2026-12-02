@@ -122,7 +122,8 @@ void main() {
     expect(s.commands.length, 10);
     expect(s.prohibitions.length, 10);
     expect((await r.surah(103)).status, VerificationStatus.draft);
-    expect((await r.source('sample'))!.isPlaceholder, isTrue);
+    expect(await r.source('sample'), isNull); // removed in Phase 9
+    expect((await r.source('saadi'))!.isPlaceholder, isFalse);
 
     final strict = JsonSurahRepository(
       service: LocalJsonService(),

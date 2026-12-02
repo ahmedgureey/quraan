@@ -384,6 +384,16 @@ final class ContentValidator {
     }
 
     // Overview.
+    if (!verified &&
+        surah.status != VerificationStatus.placeholder &&
+        surah.overview.text.present.isNotEmpty &&
+        surah.overview.references.isEmpty) {
+      _warn(
+        'MISSING_REFERENCES',
+        '$file.overview',
+        'overview has no reference',
+      );
+    }
     _checkText(surah.overview.text, '$file.overview.text', surah.status);
     _checkReferences(
       surah.overview.references,
@@ -772,11 +782,12 @@ final class ContentValidator {
           '$at.references',
           'verified content needs a Tafsir reference',
         );
-      } else if (!t.type.isExplicit) {
+      } else if (!t.type.isExplicit ||
+          surah.status != VerificationStatus.placeholder) {
         _warn(
           'MISSING_REFERENCES',
           '$at.references',
-          'derived item has no Tafsir reference yet',
+          'item has no Tafsir reference yet',
         );
       }
     }
@@ -859,6 +870,21 @@ final class ContentValidator {
             '$where.verses',
             '${r.verses!.from}–${r.verses!.to} is outside 1–$ayat',
           );
+        }
+      }
+      // Real (non-sample) references must say where they can be checked:
+      // a printed location or an authentic digital copy.
+      final untraceable =
+          (source == null || !source.isPlaceholder) &&
+          r.status != VerificationStatus.placeholder &&
+          (r.location == null || r.location!.isEmpty) &&
+          r.digitalReference == null;
+      if (untraceable) {
+        const msg = 'no location and no digitalReference: cannot be checked';
+        if (verified || _production) {
+          _error('UNTRACEABLE_REFERENCE', where, msg);
+        } else {
+          _warn('UNTRACEABLE_REFERENCE', where, msg);
         }
       }
       if (verified && !r.status.isVerified) {

@@ -10,23 +10,77 @@
   "revelation": "makki",
   "ayahCount": 3,
   "contentVersion": 1,
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
-      "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
-      "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+      "so": "Suuradda Al-Casr waa suurad gaaban oo farriin dhammaystiran xambaarsan. Alle wuxuu ku dhaartay Al-Casr — oo lagu fasiray waqtiga ay ka dhacaan camallada dadka, ama waqtiga casarka — in insaanku khasaare ku jiro, marka laga reebo kuwa leh afar sifo: iimaan, camal wanaagsan, isku dardaarmid xaqa, iyo isku dardaarmid samirka. Labada hore qofka naftiisa ayay dhammaystiraan, labada dambena kuwa kale ayay u dhammaystiraan.",
+      "ar": "سورة العصر سورة قصيرة جامعة. يُقسم الله فيها بالعصر، وقد فُسِّر بالزمان الذي تقع فيه أعمال العباد، وقيل: وقت العصر، على أن الإنسان في خسارة، ثم يستثني من اتصف بأربع صفات: الإيمان، والعمل الصالح، والتواصي بالحق، والتواصي بالصبر. فبالأوليين يكمّل الإنسان نفسه، وبالأخريين يكمّل غيره.",
+      "en": "Al-'Asr is a short Surah with a comprehensive message. Allah swears by al-'Asr — explained as time, in which people's deeds take place, or as the late afternoon — that humankind is in loss, except those with four qualities: faith, righteous deeds, urging one another to the truth, and urging one another to patience. The first two perfect a person's own self; the last two help perfect others."
     },
     "references": [
       {
-        "sourceId": "sample",
+        "sourceId": "saadi",
+        "surah": 103,
+        "verses": {
+          "from": 1,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/103:1/tafsirs/ar-tafseer-al-saddi (verses 103:1-3; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "ibn-kathir",
         "surah": 103,
         "verses": {
           "from": 1,
           "to": 1
         },
-        "location": null,
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
         "edition": null,
-        "status": "placeholder"
+        "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/103:1/tafsirs/ar-tafsir-ibn-kathir (verse 103:1; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 103,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/103:1/tafsirs/ar-tafsir-muyassar (verse 103:1; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 103,
+        "verses": {
+          "from": 1,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/103 (verses 103:1-3; accessed 2026-12-02)",
+        "status": "draft"
       }
     ]
   },
@@ -34,16 +88,17 @@
     {
       "id": "103-c01",
       "order": 1,
-      "type": "explicit_command",
+      "type": "derived_guidance",
+      "nature": "belief",
       "title": {
-        "so": "Amar tusaale 1 (ku-meel-gaar)",
-        "ar": "أمر تجريبي 1 (مؤقت)",
-        "en": "Sample command 1 (placeholder)"
+        "so": "Iimaanka Alle oo ku dhisan cilmi",
+        "ar": "الإيمان بالله القائم على العلم",
+        "en": "Faith in Allah, built on knowledge"
       },
       "explanation": {
-        "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
-        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
-        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+        "so": "Iimaanku waa sifada ugu horreysa ee afarta sifo ee qofka ka badbaadiya khasaaraha. Waxaa loola jeedaa in la rumeeyo wax kasta oo Alle amray in la rumeeyo, mana dhammaystirmo cilmi la'aan.",
+        "ar": "الإيمان أول الصفات الأربع التي تنجي من الخسارة، والمراد الإيمان بكل ما أمر الله بالإيمان به، ولا يتم إلا بالعلم.",
+        "en": "Faith is the first of the four qualities that save from loss. It means believing in all that Allah has commanded belief in, and it cannot be complete without knowledge."
       },
       "verses": [
         {
@@ -53,34 +108,74 @@
       ],
       "references": [
         {
-          "sourceId": "sample",
+          "sourceId": "saadi",
           "surah": 103,
           "verses": {
             "from": 3,
             "to": 3
           },
-          "location": null,
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
           "edition": null,
-          "status": "placeholder"
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/103:3/tafsirs/ar-tafseer-al-saddi (verse 103:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 103,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/103 (verse 103:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 103,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/103:3/tafsirs/ar-tafsir-muyassar (verse 103:3; accessed 2026-12-02)",
+          "status": "draft"
         }
       ],
       "verification": {
-        "status": "draft"
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived, not explicit — verse 3 describes those exempt from loss; it contains no imperative. \"Built on knowledge\" is al-Sa'di's explanation."
       }
     },
     {
       "id": "103-c02",
       "order": 2,
-      "type": "explicit_command",
+      "type": "derived_guidance",
+      "nature": null,
       "title": {
-        "so": "Amar tusaale 2 (ku-meel-gaar)",
-        "ar": "أمر تجريبي 2 (مؤقت)",
-        "en": "Sample command 2 (placeholder)"
+        "so": "Camal wanaagsan",
+        "ar": "العمل الصالح",
+        "en": "Doing righteous deeds"
       },
       "explanation": {
-        "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
-        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
-        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+        "so": "Camalka wanaagsan wuxuu ka kooban yahay fal kasta oo khayr ah, kan muuqda iyo kan qarsoon, ha la xiriiro xuquuqda Alle ama xuquuqda dadka, ha ahaado waajib ama sunno.",
+        "ar": "العمل الصالح يعمّ كل خير ظاهر وباطن، مما يتعلق بحق الله وحقوق الناس، واجبًا كان أو مستحبًا.",
+        "en": "Righteous deeds include every good action, outward and inward, relating to the rights of Allah and the rights of people, whether obligatory or recommended."
       },
       "verses": [
         {
@@ -90,32 +185,306 @@
       ],
       "references": [
         {
-          "sourceId": "sample",
+          "sourceId": "saadi",
           "surah": 103,
           "verses": {
             "from": 3,
             "to": 3
           },
-          "location": null,
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
           "edition": null,
-          "status": "placeholder"
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/103:3/tafsirs/ar-tafseer-al-saddi (verse 103:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 103,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/103:3/tafsirs/ar-tafsir-ibn-kathir (verse 103:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 103,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/103 (verse 103:3; accessed 2026-12-02)",
+          "status": "draft"
         }
       ],
       "verification": {
-        "status": "draft"
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a quality of those exempt from loss, not a grammatical command."
+      }
+    },
+    {
+      "id": "103-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Isku dardaarmidda xaqa",
+        "ar": "التواصي بالحق",
+        "en": "Urging one another to the truth"
+      },
+      "explanation": {
+        "so": "Mu'miniintu waxay isku boorriyaan inay xaqa ku dhegaan. Xaqa halkan waa iimaanka iyo camalka wanaagsan: samaynta waxa Alle amray iyo ka fogaanshaha waxa uu reebay.",
+        "ar": "يوصي المؤمنون بعضهم بعضًا بالتمسك بالحق ويحثّون عليه، والحق هنا الإيمان والعمل الصالح: فعل الطاعات وترك المحرمات.",
+        "en": "Believers encourage one another to hold to the truth. The truth here is faith and righteous deeds: doing what Allah commands and avoiding what He forbids."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "saadi",
+          "surah": 103,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/103:3/tafsirs/ar-tafseer-al-saddi (verse 103:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 103,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/103:3/tafsirs/ar-tafsir-ibn-kathir (verse 103:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 103,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/103:3/tafsirs/ar-tafsir-muyassar (verse 103:3; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived. Meaning of \"truth\": al-Sa'di = faith and righteous deeds; Ibn Kathir = doing acts of obedience and leaving the forbidden; both reflected."
+      }
+    },
+    {
+      "id": "103-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Isku dardaarmidda samirka",
+        "ar": "التواصي بالصبر",
+        "en": "Urging one another to patience"
+      },
+      "explanation": {
+        "so": "Mu'miniintu waxay isku boorriyaan samir: ku samirka adeecidda Alle, ka samirka macsiyadda, iyo ku samirka dhibaatooyinka uu Alle qadaro.",
+        "ar": "يوصي المؤمنون بعضهم بعضًا بالصبر: على طاعة الله، وعن معصيته، وعلى ما يقدّره من المصائب.",
+        "en": "Believers encourage one another to be patient: in obeying Allah, in keeping away from disobedience, and in bearing the hardships He decrees."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "saadi",
+          "surah": 103,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/103:3/tafsirs/ar-tafseer-al-saddi (verse 103:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 103,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/103 (verse 103:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 103,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/103:3/tafsirs/ar-tafsir-muyassar (verse 103:3; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived. Three kinds of patience as listed by al-Sa'di; al-Mukhtasar: patience upon the truth."
       }
     }
   ],
-  "prohibitions": [],
+  "prohibitions": [
+    {
+      "id": "103-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: khasaaraha kuwa ka maqan sifooyinkan",
+        "ar": "التحذير من الخسارة لمن خلا من هذه الصفات",
+        "en": "Warning: loss for those who lack these qualities"
+      },
+      "explanation": {
+        "so": "Suuraddu waxay ka digaysaa in qofka ay ka maqan yihiin afartan sifo uu khasaare ku jiro. Khasaaruhu heerar buu leeyahay: wuxuu noqon karaa mid dhammaystiran oo qofku waayo adduunka iyo aakhirada, ama khasaare dhinacyada qaarkood ah.",
+        "ar": "تحذّر السورة من أن من خلا من هذه الصفات الأربع في خسارة، والخسارة مراتب: قد تكون كاملة بخسارة الدنيا والآخرة، وقد تكون في بعض الجوانب دون بعض.",
+        "en": "The Surah warns that whoever lacks these four qualities is in loss. Loss has degrees: it may be complete — losing both this world and the Hereafter — or it may be loss in some respects only."
+      },
+      "verses": [
+        {
+          "from": 2,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "saadi",
+          "surah": 103,
+          "verses": {
+            "from": 2,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/103:2/tafsirs/ar-tafseer-al-saddi (verses 103:2-3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 103,
+          "verses": {
+            "from": 2,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/103 (verses 103:2-3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 103,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/103:2/tafsirs/ar-tafsir-ibn-kathir (verse 103:2; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning — verse 2 states a fact (humankind is in loss); it is not a prohibition. Degrees of loss: al-Sa'di."
+      }
+    }
+  ],
   "verification": {
     "status": "draft",
-    "aiAssisted": false,
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
       "so": "draft",
       "ar": "draft",
       "en": "draft"
-    }
+    },
+    "history": []
   }
 }

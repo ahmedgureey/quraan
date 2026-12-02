@@ -33,6 +33,18 @@ The working definitions are short, general descriptions to help translators choo
 | 14 | الحساب / المحاسبة | Xisaab (la-xisaabtan) | Accountability; the Reckoning | Every person being called to account for their deeds | "Yawm al-Ḥisāb" = Maalinta Xisaabta / Day of Reckoning | proposed |
 | 15 | الآخرة | Aakhiro | The Hereafter (al-akhirah) | The life after death, including resurrection, judgement, Paradise and Hell | Paired with "Adduunyo" (this world) | proposed |
 
+### Added from the Phase 9 pilot (used in the drafts; all proposed)
+
+| # | Arabic | Somali (as used in the drafts) | English (as used) | Working definition | Where used / notes | Status |
+|---|--------|-------------------------------|-------------------|--------------------|--------------------|--------|
+| 16 | الحمد | Ammaan / xamdin (Ammaanta iyo xamdinta Alle) | Praise (hamd) | Praising Allah for His perfect attributes and favours | 001-c02. Choose one Somali form | proposed |
+| 17 | الاستعانة | Kaalmo weyddiisasho | Seeking help (isti'anah) | Relying on Allah to bring benefit and avert harm | 001-c05, 002-c05 | proposed |
+| 18 | الصراط المستقيم | Jidka toosan | The straight path | The clear way leading to Allah: Islam, knowing the truth and acting on it | 001-c06, overview 001 | proposed |
+| 19 | الصمد | As-Samad (kan loo wada baahan yahay) | as-Samad (the One to whom all turn in need) | Divine name. The draft uses only the meaning shared by all four sources | 112-c02, overview 112. Scholar to approve the gloss | proposed |
+| 20 | الربا | Ribo (ribada) | Riba (usury) | Increase over the capital in loans, as defined in the sources | 002-p09. Kept as a loanword in all languages | proposed |
+| 21 | المنّ والأذى | Faan (ammaan-sheegasho) iyo dhib | Reminders of favour and hurt | Reminding a recipient of one's charity, or harming them | 002-p08 | proposed |
+| 22 | النفاق | Nifaaq (munaafaqnimo) | Hypocrisy | (see #10) | 002-p01 uses #10 | proposed |
+
 ## Related terms to settle before the pilot (not yet drafted)
 
 Allah's names in content; the Prophet's name and honorific (ﷺ); Quran / Surah / Ayah (app already uses "suurad" and "aayad" in UI, see LOCALIZATION_REPORT.md §4); Paradise (Jannah / Janno); Hell (Jahannam / Naar); angels; messenger vs prophet (rasuul / nabi); halal / haram; sin (dambi); good deeds (camal san); disbelief (kufri); gratitude (shukri); trust in Allah (tawakkul); sincerity (ikhlaas).

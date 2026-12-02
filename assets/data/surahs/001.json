@@ -10,23 +10,77 @@
   "revelation": "makki",
   "ayahCount": 7,
   "contentVersion": 1,
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah. KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah. KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
-      "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا. نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا. نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
-      "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching. PLACEHOLDER sample text for layout testing only; not a religious teaching. PLACEHOLDER sample text for layout testing only; not a religious teaching."
+      "so": "Suuradda Al-Faatixah waa suuradda ugu horreysa Qur'aanka, waxaana lagu akhriyaa rakcad kasta oo salaadda ah. Waxay ku bilaabantaa ammaanta Alle iyadoo lagu xusayo magacyadiisa iyo sifooyinkiisa, waxayna xusuusinaysaa inuu Isaga keligiis yahay Boqorka Maalinta Abaal-marinta. Kadib waxay addoonka barataa inuu Alle keligiis caabudo oo keligiis kaalmo weyddiisto, iyo inuu ka baryo hanuunka jidka toosan — jidka kuwa uu Alle nimceeyey — kana fogeeyo jidka kuwa xaqa garanayey oo ka tegey iyo kuwa ka lumay.",
+      "ar": "سورة الفاتحة أول سور المصحف، وتُقرأ في كل ركعة من الصلاة. تبدأ بحمد الله والثناء عليه بأسمائه وصفاته، وتذكّر بأنه وحده مالك يوم الجزاء. ثم تعلّم العبد أن يخصّ الله وحده بالعبادة والاستعانة، وأن يسأله الهداية إلى الطريق المستقيم، طريق الذين أنعم الله عليهم، وأن يجنّبه طريق من عرف الحق فتركه ومن ضلّ عنه.",
+      "en": "Al-Fatihah opens the Quran and is recited in every unit of prayer. It begins with praise of Allah through His names and attributes and reminds that He alone is Master of the Day of Recompense. It then teaches the servant to devote worship and the seeking of help to Allah alone, and to ask Him for guidance to the straight path — the way of those He has favoured — away from the way of those who knew the truth and abandoned it, and of those who strayed from it."
     },
     "references": [
       {
-        "sourceId": "sample",
+        "sourceId": "ibn-kathir",
         "surah": 1,
         "verses": {
           "from": 1,
           "to": 1
         },
-        "location": null,
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
         "edition": null,
-        "status": "placeholder"
+        "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/1:1/tafsirs/ar-tafsir-ibn-kathir (verse 1:1; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 1,
+        "verses": {
+          "from": 1,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/1:1/tafsirs/ar-tafseer-al-saddi (verses 1:1-7; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 1,
+        "verses": {
+          "from": 4,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/1:4/tafsirs/ar-tafsir-muyassar (verse 1:4; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 1,
+        "verses": {
+          "from": 1,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/1 (verses 1:1-7; accessed 2026-12-02)",
+        "status": "draft"
       }
     ]
   },
@@ -34,16 +88,94 @@
     {
       "id": "001-c01",
       "order": 1,
-      "type": "explicit_command",
+      "type": "derived_guidance",
+      "nature": "belief",
       "title": {
-        "so": "Amar tusaale 1 (ku-meel-gaar)",
-        "ar": "أمر تجريبي 1 (مؤقت)",
-        "en": "Sample command 1 (placeholder)"
+        "so": "Rumaynta magacyada iyo sifooyinka Alle",
+        "ar": "الإيمان بأسماء الله وصفاته",
+        "en": "Belief in Allah's names and attributes"
       },
       "explanation": {
-        "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
-        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
-        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+        "so": "Suuraddu waxay xustay magacyada Alle: Allah, Ar-Raxmaan iyo Ar-Raxiim, oo tilmaamaya naxariistiisa ballaaran. Muslimku wuxuu rumeeyaa magacyada iyo sifooyinka Alle sida ku habboon weynidiisa.",
+        "ar": "تذكر السورة من أسماء الله: الله، والرحمن، والرحيم، وهي دالة على رحمته الواسعة. ويؤمن المسلم بأسماء الله وصفاته على الوجه اللائق بجلاله.",
+        "en": "The Surah mentions the names Allah, ar-Rahman and ar-Rahim, which indicate His vast mercy. A Muslim believes in Allah's names and attributes in the way befitting His majesty."
+      },
+      "verses": [
+        {
+          "from": 1,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "saadi",
+          "surah": 1,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/1:1/tafsirs/ar-tafseer-al-saddi (verse 1:1; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 1,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/1:1/tafsirs/ar-tafsir-muyassar (verse 1:1; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 1,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/1 (verse 1:1; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — al-Sa'di states belief in the names and attributes as an agreed principle when explaining verse 1; al-Muyassar: the two names affirm the attribute of mercy as befits Allah. Theological item."
+      }
+    },
+    {
+      "id": "001-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ammaanta iyo xamdinta Alle",
+        "ar": "حمد الله والثناء عليه",
+        "en": "Praising Allah"
+      },
+      "explanation": {
+        "so": "Ammaanta oo dhan waxaa iska leh Alle keligiis: waa u qalmaa sifooyinkiisa kaamilka ah iyo nicmooyinka uu abuurta siiyey dartood. Ammaantani waxay si dadban u faraysaa addoomadiisa inay ammaanaan.",
+        "ar": "الحمد كله لله وحده، فهو المستحق للثناء بصفات الكمال وبنعمه على خلقه، وفي هذا الثناء أمر ضمني لعباده أن يحمدوه.",
+        "en": "All praise belongs to Allah alone: He deserves it for His perfect attributes and His favours to all creation. This praise implicitly instructs His servants to praise Him."
       },
       "verses": [
         {
@@ -53,34 +185,183 @@
       ],
       "references": [
         {
-          "sourceId": "sample",
+          "sourceId": "muyassar",
           "surah": 1,
           "verses": {
             "from": 2,
             "to": 2
           },
-          "location": null,
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
           "edition": null,
-          "status": "placeholder"
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/1:2/tafsirs/ar-tafsir-muyassar (verse 1:2; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 1,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/1:2/tafsirs/ar-tafsir-ibn-kathir (verse 1:2; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 1,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/1:2/tafsirs/ar-tafseer-al-saddi (verse 1:2; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 1,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/1 (verse 1:2; accessed 2026-12-02)",
+          "status": "draft"
         }
       ],
       "verification": {
-        "status": "placeholder"
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — the verse is a statement of praise, not an imperative. Al-Muyassar and Ibn Kathir (citing Ibn Jarir) say it implies a command to praise Allah; hence derived, not explicit."
       }
     },
     {
-      "id": "001-c02",
-      "order": 2,
-      "type": "explicit_command",
+      "id": "001-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
       "title": {
-        "so": "Amar tusaale 2 (ku-meel-gaar)",
-        "ar": "أمر تجريبي 2 (مؤقت)",
-        "en": "Sample command 2 (placeholder)"
+        "so": "Xusuusashada Maalinta Abaal-marinta iyo u diyaargaroobideeda",
+        "ar": "تذكّر يوم الجزاء والاستعداد له",
+        "en": "Remembering the Day of Recompense and preparing for it"
       },
       "explanation": {
-        "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah. KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
-        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا. نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
-        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching. PLACEHOLDER sample text for layout testing only; not a religious teaching."
+        "so": "Alle keligiis ayaa iska leh Maalinta Qiyaamaha, maalinta dadka lagu abaal-marinayo camalladooda, kuwa wanaagsan iyo kuwa xunba. Xusuusashada maalintaas waxay ku dhiirrigelisaa in loogu diyaar garoobo camal wanaagsan iyo ka joogsiga dambiyada.",
+        "ar": "الله وحده مالك يوم القيامة، يوم يُجازى الناس بأعمالهم خيرها وشرها، وتذكّر هذا اليوم يحث على الاستعداد له بالعمل الصالح والكف عن المعاصي.",
+        "en": "Allah alone is Master of the Day of Judgement, when people are recompensed for their deeds, good and bad. Remembering that Day encourages preparing for it with righteous deeds and refraining from sins."
+      },
+      "verses": [
+        {
+          "from": 4,
+          "to": 4
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "muyassar",
+          "surah": 1,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/1:4/tafsirs/ar-tafsir-muyassar (verse 1:4; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 1,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/1:4/tafsirs/ar-tafseer-al-saddi (verse 1:4; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 1,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/1:4/tafsirs/ar-tafsir-ibn-kathir (verse 1:4; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 1,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/1 (verse 1:4; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — the lesson of preparing with good deeds is stated by al-Muyassar; the verse itself describes Allah."
+      }
+    },
+    {
+      "id": "001-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Cibaadada Alle oo keliya",
+        "ar": "إفراد الله بالعبادة",
+        "en": "Worshipping Allah alone"
+      },
+      "explanation": {
+        "so": "Addoonku wuxuu caddeynayaa inuu cibaadada u gaar yeelo Alle keligiis. Cibaadadu waa magac koobaya hadal iyo fal kasta, kan muuqda iyo kan qarsoon, ee Alle jecel yahay oo uu raalli ka yahay; cibaado ma noqoto ilaa loogu talagalo wajiga Alle oo lagu sameeyo sidii Rasuulku ﷺ baray.",
+        "ar": "يعلن العبد أنه يخص الله وحده بالعبادة. والعبادة اسم جامع لكل ما يحبه الله ويرضاه من الأقوال والأعمال الظاهرة والباطنة، ولا تكون عبادة إلا إذا قُصد بها وجه الله وكانت على هدي الرسول ﷺ.",
+        "en": "The servant declares devoting worship to Allah alone. Worship covers every word and deed, outward and inward, that Allah loves and is pleased with; it counts as worship only when done for Allah's sake and in the way the Messenger ﷺ taught."
       },
       "verses": [
         {
@@ -90,34 +371,183 @@
       ],
       "references": [
         {
-          "sourceId": "sample",
+          "sourceId": "saadi",
           "surah": 1,
           "verses": {
             "from": 5,
             "to": 5
           },
-          "location": null,
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
           "edition": null,
-          "status": "placeholder"
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/1:5/tafsirs/ar-tafseer-al-saddi (verse 1:5; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 1,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/1:5/tafsirs/ar-tafsir-muyassar (verse 1:5; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 1,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/1 (verse 1:5; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 1,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/1:5/tafsirs/ar-tafsir-ibn-kathir (verse 1:5; accessed 2026-12-02)",
+          "status": "draft"
         }
       ],
       "verification": {
-        "status": "placeholder"
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — verse 5 is the servant's declaration (restriction by fronting the object, per al-Sa'di and Ibn Kathir), not an imperative addressed to people."
       }
     },
     {
-      "id": "001-c03",
-      "order": 3,
+      "id": "001-c05",
+      "order": 5,
       "type": "derived_guidance",
+      "nature": null,
       "title": {
-        "so": "Amar tusaale 3 (ku-meel-gaar)",
-        "ar": "أمر تجريبي 3 (مؤقت)",
-        "en": "Sample command 3 (placeholder)"
+        "so": "Kaalmo weyddiisashada Alle keligiis",
+        "ar": "الاستعانة بالله وحده",
+        "en": "Seeking help from Allah alone"
       },
       "explanation": {
-        "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
-        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
-        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+        "so": "Addoonku arrimihiisa oo dhan wuxuu kaalmo ka weyddiistaa Alle keligiis, isagoo ku tiirsan inuu u keeno waxa dan u ah kana celiyo waxa dhibaya, maxaa yeelay qofna ma samayn karo khayr kamana fogaan karo xumaan kaalmada Alle la'aanteed.",
+        "ar": "يطلب العبد العون من الله وحده في جميع أموره، معتمدًا عليه في جلب النفع ودفع الضر، إذ لا يقدر على فعل الطاعات وترك المعاصي إلا بإعانة الله.",
+        "en": "The servant seeks help from Allah alone in all matters, relying on Him to bring benefit and avert harm, since no one can do good and avoid wrong without Allah's help."
+      },
+      "verses": [
+        {
+          "from": 5,
+          "to": 5
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "saadi",
+          "surah": 1,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/1:5/tafsirs/ar-tafseer-al-saddi (verse 1:5; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 1,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/1 (verse 1:5; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 1,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/1:5/tafsirs/ar-tafsir-muyassar (verse 1:5; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 1,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/1:5/tafsirs/ar-tafsir-ibn-kathir (verse 1:5; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived. Kept separate from c04 because al-Sa'di explains why seeking help is named separately from worship; scholar may merge them."
+      }
+    },
+    {
+      "id": "001-c06",
+      "order": 6,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ka baryida Alle hanuunka jidka toosan",
+        "ar": "سؤال الله الهداية إلى الطريق المستقيم",
+        "en": "Asking Allah for guidance to the straight path"
+      },
+      "explanation": {
+        "so": "Addoonku wuxuu Rabbigiis ka baryayaa inuu ku hanuuniyo jidka toosan — oo ah Islaamka — kuna waafajiyo ku camal falkiisa kuna sugo; waa jidka nebiyada, siddiiqiinta, shuhadada iyo kuwa wanaagsan. Tani waa baryo ee ma aha amar dadka loo jeediyey, addoonkuna wuxuu ugu baahan yahay rakcad kasta.",
+        "ar": "يدعو العبد ربه أن يدله على الطريق المستقيم، وهو الإسلام، ويوفقه للعمل به ويثبته عليه، وهو طريق النبيين والصديقين والشهداء والصالحين. وهذا دعاء لا أمر موجّه إلى الناس، ويحتاج إليه العبد في كل ركعة.",
+        "en": "The servant asks Allah to guide them to the straight path — Islam — to help them follow it and to keep them firm on it; it is the path of the prophets, the truthful, the martyrs and the righteous. This is a supplication, not a command addressed to people, and the servant needs it in every unit of prayer."
       },
       "verses": [
         {
@@ -127,19 +557,58 @@
       ],
       "references": [
         {
-          "sourceId": "sample",
+          "sourceId": "saadi",
           "surah": 1,
           "verses": {
             "from": 6,
             "to": 7
           },
-          "location": null,
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
           "edition": null,
-          "status": "placeholder"
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/1:6/tafsirs/ar-tafseer-al-saddi (verses 1:6-7; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 1,
+          "verses": {
+            "from": 6,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/1:6/tafsirs/ar-tafsir-muyassar (verses 1:6-7; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 1,
+          "verses": {
+            "from": 6,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/1 (verses 1:6-7; accessed 2026-12-02)",
+          "status": "draft"
         }
       ],
       "verification": {
-        "status": "placeholder"
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived guidance, not explicit — the imperative in verse 6 is a supplication to Allah, not a command to people. Al-Sa'di adds that it is obligatory to make this supplication in every rak'ah; the item does not state a ruling (scholar to decide whether to add it, with legal_ruling flag)."
       }
     }
   ],
@@ -148,15 +617,93 @@
       "id": "001-p01",
       "order": 1,
       "type": "derived_warning",
+      "nature": null,
       "title": {
-        "so": "Reebitaan tusaale 1 (ku-meel-gaar)",
-        "ar": "نهي تجريبي 1 (مؤقت)",
-        "en": "Sample prohibition 1 (placeholder)"
+        "so": "Digniin ka dhan ah in cibaado loo jeediyo cid aan Alle ahayn",
+        "ar": "التحذير من صرف العبادة لغير الله",
+        "en": "Warning against directing worship to other than Allah"
       },
       "explanation": {
-        "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
-        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
-        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+        "so": "In cibaadada Alle keligiis loo gaar yeelo waxay ka dhigan tahay in aan cibaado nooc kasta ah — sida ducada, gargaar-dalabka iyo gowrac — loo jeedin cid kale; samaynteeduna waa Alle la wadaajin (shirki).",
+        "ar": "يدل حصر العبادة في الله على أنه لا يجوز صرف شيء من أنواعها، كالدعاء والاستغاثة والذبح، لغيره سبحانه، وذلك من الشرك.",
+        "en": "Devoting worship to Allah alone means that no act of worship — such as supplication, calling for rescue or sacrifice — may be directed to anyone else; doing so is associating partners with Allah (shirk)."
+      },
+      "verses": [
+        {
+          "from": 5,
+          "to": 5
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "muyassar",
+          "surah": 1,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/1:5/tafsirs/ar-tafsir-muyassar (verse 1:5; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 1,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/1 (verse 1:5; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 1,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/1:5/tafsirs/ar-tafsir-ibn-kathir (verse 1:5; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning — drawn from the restriction in verse 5. Al-Muyassar states it is not permissible to direct any act of worship to other than Allah; al-Mukhtasar: \"we do not associate anyone with You\"; Ibn Kathir (citing some of the salaf): disavowal of shirk. Scholar to decide whether this repeats 001-c04 too closely."
+      }
+    },
+    {
+      "id": "001-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin ka dhan ah ka tegidda xaqa kadib markii la garto",
+        "ar": "التحذير من ترك الحق بعد معرفته",
+        "en": "Warning against abandoning the truth after knowing it"
+      },
+      "explanation": {
+        "so": "Addoonku wuxuu Rabbigiis ka baryayaa inuu ka fogeeyo jidka kuwii xaqa gartay laakiin aan ku camal falin, sidaasna ku mutaystay cadhada Alle. Waxay ka digaysaa cilmi aan camal lahayn.",
+        "ar": "يسأل العبد ربه أن يجنبه طريق الذين عرفوا الحق ولم يعملوا به فاستحقوا غضب الله، وفيه تحذير من العلم بلا عمل.",
+        "en": "The servant asks Allah to keep them away from the way of those who knew the truth but did not act on it, and so earned Allah's anger. It warns against knowledge without action."
       },
       "verses": [
         {
@@ -166,31 +713,186 @@
       ],
       "references": [
         {
-          "sourceId": "sample",
+          "sourceId": "saadi",
           "surah": 1,
           "verses": {
             "from": 7,
             "to": 7
           },
-          "location": null,
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
           "edition": null,
-          "status": "placeholder"
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/1:7/tafsirs/ar-tafseer-al-saddi (verse 1:7; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 1,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/1:7/tafsirs/ar-tafsir-muyassar (verse 1:7; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 1,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/1 (verse 1:7; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 1,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/1:7/tafsirs/ar-tafsir-ibn-kathir (verse 1:7; accessed 2026-12-02)",
+          "status": "draft"
         }
       ],
       "verification": {
-        "status": "placeholder"
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): derived warning within a supplication. All four sources name a historical example of this group; the draft describes the trait only. Flagged context_sensitive: scholar to decide whether and how to mention the examples."
+      }
+    },
+    {
+      "id": "001-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin ka dhan ah ka lumidda xaqa jahli dartiis",
+        "ar": "التحذير من الضلال عن الحق بالجهل",
+        "en": "Warning against straying from the truth through ignorance"
+      },
+      "explanation": {
+        "so": "Addoonku wuxuu Rabbigiis ka baryayaa inuu ka fogeeyo jidka kuwii xaqa ka lumay oo aan loo hanuunin, jahligooda iyo dayacaaddooda raadinta xaqa dartood. Waxay ka digaysaa camal aan cilmi lahayn iyo ka jeedsashada raadinta xaqa.",
+        "ar": "يسأل العبد ربه أن يجنبه طريق الذين ضلوا عن الحق فلم يهتدوا إليه لجهلهم وتفريطهم في طلبه، وفيه تحذير من العمل بلا علم ومن التفريط في طلب الحق.",
+        "en": "The servant asks Allah to keep them away from the way of those who strayed from the truth and were not guided to it, through ignorance and neglect in seeking it. It warns against acting without knowledge and neglecting to seek the truth."
+      },
+      "verses": [
+        {
+          "from": 7,
+          "to": 7
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "saadi",
+          "surah": 1,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/1:7/tafsirs/ar-tafseer-al-saddi (verse 1:7; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 1,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/1:7/tafsirs/ar-tafsir-muyassar (verse 1:7; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 1,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/1 (verse 1:7; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 1,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/1:7/tafsirs/ar-tafsir-ibn-kathir (verse 1:7; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): derived warning within a supplication. \"Ignorance\": al-Sa'di, al-Muyassar, Ibn Kathir; \"neglect in seeking the truth\": al-Mukhtasar. Flagged context_sensitive (see 001-p02)."
       }
     }
   ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

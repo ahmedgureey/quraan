@@ -151,7 +151,7 @@ void main() {
       },
     );
 
-    test('the four Phase 5 samples keep their sample content', () {
+    test('only the four pilot Surahs have content', () {
       final available = [
         for (final s in index)
           if (!s.isPending) s.number,
@@ -166,7 +166,7 @@ void main() {
       );
       expect((await strict.surah(114)).isPending, isTrue);
       expect(await strict.isAvailable(114), isTrue);
-      expect(await strict.isAvailable(1), isFalse); // sample text is gated
+      expect(await strict.isAvailable(1), isFalse); // draft text is gated
     });
   });
 

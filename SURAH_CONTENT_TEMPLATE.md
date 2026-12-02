@@ -41,7 +41,7 @@ It is not bundled with the app (it lives in the project root, not in `assets/`).
 | `references` | ≥ 1 (§4) |
 | `verification.status` | Lifecycle state of this item |
 | `verification.flags` | `[]`, or any of `disputed`, `legal_ruling`, `context_sensitive` (CG §9) |
-| `verification.notes` | Reviewer notes for this item, or `null` (never shown to users) |
+| `verification.notes` | Why the classification was chosen, plus open points; `null` if none (never shown to users). AI-drafted notes start with "AI research note (unreviewed):" |
 
 ## 4. Reference
 
@@ -52,7 +52,7 @@ It is not bundled with the app (it lives in the project root, not in `assets/`).
 | `verses` | Verses whose explanation supports the point |
 | `location.volume/page/section` | From the selected edition, by the person who looked, else `null` |
 | `edition` | `null` unless a different edition from metadata.json was used |
-| `digitalReference` | `null`, or title + URL/identifier of an authentic copy of the same edition that was actually opened |
+| `digitalReference` | `null`, or `<work> (<language>), <provider>: <URL> (verse S:A; accessed YYYY-MM-DD)` for a copy that was actually opened. Every real reference needs this or a printed `location` (`UNTRACEABLE_REFERENCE`) |
 | `status` | Lifecycle state of this reference |
 
 ## 5. Verification block

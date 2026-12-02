@@ -20,8 +20,10 @@ void main() {
     expect(find.text('Al-Fatihah'), findsOneWidget);
     expect(find.text('الفاتحة'), findsOneWidget);
     await openSurah(tester, 2);
-    expect(find.text('Sample command 1 (placeholder)'), findsOneWidget);
-    expect(find.textContaining('SAMPLE CONTENT'), findsOneWidget);
+    // Pilot draft (Phase 9) from assets/data/surahs/002.json.
+    expect(find.text('Worshipping Allah alone'), findsOneWidget);
+    expect(find.textContaining('DRAFT, IN PREPARATION'), findsOneWidget);
+    expect(find.textContaining('PLACEHOLDER'), findsNothing);
   });
 
   testWidgets('draft content shows the "not yet reviewed" notice', (
@@ -29,21 +31,7 @@ void main() {
   ) async {
     await launchApp(tester, prefs: _en);
     await openSurah(tester, 103);
-    expect(find.textContaining('NOT YET REVIEWED'), findsOneWidget);
-  });
-
-  testWidgets('a missing translation is shown as missing, not replaced', (
-    tester,
-  ) async {
-    await launchApp(tester, prefs: {PrefKeys.languageCode: 'so'});
-    await openSurah(tester, 112);
-    await tester.scrollUntilVisible(
-      find.text('Weli laguma heli karo luqaddan.'),
-      200,
-    );
-    expect(find.text('Weli laguma heli karo luqaddan.'), findsOneWidget);
-    // The English explanation must not be shown in its place.
-    expect(find.textContaining('PLACEHOLDER sample text'), findsNothing);
+    expect(find.textContaining('DRAFT, IN PREPARATION'), findsOneWidget);
   });
 
   testWidgets('release gating: unverified Surahs are marked and not opened', (
@@ -169,6 +157,39 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('a missing translation is shown as missing, not replaced', (
+    tester,
+  ) async {
+    final s = surah(status: 'draft');
+    ((s['commands']! as List).first as Map)['explanation'] = {
+      'so': null,
+      'ar': 'PLACEHOLDER ar',
+      'en': 'PLACEHOLDER English explanation',
+    };
+    await launchApp(
+      tester,
+      prefs: {PrefKeys.languageCode: 'so'},
+      repository: JsonSurahRepository(
+        service: LocalJsonService(
+          bundle: FakeBundle({
+            'assets/data/metadata.json': enc(metadata()),
+            'assets/data/surah_index.json': enc(index([s])),
+            'assets/data/surahs/001.json': enc(s),
+          }),
+        ),
+        allowsUnverified: true,
+      ),
+    );
+    await openSurah(tester, 1);
+    await tester.scrollUntilVisible(
+      find.text('Weli laguma heli karo luqaddan.'),
+      200,
+    );
+    expect(find.text('Weli laguma heli karo luqaddan.'), findsOneWidget);
+    // The English explanation must not be shown in its place.
+    expect(find.text('PLACEHOLDER English explanation'), findsNothing);
+  });
+
   testWidgets('a reviewed-empty section says so; it is not "in preparation"', (
     tester,
   ) async {
@@ -214,7 +235,7 @@ void main() {
       'surahs/001.json': enc(s),
     });
     await openSurah(tester, 1);
-    expect(find.textContaining('NOT YET REVIEWED'), findsOneWidget);
+    expect(find.textContaining('DRAFT, IN PREPARATION'), findsOneWidget);
   });
 
   testWidgets('verified content shows no status notice', (tester) async {

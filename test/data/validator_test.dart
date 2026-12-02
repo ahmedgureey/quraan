@@ -304,17 +304,19 @@ void main() {
       expect(r.surahCount, 114);
     });
 
-    test('fail production validation (pending and sample content)', () {
+    test('fail production validation (pending and unverified drafts)', () {
       final r = ContentValidator(prod).validate(load());
       expect(r.passed, isFalse);
       for (final code in [
         'CONTENT_PENDING',
         'NOT_VERIFIED',
-        'PLACEHOLDER_TEXT',
-        'PLACEHOLDER_SOURCE',
         'SOURCE_EDITION',
       ]) {
         expect(r.has(code), isTrue, reason: code);
+      }
+      // Phase 9: the four pilot drafts replaced all sample text.
+      for (final code in ['PLACEHOLDER_TEXT', 'PLACEHOLDER_SOURCE']) {
+        expect(r.has(code), isFalse, reason: code);
       }
     });
   });

@@ -30,14 +30,15 @@ void main() {
     expect(find.byType(SurahListScreen), findsOneWidget);
   });
 
-  testWidgets('details has three sections, refs and sample notice', (
+  testWidgets('details has three sections, refs and the draft notice', (
     tester,
   ) async {
     await launchApp(tester, prefs: _en);
     await tester.tap(find.byKey(const ValueKey('surah-1')));
     await tester.pumpAndSettle();
 
-    expect(find.textContaining('SAMPLE CONTENT'), findsOneWidget);
+    // Pilot draft: labelled as not approved and not for distribution.
+    expect(find.textContaining('DRAFT, IN PREPARATION'), findsOneWidget);
     expect(find.text('الفاتحة'), findsOneWidget);
     expect(find.text('Makki · 7 āyāt'), findsWidgets);
     for (final key in ['overview', 'commands', 'prohibitions']) {
@@ -47,26 +48,24 @@ void main() {
       );
       expect(find.byKey(ValueKey('section-$key')), findsOneWidget);
     }
-    expect(find.textContaining('3 items'), findsOneWidget);
+    expect(find.textContaining('3 items'), findsOneWidget); // prohibitions
   });
 
-  testWidgets('an empty section that was not reviewed says "In preparation"', (
+  testWidgets('a short Surah shows its few items without padding', (
     tester,
   ) async {
-    // Surah 103 (sample draft) has no prohibitions and no emptySections
-    // declaration: unfinished, so never "none".
+    // Surah 103 (pilot draft, 3 āyāt): 4 derived guidance points and one
+    // derived warning, never padded to 10.
     await launchApp(tester, prefs: _en);
     await tapListRow(tester, 'surah-103');
     await tester.pumpAndSettle();
+    expect(find.textContaining('4 items'), findsOneWidget);
     await tester.scrollUntilVisible(
       find.byKey(const ValueKey('section-prohibitions')),
       200,
     );
-    expect(find.text('In preparation'), findsOneWidget);
-    expect(
-      find.text('No teachings of this type were identified for this Surah.'),
-      findsNothing,
-    );
+    expect(find.textContaining('1 item'), findsWidgets);
+    expect(find.text('In preparation'), findsNothing);
   });
 
   testWidgets('next/previous replace the details page', (tester) async {

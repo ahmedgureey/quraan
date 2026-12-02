@@ -71,7 +71,7 @@ Screens ──► SurahRepository (interface, via AppScope)
 Screens no longer touch JSON. The Surah list, search and details read only from the repository. The splash screen loads only the index.
 
 ## 5. Asset-loading mechanism
-`LocalJsonService` uses Flutter's `AssetBundle.loadString(cache: false)` and `dart:convert` `jsonDecode`, so there are no new dependencies. Bundle-level string caching is off because parsed models are cached by the repository (no duplicate copies in memory). Error mapping:
+`LocalJsonService` uses Flutter's `AssetBundle.load` + `utf8.decode` (changed from `loadString` in Phase 9: it moves strings over 50 KB to an isolate) and `dart:convert` `jsonDecode`, so there are no new dependencies. Bundle-level string caching is off because parsed models are cached by the repository (no duplicate copies in memory). Error mapping:
 
 | Situation | Exception | What the user sees |
 |-----------|-----------|--------------------|

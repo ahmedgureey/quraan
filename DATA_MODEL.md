@@ -265,10 +265,11 @@ The validator (`lib/data/validators/surah_validator.dart`) is pure Dart: the CLI
 | `INVALID_NATURE` | error | `nature` belongs to the other section |
 | `CROSS_CHECK_REQUIRED` | error (verified/production) · warning (dev) | `disputed`/`legal_ruling` item with references from fewer than 2 sources |
 | `REVIEW_RECORD` / `TRANSLATION_NOT_VERIFIED` / `UNVERIFIED_ITEM` / `UNVERIFIED_REFERENCE` | error | incomplete verification of `verified` content |
-| `MISSING_REFERENCES` | error (verified/production) · warning (unverified derived item) | no Tafsir reference |
+| `MISSING_REFERENCES` | error (verified/production) · warning (any drafted item or overview; placeholder derived items) | no Tafsir reference |
+| `UNTRACEABLE_REFERENCE` | error (verified/production) · warning (drafts) | a real reference with neither a printed `location` nor a `digitalReference` (Phase 9) |
 | `MISSING_TRANSLATION` | error (verified/production, names, source titles) · warning (unverified dev content) | `null`/empty translation |
 | `PLACEHOLDER_TEXT` | error (verified/production) | text contains a placeholder marker |
-| `PLACEHOLDER_SOURCE` | error (verified/production) · warning (sample source present in dev metadata) | `sample` source |
+| `PLACEHOLDER_SOURCE` | error (verified/production) · warning (sample source present in dev metadata) | `sample` source (removed from metadata.json in Phase 9; still supported for test fixtures) |
 | `UNLABELLED_PLACEHOLDER` | warning | `placeholder` content without a marker |
 | `ORPHAN_FILE` | warning (dev) · error (production) | Surah file not listed in the index |
 | `UNCHECKED_VERSE_REF` | warning | reference to a Surah not yet in the index |

@@ -165,7 +165,7 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Tests 277/277, analyze clean, gen-l10n, debug APK | ✅ |
 | Device test (switching, offline) | ❌ pending (no device) |
 
-## Phase 8 — Religious Content Guidelines & Tafsir Methodology ✅ (implemented, awaiting approval)
+## Phase 8 — Religious Content Guidelines & Tafsir Methodology ✅ (approved)
 **Depends on:** P7. No Surah content written; the pilot is Phase 9.
 
 | Item | Status |
@@ -180,10 +180,22 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Validator: 15 new rule codes (DATA_MODEL.md §7); `scripts/content_hash.dart` | ✅ |
 | Details screen: "none identified" only for reviewed-empty sections | ✅ |
 
-## Phase 9 — Pilot: four Surahs (not started; owner approval required)
-**Depends on:** P8 approval, reviewers appointed (B-01), editions confirmed (B-03), glossary approved.
-- Owner selects the four pilot Surahs.
-- Each goes through CONTENT_VERIFICATION_WORKFLOW.md end to end; the guidelines, template, checklist and glossary are revised from what the pilot teaches.
+## Phase 9 — Pilot Content Preparation & Four-Surah Testing ✅ (technically complete, awaiting approval; NOT religiously approved)
+**Depends on:** P8. Details: PILOT_CONTENT_REPORT.md, PILOT_REVIEW_MATRIX.md, content/pilot/.
+
+| Item | Status |
+|------|--------|
+| Drafts for 001, 002, 103, 112 (6+3, 10+10, 4+1, 2+2 items), researched from the four Tafsir works (digital copies) | ✅ AI-assisted drafts |
+| Every item: verses, classification reason, 2–5 traceable references | ✅ |
+| Source check, scholar review, translation review | ❌ no reviewers appointed (B-01) |
+| Ibn Kathir for Al-Baqarah | ❌ not consulted |
+| Validator: `UNTRACEABLE_REFERENCE`, wider `MISSING_REFERENCES`; dev PASSED, production FAILED as designed | ✅ |
+| UI: Prev/Next stacking at large text; loader fix for files > 50 KB; draft banners reworded | ✅ |
+| Methodology refined (supplication, addressee, long-Surah survey, digital references) | ✅ |
+| Device, offline and iOS testing | ❌ not performed (no device/emulator; no Mac) |
+
+## Phase 10 — (to be defined by the owner; not started)
+**Depends on:** P9 approval and the pilot's human review (reviewers appointed, editions confirmed, scholar answers to the pilot questions).
 
 ### Phase 5b — Full Search (owner: Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.

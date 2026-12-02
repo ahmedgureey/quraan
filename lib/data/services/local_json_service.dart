@@ -42,11 +42,13 @@ class LocalJsonService {
   }
 
   Future<Object?> _decode(String relativePath) async {
-    final String raw;
+    final ByteData data;
     try {
-      // No bundle-level string cache: parsed models are cached by the
-      // repository, so keeping raw strings too would only double memory.
-      raw = await _bundle.loadString('$root/$relativePath', cache: false);
+      // Raw bytes, not loadString: loadString moves strings over 50 KB to a
+      // background isolate, which costs more than decoding our files
+      // (largest ~65 KB) here. No bundle-level cache either: parsed models
+      // are cached by the repository.
+      data = await _bundle.load('$root/$relativePath');
     } on Object catch (e) {
       throw ContentNotFoundException(
         'asset not found ($e)',
@@ -54,7 +56,11 @@ class LocalJsonService {
       );
     }
     try {
-      return jsonDecode(raw);
+      return jsonDecode(
+        utf8.decode(
+          data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes),
+        ),
+      );
     } on FormatException catch (e) {
       throw ContentFormatException(
         'malformed JSON: ${e.message}',

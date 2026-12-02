@@ -200,9 +200,9 @@
   "@languageDescription": {
     "description": "First-run language screen description."
   },
-  "sampleDataNotice": "Summaries are being prepared. {count} Surahs contain sample text for testing; nothing here is reviewed religious content yet.",
+  "sampleDataNotice": "Summaries are being prepared. {count} Surahs have draft content awaiting scholarly review; no content has been approved yet.",
   "@sampleDataNotice": {
-    "description": "Notice above the Surah list until all content is verified. {count} = Surahs that currently contain sample text.",
+    "description": "Notice above the Surah list until all content is verified. {count} = Surahs that have unverified (draft or sample) content.",
     "placeholders": {
       "count": {
         "type": "int"
@@ -371,9 +371,9 @@
   "@translationUnavailable": {
     "description": "Shown instead of text that has no translation in the current language (no fallback to another language)."
   },
-  "unverifiedContentBanner": "NOT YET REVIEWED: this content is a draft and has not been verified by a qualified scholar.",
+  "unverifiedContentBanner": "DRAFT, IN PREPARATION: not yet independently approved by a qualified scholar and not ready for distribution.",
   "@unverifiedContentBanner": {
-    "description": "Notice on content with status draft or under review."
+    "description": "Notice on religious content that is not verified (draft, under review or revision required). Must say it is in preparation, not independently approved and not ready for distribution."
   },
   "contentInPreparation": "In preparation",
   "@contentInPreparation": {

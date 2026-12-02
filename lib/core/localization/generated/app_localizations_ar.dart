@@ -171,7 +171,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String sampleDataNotice(int count) {
-    return 'الملخصات قيد الإعداد. تحتوي $count سور على نص تجريبي للاختبار، ولا يوجد هنا محتوى ديني تمت مراجعته بعد.';
+    return 'الملخصات قيد الإعداد. تحتوي $count سور على مسودات تنتظر مراجعة أهل العلم، ولم يُعتمد أي محتوى بعد.';
   }
 
   @override
@@ -316,7 +316,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get unverifiedContentBanner =>
-      'لم تتم مراجعته بعد: هذا المحتوى مسودة ولم يتحقق منه عالم مؤهل.';
+      'مسودة قيد الإعداد: لم يعتمدها عالم مؤهل اعتمادًا مستقلًا بعد، وليست جاهزة للنشر.';
 
   @override
   String get contentInPreparation => 'قيد الإعداد';

@@ -56,6 +56,17 @@ These are commonly cited printings, listed only as leads. **None is confirmed. D
 
 Digital copies: the publishers of `muyassar` and `mukhtasar` are known to provide official digital versions, and several Tafsir libraries host all four works. **No digital reference has been checked in this phase.** Each must be verified to match the selected printed edition before use.
 
+## 4a. Digital copies used in the Phase 9 pilot
+
+These are the digital texts actually read for the pilot (2026-12-02). They are **research copies**, not confirmed editions. A source checker must confirm that each matches the printed edition finally selected (§3).
+
+| Source | Provider | Page pattern (verified on sample pages) | API used | Edition stated by provider? |
+|--------|----------|----------------------------------------|----------|-----------------------------|
+| `saadi` | Quran.com | `https://quran.com/S:A/tafsirs/ar-tafseer-al-saddi` | `api.quran.com/api/v4/tafsirs/91/by_chapter/S` | No |
+| `ibn-kathir` | Quran.com | `https://quran.com/S:A/tafsirs/ar-tafsir-ibn-kathir` | resource 14 | No |
+| `muyassar` | Quran.com | `https://quran.com/S:A/tafsirs/ar-tafsir-muyassar` | resource 16 | No |
+| `mukhtasar` | QuranEnc | `https://quranenc.com/ar/browse/arabic_mokhtasar/S` (whole Surah page) | `quranenc.com/api/v1/translation/sura/arabic_mokhtasar/S` | No version exposed |
+
 ## 5. Recording a reference (summary)
 
 ```json
@@ -73,6 +84,7 @@ Digital copies: the publishers of `muyassar` and `mukhtasar` are known to provid
 - `verses` = the verses whose explanation in that work supports the item.
 - `location.volume/page` only from the chosen edition, filled in by the person who looked.
 - `section` may hold the heading or verse group as printed, when pages are not practical (for example in a digital copy).
+- From a digital copy: leave `location` empty and fill `digitalReference` as `<work> (Arabic), <provider>: <URL> (verse S:A; accessed YYYY-MM-DD)`, as in the pilot files.
 - `status` follows the reference's own review: the source checker sets `under_review` once checked against the book. It becomes `verified` only as part of the scholar's approval.
 
 ## 6. Copyright and quotation

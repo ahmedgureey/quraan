@@ -443,4 +443,89 @@ void main() {
     expect(s.verification.history.last.role, ReviewerRole.scholar);
     expect(s.verification.history.first.role, ReviewerRole.sourceChecker);
   });
+
+  group('traceable references (Phase 9)', () {
+    Map<String, Object?> untraceable() => {
+      ...ref(status: 'draft'),
+      'location': null,
+      'digitalReference': null,
+    };
+
+    test('a draft reference with no location or digital copy: warning', () {
+      final s = surah(
+        status: 'draft',
+        commands: [
+          teaching(
+            '001-c01',
+            1,
+            'explicit_command',
+            status: 'draft',
+            references: [untraceable()],
+          ),
+        ],
+      );
+      expectCode(check([s]), 'UNTRACEABLE_REFERENCE', error: false);
+    });
+
+    test('an untraceable reference in verified content: error', () {
+      final s = reapprove(
+        surah(
+          commands: [
+            teaching(
+              '001-c01',
+              1,
+              'explicit_command',
+              references: [
+                {...untraceable(), 'status': 'verified'},
+              ],
+            ),
+          ],
+        ),
+      );
+      expectCode(check([s]), 'UNTRACEABLE_REFERENCE');
+    });
+
+    test('a digital copy alone makes a reference traceable', () {
+      final s = surah(
+        status: 'draft',
+        commands: [
+          teaching(
+            '001-c01',
+            1,
+            'explicit_command',
+            status: 'draft',
+            references: [
+              {
+                ...untraceable(),
+                'digitalReference': 'PLACEHOLDER digital copy',
+              },
+            ],
+          ),
+        ],
+      );
+      expect(check([s]).has('UNTRACEABLE_REFERENCE'), isFalse);
+    });
+
+    test('a drafted explicit item without any reference: warning', () {
+      final s = surah(
+        status: 'draft',
+        commands: [
+          teaching(
+            '001-c01',
+            1,
+            'explicit_command',
+            status: 'draft',
+            references: [],
+          ),
+        ],
+      );
+      expectCode(check([s]), 'MISSING_REFERENCES', error: false);
+    });
+
+    test('a drafted overview without any reference: warning', () {
+      final s = surah(status: 'draft');
+      (s['overview']! as Map)['references'] = <Object>[];
+      expectCode(check([s]), 'MISSING_REFERENCES', error: false);
+    });
+  });
 }

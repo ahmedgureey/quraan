@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 8 (Religious Content Guidelines & Tafsir Methodology) implemented, awaiting approval for Phase 9 (four-Surah pilot).** On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 9 (four-Surah pilot: 001, 002, 103, 112 as AI-assisted drafts) implemented, awaiting approval for Phase 10.** Pilot drafts are NOT reviewed or approved (see PILOT_CONTENT_REPORT.md). On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -71,7 +71,7 @@ integration_test/
 Layer rules:
 - `features/*` may depend on `data/`, `core/` and `app/`. A feature never depends on another feature's internals, except the app-wide `features/settings/settings_controller.dart`. Navigate only through `app/routes.dart`.
 - `data/` never builds widgets. It may import `foundation.dart` and `services.dart`, and `material.dart` only for value types such as `ThemeMode`.
-- Asset loading uses `LocalJsonService` (`loadString(cache: false)`). `JsonSurahRepository` caches the index and up to 8 parsed Surahs (LRU).
+- Asset loading uses `LocalJsonService`: `bundle.load` + `utf8.decode` (not `loadString`, which moves strings over 50 KB to an isolate and hangs widget tests; found in Phase 9 with the 65 KB Al-Baqarah file). `JsonSurahRepository` caches the index and up to 8 parsed Surahs (LRU).
 - Business logic lives in controllers/repositories, not in `build()` methods.
 - Surah files are parsed on the main isolate (largest is ~31 KB). Move parsing to an isolate (`Isolate.run`) only if real files exceed ~200 KB.
 
@@ -199,3 +199,10 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - An empty section is "In preparation" unless declared in `emptySections` by a reviewer. Never declare one without a real review, and never pad short Surahs.
 - Edition details stay `null` until a person confirms them from the actual book. The candidates in TAFSIR_SOURCES.md §4 are not facts.
 - Placeholder or sample data must stay labelled (`PLACEHOLDER` / `KU-MEEL-GAAR` / `مؤقت`) and must never claim a review.
+
+## 15. Pilot content rules (Phase 9)
+
+- Surahs 001, 002, 103 and 112 hold AI-assisted **draft** religious content (`aiAssisted: true`, empty review history). Never raise their status, fill approval fields or add history entries on a reviewer's behalf.
+- Research evidence lives in `content/pilot/` and PILOT_REVIEW_MATRIX.md, never in `assets/`. Every new claim needs a source passage actually read (record the copy and access date); never draft from model knowledge alone.
+- References from digital copies use `digitalReference` (provider, URL, verse, access date) and leave `location` empty; `UNTRACEABLE_REFERENCE` guards this.
+- Do not prepare content for other Surahs until the owner approves Phase 10.

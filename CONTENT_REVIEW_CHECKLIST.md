@@ -24,12 +24,16 @@ Surah: `NNN` · contentVersion: `__` · Reviewer ID: `R-__` · Role: `________` 
 For **each** reference:
 - [ ] The source ID is one of `saadi`, `ibn-kathir`, `muyassar`, `mukhtasar`
 - [ ] The passage was found in the **selected edition** (TS §3); `location` filled from the book, or left `null`
-- [ ] `digitalReference` (if used) points to an authentic copy of the same edition and was opened by me
+- [ ] `digitalReference` (if used) points to an authentic copy of the same edition and was opened by me; the text there supports the item
+- [ ] Long Surah: the research note shows the whole Surah was surveyed, and the overview says the list is not exhaustive (CG §4.2)
 - [ ] The cited verse numbers match the passage and the Muṣḥaf (Ḥafṣ numbering)
 - [ ] The source actually says what the item says: no additions, no stronger or weaker claims
 
 For **each** item:
 - [ ] Classification is correct: explicit only if the wording itself commands or prohibits; otherwise derived (CG §5)
+- [ ] Not a supplication to Allah, a declaration or a statement of belief presented as an explicit command or prohibition (CG §5, pilot rules 1–3)
+- [ ] The cited verse addresses believers or people, not only a past nation (CG §5, rule 4)
+- [ ] Conditions and exceptions the sources give are either in the text or listed in the notes as deliberately omitted
 - [ ] A derived item cites a source that draws this specific lesson
 - [ ] `nature` is `null` unless the sources settle it (CG §7)
 - [ ] Flags set where needed: `disputed`, `legal_ruling`, `context_sensitive` (CG §9); flagged items have two different sources

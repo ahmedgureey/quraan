@@ -10,41 +10,344 @@
   "revelation": "makki",
   "ayahCount": 4,
   "contentVersion": 1,
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah. KU-MEEL-GAAR: qoraal tusaale ah oo naqshadda lagu tijaabinayo oo keliya; ma aha cashar diini ah.",
-      "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا. نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
-      "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching. PLACEHOLDER sample text for layout testing only; not a religious teaching."
+      "so": "Suuradda Al-Ikhlaas waxay ka hadlaysaa kelinimada Alle (Tawxiid). Alle wuxuu Rasuulkiisa ﷺ ku amray inuu caddeeyo in Alle yahay Mid keli ah oo kaligiis leh ilaahnimada iyo kaamilnimada; inuu yahay As-Samad, kan ay abuurta oo dhammi u jeestaan baahiyahooda; inaanu lahayn ilmo iyo waalid; iyo inaan wax la mid ah ama u eg jirin magacyadiisa, sifooyinkiisa iyo falimihiisa. Suuraddu waxay ka kooban tahay tawxiidka magacyada iyo sifooyinka.",
+      "ar": "سورة الإخلاص سورة في توحيد الله. أمر الله فيها رسوله ﷺ أن يعلن أن الله واحد متفرد بالألوهية والكمال، وأنه الصمد الذي تقصده الخلائق كلها في حوائجها، وأنه ليس له ولد ولا والد، ولا مثيل له ولا نظير في أسمائه وصفاته وأفعاله. وهي مشتملة على توحيد الأسماء والصفات.",
+      "en": "Al-Ikhlas is a Surah about the oneness of Allah. In it Allah commands His Messenger ﷺ to declare that Allah is One, alone in divinity and perfection; that He is as-Samad, the One to whom all creation turns in its needs; that He has no child and no parent; and that nothing is equal or similar to Him in His names, attributes or actions. The Surah comprises the affirmation of Allah's oneness in His names and attributes."
     },
     "references": [
       {
-        "sourceId": "sample",
+        "sourceId": "saadi",
         "surah": 112,
         "verses": {
           "from": 1,
-          "to": 1
+          "to": 4
         },
-        "location": null,
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
         "edition": null,
-        "status": "placeholder"
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/112:1/tafsirs/ar-tafseer-al-saddi (verses 112:1-4; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 112,
+        "verses": {
+          "from": 1,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/112:1/tafsirs/ar-tafsir-muyassar (verses 112:1-4; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 112,
+        "verses": {
+          "from": 1,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/112 (verses 112:1-4; accessed 2026-12-02)",
+        "status": "draft"
       }
     ]
   },
-  "commands": [],
+  "commands": [
+    {
+      "id": "112-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": "belief",
+      "title": {
+        "so": "Caddaynta kelinimada Alle oo laga hubo",
+        "ar": "إعلان توحيد الله عن يقين ومعرفة",
+        "en": "Declaring Allah's oneness with conviction"
+      },
+      "explanation": {
+        "so": "Suuraddu waxay ku bilaabantaa amar toos ah oo Rasuulka ﷺ lagu farayo inuu caddeeyo in Alle yahay Mid keli ah. Taas waxaa lagu dhawaaqaa iyadoo la hubo, la rumaysan yahay, macnaheedana la garanayo: Alle kaligiis ayaa leh ilaahnimada, rabbinimada, iyo magacyada iyo sifooyinka kaamilka ah.",
+        "ar": "بدأت السورة بأمر صريح للرسول ﷺ أن يعلن أن الله واحد، ويُقال ذلك قولًا جازمًا يعتقده القائل ويعرف معناه، فالله متفرد بالألوهية والربوبية والأسماء والصفات.",
+        "en": "The Surah opens with a direct command to the Messenger ﷺ to declare that Allah is One. This is said with certainty, believing it and knowing its meaning: Allah alone has divinity, lordship, and the perfect names and attributes."
+      },
+      "verses": [
+        {
+          "from": 1,
+          "to": 1
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "saadi",
+          "surah": 112,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/112:1/tafsirs/ar-tafseer-al-saddi (verse 112:1; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 112,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/112:1/tafsirs/ar-tafsir-muyassar (verse 112:1; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 112,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/112 (verse 112:1; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit — verse 1 opens with an imperative. Addressee: al-Muyassar and al-Mukhtasar gloss it as addressed to the Messenger; al-Sa'di explains it as a declaration made with conviction (general wording). Scholar to confirm how far the item may present it as addressed to every believer."
+      }
+    },
+    {
+      "id": "112-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "U jeesashada Alle keligiis baahi kasta",
+        "ar": "اللجوء إلى الله وحده في الحوائج",
+        "en": "Turning to Allah alone in every need"
+      },
+      "explanation": {
+        "so": "Alle waa As-Samad: abuurta oo dhammi waxay u jeestaan si uu baahiyahooda u fuliyo, maxaa yeelay sifooyinkiisu waa kaamil. Sidaas darteed addoonku wax walba wuu ugu baahan yahay, baahiyihiisana Isaga ayuu weyddiistaa.",
+        "ar": "الله هو الصمد الذي تقصده الخلائق كلها في قضاء حوائجها لكمال صفاته، فالعبد مفتقر إليه في كل شيء ويسأله حاجاته.",
+        "en": "Allah is as-Samad: all creation turns to Him to fulfil its needs because His attributes are perfect. A servant therefore depends on Him in everything and asks Him for what they need."
+      },
+      "verses": [
+        {
+          "from": 2,
+          "to": 2
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "saadi",
+          "surah": 112,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/112:2/tafsirs/ar-tafseer-al-saddi (verse 112:2; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 112,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/112:2/tafsirs/ar-tafsir-muyassar (verse 112:2; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 112,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/112 (verse 112:2; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 112,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/112:2/tafsirs/ar-tafsir-ibn-kathir (verse 112:2; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — verse 2 describes Allah; the guidance to turn to Him is drawn by al-Sa'di (all creation asks Him its needs). Ibn Kathir records several early meanings of as-Samad (e.g. the Master perfect in His attributes; the One to whom creatures turn); only the shared core is used."
+      }
+    }
+  ],
   "prohibitions": [
     {
       "id": "112-p01",
       "order": 1,
       "type": "derived_warning",
+      "nature": null,
       "title": {
-        "so": "Reebitaan tusaale 1 (ku-meel-gaar)",
-        "ar": "نهي تجريبي 1 (مؤقت)",
-        "en": "Sample prohibition 1 (placeholder)"
+        "so": "Digniin ka dhan ah in Alle loo nisbeeyo ilmo ama waalid",
+        "ar": "التحذير من نسبة الولد أو الوالد إلى الله",
+        "en": "Warning against attributing a child or parent to Allah"
       },
       "explanation": {
-        "so": null,
-        "ar": "نص مؤقت لاختبار التصميم فقط، وليس تعليمًا دينيًا.",
-        "en": "PLACEHOLDER sample text for layout testing only; not a religious teaching."
+        "so": "Suuraddu waxay beenisay in Alle leeyahay ilmo, waalid ama xaas; taasi waxay ka timaaddaa kaamilnimada deeqtoonidiisa. Sidaas darteed waa laga digay in waxyaabahaas Isaga loo nisbeeyo.",
+        "ar": "تنفي السورة أن يكون لله ولد أو والد أو صاحبة، وذلك لكمال غناه، ففيها تحذير من نسبة شيء من ذلك إليه.",
+        "en": "The Surah denies that Allah has a child, a parent or a consort; this follows from His complete self-sufficiency. Attributing any of these to Him is therefore warned against."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 4
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "muyassar",
+          "surah": 112,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/112:3/tafsirs/ar-tafsir-muyassar (verse 112:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 112,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/112 (verse 112:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 112,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/112:3/tafsirs/ar-tafseer-al-saddi (verse 112:3; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 112,
+          "verses": {
+            "from": 3,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/112:3/tafsirs/ar-tafsir-ibn-kathir (verses 112:3-4; accessed 2026-12-02)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning, NOT an explicit prohibition — verse 3 is a negating statement of belief, not a command. \"Consort\" is from al-Muyassar and Ibn Kathir (Mujahid on verse 4)."
+      }
+    },
+    {
+      "id": "112-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin ka dhan ah in Alle wax lala simo",
+        "ar": "التحذير من جعل مثيل أو شبيه لله",
+        "en": "Warning against likening anyone to Allah"
+      },
+      "explanation": {
+        "so": "Abuurta waxba lama mid aha Alle, kumana eka — magacyadiisa, sifooyinkiisa iyo falimihiisa midna — sidaas darteed looma yeelo wax la mid ah ama u eg.",
+        "ar": "ليس لله مثيل ولا نظير من خلقه، لا في أسمائه ولا في صفاته ولا في أفعاله، فلا يُجعل له كفء ولا شبيه.",
+        "en": "Nothing in creation is equal or similar to Allah — not in His names, His attributes or His actions — so no equal or likeness is to be ascribed to Him."
       },
       "verses": [
         {
@@ -54,31 +357,73 @@
       ],
       "references": [
         {
-          "sourceId": "sample",
+          "sourceId": "saadi",
           "surah": 112,
           "verses": {
             "from": 4,
             "to": 4
           },
-          "location": null,
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
           "edition": null,
-          "status": "placeholder"
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/112:4/tafsirs/ar-tafseer-al-saddi (verse 112:4; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 112,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/112:4/tafsirs/ar-tafsir-muyassar (verse 112:4; accessed 2026-12-02)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 112,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/112 (verse 112:4; accessed 2026-12-02)",
+          "status": "draft"
         }
       ],
       "verification": {
-        "status": "placeholder"
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning — verse 4 is a statement of belief. Theological item: scholar to confirm wording."
       }
     }
   ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

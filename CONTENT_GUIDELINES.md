@@ -52,6 +52,10 @@ See SURAH_CONTENT_TEMPLATE.md for the field-by-field format. In short:
 - **No minimum.** Never pad a short Surah to reach a number. If a Surah has two clear commands, list two.
 - **Reviewed-empty sections.** If the Tafsir review finds no teaching of a kind in a Surah, the scholar records that section in `emptySections` (for example `["prohibitions"]`). Users then see "No teachings of this type were identified for this Surah." An empty section **not** listed in `emptySections` is treated as unfinished, and users see "In preparation". The validator rejects an undeclared empty section in verified content (`EMPTY_SECTION_UNDECLARED`).
 - **Long Surahs.** When a Surah has more than 10 candidate items, select by §4.1. The scholar decides the final selection. Record significant omissions in the item's `verification.notes` or in the review history notes.
+  - **Survey the whole Surah first** (at least one concise tafsir, verse by verse) and list every candidate before choosing. Never select by order of appearance.
+  - Cover the Surah's main themes. When a theme cannot be summarised fairly in 1–3 sentences (for example rules of fighting), leave it out and record why.
+  - The overview must say that the selected teachings are **not a complete list** of everything in the Surah.
+  - Research notes live in `content/pilot/` (later `content/research/`), outside `assets/`. They are never bundled with the app.
 
 ### 4.3 Order
 
@@ -74,6 +78,15 @@ Every item has exactly one `type`:
 - **When in doubt, choose `derived_*`.** An inferred lesson must never be labelled explicit. Wrong placement (a command type in the prohibitions list) is rejected by the validator (`INVALID_CLASSIFICATION`).
 
 A *derived* item must have a Tafsir reference that actually draws that lesson. The verse alone is not enough.
+
+**Rules added after the Phase 9 pilot:**
+
+1. **Supplications are not commands.** An imperative addressed *to Allah* (for example a request for guidance) is a supplication. Lessons from it are `derived_guidance` or `derived_warning`, never `explicit_*`. Example: Al-Fātiḥah 1:6.
+2. **Declarations and statements of belief are not commands.** A servant's declaration (1:5) or a description of Allah (112:2) gives derived guidance at most.
+3. **Negating statements of belief are derived warnings.** "He has no child", "none is equal to Him" (112:3–4) are not explicit prohibitions, even though they reject false beliefs.
+4. **Check the addressee.** Cite the verse that addresses the believers or all people. A command addressed to a past nation (for example the Children of Israel, 2:43) is cited only when an approved source applies it to believers, or when a parallel verse addresses believers (2:110).
+5. **Commands to the Messenger.** When the imperative is addressed to the Messenger ﷺ ("Say…"), say so in the explanation. Whether it applies to every believer is a question for the scholar.
+6. **Record the reason.** Each item's `verification.notes` states why the classification was chosen, starting with "AI research note (unreviewed):" when drafted with AI help.
 
 ## 6. Writing style
 
@@ -154,6 +167,7 @@ Mark an item with `verification.flags` when it needs extra scrutiny:
 - Every item needs **at least one** reference before it can be verified. Derived items need a reference that draws that specific lesson.
 - Use **only** the approved source IDs: `saadi`, `ibn-kathir`, `muyassar`, `mukhtasar` (TAFSIR_SOURCES.md). The `sample` pseudo-source is for placeholder data only and is rejected in verified and production content.
 - `location` (volume, page, section) and `digitalReference` are filled in **only by the person who looked at that edition**, never estimated. Leave them `null` if unknown.
+- Every real reference must be **traceable**: a printed `location`, or a `digitalReference` in the form `<work> (<language>), <provider>: <URL> (verse S:A; accessed YYYY-MM-DD)`. The validator reports `UNTRACEABLE_REFERENCE` otherwise. A digital copy never justifies a page number.
 - `edition` is set only when a different edition from the one registered in `metadata.json` was used.
 - Each reference has its own `status`. A verified item needs verified references (`UNVERIFIED_REFERENCE`).
 - Recommended: cross-check every item against at least two sources, even when not flagged.

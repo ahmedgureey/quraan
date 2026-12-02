@@ -394,44 +394,63 @@ class _PrevNext extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Expanded(
-          child: previous == null
-              ? const SizedBox.shrink()
-              : AppSecondaryButton(
-                  key: const ValueKey('surah-previous'),
-                  icon: AppIcons.previous,
-                  label:
-                      '${l10n.previousSurah}\n${surahName(previous!, language)}',
-                  onPressed: () => _open(context, previous!),
-                ),
-        ),
-        const SizedBox(width: AppSpacing.sm),
-        Expanded(
-          child: next == null
-              ? const SizedBox.shrink()
-              // Icon after the label (end side); arrow mirrors in RTL.
-              : OutlinedButton(
-                  key: const ValueKey('surah-next'),
-                  onPressed: () => _open(context, next!),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Flexible(
-                        child: Text(
-                          '${l10n.nextSurah}\n${surahName(next!, language)}',
-                          textAlign: TextAlign.center,
-                        ),
-                      ),
-                      const SizedBox(width: AppSpacing.xs),
-                      const Icon(AppIcons.next, size: AppIconSize.md),
-                    ],
+    final previousButton = previous == null
+        ? null
+        : AppSecondaryButton(
+            key: const ValueKey('surah-previous'),
+            icon: AppIcons.previous,
+            label: [
+              l10n.previousSurah,
+              surahName(previous!, language),
+            ].join('\n'),
+            onPressed: () => _open(context, previous!),
+          );
+    final nextButton = next == null
+        ? null
+        // Icon after the label (end side); arrow mirrors in RTL.
+        : OutlinedButton(
+            key: const ValueKey('surah-next'),
+            onPressed: () => _open(context, next!),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Flexible(
+                  child: Text(
+                    '${l10n.nextSurah}\n${surahName(next!, language)}',
+                    textAlign: TextAlign.center,
                   ),
                 ),
-        ),
-      ],
+                const SizedBox(width: AppSpacing.xs),
+                const Icon(AppIcons.next, size: AppIconSize.md),
+              ],
+            ),
+          );
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        // Side by side, each button gets about half the width. At large
+        // text sizes that is too narrow and words break mid-word (seen in
+        // the Phase 9 pilot at 1.6x), so the buttons stack instead.
+        final scale = MediaQuery.textScalerOf(context).scale(1);
+        if (constraints.maxWidth < 280 * scale) {
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              ?previousButton,
+              if (previousButton != null && nextButton != null)
+                const SizedBox(height: AppSpacing.sm),
+              ?nextButton,
+            ],
+          );
+        }
+        return Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(child: previousButton ?? const SizedBox.shrink()),
+            const SizedBox(width: AppSpacing.sm),
+            Expanded(child: nextButton ?? const SizedBox.shrink()),
+          ],
+        );
+      },
     );
   }
 }
