@@ -10,26 +10,516 @@
   "revelation": "makki",
   "ayahCount": 99,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Xijr waa suurad Makki ah. Waxay caddaynaysaa in Alle ilaalinayo Qur'aanka, waxayna sheegaysaa abuurista Aadam, diidmadii Ibliis iyo ballankiisii ahaa inuu dadka lumiyo, iyo in aanu awood ku lahayn addoommada Alle ee daacadda ah. Waxay ka sheekaynaysaa martidii Ibraahiim, qoomkii Luud, iyo dadkii Al-Xijr. Waxay ku dhammaanaysaa amarka tasbiixa, salaadda iyo cibaadada ilaa geerida. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الحجر سورة مكية. تقرر أن الله حافظ للقرآن، وتذكر خلق آدم وإباء إبليس وتوعّده بإغواء البشر، وأنه لا سلطان له على عباد الله المخلصين، وتقص خبر ضيف إبراهيم وقوم لوط وأصحاب الحجر، وتُختم بالأمر بالتسبيح والصلاة والعبادة حتى الموت. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Hijr is a Makkan Surah. It affirms that Allah preserves the Quran, tells of Adam's creation, Iblis's refusal and his vow to mislead people — and that he has no power over Allah's sincere servants — and recounts Ibrahim's guests, the people of Lut and the people of al-Hijr. It closes with the command to glorify Allah, pray and worship until death. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 15,
+        "verses": {
+          "from": 9,
+          "to": 9
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/15 (verse 15:9; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 15,
+        "verses": {
+          "from": 9,
+          "to": 9
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/15:9/tafsirs/ar-tafsir-muyassar (verse 15:9; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 15,
+        "verses": {
+          "from": 9,
+          "to": 9
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/15:9/tafsirs/ar-tafseer-al-saddi (verse 15:9; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 15,
+        "verses": {
+          "from": 42,
+          "to": 42
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/15 (verse 15:42; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 15,
+        "verses": {
+          "from": 99,
+          "to": 99
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/15 (verse 15:99; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 15,
+        "verses": {
+          "from": 99,
+          "to": 99
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/15:99/tafsirs/ar-tafsir-muyassar (verse 15:99; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 15,
+        "verses": {
+          "from": 99,
+          "to": 99
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/15:99/tafsirs/ar-tafseer-al-saddi (verse 15:99; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "015-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Rajada dambi-dhaafka iyo cabsida ciqaabta",
+        "ar": "الرجاء في المغفرة والخوف من العذاب",
+        "en": "Hoping for forgiveness, fearing punishment"
+      },
+      "explanation": {
+        "so": "Alle wuxuu Rasuulka ﷺ faray inuu addoommada u sheego inuu yahay dambi dhaafe naxariista kuwa toobad keena, ciqaabtiisuna tahay ciqaab xanuun badan.",
+        "ar": "أمر الله رسوله ﷺ أن يخبر عباده أنه الغفور الرحيم للتائبين، وأن عذابه هو العذاب الأليم.",
+        "en": "Allah told the Messenger ﷺ to inform His servants that He is the Forgiving, the Merciful to those who repent, and that His punishment is the painful punishment."
+      },
+      "verses": [
+        {
+          "from": 49,
+          "to": 50
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 15,
+          "verses": {
+            "from": 49,
+            "to": 49
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/15 (verse 15:49; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 15,
+          "verses": {
+            "from": 49,
+            "to": 49
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/15:49/tafsirs/ar-tafsir-muyassar (verse 15:49; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 15,
+          "verses": {
+            "from": 49,
+            "to": 49
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/15:49/tafsirs/ar-tafseer-al-saddi (verse 15:49; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 15,
+          "verses": {
+            "from": 50,
+            "to": 50
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/15 (verse 15:50; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a command to inform, whose content balances hope and fear."
+      }
+    },
+    {
+      "id": "015-c02",
+      "order": 2,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Tasbiixa, salaadda iyo cibaadada ilaa geerida",
+        "ar": "التسبيح والصلاة والعبادة حتى الموت",
+        "en": "Glorifying, praying and worshipping until death"
+      },
+      "explanation": {
+        "so": "Rasuulka ﷺ waxaa la faray inuu Rabbigiis tasbiixsado oo mahadiyo, tukado, cibaadadana sii wado ilaa geeridu u timaado; taasina waxay ballaadhisaa laabta (al-Sacdi).",
+        "ar": "أُمر الرسول ﷺ أن يسبح بحمد ربه ويكون من الساجدين، وأن يعبد ربه حتى يأتيه اليقين وهو الموت؛ وذلك يشرح الصدر (السعدي).",
+        "en": "The Messenger ﷺ is commanded to glorify and praise his Lord, be among those who prostrate, and worship his Lord until certainty — death — comes; this expands the chest (al-Sa'di)."
+      },
+      "verses": [
+        {
+          "from": 97,
+          "to": 99
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 15,
+          "verses": {
+            "from": 98,
+            "to": 98
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/15 (verse 15:98; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 15,
+          "verses": {
+            "from": 98,
+            "to": 98
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/15:98/tafsirs/ar-tafsir-muyassar (verse 15:98; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 15,
+          "verses": {
+            "from": 98,
+            "to": 98
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/15:98/tafsirs/ar-tafseer-al-saddi (verse 15:98; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 15,
+          "verses": {
+            "from": 99,
+            "to": 99
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/15 (verse 15:99; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 15,
+          "verses": {
+            "from": 99,
+            "to": 99
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/15:99/tafsirs/ar-tafsir-muyassar (verse 15:99; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 15,
+          "verses": {
+            "from": 99,
+            "to": 99
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/15:99/tafsirs/ar-tafseer-al-saddi (verse 15:99; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperatives to the Messenger ﷺ. \"Certainty\" = death in all three."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "015-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: ha ka quusan naxariista Alle",
+        "ar": "التحذير من القنوط من رحمة الله",
+        "en": "Warning against despairing of Allah's mercy"
+      },
+      "explanation": {
+        "so": "Ibraahiim wuxuu yidhi: yaa ka quusta naxariista Rabbigiis haddaan ahayn kuwa lumay?",
+        "ar": "قال إبراهيم: ومن يقنط من رحمة ربه إلا الضالون.",
+        "en": "Ibrahim said: who despairs of his Lord's mercy except those who are astray?"
+      },
+      "verses": [
+        {
+          "from": 56,
+          "to": 56
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 15,
+          "verses": {
+            "from": 56,
+            "to": 56
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/15 (verse 15:56; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 15,
+          "verses": {
+            "from": 56,
+            "to": 56
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/15:56/tafsirs/ar-tafsir-muyassar (verse 15:56; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 15,
+          "verses": {
+            "from": 56,
+            "to": 56
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/15:56/tafsirs/ar-tafseer-al-saddi (verse 15:56; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a prophet's words; see also 012-p01."
+      }
+    },
+    {
+      "id": "015-p02",
+      "order": 2,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Ha u hilowin raaxada adduunka ee gaalada",
+        "ar": "النهي عن مد العين إلى متاع الكفار",
+        "en": "Do not long for the worldly enjoyment of disbelievers"
+      },
+      "explanation": {
+        "so": "Rasuulka ﷺ waxaa loo diiday inuu indhihiisa u fidiyo raaxada dhammaanaysa ee la siiyey kooxo gaalo ah, iyo inuu ka murugoodo; waxaa la faray inuu mu'miniinta u is-hoosaysiiyo.",
+        "ar": "نُهي الرسول ﷺ أن يمد عينيه إلى ما مُتّع به أصناف من الكفار، وأن يحزن عليهم، وأُمر بالتواضع للمؤمنين.",
+        "en": "The Messenger ﷺ is forbidden to long for the passing enjoyment given to some disbelievers or to grieve over them, and is told to be humble towards the believers."
+      },
+      "verses": [
+        {
+          "from": 88,
+          "to": 88
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 15,
+          "verses": {
+            "from": 88,
+            "to": 88
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/15 (verse 15:88; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 15,
+          "verses": {
+            "from": 88,
+            "to": 88
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/15:88/tafsirs/ar-tafsir-muyassar (verse 15:88; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 15,
+          "verses": {
+            "from": 88,
+            "to": 88
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/15:88/tafsirs/ar-tafseer-al-saddi (verse 15:88; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive) addressed to the Messenger ﷺ."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

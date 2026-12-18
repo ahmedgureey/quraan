@@ -59,5 +59,7 @@ key.properties
 GoogleService-Info.plist
 google-services.json
 
-# Phase 10 research cache: downloaded third-party Tafsir texts (never commit)
+# Phase 10 research cache (downloaded third-party Tafsir texts, never commit)
+# and per-batch draft working files (the JSON in assets/ is the source of truth)
 /tool/research/cache/
+/tool/research/drafts/

@@ -10,26 +10,869 @@
   "revelation": "makki",
   "ayahCount": 110,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Kahf waa suurad Makki ah. Waxay ammaanaysaa Alle oo soo dejiyey Kitaab toosan, waxayna ka sheekaynaysaa afar qiso: dhallinyaradii godka, ninkii labada beerood lahaa, Muuse iyo Al-Khadir, iyo Dul-Qarnayn. Waxay caddaynaysaa in qurxinta dhulku imtixaan tahay, in camallada wanaagsani hadhaan, iyo in qofka rajeeya la kulanka Rabbigiis uu sameeyo camal wanaagsan oo aan shirki lahayn. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الكهف سورة مكية. تحمد الله على إنزال الكتاب القيم، وتقص أربع قصص: أصحاب الكهف، وصاحب الجنتين، وموسى والخضر، وذا القرنين، وتبيّن أن زينة الأرض ابتلاء، وأن الباقيات الصالحات خير، وأن من يرجو لقاء ربه فليعمل عملًا صالحًا ولا يشرك بعبادة ربه أحدًا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Kahf is a Makkan Surah. It praises Allah for sending down an upright Book and tells four stories: the youths of the cave, the owner of the two gardens, Musa and al-Khadir, and Dhul-Qarnayn. It shows that the adornment of the earth is a test, that lasting good deeds are better, and that whoever hopes to meet their Lord should do good deeds and associate no one in His worship. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 18,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 18,
+        "verses": {
+          "from": 7,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 18,
+        "verses": {
+          "from": 7,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/18:7/tafsirs/ar-tafsir-muyassar (verse 18:7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 18,
+        "verses": {
+          "from": 7,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/18:7/tafsirs/ar-tafseer-al-saddi (verse 18:7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 18,
+        "verses": {
+          "from": 110,
+          "to": 110
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:110; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 18,
+        "verses": {
+          "from": 110,
+          "to": 110
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/18:110/tafsirs/ar-tafsir-muyassar (verse 18:110; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 18,
+        "verses": {
+          "from": 110,
+          "to": 110
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/18:110/tafsirs/ar-tafseer-al-saddi (verse 18:110; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "018-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": "obligation",
+      "title": {
+        "so": "Camal wanaagsan iyo cibaado aan shirki lahayn",
+        "ar": "العمل الصالح وإخلاص العبادة لله",
+        "en": "Good deeds and worship free of partners"
+      },
+      "explanation": {
+        "so": "Qofkii rajeeya la kulanka Rabbigiis ha sameeyo camal wanaagsan oo shareecada waafaqsan, hana la wadaajin cibaadada Rabbigiis cidna.",
+        "ar": "من كان يرجو لقاء ربه فليعمل عملًا صالحًا موافقًا للشرع، ولا يشرك بعبادة ربه أحدًا.",
+        "en": "Whoever hopes to meet their Lord should do good deeds in accordance with the Shari'a and associate no one in the worship of their Lord."
+      },
+      "verses": [
+        {
+          "from": 110,
+          "to": 110
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 18,
+          "verses": {
+            "from": 110,
+            "to": 110
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:110; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 18,
+          "verses": {
+            "from": 110,
+            "to": 110
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/18:110/tafsirs/ar-tafsir-muyassar (verse 18:110; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 18,
+          "verses": {
+            "from": 110,
+            "to": 110
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/18:110/tafsirs/ar-tafseer-al-saddi (verse 18:110; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (third-person jussive) within \"Say\"."
+      }
+    },
+    {
+      "id": "018-c02",
+      "order": 2,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Ku xidh mashiiadda Alle waxa aad berri samaynayso",
+        "ar": "تعليق الأمر المستقبل بمشيئة الله",
+        "en": "Tie future plans to Allah's will"
+      },
+      "explanation": {
+        "so": "Waxaa la reebay in la yidhaahdo \"berri waan samayn doonaa\" iyadoo aan lagu xidhin mashiiadda Alle — \"In shaa Allaah\". al-Sacdi: in kasta oo Nebiga ﷺ loo jeediyey, khitaabku waa guud.",
+        "ar": "نُهي أن يقول المرء لشيء: إني فاعل ذلك غدًا إلا أن يعلّقه بمشيئة الله، وقال السعدي: الخطاب عام للمكلفين.",
+        "en": "One should not say \"I will do this tomorrow\" without tying it to Allah's will — \"in sha' Allah\". al-Sa'di: though addressed to the Prophet ﷺ, the address is general."
+      },
+      "verses": [
+        {
+          "from": 23,
+          "to": 24
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 18,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:23; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 18,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/18:23/tafsirs/ar-tafsir-muyassar (verse 18:23; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 18,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/18:23/tafsirs/ar-tafseer-al-saddi (verse 18:23; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 18,
+          "verses": {
+            "from": 24,
+            "to": 24
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:24; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit prohibition with an exception; generalized by al-Sa'di and al-Mukhtasar."
+      }
+    },
+    {
+      "id": "018-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "La joogitaanka kuwa Rabbigood barya",
+        "ar": "ملازمة الذين يدعون ربهم",
+        "en": "Keeping company with those who call on their Lord"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu naftiisa ku sabriyo la joogitaanka kuwa Rabbigood barya subax iyo galab iyagoo wejigiisa doonaya; al-Sacdi wuxuu sheegay in dadka kalena isaga ku dayanayaan.",
+        "ar": "أُمر النبي ﷺ أن يصبر نفسه مع الذين يدعون ربهم بالغداة والعشي يريدون وجهه، وذكر السعدي أن غيره أسوته في ذلك.",
+        "en": "The Prophet ﷺ is commanded to keep himself patiently with those who call on their Lord morning and evening seeking His face; al-Sa'di says others follow his example in this."
+      },
+      "verses": [
+        {
+          "from": 28,
+          "to": 28
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 18,
+          "verses": {
+            "from": 28,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:28; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 18,
+          "verses": {
+            "from": 28,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/18:28/tafsirs/ar-tafsir-muyassar (verse 18:28; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 18,
+          "verses": {
+            "from": 28,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/18:28/tafsirs/ar-tafseer-al-saddi (verse 18:28; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived for the community — the imperative is to the Prophet ﷺ; extension is al-Sa'di's."
+      }
+    },
+    {
+      "id": "018-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Camallada wanaagsan ee hadha",
+        "ar": "الباقيات الصالحات خير",
+        "en": "Lasting good deeds are better"
+      },
+      "explanation": {
+        "so": "Hantida iyo carruurtu waa qurxinta nolosha adduunka, camallada wanaagsan ee hadhana ayaa ka khayr badan abaal iyo rajo ahaanba.",
+        "ar": "المال والبنون زينة الحياة الدنيا، والباقيات الصالحات خير ثوابًا وخير أملًا.",
+        "en": "Wealth and children are the adornment of worldly life, but lasting good deeds are better in reward and better in hope."
+      },
+      "verses": [
+        {
+          "from": 46,
+          "to": 46
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 18,
+          "verses": {
+            "from": 46,
+            "to": 46
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:46; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 18,
+          "verses": {
+            "from": 46,
+            "to": 46
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/18:46/tafsirs/ar-tafsir-muyassar (verse 18:46; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 18,
+          "verses": {
+            "from": 46,
+            "to": 46
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/18:46/tafsirs/ar-tafseer-al-saddi (verse 18:46; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a statement; al-Muyassar names glorification, praise, takbir and tahlil especially."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "018-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: qurxinta dhulku waa imtixaan",
+        "ar": "التحذير من الاغترار بزينة الأرض",
+        "en": "Warning: the earth's adornment is a test"
+      },
+      "explanation": {
+        "so": "Alle wuxuu ka dhigay waxa dhulka korkiisa ah qurxin si uu u imtixaamo kuwa camal ahaan ugu wanaagsan.",
+        "ar": "جعل الله ما على الأرض زينة لها ليبلو الناس أيهم أحسن عملًا.",
+        "en": "Allah made what is on the earth an adornment to test who is best in deeds."
+      },
+      "verses": [
+        {
+          "from": 7,
+          "to": 7
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 18,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 18,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/18:7/tafsirs/ar-tafsir-muyassar (verse 18:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 18,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/18:7/tafsirs/ar-tafseer-al-saddi (verse 18:7; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a statement."
+      }
+    },
+    {
+      "id": "018-p02",
+      "order": 2,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Ha addeecin qofka qalbigiisu mashquulsan yahay",
+        "ar": "النهي عن طاعة من أغفل الله قلبه",
+        "en": "Do not obey one whose heart is heedless"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa loo diiday inuu addeeco qofka qalbigiisa laga dhigay mid ka mashquulsan xusidda Alle, hawadiisana raacay.",
+        "ar": "نُهي النبي ﷺ عن طاعة من أغفل الله قلبه عن ذكره واتبع هواه.",
+        "en": "The Prophet ﷺ is forbidden to obey one whose heart has been made heedless of Allah's remembrance and who follows his desires."
+      },
+      "verses": [
+        {
+          "from": 28,
+          "to": 28
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 18,
+          "verses": {
+            "from": 28,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:28; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 18,
+          "verses": {
+            "from": 28,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/18:28/tafsirs/ar-tafsir-muyassar (verse 18:28; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 18,
+          "verses": {
+            "from": 28,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/18:28/tafsirs/ar-tafseer-al-saddi (verse 18:28; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive) to the Prophet ﷺ; al-Sa'di says others follow his example in commands and prohibitions."
+      }
+    },
+    {
+      "id": "018-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: Ibliis iyo farcankiisa ha ka dhigan saaxiibbo",
+        "ar": "التحذير من اتخاذ إبليس وذريته أولياء",
+        "en": "Warning against taking Iblis and his offspring as allies"
+      },
+      "explanation": {
+        "so": "Ibliis wuu ka baxay amarka Rabbigiis; ma waxaad isaga iyo farcankiisa ka dhiganaysaan saaxiibbo iyagoo cadowgiinna ah?",
+        "ar": "فسق إبليس عن أمر ربه، أفتتخذونه وذريته أولياء من دون الله وهم لكم عدو؟",
+        "en": "Iblis defied his Lord's command; will you then take him and his offspring as allies instead of Allah, when they are your enemies?"
+      },
+      "verses": [
+        {
+          "from": 50,
+          "to": 50
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 18,
+          "verses": {
+            "from": 50,
+            "to": 50
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:50; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 18,
+          "verses": {
+            "from": 50,
+            "to": 50
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/18:50/tafsirs/ar-tafsir-muyassar (verse 18:50; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 18,
+          "verses": {
+            "from": 50,
+            "to": 50
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/18:50/tafsirs/ar-tafseer-al-saddi (verse 18:50; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a rhetorical rebuke."
+      }
+    },
+    {
+      "id": "018-p04",
+      "order": 4,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: ka jeesashada aayadaha",
+        "ar": "التحذير من الإعراض عن آيات الله",
+        "en": "Warning against turning away from Allah's signs"
+      },
+      "explanation": {
+        "so": "Cidna kama dulmi badna qof lagu waaniyey aayadaha Rabbigiis oo ka jeestay, illoobayna waxa gacmihiisu hormariyeen.",
+        "ar": "لا أحد أظلم ممن ذُكّر بآيات ربه فأعرض عنها ونسي ما قدمت يداه.",
+        "en": "None is more unjust than one reminded of the signs of their Lord who turns away and forgets what their hands have sent ahead."
+      },
+      "verses": [
+        {
+          "from": 57,
+          "to": 57
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 18,
+          "verses": {
+            "from": 57,
+            "to": 57
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:57; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 18,
+          "verses": {
+            "from": 57,
+            "to": 57
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/18:57/tafsirs/ar-tafsir-muyassar (verse 18:57; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 18,
+          "verses": {
+            "from": 57,
+            "to": 57
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/18:57/tafsirs/ar-tafseer-al-saddi (verse 18:57; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning (statement)."
+      }
+    },
+    {
+      "id": "018-p05",
+      "order": 5,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: kuwa camal ahaan ugu khasaaraha badan",
+        "ar": "التحذير من الأخسرين أعمالًا",
+        "en": "Warning about those whose deeds are the greatest loss"
+      },
+      "explanation": {
+        "so": "Kuwa camal ahaan ugu khasaaraha badan waa kuwa dadaalkoodu adduunka ku lumay iyagoo moodaya inay wanaag samaynayaan, oo beeniyey aayadaha Rabbigood iyo la kulankiisa.",
+        "ar": "الأخسرون أعمالًا الذين ضل سعيهم في الحياة الدنيا وهم يحسبون أنهم يحسنون صنعًا، كفروا بآيات ربهم ولقائه.",
+        "en": "Those with the greatest loss in deeds are those whose effort in this life went astray while they thought they were doing good — who disbelieved in their Lord's signs and the meeting with Him."
+      },
+      "verses": [
+        {
+          "from": 103,
+          "to": 105
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 18,
+          "verses": {
+            "from": 103,
+            "to": 103
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:103; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 18,
+          "verses": {
+            "from": 103,
+            "to": 103
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/18:103/tafsirs/ar-tafsir-muyassar (verse 18:103; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 18,
+          "verses": {
+            "from": 103,
+            "to": 103
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/18:103/tafsirs/ar-tafseer-al-saddi (verse 18:103; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 18,
+          "verses": {
+            "from": 104,
+            "to": 104
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/18 (verse 18:104; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning; al-Sa'di and al-Muyassar: \"as a warning\"."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

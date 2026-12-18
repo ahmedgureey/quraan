@@ -10,26 +10,731 @@
   "revelation": "madani",
   "ayahCount": 43,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Ar-Racd waxay caddaynaysaa in Kitaabku xaq yahay, waxayna muujinaysaa calaamadaha Alle ee samooyinka, dhulka, dhirta iyo onkodka. Waxay ku sifaynaysaa xaqa iyo baadilka masaal xumbo iyo bir ah, waxayna tilmaamaysaa sifooyinka kuwa caqliga leh: oofinta ballanka, xidhiidhka qaraabada, samirka, salaadda iyo bixinta. Waxay sheegaysaa in qalbiyadu ku degaan xusidda Alle, iyo in Alle aanu beddelin xaalka qoom ilaa ay iyagu is beddelaan. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الرعد تقرر أن الكتاب حق، وتعرض آيات الله في السماوات والأرض والنبات والرعد، وتضرب مثل الحق والباطل بالزبد والمعدن، وتصف أولي الألباب: الوفاء بالعهد، وصلة الرحم، والصبر، والصلاة، والإنفاق، وتبيّن أن القلوب تطمئن بذكر الله، وأن الله لا يغيّر ما بقوم حتى يغيّروا ما بأنفسهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Ar-Ra'd affirms that the Book is the truth and shows Allah's signs in the heavens, the earth, plants and thunder. It likens truth and falsehood to metal and foam, describes people of understanding — who keep their covenant, join ties, are patient, pray and give — and states that hearts find rest in the remembrance of Allah, and that Allah does not change a people's condition until they change themselves. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 13,
+        "verses": {
+          "from": 2,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/13 (verses 13:2-4; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 13,
+        "verses": {
+          "from": 2,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/13:2/tafsirs/ar-tafsir-muyassar (verses 13:2-4; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 13,
+        "verses": {
+          "from": 2,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/13:2/tafsirs/ar-tafseer-al-saddi (verses 13:2-4; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 13,
+        "verses": {
+          "from": 17,
+          "to": 17
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/13 (verse 13:17; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 13,
+        "verses": {
+          "from": 17,
+          "to": 17
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/13:17/tafsirs/ar-tafsir-muyassar (verse 13:17; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 13,
+        "verses": {
+          "from": 17,
+          "to": 17
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/13:17/tafsirs/ar-tafseer-al-saddi (verse 13:17; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 13,
+        "verses": {
+          "from": 28,
+          "to": 28
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/13 (verse 13:28; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 13,
+        "verses": {
+          "from": 28,
+          "to": 28
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/13:28/tafsirs/ar-tafsir-muyassar (verse 13:28; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 13,
+        "verses": {
+          "from": 28,
+          "to": 28
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/13:28/tafsirs/ar-tafseer-al-saddi (verse 13:28; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "013-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Hubaasha la-kulanka Alle",
+        "ar": "اليقين بلقاء الله",
+        "en": "Certainty of meeting Allah"
+      },
+      "explanation": {
+        "so": "Alle wuxuu caddeeyey calaamadihiisa si dadku u hubaan inay la kulmi doonaan Rabbigood, una diyaar garoobaan camal wanaagsan.",
+        "ar": "فصّل الله الآيات ليوقن الناس بلقاء ربهم، فيستعدوا له بالعمل الصالح.",
+        "en": "Allah explains His signs so that people may be certain of meeting their Lord and prepare for it with good deeds."
+      },
+      "verses": [
+        {
+          "from": 2,
+          "to": 2
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 13,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/13 (verse 13:2; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 13,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/13:2/tafsirs/ar-tafsir-muyassar (verse 13:2; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 13,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/13:2/tafsirs/ar-tafseer-al-saddi (verse 13:2; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — the stated purpose of the signs; preparing with good deeds is al-Mukhtasar's explanation."
+      }
+    },
+    {
+      "id": "013-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Oofinta ballanka iyo xidhiidhka qaraabada",
+        "ar": "الوفاء بالعهد وصلة ما أمر الله به أن يوصل",
+        "en": "Keeping covenants and joining the ties Allah commanded"
+      },
+      "explanation": {
+        "so": "Kuwa caqliga lihi way oofiyaan ballanka Alle, waxay xidhaan waxa Alle amray in la xidho sida qaraabada, wayna ka cabsadaan xisaabta.",
+        "ar": "أولو الألباب يوفون بعهد الله، ويصلون ما أمر الله به أن يوصل كالأرحام، ويخافون سوء الحساب.",
+        "en": "People of understanding fulfil Allah's covenant, join what Allah commanded to be joined such as ties of kinship, and fear the reckoning."
+      },
+      "verses": [
+        {
+          "from": 20,
+          "to": 21
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 13,
+          "verses": {
+            "from": 21,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/13 (verse 13:21; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 13,
+          "verses": {
+            "from": 21,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/13:21/tafsirs/ar-tafsir-muyassar (verse 13:21; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 13,
+          "verses": {
+            "from": 21,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/13:21/tafsirs/ar-tafseer-al-saddi (verse 13:21; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 13,
+          "verses": {
+            "from": 20,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/13 (verse 13:20; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — description of praised people. al-Muyassar has no separate 13:20 block (it is under 13:19); al-Muyassar adds the needy to those whose ties are joined."
+      }
+    },
+    {
+      "id": "013-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Samir, salaad, bixin iyo xumaanta oo wanaag lagu celiyo",
+        "ar": "الصبر والصلاة والإنفاق ودرء السيئة بالحسنة",
+        "en": "Patience, prayer, giving, and repelling evil with good"
+      },
+      "explanation": {
+        "so": "Waxay ku samraan adeecidda iyo ka fogaanshaha macsiyadda iyagoo raadinaya raalli ahaanshaha Alle, salaadda way oogaan, si qarsoodi ah iyo si muuqataba wax bay u bixiyaan, xumaantana wanaag bay ku celiyaan.",
+        "ar": "يصبرون على الطاعة وعن المعصية ابتغاء وجه ربهم، ويقيمون الصلاة، وينفقون سرًّا وعلانية، ويدرؤون بالحسنة السيئة.",
+        "en": "They are patient in obedience and in avoiding sin, seeking their Lord's pleasure; they establish prayer, give in secret and openly, and repel evil with good."
+      },
+      "verses": [
+        {
+          "from": 22,
+          "to": 22
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 13,
+          "verses": {
+            "from": 22,
+            "to": 22
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/13 (verse 13:22; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 13,
+          "verses": {
+            "from": 22,
+            "to": 22
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/13:22/tafsirs/ar-tafsir-muyassar (verse 13:22; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 13,
+          "verses": {
+            "from": 22,
+            "to": 22
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/13:22/tafsirs/ar-tafseer-al-saddi (verse 13:22; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — description; al-Sa'di adds the condition that patience be for Allah's sake."
+      }
+    },
+    {
+      "id": "013-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Qalbiyadu waxay ku degaan xusidda Alle",
+        "ar": "طمأنينة القلوب بذكر الله",
+        "en": "Hearts find rest in remembering Allah"
+      },
+      "explanation": {
+        "so": "Mu'miniinta qalbigoodu wuxuu ku degaa xusidda Alle — tasbiix, xamdi, akhrinta iyo dhegaysiga Qur'aanka; xusidda Alle ayaa qalbiyadu ku xasilaan.",
+        "ar": "المؤمنون تطمئن قلوبهم بذكر الله من تسبيح وتحميد وتلاوة للقرآن وسماع له، ألا بذكر الله تطمئن القلوب.",
+        "en": "Believers' hearts find rest in remembering Allah — glorifying and praising Him, reciting and hearing the Quran; it is in His remembrance that hearts find peace."
+      },
+      "verses": [
+        {
+          "from": 28,
+          "to": 28
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 13,
+          "verses": {
+            "from": 28,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/13 (verse 13:28; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 13,
+          "verses": {
+            "from": 28,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/13:28/tafsirs/ar-tafsir-muyassar (verse 13:28; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 13,
+          "verses": {
+            "from": 28,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/13:28/tafsirs/ar-tafseer-al-saddi (verse 13:28; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a statement and description, not an imperative."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "013-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: nicmada waa la beddelaa marka dadku is beddelaan",
+        "ar": "التحذير من تغيير النعمة بالمعاصي",
+        "en": "Warning: blessings change when people change themselves"
+      },
+      "explanation": {
+        "so": "Alle ma beddelo nicmada qoom ilaa ay iyagu ka beddelaan adeecidda iyo shukriga una beddelaan macsiyad.",
+        "ar": "لا يغيّر الله نعمة قوم حتى يغيّروا ما بأنفسهم من الطاعة والشكر إلى المعصية.",
+        "en": "Allah does not change a people's blessing until they change their own state from obedience and gratitude to disobedience."
+      },
+      "verses": [
+        {
+          "from": 11,
+          "to": 11
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 13,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/13 (verse 13:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 13,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/13:11/tafsirs/ar-tafsir-muyassar (verse 13:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 13,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/13:11/tafsirs/ar-tafseer-al-saddi (verse 13:11; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a stated rule; see also 008-p08."
+      }
+    },
+    {
+      "id": "013-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: jebinta ballanka, goynta qaraabada iyo fasaadka",
+        "ar": "التحذير من نقض العهد وقطع الرحم والإفساد",
+        "en": "Warning against breaking covenants, cutting ties and corruption"
+      },
+      "explanation": {
+        "so": "Kuwa jebiya ballanka Alle kadib markii la xoojiyey, gooya waxa Alle amray in la xidho, dhulkana ku fasaadiya macsiyad, waxaa u sugnaatay lacnad iyo hoy xun.",
+        "ar": "الذين ينقضون عهد الله من بعد ميثاقه، ويقطعون ما أمر الله به أن يوصل، ويفسدون في الأرض بالمعاصي، لهم اللعنة وسوء الدار.",
+        "en": "Those who break Allah's covenant after confirming it, cut what Allah commanded to be joined and spread corruption through sin, have the curse and an evil home."
+      },
+      "verses": [
+        {
+          "from": 25,
+          "to": 25
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 13,
+          "verses": {
+            "from": 25,
+            "to": 25
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/13 (verse 13:25; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 13,
+          "verses": {
+            "from": 25,
+            "to": 25
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/13:25/tafsirs/ar-tafsir-muyassar (verse 13:25; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 13,
+          "verses": {
+            "from": 25,
+            "to": 25
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/13:25/tafsirs/ar-tafseer-al-saddi (verse 13:25; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a description (the opposite of 13:20–22)."
+      }
+    },
+    {
+      "id": "013-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: ku farxidda adduunka",
+        "ar": "التحذير من الفرح بالحياة الدنيا",
+        "en": "Warning against rejoicing in this world"
+      },
+      "explanation": {
+        "so": "Alle ayaa risiqa ballaadhiya oo cidhiidhiya cidduu doono; gaaladu waxay ku farxeen nolosha adduunka, iyadoo aakhirada marka la barbar dhigo ay tahay raaxo yar.",
+        "ar": "الله يبسط الرزق ويقدره لمن يشاء، وفرح الكفار بالحياة الدنيا، وما هي في الآخرة إلا متاع قليل.",
+        "en": "Allah widens and narrows provision for whom He wills; the disbelievers rejoiced in the life of this world, which next to the Hereafter is only brief enjoyment."
+      },
+      "verses": [
+        {
+          "from": 26,
+          "to": 26
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 13,
+          "verses": {
+            "from": 26,
+            "to": 26
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/13 (verse 13:26; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 13,
+          "verses": {
+            "from": 26,
+            "to": 26
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/13:26/tafsirs/ar-tafsir-muyassar (verse 13:26; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 13,
+          "verses": {
+            "from": 26,
+            "to": 26
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/13:26/tafsirs/ar-tafseer-al-saddi (verse 13:26; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning; al-Mukhtasar adds that wide provision is not a sign of Allah's love nor narrow provision a sign of misery."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

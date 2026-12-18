@@ -10,26 +10,1072 @@
   "revelation": "makki",
   "ayahCount": 123,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Huud waa suurad Makki ah. Waxay ku amraysaa in Alle keligiis la caabudo, dambi-dhaaf la weyddiisto oo toobad loo keeno, waxayna caddaynaysaa in Qur'aanku Alle ka yimid. Waxay sheegaysaa qisooyinka Nuux, Huud, Saalix, Ibraahiim, Luud, Shucayb iyo Muuse, iyo sida qoomamkii beeniyey loo halaagay. Waxay ku dhammaanaysaa amarka istiqaamada, salaadda iyo samirka, iyo digniinta u janjeeridda dulmiilayaasha. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة هود سورة مكية. تأمر بعبادة الله وحده والاستغفار والتوبة، وتقرر أن القرآن من عند الله، وتقص أخبار نوح وهود وصالح وإبراهيم ولوط وشعيب وموسى وإهلاك الأمم المكذبة، وتُختم بالأمر بالاستقامة والصلاة والصبر والنهي عن الركون إلى الظالمين. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Hud is a Makkan Surah. It commands worship of Allah alone, seeking forgiveness and repentance, and affirms that the Quran is from Allah. It tells of Nuh, Hud, Salih, Ibrahim, Lut, Shu'ayb and Musa and the destruction of the nations that denied, and closes with the command to stand firm, pray and be patient, and the warning against inclining to wrongdoers. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 11,
+        "verses": {
+          "from": 3,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 11,
+        "verses": {
+          "from": 3,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:3/tafsirs/ar-tafsir-muyassar (verse 11:3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 11,
+        "verses": {
+          "from": 3,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:3/tafsirs/ar-tafseer-al-saddi (verse 11:3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 11,
+        "verses": {
+          "from": 25,
+          "to": 49
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verses 11:25-49; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 11,
+        "verses": {
+          "from": 112,
+          "to": 112
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:112; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 11,
+        "verses": {
+          "from": 112,
+          "to": 112
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:112/tafsirs/ar-tafsir-muyassar (verse 11:112; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 11,
+        "verses": {
+          "from": 112,
+          "to": 112
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:112/tafsirs/ar-tafseer-al-saddi (verse 11:112; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "011-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Dambi-dhaaf weyddiisi iyo toobad keen",
+        "ar": "الاستغفار والتوبة",
+        "en": "Seeking forgiveness and repenting"
+      },
+      "explanation": {
+        "so": "Dadka waxaa la faray inay Rabbigood dambi-dhaaf weyddiistaan kana toobad keenaan; wuxuu ku raaxaynayaa raaxo wanaagsan ilaa muddo, qof kasta oo fadli leh fadligiisa ayuu siinayaa.",
+        "ar": "أُمر الناس أن يستغفروا ربهم ثم يتوبوا إليه، فيمتعهم متاعًا حسنًا إلى أجل مسمى، ويؤتي كل ذي فضل فضله.",
+        "en": "People are commanded to seek forgiveness from their Lord and then turn to Him in repentance; He will grant them good enjoyment for a set term and give every person of merit their due."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 11,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 11,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:3/tafsirs/ar-tafsir-muyassar (verse 11:3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 11,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:3/tafsirs/ar-tafseer-al-saddi (verse 11:3; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperatives, addressed to people (al-Mukhtasar: \"O people\")."
+      }
+    },
+    {
+      "id": "011-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Samir iyo camal wanaagsan xaalad kasta",
+        "ar": "الصبر والعمل الصالح في السراء والضراء",
+        "en": "Patience and good deeds in every state"
+      },
+      "explanation": {
+        "so": "Insaanku marka nicmo laga qaado wuu quustaa, marka la siiyana wuu kibroodaa — marka laga reebo kuwa sabra oo camal wanaagsan sameeya; iyaga dambi-dhaaf iyo ajar weyn ayaa u sugnaaday.",
+        "ar": "الإنسان ييأس إذا نُزعت منه النعمة ويبطر إذا أُعطيها، إلا الذين صبروا وعملوا الصالحات فلهم مغفرة وأجر كبير.",
+        "en": "People despair when a blessing is taken away and grow boastful when it returns — except those who are patient and do good deeds; for them are forgiveness and a great reward."
+      },
+      "verses": [
+        {
+          "from": 9,
+          "to": 11
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 11,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 11,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:11/tafsirs/ar-tafsir-muyassar (verse 11:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 11,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:11/tafsirs/ar-tafseer-al-saddi (verse 11:11; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — the exception in 11:11 praising the patient; the traits in 11:9–10 are the contrast (see 011-p02)."
+      }
+    },
+    {
+      "id": "011-c03",
+      "order": 3,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Ku-taagnaanshaha jidka toosan sidii la amray",
+        "ar": "الاستقامة كما أُمر",
+        "en": "Standing firm as commanded"
+      },
+      "explanation": {
+        "so": "Rasuulka ﷺ iyo mu'miniintii la toobad keenay waxaa la faray inay ku taagnaadaan jidka toosan sidii Alle u amray: fuliya amarradiisa kana fogaada waxa uu reebay.",
+        "ar": "أُمر الرسول ﷺ ومن تاب معه من المؤمنين بالاستقامة كما أمرهم الله، بفعل الأوامر واجتناب النواهي.",
+        "en": "The Messenger ﷺ and the believers who repented with him are commanded to stand firm on the straight path as Allah commanded, doing what He commands and avoiding what He forbids."
+      },
+      "verses": [
+        {
+          "from": 112,
+          "to": 112
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 11,
+          "verses": {
+            "from": 112,
+            "to": 112
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:112; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 11,
+          "verses": {
+            "from": 112,
+            "to": 112
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:112/tafsirs/ar-tafsir-muyassar (verse 11:112; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 11,
+          "verses": {
+            "from": 112,
+            "to": 112
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:112/tafsirs/ar-tafseer-al-saddi (verse 11:112; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative; the verse itself includes \"those who repented with you\" (all three)."
+      }
+    },
+    {
+      "id": "011-c04",
+      "order": 4,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Oogidda salaadda; wanaaggu xumaanta wuu tirtiraa",
+        "ar": "إقامة الصلاة، والحسنات يذهبن السيئات",
+        "en": "Establishing prayer; good deeds erase bad ones"
+      },
+      "explanation": {
+        "so": "Rasuulka ﷺ waxaa la faray inuu salaadda ku oogo labada geesood ee maalinta iyo saacado habeenka; camallada wanaagsan waxay tirtiraan dambiyada.",
+        "ar": "أُمر الرسول ﷺ بإقامة الصلاة طرفي النهار وزلفًا من الليل، إن الحسنات يذهبن السيئات.",
+        "en": "The Messenger ﷺ is commanded to establish prayer at both ends of the day and in hours of the night; good deeds erase bad deeds."
+      },
+      "verses": [
+        {
+          "from": 114,
+          "to": 114
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 11,
+          "verses": {
+            "from": 114,
+            "to": 114
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:114; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 11,
+          "verses": {
+            "from": 114,
+            "to": 114
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:114/tafsirs/ar-tafsir-muyassar (verse 11:114; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 11,
+          "verses": {
+            "from": 114,
+            "to": 114
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:114/tafsirs/ar-tafseer-al-saddi (verse 11:114; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "disputed"
+        ],
+        "notes": "AI research note (unreviewed): explicit imperative to the Messenger ﷺ. Which sins are erased differs: minor sins (al-Mukhtasar); past sins (al-Muyassar). Scholar to word."
+      }
+    },
+    {
+      "id": "011-c05",
+      "order": 5,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Samirka; Alle ma lumiyo ajarka kuwa wanaagga sameeya",
+        "ar": "الصبر فإن الله لا يضيع أجر المحسنين",
+        "en": "Patience — Allah does not waste the reward of the good"
+      },
+      "explanation": {
+        "so": "Rasuulka ﷺ waxaa la faray inuu ku samro adeecidda iyo ka fogaanshaha macsiyadda; Alle ma lumiyo ajarka kuwa wanaagga sameeya.",
+        "ar": "أُمر الرسول ﷺ بالصبر على الطاعة وعن المعصية، فإن الله لا يضيع أجر المحسنين.",
+        "en": "The Messenger ﷺ is commanded to be patient in obedience and in avoiding sin; Allah does not waste the reward of those who do good."
+      },
+      "verses": [
+        {
+          "from": 115,
+          "to": 115
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 11,
+          "verses": {
+            "from": 115,
+            "to": 115
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:115; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 11,
+          "verses": {
+            "from": 115,
+            "to": 115
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:115/tafsirs/ar-tafsir-muyassar (verse 11:115; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 11,
+          "verses": {
+            "from": 115,
+            "to": 115
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:115/tafsirs/ar-tafseer-al-saddi (verse 11:115; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative to the Messenger ﷺ; the closing statement is general."
+      }
+    },
+    {
+      "id": "011-c06",
+      "order": 6,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Kuwa wax hagaajiya waxay ilaaliyaan magaalooyinka",
+        "ar": "الإصلاح أمان من الهلاك",
+        "en": "Those who set things right protect their towns"
+      },
+      "explanation": {
+        "so": "Alle ma halaago magaalo dadkeedu wax hagaajinayaan oo ka fogaanayaan fasaadka iyo dulmiga; wuxuu halaagaa marka ay fasaadiyaan.",
+        "ar": "لا يهلك الله قرية وأهلها مصلحون مجتنبون للفساد والظلم، وإنما يهلكها بفسادها.",
+        "en": "Allah does not destroy a town whose people set things right and avoid corruption and injustice; He destroys it for its corruption."
+      },
+      "verses": [
+        {
+          "from": 117,
+          "to": 117
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 11,
+          "verses": {
+            "from": 117,
+            "to": 117
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:117; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 11,
+          "verses": {
+            "from": 117,
+            "to": 117
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:117/tafsirs/ar-tafsir-muyassar (verse 11:117; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 11,
+          "verses": {
+            "from": 117,
+            "to": 117
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:117/tafsirs/ar-tafseer-al-saddi (verse 11:117; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a statement of Allah's way."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "011-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: quus iyo kibir marka nicmadu is beddesho",
+        "ar": "التحذير من اليأس عند الضراء والبطر عند النعماء",
+        "en": "Warning against despair in hardship and boasting in ease"
+      },
+      "explanation": {
+        "so": "Insaanku marka nicmo laga qaado wuu quustaa oo dafiraa, marka la siiyana wuu faanaa oo isla weynaadaa, Allena uma mahadnaqo.",
+        "ar": "الإنسان إذا نُزعت منه النعمة يئس وكفر، وإذا أصابته بعد الضراء فرح وفخر ولم يشكر الله.",
+        "en": "When a blessing is taken away a person despairs and is ungrateful, and when ease returns they exult and boast without thanking Allah."
+      },
+      "verses": [
+        {
+          "from": 9,
+          "to": 10
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 11,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 11,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:10/tafsirs/ar-tafsir-muyassar (verse 11:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 11,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:10/tafsirs/ar-tafseer-al-saddi (verse 11:10; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a description of human nature."
+      }
+    },
+    {
+      "id": "011-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: camal adduun oo keliya loogu talagalay",
+        "ar": "التحذير من إرادة الدنيا وحدها بالعمل",
+        "en": "Warning against working only for this world"
+      },
+      "explanation": {
+        "so": "Qofkii camalkiisa ku doona adduunka iyo qurxintiisa oo keliya, abaalkiisa adduunka ayaa la siiyaa, aakhirana Naar mooyee wax uma sugna.",
+        "ar": "من أراد بعمله الحياة الدنيا وزينتها وُفّي جزاءه فيها، وليس له في الآخرة إلا النار.",
+        "en": "Whoever intends only this world and its adornment by their deeds is repaid in it, and in the Hereafter has nothing but the Fire."
+      },
+      "verses": [
+        {
+          "from": 15,
+          "to": 16
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 11,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:15; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 11,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:15/tafsirs/ar-tafsir-muyassar (verse 11:15; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 11,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:15/tafsirs/ar-tafseer-al-saddi (verse 11:15; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning (conditional statement)."
+      }
+    },
+    {
+      "id": "011-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: Alle been loo nisbeeyo",
+        "ar": "التحذير من الافتراء على الله",
+        "en": "Warning against inventing lies about Allah"
+      },
+      "explanation": {
+        "so": "Cidna kama dulmi badna qof Alle been u nisbeeya — sida inuu shariig ama ilmo leeyahay; maalinta qiyaame Rabbigood ayaa loo bandhigayaa.",
+        "ar": "لا أحد أظلم ممن افترى على الله كذبًا بنسبة الشريك أو الولد إليه، أولئك يُعرضون على ربهم.",
+        "en": "None is more unjust than one who invents lies about Allah — such as ascribing to Him a partner or a son; they will be brought before their Lord."
+      },
+      "verses": [
+        {
+          "from": 18,
+          "to": 18
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 11,
+          "verses": {
+            "from": 18,
+            "to": 18
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:18; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 11,
+          "verses": {
+            "from": 18,
+            "to": 18
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:18/tafsirs/ar-tafsir-muyassar (verse 11:18; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 11,
+          "verses": {
+            "from": 18,
+            "to": 18
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:18/tafsirs/ar-tafseer-al-saddi (verse 11:18; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning (statement)."
+      }
+    },
+    {
+      "id": "011-p04",
+      "order": 4,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Ha xadgudbina",
+        "ar": "النهي عن الطغيان",
+        "en": "Do not transgress"
+      },
+      "explanation": {
+        "so": "Kuwa la faray istiqaamada waxaa loo diiday inay ka gudbaan xuduudda Alle u dejiyey.",
+        "ar": "نُهي المأمورون بالاستقامة عن مجاوزة ما حدّه الله لهم.",
+        "en": "Those commanded to stand firm are forbidden to go beyond the limits Allah set for them."
+      },
+      "verses": [
+        {
+          "from": 112,
+          "to": 112
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 11,
+          "verses": {
+            "from": 112,
+            "to": 112
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:112; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 11,
+          "verses": {
+            "from": 112,
+            "to": 112
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:112/tafsirs/ar-tafsir-muyassar (verse 11:112; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 11,
+          "verses": {
+            "from": 112,
+            "to": 112
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:112/tafsirs/ar-tafseer-al-saddi (verse 11:112; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive) within 11:112."
+      }
+    },
+    {
+      "id": "011-p05",
+      "order": 5,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Ha u janjeerina dulmiilayaasha",
+        "ar": "النهي عن الركون إلى الظالمين",
+        "en": "Do not incline towards the wrongdoers"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa loo diiday inay u janjeeraan dulmiilayaasha — sasabasho ama jacayl — si aanay Naartu u taaban.",
+        "ar": "نُهي المؤمنون عن الميل إلى الظالمين بمداهنة أو مودة أو رضا بظلمهم، فتمسهم النار.",
+        "en": "Believers are forbidden to incline towards wrongdoers — through flattery, affection or approving their wrong — lest the Fire touch them."
+      },
+      "verses": [
+        {
+          "from": 113,
+          "to": 113
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 11,
+          "verses": {
+            "from": 113,
+            "to": 113
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:113; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 11,
+          "verses": {
+            "from": 113,
+            "to": 113
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:113/tafsirs/ar-tafsir-muyassar (verse 11:113; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 11,
+          "verses": {
+            "from": 113,
+            "to": 113
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:113/tafsirs/ar-tafseer-al-saddi (verse 11:113; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive). Forms of inclining: al-Mukhtasar (flattery, affection), al-Sa'di (agreeing or being pleased with their wrong)."
+      }
+    },
+    {
+      "id": "011-p06",
+      "order": 6,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: ka-aamusnaanta fasaadka",
+        "ar": "التحذير من ترك النهي عن الفساد",
+        "en": "Warning against silence in the face of corruption"
+      },
+      "explanation": {
+        "so": "Ummadihii hore dad wanaagsan oo fasaadka ka reeba waxaa ka jiray wax yar oo keliya; dulmiilayaashuna waxay raaceen raaxada, waana la halaagay.",
+        "ar": "لم يكن في الأمم الماضية من أهل الصلاح من ينهى عن الفساد إلا قليل، واتبع الظالمون ما أُترفوا فيه فأُهلكوا.",
+        "en": "Among past nations only a few righteous people forbade corruption, while the wrongdoers pursued their luxury and were destroyed."
+      },
+      "verses": [
+        {
+          "from": 116,
+          "to": 116
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 11,
+          "verses": {
+            "from": 116,
+            "to": 116
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:116; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 11,
+          "verses": {
+            "from": 116,
+            "to": 116
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:116/tafsirs/ar-tafsir-muyassar (verse 11:116; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 11,
+          "verses": {
+            "from": 116,
+            "to": 116
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:116/tafsirs/ar-tafseer-al-saddi (verse 11:116; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a description of past nations; al-Muyassar draws a lesson for sinful Muslims."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

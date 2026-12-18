@@ -10,26 +10,776 @@
   "revelation": "makki",
   "ayahCount": 135,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Daahaa waa suurad Makki ah. Waxay sheegaysaa in Qur'aanka aan loo soo dejin si Nebiga ﷺ loo dhibo, ee uu xusuusin u yahay kuwa Alle ka cabsada. Waxay si faahfaahsan uga sheekaynaysaa Muuse: wacyigii Duwaa, u dirista Fircoon, saaxiriintii rumeeyey, iyo ilmihii lo'da. Waxay xusaysaa qisada Aadam iyo Ibliis, waxayna ku dhammaanaysaa amarka samirka iyo salaadda. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة طه سورة مكية. تبيّن أن القرآن لم ينزل لشقاء النبي ﷺ بل تذكرة لمن يخشى، وتقص خبر موسى مفصّلًا: النداء بطوى، والإرسال إلى فرعون، وإيمان السحرة، وفتنة العجل، وتذكر قصة آدم وإبليس، وتُختم بالأمر بالصبر والصلاة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Ta-Ha is a Makkan Surah. It states that the Quran was not sent to distress the Prophet ﷺ but as a reminder for those who fear Allah. It tells the story of Musa in detail — the call at Tuwa, the mission to Fir'awn, the magicians' faith and the trial of the calf — recalls Adam and Iblis, and closes with the command to patience and prayer. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 20,
+        "verses": {
+          "from": 3,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/20 (verse 20:3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 20,
+        "verses": {
+          "from": 14,
+          "to": 14
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/20 (verse 20:14; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 20,
+        "verses": {
+          "from": 14,
+          "to": 14
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/20:14/tafsirs/ar-tafsir-muyassar (verse 20:14; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 20,
+        "verses": {
+          "from": 14,
+          "to": 14
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/20:14/tafsirs/ar-tafseer-al-saddi (verse 20:14; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 20,
+        "verses": {
+          "from": 130,
+          "to": 130
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/20 (verse 20:130; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 20,
+        "verses": {
+          "from": 130,
+          "to": 130
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/20:130/tafsirs/ar-tafsir-muyassar (verse 20:130; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 20,
+        "verses": {
+          "from": 130,
+          "to": 130
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/20:130/tafsirs/ar-tafseer-al-saddi (verse 20:130; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "020-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": "obligation",
+      "title": {
+        "so": "Caabud Alle keligiis oo salaadda u ooog xusiddiisa",
+        "ar": "عبادة الله وحده وإقامة الصلاة لذكره",
+        "en": "Worship Allah alone and pray to remember Him"
+      },
+      "explanation": {
+        "so": "Alle wuxuu Muuse u sheegay inaanay jirin ilaah xaq ah oo aan isaga ahayn, wuxuuna faray inuu Isaga keligiis caabudo oo salaadda u oogo si uu u xuso.",
+        "ar": "أخبر الله موسى أنه لا إله إلا هو، وأمره أن يعبده وحده ويقيم الصلاة لذكره.",
+        "en": "Allah told Musa that there is no god but Him, and commanded him to worship Him alone and establish prayer for His remembrance."
+      },
+      "verses": [
+        {
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 20,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/20 (verse 20:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 20,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/20:14/tafsirs/ar-tafsir-muyassar (verse 20:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 20,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/20:14/tafsirs/ar-tafseer-al-saddi (verse 20:14; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived for us — the imperative is addressed to Musa in the narrative."
+      }
+    },
+    {
+      "id": "020-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Toobad, iimaan, camal wanaagsan iyo istiqaamo",
+        "ar": "التوبة والإيمان والعمل الصالح والاستقامة",
+        "en": "Repentance, faith, good deeds and steadfastness"
+      },
+      "explanation": {
+        "so": "Alle aad buu u dambi dhaafaa qofkii toobad keena, rumeeya, camal wanaagsan sameeya, kadibna ku taagnaada xaqa.",
+        "ar": "إن الله لغفار لمن تاب وآمن وعمل صالحًا ثم استقام على الحق.",
+        "en": "Allah greatly forgives whoever repents, believes, does good deeds and then stays firm on the truth."
+      },
+      "verses": [
+        {
+          "from": 82,
+          "to": 82
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 20,
+          "verses": {
+            "from": 82,
+            "to": 82
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/20 (verse 20:82; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 20,
+          "verses": {
+            "from": 82,
+            "to": 82
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/20:82/tafsirs/ar-tafsir-muyassar (verse 20:82; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 20,
+          "verses": {
+            "from": 82,
+            "to": 82
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/20:82/tafsirs/ar-tafseer-al-saddi (verse 20:82; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a divine statement; al-Sa'di: repentance stays open whatever sins one has done."
+      }
+    },
+    {
+      "id": "020-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Weydiisashada kororka cilmiga",
+        "ar": "سؤال الله الزيادة في العلم",
+        "en": "Asking Allah for more knowledge"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuusan ku degdegin akhriska Qur'aanka ka hor inta wacyigu dhammaado, oo uu yidhaahdo: \"Rabbiyow cilmi ii kordhi.\"",
+        "ar": "نُهي النبي ﷺ عن العجلة بالقرآن قبل أن يُقضى إليه وحيه، وأُمر أن يقول: رب زدني علمًا.",
+        "en": "The Prophet ﷺ is told not to hasten with the Quran before its revelation is complete, and to say: \"My Lord, increase me in knowledge.\""
+      },
+      "verses": [
+        {
+          "from": 114,
+          "to": 114
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 20,
+          "verses": {
+            "from": 114,
+            "to": 114
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/20 (verse 20:114; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 20,
+          "verses": {
+            "from": 114,
+            "to": 114
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/20:114/tafsirs/ar-tafsir-muyassar (verse 20:114; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 20,
+          "verses": {
+            "from": 114,
+            "to": 114
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/20:114/tafsirs/ar-tafseer-al-saddi (verse 20:114; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived for us — a command to the Prophet ﷺ whose supplication is a model."
+      }
+    },
+    {
+      "id": "020-c04",
+      "order": 4,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Samirka iyo tasbiixa waqtiyada salaadda",
+        "ar": "الصبر والتسبيح في أوقات الصلاة",
+        "en": "Patience and glorifying Allah at the prayer times"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu ku samro hadalka beeniyayaasha, uuna Rabbigiis ku tasbiixsado mahaddiisa — ka hor qorrax-soo-baxa iyo ka hor qorrax-dhaca iyo saacadaha habeenka; tafsiirradu waxay ku fasireen salaadaha.",
+        "ar": "أُمر النبي ﷺ بالصبر على ما يقوله المكذبون، والتسبيح بحمد ربه قبل طلوع الشمس وقبل غروبها ومن آناء الليل، وفسّره المختصر والميسر بالصلوات.",
+        "en": "The Prophet ﷺ is commanded to be patient with what the deniers say and to glorify his Lord with praise before sunrise, before sunset and in the night hours; the tafsirs explain this as the prayers."
+      },
+      "verses": [
+        {
+          "from": 130,
+          "to": 130
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 20,
+          "verses": {
+            "from": 130,
+            "to": 130
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/20 (verse 20:130; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 20,
+          "verses": {
+            "from": 130,
+            "to": 130
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/20:130/tafsirs/ar-tafsir-muyassar (verse 20:130; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 20,
+          "verses": {
+            "from": 130,
+            "to": 130
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/20:130/tafsirs/ar-tafseer-al-saddi (verse 20:130; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperatives to the Prophet ﷺ; which prayers each time covers differs between al-Mukhtasar and al-Muyassar."
+      }
+    },
+    {
+      "id": "020-c05",
+      "order": 5,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Ku amar qoyskaaga salaadda oo ku samir",
+        "ar": "أمر الأهل بالصلاة والاصطبار عليها",
+        "en": "Command your family to pray and persevere in it"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu qoyskiisa ku amro salaadda, isaguna ku samro oogiddeeda; cidda taqwada leh ayaa cidhib wanaagsan leh.",
+        "ar": "أُمر النبي ﷺ أن يأمر أهله بالصلاة ويصطبر عليها، والعاقبة للتقوى.",
+        "en": "The Prophet ﷺ is commanded to enjoin prayer on his family and persevere in it; the good end belongs to the people of taqwa."
+      },
+      "verses": [
+        {
+          "from": 132,
+          "to": 132
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 20,
+          "verses": {
+            "from": 132,
+            "to": 132
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/20 (verse 20:132; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 20,
+          "verses": {
+            "from": 132,
+            "to": 132
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/20:132/tafsirs/ar-tafsir-muyassar (verse 20:132; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 20,
+          "verses": {
+            "from": 132,
+            "to": 132
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/20:132/tafsirs/ar-tafseer-al-saddi (verse 20:132; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative to the Prophet ﷺ; al-Sa'di: urge them to obligatory and voluntary prayer."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "020-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: xadgudubka nicmada",
+        "ar": "التحذير من الطغيان في النعمة",
+        "en": "Warning against transgressing in blessings"
+      },
+      "explanation": {
+        "so": "Banii Israa'iil waxaa loo sheegay inay cunaan waxa wanaagsan ee loo bixiyey hana ku xadgudbin — haddii kale cadhada Alle ayaa ku dhacaysa, qofkii ay ku dhacdana wuu halaagmay.",
+        "ar": "قيل لبني إسرائيل: كلوا من طيبات ما رزقناكم ولا تطغوا فيه فيحل عليكم غضبي، ومن يحلل عليه غضبي فقد هوى.",
+        "en": "The Children of Israel were told to eat of the good things provided and not transgress in them, or Allah's anger would fall on them — and whoever it falls on is ruined."
+      },
+      "verses": [
+        {
+          "from": 81,
+          "to": 81
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 20,
+          "verses": {
+            "from": 81,
+            "to": 81
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/20 (verse 20:81; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 20,
+          "verses": {
+            "from": 81,
+            "to": 81
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/20:81/tafsirs/ar-tafsir-muyassar (verse 20:81; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 20,
+          "verses": {
+            "from": 81,
+            "to": 81
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/20:81/tafsirs/ar-tafseer-al-saddi (verse 20:81; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning — the command was to a past people; the meaning of transgression differs (al-Mukhtasar: passing to the forbidden; al-Muyassar: wronging one another)."
+      }
+    },
+    {
+      "id": "020-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: ka jeesashada xusidda Alle",
+        "ar": "التحذير من الإعراض عن ذكر الله",
+        "en": "Warning against turning away from Allah's remembrance"
+      },
+      "explanation": {
+        "so": "Qofkii ka jeesta xusidda Alle — Kitaabkiisa — wuxuu yeelanayaa nolol cidhiidhi ah, maalinta qiyaamana isagoo indha la' ayaa la soo kicinayaa.",
+        "ar": "من أعرض عن ذكر الله — كتابه — فإن له معيشة ضنكًا، ويُحشر يوم القيامة أعمى.",
+        "en": "Whoever turns away from Allah's remembrance — His Book — will have a constricted life and be raised blind on the Day of Judgement."
+      },
+      "verses": [
+        {
+          "from": 124,
+          "to": 127
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 20,
+          "verses": {
+            "from": 124,
+            "to": 124
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/20 (verse 20:124; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 20,
+          "verses": {
+            "from": 124,
+            "to": 124
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/20:124/tafsirs/ar-tafsir-muyassar (verse 20:124; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 20,
+          "verses": {
+            "from": 124,
+            "to": 124
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/20:124/tafsirs/ar-tafseer-al-saddi (verse 20:124; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 20,
+          "verses": {
+            "from": 126,
+            "to": 126
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/20 (verse 20:126; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning; where the constricted life occurs differs (al-Mukhtasar: this world and the barzakh; al-Muyassar: even if seemingly well-off, and the grave)."
+      }
+    },
+    {
+      "id": "020-p03",
+      "order": 3,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Ha u hilowin raaxada adduunka ee la siiyey beeniyayaasha",
+        "ar": "النهي عن مد العين إلى زهرة الدنيا",
+        "en": "Do not look longingly at worldly splendour given to deniers"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa loo diiday inuu indhihiisa u fidiyo raaxada adduunka ee kooxo ka mid ah beeniyayaasha la siiyey si loo imtixaamo; risiqa Rabbigiisa ayaa ka khayr badan oo hadha.",
+        "ar": "نُهي النبي ﷺ أن يمد عينيه إلى ما متّع الله به أزواجًا منهم زهرة الحياة الدنيا ليفتنهم فيه، ورزق ربه خير وأبقى.",
+        "en": "The Prophet ﷺ is forbidden to look longingly at the worldly splendour given to some deniers as a test; his Lord's provision is better and more lasting."
+      },
+      "verses": [
+        {
+          "from": 131,
+          "to": 131
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 20,
+          "verses": {
+            "from": 131,
+            "to": 131
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/20 (verse 20:131; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 20,
+          "verses": {
+            "from": 131,
+            "to": 131
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/20:131/tafsirs/ar-tafsir-muyassar (verse 20:131; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 20,
+          "verses": {
+            "from": 131,
+            "to": 131
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/20:131/tafsirs/ar-tafseer-al-saddi (verse 20:131; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive) to the Prophet ﷺ; see also 015-p02."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

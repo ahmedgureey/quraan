@@ -52,8 +52,8 @@ void main() {
     });
   }
 
-  // Batch 10.1: long drafts in Arabic RTL on the smallest phone at 2.0x text.
-  for (final n in [3, 4, 7, 9]) {
+  // Batches 10.1–10.2: long drafts in Arabic RTL, smallest phone, 2.0x text.
+  for (final n in [3, 4, 7, 9, 16, 17]) {
     testWidgets('Surah $n draft reads to the end: ar, 320dp, 2.0x', (
       tester,
     ) async {

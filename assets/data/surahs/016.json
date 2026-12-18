@@ -10,26 +10,1014 @@
   "revelation": "makki",
   "ayahCount": 128,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda An-Naxl waa suurad Makki ah. Waxay si ballaadhan u xusuusinaysaa nicmooyinka Alle — xoolaha, roobka, dalagga, badda, shinnida iyo malabka — si dadku ugu mahadnaqaan oo Isaga keligiis u caabudaan. Waxay beeninaysaa shirkiga, waxay amraysaa cadaaladda, wanaagga iyo xidhiidhka qaraabada, oofinta ballanka, iyo u yeeridda Alle xikmad iyo waano wanaagsan. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة النحل سورة مكية. تعدّد نعم الله من الأنعام والمطر والزروع والبحر والنحل والعسل ليشكره الناس ويعبدوه وحده، وتبطل الشرك، وتأمر بالعدل والإحسان وإيتاء ذي القربى، والوفاء بالعهد، والدعوة إلى الله بالحكمة والموعظة الحسنة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "An-Nahl is a Makkan Surah. It lists Allah's blessings — livestock, rain, crops, the sea, the bee and honey — so that people give thanks and worship Him alone. It refutes associating partners with Allah and commands justice, excellence and giving to relatives, keeping covenants, and calling to Allah with wisdom and good counsel. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 16,
+        "verses": {
+          "from": 18,
+          "to": 18
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:18; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 16,
+        "verses": {
+          "from": 90,
+          "to": 90
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:90; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 16,
+        "verses": {
+          "from": 90,
+          "to": 90
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:90/tafsirs/ar-tafsir-muyassar (verse 16:90; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 16,
+        "verses": {
+          "from": 90,
+          "to": 90
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:90/tafsirs/ar-tafseer-al-saddi (verse 16:90; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 16,
+        "verses": {
+          "from": 125,
+          "to": 125
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:125; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 16,
+        "verses": {
+          "from": 125,
+          "to": 125
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:125/tafsirs/ar-tafsir-muyassar (verse 16:125; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 16,
+        "verses": {
+          "from": 125,
+          "to": 125
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:125/tafsirs/ar-tafseer-al-saddi (verse 16:125; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "016-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Cadaalad, wanaag iyo siinta qaraabada",
+        "ar": "العدل والإحسان وإيتاء ذي القربى",
+        "en": "Justice, excellence and giving to relatives"
+      },
+      "explanation": {
+        "so": "Alle wuxuu amrayaa cadaalad — in la bixiyo xuquuqda Alle iyo tan dadka — iyo wanaag ka badan waxa waajibka ah, iyo in qaraabada wax la siiyo oo xidhiidhkooda la ilaaliyo.",
+        "ar": "يأمر الله بالعدل بأداء حقوق الله وحقوق العباد، وبالإحسان بما زاد على الواجب، وبإيتاء ذي القربى وصلتهم.",
+        "en": "Allah commands justice — giving the rights of Allah and of people — excellence beyond what is required, and giving to relatives and keeping ties with them."
+      },
+      "verses": [
+        {
+          "from": 90,
+          "to": 90
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 16,
+          "verses": {
+            "from": 90,
+            "to": 90
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:90; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 16,
+          "verses": {
+            "from": 90,
+            "to": 90
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:90/tafsirs/ar-tafsir-muyassar (verse 16:90; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 16,
+          "verses": {
+            "from": 90,
+            "to": 90
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:90/tafsirs/ar-tafseer-al-saddi (verse 16:90; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (\"Allah commands\"); definitions follow al-Mukhtasar and al-Muyassar."
+      }
+    },
+    {
+      "id": "016-c02",
+      "order": 2,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Oofinta ballanka",
+        "ar": "الوفاء بالعهد",
+        "en": "Fulfilling covenants"
+      },
+      "explanation": {
+        "so": "Waxaa la faray in la oofiyo ballan kasta oo lala galo Alle ama dadka. al-Muyassar wuxuu shardi ka dhigay inaanu ka hor imaan Kitaabka iyo Sunnada.",
+        "ar": "أُمر بالوفاء بكل عهد مع الله أو مع الناس، واشترط الميسر ألا يخالف الكتاب والسنة.",
+        "en": "Believers are commanded to fulfil every covenant made with Allah or with people; al-Muyassar adds the condition that it not contradict the Book and the Sunnah."
+      },
+      "verses": [
+        {
+          "from": 91,
+          "to": 91
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 16,
+          "verses": {
+            "from": 91,
+            "to": 91
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:91; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 16,
+          "verses": {
+            "from": 91,
+            "to": 91
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:91/tafsirs/ar-tafsir-muyassar (verse 16:91; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 16,
+          "verses": {
+            "from": 91,
+            "to": 91
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:91/tafsirs/ar-tafseer-al-saddi (verse 16:91; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): explicit imperative; condition from al-Muyassar (al-Sa'di: \"if fulfilling it is righteous\")."
+      }
+    },
+    {
+      "id": "016-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Camal wanaagsan iyo iimaan — nolol wanaagsan",
+        "ar": "العمل الصالح مع الإيمان سبب الحياة الطيبة",
+        "en": "Good deeds with faith bring a good life"
+      },
+      "explanation": {
+        "so": "Qofkii camal wanaagsan sameeya — lab ama dhedig — isagoo mu'min ah, Alle wuxuu siinayaa nolol wanaagsan adduunka iyo ajarkiisa oo dhan aakhirada; iimaanku waa shardiga ansaxnimada camalka (al-Sacdi).",
+        "ar": "من عمل صالحًا من ذكر أو أنثى وهو مؤمن أحياه الله حياة طيبة وجزاه أجره، والإيمان شرط في صحة العمل (السعدي).",
+        "en": "Whoever does good, male or female, as a believer, Allah grants a good life and their full reward; faith is the condition for deeds to be valid (al-Sa'di)."
+      },
+      "verses": [
+        {
+          "from": 97,
+          "to": 97
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 16,
+          "verses": {
+            "from": 97,
+            "to": 97
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:97; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 16,
+          "verses": {
+            "from": 97,
+            "to": 97
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:97/tafsirs/ar-tafsir-muyassar (verse 16:97; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 16,
+          "verses": {
+            "from": 97,
+            "to": 97
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:97/tafsirs/ar-tafseer-al-saddi (verse 16:97; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a promise (statement)."
+      }
+    },
+    {
+      "id": "016-c04",
+      "order": 4,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Magan-galidda Alle ka hor akhriska Qur'aanka",
+        "ar": "الاستعاذة عند قراءة القرآن",
+        "en": "Seeking refuge in Allah before reciting the Quran"
+      },
+      "explanation": {
+        "so": "Marka mu'minku rabo inuu Qur'aanka akhriyo, waxaa la faray inuu Alle ka magan galo Shaydaanka la fogeeyey.",
+        "ar": "إذا أراد المؤمن قراءة القرآن أُمر أن يستعيذ بالله من الشيطان الرجيم.",
+        "en": "When a believer wants to recite the Quran, they are commanded to seek refuge in Allah from the accursed Satan."
+      },
+      "verses": [
+        {
+          "from": 98,
+          "to": 98
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 16,
+          "verses": {
+            "from": 98,
+            "to": 98
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:98; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 16,
+          "verses": {
+            "from": 98,
+            "to": 98
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:98/tafsirs/ar-tafsir-muyassar (verse 16:98; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 16,
+          "verses": {
+            "from": 98,
+            "to": 98
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:98/tafsirs/ar-tafseer-al-saddi (verse 16:98; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative (\"O believer\" in al-Mukhtasar and al-Muyassar)."
+      }
+    },
+    {
+      "id": "016-c05",
+      "order": 5,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Cun xalaasha oo ku mahadnaq nicmada",
+        "ar": "الأكل من الحلال الطيب وشكر النعمة",
+        "en": "Eat what is lawful and give thanks"
+      },
+      "explanation": {
+        "so": "Waxaa la faray in la cuno waxa Alle bixiyey ee xalaasha iyo wanaagsan, loona mahadnaqo nicmadiisa iyadoo la qirayo laguna isticmaalayo adeecitaankiisa.",
+        "ar": "أُمر بالأكل مما رزق الله حلالًا طيبًا، وشكر نعمته بالاعتراف بها وصرفها في طاعته.",
+        "en": "People are commanded to eat the lawful, good things Allah provided and to thank Him by acknowledging His blessings and using them in His obedience."
+      },
+      "verses": [
+        {
+          "from": 114,
+          "to": 114
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 16,
+          "verses": {
+            "from": 114,
+            "to": 114
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:114; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 16,
+          "verses": {
+            "from": 114,
+            "to": 114
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:114/tafsirs/ar-tafsir-muyassar (verse 16:114; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 16,
+          "verses": {
+            "from": 114,
+            "to": 114
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:114/tafsirs/ar-tafseer-al-saddi (verse 16:114; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperatives (al-Mukhtasar: \"O servants\"; al-Muyassar: \"O believers\")."
+      }
+    },
+    {
+      "id": "016-c06",
+      "order": 6,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "U yeeridda Alle xikmad iyo waano wanaagsan",
+        "ar": "الدعوة إلى الله بالحكمة والموعظة الحسنة",
+        "en": "Calling to Allah with wisdom and good counsel"
+      },
+      "explanation": {
+        "so": "Rasuulka ﷺ iyo kuwa raacaba waxaa la faray inay u yeeraan diinta Alle xikmad, waano wanaagsan iyo dood ugu wanaagsan.",
+        "ar": "أُمر الرسول ﷺ ومن اتبعه بالدعوة إلى سبيل الله بالحكمة والموعظة الحسنة والمجادلة بالتي هي أحسن.",
+        "en": "The Messenger ﷺ and those who follow him are commanded to call to Allah's way with wisdom, good counsel and the best manner of argument."
+      },
+      "verses": [
+        {
+          "from": 125,
+          "to": 125
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 16,
+          "verses": {
+            "from": 125,
+            "to": 125
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:125; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 16,
+          "verses": {
+            "from": 125,
+            "to": 125
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:125/tafsirs/ar-tafsir-muyassar (verse 16:125; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 16,
+          "verses": {
+            "from": 125,
+            "to": 125
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:125/tafsirs/ar-tafseer-al-saddi (verse 16:125; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative; al-Mukhtasar and al-Muyassar both extend it to his followers."
+      }
+    },
+    {
+      "id": "016-c07",
+      "order": 7,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Ciqaab la mid ah ama samir — samirku waa ka khayr badan yahay",
+        "ar": "المعاقبة بالمثل، والصبر خير",
+        "en": "Equal retribution, though patience is better"
+      },
+      "explanation": {
+        "so": "Haddii la rabo in la ciqaabo cid xadgudub ku samaysay, waa inaan la dhaafin wixii ay sameeyeen; haddii la sabrona taasi waa ka khayr badan tahay.",
+        "ar": "إن أردتم معاقبة من اعتدى عليكم فعاقبوا بمثل ما فُعل بكم دون زيادة، ولئن صبرتم لهو خير.",
+        "en": "If you seek to punish those who wronged you, punish only to the same degree; but if you are patient, that is better."
+      },
+      "verses": [
+        {
+          "from": 126,
+          "to": 126
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 16,
+          "verses": {
+            "from": 126,
+            "to": 126
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:126; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 16,
+          "verses": {
+            "from": 126,
+            "to": 126
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:126/tafsirs/ar-tafsir-muyassar (verse 16:126; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 16,
+          "verses": {
+            "from": 126,
+            "to": 126
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:126/tafsirs/ar-tafseer-al-saddi (verse 16:126; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "legal_ruling",
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): explicit conditional imperative. Legal matter (retaliation): its scope and who carries it out need a scholar's wording."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "016-p01",
+      "order": 1,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Alle wuxuu reebayaa foolxumada, xumaanta iyo xadgudubka",
+        "ar": "النهي عن الفحشاء والمنكر والبغي",
+        "en": "Allah forbids indecency, wrongdoing and oppression"
+      },
+      "explanation": {
+        "so": "Alle wuxuu reebayaa foolxumada (hadal iyo fal kasta oo fool xun), xumaanta (macsiyadaha) iyo xadgudubka iyo dulmiga dadka.",
+        "ar": "ينهى الله عن الفحشاء من كل قول أو فعل قبيح، وعن المنكر من المعاصي، وعن البغي والظلم على الناس.",
+        "en": "Allah forbids indecency (every vile word or deed), wrongdoing (sins) and oppression of people."
+      },
+      "verses": [
+        {
+          "from": 90,
+          "to": 90
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 16,
+          "verses": {
+            "from": 90,
+            "to": 90
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:90; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 16,
+          "verses": {
+            "from": 90,
+            "to": 90
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:90/tafsirs/ar-tafsir-muyassar (verse 16:90; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 16,
+          "verses": {
+            "from": 90,
+            "to": 90
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:90/tafsirs/ar-tafseer-al-saddi (verse 16:90; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (\"and He forbids\")."
+      }
+    },
+    {
+      "id": "016-p02",
+      "order": 2,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Ha jebinina dhaarta kadib markii la xoojiyey",
+        "ar": "النهي عن نقض الأيمان بعد توكيدها",
+        "en": "Do not break oaths after confirming them"
+      },
+      "explanation": {
+        "so": "Waxaa la reebay in la jebiyo dhaarta kadib markii Alle lagu dhaartay oo markhaati laga dhigay.",
+        "ar": "نُهي عن نقض الأيمان بعد توكيدها بالحلف بالله وقد جُعل الله عليها شهيدًا.",
+        "en": "Breaking oaths after confirming them by swearing by Allah, with Allah made witness, is forbidden."
+      },
+      "verses": [
+        {
+          "from": 91,
+          "to": 92
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 16,
+          "verses": {
+            "from": 91,
+            "to": 91
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:91; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 16,
+          "verses": {
+            "from": 91,
+            "to": 91
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:91/tafsirs/ar-tafsir-muyassar (verse 16:91; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 16,
+          "verses": {
+            "from": 91,
+            "to": 91
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:91/tafsirs/ar-tafseer-al-saddi (verse 16:91; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 16,
+          "verses": {
+            "from": 92,
+            "to": 92
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:92; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive); 16:92 adds the parable of the woman who unravels her yarn."
+      }
+    },
+    {
+      "id": "016-p03",
+      "order": 3,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Cuntooyinka la reebay iyo xaaladda dhibaatada",
+        "ar": "المحرمات من المطعومات وحال الاضطرار",
+        "en": "Forbidden foods, and the case of necessity"
+      },
+      "explanation": {
+        "so": "Alle wuxuu reebay bakhtiga, dhiigga la daadiyey, hilibka doofaarka iyo waxa loo gowracay cid aan Alle ahayn; qofkii dhibaato ku qasabto isagoo aan xad-gudbayn, Alle waa dambi dhaafe naxariista.",
+        "ar": "حرّم الله الميتة والدم المسفوح ولحم الخنزير وما ذُبح لغير الله، فمن اضطر غير باغ ولا عاد فإن الله غفور رحيم.",
+        "en": "Allah has forbidden carrion, poured-out blood, pork, and what is slaughtered for other than Allah; whoever is forced by necessity, without desire or excess, Allah is Forgiving, Merciful."
+      },
+      "verses": [
+        {
+          "from": 115,
+          "to": 115
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 16,
+          "verses": {
+            "from": 115,
+            "to": 115
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:115; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 16,
+          "verses": {
+            "from": 115,
+            "to": 115
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:115/tafsirs/ar-tafsir-muyassar (verse 16:115; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 16,
+          "verses": {
+            "from": 115,
+            "to": 115
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:115/tafsirs/ar-tafseer-al-saddi (verse 16:115; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "legal_ruling"
+        ],
+        "notes": "AI research note (unreviewed): explicit (\"He has forbidden\"); the necessity exception and its conditions are worded differently in each tafsir — scholar to word."
+      }
+    },
+    {
+      "id": "016-p04",
+      "order": 4,
+      "type": "explicit_prohibition",
+      "nature": null,
+      "title": {
+        "so": "Ha odhanina \"kani waa xalaal, kanina waa xaaraan\" been ahaan",
+        "ar": "النهي عن التحليل والتحريم بالكذب على الله",
+        "en": "Do not falsely declare things lawful or forbidden"
+      },
+      "explanation": {
+        "so": "Waxaa la reebay in carrabka been lagu yidhaahdo \"kani waa xalaal, kanina waa xaaraan\" si Alle been loogu sheego; kuwa Alle been ku sheega ma liibaanaan.",
+        "ar": "نُهي عن قول: هذا حلال وهذا حرام كذبًا لافتراء الكذب على الله، إن الذين يفترون على الله الكذب لا يفلحون.",
+        "en": "It is forbidden to say falsely \"this is lawful, this is forbidden\", inventing lies about Allah; those who invent lies about Allah will not succeed."
+      },
+      "verses": [
+        {
+          "from": 116,
+          "to": 116
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 16,
+          "verses": {
+            "from": 116,
+            "to": 116
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/16 (verse 16:116; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 16,
+          "verses": {
+            "from": 116,
+            "to": 116
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/16:116/tafsirs/ar-tafsir-muyassar (verse 16:116; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 16,
+          "verses": {
+            "from": 116,
+            "to": 116
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/16:116/tafsirs/ar-tafseer-al-saddi (verse 16:116; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit (lā + jussive); originally addressed to the polytheists (both summaries), with a general closing warning."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }
