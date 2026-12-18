@@ -153,9 +153,14 @@ void main() {
         expect(v.approvedContentVersion, isNull);
         expect(v.approvedContentHash, isNull);
         expect(v.history, isEmpty, reason: 'no review has taken place');
-        expect(v.translations.values.toSet(), {
-          VerificationStatus.draft,
-        }, reason: 'translations are provisional drafts');
+        for (final t in v.translations.values) {
+          expect(
+            t.status,
+            TranslationStatus.translated,
+            reason: 'translations are unreviewed AI-assisted text',
+          );
+          expect(t.aiAssisted, isTrue);
+        }
         for (final t in s.teachings) {
           expect(t.status, VerificationStatus.draft, reason: t.id);
           for (final r in t.references) {

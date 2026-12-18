@@ -1,0 +1,452 @@
+{
+  "surah": 22,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "022-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Al-Xajj waxay ku bilaabanaysaa amarka dadka in ay Rabbigood ka cabsadaan iyo cabsida Saacadda. Waxay keenaysaa caddaymaha soo bixidda, waxay sheegaysaa Ibraahim iyo Baytka, baaqa Xajka iyo cibaadooyinkiisa, qurbaanka iyo ujeeddadiisa, ogolaanshaha dagaalka ee kuwa la dulmiyey, waxayna ku dhammaanaysaa amarka mu'miniinta in ay rukuucaan, sujuudaan, Rabbigood caabudaan oo khayr falaan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Xajj waxay ku bilaabanaysaa amarka dadka in ay Rabbigood ka cabsadaan iyo cabsida Saacadda. Waxay keenaysaa caddaymaha soo bixidda, waxay sheegaysaa Ibraahiim iyo Baytka, baaqa Xajka iyo cibaadooyinkiisa, qurbaanka iyo ujeeddadiisa, fasaxa dagaal ee loo bixiyey kuwa la dulmiyey, waxayna ku dhammaanaysaa amarka mu'miniinta in ay rukuucaan, sujuudaan, Rabbigood caabudaan oo khayr falaan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Ibraahim → Ibraahiim (glossary §1) Smoother Somali for the permission to fight."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Hajj opens by commanding people to fear their Lord and describing the terror of the Hour. It gives proofs of resurrection, tells of Ibrahim and the House, the call to Hajj and its rites, the sacrifice and its purpose, and the permission to fight for those who were wronged, and closes by commanding the believers to bow, prostrate, worship their Lord and do good. The selected teachings are not a complete list.",
+          "after": "Al-Hajj opens by commanding people to be mindful of their Lord and describing the terror of the Hour. It gives proofs of resurrection, tells of Abraham and the House, the call to Hajj and its rites, the sacrifice and its purpose, and the permission to fight for those who were wronged, and closes by commanding the believers to bow, prostrate, worship their Lord and do good. The selected teachings are not a complete list.",
+          "note": "Ibrahim → Abraham (glossary §1) Arabic تقوى → \"be mindful of\" (G62), not \"fear\"."
+        }
+      ]
+    },
+    {
+      "claimId": "022-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Fearing your Lord",
+          "after": "Mindfulness of one's Lord",
+          "note": "تقوى → mindfulness (G62)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Dadka oo dhan waxaa la faray inay Rabbigood ka cabsadaan iyagoo fulinaya amarkiisa kana fogaanaya waxa uu reebay, maadaama gariirka Saacaddu weyn yahay.",
+          "after": "Dadka oo dhan waxaa la faray inay Rabbigood ka cabsadaan iyagoo fulinaya amarkiisa kana fogaanaya waxa uu reebay, maadaama argagaxa la socda imaatinka Saacaddu uu weyn yahay.",
+          "note": "Arabic أهوال (terrors) of the Hour, not only its quake."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "All people are commanded to fear their Lord by doing what He commands and avoiding what He forbids, because of the great terror of the Hour.",
+          "after": "All people are commanded to be mindful of their Lord (taqwa) by doing what He commands and avoiding what He forbids, because of the great terrors that accompany the coming of the Hour.",
+          "note": "تقوى → mindfulness (G62); Arabic speaks of the terrors accompanying the Hour."
+        }
+      ]
+    },
+    {
+      "claimId": "022-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ibraahim waxaa la faray inuu dadka ugu yeero Xajka Baytka; al-Muyassar: in loo sheego waajibnimada Xajka. Xujaajtu waxay dhammaystiraan cibaadooyinkooda, way oofiyaan nidarradooda, wayna dawaafaan Kacbada.",
+          "after": "Ibraahiim waxaa la faray inuu dadka ugu yeero Xajka Baytka; al-Muyassar: in loo sheego waajibnimada Xajka. Kadib xujaajtu waxay dhammaystiraan cibaadooyinkooda inta ka hartay, way oofiyaan nidarradooda, wayna dawaafaan Kacbada.",
+          "note": "Ibraahim → Ibraahiim (glossary §1) Arabic: then they complete the remaining rites (ثم … ما بقي)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ibrahim was commanded to call people to Hajj to the House; al-Muyassar: to inform them that it is obligatory. Pilgrims then complete their remaining rites, fulfil their vows and circle the Ka'ba.",
+          "after": "Abraham was commanded to call people to Hajj to the House; al-Muyassar: to inform them that it is obligatory. Pilgrims then complete their remaining rites, fulfil their vows and circle the Ka'ba.",
+          "note": "Ibrahim → Abraham (glossary §1)"
+        }
+      ]
+    },
+    {
+      "claimId": "022-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Honouring what Allah has made sacred is better for a person with their Lord, and honouring the visible rites of the religion comes from piety of the heart.",
+          "after": "Honouring what Allah has made sacred is better for a person with their Lord, and honouring the visible rites of the religion comes from mindfulness of Allah (taqwa) in the hearts.",
+          "note": "تقوى القلوب → mindfulness of Allah in the hearts (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "022-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "022-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The aim of the sacrifice is piety",
+          "after": "The aim of the sacrifice is mindfulness of Allah",
+          "note": "تقوى → mindfulness (G62)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle waxa gaadha ma aha hilibka iyo dhiigga qurbaanka, waa taqwada iyo ikhlaaska ku jira.",
+          "after": "Alle wuxuu caddeeyey in ujeeddada qurbaanku aanay ahayn hilibkiisa iyo dhiiggiisa, balse ay tahay ikhlaaska iyo taqwada lagu bixiyo.",
+          "note": "Somali echoed the verse (\"what reaches Allah\"); the Arabic states the purpose of the sacrifice. Rewritten as a paraphrase of the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah makes clear that the purpose of the sacrifice is not its meat or blood but the sincerity and piety in it.",
+          "after": "Allah makes clear that the purpose of the sacrifice is not its meat or blood but the sincerity and mindfulness of Allah (taqwa) in it.",
+          "note": "تقوى → mindfulness (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "022-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Sifooyinka kuwa la gargaaro",
+          "after": "Sifooyinka kuwa loo ballanqaaday gargaarka",
+          "note": "Arabic الموعودين: those promised help, not those helped."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa Alle u ballanqaaday gargaar waa kuwa, haddii awood la siiyo, salaadda ooga, sakada bixiya, wanaagga fara, xumaantana reeba.",
+          "after": "Kuwa Alle u ballanqaaday gargaar waa kuwa, haddii awood la siiyo, salaadda ooga, sakada bixiya, faraan waxa Alle faray, reebaanna waxa uu reebay.",
+          "note": "Arabic: they command what Allah commanded and forbid what He forbade."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Those promised Allah's help are described as people who, once given power, keep up prayer and zakat, enjoin what Allah commands and forbid what He forbids.",
+          "after": "Those promised Allah's help are described as people who, once given power, keep up prayer and zakah, enjoin what Allah commands and forbid what He forbids.",
+          "note": "zakat → zakah (G52)"
+        }
+      ]
+    },
+    {
+      "claimId": "022-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay salaaddooda ku rukuucaan oo ku sujuudaan, Rabbigood caabudaan, khayrna sameeyaan si ay u liibaanaan.",
+          "after": "Mu'miniinta waxaa la faray inay salaaddooda ku rukuucaan oo ku sujuudaan, Rabbigood caabudaan, khayrna sameeyaan iyagoo rajaynaya inay liibaanaan.",
+          "note": "Arabic رجاء الفلاح: hoping for success, not a guaranteed result."
+        }
+      ]
+    },
+    {
+      "claimId": "022-c08",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ku dadaalidda jidka Alle iyo ku xidhnaanshaha Alle",
+          "after": "Ku dadaalidda Alle dartiis iyo ku xidhnaanshaha Alle",
+          "note": "Arabic الجهاد في الله (for Allah), not في سبيل الله; keeps the general wording while the scope question is open."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay Alle dartiis u dadaalaan si daacad ah; Alle wuxuu u doortay diin aan cidhiidhi lahayn oo ah diinta Ibraahim. Waxaa kale oo la faray salaadda, sakada iyo ku xidhnaanshaha Alle.",
+          "after": "Mu'miniinta waxaa la faray inay Alle dartiis u dadaalaan si daacad ah; Alle ayaa doortay, diintoodana wuxuu ka dhigay mid fudud oo aan cidhiidhi lahayn, oo ah diinta Ibraahiim. Waxaa kale oo la faray salaadda, sakada iyo ku xidhnaanshaha Alle.",
+          "note": "Ibraahim → Ibraahiim (glossary §1) Somali dropped \"He chose them\" (اختارهم)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The believers are commanded to strive sincerely for Allah; He chose them and made their religion free of hardship, the way of Ibrahim. They are also commanded to keep up prayer, give zakat and hold fast to Allah.",
+          "after": "The believers are commanded to strive sincerely for Allah; He chose them and made their religion free of hardship, the way of Abraham. They are also commanded to keep up prayer, pay the zakah and hold fast to Allah.",
+          "note": "zakat → zakah (G52) Ibrahim → Abraham (glossary §1) Style."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "unresolved_religious"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Audit scholar question: whether to state the scope of striving for Allah (al-Muyassar vs al-Sa'di). Translations keep the general wording; scholar to decide."
+        }
+      ]
+    },
+    {
+      "claimId": "022-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic title shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "022-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: cibaadada shaki iyo gees ah",
+          "after": "Digniin: in Alle lagu caabudo shaki",
+          "note": "Somali added \"edge\" imagery not in the Arabic title."
+        }
+      ]
+    },
+    {
+      "claimId": "022-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa dadka ka celiya jidka Alle iyo Masjidka Xurmada leh, iyo qof kasta oo ku talagala inuu dulmi ku sameeyo gudihiisa, waxaa loogu hanjabay cadaab xanuun badan.",
+          "after": "Kuwa dadka ka celiya jidka Alle iyo Masjidka Xurmada leh, iyo qof kasta oo si ula kac ah ugu talagala inuu dambi ku galo gudihiisa, waxaa loogu hanjabay cadaab xanuun badan.",
+          "note": "Arabic: deliberately (متعمدًا) intends a sin (معصية)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah threatens with a painful punishment those who bar people from His path and from the Sacred Mosque, and anyone who deliberately intends wrongdoing there.",
+          "after": "Allah threatens with a painful punishment those who bar people from His path and from the Sacred Mosque, and anyone who deliberately sets out to commit a sin there.",
+          "note": "Arabic معصية: sin/disobedience."
+        }
+      ]
+    },
+    {
+      "claimId": "022-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "022-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": [
+    "English prophet names changed to the glossary §1 forms (Abraham). Somali Ibraahim → Ibraahiim.",
+    "تقوى is rendered \"mindfulness of Allah\" in English (G62), replacing \"fear\" and \"piety\"."
+  ]
+}

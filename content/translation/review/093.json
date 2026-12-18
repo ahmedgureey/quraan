@@ -1,0 +1,139 @@
+{
+  "surah": 93,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "093-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Ad-Duxaa waa suurad Makki ah. Waxay u degsiinaysaa Nebiga ﷺ in Rabbigiis aanu ka tegin oo aanu nicin markii waxyigu daahay, in aakhiro ay uga khayr badan tahay adduunka, iyo in uu siin doono wax uu raalli ku noqdo. Waxay xusuusinaysaa nimcooyinkii Alle ee agoonnimada, hanuunka iyo hodantinimada, kadibna waxay faraysaa sharfidda agoonta, aan la canaanan kan wax weyddiista, iyo ka sheekaynta nimcada Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ad-Duxaa waa suurad Makki ah. Waxay u degsiinaysaa Nebiga ﷺ in Rabbigiis aanu ka tegin oo aanu nicin markii waxyigu daahay, in aakhiro ay uga khayr badan tahay adduunka, iyo in uu siin doono wax uu raalli ku noqdo. Waxay xusuusinaysaa nimcooyinkii Alle u galay markuu agoonta ahaa, iyo hanuunka iyo hodantinimada uu siiyey, kadibna waxay faraysaa sharfidda agoonta, aan la canaanan kan wax weyddiista, iyo ka sheekaynta nimcada Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "'Allah's favours of orphanhood' was an awkward calque."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ad-Duha is a Makkan Surah. It reassures the Prophet ﷺ that his Lord had neither left nor disliked him when revelation paused, that the Hereafter is better for him, and that he will be given until he is pleased. It recalls Allah's favours to him as an orphan, in guidance and in provision, then tells him to treat the orphan well, not to rebuff the one who asks, and to speak of Allah's favour. The selected teachings are not a complete list.",
+          "after": "Ad-Duha is a Makkan Surah. It reassures the Prophet ﷺ that his Lord had neither left nor disliked him when revelation paused, that the Hereafter is better for him, and that he will be given until he is pleased. It recalls Allah's favours to him as an orphan, in guidance and in provision, then commands him to treat the orphan well, not to rebuff the one who asks, and to speak of Allah's favour. The selected teachings are not a complete list.",
+          "note": "تأمره = commands (glossary §5), not \"tells\"."
+        }
+      ]
+    },
+    {
+      "claimId": "093-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to thank Allah for His favours and speak of them. al-Sa'di: this covers favours of religion and of this world; speaking of Allah's favour leads to gratitude and makes hearts love the One who gave it.",
+          "after": "The Prophet ﷺ was commanded to thank Allah for His favours and speak of them. al-Sa'di: this covers favours of religion and of this world; speaking of Allah's favour leads to gratitude and makes hearts love the One who gave it.",
+          "note": "أُمر = was commanded."
+        }
+      ]
+    },
+    {
+      "claimId": "093-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "mistranslation",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inaanu si xun ula dhaqmin agoonta oo aanu dulayn. al-Sacdi: ha cidhiidhiyin oo ha canaanan, ee sharaf, wax u fududaada sii, una samee sida aad jeceshahay in loogu sameeyo ilmahaaga adiga kadib.",
+          "after": "Nebiga ﷺ waxaa laga reebay inuu si xun ula dhaqmo agoonta oo uu dulleeyo. al-Sacdi: laabtaadu yaanay ka cidhiidhiyin, hana canaanan, ee sharraf, wax u fududaada sii, una samee sida aad jeceshahay in loogu sameeyo ilmahaaga adiga kadib.",
+          "note": "نُهي → laga reebay; al-Sa'di's 'do not let your chest be strained with him' was rendered 'do not constrict him'; sharaf → sharraf."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told not to mistreat or humiliate the orphan. al-Sa'di: do not be impatient with him or scold him; honour him, give what you can, and treat him as you would want your own child treated after you.",
+          "after": "The Prophet ﷺ was prohibited from mistreating or humiliating the orphan. al-Sa'di: do not be impatient with him or scold him; honour him, give what you can, and treat him as you would want your own child treated after you.",
+          "note": "نُهي = was prohibited (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "093-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inaanu canaanan kan baahan ee wax weyddiista. al-Muyassar: quudi oo baahidiisa u gud; al-Sacdi: sii wax kuu fudud ama si wanaagsan u celi. Waxaa ku jira kan hanti weyddiista iyo kan cilmi weyddiista.",
+          "after": "Nebiga ﷺ waxaa laga reebay inuu canaanto kan baahan ee wax weyddiista. al-Muyassar: quudi oo baahidiisa u gud; al-Sacdi: sii wax kuu fudud ama si wanaagsan u celi. Waxaa ku jira kan hanti weyddiista iyo kan cilmi weyddiista.",
+          "note": "نُهي → laga reebay."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told not to rebuff the needy person who asks. al-Muyassar: feed him and meet his need; al-Sa'di: give what you can or turn him away kindly. This includes one asking for wealth and one asking for knowledge.",
+          "after": "The Prophet ﷺ was prohibited from rebuffing the needy person who asks. al-Muyassar: feed him and meet his need; al-Sa'di: give what you can or turn him away kindly. This includes one asking for wealth and one asking for knowledge.",
+          "note": "نُهي = was prohibited."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

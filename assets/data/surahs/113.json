@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "113",
   "number": 113,
   "names": {
@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 5,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -225,7 +225,7 @@
       "explanation": {
         "so": "Waxaa la faray in laga magan galo sharka xaasidka marka uu falo waxa xasadku ku kallifo. al-Muyassar: kan neceb dadka, jecel inay nimcada Alle siiyey ka dhammaato oo dhib gaadho; al-Sacdi: xaasidku wuxuu jecel yahay in nimcadu ka dhammaato kan la xasday, wuxuuna ku dadaalaa inay dhammaato; cayn-dhaliyuhu wuu ku jiraa.",
         "ar": "أُمر بالاستعاذة من شر الحاسد إذا عمل بما يدفعه إليه حسده، وقال الميسر: المبغض للناس يريد زوال ما وهبهم الله من نعم وإيقاع الأذى بهم، وقال السعدي: الحاسد يحب زوال النعمة عن المحسود ويسعى في زوالها، ويدخل فيه العائن.",
-        "en": "Refuge is sought from the evil of the envier when he acts on his envy. al-Muyassar: one who resents people and wants the favours Allah gave them to vanish and harm to befall them; al-Sa'di: the envier loves to see a blessing removed and works for it; the one who casts the evil eye is included."
+        "en": "Seeking refuge from the evil of the envier, when he acts on his envy, is commanded. al-Muyassar: one who resents people and wants the favours Allah gave them to vanish and harm to befall them; al-Sa'di: the envier loves to see a blessing removed and works for it; the one who casts the evil eye is included."
       },
       "verses": [
         {
@@ -298,9 +298,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:10622ff195ddff8c"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:10622ff195ddff8c"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:10622ff195ddff8c"
+      }
     },
     "history": []
   }

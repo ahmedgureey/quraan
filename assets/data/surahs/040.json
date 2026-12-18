@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "040",
   "number": 40,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 85,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Ghaafir waa suurad Makki ah. Waxay ku bilaabanaysaa sifooyinka Alle — inuu dembiga dhaafo, toobadda aqbalo, ciqaabtiisuna daran tahay — iyo malaa'igta u ducaysa mu'miniinta toobad keena. Waxay sheegaysaa qisada Muuse iyo Fircoon iyo ninkii mu'minka ahaa ee qoyska Fircoon, doodda raacayaasha iyo madaxda Naarta, amarka ducada, iyo in iimaanku aanu anfacayn marka cadaabka la arko. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Ghaafir waa suurad Makki ah. Waxay ku bilaabanaysaa sifooyinka Alle — inuu dambiga dhaafo, toobadda aqbalo, ciqaabtiisuna daran tahay — iyo malaa'igta u ducaysa mu'miniinta toobad keena. Waxay sheegaysaa qisada Muuse iyo Fircoon iyo ninkii mu'minka ahaa ee qoyska Fircoon, doodda raacayaasha iyo madaxda Naarta, amarka ducada, iyo in iimaanku aanu anfacayn marka cadaabka la arko. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة غافر سورة مكية. تبدأ بذكر صفات الله: مغفرة الذنب، وقبول التوبة، وشدة العقاب، وبدعاء الملائكة للمؤمنين التائبين، وتذكر قصة موسى وفرعون ومؤمن آل فرعون، وتخاصم الأتباع والمتبوعين في النار، والأمر بالدعاء، وأن الإيمان لا ينفع عند معاينة العذاب. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Ghafir is a Makkan Surah. It opens with Allah's attributes — He forgives sin, accepts repentance and is severe in punishment — and the angels' prayer for believers who repent. It tells of Musa, Pharaoh and the believing man of Pharaoh's family, of followers and leaders disputing in the Fire, the command to call upon Allah, and that faith no longer helps once the punishment is seen. The selected teachings are not a complete list."
+      "en": "Ghafir is a Makkan Surah. It opens with Allah's attributes — He forgives sin, accepts repentance and is severe in punishment — and the angels' supplication for believers who repent. It tells of Moses, Pharaoh and the believing man of Pharaoh's family, of followers and leaders disputing in the Fire, the command to call upon Allah, and that faith does not benefit once the punishment is seen. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -248,14 +248,14 @@
       "type": "explicit_command",
       "nature": "obligation",
       "title": {
-        "so": "Alle u baryo si daacad ah",
+        "so": "Ducada iyo cibaadada oo Alle loo daacadeeyo",
         "ar": "إخلاص الدعاء والعبادة لله",
-        "en": "Calling on Allah with sincere devotion"
+        "en": "Devoting supplication and worship sincerely to Allah"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa la faray inay Alle u baryaan oo u adeecaan si daacad ah oo aan shirki lahayn, xataa haddii gaaladu karhaan. al-Muyassar: hana dan ka yeelanina cadhadooda.",
+        "so": "Mu'miniinta waxaa la faray inay Alle baryaan oo adeecaan iyagoo daacad u ah oo aan shirki samaynayn, xataa haddii gaaladu karhaan. al-Muyassar: hana dan ka yeelanina iyaga.",
         "ar": "أُمر المؤمنون بدعاء الله وطاعته مخلصين له غير مشركين، ولو كره الكافرون، وقال الميسر: فلا تبالوا بهم.",
-        "en": "Believers are commanded to call on Allah and obey Him with sincere devotion, free of shirk, even if the disbelievers dislike it. al-Muyassar: pay no heed to their anger."
+        "en": "Believers are commanded to call on Allah and obey Him with sincere devotion, free of shirk, even if the disbelievers dislike it. al-Muyassar: so pay no heed to them."
       },
       "verses": [
         {
@@ -330,9 +330,9 @@
         "en": "This world is passing enjoyment; the Hereafter is the lasting home"
       },
       "explanation": {
-        "so": "Ninkii mu'minka ahaa wuxuu qowmkiisa u sheegay in nolosha adduunku tahay raaxo yar oo dhammaata, aakhiraduna tahay guriga deggenaanshaha; qofkii wanaag sameeya isagoo mu'min ah, lab iyo dhaddig, Jannada ayuu gelayaa.",
+        "so": "Ninkii mu'minka ahaa ee qoyska Fircoon wuxuu qowmkiisa u caddeeyey in nolosha adduunku tahay raaxo yar oo dhammaata, aakhiraduna tahay guriga deggenaanshaha, iyo in qofkii mu'min ah oo camal wanaagsan sameeya, lab iyo dhaddigba, uu Jannada gelayo.",
         "ar": "بيّن مؤمن آل فرعون لقومه أن الحياة الدنيا متاع قليل زائل، وأن الآخرة دار القرار، وأن المؤمن الذي يعمل الصالحات، رجلًا كان أو امرأة، يدخل الجنة.",
-        "en": "The believing man told his people that the life of this world is a brief, passing enjoyment and the Hereafter is the lasting home, and that whoever does good as a believer, male or female, will enter Paradise."
+        "en": "The believing man of Pharaoh's family made clear to his people that the life of this world is a brief, passing enjoyment and the Hereafter is the lasting home, and that whoever does good as a believer, male or female, will enter Paradise."
       },
       "verses": [
         {
@@ -527,12 +527,12 @@
       "type": "derived_guidance",
       "nature": "belief",
       "title": {
-        "so": "Malaa'igtu waxay u duceeyaan kuwa toobad keena",
+        "so": "Malaa'igtu waxay dambi-dhaaf u weydiiyaan kuwa toobad keena",
         "ar": "استغفار الملائكة للتائبين",
-        "en": "The angels pray for those who repent"
+        "en": "The angels seek forgiveness for those who repent"
       },
       "explanation": {
-        "so": "Malaa'igta Carshiga sida iyo kuwa ku wareegsan waxay Alle nazaaheeyaan, waxayna dambi dhaaf u weydiiyaan mu'miniinta toobad keena oo jidkiisa raaca.",
+        "so": "Alle wuxuu sheegay in malaa'igta Carshiga sida iyo kuwa ku wareegsan ay Alle nasahnaysiiyaan, oo ay dambi-dhaaf u weydiiyaan mu'miniinta toobad keenay oo jidkiisa raacay.",
         "ar": "أخبر الله أن الملائكة حملة العرش ومن حوله ينزهونه ويستغفرون للمؤمنين الذين تابوا واتبعوا سبيله.",
         "en": "Allah tells that the angels who bear the Throne and those around it glorify Him and seek forgiveness for the believers who repent and follow His way."
       },
@@ -604,7 +604,7 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Samir, dambi dhaaf weydiisasho iyo tasbiix",
+        "so": "Samirka, dambi-dhaaf weydiisiga iyo tasbiixa",
         "ar": "الصبر والاستغفار والتسبيح",
         "en": "Patience, seeking forgiveness and glorifying Allah"
       },
@@ -688,7 +688,7 @@
         "en": "Warning against disputing Allah's signs without proof"
       },
       "explanation": {
-        "so": "Kuwa ku dooda aayaadka Alle si ay u buriyaan iyagoo aan caddayn haysan, doodahoodu waa wax Alle iyo mu'miniintu aad u neceb yihiin; sidaas ayuu Alle u shaabadeeyaa qalbiga qof kasta oo kibra.",
+        "so": "Kuwa ku dooda aayaadka Alle si ay u buriyaan iyagoo aan caddayn haysan, doodahoodu waa wax Alle iyo mu'miniintu aad u neceb yihiin; sidaas ayuu Alle u shaabadeeyaa qalbiga qof kasta oo kibirsan oo gardarro badan.",
         "ar": "الذين يخاصمون في آيات الله ليبطلوها بلا حجة يشتد بغض الله والمؤمنين لجدالهم، وكذلك يختم الله على قلب كل متكبر متجبر.",
         "en": "Those who dispute Allah's signs to refute them without any proof earn great hatred from Allah and the believers; thus Allah seals the heart of every arrogant tyrant."
       },
@@ -765,9 +765,9 @@
         "en": "Warning against being too proud to worship Allah"
       },
       "explanation": {
-        "so": "Kuwa iska weyneeya inay Alle keligiis caabudaan oo baryaan, Maalinta Qiyaamaha Jahannamo ayay galayaan iyagoo dullaysan.",
+        "so": "Alle wuxuu ku goodiyey kuwa iska weyneeya inay isaga keligiis caabudaan oo baryaan inay Maalinta Qiyaamaha galayaan Jahannamo iyagoo dullaysan.",
         "ar": "توعّد الله الذين يستكبرون عن إفراده بالعبادة والدعاء بدخول جهنم صاغرين يوم القيامة.",
-        "en": "Allah warns that those too proud to devote their worship and supplication to Him alone will enter Hell humbled on the Day of Resurrection."
+        "en": "Allah threatens those too proud to devote their worship and supplication to Him alone with entering Hell humbled on the Day of Resurrection."
       },
       "verses": [
         {
@@ -842,7 +842,7 @@
         "en": "Warning against following misleading leaders"
       },
       "explanation": {
-        "so": "Ehlu-naarka raacayaashu waxay madaxdoodii kibirsanaa ku eedayn doonaan inay lumiyeen, waxayna weydiin doonaan inay cadaabka wax uga qaadaan; waxba kuma taraan.",
+        "so": "Raacayaasha Naarta ku jira waxay la doodi doonaan madaxdoodii kibirsanayd ee lumisay, waxayna weydiisan doonaan inay cadaabka wax uga qaadaan, laakiin waxba uma taraan.",
         "ar": "يحتج الأتباع في النار على رؤسائهم المستكبرين الذين أضلوهم، ويسألونهم أن يحملوا عنهم شيئًا من العذاب، فلا يغنون عنهم.",
         "en": "In the Fire, the followers will blame their arrogant leaders for misleading them and ask them to bear some of the punishment, but they can do nothing for them."
       },
@@ -919,7 +919,7 @@
         "en": "Warning against delaying faith until the punishment is seen"
       },
       "explanation": {
-        "so": "Markii ay cadaabka arkeen ayay iimaan sheegteen, laakiin iimaankoodu ma anfacin; taasi waa sunnada Alle ee ummadaha. al-Muyassar: maadaama uu ahaa iimaan qasab ah ee aan doorasho ahayn.",
+        "so": "Markii ay cadaabka arkeen ayay iimaan qirteen, laakiin iimaankoodu ma anfacin; taasina waa sunnada Alle ee addoomadiisa. al-Muyassar: maadaama uu ahaa iimaan qasab ah, oo aan ahayn mid ikhtiyaar ah.",
         "ar": "لما رأوا العذاب أقروا بالإيمان فلم ينفعهم، وتلك سنة الله في عباده، وقال الميسر: لأنه إيمان اضطرار لا اختيار.",
         "en": "When they saw the punishment they declared faith, but it did not help them — that is Allah's way with His servants. al-Muyassar: because it was faith under compulsion, not by choice."
       },
@@ -1044,7 +1044,7 @@
         "en": "Warning against rejoicing in falsehood"
       },
       "explanation": {
-        "so": "Ehlu-naarka waxaa loo sheegi doonaa in cadaabkoodu ka dhashay farxaddii ay baadilka ku farxeen iyo isla-weynidoodii. al-Muyassar: dembiyada, kibirka iyo xadgudubka dadka.",
+        "so": "Dadka Naarta waxaa loo sheegi doonaa in cadaabkoodu ka dhashay farxaddii ay baadilka ku farxeen iyo isla-weynidoodii. al-Muyassar: dambiyada, kibirka iyo xadgudubka dadka.",
         "ar": "يقال لأهل النار إن عذابهم بسبب فرحهم بالباطل وبطرهم، وقال الميسر: بالمعاصي والأشر والبغي على الناس.",
         "en": "The people of the Fire will be told their punishment is because they rejoiced in falsehood and were insolent. al-Muyassar: in sins, arrogance and wronging people."
       },
@@ -1119,9 +1119,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:077fde144798b57e"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:077fde144798b57e"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:077fde144798b57e"
+      }
     },
     "history": []
   }

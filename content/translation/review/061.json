@@ -1,0 +1,227 @@
+{
+  "surah": 61,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "061-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "As-Saf is a Madinan Surah. It opens with creation glorifying Allah and rebukes saying what one does not do. It recalls Musa and his people, 'Isa's glad tidings of a messenger to come after him, and the prevailing of Allah's religion. It calls to a saving \"trade\": faith and striving in Allah's way, and closes by commanding believers to be helpers of Allah. The selected teachings are not a complete list.",
+          "after": "As-Saf is a Madinan Surah. It opens with creation glorifying Allah and rebukes saying what one does not do. It recalls Moses and his people, Jesus' glad tidings of a messenger to come after him, and the prevailing of Allah's religion. It calls to a saving \"trade\": faith and striving in Allah's way, and closes by commanding believers to be helpers of Allah. The selected teachings are not a complete list.",
+          "note": "Prophet names per glossary §1."
+        }
+      ]
+    },
+    {
+      "claimId": "061-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to be helpers of Allah's religion, as the disciples were for 'Isa. al-Sa'di: in word and deed, by upholding Allah's religion and striving to establish it.",
+          "after": "Believers are commanded to be helpers of Allah's religion, as the disciples were for Jesus. al-Sa'di: in word and deed, by upholding Allah's religion and striving to establish it.",
+          "note": "Prophet names per glossary §1."
+        }
+      ]
+    },
+    {
+      "claimId": "061-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "061-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu jecel yahay kuwa jidkiisa ugu dagaallama saf ahaan, sida dhisme isku xidhan. al-Sacdi: saffafku ha ahaadeen kuwo isku siman oo aan dildilaac lahayn, si isu gargaar iyo midnimo u dhacdo.",
+          "after": "Suuraddu waxay sheegaysaa in Alle jecel yahay kuwa jidkiisa ugu dagaallama iyagoo saf habaysan ah, oo isku dhegan sida hal dhisme oo adag. al-Sacdi: saffafku ha ahaadeen kuwo isku siman oo aan dildilaac lahayn, si isu gargaar iyo midnimo u dhacdo.",
+          "note": "Sentence read as a translation of the verse; rewritten as a paraphrase."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah loves those who fight in His way in ranks, like a compact structure. al-Sa'di: ranks even and closed, without gaps, so that they support one another.",
+          "after": "The Surah states that Allah loves those who fight in His cause standing in ordered ranks, joined firmly together like one solid building. al-Sa'di: ranks even and closed, without gaps, so that they support one another.",
+          "note": "Sentence read as a translation of the verse; rewritten as a paraphrase."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic repeats an 8-word run of 61:4 (ranks like a compact structure). Not caught by verse_overlap.dart; rephrasing needs a reviewer."
+        }
+      ]
+    },
+    {
+      "claimId": "061-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa lagu canaantay inay sheegaan wax aanay samayn; arrintaas waa nacayb weyn Alle agtiisa. al-Muyassar: waa canaanta qofka ficilkiisu ka duwan yahay hadalkiisa; al-Sacdi: kan wanaagga faraa waa inuu ugu horreeyo falkiisa.",
+          "after": "Mu'miniinta waxaa lagu canaantay inay sheegaan wax aanay samayn; arrintaas waa nacayb weyn Alle agtiisa. al-Muyassar: waa canaanta qofka ficilkiisu ka duwan yahay hadalkiisa; al-Sacdi: waxaa habboon in kan wanaagga faraa uu ugu horreeyo ku dhaqankiisa.",
+          "note": "ينبغي = should/fitting; 'waa inuu' (must) made it stronger."
+        }
+      ]
+    },
+    {
+      "claimId": "061-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Warning against lying about Allah and associating partners",
+          "after": "Warning against lying about Allah and associating partners with Allah",
+          "note": "Glossary G05."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ma jiro qof ka dulmi badan kan Alle been ka sheega oo la-mid u yeela, isagoo Islaamka loogu yeedhayo.",
+          "after": "Ma jiro qof ka dulmi badan kan Alle been ka sheega oo shariig u yeela, isagoo Islaamka loogu yeedhayo.",
+          "note": "شركاء = partners (shariig), not 'equals'."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "4-word run shared with 61:7 (while invited to Islam). Reviewer to decide."
+        }
+      ]
+    },
+    {
+      "claimId": "061-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qowmkii Muuse way dhibeen isagoo ay og yihiin inuu Rasuul yahay; markay xaqa ka leexdeen, Alle qalbiyadooda ayuu leexiyey. al-Muyassar: ciqaab u ah leexashadii ay naftooda u doorteen.",
+          "after": "Qowmkii Muuse way dhibeen iyagoo og inuu Rasuulka Alle yahay; leexashadii ay xaqa ka doorteen darteed ayuu Alle qalbiyadooda u leexiyey. al-Muyassar: ciqaab u ah leexashadii ay naftooda u doorteen.",
+          "note": "Tense/agreement fixed; 'Rasuulka Alle' as in Arabic; clause paraphrased rather than verse-like."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Musa's people harmed him though they knew he was Allah's messenger; when they swerved, Allah made their hearts swerve. al-Muyassar: a punishment for the deviation they chose for themselves.",
+          "after": "Moses' people harmed him though they knew he was Allah's messenger; because they chose to turn from the truth, Allah let their hearts turn away. al-Muyassar: a punishment for the deviation they chose for themselves.",
+          "note": "Prophet name per glossary; second clause read as a verse translation and was paraphrased."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic repeats a 5-word run of 61:5 (when they swerved Allah made their hearts swerve). Rephrasing needs a reviewer."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "Prophet names in English now follow glossary §1 (Moses, Jesus)."
+  ]
+}

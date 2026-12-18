@@ -1,0 +1,247 @@
+{
+  "surah": 70,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "070-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "verse_wording",
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Macaarij waa suurad Makki ah. Waxay ku bilaabanaysaa qof cadaab weydiistay, waxayna sharraxaysaa Maalinta Qiyaamaha iyo Naarta. Waxay sheegaysaa in aadanaha lagu abuuray welwel: dhibka wuu ka jibaadaa, khayrkana wuu ka celiyaa, marka laga reebo kuwa salaadda tukada ee leh dabeecado la ammaanay, sida xaqa hantida, rumaynta Maalinta Xisaabta, ilaalinta sharafta, ammaanada, ballamada iyo markhaatiga. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Macaarij waa suurad Makki ah. Waxay ku bilaabanaysaa qof cadaab weydiistay, waxayna sharraxaysaa Maalinta Qiyaamaha iyo Naarta. Waxay sheegaysaa in welwelka iyo samir-darradu ay ka mid yihiin dabeecadda aadanaha: dhibka wuu ka jibaadaa, khayrkana wuu ka celiyaa, marka laga reebo kuwa salaadda tukada ee leh dabeecado la ammaanay, sida xaq la yaqaan oo hantidooda ku jira, rumaynta Maalinta Abaal-marinta, ilaalinta sharafta, ammaanada, ballamada iyo markhaatiga. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Clause paraphrased rather than verse-like; يوم الدين → Maalinta Abaal-marinta (G32); المعلوم omitted."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Ma'arij is a Makkan Surah. It opens with someone who asked for the punishment, and describes the Day of Resurrection and the Fire. It states that humans were created anxious, despairing in hardship and withholding in good, except those who pray and have praised traits: a known right in their wealth, belief in the Day of Judgement, guarding chastity, trusts, covenants and testimony. The selected teachings are not a complete list.",
+          "after": "Al-Ma'arij is a Makkan Surah. It opens with someone who asked for the punishment, and describes the Day of Resurrection and the Fire. It states that anxious impatience is part of human nature: despairing in hardship and withholding in good, except those who pray and have praised traits: a known right in their wealth, belief in the Day of Judgement, guarding chastity, trusts, covenants and testimony. The selected teachings are not a complete list.",
+          "note": "Clause read as a translation of the verse; rewritten as a paraphrase."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "4-word run shared with 70:19 (man was created anxious). Translations were paraphrased; reviewer to decide on the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "070-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "070-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Xaq la yaqaan oo hantida ku jira",
+          "after": "Xaq la yaqaan oo hantida ku jira oo loogu talagalay kan weydiista iyo kan aan waxba haysan",
+          "note": "للسائل والمحروم was omitted from the title."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa la ammaanay hantidooda waxaa ku jira xaq la yaqaan oo ay siiyaan kan weydiista iyo kan aan weydiisan ee rizqiga laga reebay. al-Mukhtasar: qayb go'an oo waajib ah; al-Muyassar: waa sakada; al-Sacdi: sako iyo sadaqo.",
+          "after": "Kuwa la ammaanay hantidooda waxaa ku jira xaq la yaqaan oo ay siiyaan kan weydiista iyo kan rizqiga laga reebay. al-Mukhtasar: qayb go'an oo waajib ah; al-Muyassar: waa sakada; al-Sacdi: sako iyo sadaqo.",
+          "note": "'who does not ask' is an interpretation the Arabic does not state."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Among the praised traits: a known right in their wealth for the one who asks and the one deprived. al-Mukhtasar: a fixed, obligatory share; al-Muyassar: it is zakat; al-Sa'di: zakat and charity.",
+          "after": "Among the praised traits: a known right in their wealth for the one who asks and the one deprived. al-Mukhtasar: a fixed, obligatory share; al-Muyassar: it is zakah; al-Sa'di: zakah and charity.",
+          "note": "Glossary: 'zakah'."
+        }
+      ]
+    },
+    {
+      "claimId": "070-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Rumaynta Maalinta Xisaabta iyo ka cabsiga cadaabka",
+          "after": "Rumaynta Maalinta Abaal-marinta iyo ka cabsiga cadaabka",
+          "note": "يوم الدين → Maalinta Abaal-marinta (G32)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Kuwa la ammaanay waxay rumeeyaan Maalinta Abaalgudka, wayna ka cabsadaan cadaabka Rabbigood. al-Muyassar: cadaabka Rabbigood qofna kama aamin noqon karo; al-Sacdi: wuxuu ka tagaa wax kasta oo cadaab ugu dhowaysiinaya.",
+          "after": "Kuwa la ammaanay waxay rumeeyaan Maalinta Abaal-marinta, wayna ka cabsadaan cadaabka Rabbigood. al-Muyassar: cadaabka Rabbigood qofna kama aamin noqon karo; al-Sacdi: waxay ka tagaan wax kasta oo u dhowaysiinaya cadaabka Alle.",
+          "note": "يوم الدين → Maalinta Abaal-marinta (G32); plural agreement."
+        }
+      ]
+    },
+    {
+      "claimId": "070-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa la ammaanay waxay ilaashadaan cawradooda. al-Mukhtasar: way qariyaan oo ka fogeeyaan xumaanta; al-Sacdi: kama gutaan wax xaaraan ah, wayna ka ilaaliyaan eegid iyo taabasho aan bannaanayn.",
+          "after": "Kuwa la ammaanay waxay ilaashadaan cawradooda. al-Mukhtasar: way qariyaan oo ka fogeeyaan xumaanta; al-Sacdi: kama galaan galmo xaaraan ah, wayna ka ilaaliyaan eegid iyo taabasho aan bannaanayn.",
+          "note": "الوطء المحرم = unlawful intercourse; 'gutaan' was wrong."
+        }
+      ]
+    },
+    {
+      "claimId": "070-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "070-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "070-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "070-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "070-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Naartu waxay u yeedhaysaa qofkii xaqa ka jeedsaday, hantina uruuriyey oo kaydiyey. al-Muyassar: ma bixin xaqii Alle ee ku jiray; al-Mukhtasar: wuu ku bakhaylay bixinta jidka Alle.",
+          "after": "Naartu waxay u yeedhaysaa qofkii xaqa ka jeedsaday oo adeecidda ka tagay, hantina uruuriyey oo kaydiyey. al-Muyassar: ma bixin xaqii Alle ee ku jiray; al-Mukhtasar: wuu ku bakhaylay bixinta jidka Alle.",
+          "note": "ترك الطاعة was omitted."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Fire calls whoever turned away, and amassed and hoarded wealth. al-Muyassar: without paying Allah's due in it; al-Mukhtasar: withholding spending in Allah's way.",
+          "after": "The Fire calls whoever turned away from the truth and abandoned obedience, and amassed and hoarded wealth. al-Muyassar: without paying Allah's due in it; al-Mukhtasar: withholding spending in Allah's way.",
+          "note": "عن الحق وترك الطاعة was omitted."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

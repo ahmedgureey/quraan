@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "042",
   "number": 42,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 53,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Ash-Shuuraa waa suurad Makki ah. Waxay sheegaysaa waxyiga iyo weynaanta Alle, in diinta loo jideeyey dhammaan nebiyada ay tahay mid oo la faray in la oogo oo aan lagu kala qaybsamin, in khilaafka loo celiyo Alle, rizqiga iyo musiibooyinka, iyo sifooyinka mu'miniinta: tawakkulka, ka fogaanshaha dembiyada waaweyn, cafiska, salaadda, tashiga iyo bixinta. Waxay ku dhammaanaysaa ugu yeedhidda in Alle loo jawaabo ka hor maalinta. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Ash-Shuuraa waa suurad Makki ah. Waxay sheegtaa waxyiga iyo weynaanta Alle, in diinta loo jideeyey dhammaan nebiyada ay tahay mid, oo la faray in la oogo oo aan lagu kala qaybsamin, in khilaafka loo celiyo Alle, rizqiga iyo musiibooyinka, iyo sifooyinka mu'miniinta: tawakkulka, ka fogaanshaha dambiyada waaweyn, cafiska, salaadda, tashiga iyo bixinta. Waxay ku dhammaataa ugu yeedhidda in Alle loo jawaabo ka hor maalin aan dib loo celin karin. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الشورى سورة مكية. تذكر الوحي وعظمة الله، وأن الدين المشروع للأنبياء جميعًا واحد أُمر بإقامته وعدم التفرق فيه، ورد الاختلاف إلى الله، والرزق والمصائب، وصفات المؤمنين: التوكل واجتناب الكبائر والعفو والصلاة والشورى والإنفاق، وتختم بالدعوة إلى الاستجابة لله قبل يوم لا مرد له. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Ash-Shura is a Makkan Surah. It speaks of revelation and Allah's majesty, of the one religion ordained for all the prophets — to be established without division — of referring disputes to Allah, of provision and calamities, and of the qualities of believers: reliance on Allah, avoiding major sins, forgiveness, prayer, consultation and spending. It closes by calling people to respond to their Lord before a Day that cannot be turned back. The selected teachings are not a complete list."
+      "en": "Ash-Shura is a Makkan Surah. It speaks of revelation and Allah's majesty, of the one religion ordained for all the prophets — to be established without division — of referring disputes to Allah, of provision and calamities, and of the qualities of believers: reliance on Allah, avoiding major sins, pardoning, prayer, consultation and spending. It closes by calling people to respond to Allah before a Day that cannot be turned back. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -171,12 +171,12 @@
       "type": "explicit_command",
       "nature": "obligation",
       "title": {
-        "so": "U jawaab Rabbigaa ka hor Maalinta",
+        "so": "U jawaabidda Rabbiga ka hor Maalinta Qiyaamaha",
         "ar": "الاستجابة لله قبل يوم القيامة",
-        "en": "Responding to one's Lord before the Day"
+        "en": "Responding to one's Lord before the Day of Resurrection"
       },
       "explanation": {
-        "so": "Dadka waxaa la faray inay Rabbigood u jawaabaan iyagoo ku degdegaya fulinta amarradiisa, kana fogaanaya reebabkiisa, dib-u-dhiggana ka tagaya, ka hor intaan Maalinta Qiyaamaha iman.",
+        "so": "Dadka waxaa la faray inay Rabbigood u jawaabaan iyagoo ku degdegaya fulinta amarradiisa, kana fogaanaya reebabkiisa, dib-u-dhiggana ka tagaya, ka hor intaan iman Maalinta Qiyaamaha oo aan dib loo celin karin.",
         "ar": "أُمر الناس بالاستجابة لربهم بالمسارعة إلى امتثال أوامره واجتناب نواهيه وترك التسويف، قبل أن يأتي يوم القيامة الذي لا مرد له.",
         "en": "People are commanded to respond to their Lord by hastening to obey His commands and avoid His prohibitions, without delay, before the Day of Resurrection comes, which cannot be turned back."
       },
@@ -253,9 +253,9 @@
         "en": "Establishing the religion without division"
       },
       "explanation": {
-        "so": "Alle wuxuu dadka u jideeyey diintii uu u dardaarmay Nuux, Ibraahim, Muuse iyo Ciise, iyo tii loo waxyooday Nebiga ﷺ: in diinta la oogo oo aan lagu kala qaybsamin.",
+        "so": "Alle wuxuu dadka u jideeyey diintii uu u dardaarmay Nuux, Ibraahiim, Muuse iyo Ciise, iyo tii uu u waxyooday Nebigiisa ﷺ; nuxurkeeduna waa in diinta la oogo oo aan lagu kala qaybsamin.",
         "ar": "شرع الله للناس من الدين ما وصّى به نوحًا وإبراهيم وموسى وعيسى وما أوحاه إلى نبيه ﷺ، وخلاصته: أن يقيموا الدين ولا يتفرقوا فيه.",
-        "en": "Allah has ordained for people the religion He enjoined on Nuh, Ibrahim, Musa and 'Isa and revealed to His Prophet ﷺ: to establish the religion and not be divided in it."
+        "en": "Allah has ordained for people the religion He enjoined on Noah, Abraham, Moses and Jesus and revealed to His Prophet ﷺ; its essence is to establish the religion and not be divided in it."
       },
       "verses": [
         {
@@ -325,12 +325,12 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Khilaafka u celi Alle iyo Rasuulkiisa",
+        "so": "Khilaafka oo loo celiyo Alle iyo Rasuulkiisa",
         "ar": "رد الاختلاف إلى الله ورسوله",
         "en": "Referring disputes to Allah and His Messenger"
       },
       "explanation": {
-        "so": "Wax kasta oo dadku ku kala duwanaadaan oo diinta ah, xukunkiisu waa Alle, waxaana loo celiyaa Kitaabkiisa iyo Sunnada Rasuulkiisa ﷺ.",
+        "so": "Wax kasta oo dadku ku kala duwanaadaan oo arrimaha diintooda ah, xukunkiisu wuxuu u noqdaa Alle: waxaa loo celiyaa Kitaabkiisa iyo Sunnada Rasuulkiisa ﷺ.",
         "ar": "ما اختلف فيه الناس من أمور دينهم فحكمه إلى الله، يُرجع فيه إلى كتابه وسنة رسوله ﷺ.",
         "en": "Whatever people differ over in their religion, its judgement belongs to Allah: it is referred to His Book and the Sunnah of His Messenger ﷺ."
       },
@@ -402,14 +402,14 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Sifooyinka mu'miniinta: tawakkul iyo ka fogaanshaha dembiyada waaweyn",
+        "so": "Sifooyinka mu'miniinta: tawakkul iyo ka fogaanshaha dambiyada waaweyn",
         "ar": "صفات المؤمنين: التوكل واجتناب الكبائر",
         "en": "Traits of believers: reliance and avoiding major sins"
       },
       "explanation": {
-        "so": "Nimcada aakhiro waxaa loo diyaariyey kuwa rumeeyey oo Rabbigood isku halleeya, ka fogaada dembiyada waaweyn iyo xumaanta foosha xun, oo markay cadhoodaan cafiya.",
+        "so": "Nimcada aakhirada ee waaraysa waxaa loo diyaariyey mu'miniinta Rabbigood keligiis isku halleeya, ka fogaada dambiyada waaweyn iyo dambiyada foosha xun, oo markay cadhoodaan cafiya kuwii xumeeyey.",
         "ar": "نعيم الآخرة الدائم مُعدّ للمؤمنين المعتمدين على ربهم وحده، الذين يبتعدون عن كبائر الذنوب وقبائح المعاصي، ويصفحون عمّن أساء إليهم إذا غضبوا.",
-        "en": "The bliss of the Hereafter is for those who believe and rely on their Lord, avoid major sins and indecencies, and forgive when they are angry."
+        "en": "The lasting bliss of the Hereafter is prepared for the believers who rely on their Lord alone, keep away from major sins and shameful acts of disobedience, and when angered pardon those who wronged them."
       },
       "verses": [
         {
@@ -532,9 +532,9 @@
         "en": "Prayer, consultation and spending"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa lagu ammaanay inay Rabbigood u jawaabaan, salaadda oogaan, arrimahooda ku tashadaan, waxa la siiyeyna ka bixiyaan.",
+        "so": "Mu'miniinta waxaa lagu ammaanay inay Rabbigood u jawaabeen, salaadda ooganeen, arrimahoodu tashi dhexdooda ah yihiin, waxa Alle siiyeyna ay ka bixiyaan.",
         "ar": "أُثني على المؤمنين بأنهم استجابوا لربهم وأقاموا الصلاة وأمرهم شورى بينهم ومما رزقهم الله ينفقون.",
-        "en": "Believers are praised for responding to their Lord, establishing prayer, conducting their affairs by consultation and spending from what they are given."
+        "en": "Believers are praised for responding to their Lord, establishing prayer, conducting their affairs by consultation among themselves and spending from what Allah has provided them."
       },
       "verses": [
         {
@@ -609,9 +609,9 @@
         "en": "Pardon and patience"
       },
       "explanation": {
-        "so": "Ciqaabta xumaantu waa mid la mid ah oo aan dheeri lahayn; laakiin qofkii cafiya oo heshiisiiya ajarkiisu Alle ayuu ka sugan yahay. Qofkii ku samra dhibka oo dhaafa, taasi waa arrimaha go'aanka adag.",
+        "so": "Xumaanta waxaa lagu celiyaa mid la mid ah oo aan dheeri lahayn; qofkii se cafiya xumeeyaha oo heshiisiiya isaga iyo walaalkiis, ajarkiisu Alle agtiisa ayuu ku sugan yahay. Qofkii ku samra dhibka oo iska dhaafa, taasi waxay ka mid tahay arrimaha la ammaano ee u baahan go'aan adag.",
         "ar": "مقابلة الإساءة تكون بمثلها بلا زيادة، ومن صفح عن المسيء وأصلح ما بينه وبين أخيه فثوابه عند الله، ومن صبر على الأذى وتجاوز عنه فذلك من الأمور المحمودة التي تحتاج إلى عزيمة.",
-        "en": "Recompense for a wrong is its like without excess; but whoever pardons and makes peace has his reward with Allah, and whoever bears harm patiently and forgives shows true resolve."
+        "en": "A wrong is answered with its like, without excess; whoever pardons the wrongdoer and sets things right between himself and his brother has his reward with Allah, and whoever patiently bears harm and overlooks it — that is among the praiseworthy matters that require firm resolve."
       },
       "verses": [
         {
@@ -744,7 +744,7 @@
       "explanation": {
         "so": "Diinta loo jideeyey nebiyada oo dhan waxaa ku jira in aan lagu kala qaybsamin. al-Muyassar: diinta waxaa lagu oogaa tawxiidka iyo adeecidda Alle.",
         "ar": "من الدين المشروع للأنبياء جميعًا ترك التفرق فيه، وقال الميسر: إقامته بالتوحيد وطاعة الله.",
-        "en": "The religion ordained for all the prophets includes not being divided in it. al-Muyassar: it is established through tawhid and obedience to Allah."
+        "en": "The religion ordained for all the prophets includes not being divided in it. al-Muyassar: it is established through the oneness of Allah and obedience to Him."
       },
       "verses": [
         {
@@ -891,12 +891,12 @@
       "type": "derived_warning",
       "nature": "warning",
       "title": {
-        "so": "Digniin: musiibooyinku waa dembiyada",
+        "so": "Musiibooyinka iyo dambiyada qofku kasbado",
         "ar": "المصائب بما كسبت الأيدي",
         "en": "Warning: calamities follow one's own deeds"
       },
       "explanation": {
-        "so": "Musiibada qofka gaadha naftiisa ama xoolihiisa waxay ka timaaddaa dembiyada uu kasbaday, Allena wax badan ayuu dhaafaa.",
+        "so": "Musiibada qofka gaadha naftiisa ama xoolihiisa waxay ka timaaddaa dambiyada uu kasbaday, Allena wax badan ayuu dhaafaa.",
         "ar": "ما يصيب الناس من مصيبة في أنفسهم وأموالهم فبما كسبت أيديهم من الذنوب، ويعفو الله عن كثير.",
         "en": "Whatever calamity befalls people in themselves or their wealth is due to the sins they earned, and Allah pardons much."
       },
@@ -975,7 +975,7 @@
       "explanation": {
         "so": "Qofkii camalkiisa ku doona aakhirada waa loo laba jibbaaraa; qofkii adduunka keliya doonana waa la siiyaa qaybtiisa, aakhiradana qayb kuma leh.",
         "ar": "من أراد بعمله ثواب الآخرة ضوعف له، ومن أراد الدنيا وحدها أُعطي ما قُسم له منها، ولا حظ له في الآخرة.",
-        "en": "Whoever seeks the Hereafter through his deeds has them multiplied; whoever seeks this world alone is given his share of it and has no share in the Hereafter."
+        "en": "Whoever seeks the reward of the Hereafter through his deeds has it multiplied; whoever seeks this world alone is given what was allotted to him of it and has no share in the Hereafter."
       },
       "verses": [
         {
@@ -1048,9 +1048,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:164d6a2ec151c0d3"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:164d6a2ec151c0d3"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:164d6a2ec151c0d3"
+      }
     },
     "history": []
   }

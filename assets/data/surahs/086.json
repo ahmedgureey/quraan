@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "086",
   "number": 86,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 17,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
       "so": "Suuradda At-Taariq waa suurad Makki ah. Waxay ku dhaartaa samada iyo xiddigta iftiinka badan in naf kastaa leedahay ilaaliye qora camalladeeda. Waxay bini-aadamka ugu baaqaysaa inuu ka fiirsado waxa laga abuuray si uu u ogaado in Alle awoodo soo noolayntiisa, waxayna sheegaysaa in Maalinta Qiyaamaha siraha la baadhi doono. Waxay caddaynaysaa in Qur'aanku yahay hadal kala saara oo aan ciyaar ahayn. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الطارق سورة مكية. تقسم بالسماء والنجم الثاقب على أن لكل نفس حافظًا يحفظ عملها، وتدعو الإنسان إلى التأمل في أصل خلقه ليعلم قدرة الله على بعثه، وتخبر أن السرائر تُختبر يوم القيامة، وأن القرآن قول فصل ليس بالهزل. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "At-Tariq is a Makkan Surah. It swears by the sky and the piercing star that every soul has a guardian recording its deeds. It calls man to consider what he was created from, so that he knows Allah can raise him again, and says that secrets will be tested on the Day of Resurrection. It affirms that the Qur'an is a decisive word, not jest. The selected teachings are not a complete list."
+      "en": "At-Tariq is a Makkan Surah. It swears by the sky and the piercing star that every soul has a guardian recording its deeds. It calls man to consider what he was created from, so that he knows Allah can raise him again, and says that secrets will be tested on the Day of Resurrection. It affirms that the Quran is a decisive word, not jest. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -253,7 +253,7 @@
         "en": "Every soul has a guardian recording its deeds"
       },
       "explanation": {
-        "so": "Naf kasta Alle wuxuu u wakiishay malag ilaaliya camalkeeda si loogu xisaabiyo Maalinta Qiyaamaha. al-Sacdi: wuxuu ilaaliyaa camalladeeda wanaagsan iyo kuwa xun, waana loogu abaal marin doonaa.",
+        "so": "Naf kasta Alle wuxuu u wakiishay malag ilaaliya camalkeeda si loogu xisaabiyo. al-Sacdi: wuxuu ilaaliyaa camalladeeda wanaagsan iyo kuwa xun, waana loogu abaal marin doonaa.",
         "ar": "ما من نفس إلا وكّل الله بها ملكًا يحفظ عليها أعمالها للحساب، وقال السعدي: يحفظ أعمالها الصالحة والسيئة وستجازى بها.",
         "en": "For every soul Allah has appointed an angel who keeps its deeds for the reckoning. al-Sa'di: it keeps its good and bad deeds, and the soul will be recompensed for them."
       },
@@ -327,9 +327,9 @@
       "type": "derived_warning",
       "nature": "warning",
       "title": {
-        "so": "Digniin: siraha qalbiga ayaa la muujin doonaa",
+        "so": "Digniin: siraha qalbiga ayaa la muujin doonaa Maalinta Qiyaamaha",
         "ar": "التحذير: السرائر تُكشف يوم القيامة",
-        "en": "Warning: what hearts conceal will be exposed"
+        "en": "Warning: what hearts conceal will be exposed on the Day of Resurrection"
       },
       "explanation": {
         "so": "Maalinta Qiyaamaha waxaa la baadhi doonaa siraha, waxaana la muujin doonaa niyadaha iyo caqiidooyinka qalbiyadu qarinayeen; bini-aadamkuna ma yeelan doono xoog ama gargaare. al-Sacdi: adduunka waxyaabo badan ayaa qarsoon, aakhirana way muuqan doonaan.",
@@ -407,9 +407,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:851fd472238bfdb0"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:851fd472238bfdb0"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:851fd472238bfdb0"
+      }
     },
     "history": []
   }

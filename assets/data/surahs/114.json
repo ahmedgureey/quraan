@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "114",
   "number": 114,
   "names": {
@@ -9,11 +9,11 @@
   },
   "revelation": "makki",
   "ayahCount": 6,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda An-Naas waa suurad Makki ah. Waxay faraysaa in laga magan galo Rabbiga dadka, Boqorka dadka iyo Ilaaha dadka sharka waswaasiyaha dhuunta, kan qalbiyada dadka ku waswaasa, oo ka mid ah jinniga iyo dadka. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda An-Naas waa suurad Makki ah. Waxay faraysaa in laga magan galo Rabbiga dadka, Boqorka dadka iyo Ilaaha dadka sharka waswaasiyaha isqarisa marka Alle la xuso, kan laabaha dadka ku waswaasa, oo ka mid ah jinniga iyo dadka. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الناس سورة مكية. تأمر بالاعتصام برب الناس وملكهم وإلههم من شر الموسوس الذي يختفي عند ذكر الله، ويلقي وسوسته في صدور الناس، وهو من الجن والإنس. والتعاليم المختارة ليست حصرًا لما في السورة.",
       "en": "An-Nas is a Makkan Surah. It commands seeking refuge with the Lord of mankind, the King of mankind and the God of mankind from the evil of the whisperer who withdraws when Allah is remembered, who whispers into people's hearts, and who is from among jinn and humans. The selected teachings are not a complete list."
     },
@@ -128,7 +128,7 @@
         "en": "Seeking refuge with the Lord, King and God of mankind"
       },
       "explanation": {
-        "so": "Aayadda kowaad waxay ku bilaabanaysaa amar ah in la yidhaahdo: waxaan magan galayaa Rabbiga dadka, Boqorka ku tasarrufa arrimahooda, iyo Ilaaha keliya ee xaqa loo caabudo. al-Mukhtasar iyo al-Muyassar: khitaabku waa Rasuulka; al-Sacdi: waa in addoonku ka kaalmaysto oo ka magan galo rabbinimada Alle ee dadka oo dhan.",
+        "so": "Aayadda kowaad waxay ku bilaabanaysaa amar ah in la yidhaahdo: waxaan magan galayaa Rabbiga dadka, Boqorka ku tasarrufa arrimahooda, iyo Ilaaha keliya ee xaqa loo caabudo. al-Mukhtasar iyo al-Muyassar: khitaabku waa Rasuulka; al-Sacdi: waxaa habboon in addoonku kaalmo iyo magangelyo ka raadsado rabbinimada Alle ee dadka oo dhan, isna ku xidho.",
         "ar": "تفتتح الآية الأولى بالأمر بالقول متعوذًا برب الناس، المتصرف في شؤونهم، ومعبودهم بحق لا معبود سواه، وقال المختصر والميسر: الخطاب للرسول، وقال السعدي: فينبغي للعبد أن يستعين ويستعيذ ويعتصم بربوبية الله للناس كلهم.",
         "en": "The first verse opens with a command to say that one seeks refuge with the Lord of mankind, the King who governs their affairs, and their only true God. al-Mukhtasar and al-Muyassar: addressed to the Messenger; al-Sa'di: the servant should seek help and refuge in Allah's lordship over all people."
       },
@@ -359,9 +359,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:18223ed4a2a440c2"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:18223ed4a2a440c2"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:18223ed4a2a440c2"
+      }
     },
     "history": []
   }

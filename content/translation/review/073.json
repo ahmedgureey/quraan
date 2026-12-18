@@ -1,0 +1,306 @@
+{
+  "surah": 73,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "073-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Al-Muzzammil waa suurad Makki ah. Waxay ku bilaabanaysaa amar Nebiga ﷺ loogu jeediyey inuu habeenka salaad u istaago, Qur'aankana si tartiib ah u akhriyo, iyadoo loo diyaarinayo hadal culus. Waxay faraysaa xusidda Alle, isku-dhiibidda iyo samirka, waxayna ka digaysaa caasinimada Rasuulka sidii Fircoon. Aayadda ugu dambaysa ayaa fududaysay qiyaamka habeenka, waxayna mu'miniinta faraysaa salaadda, sakada, bixinta iyo dambi dhaaf weydiisiga. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Muzzammil waa suurad Makki ah. Waxay ku bilaabanaysaa amar Nebiga ﷺ loogu jeediyey inuu habeenka salaad u istaago, Qur'aankana si tartiib ah u akhriyo, iyadoo loo diyaarinayo hadal culus. Waxay faraysaa xusidda Alle, isku-dhiibidda iyo samirka, waxayna ka digaysaa caasinimada Rasuulka sidii Fircoon. Aayadda ugu dambaysa ayaa fududaysay qiyaamka habeenka, waxayna mu'miniinta faraysaa salaadda, sakada, bixinta iyo dambi-dhaaf weydiisiga. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "dambi dhaaf → dambi-dhaaf (glossary G67)"
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Muzzammil is a Makkan Surah. It opens by commanding the Prophet ﷺ to stand in prayer at night and recite the Qur'an in measured tones, in preparation for a weighty word. It commands remembrance, devotion and patience, and warns against disobeying the Messenger as Pharaoh did. Its last verse lightens the night prayer and commands believers to pray, give zakat, spend and seek forgiveness. The selected teachings are not a complete list.",
+          "after": "Al-Muzzammil is a Makkan Surah. It opens by commanding the Prophet ﷺ to stand in prayer at night and recite the Quran in measured tones, in preparation for a weighty word. It commands remembrance, devotion and patience, and warns against disobeying the Messenger as Pharaoh did. Its last verse lightens the night prayer and commands believers to pray, give zakah, spend and seek forgiveness. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran zakat → zakah"
+        }
+      ]
+    },
+    {
+      "claimId": "073-c01",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah knew people could not keep count of the night hours, so He lightened it for them: they are told to pray or recite at night what is easy. al-Sa'di: the principle is that his community follows him in rulings; Allah made it very easy for them.",
+          "after": "Allah knew people could not keep count of the night hours, so He lightened it for them: they are commanded to pray or recite at night what is easy. al-Sa'di: the principle is that his community follows him in rulings; Allah made it very easy for them.",
+          "note": "أُمر → \"commanded\" (glossary §5); \"told to\" understated it."
+        }
+      ]
+    },
+    {
+      "claimId": "073-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Establishing prayer and giving zakat",
+          "after": "Establishing prayer and giving zakah",
+          "note": "zakat → zakah"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to establish the obligatory prayer in its best form and to give the zakat of their wealth.",
+          "after": "Believers are commanded to establish the obligatory prayer in its best form and to give the zakah of their wealth.",
+          "note": "zakat → zakah"
+        }
+      ]
+    },
+    {
+      "claimId": "073-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Bixinta, dambi dhaaf weydiisiga iyo khayrka hore loo diro",
+          "after": "Bixinta, dambi-dhaaf weydiisiga iyo khayrka hore loo diro",
+          "note": "dambi dhaaf → dambi-dhaaf (glossary G67)"
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay hantidooda jidka Alle ku bixiyaan, dambi dhaafna Alle weydiistaan; khayr kasta oo ay naftooda u hormariyaan ajarkiisa ayay Alle agtiisa ka helayaan isagoo ka wanaagsan oo ka weyn.",
+          "after": "Mu'miniinta waxaa la faray inay hantidooda jidka Alle ku bixiyaan, dambi-dhaafna Alle weydiistaan; khayr kasta oo ay naftooda u hormariyaan ajarkiisa ayay Alle agtiisa ka helayaan isagoo ka wanaagsan oo ka weyn.",
+          "note": "dambi dhaaf → dambi-dhaaf (glossary G67)"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to spend of their wealth for Allah's sake and to seek His forgiveness; any good they send ahead they will find rewarded with Allah, better and greater.",
+          "after": "Believers are commanded to spend of their wealth in Allah's cause and to seek His forgiveness; any good they send ahead they will find rewarded with Allah, better and greater.",
+          "note": "في سبيل الله → in Allah's cause (glossary G54)."
+        }
+      ]
+    },
+    {
+      "claimId": "073-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Reciting the Qur'an in measured tones",
+          "after": "Reciting the Quran in measured tones",
+          "note": "Qur'an → Quran"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to recite the Qur'an clearly and unhurriedly. al-Sa'di: measured recitation brings reflection, thought and the stirring of hearts.",
+          "after": "The Prophet ﷺ is commanded to recite the Quran clearly and unhurriedly. al-Sa'di: measured recitation brings reflection, thought and the stirring of hearts.",
+          "note": "Qur'an → Quran أُمر → \"commanded\" (glossary §5); \"told to\" understated it."
+        }
+      ]
+    },
+    {
+      "claimId": "073-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu xuso magaca Rabbigiis, si buuxda isugu dhiibo, oo isaga talo saarto, maxaa yeelay isagu waa Rabbiga bari iyo galbeed. al-Sacdi: waa ka go'idda qalbiga abuurka iyo jacaylka Alle.",
+          "after": "Nebiga ﷺ waxaa la faray inuu Rabbigiis ku xuso noocyada xuska kala duwan, cibaadada daacadda ah isaga ugu go'o, arrimihiisa oo dhanna isaga ku tiirsanaado, maxaa yeelay isagu waa Mulkiilaha bari iyo galbeed. al-Sacdi: ugu go'idda Alle waa in qalbigu ka go'o abuurka oo uu yeesho jacaylkiisa.",
+          "note": "Recast from the Arabic rather than the verse wording."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to remember his Lord's name, devote himself to Him completely and take Him as guardian, Lord of the east and the west. al-Sa'di: devotion means detaching the heart from creation and being filled with love of Allah.",
+          "after": "The Prophet ﷺ is commanded to remember his Lord with all kinds of remembrance, devote himself to Him through sincere worship and rely on Him in all his affairs, for He is the Owner of the east and the west. al-Sa'di: devotion means detaching the heart from created beings and taking on love of Him.",
+          "note": "\"remember his Lord's name ... take Him as guardian\" followed the verse wording; recast from the Arabic (kinds of remembrance, sincere worship, reliance in all affairs)."
+        }
+      ]
+    },
+    {
+      "claimId": "073-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku samro waxa beeniyeyaashu yidhaahdaan, oo uu si wanaagsan uga fogaado. al-Mukhtasar: ka fogaansho aan dhib lahayn; al-Muyassar: ka jeedsasho iyo aargoosi la'aan.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ku samro dhibta beeniyeyaasha, oo uu si wanaagsan uga fogaado. al-Mukhtasar: ka fogaansho aan dhib lahayn; al-Muyassar: ka jeedsasho iyo aargoosi la'aan.",
+          "note": "أذى = harm."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to bear patiently what the deniers say and to withdraw from them graciously. al-Mukhtasar: without harming them; al-Muyassar: turning away and not taking revenge.",
+          "after": "The Prophet ﷺ is commanded to bear patiently the harm of the deniers and to withdraw from them graciously. al-Mukhtasar: without harming them; al-Muyassar: turning away and not taking revenge.",
+          "note": "أذى = harm, not only words. أُمر → \"commanded\" (glossary §5); \"told to\" understated it."
+        }
+      ]
+    },
+    {
+      "claimId": "073-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu u diray Rasuul markhaati ka ah, sidii uu Muuse ugu diray Fircoon; Fircoon wuu caasiyey, waana la qabtay qabasho adag. al-Mukhtasar: ha caasiyina Rasuulkiinna si aanay idiinku dhicin wixii ku dhacay; al-Muyassar: tani waa digniin ka dhan ah caasinimada Rasuulka.",
+          "after": "Alle wuxuu u diray Rasuul markhaati ka ah, sidii uu Muuse ugu diray Fircoon; Fircoon rasuulkii wuu caasiyey, Alle-na wuu ciqaabay ciqaab adag. al-Mukhtasar: ha caasiyina Rasuulkiinna si aanay idiinku dhicin wixii ku dhacay; al-Muyassar: tani waa digniin ka dhan ah caasinimada Rasuulka.",
+          "note": "Follow the Arabic paraphrase."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah sent a messenger as a witness, as He sent Musa to Pharaoh; Pharaoh disobeyed and was seized severely. al-Mukhtasar: so do not disobey your Messenger lest the same befall you; al-Muyassar: this warns against disobeying the Messenger.",
+          "after": "Allah sent a messenger as a witness, as He sent Musa to Pharaoh; Pharaoh disobeyed the messenger, so Allah punished him severely. al-Mukhtasar: so do not disobey your Messenger lest the same befall you; al-Muyassar: this warns against disobeying the Messenger.",
+          "note": "Follow the Arabic paraphrase (Allah punished him) rather than the verse wording."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah sent a messenger as a witness, as He sent Musa to Pharaoh; Pharaoh disobeyed the messenger, so Allah punished him severely. al-Mukhtasar: so do not disobey your Messenger lest the same befall you; al-Muyassar: this warns against disobeying the Messenger.",
+          "after": "Allah sent a messenger as a witness, as He sent Moses to Pharaoh; Pharaoh disobeyed the messenger, so Allah punished him severely. al-Mukhtasar: so do not disobey your Messenger lest the same befall you; al-Muyassar: this warns against disobeying the Messenger.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "English prophet names follow the drafts (Musa) although MULTILINGUAL_GLOSSARY §1 lists Moses; left for the coordinator to unify project-wide."
+  ]
+}

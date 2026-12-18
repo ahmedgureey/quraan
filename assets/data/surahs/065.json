@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "065",
   "number": 65,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "madani",
   "ayahCount": 12,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
       "so": "Suuradda At-Talaaq waa suurad Madani ah. Waxay dejinaysaa xuduudda Alle ee furriinka: waqtigiisa iyo xisaabinta ciddada, in naagta la furay aan gurigeeda laga saarin ciddada gudaheeda, in si wanaagsan loo celiyo ama loo kala tago iyadoo laba markhaati oo caadil ah la goobjoogsiiyo, iyo hoyga iyo masruufka. Waxay ku celcelinaysaa in taqwadu keento ka bixid iyo rizqi aan la filayn. Faahfaahinta xukunnada fiqiga lama soo koobin; culimada ayaa loo celinayaa. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الطلاق سورة مدنية. تبين حدود الله في الطلاق: وقته وإحصاء العدة، وألا تخرج المطلقة من بيتها في العدة، والإمساك بمعروف أو الفراق بمعروف مع إشهاد عدلين، والسكنى والنفقة، وتكرر أن التقوى سبب المخرج والرزق من حيث لا يخطر على البال. ولم تُلخّص تفاصيل الأحكام الفقهية؛ ويُرجع فيها إلى العلماء. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "At-Talaq is a Madinan Surah. It sets Allah's limits for divorce: its timing and counting the waiting period, not expelling the divorced woman from her home during it, retaining or parting honourably with two just witnesses, and housing and maintenance. It repeats that piety brings a way out and provision from unexpected places. Detailed legal rulings are not summarised; scholars are to be consulted. The selected teachings are not a complete list."
+      "en": "At-Talaq is a Madinan Surah. It sets Allah's limits for divorce: its timing and counting the waiting period, not expelling the divorced woman from her home during it, retaining or parting honourably with two just witnesses, and housing and maintenance. It repeats that mindfulness of Allah (taqwa) brings a way out and provision from unexpected places. Detailed legal rulings are not summarised; scholars are to be consulted. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -178,7 +178,7 @@
       "explanation": {
         "so": "Nebiga ﷺ iyo mu'miniinta waxaa la faray in, markay furriin doonaan, ay u furaan waqtiga ciddada, oo ay ciddada xisaabiyaan, Allana ka cabsadaan. al-Sacdi: yaan furriinka loo degdegin marka sababtiisu timaado iyadoo aan amarka Alle la eegin.",
         "ar": "أُمر النبي ﷺ والمؤمنون إذا أرادوا الطلاق أن يطلقوا لعدة النساء، ويحصوا العدة، ويتقوا الله، وقال السعدي: ولا تبادروا بالطلاق من حين يوجد سببه من غير مراعاة لأمر الله.",
-        "en": "The Prophet ﷺ and the believers are commanded, when they intend divorce, to divorce at the proper time for the waiting period, to count the period and to fear Allah. al-Sa'di: do not rush to divorce as soon as a cause appears, without regard to Allah's command."
+        "en": "The Prophet ﷺ and the believers are commanded, when they intend divorce, to divorce at the proper time for the waiting period, to count the period and to be mindful of Allah. al-Sa'di: do not rush to divorce as soon as a cause appears, without regard to Allah's command."
       },
       "verses": [
         {
@@ -334,9 +334,9 @@
         "en": "Housing and maintaining the divorced woman according to means"
       },
       "explanation": {
-        "so": "Ragga waxaa la faray inay naagaha la furay ku hoyiyaan halkay deggan yihiin, iyagoo eegaya awooddooda, oo ay masruufaan kuwa uurka leh ilaa ay dhalaan, kuwa nuujiyana siiyaan ujradooda. Qof walba wuxuu bixiyaa intii Alle siiyey; Alle qofna kama doono wax ka badan intii uu siiyey.",
+        "so": "Ragga waxaa la faray inay naagaha la furay ku hoyiyaan halkay deggan yihiin, iyagoo eegaya awooddooda, oo ay masruufaan kuwa uurka leh ilaa ay dhalaan, kuwa nuujiyana siiyaan ujradooda. Qof walba ha bixiyo intii Alle siiyey; Alle qofna kama doono wax ka badan intii uu siiyey.",
         "ar": "أُمر الأزواج بإسكان المطلقات من وجدهم، والإنفاق على الحوامل حتى يضعن، وإعطاء المرضعات أجورهن، ولينفق كل بحسب ما أعطاه الله، فالله لا يكلف أحدًا فوق ما أعطاه.",
-        "en": "Husbands are commanded to house divorced women where they live, according to their means, to maintain those who are pregnant until they give birth, and to pay those who nurse. Each spends according to what Allah gave him; Allah does not require of anyone more than He has given him."
+        "en": "Husbands are commanded to house divorced women where they live, according to their means, to maintain those who are pregnant until they give birth, and to pay those who nurse. Let each spend according to what Allah gave him; Allah does not require of anyone more than He has given him."
       },
       "verses": [
         {
@@ -456,9 +456,9 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Taqwadu waxay keentaa ka bixid iyo rizqi aan la filayn",
+        "so": "Taqwadu waxay keentaa ka bixid iyo rizqi",
         "ar": "التقوى سبب المخرج والرزق",
-        "en": "Piety brings a way out and unexpected provision"
+        "en": "Mindfulness of Allah brings a way out and provision"
       },
       "explanation": {
         "so": "Qofka Alle ka cabsada oo amarkiisa fuliya, reebabkiisana ka fogaada, Alle wuxuu u yeelaa ka bixid cidhiidhi kasta, wuxuuna rizqi uga keenaa meel aanay maskaxdiisu ku hayn; qofkii arrimihiisa Alle isku halleeya, Alle ayaa ku filan. al-Mukhtasar: dhibka iyo barwaaqadu mid walba qadar buu leeyahay, ma waaraan.",
@@ -542,7 +542,7 @@
       "explanation": {
         "so": "Waxaa la reebay in naagaha la furay laga saaro guryaha ay deggan yihiin ilaa ciddadu dhammaato, iyaguna ha ka bixin, marka laga reebo haddii ay sameeyaan xumaan cad.",
         "ar": "نُهي عن إخراج المطلقات من البيوت التي يسكنّها حتى تنقضي عدتهن، ولا يخرجن بأنفسهن، إلا إذا فعلن فعلة منكرة ظاهرة.",
-        "en": "It is forbidden to expel divorced women from the homes they live in until their waiting period ends, nor should they leave, unless they commit an evident shameful deed."
+        "en": "It is prohibited to expel divorced women from the homes they live in until their waiting period ends, nor should they leave, unless they commit an evident shameful deed."
       },
       "verses": [
         {
@@ -614,14 +614,14 @@
       "type": "explicit_prohibition",
       "nature": "prohibition",
       "title": {
-        "so": "Ha dhibina si aad ugu cidhiidhisaan",
+        "so": "Ha dhibina naagaha la furay si aad ugu cidhiidhisaan",
         "ar": "النهي عن مضارة المطلقات للتضييق عليهن",
-        "en": "Do not harm them in order to constrain them"
+        "en": "Do not harm divorced women in order to constrain them"
       },
       "explanation": {
         "so": "Ragga waxaa laga reebay inay dhibaan naagaha la furay si ay hoyga iyo masruufka ugu cidhiidhiyaan. al-Sacdi: hadal iyo ficil midna, si ay u daalaan oo guriga uga baxaan ciddada ka hor.",
         "ar": "نُهي الأزواج عن مضارة المطلقات في السكنى والنفقة للتضييق عليهن، وقال السعدي: بالقول أو الفعل لأجل أن يمللن فيخرجن قبل تمام العدة.",
-        "en": "Husbands are forbidden to harm divorced women in housing and maintenance in order to constrain them. al-Sa'di: by word or deed, so that they tire and leave before the period ends."
+        "en": "Husbands are prohibited from harming divorced women in housing and maintenance in order to constrain them. al-Sa'di: by word or deed, so that they tire and leave before the period ends."
       },
       "verses": [
         {
@@ -698,7 +698,7 @@
         "en": "Warning against transgressing Allah's limits"
       },
       "explanation": {
-        "so": "Xukunnadaasi waa xuduudda Alle u dejiyey addoomadiisa; qofkii ka gudba naftiisa ayuu dulmiyey oo halaag u horseeday. al-Mukhtasar iyo al-Muyassar: ninka furay ma oga — waxaa laga yaabaa in Alle furiinka kadib keeno wax uusan filayn, oo uu xaaskiisa dib ugu celiyo.",
+        "so": "Xukunnadaasi waa xuduudda Alle u dejiyey addoomadiisa; qofkii ka gudba naftiisa ayuu dulmiyey oo halaag u horseeday. al-Mukhtasar iyo al-Muyassar: ninka furay ma oga — waxaa laga yaabaa in Alle furriinka kadib keeno wax uusan filayn, oo uu xaaskiisa dib ugu celiyo.",
         "ar": "هذه الأحكام حدود الله التي حدّها لعباده، ومن تجاوزها فقد ظلم نفسه وأوردها موارد الهلاك، قال المختصر والميسر: والمطلِّق لا يدري، فقد يقدّر الله بعد الطلاق ما لا يتوقعه فيراجع زوجته.",
         "en": "These rulings are the limits Allah has set for His servants; whoever oversteps them wrongs himself and exposes himself to ruin. al-Mukhtasar and al-Muyassar: the divorcing husband does not know — Allah may bring about after the divorce something he did not expect, so that he takes her back."
       },
@@ -773,9 +773,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:190a62a871d87118"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:190a62a871d87118"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:190a62a871d87118"
+      }
     },
     "history": []
   }

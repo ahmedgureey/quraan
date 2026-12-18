@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "067",
   "number": 67,
   "names": {
@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 30,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -171,12 +171,12 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Nolosha waa imtixaan: ugu camal wanaagsan",
+        "so": "Nolosha waa imtixaan: kee ugu camal wanaagsan",
         "ar": "الحياة ابتلاء: أحسن العمل",
         "en": "Life is a test: who is best in deeds"
       },
       "explanation": {
-        "so": "Alle wuxuu abuuray geerida iyo nolosha si uu dadka u imtixaamo kooda camal wanaagsan. al-Muyassar iyo al-Sacdi: kan ugu daacadsan; al-Sacdi: ugu saxsan. al-Muyassar: aayaddu waxay ku boorrinaysaa adeecaadka, kana celinaysaa dembiyada.",
+        "so": "Alle wuxuu abuuray geerida iyo nolosha si uu dadka u imtixaamo kooda ugu camal wanaagsan. al-Muyassar iyo al-Sacdi: kan ugu daacadsan; al-Sacdi: ugu saxsan. al-Muyassar: aayaddu waxay ku boorrinaysaa adeecaadka, kana celinaysaa dembiyada.",
         "ar": "خلق الله الموت والحياة ليبلو الناس أيهم أحسن عملًا، قال الميسر والسعدي: أخلصه، وزاد السعدي: وأصوبه، وقال الميسر: في الآية ترغيب في الطاعات وزجر عن المعاصي.",
         "en": "Allah created death and life to test people as to who is best in deeds. al-Muyassar and al-Sa'di: the most sincere; al-Sa'di adds: the most correct. al-Muyassar: the verse encourages obedience and deters from sin."
       },
@@ -253,7 +253,7 @@
         "en": "Fearing Allah in private"
       },
       "explanation": {
-        "so": "Kuwa Rabbigood ka cabsada iyagoo aan la arkayn waxay leeyihiin dambi dhaaf iyo ajar weyn. al-Muyassar: ma caasiyaan isagoo dadka indhahooda ka maqan; al-Sacdi: xaaladahooda oo dhan.",
+        "so": "Kuwa Rabbigood ka cabsada iyagoo aan la arkayn waxay leeyihiin dambi-dhaaf iyo ajar weyn. al-Muyassar: ma caasiyaan iyagoo ka maqan indhaha dadka; al-Sacdi: xaaladahooda oo dhan.",
         "ar": "الذين يخافون ربهم في خلواتهم لهم مغفرة لذنوبهم وثواب عظيم، قال الميسر: لا يعصونه وهم غائبون عن أعين الناس، وقال السعدي: في جميع أحوالهم.",
         "en": "Those who fear their Lord in private have their sins forgiven and a great reward. al-Muyassar: they do not disobey Him when hidden from people's eyes; al-Sa'di: in all their states."
       },
@@ -325,7 +325,7 @@
       "type": "derived_guidance",
       "nature": "belief",
       "title": {
-        "so": "Alle wuu og yahay qarsoodiga iyo muuqda",
+        "so": "Alle wuu og yahay qarsoodiga iyo waxa muuqda",
         "ar": "علم الله بالسر والجهر",
         "en": "Allah knows the secret and the open"
       },
@@ -457,7 +457,7 @@
       "explanation": {
         "so": "Alle wuxuu dhulka ka dhigay mid sahlan; dadka waxaa loogu yeedhay inay ku socdaan dhinacyadiisa oo ay cunaan rizqiga uu uga soo saaro, isaga keligiis ayaana loo soo bixi doonaa xisaabta. al-Muyassar iyo al-Sacdi: waxay tilmaamaysaa raadinta rizqiga iyo kasbiga.",
         "ar": "جعل الله الأرض سهلة ممهدة، فدُعي الناس إلى السير في جوانبها والأكل من رزقه الذي يخرجه لهم منها، وإليه وحده البعث للحساب، وقال الميسر والسعدي: فيه طلب الرزق والمكاسب.",
-        "en": "Allah made the earth easy to live on; people are invited to travel its regions and eat from the provision He brings out of it, and to Him alone they will be raised for judgement. al-Muyassar and al-Sa'di: it points to seeking provision and earning."
+        "en": "Allah made the earth easy to live on; people are invited to travel its regions and eat from the provision He brings out of it, and to Him alone they will be raised for the Reckoning. al-Muyassar and al-Sa'di: it points to seeking provision and earning."
       },
       "verses": [
         {
@@ -690,7 +690,7 @@
       "explanation": {
         "so": "Nebiga ﷺ waxaa la faray inuu mushrikiinta xusuusiyo in Alle abuuray oo siiyey maqal, arag iyo qalbi, haddana shukrigoodu yar yahay. al-Sacdi: wuxuu addoomadiisa ugu yeedhayaa shukrigiisa iyo cibaadadiisa keligiis.",
         "ar": "أُمر النبي ﷺ أن يذكّر المشركين بأن الله أنشأهم وجعل لهم السمع والأبصار والقلوب، وأن شكرهم قليل، وقال السعدي: داعيًا عباده إلى شكره وإفراده بالعبادة.",
-        "en": "The Prophet ﷺ is told to remind the polytheists that Allah brought them into being and gave them hearing, sight and hearts, yet their gratitude is little. al-Sa'di: He calls His servants to thank Him and worship Him alone."
+        "en": "The Prophet ﷺ is commanded to remind the polytheists that Allah brought them into being and gave them hearing, sight and hearts, yet their gratitude is little. al-Sa'di: He calls His servants to thank Him and worship Him alone."
       },
       "verses": [
         {
@@ -763,9 +763,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:4273c2ada9eb36c1"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:4273c2ada9eb36c1"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:4273c2ada9eb36c1"
+      }
     },
     "history": []
   }

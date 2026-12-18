@@ -1,0 +1,21 @@
+{
+  "status": "proposed: not approved by a scholar or a native language reviewer",
+  "note": "Machine-checkable part of MULTILINGUAL_GLOSSARY.md. 'avoid' patterns are case-insensitive regular expressions matched on whole words; each hit is reported by scripts/translation_review.dart as a TERMINOLOGY warning. Change only together with MULTILINGUAL_GLOSSARY.md.",
+  "terms": [
+    { "id": "T01", "ar": "الله", "so": "Alle", "en": "Allah", "avoid": { "so": ["Ilaahay", "Eebbe"], "en": [] } },
+    { "id": "T02", "ar": "النبي", "so": "Nebiga", "en": "the Prophet", "avoid": { "so": ["Nabiga", "Nabi"], "en": [] } },
+    { "id": "T03", "ar": "الزكاة", "so": "sakada", "en": "zakah", "avoid": { "so": ["zakaad", "zakada", "sakaad"], "en": ["zakat"] } },
+    { "id": "T04", "ar": "أهل الكتاب", "so": "Ahlul-Kitaabka", "en": "the People of the Book", "avoid": { "so": ["Ehlu-?l?-?Kitaab\\w*", "Ehlul-Kitaab\\w*", "Ahlu-Kitaab\\w*"], "en": [] } },
+    { "id": "T05", "ar": "يوم الدين", "so": "Maalinta Abaal-marinta", "en": "the Day of Judgement", "avoid": { "so": [], "en": ["Judgment"] } },
+    { "id": "T06", "ar": "الكافرون", "so": "gaalada", "en": "the disbelievers", "avoid": { "so": [], "en": ["unbelievers?", "infidels?", "kafirs?"] } },
+    { "id": "T07", "ar": "الصلاة", "so": "salaadda", "en": "prayer", "avoid": { "so": [], "en": ["salat"] } },
+    { "id": "T08", "ar": "القرآن", "so": "Qur'aanka", "en": "the Quran", "avoid": { "so": ["Quraanka", "Qur'aan-ka"], "en": ["Koran", "Qur'an"] } },
+    { "id": "T09", "ar": "الشيطان", "so": "Shaydaanka", "en": "Satan", "avoid": { "so": ["Shaitaan\\w*", "Shaydan\\w*"], "en": ["Shaytan", "Shaitan"] } },
+    { "id": "T10", "ar": "الملائكة", "so": "malaa'igta", "en": "the angels", "avoid": { "so": ["malaa'iko", "malaa'ikta"], "en": [] } },
+    { "id": "T11", "ar": "التوحيد", "so": "tawxiidka", "en": "the oneness of Allah", "avoid": { "so": ["tawhiid\\w*", "towxiid\\w*"], "en": ["tauhid", "tawhid"] } },
+    { "id": "T12", "ar": "الربا", "so": "ribada", "en": "riba (usury)", "avoid": { "so": ["ribaha"], "en": [] } },
+    { "id": "T13", "ar": "سورة", "so": "suurad", "en": "Surah", "avoid": { "so": ["surad\\w*"], "en": ["Sura"] } },
+    { "id": "T14", "ar": "الجنة", "so": "Jannada", "en": "Paradise", "avoid": { "so": [], "en": ["Jannah"] } },
+    { "id": "T15", "ar": "التقوى", "so": "taqwo", "en": "mindfulness of Allah", "avoid": { "so": ["taqwa"], "en": ["piety towards God"] } }
+  ]
+}

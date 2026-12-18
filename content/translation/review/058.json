@@ -1,0 +1,354 @@
+{
+  "surah": 58,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "058-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "style",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Al-Mujaadilah waa suurad Madani ah. Waxay ku bilaabanaysaa haweeneydii Alle u ashkatootay xaaladda ninkeeda, iyo xukunka dhihaarka. Waxay caddaynaysaa in Alle og yahay wada-hadal kasta oo qarsoodi ah, waxayna xaddidaysaa anshaxa wada-hadalka qarsoodiga ah iyo fadhiyada. Waxay ka digaysaa munaafiqiinta dhaarta beenta ah, waxayna kala saaraysaa xisbiga Alle iyo xisbiga Shaydaanka. Faahfaahinta kafaaraadka dhihaarka lama soo koobin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Mujaadilah waa suurad Madani ah. Waxay ku bilaabanaysaa haweeneydii Alle u ashkatootay xaaladda ninkeeda, iyo xukunka dhihaarka. Waxay caddaynaysaa in Alle og yahay wada-hadal kasta oo qarsoodi ah, waxayna dejinaysaa anshaxa wada-hadalka qarsoodiga ah iyo fadhiyada. Waxay ka digaysaa munaafiqiinta iyo dhaartooda beenta ah, waxayna kala saaraysaa xisbiga Alle iyo xisbiga Shaydaanka. Faahfaahinta kafaaraadka dhihaarka lama soo koobin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "تضع = sets ('dejinaysaa'); المنافقين وأيمانهم = the hypocrites AND their oaths."
+        }
+      ]
+    },
+    {
+      "claimId": "058-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Private conversation in goodness and piety",
+          "after": "Private conversation in goodness and mindfulness of Allah",
+          "note": "تقوى → 'mindfulness of Allah' (glossary G62), not 'piety'/'fear'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded, when they talk privately, to talk of goodness and obedience and to fear Allah. al-Sa'di: \"birr\" is a comprehensive name for every good and every act of obedience.",
+          "after": "Believers are commanded, when they talk privately, to talk of goodness and obedience and to be mindful of Allah. al-Sa'di: \"birr\" is a comprehensive name for every good and every act of obedience.",
+          "note": "تقوى → 'mindfulness of Allah' (glossary G62), not 'piety'/'fear'."
+        }
+      ]
+    },
+    {
+      "claimId": "058-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "4-word run shared with 58:11 (those given knowledge, ranks). Not caught by verse_overlap.dart; reviewer to decide."
+        }
+      ]
+    },
+    {
+      "claimId": "058-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Prayer, zakat and obeying Allah and His Messenger",
+          "after": "Prayer, zakah and obeying Allah and His Messenger",
+          "note": "Glossary: 'zakah'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "When Allah relieved the believers of the charity before a private talk with the Prophet ﷺ, they were commanded to establish prayer, give zakat and obey Allah and His Messenger. al-Muyassar: hold firm and keep it up.",
+          "after": "When Allah relieved the believers of the charity before a private talk with the Prophet ﷺ, they were commanded to establish the prayer, give zakah and obey Allah and His Messenger. al-Muyassar: hold firm and keep it up.",
+          "note": "Glossary G51/G52: 'establish the prayer', 'zakah'."
+        }
+      ]
+    },
+    {
+      "claimId": "058-c04",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling",
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Isku halaynta Alle",
+          "after": "Isku-halleynta Alle",
+          "note": "Glossary G64: isku-halleynta Alle."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Wada-hadalka qarsoodiga ah ee dembiga ahi wuxuu ka yimaadaa Shaydaanka si uu mu'miniinta u murugeeyo, mana dhibi karo idanka Alle la'aantii; mu'miniintu Alle keligiis ha isku halleeyaan.",
+          "after": "Wada-hadalka qarsoodiga ah ee dembiga ahi wuxuu ka yimaadaa Shaydaanka si uu mu'miniinta u murugeeyo, mana dhibi karto waxba haddii aanu Alle doonin mooyee; mu'miniintu Alle keligiis ha isku halleeyaan.",
+          "note": "Arabic says 'unless Allah wills' (مشيئة/إرادة); Somali said 'without Allah's permission'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Sinful private talk comes from Satan's prompting, to bring grief to the believers, yet it cannot harm them at all unless Allah wills; the believers should depend on Allah alone.",
+          "after": "Sinful private talk comes from Satan's prompting, to bring grief to the believers, yet it cannot harm them at all unless Allah wills; let the believers rely on Allah alone.",
+          "note": "Arabic jussive فليعتمد = 'let them rely'; 'should' weakened it. Kept in line with the Arabic only; classification question stays with the scholar."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "unresolved_religious",
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Audit scholarQuestion: should the jussive فليعتمد (58:10) make this an explicit_command rather than derived_guidance? Translations now follow the Arabic jussive; a scholar must decide the classification."
+        }
+      ]
+    },
+    {
+      "claimId": "058-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "058-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Wada-hadal qarsoodi ah oo dembi, xadgudub ama caasinimo ah",
+          "after": "Reebidda wada-hadalka qarsoodiga ah ee dembiga, xadgudubka iyo caasinimada",
+          "note": "Explicit prohibition (النهي) but the Somali title did not say anything was prohibited."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are forbidden to talk privately of sin, of aggression against others, or of disobeying the Messenger.",
+          "after": "Believers are prohibited from talking privately of sin, of aggression against others, or of disobeying the Messenger.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "058-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ninka xaaskiisa ku yidhaahda \"waxaad iiga xaaraan tahay sida hooyaday\" wuxuu ku hadlay hadal xun oo been ah; xaaskiisu hooyadiis ma aha. al-Muyassar: wuxuu caasiyey Alle oo ka hor yimid sharciga. Alle wuxuu u dejiyey kafaaraad; faahfaahinteeda culimada ayaa laga weydiiyaa.",
+          "after": "Ninka xaaskiisa ku yidhaahda \"waxaad ii tahay sida dhabarka hooyaday\" wuxuu ku hadlay hadal xun oo been ah; xaaskiisu hooyadiis ma aha. al-Muyassar: wuxuu caasiyey Alle oo ka hor yimid sharciga. Alle wuxuu u dejiyey kafaaraad; faahfaahinteeda culimada ayaa laga weydiiyaa.",
+          "note": "Arabic quotes the zihar formula (like my mother's back); 'xaaraan' was added."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "A man who tells his wife she is forbidden to him like his mother's back has said something repugnant and false; his wife is not his mother. al-Muyassar: such men disobey Allah and break the law. Allah legislated an expiation; its details are for scholars.",
+          "after": "A man who says to his wife, 'You are to me like my mother's back', has said something repugnant and false; his wife is not his mother. al-Muyassar: such men disobey Allah and break the law. Allah legislated an expiation; its details are for scholars.",
+          "note": "Arabic quotes the zihar formula only; 'forbidden to him' was added."
+        }
+      ]
+    },
+    {
+      "claimId": "058-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Shaydaanku wuu ka adkaaday munaafiqiinta oo wuxuu ka illowsiiyey xusidda Alle; iyagu waa xisbiga Shaydaanka, xisbiga Shaydaankuna waa khasaaraha adduun iyo aakhiraba.",
+          "after": "Shaydaanku wuu ka adkaaday munaafiqiinta oo wuxuu ka illowsiiyey xusidda Alle; iyagu waa xisbiga Shaydaanka, xisbiga Shaydaankuna waa khasaarayaasha adduun iyo aakhiraba.",
+          "note": "الخاسرون = the losers (people), not the loss."
+        }
+      ]
+    },
+    {
+      "claimId": "058-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "4-word run shared with 58:16 (turned from the path of Allah). Reviewer to decide."
+        }
+      ]
+    },
+    {
+      "claimId": "058-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: jacaylka iyo saaxiibtinimada kuwa Alle la dagaallama",
+          "after": "Digniin: jacaylka iyo saaxiibtinimada kuwa la cadaawada Alle iyo Rasuulkiisa",
+          "note": "عادى = shows enmity, not 'fights'; Messenger omitted."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against loving and allying with those who oppose Allah",
+          "after": "Warning against loving and allying with those hostile to Allah and His Messenger",
+          "note": "Arabic title includes ورسوله."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qof rumeeya Alle iyo Maalinta Aakhiro lama arko isagoo jecel oo la saaxiib ah kuwa Alle iyo Rasuulkiisa la dagaallama, xataa haddii ay yihiin aabbayaashood ama qaraabadood. al-Mukhtasar: xidhiidhka iimaanku wuu ka sarreeyaa xidhiidh kasta.",
+          "after": "Qof rumeeya Alle iyo Maalinta Aakhiro lama arko isagoo jecel oo la saaxiib ah kuwa la cadaawada Alle iyo Rasuulkiisa, xataa haddii ay yihiin aabbayaashood ama qaraabadood. al-Mukhtasar: xidhiidhka iimaanku wuu ka sarreeyaa xidhiidh kasta.",
+          "note": "عادى = shows enmity, not 'fights'."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

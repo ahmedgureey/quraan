@@ -1,0 +1,229 @@
+{
+  "surah": 65,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "065-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "At-Talaq is a Madinan Surah. It sets Allah's limits for divorce: its timing and counting the waiting period, not expelling the divorced woman from her home during it, retaining or parting honourably with two just witnesses, and housing and maintenance. It repeats that piety brings a way out and provision from unexpected places. Detailed legal rulings are not summarised; scholars are to be consulted. The selected teachings are not a complete list.",
+          "after": "At-Talaq is a Madinan Surah. It sets Allah's limits for divorce: its timing and counting the waiting period, not expelling the divorced woman from her home during it, retaining or parting honourably with two just witnesses, and housing and maintenance. It repeats that mindfulness of Allah (taqwa) brings a way out and provision from unexpected places. Detailed legal rulings are not summarised; scholars are to be consulted. The selected teachings are not a complete list.",
+          "note": "تقوى → 'mindfulness of Allah' (glossary G62), not 'piety'/'fear'."
+        }
+      ]
+    },
+    {
+      "claimId": "065-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ and the believers are commanded, when they intend divorce, to divorce at the proper time for the waiting period, to count the period and to fear Allah. al-Sa'di: do not rush to divorce as soon as a cause appears, without regard to Allah's command.",
+          "after": "The Prophet ﷺ and the believers are commanded, when they intend divorce, to divorce at the proper time for the waiting period, to count the period and to be mindful of Allah. al-Sa'di: do not rush to divorce as soon as a cause appears, without regard to Allah's command.",
+          "note": "تقوى → 'mindfulness of Allah' (glossary G62), not 'piety'/'fear'."
+        }
+      ]
+    },
+    {
+      "claimId": "065-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "065-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ragga waxaa la faray inay naagaha la furay ku hoyiyaan halkay deggan yihiin, iyagoo eegaya awooddooda, oo ay masruufaan kuwa uurka leh ilaa ay dhalaan, kuwa nuujiyana siiyaan ujradooda. Qof walba wuxuu bixiyaa intii Alle siiyey; Alle qofna kama doono wax ka badan intii uu siiyey.",
+          "after": "Ragga waxaa la faray inay naagaha la furay ku hoyiyaan halkay deggan yihiin, iyagoo eegaya awooddooda, oo ay masruufaan kuwa uurka leh ilaa ay dhalaan, kuwa nuujiyana siiyaan ujradooda. Qof walba ha bixiyo intii Alle siiyey; Alle qofna kama doono wax ka badan intii uu siiyey.",
+          "note": "Arabic jussive ولينفق = 'let each spend'; Somali was descriptive."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Husbands are commanded to house divorced women where they live, according to their means, to maintain those who are pregnant until they give birth, and to pay those who nurse. Each spends according to what Allah gave him; Allah does not require of anyone more than He has given him.",
+          "after": "Husbands are commanded to house divorced women where they live, according to their means, to maintain those who are pregnant until they give birth, and to pay those who nurse. Let each spend according to what Allah gave him; Allah does not require of anyone more than He has given him.",
+          "note": "Arabic jussive ولينفق = 'let each spend'; English was descriptive."
+        }
+      ]
+    },
+    {
+      "claimId": "065-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Taqwadu waxay keentaa ka bixid iyo rizqi aan la filayn",
+          "after": "Taqwadu waxay keentaa ka bixid iyo rizqi",
+          "note": "'aan la filayn' is not in the Arabic title (it stays in the explanation)."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Piety brings a way out and unexpected provision",
+          "after": "Mindfulness of Allah brings a way out and provision",
+          "note": "تقوى → 'mindfulness of Allah' (glossary G62), not 'piety'/'fear'. 'unexpected' is not in the Arabic title (it stays in the explanation)."
+        }
+      ]
+    },
+    {
+      "claimId": "065-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "It is forbidden to expel divorced women from the homes they live in until their waiting period ends, nor should they leave, unless they commit an evident shameful deed.",
+          "after": "It is prohibited to expel divorced women from the homes they live in until their waiting period ends, nor should they leave, unless they commit an evident shameful deed.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "065-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ha dhibina si aad ugu cidhiidhisaan",
+          "after": "Ha dhibina naagaha la furay si aad ugu cidhiidhisaan",
+          "note": "Title lacked its object (المطلقات)."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Do not harm them in order to constrain them",
+          "after": "Do not harm divorced women in order to constrain them",
+          "note": "Title lacked its object (المطلقات)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Husbands are forbidden to harm divorced women in housing and maintenance in order to constrain them. al-Sa'di: by word or deed, so that they tire and leave before the period ends.",
+          "after": "Husbands are prohibited from harming divorced women in housing and maintenance in order to constrain them. al-Sa'di: by word or deed, so that they tire and leave before the period ends.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "065-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Xukunnadaasi waa xuduudda Alle u dejiyey addoomadiisa; qofkii ka gudba naftiisa ayuu dulmiyey oo halaag u horseeday. al-Mukhtasar iyo al-Muyassar: ninka furay ma oga — waxaa laga yaabaa in Alle furiinka kadib keeno wax uusan filayn, oo uu xaaskiisa dib ugu celiyo.",
+          "after": "Xukunnadaasi waa xuduudda Alle u dejiyey addoomadiisa; qofkii ka gudba naftiisa ayuu dulmiyey oo halaag u horseeday. al-Mukhtasar iyo al-Muyassar: ninka furay ma oga — waxaa laga yaabaa in Alle furriinka kadib keeno wax uusan filayn, oo uu xaaskiisa dib ugu celiyo.",
+          "note": "Glossary G74: furriinka."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

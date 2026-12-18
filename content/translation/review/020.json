@@ -1,0 +1,263 @@
+{
+  "surah": 20,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "020-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Daahaa waa suurad Makki ah. Waxay sheegaysaa in Qur'aanka aan loo soo dejin si Nebiga ﷺ loo dhibo, ee uu xusuusin u yahay kuwa Alle ka cabsada. Waxay si faahfaahsan uga sheekaynaysaa Muuse: wacyigii Duwaa, u dirista Fircoon, saaxiriintii rumeeyey, iyo ilmihii lo'da. Waxay xusaysaa qisada Aadam iyo Ibliis, waxayna ku dhammaanaysaa amarka samirka iyo salaadda. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Daahaa waa suurad Makki ah. Waxay sheegaysaa in Qur'aanka aan loo soo dejin si Nebiga ﷺ loo dhibo, ee uu xusuusin u yahay kuwa Alle ka cabsada. Waxay si faahfaahsan uga sheekaynaysaa Muuse: wacyigii Duwaa, u dirista Fircoon, saaxiriintii rumeeyey, iyo fitnadii weylka. Waxay xusaysaa qisada Aadam iyo Ibliis, waxayna ku dhammaanaysaa amarka samirka iyo salaadda. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "فتنة العجل = the trial of the calf; 'trial' was missing."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ta-Ha is a Makkan Surah. It states that the Quran was not sent to distress the Prophet ﷺ but as a reminder for those who fear Allah. It tells the story of Musa in detail — the call at Tuwa, the mission to Fir'awn, the magicians' faith and the trial of the calf — recalls Adam and Iblis, and closes with the command to patience and prayer. The selected teachings are not a complete list.",
+          "after": "Ta-Ha is a Makkan Surah. It states that the Quran was not sent to distress the Prophet ﷺ but as a reminder for those who fear Allah. It tells the story of Moses in detail — the call at Tuwa, the mission to Pharaoh, the magicians' faith and the trial of the calf — recalls Adam and Iblis, and closes with the command to patience and prayer. The selected teachings are not a complete list.",
+          "note": "Glossary §1; 'Pharaoh' as used elsewhere."
+        }
+      ]
+    },
+    {
+      "claimId": "020-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Caabud Alle keligiis oo salaadda u ooog xusiddiisa",
+          "after": "Caabud Alle keligiis oo salaadda u oog xusiddiisa",
+          "note": "ooog → oog."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Worship Allah alone and pray to remember Him",
+          "after": "Worship Allah alone and establish the prayer to remember Him",
+          "note": "إقامة الصلاة = establishing the prayer (G51)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah told Musa that there is no god but Him, and commanded him to worship Him alone and establish prayer for His remembrance.",
+          "after": "Allah told Moses that there is no true god but Him, and commanded him to worship Him alone and establish the prayer for His remembrance.",
+          "note": "Moses per glossary; restored 'true' (لا معبود بحق)."
+        }
+      ]
+    },
+    {
+      "claimId": "020-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 6 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "020-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuusan ku degdegin akhriska Qur'aanka ka hor inta wacyigu dhammaado, oo uu yidhaahdo: \"Rabbiyow cilmi ii kordhi.\"",
+          "after": "Nebiga ﷺ waxaa loo diiday inuu ku degdego Qur'aanka ka hor inta aan waxyigiisu dhammaan, waxaana la faray inuu Rabbigiis weydiisto inuu cilmi u kordhiyo.",
+          "note": "نُهي = prohibited (was 'commanded not to'); quoted supplication was a verse translation, now reported speech."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told not to hasten with the Quran before its revelation is complete, and to say: \"My Lord, increase me in knowledge.\"",
+          "after": "The Prophet ﷺ was prohibited from hastening with the Quran before its revelation to him was complete, and commanded to ask his Lord to increase him in knowledge.",
+          "note": "نُهي/أُمر = prohibited/commanded (was 'told'); quoted supplication was a verse translation, now reported speech."
+        }
+      ]
+    },
+    {
+      "claimId": "020-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku samro hadalka beeniyayaasha, uuna Rabbigiis ku tasbiixsado mahaddiisa — ka hor qorrax-soo-baxa iyo ka hor qorrax-dhaca iyo saacadaha habeenka; tafsiirradu waxay ku fasireen salaadaha.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ku samro hadalka beeniyayaasha, uuna Rabbigiis ku tasbiixsado mahaddiisa — ka hor qorrax-soo-baxa iyo ka hor qorrax-dhaca iyo saacadaha habeenka; al-Mukhtasar iyo al-Muyassar waxay ku fasireen salaadaha.",
+          "note": "Arabic attributes this to two named works, not to 'the tafsirs' in general."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is commanded to be patient with what the deniers say and to glorify his Lord with praise before sunrise, before sunset and in the night hours; the tafsirs explain this as the prayers.",
+          "after": "The Prophet ﷺ is commanded to be patient with what the deniers say and to glorify his Lord with praise before sunrise, before sunset and in the night hours; al-Mukhtasar and al-Muyassar explain this as the prayers.",
+          "note": "Arabic attributes this to two named works, not to 'the tafsirs' in general."
+        }
+      ]
+    },
+    {
+      "claimId": "020-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is commanded to enjoin prayer on his family and persevere in it; the good end belongs to the people of taqwa.",
+          "after": "The Prophet ﷺ is commanded to enjoin prayer on his family and persevere in it; the good end belongs to those mindful of Allah (taqwa).",
+          "note": "G62: plain English first."
+        }
+      ]
+    },
+    {
+      "claimId": "020-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "020-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Qofkii ka jeesta xusidda Alle — Kitaabkiisa — wuxuu yeelanayaa nolol cidhiidhi ah, maalinta qiyaamana isagoo indha la' ayaa la soo kicinayaa.",
+          "after": "Qofkii ka jeesta xusidda Alle — Kitaabkiisa — wuxuu yeelanayaa nolol cidhiidhi ah, Maalinta Qiyaamahana isagoo indha la' ayaa la soo kicinayaa.",
+          "note": "G31."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Whoever turns away from Allah's remembrance — His Book — will have a constricted life and be raised blind on the Day of Judgement.",
+          "after": "Whoever turns away from Allah's remembrance — His Book — will have a constricted life and be raised blind on the Day of Resurrection.",
+          "note": "يوم القيامة → Day of Resurrection (G31)."
+        }
+      ]
+    },
+    {
+      "claimId": "020-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": []
+}

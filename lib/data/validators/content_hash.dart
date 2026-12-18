@@ -18,6 +18,31 @@ String contentHash(Map<String, Object?> surahJson) {
   return 'fnv1a64:${_fnv1a64(utf8.encode(canonical))}';
 }
 
+/// Fingerprint of the *canonical* (Arabic) content only: like [contentHash],
+/// but every localized text keeps only its `ar` value. Translations record
+/// it as `sourceHash` (DATA_MODEL.md §5.1); a Somali or English edit does
+/// not change it, an Arabic edit or any change to verses, references,
+/// classification or the item list does. The file format version
+/// (`schemaVersion`) is not part of it.
+String canonicalHash(Map<String, Object?> surahJson) {
+  final reviewable = _reviewable(surahJson)..remove('schemaVersion');
+  final canonical = jsonEncode(_canonical(_arabicOnly(reviewable)));
+  return 'fnv1a64:${_fnv1a64(utf8.encode(canonical))}';
+}
+
+const _languageKeys = {'so', 'ar', 'en'};
+
+Object? _arabicOnly(Object? node) => switch (node) {
+  final Map<String, Object?> m
+      when m.isNotEmpty && _languageKeys.containsAll(m.keys) =>
+    {'ar': m['ar']},
+  final Map<String, Object?> m => {
+    for (final e in m.entries) e.key: _arabicOnly(e.value),
+  },
+  final List<Object?> l => [for (final v in l) _arabicOnly(v)],
+  _ => node,
+};
+
 Map<String, Object?> _reviewable(Map<String, Object?> surah) {
   Object? strip(Object? node, {required bool inReference}) => switch (node) {
     final Map<String, Object?> m => {

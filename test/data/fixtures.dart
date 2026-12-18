@@ -1,11 +1,35 @@
 import 'dart:convert';
 
 import 'package:hanuunkaquraanka/data/validators/content_hash.dart';
+import 'package:hanuunkaquraanka/data/validators/surah_validator.dart';
 
 /// Builders for in-memory content fixtures. Placeholder text only — never
 /// religious content in tests. Reviewer IDs and dates are fictional.
 
-Map<String, Object?> lt(String text) => {'so': text, 'ar': text, 'en': text};
+/// Placeholder text per language: Somali and English keep [text] (Somali
+/// with a suffix, so the two differ), Arabic is a letter-by-letter
+/// transliteration into Arabic script (meaningless, never a real statement),
+/// labelled `مؤقت` when [text] is a labelled placeholder.
+Map<String, Object?> lt(String text) => {
+  'so': '$text so',
+  'ar': arabicPlaceholder(text),
+  'en': text,
+};
+
+String arabicPlaceholder(String text) {
+  final b = StringBuffer();
+  if (ContentValidator.isLabelledPlaceholder(text)) b.write('مؤقت ');
+  for (final c in text.toLowerCase().runes) {
+    if (c >= 0x61 && c <= 0x7a) {
+      b.writeCharCode(0x0628 + (c - 0x61) % 18);
+    } else if (c >= 0x30 && c <= 0x39) {
+      b.writeCharCode(0x0660 + c - 0x30);
+    } else {
+      b.writeCharCode(c);
+    }
+  }
+  return b.toString();
+}
 
 Map<String, Object?> ref({
   String sourceId = 'saadi',
@@ -56,7 +80,7 @@ Map<String, Object?> surah({
   String text = 'Reviewed test text',
   List<Map<String, Object?>>? commands,
   List<Map<String, Object?>>? prohibitions,
-  Object? schemaVersion = 1,
+  Object? schemaVersion = 2,
   int contentVersion = 1,
   List<String>? emptySections,
 }) {
@@ -106,7 +130,7 @@ Map<String, Object?> surah({
           'aiAssisted': false,
           'reviewedBy': null,
           'reviewedAt': null,
-          'translations': {'so': status, 'ar': status, 'en': status},
+          'translations': draftTranslations(s),
         };
   return s;
 }
@@ -122,7 +146,15 @@ Map<String, Object?> approvedRecord(Map<String, Object?> s) {
     'reviewedAt': '2026-12-01',
     'approvedContentVersion': version,
     'approvedContentHash': contentHash(s),
-    'translations': {'so': 'verified', 'ar': 'verified', 'en': 'verified'},
+    'translations': {
+      for (final l in ['so', 'ar', 'en'])
+        l: {
+          'status': 'approved',
+          'aiAssisted': false,
+          'sourceContentVersion': version,
+          'sourceHash': canonicalHash(s),
+        },
+    },
     'history': [
       {
         'date': '2026-11-29',
@@ -132,14 +164,19 @@ Map<String, Object?> approvedRecord(Map<String, Object?> s) {
         'contentVersion': version,
       },
       for (final l in ['so', 'ar', 'en'])
-        {
-          'date': '2026-11-30',
-          'status': 'verified',
-          'reviewerId': 'R-02',
-          'role': 'language_reviewer',
-          'contentVersion': version,
-          'language': l,
-        },
+        for (final step in [
+          'language_reviewed',
+          'meaning_reviewed',
+          'approved',
+        ])
+          {
+            'date': '2026-11-30',
+            'status': step,
+            'reviewerId': 'R-02',
+            'role': 'language_reviewer',
+            'contentVersion': version,
+            'language': l,
+          },
       {
         'date': '2026-12-01',
         'status': 'verified',
@@ -150,6 +187,17 @@ Map<String, Object?> approvedRecord(Map<String, Object?> s) {
     ],
   };
 }
+
+/// Unreviewed translation records linked to the current Arabic of [s].
+Map<String, Object?> draftTranslations(Map<String, Object?> s) => {
+  for (final l in ['so', 'ar', 'en'])
+    l: {
+      'status': 'translated',
+      'aiAssisted': false,
+      'sourceContentVersion': s['contentVersion'],
+      'sourceHash': canonicalHash(s),
+    },
+};
 
 /// Re-signs a verified fixture after a test edits its content, as a real
 /// re-approval would. Use only to build *valid* fixtures.
@@ -167,7 +215,7 @@ Map<String, Object?> indexEntry(Map<String, Object?> s) => {
 };
 
 Map<String, Object?> index(List<Map<String, Object?>> surahs) => {
-  'schemaVersion': 1,
+  'schemaVersion': 2,
   'surahs': [for (final s in surahs) indexEntry(s)],
 };
 
@@ -175,7 +223,7 @@ Map<String, Object?> metadata({
   bool withSample = false,
   bool editions = true,
 }) => {
-  'schemaVersion': 1,
+  'schemaVersion': 2,
   'contentVersion': 'test',
   'languages': ['so', 'ar', 'en'],
   'numberingStandard': 'hafs',
@@ -213,7 +261,7 @@ Map<String, Object?> pendingSurah({int number = 1}) =>
 
 /// Index fixture that also carries `contentStatus`.
 Map<String, Object?> indexWithStatus(List<Map<String, Object?>> surahs) => {
-  'schemaVersion': 1,
+  'schemaVersion': 2,
   'surahs': [
     for (final s in surahs)
       {...indexEntry(s), 'contentStatus': s['contentStatus'] ?? 'available'},

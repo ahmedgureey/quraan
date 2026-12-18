@@ -1,0 +1,366 @@
+{
+  "surah": 37,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "037-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "omitted_qualification",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda As-Saaffaat waa suurad Makki ah. Waxay ku bilaabanaysaa dhaar Alle ku dhaartay malaa'igta in Ilaaha dadku mid yahay. Waxay ka jawaabaysaa kuwa diida soo bixidda, waxay sheegaysaa raacayaasha iyo madaxda oo cadaabka wadaaga, nimcada addoomada daacadda ah, iyo qisooyinka Nuux, Ibraahim (imtixaankii wiilkiisa), Muuse, Haaruun, Ilyaas, Luud iyo Yuunus. Waxay buriyaysaa sheegashada in Alle gabdho leeyahay, waxayna ku dhammaanaysaa tasbiixa Alle iyo salaanta rasuullada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda As-Saaffaat waa suurad Makki ah. Waxay ku bilaabantaa dhaar Alle ku dhaartay malaa'igta in ilaaha dadku mid yahay. Waxay ka jawaabtaa kuwa diida soo bixidda, waxayna sheegtaa raacayaasha iyo kuwa la raacay oo cadaabka wadaaga, nimcada addoomada Alle doortay, iyo qisooyinka Nuux, Ibraahiim iyo imtixaankiisii ahaa inuu wiilkiisa gowraco, Muuse, Haaruun, Ilyaas, Luud iyo Yuunus. Waxay buriysaa sheegashada in Alle gabdho leeyahay, waxayna ku dhammaataa tasbiixa Alle iyo salaanta rasuullada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Restored the nature of Ibrahim's trial (بذبح ابنه); Ibraahiim spelling per glossary §1."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "mistranslation",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "As-Saffat is a Makkan Surah. It opens with Allah swearing by the angels that people's God is One, answers those who deny resurrection, tells how followers and leaders share the punishment, describes the bliss of Allah's sincere servants, and recounts Nuh, Ibrahim and the trial of his son, Musa and Harun, Ilyas, Lut and Yunus. It refutes the claim that Allah has daughters and closes with glorifying Allah and peace upon the messengers. The selected teachings are not a complete list.",
+          "after": "As-Saffat is a Makkan Surah. It opens with Allah swearing by the angels that the deity of people is One, answers those who deny resurrection, tells how followers and those they followed share the punishment, describes the bliss of Allah's chosen servants, and recounts Noah, Abraham and his trial with the sacrifice of his son, Moses and Harun, Ilyas, Lut and Yunus. It refutes the claim that Allah has daughters and closes with glorifying Allah and peace upon the messengers. The selected teachings are not a complete list.",
+          "note": "إله → 'deity' (glossary G03), not 'God'; 'trial of his son' → trial with the sacrifice of his son (بذبح ابنه)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "As-Saffat is a Makkan Surah. It opens with Allah swearing by the angels that the deity of people is One, answers those who deny resurrection, tells how followers and those they followed share the punishment, describes the bliss of Allah's chosen servants, and recounts Noah, Abraham and his trial with the sacrifice of his son, Moses and Harun, Ilyas, Lut and Yunus. It refutes the claim that Allah has daughters and closes with glorifying Allah and peace upon the messengers. The selected teachings are not a complete list.",
+          "after": "As-Saffat is a Makkan Surah. It opens with Allah swearing by the angels that the deity of people is One, answers those who deny resurrection, tells how followers and those they followed share the punishment, describes the bliss of Allah's chosen servants, and recounts Noah, Abraham and his trial with the sacrifice of his son, Moses and Aaron, Ilyas, Lot and Jonah. It refutes the claim that Allah has daughters and closes with glorifying Allah and peace upon the messengers. The selected teachings are not a complete list.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "037-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The true God is One",
+          "after": "The true deity is One",
+          "note": "الإله → 'deity' (glossary G03); 'God' is not used for إله/الله."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah swears by the angels that the true God of people is One, without partner. al-Sa'di: so devote love, fear and hope sincerely to Him.",
+          "after": "Allah swears by the angels that the One whom people rightly worship is One, without partner. al-Sa'di: so devote love, fear and hope sincerely to Him.",
+          "note": "معبود الناس بحق = the one rightly worshipped; avoids 'God'."
+        }
+      ]
+    },
+    {
+      "claimId": "037-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ka shaqee Jannada",
+          "after": "U camal falidda helitaanka Jannada",
+          "note": "Arabic title is nominal (العمل لنيل الجنة); Somali used an imperative."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style",
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kadib markii la sheegay nimcada ehlu-jannada, waxaa la caddeeyey in abaalmarin sidaas oo kale ah ay mudan tahay in loo camal falo; al-Mukhtasar: waa ganacsiga faa'iidada leh.",
+          "after": "Kadib markii la sheegay nimcada dadka Jannada, Alle wuxuu caddeeyey in abaal sidaas oo kale ah ay tahay waxa ay habboon tahay in camal-falayaashu u camal falaan. al-Mukhtasar: tanu waa ganacsiga faa'iidada leh.",
+          "note": "'ehlu-jannada' (calque) → 'dadka Jannada'; ينبغي rendered as 'should/fitting', not 'deserves'."
+        }
+      ]
+    },
+    {
+      "claimId": "037-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ibraahim wuxuu Rabbigiis ugu yimid qalbi ka nadiif ah shirkiga. al-Muyassar: kana nadiif ah aaminaad kasta oo baadil ah iyo dabeecad xun; al-Sacdi: qofkii qalbigiisu nabad qabo, xumaan kasta wuu ka nabad galaa.",
+          "after": "Ibraahiim wuxuu Rabbigiis ugu yimid qalbi ka nadiif ah shirkiga. al-Muyassar: kana nadiif ah aaminaad kasta oo baadil ah iyo dabeecad xun; al-Sacdi: qofkii qalbigiisu nabad qabo, xumaan kasta wuu ka nabad galaa.",
+          "note": "Ibraahiim (glossary §1)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ibrahim came to his Lord with a heart free of shirk. al-Muyassar: free of every false belief and blameworthy trait; al-Sa'di: when a servant's heart is sound, he is safe from every evil.",
+          "after": "Abraham came to his Lord with a heart free of shirk. al-Muyassar: free of every false belief and blameworthy trait; al-Sa'di: when a servant's heart is sound, he is safe from every evil.",
+          "note": "Glossary: Ibrahim→Abraham."
+        }
+      ]
+    },
+    {
+      "claimId": "037-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ibraahim iyo wiilkiisa Ismaaciil waxay isu dhiibeen amarkii Alle ee imtixaanka weyn ahaa; Alle wuu badbaadiyey, wuxuuna sheegay inuu sidaas ku abaalmariyo samafalayaasha, isagoo ka saara dhibaatooyinka.",
+          "after": "Ibraahiim iyo wiilkiisa Ismaaciil waxay isu dhiibeen amarkii Alle ee imtixaanka weyn ahaa; Alle labadoodaba wuu badbaadiyey, wuxuuna sheegay inuu sidaas ku abaal mariyo samafalayaasha, isagoo ka saara dhibaatooyinka.",
+          "note": "Ibraahiim spelling; 'saved them both' (نجّاهما)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ibrahim and his son Isma'il submitted to Allah's command in a great trial; Allah delivered them and states that this is how He rewards those who do good, by delivering them from hardship.",
+          "after": "Abraham and his son Isma'il submitted to Allah's command in a great trial; Allah delivered them and states that this is how He rewards those who do good, by delivering them from hardship.",
+          "note": "Glossary: Ibrahim→Abraham."
+        }
+      ]
+    },
+    {
+      "claimId": "037-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Yuunus haddii aanu ahaan lahayn mid badan tasbiixa iyo cibaadada ka hor dhibaatada iyo intii uu kalluunka caloosha ku jiray, halkaas ayuu ku hadhi lahaa. al-Sacdi: sidaas ayuu Alle u badbaadiyaa mu'miniinta marka ay dhibaato ku dhacdo.",
+          "after": "Yuunus haddii aanu ahaan lahayn mid badan tasbiixa iyo cibaadada ka hor dhibaatada iyo intii uu kalluunka caloosha ku jiray, halkaas ayuu ku hadhi lahaa ilaa Maalinta soo bixidda. al-Sacdi: sidaas ayuu Alle u badbaadiyaa mu'miniinta marka ay dhibaato ku dhacaan.",
+          "note": "Restored 'until the Day of Resurrection' (إلى يوم البعث)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Had Yunus not been one who often glorified and worshipped Allah before his ordeal and inside the whale, he would have remained there until the Day of Resurrection. al-Sa'di: likewise Allah saves the believers when they fall into hardship.",
+          "after": "Had Jonah not been one who often glorified and worshipped Allah before his ordeal and inside the whale, he would have remained there until the Day of Resurrection. al-Sa'di: likewise Allah saves the believers when they fall into hardship.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "037-c06",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuraddu waxay ku dhammaanaysaa in Alle laga nazaaheeyo waxa mushrikiintu ku tilmaamaan, salaan la dhigo rasuullada, ammaantuna oo dhami Alle tahay.",
+          "after": "Suuraddu waxay ku dhammaataa in Alle laga nasahnaysiiyo waxa mushrikiintu ku tilmaamaan, salaan rasuullada loo diro, iyo in ammaanta oo dhami ay u sugnaato Alle, Rabbiga caalamka.",
+          "note": "تنزيه → 'nasahnaysiin' (glossary G59); restored 'Lord of the worlds'."
+        }
+      ]
+    },
+    {
+      "claimId": "037-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Warning against arrogance towards tawhid",
+          "after": "Warning against arrogance towards the oneness of Allah",
+          "note": "التوحيد → 'the oneness of Allah' (glossary G04)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "When the polytheists were called to tawhid and to abandon what contradicts it, they were too proud to accept it and looked down on the one who brought it.",
+          "after": "When the polytheists were called to the oneness of Allah (tawheed) and to abandon what contradicts it, they were too proud to accept it and looked down on the one who brought it.",
+          "note": "Glossary G04: 'oneness of Allah', 'tawheed' spelling."
+        }
+      ]
+    },
+    {
+      "claimId": "037-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: raacidda indha-la'aanta ah ee awoowayaasha",
+          "after": "Digniin: indho la'aan u raacidda aabbayaasha baadiga ah",
+          "note": "Restored 'misguided' (الضالين)."
+        }
+      ]
+    },
+    {
+      "claimId": "037-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: raacaha iyo la raacaha cadaabka way wadaagaan",
+          "after": "Raacayaasha iyo kuwa la raacay cadaabka way wadaagaan",
+          "note": "Arabic title is a statement without 'warning'."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning: followers and leaders share the punishment",
+          "after": "Followers and those they followed share the punishment",
+          "note": "Arabic title is a statement without 'warning'."
+        }
+      ]
+    },
+    {
+      "claimId": "037-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": [
+    "English keeps transliterated Harun, Ilyas, Lut and Yunus (not listed in glossary §1) beside glossary forms Noah, Abraham, Moses; the coordinator should decide whether to add English forms (Aaron, Elijah, Lot, Jonah) to the glossary."
+  ]
+}

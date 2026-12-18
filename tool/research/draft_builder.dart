@@ -11,6 +11,8 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:hanuunkaquraanka/data/models/content_metadata.dart';
+
 const _quranComSlug = {
   'saadi': 'ar-tafseer-al-saddi',
   'ibn-kathir': 'ar-tafsir-ibn-kathir',
@@ -119,7 +121,7 @@ void writeDrafts(String root, List<Draft> drafts) {
     final file = File('$root/surahs/$id.json');
     final old = jsonDecode(file.readAsStringSync()) as Map<String, Object?>;
     final out = <String, Object?>{
-      'schemaVersion': 1,
+      'schemaVersion': kContentSchemaVersion,
       'id': old['id'],
       'number': old['number'],
       'names': old['names'],
@@ -140,7 +142,11 @@ void writeDrafts(String root, List<Draft> drafts) {
         'reviewedAt': null,
         'approvedContentVersion': null,
         'approvedContentHash': null,
-        'translations': {'so': 'draft', 'ar': 'draft', 'en': 'draft'},
+        // Stamped with the Arabic source link by translation_link.dart.
+        'translations': {
+          for (final l in ['so', 'ar', 'en'])
+            l: {'status': 'translated', 'aiAssisted': true},
+        },
         'history': <Object>[],
       },
     };

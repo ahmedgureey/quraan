@@ -1,0 +1,161 @@
+{
+  "surah": 15,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "015-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Hijr is a Makkan Surah. It affirms that Allah preserves the Quran, tells of Adam's creation, Iblis's refusal and his vow to mislead people — and that he has no power over Allah's sincere servants — and recounts Ibrahim's guests, the people of Lut and the people of al-Hijr. It closes with the command to glorify Allah, pray and worship until death. The selected teachings are not a complete list.",
+          "after": "Al-Hijr is a Makkan Surah. It affirms that Allah preserves the Quran, tells of Adam's creation, Iblis's refusal and his vow to mislead people — and that he has no power over Allah's sincere servants — and recounts Abraham's guests, the people of Lut and the people of al-Hijr. It closes with the command to glorify Allah, pray and worship until death. The selected teachings are not a complete list.",
+          "note": "Glossary §1."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Hijr is a Makkan Surah. It affirms that Allah preserves the Quran, tells of Adam's creation, Iblis's refusal and his vow to mislead people — and that he has no power over Allah's sincere servants — and recounts Abraham's guests, the people of Lut and the people of al-Hijr. It closes with the command to glorify Allah, pray and worship until death. The selected teachings are not a complete list.",
+          "after": "Al-Hijr is a Makkan Surah. It affirms that Allah preserves the Quran, tells of Adam's creation, Iblis's refusal and his vow to mislead people — and that he has no power over Allah's sincere servants — and recounts Abraham's guests, the people of Lot and the people of al-Hijr. It closes with the command to glorify Allah, pray and worship until death. The selected teachings are not a complete list.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "015-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuxuu Rasuulka ﷺ faray inuu addoommada u sheego inuu yahay dambi dhaafe naxariista kuwa toobad keena, ciqaabtiisuna tahay ciqaab xanuun badan.",
+          "after": "Alle wuxuu Rasuulka ﷺ faray inuu addoommada u sheego inuu yahay Dambi-dhaafe, Naxariis badan u leh kuwa toobad keena, iyo in ciqaabtiisu tahay ciqaab xanuun badan.",
+          "note": "Garbled phrase 'dambi dhaafe naxariista'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah told the Messenger ﷺ to inform His servants that He is the Forgiving, the Merciful to those who repent, and that His punishment is the painful punishment.",
+          "after": "Allah commanded the Messenger ﷺ to inform His servants that He is the Forgiving, the Merciful to those who repent, and that His punishment is the painful punishment.",
+          "note": "أمر = commanded (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "015-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Messenger ﷺ is commanded to glorify and praise his Lord, be among those who prostrate, and worship his Lord until certainty — death — comes; this expands the chest (al-Sa'di).",
+          "after": "The Messenger ﷺ is commanded to glorify and praise his Lord, be among those who prostrate, and worship his Lord until certainty — death — comes; this brings ease to the heart (al-Sa'di).",
+          "note": "يشرح الصدر is an idiom; literal 'expands the chest' misleads in English."
+        }
+      ]
+    },
+    {
+      "claimId": "015-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ibrahim said that only those who stray from Allah's straight path despair of His mercy.",
+          "after": "Abraham said that only those who stray from Allah's straight path despair of His mercy.",
+          "note": "Glossary §1."
+        }
+      ]
+    },
+    {
+      "claimId": "015-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Rasuulka ﷺ waxaa loo diiday inuu indhihiisa u fidiyo raaxada dhammaanaysa ee la siiyey kooxo gaalo ah, iyo inuu ka murugoodo; waxaa la faray inuu mu'miniinta u is-hoosaysiiyo.",
+          "after": "Rasuulka ﷺ waxaa loo diiday inuu indhihiisa u fidiyo raaxada la siiyey kooxo gaalo ah, iyo inuu ka murugoodo; waxaa la faray inuu mu'miniinta u is-hoosaysiiyo.",
+          "note": "'dhammaanaysa' (passing) is not in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation",
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Messenger ﷺ is forbidden to long for the passing enjoyment given to some disbelievers or to grieve over them, and is told to be humble towards the believers.",
+          "after": "The Messenger ﷺ is forbidden to cast longing eyes on the enjoyment given to some kinds of disbelievers or to grieve over them, and is commanded to be humble towards the believers.",
+          "note": "'passing' not in the Arabic; أُمر = commanded, not 'told'."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

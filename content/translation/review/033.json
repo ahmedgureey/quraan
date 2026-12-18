@@ -1,0 +1,569 @@
+{
+  "surah": 33,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "033-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "added_interpretation",
+            "omitted_qualification",
+            "terminology",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Axzaab waa suurad Madani ah. Waxay ku bilaabanaysaa amarka taqwada iyo ku tala-saarashada Alle. Waxay buriyaysaa caadooyinkii jaahiliyadda ee ilmo-korsashada iyo dhihaarka, waxay sheegaysaa dagaalkii Axzaabta (Khandaqa) iyo imtixaankii mu'miniinta iyo munaafiqiinta, Nebiga ﷺ in uu yahay tusaale wanaagsan, xukunno ku saabsan xaasaska Nebiga, xusidda Alle, salaadda Nebiga, iyo amaanada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Axzaab waa suurad Madani ah. Waxay ku bilaabantaa amarka taqwada iyo ku tala-saarashada Alle. Waxay buriysaa caadooyinkii jaahiliyadda ee ilmo-korsashada iyo dhihaarka, waxayna sheegtaa dagaalkii Axzaabta iyo imtixaankii mu'miniinta ku dhacay iyo sida xaqiiqada munaafiqiinta loo kashifay. Waxay caddaynaysaa in Rasuulka ﷺ uu yahay tusaale wanaagsan, waxay dejinaysaa xukunno gaar u ah xaasaska Nebiga ﷺ, waxay amraysaa xusidda Alle iyo ku salligidda Nebiga ﷺ, waxayna ku dhammaanaysaa weynaanta amaanada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Removed added '(Khandaqa)'; restored 'exposure' of the hypocrites, 'command' to remember Allah, 'closes with the greatness' of the Trust; النبي/الرسول rendered per Arabic with ﷺ; 'salaadda Nebiga' (ambiguous) → 'ku salligidda Nebiga'."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "mistranslation",
+            "added_interpretation",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Ahzab is a Madinan Surah. It opens with the command to fear Allah and rely on Him, abolishes the pre-Islamic customs of adoption and zihar, recounts the Battle of the Confederates (the Trench) as a test that exposed the hypocrites, presents the Messenger ﷺ as the best example, sets rulings specific to the Prophet's wives, commands remembering Allah and sending blessings on the Prophet ﷺ, and closes with the weight of the Trust. The selected teachings are not a complete list.",
+          "after": "Al-Ahzab is a Madinan Surah. It opens with the command to be mindful of Allah (taqwa) and rely on Him, abolishes the pre-Islamic customs of adoption and zihar, recounts the Battle of the Confederates with the testing of the believers and the exposure of the hypocrites, presents the Messenger ﷺ as an excellent example, sets rulings specific to the wives of the Prophet ﷺ, commands remembering Allah and sending blessings on the Prophet ﷺ, and closes with the weight of the Trust. The selected teachings are not a complete list.",
+          "note": "Arabic says 'an excellent example' (قدوة حسنة), not 'the best'; removed added '(the Trench)'; restored testing of the believers; التقوى → mindfulness; ﷺ after 'the Prophet'."
+        }
+      ]
+    },
+    {
+      "claimId": "033-c01",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Piety, following revelation and relying on Allah",
+          "after": "Mindfulness of Allah, following revelation and reliance on Him",
+          "note": "التقوى → 'mindfulness of Allah' (glossary G62), not 'piety'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is commanded to hold firm to fearing Allah, follow what is revealed to him and rely on Allah alone. al-Mukhtasar: he and those with him; al-Muyassar: let the believers follow his example in this.",
+          "after": "The Prophet ﷺ is commanded to hold firm to mindfulness of Allah, follow what is revealed to him and rely on Allah alone. al-Mukhtasar: he and those with him; al-Muyassar: let the believers follow his example in this.",
+          "note": "تقوى الله → 'mindfulness of Allah', not 'fearing Allah'."
+        }
+      ]
+    },
+    {
+      "claimId": "033-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Rasuulka oo tusaale laga dhigto",
+          "after": "Rasuulka ﷺ oo tusaale laga dhigto",
+          "note": "Added ﷺ as in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Taking the Messenger as the example",
+          "after": "Taking the Messenger ﷺ as the example",
+          "note": "Added ﷺ as in the Arabic."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Rasuulka ﷺ hadalkiisa, ficilkiisa iyo xaaladihiisa waxaa ku jira tusaale wanaagsan. Waxaa ku dayda qofka rajeeya Alle iyo maalinta aakhiro, Allena badi xusa. al-Muyassar: sunnadiisa ku dhega.",
+          "after": "Rasuulka ﷺ hadalkiisa, ficilkiisa iyo xaaladihiisa waxaa ku jira tusaale wanaagsan. Waxaa ku dayda qofka rajeeya Alle iyo Maalinta Aakhiro, Allena badi xusa. al-Muyassar: sunnadiisa ku dhega.",
+          "note": "اليوم الآخر → 'Maalinta Aakhiro' (glossary G33)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "033-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah praises believers who were true to their covenant with Him to stand firm and be patient in fighting, and did not change, unlike the hypocrites who broke theirs; a covenant with Allah will be asked about.",
+          "after": "Allah praises believers who were true to their covenant with Him to stand firm and be patient in jihad, and did not change, unlike the hypocrites who broke theirs; a covenant with Allah will be asked about.",
+          "note": "Arabic says الجهاد; glossary G71: translate the word used ('jihad', not 'fighting')."
+        }
+      ]
+    },
+    {
+      "claimId": "033-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style",
+            "grammar",
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay ilmaha ay korsadeen u abtiriyaan aabbayaashood dhabta ah; haddii aan la aqoon, waa walaalahood diinta. Dembi kuma aha qaladka, waxaa lagu qabtaa wixii loo ula kacay.",
+          "after": "Mu'miniinta waxaa la faray inay ilmaha ay korsadeen u abtiriyaan aabbayaashood dhabta ah; haddii aan aabbayaashood la aqoon, waa walaalahood xagga diinta. Waxa si qalad ah loo sameeyo dambi kuma jiro; dambigu wuxuu ku jiraa waxa si ula kac ah loo sameeyo.",
+          "note": "Clearer Somali for the no-sin-in-error clause; dembi → dambi."
+        }
+      ]
+    },
+    {
+      "claimId": "033-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "033-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "033-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Marka nin furo haweeney uu meher la galay ka hor galmada, cido ma saarna; waxaa la faray inuu siiyo hadiyad (mutco) awooddiisa qiyaasteed, si wanaagsanna u sii daayo iyadoo aan dhib loo geysan.",
+          "after": "Marka nin furo haweeney uu meher la galay ka hor galmada, cido ma saarna. Waxaa la faray in la siiyo hadiyad (mutco) oo xoolo ah oo awoodda qiyaasteeda ah, si loogu qalbi qaboojiyo, iyo in si wanaagsan loo sii daayo iyadoo aan dhib loo geysan.",
+          "note": "Arabic gives the purpose 'to console her' (جبرًا لخاطرها) and says the gift is wealth; Somali omitted it."
+        }
+      ]
+    },
+    {
+      "claimId": "033-c08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuxuu Nebiga ku ammaanaa malaa'igta agtooda, malaa'igtuna way u duceeyaan. Mu'miniinta waxaa la faray inay ku salliyaan oo salaamaan. al-Sacdi: waa la sharciyeeyey waqti kasta, culimo badanna salaadda dhexdeeda bay ku waajibiyeen.",
+          "after": "Alle wuxuu Nebiga ﷺ ku ammaanaa malaa'igta agtooda, malaa'igtuna way u duceeyaan. Mu'miniinta waxaa la faray inay ku salliyaan oo salaamaan. al-Sacdi: waa la sharciyeeyey waqti kasta, culimo badanna salaadda dhexdeeda bay ku waajibiyeen.",
+          "note": "Added ﷺ after Nebiga as in the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "033-c09",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Haweenka mu'miniinta ah iyo jilbaabka",
+          "after": "Haweenka mu'miniinta ah oo jilbaabka isku soo dejiya",
+          "note": "Arabic title names the act (إدناء الجلابيب); Somali title only named the garment."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu xaasaskiisa, gabdhihiisa iyo haweenka mu'miniinta ah ku amro inay jilbaabkooda isku soo dhoweeyaan si ay u asturnaadaan oo aan loo dhibin. al-Muyassar iyo al-Sacdi: wejiga, laabta iyo madaxa; al-Mukhtasar: si aan cawro u muuqan, wejiga ma xusin.",
+          "after": "Nebiga ﷺ waxaa la faray inuu xaasaskiisa, gabdhihiisa iyo haweenka mu'miniinta ah ku amro inay jilbaabkooda isku soo dejiyaan si ay u asturnaadaan oo aan loo dhibin. al-Muyassar iyo al-Sacdi waxay xuseen asturidda wejiga, laabta iyo madaxa; al-Mukhtasar: si aan cawro u muuqan, wejigana ma xusin.",
+          "note": "Arabic says the two Tafsir works mention covering the face, chest and head; Somali listed body parts without 'covering'."
+        }
+      ]
+    },
+    {
+      "claimId": "033-c10",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Piety and right speech",
+          "after": "Mindfulness of Allah and right speech",
+          "note": "التقوى → mindfulness of Allah."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to fear Allah and to speak words that are upright and truthful, free of lies; Allah promises to set their deeds right and forgive their sins.",
+          "after": "Believers are commanded to be mindful of Allah and to speak words that are upright and truthful, free of lies; Allah promises to set their deeds right and forgive their sins.",
+          "note": "تقوى الله → 'be mindful of Allah'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan oo ay ku hadlaan hadal toosan oo run ah; Alle wuxuu u hagaajinayaa camalkooda, dembiyadoodana wuu u dhaafayaa.",
+          "after": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan oo ay ku hadlaan hadal toosan oo run ah; Alle wuxuu u hagaajinayaa camalkooda, dambiyadoodana wuu u dhaafayaa.",
+          "note": "Glossary: dembi→dambi."
+        }
+      ]
+    },
+    {
+      "claimId": "033-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Item is derived_warning but the Arabic words it as a direct prohibition (نُهي النبي). Translations follow the Arabic; a scholar should decide the type or the wording."
+        }
+      ]
+    },
+    {
+      "claimId": "033-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa Alle iyo Rasuulkiisa ku dhiba hadal ama ficil, Alle wuu ka fogeeyey naxariistiisa adduun iyo aakhiraba, wuxuuna u diyaariyey cadaab dulli ah. al-Muyassar: dhibidda Alle waxaa ka mid ah shirkiga iyo dembiyada.",
+          "after": "Kuwa Alle iyo Rasuulkiisa ku dhiba hadal ama ficil, Alle wuu ka fogeeyey naxariistiisa adduun iyo aakhiraba, wuxuuna aakhirada ugu diyaariyey cadaab dulli ah. al-Muyassar: dhibidda Alle waxaa ka mid ah shirkiga iyo dambiyada.",
+          "note": "Restored 'in the Hereafter' for the prepared punishment."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah states that those who offend Him and His Messenger in word or deed are distanced from His mercy in this world and the next and face a humiliating punishment. al-Muyassar: offending Allah includes shirk and sins.",
+          "after": "Allah states that whoever offends Him or His Messenger in word or deed is banished from His mercy in this world and the next, and that He has prepared for them in the Hereafter a humiliating punishment. al-Muyassar: offending Allah includes shirk and sins.",
+          "note": "Restored 'prepared ... in the Hereafter'; طرده → 'banished'."
+        }
+      ]
+    },
+    {
+      "claimId": "033-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Kuwa mu'miniinta iyo mu'minaadka ku dhiba hadal ama ficil iyagoon wax gefin, waxay qaateen been abuur iyo dembi cad.",
+          "after": "Kuwa mu'miniinta iyo mu'minaadka ku dhiba hadal ama ficil iyagoon wax gefin, waxay qaateen been abuur iyo dambi cad.",
+          "note": "Glossary: dembi→dambi."
+        }
+      ]
+    },
+    {
+      "claimId": "033-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Do not harm the Messenger as Musa was harmed",
+          "after": "Do not harm the Messenger as Moses was harmed",
+          "note": "Glossary §1: English prophet name 'Moses'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are forbidden to harm their Messenger and to be like those who harmed Musa, whom Allah cleared of what they said.",
+          "after": "Believers are forbidden to harm their Messenger and to be like those who harmed Moses, whom Allah cleared of what they said.",
+          "note": "Glossary: Musa→Moses."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 7 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "033-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ehlu-naarku waxay sheegi doonaan inay adeeceen madaxdoodii iyo waaweynahoodii oo lumiyey. al-Muyassar: adeecidda cid kale oo lagaga horyimaado amarka Alle iyo Rasuulkiisa waxay keentaa cadhada Alle, raacaha iyo la raacaana cadaabka way wadaagaan.",
+          "after": "Dadka Naarta waxay ku doodi doonaan inay adeeceen madaxdoodii iyo waaweynahoodii oo lumiyey. al-Muyassar: adeecidda cid kale oo lagaga horyimaado amarka Alle iyo Rasuulkiisa waxay keentaa cadhada Alle, raacaha iyo la raacaana cadaabka way wadaagaan.",
+          "note": "'Ehlu-naarku' is an Arabic calque; plain Somali 'Dadka Naarta'; يحتج → 'ku doodi doonaan'."
+        }
+      ]
+    },
+    {
+      "claimId": "033-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Munaafiqiintu waxay jebiyeen ballankii ay Alle la galeen; waxaa loo sheegay in ka cararku aanu ka celin doonin dhimasho, maadaama ajalladu go'an yihiin.",
+          "after": "Munaafiqiintu waxay jebiyeen ballankii ay Alle la galeen. Waxaa loo sheegay in ka cararka dagaalka, iyagoo ka baqaya inay dhintaan ama la dilo, aanu waxba u tari doonin, maadaama ajalladu go'an yihiin.",
+          "note": "Arabic: fleeing from fighting for fear of death or being killed will not benefit them; Somali dropped 'fighting' and 'being killed'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The hypocrites broke their pledge to Allah; they were told that fleeing would not save them from death or killing, since lifespans are decreed.",
+          "after": "The hypocrites broke their pledge to Allah; Allah told them that fleeing from fighting for fear of dying or being killed would not benefit them, since lifespans are decreed.",
+          "note": "Restored 'from fighting' and 'for fear of'."
+        }
+      ]
+    },
+    {
+      "claimId": "033-p07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: khiyaanada amaanada",
+          "after": "Digniin: dayacidda amaanada",
+          "note": "Arabic تضييع = neglecting/squandering, not 'khiyaano' (betrayal)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Amaanada — fulinta amarrada iyo ka fogaanshaha reebabka — waxaa la soo bandhigay samooyinka, dhulka iyo buuraha, way ka cabsadeen; insaanka ayaa qaatay, wuxuuna ahaa mid naftiisa dulmiya oo jaahil ah.",
+          "after": "Alle wuxuu amaanada — oo ah fulinta amarrada iyo ka fogaanshaha reebabka — u bandhigay samooyinka, dhulka iyo buuraha; way diideen inay qaadaan oo way ka cabsadeen. Insaanka ayaa qaatay, wuxuuna ahaa mid naftiisa dulmiya oo jaahil ah.",
+          "note": "Somali dropped that they refused to bear it (فأبين حملها)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "English prophet names follow glossary §1 (Moses). Somali 'taqwada' kept for التقوى (glossary G62 base 'taqwo')."
+  ]
+}

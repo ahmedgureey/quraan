@@ -21,8 +21,8 @@ Every step is recorded in the Surah file's `verification.history`. The validator
 | `author` | Content writer (may use AI per CONTENT_GUIDELINES.md §12) | Selects candidate teachings, writes the Arabic master and drafts, adds verses and references | `draft` |
 | `source_checker` | Person able to read the Arabic Tafsir works | Opens each cited source and edition; confirms the verse numbers, that the source says what the item says, the explicit/derived classification, and fills `location` | `under_review`, `revision_required` |
 | `scholar` | Qualified scholar of Tafsir approved by the owner | Reviews meaning, selection, classification, nature, flags, wording and context; gives final approval | `revision_required`, `verified` |
-| `translator` | Somali or English translator | Writes or corrects the Somali/English text from the Arabic master | `draft`, `under_review` for their language |
-| `language_reviewer` | Bilingual reviewer (Arabic plus Somali or English) | Checks that the translation matches the Arabic master and uses the glossary | `revision_required`, `verified` for their language |
+| `translator` | Somali or English translator | Writes or corrects the Somali/English text from the Arabic master | `translated` for their language |
+| `language_reviewer` | Bilingual reviewer (Arabic plus Somali or English) | Checks language and terminology; if qualified, also that the meaning matches the Arabic master | `language_reviewed`, `meaning_reviewed`, `approved` for their language (§14) |
 
 Rules:
 - **Separation of duties:** the scholar who approves a version must not be its author (validator: `SELF_APPROVAL`). Preferably the source checker is not the author either.
@@ -49,7 +49,7 @@ placeholder → draft → under_review → verified
 verified → draft (any change; see §9)
 ```
 
-Status exists at three levels: the Surah (`verification.status`), each translation (`verification.translations.<lang>`), and each teaching and reference (`verification.status` / `status`). A verified Surah requires every level to be verified.
+Status exists at three levels: the Surah (`verification.status`), each translation (`verification.translations.<lang>.status`, its own five states, §14), and each teaching and reference (`verification.status` / `status`). A verified Surah requires every level to be verified.
 
 ## 4. Procedure for one Surah
 
@@ -61,10 +61,10 @@ Status exists at three levels: the Surah (`verification.status`), each translati
 4. **Scholar review (scholar).** Review against CONTENT_REVIEW_CHECKLIST.md §C.
    - Changes needed → `{role: scholar, status: revision_required, corrections: [...]}`.
    - Approved → continue with step 5. Final approval is step 6.
-5. **Translation (translator, language reviewer), per language.** Translator writes or corrects the language and adds `{role: translator, language: "so", status: under_review}`. Language reviewer compares with the Arabic master: `{role: language_reviewer, language: "so", status: verified}` or `revision_required` with corrections. Arabic text is also reviewed (`language: "ar"`) by a language reviewer for clarity and terminology.
+5. **Translation (translator, language reviewer), per language** (§14, TRANSLATION_REVIEW_GUIDELINES.md). Translator writes or corrects the language from the Arabic master (`{role: translator, language: "so", status: translated}`) and links it to the current Arabic (`scripts/translation_link.dart`). Language reviewer: `language_reviewed`; a reviewer qualified in religious meaning (or the scholar): `meaning_reviewed`, then `approved`. Arabic text is also reviewed (`language: "ar"`) for language and terminology.
 6. **Final approval (scholar).** Only when steps 3–5 are complete for the **current** `contentVersion`:
    1. run `dart run scripts/content_hash.dart assets/data/surahs/NNN.json` and copy the printed value;
-   2. set every item and reference `status` to `verified`, and `translations` to `verified` only where step 5 approved them;
+   2. set every item and reference `status` to `verified` (translations must already be `approved` by step 5);
    3. set `status: verified`, `reviewedBy` (own ID), `reviewedAt` (today), `approvedContentVersion` (= `contentVersion`), `approvedContentHash` (step 1);
    4. append `{role: scholar, status: verified, reviewerId, date, contentVersion}`;
    5. run both validators; `--production` must report no errors for this Surah.
@@ -98,7 +98,7 @@ Every entry is appended, never edited or deleted.
 | `reviewerId` | Pseudonymous `R-` + 2 or more digits (`INVALID_REVIEWER_ID`). Never a personal name |
 | `role` | One of the five roles in §2 |
 | `contentVersion` | The version the reviewer looked at; ≥ 1, ≤ current, never decreasing (`INCONSISTENT_VERSION`) |
-| `language` | Required for `translator` / `language_reviewer` steps, forbidden otherwise (`INVALID_FIELD`) |
+| `language` | Required for `translator` / `language_reviewer` steps (`INVALID_FIELD`); also allowed for a scholar's meaning review or approval of one language. A step with `language` records a translation status (§14) |
 | `notes` | Source-verification results and remarks (not shown to users) |
 | `corrections` | Required, non-empty, when `status` is `revision_required` (`MISSING_CORRECTIONS`) |
 
@@ -124,7 +124,7 @@ A Surah is validly approved only if all of these hold (validator codes in bracke
 5. The history has a `scholar` entry with `status: verified`, the same `reviewerId`, `date` and `contentVersion` (`MISSING_APPROVAL_RECORD`).
 6. The history has a `source_checker` entry for the same version that is not `revision_required` (`MISSING_SOURCE_CHECK`).
 7. The approver did not author that version (`SELF_APPROVAL`).
-8. All three translations are `verified`, each with a `verified` language-review entry for the current version (`TRANSLATION_NOT_VERIFIED`, `MISSING_APPROVAL_RECORD`, `APPROVAL_OUTDATED`).
+8. All three translations are `approved`, each with language-review, meaning-review and approval entries for the current version, and linked to the current Arabic (`TRANSLATION_NOT_APPROVED`, `MISSING_APPROVAL_RECORD`, `APPROVAL_OUTDATED`, `TRANSLATION_SOURCE_CHANGED`).
 9. All items and references are `verified` (`UNVERIFIED_ITEM`, `UNVERIFIED_REFERENCE`), every empty section is declared (`EMPTY_SECTION_UNDECLARED`), flagged items have two sources (`CROSS_CHECK_REQUIRED`), and there is no placeholder text or `sample` source (`PLACEHOLDER_TEXT`, `PLACEHOLDER_SOURCE`).
 
 When a file is not `verified`, the approval fields must be empty (`STALE_APPROVAL`).
@@ -133,7 +133,7 @@ When a file is not `verified`, the approval fields must be empty (`STALE_APPROVA
 
 - Each language is reviewed and approved separately: `verification.translations.{so,ar,en}`, plus history entries with `language`.
 - A translation reviewed for an older `contentVersion` is outdated (`APPROVAL_OUTDATED`) and must be re-reviewed after any content change.
-- Unreviewed translations block release: production validation requires all three to be `verified`.
+- Unreviewed translations block release: production validation requires all three to be `approved` (§14).
 - In the app, a missing translation shows "translation unavailable", never another language.
 
 ## 9. Changes after approval
@@ -194,3 +194,31 @@ dart run tool/research/audit_packet.dart <surah> 700 2500   # claims next to the
 dart run tool/research/verse_overlap.dart 4 [surah…]        # Arabic text that repeats Quranic wording (needs the cache)
 dart run scripts/content_audit.dart [--check|--stats]       # audit records → matrix, claim audit, corrections log
 ```
+
+## 14. Translation statuses and Phase 12 (2026-12-18)
+
+Each language has a record `verification.translations.<lang>` = `{status, aiAssisted, sourceContentVersion, sourceHash}` (DATA_MODEL.md §5.3). It is separate from the Surah's religious status.
+
+| Status | Recorded by | Meaning |
+|--------|-------------|---------|
+| `not_translated` | — | some text missing in that language |
+| `translated` | translator (history entry) or the translator tool `scripts/translation_link.dart` (AI-assisted drafts) | complete and linked to the Arabic it was made from |
+| `language_reviewed` | `language_reviewer` | grammar, spelling, terminology, readability |
+| `meaning_reviewed` | `language_reviewer` qualified in religious content, or `scholar` | the religious meaning equals the Arabic master |
+| `approved` | `language_reviewer` or `scholar`, after both reviews of the same `contentVersion` | release-ready for this version |
+
+**Validator rules** (DATA_MODEL.md §7):
+- `TRANSLATION_ROLE`: the role recording a status must fit it.
+- `STATUS_HISTORY_MISMATCH`: the status must match the language's last history entry.
+- `MISSING_APPROVAL_RECORD`: approval needs both reviews of the current version.
+- `TRANSLATION_SOURCE_CHANGED`: the Arabic changed after the language was translated or reviewed.
+- `TRANSLATION_NOT_APPROVED`: reported in production, and for a verified Surah.
+
+**Phase 12 (AI-assisted).**
+- All 114 Surahs had text in all three languages from Phase 10.
+- Phase 12 compared every Somali and English claim with the Arabic and checked the language of all three. AI did this: 8 sub-agents, one brief.
+- It corrected translation problems and recorded every issue in `content/translation/review/NNN.json` (TRANSLATION_ISSUES_LOG.md, TRANSLATION_VERIFICATION_MATRIX.md, `reports/translation/`).
+- It changed no religious meaning in the Arabic. Arabic meaning problems were left `open` for the scholar.
+- Every language stays `translated` with `aiAssisted: true`. No review history was written: no translator, language reviewer or scholar has reviewed anything.
+- The Arabic master itself is unapproved (B-01). The translations will therefore need to be re-checked against whatever the scholar changes; `TRANSLATION_SOURCE_CHANGED` will list them.
+

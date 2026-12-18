@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "009",
   "number": 9,
   "names": {
@@ -9,11 +9,11 @@
   },
   "revelation": "madani",
   "ayahCount": 129,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda At-Tawbah waa suurad Madani ah oo aan ku bilaabmin \"Bismillaah\". Waxay ka hadlaysaa heshiisyadii mushrikiinta iyo waqtiga loo qabtay, duullaankii Tabuuk, iyo sifooyinka munaafiqiinta iyo marmarsiyooyinkooda. Waxay caddaynaysaa kuwa sakada mutaysta, sifooyinka mu'miniinta, qaddarinta jacaylka Alle iyo Rasuulka, iyo in Alle aqbalo toobadda — sida saddexdii dib u dhacday. Inta badan xukunnadeeda dagaalku waxay ku xidhan yihiin xaalado gaar ah. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda At-Tawbah waa suurad Madani ah oo aan ku bilaabmin \"Bismillaah\". Waxay ka hadlaysaa heshiisyadii mushrikiinta iyo waqtiga loo qabtay, duullaankii Tabuuk, iyo sifooyinka munaafiqiinta iyo marmarsiyooyinkooda. Waxay caddaynaysaa kuwa sakada mutaysta, sifooyinka mu'miniinta, qaddarinta jacaylka Alle iyo Rasuulka, iyo in Alle aqbalo toobadda — sida saddexdii dib u dhacday. Xukunno badan oo dagaalka ku saabsan oo ku jira waxay ku xidhan yihiin xaalado gaar ah. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة التوبة سورة مدنية لم تبدأ بالبسملة. تتناول عهود المشركين وأجلها، وغزوة تبوك، وصفات المنافقين وأعذارهم، وتبيّن مصارف الزكاة، وصفات المؤمنين، وتقديم محبة الله ورسوله، وقبول الله التوبة كتوبة الثلاثة الذين خُلّفوا. وكثير من أحكام القتال فيها مرتبط بأحوال خاصة. والتعاليم المختارة ليست حصرًا لما في السورة.",
       "en": "At-Tawbah is a Madinan Surah that does not open with the basmalah. It deals with the treaties with the polytheists and their term, the Tabuk expedition, and the traits and excuses of the hypocrites. It sets out who may receive zakah, the qualities of the believers, putting the love of Allah and His Messenger first, and Allah's acceptance of repentance, as with the three who stayed behind. Many of its rulings on fighting are tied to particular circumstances. The selected teachings are not a complete list."
     },
@@ -114,7 +114,7 @@
       "explanation": {
         "so": "Mushrikiintii heshiis la galay ee aan waxba ka dhimin kana caawin cadow, waxaa la faray in heshiiskooda loo dhammaystiro ilaa muddadiisa; Alle wuxuu jecel yahay kuwa taqwada leh.",
         "ar": "أُمر المسلمون بإتمام العهد إلى مدته لمن عاهدوهم من المشركين فلم ينقصوهم شيئًا ولم يظاهروا عليهم أحدًا، والله يحب من اتقاه.",
-        "en": "Muslims are commanded to complete the treaty to its term with polytheists who kept it, neither reducing it nor helping any enemy against them; Allah loves the mindful."
+        "en": "Muslims are commanded to complete the treaty to its term with polytheists who kept it, neither reducing it nor helping any enemy against them; Allah loves those who are mindful of Him."
       },
       "verses": [
         {
@@ -191,9 +191,9 @@
         "en": "Qualities of those who tend the mosques"
       },
       "explanation": {
-        "so": "Masaajidda Alle waxaa mudan inay cammiraan oo keliya kuwa rumeeya Alle iyo Maalinta Qiyaame, tukada salaadda, bixiya sakada, oo aan Alle mooyee cid kale ka cabsan.",
+        "so": "Masaajidda Alle waxaa mudan inay cammiraan oo keliya kuwa rumeeya Alle iyo Maalinta Qiyaamaha, tukada salaadda, bixiya sakada, oo aan Alle mooyee cid kale ka cabsan.",
         "ar": "لا يستحق عمارة مساجد الله إلا من صدّق بالله وبيوم القيامة، وأدّى الصلاة، وأعطى الزكاة، ولم يخف أحدًا سوى الله.",
-        "en": "Only those are worthy of tending Allah's mosques who have faith in Allah and the Day of Judgement, perform the prayer, pay zakah and fear no one besides Allah."
+        "en": "Only those are worthy of tending Allah's mosques who have faith in Allah and the Day of Resurrection, perform the prayer, pay zakah and fear no one besides Allah."
       },
       "verses": [
         {
@@ -340,7 +340,7 @@
       "type": "explicit_command",
       "nature": null,
       "title": {
-        "so": "Isku hallaynta Alle iyo qadarka",
+        "so": "Isku hallaynta Alle iyo raalli ka ahaanshaha qadarkiisa",
         "ar": "التوكل على الله والرضا بقدره",
         "en": "Relying on Allah and accepting His decree"
       },
@@ -727,14 +727,14 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Koox barata diinta oo dadkeeda u gudbisa",
+        "so": "Koox barata diinta oo dadkeeda u digta",
         "ar": "التفقه في الدين وإنذار القوم",
-        "en": "A group learning the religion and teaching their people"
+        "en": "A group learning the religion and warning their people"
       },
       "explanation": {
-        "so": "Mu'miniintu dhammaan ma wada bixi karaan; koox ayaa haray si ay diinta u bartaan oo dadkooda u digaan marka ay soo noqdaan.",
+        "so": "Ma habboona in mu'miniintu dhammaan wada baxaan; koox ha baxdo, koox kalena ha harto si ay diinta u fahanto oo ay dadkeeda ugu digto marka ay soo noqdaan.",
         "ar": "لا ينبغي للمؤمنين أن ينفروا جميعًا، بل تنفر طائفة وتبقى طائفة تتفقه في الدين وتنذر قومها إذا رجعوا.",
-        "en": "Believers should not all go out at once; a group should remain to gain understanding of the religion and warn their people when they return."
+        "en": "Believers should not all go out at once; rather, one group should go out and another remain to gain understanding of the religion and warn their people when they return."
       },
       "verses": [
         {
@@ -806,12 +806,12 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Ha ka dhigina qaraabada gaalnimada doorbiday sir-hayaal",
+        "so": "Ha ka dhigina xulafo qaraabada gaalnimada doorbidday",
         "ar": "النهي عن موالاة الأقارب المؤثرين للكفر",
-        "en": "Do not take relatives who prefer disbelief as confidants"
+        "en": "Do not take relatives who prefer disbelief as allies"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa loo diiday inay aabbayaashood iyo walaalahood — haddii ay gaalnimada iimaanka ka doorbideen — ka dhigaan awliyo ay sirta muslimiinta u sheegaan oo la tashadaan.",
+        "so": "Mu'miniinta waxaa loo diiday inay aabbayaashood iyo walaalahood — haddii ay gaalnimada iimaanka ka doorbideen — ka dhigaan xulafo ay sirta muslimiinta u sheegaan oo la tashadaan.",
         "ar": "نُهي المؤمنون عن اتخاذ آبائهم وإخوانهم أولياء — إن استحبوا الكفر على الإيمان — يفشون إليهم أسرار المسلمين ويشاورونهم.",
         "en": "Believers are forbidden to take their fathers and brothers — if they prefer disbelief to faith — as allies to whom they reveal Muslims' secrets and whom they consult."
       },
@@ -885,12 +885,12 @@
       "type": "derived_warning",
       "nature": null,
       "title": {
-        "so": "Digniin: kaydinta dahabka iyo lacagta oo aan xaqa laga bixin",
+        "so": "Digniin: kaydinta dahabka iyo qalinka oo aan xaqooda laga bixin",
         "ar": "التحذير من كنز الذهب والفضة ومنع حقها",
-        "en": "Warning against hoarding wealth without paying its due"
+        "en": "Warning against hoarding gold and silver and withholding their due"
       },
       "explanation": {
-        "so": "Kuwa kaydiya dahab iyo lacag oo aan ku bixin jidka Alle waxaa loogu goodiyey cadaab xanuun badan; sidoo kale culimada iyo caabidiinta xoolaha dadka si baadil ah u cuna.",
+        "so": "Alle wuxuu cadaab xanuun badan ugu goodiyey kuwa kaydiya dahabka iyo qalinka oo aan ku bixin jidkiisa, wuxuuna ka digay culimada iyo caabidiinta xoolaha dadka si baadil ah u cuna.",
         "ar": "توعّد الله الذين يكنزون الذهب والفضة ولا ينفقونها في سبيله بعذاب أليم، وحذّر من الأحبار والرهبان الذين يأكلون أموال الناس بالباطل.",
         "en": "Allah threatens painful punishment for those who hoard gold and silver and do not spend it in His way, and warns of scholars and devotees who consume people's wealth wrongfully."
       },
@@ -1073,7 +1073,7 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Dambi-dhaaf weyddiisi maayo mushrik shirki ku dhintay",
+        "so": "Mushrikiinta dambi-dhaaf looma weyddiisto",
         "ar": "النهي عن الاستغفار للمشركين",
         "en": "No seeking forgiveness for those who died associating partners"
       },
@@ -1156,9 +1156,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:204f44425f98ce7a"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:204f44425f98ce7a"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:204f44425f98ce7a"
+      }
     },
     "history": []
   }

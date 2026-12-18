@@ -1,0 +1,104 @@
+{
+  "surah": 102,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "102-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "verse_wording",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda At-Takaathur waa suurad Makki ah. Waxay canaanaysaa dadka uu ka mashquuliyey adeecidda Alle isku faanka hantida iyo carruurta ilaa ay qabuuraha gaadhaan, waxayna u sheegaysaa inay ogaan doonaan cawaaqibta, inay Naarta arki doonaan, iyo in Maalintaas la weydiin doono nimcooyinkii la siiyey. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda At-Takaathur waa suurad Makki ah. Waxay canaanaysaa dadka uu ka mashquuliyey adeecidda Alle isku faanka hantida iyo carruurta ilaa ay dhintaan, waxayna u sheegaysaa inay ogaan doonaan cawaaqibta, inay Naarta arki doonaan, iyo in kadib la weydiin doono nimcooyinkii la siiyey. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic says 'until death'; 'until they reach the graves' echoed the verse. 'That Day' was added."
+        }
+      ]
+    },
+    {
+      "claimId": "102-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Maalinta Qiyaamaha Alle wuxuu dadka weydiin doonaa nimcooyinkii uu siiyey sida caafimaadka iyo hodantinimada. al-Sacdi: ma ku shukrideen oo xaqa Alle ma ku guteen, mise way ku kibreen oo dembi ayay ku kaashadeen?",
+          "after": "Maalinta Qiyaamaha Alle wuxuu dadka weydiin doonaa nimcooyinkii uu siiyey sida caafimaadka iyo hodantinimada. al-Sacdi: ma ku shukrideen oo xaqa Alle ma ku guteen, mise way ku hodmeen oo ku kaashadeen dembiyadiisa?",
+          "note": "اغتروا = were deluded, not \"became arrogant\"."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "On the Day of Resurrection Allah will ask people about the blessings He gave them, such as health and wealth. al-Sa'di: did they thank Him and fulfil His right in them, or were they deluded and use them to disobey Him?",
+          "after": "On the Day of Resurrection Allah will ask people about the blessings He gave them, such as health and wealth. al-Sa'di: did they thank Him and fulfil His right in them, or were they deluded by them and did they use them to disobey Him?",
+          "note": "Verb tense agreement."
+        }
+      ]
+    },
+    {
+      "claimId": "102-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Isku faanka hantida iyo carruurta ayaa dadka ka mashquuliyey adeecidda Alle ilaa ay dhinteen oo qabuuraha galeen. Haddii ay hubaal u ogaan lahaayeen in loo soo bixin doono Alle oo lagu abaal marin doono, kuma mashquuleen. al-Sacdi: waxaa ku jira wax kasta oo lagu tartamo: hanti, carruur, taageerayaal, sharaf iyo kuwo kale.",
+          "after": "Isku faanka hantida iyo carruurta ayaa dadka ka mashquuliyey adeecidda Alle ilaa ay dhinteen. Haddii ay hubaal u ogaan lahaayeen in loo soo bixin doono Alle oo lagu abaal marin doono, kuma ay mashquuleen lahayn. al-Sacdi: waxaa ku jira wax kasta oo lagu tartamo: hanti, carruur, taageerayaal, sharaf iyo kuwo kale.",
+          "note": "Arabic: until they died; 'entered the graves' echoed the verse. Conditional mood fixed."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Warning against rivalry in wealth and children distracting from Allah",
+          "after": "Warning against rivalry in wealth and children distracting from obeying Allah",
+          "note": "Arabic: from obedience to Allah (عن طاعة الله)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

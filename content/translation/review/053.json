@@ -1,0 +1,219 @@
+{
+  "surah": 53,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "053-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "053-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dadka waxaa la faray inay Alle keligiis u sujuudaan, cibaadadana isaga u daahiriyaan. al-Sacdi: sujuudda ayaa gaar loo sheegay maadaama ay tahay xaaladda ugu weyn ee addoonku isku hoosaysiiyo.",
+          "after": "Dadka waxaa la faray inay Alle keligiis u sujuudaan, cibaadadana isaga keliya u daacadeeyaan. al-Sacdi: sujuudda ayaa gaar loo sheegay maadaama ay tahay xaaladda ugu weyn ee addoonku isku hoosaysiiyo.",
+          "note": "إخلاص → daacadnimo (G65); \"daahiriyaan\" means purify."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "People are commanded to prostrate to Allah alone and devote their worship to Him. al-Sa'di: prostration is named specifically because it is the greatest state of a servant's humility.",
+          "after": "People are commanded to prostrate to Allah alone and make their worship sincerely His. al-Sa'di: prostration is named specifically because it is the greatest state of a servant's humility.",
+          "note": "إخلاص العبادة → sincerity (G65)."
+        }
+      ]
+    },
+    {
+      "claimId": "053-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ka fogaanshaha dembiyada waaweyn",
+          "after": "Ka fogaanshaha dembiyada waaweyn iyo foolxumooyinka",
+          "note": "Somali title dropped الفواحش."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Kuwa wanaagga fala waxaa lagu tilmaamay inay ka fogaadaan dembiyada waaweyn iyo xumaanta foosha xun, marka laga reebo dembiyada yaryar; dambi dhaafka Alle waa ballaadhan yahay. al-Mukhtasar: dembiyada yaryar waxaa lagu dhaafaa ka fogaanshaha kuwa waaweyn iyo adeec badan; al-Muyassar: waa kuwa aan lagu adkaysan.",
+          "after": "Kuwa wanaagga fala waxaa lagu tilmaamay inay ka fogaadaan dembiyada waaweyn iyo xumaanta foosha xun, marka laga reebo dembiyada yaryar; dambi-dhaafka Alle waa ballaadhan yahay. al-Mukhtasar: dembiyada yaryar waxaa lagu dhaafaa ka fogaanshaha kuwa waaweyn iyo adeec badan; al-Muyassar: waa kuwa aan lagu adkaysan.",
+          "note": "G67 form."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The doers of good are described as keeping away from major sins and shameful deeds, apart from minor faults, and Allah's forgiveness is vast. al-Mukhtasar: minor sins are forgiven by avoiding major ones and doing much good; al-Muyassar: they are minor sins not persisted in.",
+          "after": "The doers of good are described as keeping away from major sins and shameful deeds, apart from minor faults, and Allah's forgiveness is vast. al-Mukhtasar: minor sins are forgiven by avoiding major ones and doing many acts of obedience; al-Muyassar: they are minor sins not persisted in.",
+          "note": "الطاعات = acts of obedience."
+        }
+      ]
+    },
+    {
+      "claimId": "053-c03",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "No soul bears another's burden, and a person has only the reward of what he did. al-Sa'di: every doer has his own good and bad deeds.",
+          "after": "No one carries the sins of another, and a person has only the reward of what he did. al-Sa'di: every doer has his own good and bad deeds.",
+          "note": "Matched a common English rendering of the verse; rephrased."
+        }
+      ]
+    },
+    {
+      "claimId": "053-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "People are forbidden to praise themselves as pious; Allah knows best who is God-fearing. al-Sa'di: piety lies in the heart, and Allah alone sees it.",
+          "after": "People are forbidden to praise themselves for mindfulness of Allah (taqwa); Allah knows best who is truly mindful of Him. al-Sa'di: taqwa lies in the heart, and Allah alone sees it.",
+          "note": "التقوى / اتقى → mindfulness of Allah (G62), not \"pious\" / \"God-fearing\" / \"piety\"."
+        }
+      ]
+    },
+    {
+      "claimId": "053-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mushrikiintu caabudidda sanamyadooda iyo inay malaa'igta dheddig ku magacaabaan waxay ku raaceen male iyo hawada naftooda oo keliya, iyadoo hanuunku Rabbigood uga yimid carrabka Nebigiisa ﷺ; maluhuna marna kama dhigna xaqa.",
+          "after": "Mushrikiintu caabudidda sanamyadooda iyo inay malaa'igta dheddig ku magacaabaan waxay ku raaceen mala iyo hawada naftooda oo keliya, iyadoo hanuunku Rabbigood uga yimid carrabka Nebigiisa ﷺ; maluhuna marna ma buuxiyo booska xaqa.",
+          "note": "mala (consistent with the title). Unclear phrasing; Arabic: conjecture never takes the place of truth."
+        }
+      ]
+    },
+    {
+      "claimId": "053-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: ka jeedsashada Qur'aanka iyo doonista adduunka oo keliya",
+          "after": "Digniin: ka jeedsashada xusidda Alle iyo doonista adduunka oo keliya",
+          "note": "Arabic title says الذكر (remembrance), not \"the Quran\"."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against turning from the Qur'an and wanting only this world",
+          "after": "Warning against turning from Allah's remembrance and wanting only this world",
+          "note": "Qur'an → Quran (glossary T08) Arabic title says الذكر (remembrance), not \"the Quran\"."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to turn away from whoever turns his back on Allah's remembrance and wants nothing but this world. al-Muyassar: this is a severe warning to those who turn from acting on Allah's Book and His Messenger's Sunnah.",
+          "after": "The Prophet ﷺ is commanded to turn away from whoever turns his back on Allah's remembrance and wants nothing but this world. al-Muyassar: this is a severe warning to those who turn from acting on Allah's Book and His Messenger's Sunnah.",
+          "note": "أُمر = commanded."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

@@ -1,0 +1,270 @@
+{
+  "surah": 1,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "001-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Faatixah waa suuradda ugu horreysa Qur'aanka, waxaana lagu akhriyaa rakcad kasta oo salaadda ah. Waxay ku bilaabantaa ammaanta Alle iyadoo lagu xusayo magacyadiisa iyo sifooyinkiisa, waxayna xusuusinaysaa inuu Isaga keligiis yahay Boqorka Maalinta Abaal-marinta. Kadib waxay addoonka barataa inuu Alle keligiis caabudo oo keligiis kaalmo weyddiisto, iyo inuu ka baryo hanuunka jidka toosan — jidka kuwa uu Alle nimceeyey — kana fogeeyo jidka kuwa xaqa garanayey oo ka tegey iyo kuwa ka lumay.",
+          "after": "Suuradda Al-Faatixah waa suuradda ugu horreysa Qur'aanka, waxaana lagu akhriyaa rakcad kasta oo salaadda ah. Waxay ku bilaabantaa ammaanta Alle iyadoo lagu xusayo magacyadiisa iyo sifooyinkiisa, waxayna xusuusinaysaa inuu Isaga keligiis iska leeyahay Maalinta Abaal-marinta. Kadib waxay addoonka baraysaa inuu Alle keligiis caabudo oo keligiis kaalmo weyddiisto, iyo inuu ka baryo hanuunka jidka toosan — jidka kuwa uu Alle nimceeyey — kana fogeeyo jidka kuwa xaqa gartay oo ka tegey iyo kuwa ka lumay.",
+          "note": "Arabic says Owner/Master (مالك); Somali said King. \"barataa\" means learns, not teaches; tense of \"gartay\"."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Fatihah opens the Quran and is recited in every unit of prayer. It begins with praise of Allah through His names and attributes and reminds that He alone is Master of the Day of Recompense. It then teaches the servant to devote worship and the seeking of help to Allah alone, and to ask Him for guidance to the straight path — the way of those He has favoured — away from the way of those who knew the truth and abandoned it, and of those who strayed from it.",
+          "after": "Al-Fatihah opens the Quran and is recited in every unit of prayer. It begins with praise of Allah through His names and attributes and is a reminder that He alone is Master of the Day of Recompense. It then teaches the servant to devote worship and the seeking of help to Allah alone, and to ask Him for guidance to the straight path — the way of those He has favoured — away from the way of those who knew the truth and abandoned it, and of those who strayed from it.",
+          "note": "\"reminds that\" lacked an object."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic text shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "001-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "001-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "001-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah alone is Master of the Day of Judgement, when people are recompensed for their deeds, good and bad. Remembering that Day encourages preparing for it with righteous deeds and refraining from sins.",
+          "after": "Allah alone is Master of the Day of Resurrection, when people are recompensed for their deeds, good and bad. Remembering that Day encourages preparing for it with righteous deeds and refraining from sins.",
+          "note": "Arabic uses يوم القيامة: Day of Resurrection per glossary G31."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle keligiis ayaa iska leh Maalinta Qiyaamaha, maalinta dadka lagu abaal-marinayo camalladooda, kuwa wanaagsan iyo kuwa xunba. Xusuusashada maalintaas waxay ku dhiirrigelisaa in loogu diyaar garoobo camal wanaagsan iyo ka joogsiga dambiyada.",
+          "after": "Alle keligiis ayaa iska leh Maalinta Qiyaamaha, maalinta dadka lagu abaal-marinayo camalladooda, kuwa wanaagsan iyo kuwa xunba. Xusuusashada maalintaas waxay dhiirrigelisaa in loogu diyaargaroobo camal wanaagsan iyo ka joogsiga dambiyada.",
+          "note": "Superfluous \"ku\"; spelling consistent with title."
+        }
+      ]
+    },
+    {
+      "claimId": "001-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The servant declares devoting worship to Allah alone. Worship covers every word and deed, outward and inward, that Allah loves and is pleased with; it counts as worship only when done for Allah's sake and in the way the Messenger ﷺ taught.",
+          "after": "The servant declares that they devote worship to Allah alone. Worship covers every word and deed, outward and inward, that Allah loves and is pleased with; it counts as worship only when done for Allah's sake and in the way the Messenger ﷺ taught.",
+          "note": "Clearer construction."
+        }
+      ]
+    },
+    {
+      "claimId": "001-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The servant seeks help from Allah alone in all matters, relying on Him to bring benefit and avert harm, since no one can do good and avoid wrong without Allah's help.",
+          "after": "The servant seeks help from Allah alone in all matters, relying on Him to bring benefit and avert harm, since no one can carry out acts of obedience or abandon sins without Allah's help.",
+          "note": "Closer to the Arabic terms (الطاعات / المعاصي)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Addoonku arrimihiisa oo dhan wuxuu kaalmo ka weyddiistaa Alle keligiis, isagoo ku tiirsan inuu u keeno waxa dan u ah kana celiyo waxa dhibaya, maxaa yeelay qofna ma samayn karo khayr kamana fogaan karo xumaan kaalmada Alle la'aanteed.",
+          "after": "Addoonku arrimihiisa oo dhan wuxuu kaalmo ka weyddiistaa Alle keligiis, isagoo ku tiirsan inuu u keeno waxa dan u ah kana celiyo waxa dhibaya, maxaa yeelay qofna ma samayn karo waxa Alle lagu adeeco, kamana tegi karo dambiyada kaalmada Alle la'aanteed.",
+          "note": "Closer to the Arabic terms (الطاعات / المعاصي)."
+        }
+      ]
+    },
+    {
+      "claimId": "001-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Addoonku wuxuu Rabbigiis ka baryayaa inuu ku hanuuniyo jidka toosan — oo ah Islaamka — kuna waafajiyo ku camal falkiisa kuna sugo; waa jidka nebiyada, siddiiqiinta, shuhadada iyo kuwa wanaagsan. Tani waa baryo ee ma aha amar dadka loo jeediyey, addoonkuna wuxuu ugu baahan yahay rakcad kasta.",
+          "after": "Addoonku wuxuu Rabbigiis ka baryayaa inuu ku hanuuniyo jidka toosan — oo ah Islaamka — kuna waafajiyo ku camal falkiisa kuna adkeeyo; waa jidka nebiyada, siddiiqiinta, shuhadada iyo kuwa wanaagsan. Tani waa baryo ee ma aha amar dadka loo jeediyey, addoonkuna wuxuu ugu baahan yahay rakcad kasta.",
+          "note": "\"ku sugo\" is ambiguous (wait); \"ku adkeeyo\" = keep firm."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "001-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "In cibaadada Alle keligiis loo gaar yeelo waxay ka dhigan tahay in aan cibaado nooc kasta ah — sida ducada, gargaar-dalabka iyo gowrac — loo jeedin cid kale; samaynteeduna waa Alle la wadaajin (shirki).",
+          "after": "In cibaadada Alle keligiis loo gaar yeelo waxay tusinaysaa in aanay bannaanayn in nooc kasta oo cibaado ah — sida ducada, gargaar-dalabka iyo gowraca — loo jeediyo cid aan Alle ahayn; taasina waa Alle la wadaajin (shirki).",
+          "note": "Arabic لا يجوز (not permissible) was not rendered."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Devoting worship to Allah alone means that no act of worship — such as supplication, calling for rescue or sacrifice — may be directed to anyone else; doing so is associating partners with Allah (shirk).",
+          "after": "Restricting worship to Allah alone shows that no act of worship — such as supplication, calling for rescue or sacrifice — may be directed to anyone else; doing so is associating partners with Allah (shirk).",
+          "note": "Arabic يدل = indicates."
+        }
+      ]
+    },
+    {
+      "claimId": "001-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "001-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Addoonku wuxuu Rabbigiis ka baryayaa inuu ka fogeeyo jidka kuwii xaqa ka lumay oo aan loo hanuunin, jahligooda iyo dayacaaddooda raadinta xaqa dartood. Waxay ka digaysaa camal aan cilmi lahayn iyo ka jeedsashada raadinta xaqa.",
+          "after": "Addoonku wuxuu Rabbigiis ka baryayaa inuu ka fogeeyo jidka kuwii xaqa ka lumay oo aan loo hanuunin, jahligooda iyo dayacaaddooda raadinta xaqa dartood. Waxay ka digaysaa camal aan cilmi lahayn iyo dayacaadda raadinta xaqa.",
+          "note": "Arabic التفريط = neglect, not turning away."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

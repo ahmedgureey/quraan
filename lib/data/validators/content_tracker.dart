@@ -127,7 +127,7 @@ String buildProductionTracker({
       if (!status.isVerified) 'not reviewed',
     ].join(' · ');
     final translations = AppLanguage.values
-        .map((l) => '${l.code}: ${v.translations[l]!.json}')
+        .map((l) => '${l.code}: ${v.translations[l]!.status.json}')
         .join(', ');
     final overview = surah.overview.text.isComplete
         ? '${status.json} (3 lang.)'

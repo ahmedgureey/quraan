@@ -1,0 +1,341 @@
+{
+  "surah": 38,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "038-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Saad waa suurad Makki ah. Waxay ku bilaabanaysaa dhaar Qur'aanka xusuusinta leh, iyo kibirka madaxdii Quraysh ee tawxiidka la yaabay. Waxay sheegaysaa Daa'uud iyo xukunkii labada isdacwiyey, Sulaymaan, samirkii Ayyuub, iyo nebiyo kale, abaalmarinta kuwa Alle ka cabsada iyo ciqaabta kuwa xadka gudba, iyo kibirkii Ibliis ee sujuudda Aadam. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Saad waa suurad Makki ah. Waxay ku bilaabantaa dhaar lagu dhaartay Qur'aanka xusuusinta leh, waxayna sheegtaa kibirka madaxdii Quraysh iyo yaabkii ay ka qabeen tawxiidka. Waxay sheegtaa qisada Daa'uud iyo labadii isdacwiyey, Sulaymaan, samirkii Ayyuub iyo nebiyo kale, abaalka kuwa Alle ka cabsada iyo ciqaabta kuwa xadka gudba, iyo kibirkii Ibliis ee uu ku diiday inuu Aadam u sujuudo. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Clarified the oath, the leaders' marvelling at tawheed and Iblis's refusal to prostrate."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Sad is a Makkan Surah. It opens by swearing by the Qur'an full of reminder and describes the arrogance of the Quraysh leaders who marvelled at tawhid. It tells of Dawud and the two disputants, Sulayman, the patience of Ayyub and other prophets, the reward of the God-fearing and the punishment of transgressors, and Iblis's arrogant refusal to prostrate to Adam. The selected teachings are not a complete list.",
+          "after": "Sad is a Makkan Surah. It opens by swearing by the Quran full of reminder and describes the arrogance of the Quraysh leaders and their astonishment at the oneness of Allah. It tells of Dawud and the two disputants, Sulayman, the patience of Ayyub, and other prophets, the reward of those mindful of Allah and the punishment of the transgressors, and Iblis's arrogant refusal to prostrate to Adam. The selected teachings are not a complete list.",
+          "note": "المتقين → 'those mindful of Allah' (glossary G62), not 'God-fearing'; التوحيد → 'the oneness of Allah'."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Sad is a Makkan Surah. It opens by swearing by the Quran full of reminder and describes the arrogance of the Quraysh leaders and their astonishment at the oneness of Allah. It tells of Dawud and the two disputants, Sulayman, the patience of Ayyub, and other prophets, the reward of those mindful of Allah and the punishment of the transgressors, and Iblis's arrogant refusal to prostrate to Adam. The selected teachings are not a complete list.",
+          "after": "Sad is a Makkan Surah. It opens by swearing by the Quran full of reminder and describes the arrogance of the Quraysh leaders and their astonishment at the oneness of Allah. It tells of David and the two disputants, Solomon, the patience of Job, and other prophets, the reward of those mindful of Allah and the punishment of the transgressors, and Iblis's arrogant refusal to prostrate to Adam. The selected teachings are not a complete list.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "038-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Daa'uud waxaa la faray inuu dadka ku dhex xukumo caddaalad, kana fogaado hawada, sida inuu u janjeedho mid ka mid ah labada isdacwiyey qaraabo ama saaxiibtinimo darteed. al-Muyassar: tani waa dardaaran loo jeedo maamulayaasha.",
+          "after": "Daa'uud waxaa la faray inuu dadka ku dhex xukumo caddaalad, oo aanu raacin hawada, sida inuu u janjeedho mid ka mid ah labada isdacwiyey qaraabo ama saaxiibtinimo darteed. al-Muyassar: tani waa dardaaran loo jeedo kuwa amarka haya inay ku xukumaan xaqa la soo dejiyey.",
+          "note": "Restored the content of the counsel: to judge by the revealed truth (بالحق المنزل)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dawud was commanded to judge between people with justice and not to follow desire by leaning to one disputant out of kinship or friendship. al-Muyassar: this is counsel to those in authority to judge by the revealed truth.",
+          "after": "David was commanded to judge between people with justice and not to follow desire by leaning to one disputant out of kinship or friendship. al-Muyassar: this is counsel to those in authority to judge by the revealed truth.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "038-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Reflecting on the Qur'an",
+          "after": "Reflecting on the Quran",
+          "note": "Glossary: Qur'an→Quran."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah makes clear that the Qur'an is a blessed Book sent down so that people reflect on its verses and act on its guidance, and so that people of understanding take heed.",
+          "after": "Allah makes clear that the Quran is a blessed Book sent down so that people reflect on its verses and act on its guidance, and so that people of understanding take heed.",
+          "note": "Glossary: Qur'an→Quran."
+        }
+      ]
+    },
+    {
+      "claimId": "038-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dawud stated that many partners wrong one another, except the believers who do good deeds — and they are few.",
+          "after": "David stated that many partners wrong one another, except the believers who do good deeds — and they are few.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "038-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah praises Ayyub for his patience in the trial he faced, calling him an excellent servant who constantly turned back to Allah, and praises Sulayman for the same turning back.",
+          "after": "Allah praises Ayyub for his patience in the trial he faced, calling him an excellent servant who constantly turned back to Allah, and praises Sulayman for often turning back to Him.",
+          "note": "بكثرة الإنابة = frequent turning back."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah praises Ayyub for his patience in the trial he faced, calling him an excellent servant who constantly turned back to Allah, and praises Sulayman for often turning back to Him.",
+          "after": "Allah praises Job for his patience in the trial he faced, calling him an excellent servant who constantly turned back to Allah, and praises Solomon for often turning back to Him.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "038-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Raacidda hawada xukunka waxay qofka ka lumisaa jidka Alle; kuwa jidka Alle ka lumaana cadaab daran ayaa sugaya, maadaama ay illoobeen maalinta xisaabta.",
+          "after": "Alle wuxuu caddeeyey in raacidda hawada marka wax la xukumayo ay qofka ka lumiso jidka Alle, iyo in kuwa jidkiisa ka lumaa ay sugayso ciqaab xoog leh, maadaama ay illoobeen Maalinta abaal-marinta iyo xisaabta.",
+          "note": "Arabic: the Day of Recompense and Reckoning (يوم الجزاء والحساب)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah makes clear that following desire in judgement leads astray from His path, and that those who stray from it face a severe punishment for having forgotten the Day of Reckoning.",
+          "after": "Allah makes clear that following desire in judgement leads astray from His path, and that those who stray from it face a severe punishment for having forgotten the Day of Recompense and Reckoning.",
+          "note": "Arabic: يوم الجزاء والحساب (Recompense and Reckoning)."
+        }
+      ]
+    },
+    {
+      "claimId": "038-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ibliis wuxuu diiday inuu u sujuudo Aadam, isagoo ku andacoonaya inuu ka khayr badan yahay maadaama dab laga abuuray; al-Sacdi: tani waa qiyaas xun.",
+          "after": "Ibliis wuxuu isla weynaan ku diiday inuu u sujuudo Aadam, isagoo ku andacoonaya inuu ka khayr badan yahay maadaama dab laga abuuray. al-Sacdi: tani waa qiyaas fasaadsan.",
+          "note": "Restored 'out of arrogance' (مستكبرًا); القياس الفاسد = corrupt analogy."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Iblis refused out of arrogance to prostrate to Adam, claiming to be better because he was created from fire. al-Sa'di: this is false reasoning.",
+          "after": "Iblis refused out of arrogance to prostrate to Adam, claiming to be better because he was created from fire. al-Sa'di: this is a false analogy.",
+          "note": "القياس الفاسد = a corrupt analogy, not 'reasoning' in general."
+        }
+      ]
+    },
+    {
+      "claimId": "038-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle samada iyo dhulka ma u abuurin ciyaar; taasi waa malaha gaalada, halaagna Naarta ayaa ka sugaya.",
+          "after": "Alle wuxuu caddeeyey inaanu samada iyo dhulka u abuurin ciyaar, iyo in malahaasi yahay malaha gaalada oo keliya; halaag ayaa u sugan cadaabka Naarta.",
+          "note": "Restored 'only' (إنما) and 'punishment of the Fire'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah makes clear that He did not create the heavens and the earth in vain; that is the assumption of the disbelievers, and woe to them from the Fire.",
+          "after": "Allah makes clear that He did not create the heavens and the earth in vain; that is only the assumption of the disbelievers, and woe to them from the punishment of the Fire.",
+          "note": "Restored 'only' (إنما) and 'punishment of' (عذاب النار)."
+        }
+      ]
+    },
+    {
+      "claimId": "038-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah makes clear that He does not treat those who believe and do good like those who spread corruption, nor the God-fearing like the wicked.",
+          "after": "Allah makes clear that He does not treat those who believe and do good like those who spread corruption, nor those mindful of Allah like the wicked.",
+          "note": "المتقين → 'those mindful of Allah' (glossary G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "038-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ehlu-naarka raacayaashu waxay Alle weydiisan doonaan inuu cadaabka u labanlaabo kuwii hanuunka ka lumiyey.",
+          "after": "Raacayaasha Naarta ku jira waxay Rabbigood weydiisan doonaan inuu cadaabka u labanlaabo kuwii hanuunka ka lumiyey.",
+          "note": "'Ehlu-naarka' calque removed; Arabic 'their Lord' (ربهم)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "English keeps transliterated Dawud, Sulayman and Ayyub (not in glossary §1)."
+  ]
+}

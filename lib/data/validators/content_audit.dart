@@ -1,5 +1,7 @@
 import 'dart:convert';
 
+import 'content_hash.dart';
+
 /// Phase 11 claim-by-claim audit: checks the audit records in
 /// `content/audit/claims/NNN.json` against the current Surah files and
 /// generates the audit documents from them, so the reports can never claim
@@ -177,12 +179,25 @@ AuditOutput buildAudit({
         AuditIssue(where, 'auditor must say it is AI and not a human review'),
       );
     }
-    if (audit['contentVersionAfter'] != surah['contentVersion']) {
+    // Later versions are fine if only translations changed (Phase 12): the
+    // Arabic, verses, references and classification must still be exactly
+    // what was audited.
+    final after = audit['contentVersionAfter'];
+    final now = surah['contentVersion'];
+    if (after is! int || now is! int || after > now) {
       issues.add(
         AuditIssue(
           where,
-          'contentVersionAfter ${audit['contentVersionAfter']} ≠ file '
-          'contentVersion ${surah['contentVersion']}',
+          'contentVersionAfter $after ≠ file contentVersion $now',
+        ),
+      );
+    } else if (after < now &&
+        audit['canonicalHashAfter'] != canonicalHash(surah)) {
+      issues.add(
+        AuditIssue(
+          where,
+          'the Arabic content changed after the audit (v$after → v$now): '
+          'update the audit record',
         ),
       );
     }

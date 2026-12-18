@@ -1,0 +1,474 @@
+{
+  "surah": 25,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "025-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Furqaan waa suurad Makki ah. Waxay ku bilaabanaysaa barakada Kan soo dejiyey Qur'aanka kala saara xaqa iyo baadilka. Waxay ka jawaabaysaa eedaymaha gaalada ee Qur'aanka iyo Rasuulka, waxay sheegaysaa ummadihii la halaagay, calaamooyinka Alle, waxayna ku dhammaanaysaa sifooyinka \"addoomada Raxmaanka\". Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Furqaan waa suurad Makki ah. Waxay ku bilaabanaysaa weynaynta Kan soo dejiyey Qur'aanka kala saara xaqa iyo baadilka. Waxay ka jawaabaysaa eedaymaha gaalada ee Qur'aanka iyo Rasuulka, waxay sheegaysaa ummadihii la halaagay, calaamooyinka Alle, waxayna ku dhammaanaysaa sifooyinka \"addoomada Raxmaanka\". Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic تعظيم: glorifying, not blessing."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Furqan is a Makkan Surah. It opens by glorifying the One who sent down the Qur'an as the criterion between truth and falsehood, answers the disbelievers' charges against the Qur'an and the Messenger, recalls destroyed nations and Allah's signs, and closes with the qualities of the \"servants of the Most Merciful\". The selected teachings are not a complete list.",
+          "after": "Al-Furqan is a Makkan Surah. It opens by glorifying the One who sent down the Quran as the criterion between truth and falsehood, answers the disbelievers' charges against the Quran and the Messenger, recalls destroyed nations and Allah's signs, and closes with the qualities of the \"servants of the Most Merciful\". The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran (G16)"
+        }
+      ]
+    },
+    {
+      "claimId": "025-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dadku midba midka kale wuu ku imtixaan yahay",
+          "after": "Dadka qaarkood waa imtixaan u ah qaarka kale",
+          "note": "Ungrammatical Somali title."
+        }
+      ]
+    },
+    {
+      "claimId": "025-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Addoomada Raxmaanku dhulka waxay ku socdaan deganaan iyo is-hoosaysiin; markii jaahiliintu la hadlaan, uma celiyaan si la mid ah, balse waxay ku jawaabaan hadal wanaagsan.",
+          "after": "Addoomada Raxmaanku dhulka waxay ku socdaan deganaan iyo is-hoosaysiin; markii jaahiliintu la hadlaan, uma celiyaan si la mid ah, balse waxay ku jawaabaan hadal ay ku nabadgalaan.",
+          "note": "Same as English."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The servants of the Most Merciful walk on the earth calmly and humbly; when the ignorant address them, they do not answer in kind but speak words of peace.",
+          "after": "The servants of the Most Merciful walk on the earth calmly and humbly; when the ignorant address them, they do not answer in kind but say words that keep them safe.",
+          "note": "Arabic قولًا يسلمون فيه: words by which they stay safe."
+        }
+      ]
+    },
+    {
+      "claimId": "025-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waxay habeenka ku baryaan Rabbigood iyagoo sujuudsan oo taagan.",
+          "after": "Waxay badiyaan salaadda habeenka ee Rabbigood, iyagoo sujuudsan oo taagan.",
+          "note": "Arabic: they pray much at night; Somali said they supplicate."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "They spend the night prostrating and standing in prayer to their Lord.",
+          "after": "They pray much at night to their Lord, prostrating and standing.",
+          "note": "\"Spend the night\" echoed the verse; Arabic يُكثرون (do much)."
+        }
+      ]
+    },
+    {
+      "claimId": "025-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "025-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qofkii toobad keena, rumeeya oo camal wanaagsan sameeya, Alle wuxuu xumaantiisa u beddelaa wanaag.",
+          "after": "Alle wuxuu u ballanqaaday qofkii toobad keena, rumeeya oo sameeya camal wanaagsan oo muujinaya in toobaddiisu run tahay, inuu xumaantiisa meesheeda dhigo wanaag.",
+          "note": "Same as English."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Whoever repents, believes and does good deeds, Allah replaces their bad deeds with good ones.",
+          "after": "Allah has promised whoever repents, believes and does good deeds that show their repentance is sincere that He will put good deeds in place of their bad deeds.",
+          "note": "Arabic: a promise (وعد), and good deeds that show the sincerity of repentance."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "025-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "They ask Allah for spouses and children who bring them joy, and to be made an example for the God-fearing.",
+          "after": "They ask Allah for spouses and children who bring them joy, and to be made an example for those mindful of Allah.",
+          "note": "المتقين → mindful of Allah (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "025-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ku tala-saarashada Alle",
+          "after": "Ku tala-saarashada Kan nool ee aan dhimanayn",
+          "note": "Arabic title names the Ever-Living who does not die."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Rasuulka waxaa la faray inuu ku tala-saarto Alle ee nool ee aan dhimanayn, oo uu ku tasbiixsado ammaantiisa.",
+          "after": "Rasuulka waxaa la faray inuu ku tala-saarto Alle, Kan nool ee aan dhimanayn, oo uu ku tasbiixsado ammaantiisa.",
+          "note": "Grammar."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "open",
+          "note": "الرسول without ﷺ (glossary §1 asks for the honorific in all three languages). Coordinator to decide whether to add it in ar, so and en."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic title shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "025-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Addoomada Raxmaanku Alle la barya ilaah kale, ma dilaan naf Alle xurmeeyey xaq mooyee, mana sinaystaan; qofkii sameeya wuxuu la kulmi doonaa ciqaab, kuwa toobad keena mooyee.",
+          "after": "Addoomada Raxmaanku Alle wax kale lama caabudaan, ma dilaan naf uu Alle xarrimay dilkeeda xaq mooyee, mana sinaystaan; qofkii sameeya Alle wuxuu ugu goodiyey ciqaab, kuwa toobad keena mooyee.",
+          "note": "Somali dropped the negation (\"they call on another god\"); Arabic: Allah threatened (توعّد)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The servants of the Most Merciful do not call on another god with Allah, do not kill a soul Allah has forbidden except by right, and do not commit zina; whoever does so meets punishment, except those who repent.",
+          "after": "The servants of the Most Merciful do not worship anyone else besides Allah, do not kill a soul whose killing Allah has forbidden except by right, and do not commit zina; Allah threatens whoever does so with punishment, except those who repent.",
+          "note": "Arabic يعبدون (worship); a soul whose killing is forbidden; Allah threatened."
+        }
+      ]
+    },
+    {
+      "claimId": "025-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Addoomada Raxmaanku ma joogaan goobaha baadilka; al-Muyassar: ma furaan markhaati been ah. Markay ag maraan hadal aan faa'iido lahayn way ka gudbaan iyagoo sharaf leh.",
+          "after": "Addoomada Raxmaanku ma joogaan goobaha baadilka; al-Muyassar: ma furaan markhaati been ah. Markay ag maraan hadal aan faa'iido lahayn way ka jeestaan iyagoo sharaftooda ilaalinaya.",
+          "note": "Arabic أعرضوا: turn away, keeping themselves honourable."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "They do not attend falsehood; al-Muyassar: they give no false testimony. When they pass idle talk, they pass by with dignity.",
+          "after": "They do not attend places of falsehood; al-Muyassar: they give no false testimony. When they come across empty talk, they turn away from it, keeping their dignity.",
+          "note": "Arabic مواطن الباطل (places) and أعرضوا (turn away)."
+        }
+      ]
+    },
+    {
+      "claimId": "025-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Maalinta Qiyaamaha daalimku wuxuu qaniini doonaa gacmihiisa isagoo ka qoomamaynaya inuu saaxiib ka dhigtay qof ka leexiyey xusuusta. al-Muyassar: tani waa digniin ka dhan ah saaxiibka xun.",
+          "after": "Maalinta Qiyaamaha daalimku aad buu uga qoomamayn doonaa inuu la saaxiibay qofkii xaqa ka leexiyey. al-Muyassar: tani waa digniin ka dhan ah saaxiibka xun.",
+          "note": "Same as English."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "On the Day of Resurrection the wrongdoer will bite his hands in regret for taking as a friend one who led him from the reminder. al-Muyassar: this warns against evil company.",
+          "after": "On the Day of Resurrection the wrongdoer will bitterly regret keeping company with the one who turned him away from the truth. al-Muyassar: this warns against keeping bad company.",
+          "note": "Hand-biting and \"the reminder\" echoed the verse; Arabic: intense regret, turned from the truth."
+        }
+      ]
+    },
+    {
+      "claimId": "025-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Warning against abandoning the Qur'an",
+          "after": "Warning against abandoning the Quran",
+          "note": "Qur'an → Quran (G16)"
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Rasuulku wuxuu ka cabanayaa in qowmkiisu Qur'aanka ka tageen. al-Muyassar: kuwa ka taga — ka fiirsasho, ku dhaqan iyo gaadhsiin la'aan — waxaa u sugnaaday digniin weyn.",
+          "after": "Rasuulku wuxuu ka cabanayay in qowmkiisu Qur'aanka ka tageen oo ka jeesteen. al-Muyassar: tani waa cabsi-gelin weyn oo loogu talagalay qofkii ka taga Qur'aanka, oo aan ka fiirsan, aan ku dhaqmin, aanna gaadhsiin.",
+          "note": "Same as English; clearer sentence."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Messenger complains that his people abandoned the Qur'an. al-Muyassar: a grave warning to whoever abandons it — not reflecting on it, acting on it or conveying it.",
+          "after": "The Messenger complained that his people abandoned the Quran and turned away from it. al-Muyassar: this is a severe warning to whoever abandons the Quran, not reflecting on it, acting on it or conveying it.",
+          "note": "Qur'an → Quran (G16) Arabic adds \"and turned away from it\" (وأعرضوا عنه)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "open",
+          "note": "الرسول without ﷺ (glossary §1 asks for the honorific in all three languages). Coordinator to decide whether to add it in ar, so and en."
+        }
+      ]
+    },
+    {
+      "claimId": "025-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Qofkii hawadiisa ka dhigta ilaah oo adeeca, waa baadi weyn.",
+          "after": "Qofkii hawadiisa ka dhigta ilaah oo adeeca, wuxuu ku sugan yahay baadi aad u weyn.",
+          "note": "Grammar; Arabic غاية الضلال."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "025-c07 and 025-p04: \"the Messenger\" appears without ﷺ in all three languages, against the glossary §1 convention. Left unchanged (Arabic edit rules); recorded as open for the coordinator."
+  ]
+}

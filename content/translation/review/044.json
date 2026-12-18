@@ -1,0 +1,256 @@
+{
+  "surah": 44,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "044-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology",
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Ad-Dukhaan waa suurad Makki ah. Waxay ku bilaabanaysaa soo dejinta Qur'aanka habeen barakaysan, waxayna sheegaysaa kuwa shaki ku ciyaaraya, qiiqa iyo cadaabka, qisada Muuse iyo qowmka Fircoon, beeninta soo bixidda, in abuurku ujeeddo leeyahay, geedka Zaqquum iyo nimcada kuwa Alle ka cabsada. Suuradu waa gaaban tahay; casharro yar ayaa laga doortay.",
+          "after": "Suuradda Ad-Dukhaan waa suurad Makki ah. Waxay ku bilaabanaysaa soo dejinta Qur'aanka habeen barakaysan, waxayna sheegaysaa kuwa shaki ku ciyaaraya, qiiqa iyo cadaabka, qisada Muuse iyo qowmka Fircoon, beeninta soo-bixinta, in abuurku ujeeddo leeyahay, geedka Zaqquum iyo nimcada kuwa Alle ka cabsada. Suuraddu waa gaaban tahay; casharro yar ayaa laga doortay.",
+          "note": "البعث → soo-bixinta (G35). Suuradu → Suuraddu."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ad-Dukhan is a Makkan Surah. It opens with the Qur'an sent down on a blessed night and speaks of those who play in doubt, the smoke and the punishment, Musa and Pharaoh's people, the denial of resurrection, the purpose of creation, the tree of Zaqqum and the bliss of the God-fearing. The Surah is short, so only a few teachings are selected.",
+          "after": "Ad-Dukhan is a Makkan Surah. It opens with the Quran sent down on a blessed night and speaks of those who play in doubt, the smoke and the punishment, the story of Moses and Pharaoh's people, the denial of resurrection, the purpose of creation, the tree of Zaqqum and the bliss of those mindful of Allah. The Surah is short, so only a few teachings are selected.",
+          "note": "Qur'an → Quran (glossary T08) Musa → Moses (glossary §1) المتقين → those mindful of Allah (G62). Arabic: قصة."
+        }
+      ]
+    },
+    {
+      "claimId": "044-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Qur'an was sent down on a blessed night",
+          "after": "The Quran was sent down on a blessed night",
+          "note": "Qur'an → Quran (glossary T08)"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Qur'an was sent down on the Night of Decree, a night of abundant good, to warn people. al-Muyassar: that night is in Ramadan.",
+          "after": "The Quran was sent down on the Night of Decree, a night of abundant good, to warn people. al-Muyassar: that night is in Ramadan.",
+          "note": "Qur'an → Quran (glossary T08)"
+        }
+      ]
+    },
+    {
+      "claimId": "044-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah did not create the heavens and the earth in play but for a profound purpose; most polytheists do not know it and so do not reflect. al-Sa'di: so that He alone is worshipped.",
+          "after": "Allah did not create the heavens and the earth in play but for profound wisdom; most polytheists do not know it and so do not reflect. al-Sa'di: so that He alone is worshipped.",
+          "note": "حكمة بالغة = profound wisdom."
+        }
+      ]
+    },
+    {
+      "claimId": "044-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Piety brings security",
+          "after": "Mindfulness of Allah brings security",
+          "note": "التقوى → mindfulness of Allah (G62)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Those who fear Allah by obeying His commands and avoiding His prohibitions will be in a secure place, safe from every harm.",
+          "after": "Those mindful of Allah by obeying His commands and avoiding His prohibitions will be in a secure place, safe from every harm.",
+          "note": "المتقون → those mindful of Allah."
+        }
+      ]
+    },
+    {
+      "claimId": "044-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: iska weynaynta Alle",
+          "after": "Digniin: ka kibridda Alle",
+          "note": "\"iska weynaynta Alle\" could be read as glorifying Allah; \"ka kibridda\" is unambiguous."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Muuse wuxuu qowmka Fircoon uga digay inay Alle iska weyneeyaan iyagoo cibaadadiisa ka taga oo addoomadiisa ku kibra. al-Muyassar: iyagoo rasuulladiisa beeniya.",
+          "after": "Muuse wuxuu qowmka Fircoon uga digay inay Alle ka kibraan iyagoo cibaadadiisa ka taga, addoomadiisana ku kibra. al-Muyassar: iyagoo rasuulladiisa beeniya.",
+          "note": "Same ambiguity as the title."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Musa warned Pharaoh's people against exalting themselves over Allah by abandoning His worship and lording it over His servants. al-Muyassar: by denying His messengers.",
+          "after": "Moses warned Pharaoh's people against exalting themselves over Allah by abandoning His worship and lording it over His servants. al-Muyassar: by denying His messengers.",
+          "note": "Musa → Moses (glossary §1)"
+        }
+      ]
+    },
+    {
+      "claimId": "044-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: ku noqoshada xumaanta kadib nabadda",
+          "after": "Digniin: ku noqoshada gaalnimada kadib marka cadaabka laga qaado",
+          "note": "Arabic: returning to disbelief after the punishment is removed; Somali said \"evil after peace\"."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against relapsing once hardship is lifted",
+          "after": "Warning against returning to disbelief once the punishment is lifted",
+          "note": "Arabic: disbelief (الكفر) and punishment (العذاب), not \"relapsing\" and \"hardship\"."
+        }
+      ]
+    },
+    {
+      "claimId": "044-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Fircoon iyo qowmkiisa waxay ka tageen beero, ilo, dalag iyo hoyo qurux badan iyo nolol ay ku raaxaysan jireen, markii la halaagay.",
+          "after": "Fircoon iyo qowmkiisa waxay ka tageen beero, ilo, dalag iyo hoyo iyo nolol ay ku raaxaysan jireen, markii la halaagay.",
+          "note": "Arabic منازل has no \"fine\"."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Pharaoh and his people left behind gardens, springs, crops, fine dwellings and the comfort they enjoyed when they were destroyed.",
+          "after": "Pharaoh and his people left behind gardens, springs, crops, dwellings and the comfort they enjoyed when they were destroyed.",
+          "note": "Arabic منازل has no \"fine\"."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

@@ -1,0 +1,137 @@
+{
+  "surah": 80,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "080-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "'Abasa is a Makkan Surah. It opens with a rebuke to the Prophet ﷺ for turning from a blind man who came seeking guidance while he was busy with the leaders of the idolaters. It states that the Qur'an is a reminder, censures man's ingratitude and his failure to do what Allah commanded, calls him to look at his food, and describes a Day when a person flees from his family. The selected teachings are not a complete list.",
+          "after": "'Abasa is a Makkan Surah. It opens with a rebuke to the Prophet ﷺ for turning from a blind man who came seeking guidance while he was busy with the leaders of the polytheists. It states that the Quran is a reminder, censures man's ingratitude and his failure to do what Allah commanded, calls him to look at his food, and describes a Day when a person flees from his family. The selected teachings are not a complete list.",
+          "note": "المشركين → polytheists (glossary G06). Qur'an → Quran"
+        }
+      ]
+    },
+    {
+      "claimId": "080-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ frowned and turned away from a blind man who came seeking guidance while he was occupied with the leaders of the idolaters, hoping for their guidance; he was rebuked for attending to the self-sufficient and neglecting the one who came eagerly, fearing Allah. al-Sa'di: turning to the one who comes in need is what is fitting and due.",
+          "after": "The Prophet ﷺ frowned and turned away from a blind man who came seeking guidance while he was occupied with the leaders of the polytheists, hoping for their guidance; he was rebuked for attending to the self-sufficient and neglecting the one who came eagerly, fearing Allah. al-Sa'di: turning to the one who comes in need is the most fitting and is obligatory.",
+          "note": "المشركين → polytheists; الأليق الواجب = most fitting and obligatory (\"due\" was vague)."
+        }
+      ]
+    },
+    {
+      "claimId": "080-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Bini-aadamka waxaa lagu baraarujiyey inuu ka fiirsado sida Alle u abuuray cuntadiisa oo ah tiirka noloshiisa: roob, dhul la jeexay iyo dhir kala duwan. al-Sacdi: Alle wuxuu ku hanuuniyey ka fiirsashada iyo ka fikirka cuntadiisa iyo sida ay ugu timid.",
+          "after": "Bini-aadamka waxaa lagu baraarujiyey inuu ka fiirsado sida Alle u abuuray cuntadiisa oo ah tiirka noloshiisa: roob, dhul iyo waxa uu soo bixiyey. al-Sacdi: Alle wuxuu ku hanuuniyey ka fiirsashada iyo ka fikirka cuntadiisa iyo sida ay ugu timid.",
+          "note": "Arabic: rain, earth and what it grows; \"split earth\" and \"varied plants\" came from the verse, not the Arabic summary."
+        }
+      ]
+    },
+    {
+      "claimId": "080-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Qur'an is a reminder",
+          "after": "The Quran is a reminder",
+          "note": "Qur'an → Quran"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Qur'an is an admonition and a reminder; whoever wills remembers Allah and takes heed. al-Sa'di: it shows what people need and right guidance from error; whoever wills acts on it.",
+          "after": "The Quran is an admonition and a reminder; whoever wills remembers Allah and takes heed. al-Sa'di: it shows what people need and right guidance from error; whoever wills acts on it.",
+          "note": "Qur'an → Quran"
+        }
+      ]
+    },
+    {
+      "claimId": "080-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The disbelieving human is condemned for how great his disbelief is; he has not done what Allah made obligatory. al-Muyassar: faith and obedience; al-Sa'di: how ungrateful he is for Allah's favour, and he still falls short.",
+          "after": "The disbelieving human is cursed: how great is his disbelief! he has not done what Allah made obligatory. al-Muyassar: faith and obedience; al-Sa'di: how ungrateful he is for Allah's favour, and he still falls short.",
+          "note": "لُعن = cursed; exclamation kept."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

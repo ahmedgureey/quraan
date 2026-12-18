@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "048",
   "number": 48,
   "names": {
@@ -9,7 +9,7 @@
   },
   "revelation": "madani",
   "ayahCount": 29,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -203,12 +203,12 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Iimaanka, maamuuska Rasuulka ﷺ iyo tasbiixda",
+        "so": "Iimaanka, maamuuska Rasuulka ﷺ iyo tasbiixa Alle",
         "ar": "الإيمان وتوقير الرسول والتسبيح",
         "en": "Faith, honouring the Messenger and glorifying Allah"
       },
       "explanation": {
-        "so": "Nebiga ﷺ waxaa loo soo diray si dadku u rumeeyaan Alle iyo Rasuulkiisa, una weyneeyaan, una tasbiixsadaan Alle subax iyo galab. al-Mukhtasar iyo al-Sacdi: maamuuska iyo weyneyntu waa Rasuulka; al-Muyassar: waa Alle.",
+        "so": "Nebiga ﷺ waxaa loo soo diray si dadku u rumeeyaan Alle iyo Rasuulkiisa, una weyneeyaan oo u maamuusaan, una tasbiixsadaan Alle subax iyo galab. al-Mukhtasar iyo al-Sacdi: maamuuska iyo weyneyntu waa Rasuulka; al-Muyassar: waa Alle.",
         "ar": "أُرسل النبي ﷺ ليؤمن الناس بالله ورسوله ويعظِّموا ويوقِّروا ويسبحوا الله أول النهار وآخره، قال المختصر والسعدي: تعظيم الرسول وتوقيره، وقال الميسر: تعظيم الله.",
         "en": "The Prophet ﷺ was sent so that people believe in Allah and His Messenger, honour and revere, and glorify Allah morning and evening. al-Mukhtasar and al-Sa'di: honouring and revering the Messenger; al-Muyassar: honouring Allah."
       },
@@ -412,9 +412,9 @@
         "en": "Tranquillity from Allah increases faith"
       },
       "explanation": {
-        "so": "Xudaybiyah, Alle wuxuu qalbiyada mu'miniinta ku dejiyey xasillooni iyo sugnaan, iimaankoodiina wuu kordhay. al-Sacdi: tani waa nimco Alle siiyo addoonkiisa xilliyada imtixaanka adag.",
+        "so": "Xudaybiyah, Alle wuxuu qalbiyada mu'miniinta ku dejiyey xasillooni iyo sugnaan, rumayntooda iyo iimaankooduna way kordheen. al-Sacdi: tani waa nimco Alle siiyo addoonkiisa xilliyada imtixaanka adag.",
         "ar": "أنزل الله الطمأنينة والثبات في قلوب المؤمنين يوم الحديبية فازداد تصديقهم وإيمانهم، وقال السعدي: هي من نعمة الله على عبده عند نزول المحن.",
-        "en": "At al-Hudaybiyah Allah sent calm and steadiness down into the believers' hearts, and their faith increased. al-Sa'di: this is one of Allah's favours to His servant in times of trial."
+        "en": "At al-Hudaybiyah Allah sent calm and steadiness down into the believers' hearts, and their conviction and faith increased. al-Sa'di: this is one of Allah's favours to His servant in times of trial."
       },
       "verses": [
         {
@@ -570,7 +570,7 @@
         "en": "Warning against thinking ill of Allah"
       },
       "explanation": {
-        "so": "Munaafiqiinta iyo mushrikiinta waxay ku mala'awaaleen Alle inaanu diintiisa gargaarayn; cadaab iyo cadhada Alle ayaa lagu ballanqaaday.",
+        "so": "Munaafiqiinta iyo mushrikiinta waxay ku mala'awaaleen Alle inaanu diintiisa gargaarayn; Alle wuxuu ugu goodiyey cadaab iyo cadhadiisa.",
         "ar": "ظن المنافقون والمشركون بالله أنه لا ينصر دينه، فتوعدهم الله بالعذاب والغضب.",
         "en": "The hypocrites and polytheists assumed that Allah would not support His religion; they are threatened with punishment and His anger."
       },
@@ -647,7 +647,7 @@
         "en": "Warning against saying what is not in the heart"
       },
       "explanation": {
-        "so": "Carabtii reer guuraaga ahayd ee ka hartay inay Nebiga ﷺ la baxaan waxay ku marmarsiyoodeen inay hantidooda iyo ehelkooda ku mashquuleen, waxayna ka codsadeen inuu dambi dhaaf u weydiiyo; hadalkoodaas se xaqiiqo kuma lahayn qalbiyadooda.",
+        "so": "Carabtii reer guuraaga ahayd ee ka hartay inay Nebiga ﷺ la baxaan waxay ku marmarsiyoodeen inay hantidooda iyo ehelkooda ku mashquuleen, waxayna ka codsadeen inuu dambi-dhaaf u weydiiyo; hadalkoodaas se xaqiiqo kuma lahayn qalbiyadooda.",
         "ar": "اعتذر المتخلفون من الأعراب عن الخروج مع النبي ﷺ بانشغالهم بأموالهم وأهليهم، وطلبوا أن يستغفر لهم، وكان كلامهم هذا لا حقيقة له في قلوبهم.",
         "en": "The desert Arabs who stayed behind from going out with the Prophet ﷺ excused themselves by being busy with their wealth and families and asked him to seek forgiveness for them, but their words had no reality in their hearts."
       },
@@ -719,14 +719,14 @@
       "type": "derived_warning",
       "nature": null,
       "title": {
-        "so": "Digniin: cadhada jaahiliyadda",
+        "so": "Digniin: kibirka jaahiliyadda",
         "ar": "التحذير من حمية الجاهلية",
         "en": "Warning against the zealotry of ignorance"
       },
       "explanation": {
         "so": "Xudaybiyah, gaaladu waxay qalbiyadooda ku haysteen kibirka jaahiliyadda oo raaca hawada ee aan raacin xaqa. Alle wuxuu xasillooni ku dejiyey Rasuulkiisa iyo mu'miniinta, sidaas darteed kuma aanay jawaabin wax la mid ah falkoodii, wuxuuna ku xidhay kalimada tawxiidka.",
         "ar": "امتلأت قلوب الكفار يوم الحديبية بأنفة الجاهلية التي تتبع الهوى لا الحق، فأنزل الله الطمأنينة على رسوله والمؤمنين فلم يقابلوهم بمثل فعلهم، وألزمهم كلمة التوحيد.",
-        "en": "At al-Hudaybiyah the disbelievers held the arrogant pride of ignorance, which follows desire rather than truth. Allah sent calm down on His Messenger and the believers, so they did not answer in kind, and He bound them to the word of tawhid."
+        "en": "At al-Hudaybiyah the disbelievers held the arrogant pride of ignorance, which follows desire rather than truth. Allah sent calm down on His Messenger and the believers, so they did not answer in kind, and He bound them to the word of the oneness of Allah (tawheed)."
       },
       "verses": [
         {
@@ -799,9 +799,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:14aae892fd5bb37e"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:14aae892fd5bb37e"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:14aae892fd5bb37e"
+      }
     },
     "history": []
   }

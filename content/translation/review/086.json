@@ -1,0 +1,100 @@
+{
+  "surah": 86,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "086-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "At-Tariq is a Makkan Surah. It swears by the sky and the piercing star that every soul has a guardian recording its deeds. It calls man to consider what he was created from, so that he knows Allah can raise him again, and says that secrets will be tested on the Day of Resurrection. It affirms that the Qur'an is a decisive word, not jest. The selected teachings are not a complete list.",
+          "after": "At-Tariq is a Makkan Surah. It swears by the sky and the piercing star that every soul has a guardian recording its deeds. It calls man to consider what he was created from, so that he knows Allah can raise him again, and says that secrets will be tested on the Day of Resurrection. It affirms that the Quran is a decisive word, not jest. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran"
+        }
+      ]
+    },
+    {
+      "claimId": "086-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "086-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Naf kasta Alle wuxuu u wakiishay malag ilaaliya camalkeeda si loogu xisaabiyo Maalinta Qiyaamaha. al-Sacdi: wuxuu ilaaliyaa camalladeeda wanaagsan iyo kuwa xun, waana loogu abaal marin doonaa.",
+          "after": "Naf kasta Alle wuxuu u wakiishay malag ilaaliya camalkeeda si loogu xisaabiyo. al-Sacdi: wuxuu ilaaliyaa camalladeeda wanaagsan iyo kuwa xun, waana loogu abaal marin doonaa.",
+          "note": "Arabic says only \"for the reckoning\"."
+        }
+      ]
+    },
+    {
+      "claimId": "086-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: siraha qalbiga ayaa la muujin doonaa",
+          "after": "Digniin: siraha qalbiga ayaa la muujin doonaa Maalinta Qiyaamaha",
+          "note": "Restored يوم القيامة."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning: what hearts conceal will be exposed",
+          "after": "Warning: what hearts conceal will be exposed on the Day of Resurrection",
+          "note": "Restored يوم القيامة."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

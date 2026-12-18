@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "004",
   "number": 4,
   "names": {
@@ -9,7 +9,7 @@
   },
   "revelation": "madani",
   "ayahCount": 176,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -109,12 +109,12 @@
       "title": {
         "so": "Cabsida Alle iyo ilaalinta xidhiidhka qaraabada",
         "ar": "تقوى الله وصلة الأرحام",
-        "en": "Fearing Allah and keeping ties of kinship"
+        "en": "Mindfulness of Allah and keeping ties of kinship"
       },
       "explanation": {
-        "so": "Dadka oo dhan waxaa la faray inay ka cabsadaan Rabbiga ka abuuray naf keliya, kana digtoonaadaan goynta xidhiidhka qaraabada.",
+        "so": "Dadka oo dhan waxaa la faray inay ka cabsadaan Rabbigooda ee ka abuuray naf keliya, kana digtoonaadaan goynta xidhiidhka qaraabada.",
         "ar": "أُمر الناس جميعًا بتقوى ربهم الذي خلقهم من نفس واحدة، والحذر من قطع الأرحام.",
-        "en": "All people are commanded to fear their Lord who created them from a single soul, and to beware of cutting ties of kinship."
+        "en": "All people are commanded to be mindful of their Lord who created them from a single soul, and to beware of cutting ties of kinship."
       },
       "verses": [
         {
@@ -189,7 +189,7 @@
         "en": "Giving orphans their wealth"
       },
       "explanation": {
-        "so": "Ilaaliyeyaasha agoonta waxaa la faray inay xoolahooda si buuxda u siiyaan marka ay qaangaadhaan oo garaad yeeshaan, oo aanay ku beddelin kan xun.",
+        "so": "Ilaaliyeyaasha agoonta waxaa la faray inay xoolahooda si buuxda u siiyaan marka ay qaangaadhaan oo garaad yeeshaan, oo aanay xoolahooda wanaagsan ku beddelin kuwo xun.",
         "ar": "أُمر الأوصياء أن يعطوا اليتامى أموالهم كاملة إذا بلغوا ورشدوا، ولا يستبدلوا الرديء بجيّدها.",
         "en": "Guardians are commanded to give orphans their wealth in full once they reach maturity and sound judgement, never swapping the good for the bad."
       },
@@ -263,14 +263,14 @@
       "type": "explicit_command",
       "nature": null,
       "title": {
-        "so": "Guurka iyo shuruudda caddaaladda",
+        "so": "Caddaaladda oo shardi u ah guurka in ka badan hal haween",
         "ar": "العدل شرطًا في تعدد الزوجات",
-        "en": "Marriage and the condition of justice"
+        "en": "Justice as a condition for marrying more than one wife"
       },
       "explanation": {
-        "so": "Aayaddu waxay ku saabsan tahay ragga ka baqay inaanay caddaalad u samayn gabdhaha agoonta ah ee ay mas'uulka ka yihiin, waxaana loo tilmaamay inay guursadaan haween kale. Ninku wuxuu guursan karaa ilaa afar haween, laakiin haddii uu ka baqo inaanu dhexdooda caddaalad ku samayn karin, waa inuu mid keliya ku ekaado.",
+        "so": "Aayaddu waxay ku saabsan tahay ragga ka baqay inaanay caddaalad u samayn gabdhaha agoonta ah ee ay mas'uulka ka yihiin, waxaana loo tilmaamay inay guursadaan haween kale. Ninka waxaa loo bannaynay inuu guursado haweenka uu jecel yahay ilaa afar, haddii uu se ka baqo inaanu dhexdooda caddaalad ku samayn karin, wuxuu ku ekaadaa mid keliya.",
         "ar": "نزلت الآية فيمن خاف ألا يعدل في اليتيمات اللاتي تحت ولايته، فأُرشد إلى نكاح غيرهن من النساء. وأبيح للرجل نكاح ما طاب له من النساء إلى أربع، فإن خاف ألا يعدل بينهن اقتصر على واحدة.",
-        "en": "The verse addresses men who feared they would not be fair to orphan girls in their care, directing them to marry other women instead. A man may marry up to four wives, but if he fears he cannot be just between them, he must keep to one."
+        "en": "The verse addresses men who feared they would not be fair to orphan girls in their care, directing them to marry other women instead. A man is permitted to marry such women as please him, up to four, but if he fears he cannot be just between them, he limits himself to one."
       },
       "verses": [
         {
@@ -348,9 +348,9 @@
         "en": "Dividing inheritance as Allah has ordained"
       },
       "explanation": {
-        "so": "Alle ayaa qeexay qaybaha dhaxalka ee carruurta, waalidka iyo xaasaska; dhaxalka waxaa la qaybiyaa kadib dardaaranka iyo deynta.",
+        "so": "Alle ayaa farad ka dhigay qaybaha dhaxalka ee carruurta, waalidka iyo xaasaska; dhaxalka waxaa la qaybiyaa kadib dardaaranka iyo deynta.",
         "ar": "فرض الله أنصبة المواريث للأولاد والوالدين والأزواج، وتُقسم التركة بعد الوصية والدَّين.",
-        "en": "Allah has set the inheritance shares of children, parents and spouses; the estate is divided after any bequest and debts."
+        "en": "Allah has ordained the inheritance shares of children, parents and spouses; the estate is divided after any bequest and debts."
       },
       "verses": [
         {
@@ -531,7 +531,7 @@
       "type": "explicit_command",
       "nature": null,
       "title": {
-        "so": "Caabudidda Alle iyo wanaagga dadka",
+        "so": "Caabudidda Alle iyo u wanaag-falidda dadka",
         "ar": "عبادة الله والإحسان إلى الناس",
         "en": "Worshipping Allah and doing good to people"
       },
@@ -997,7 +997,7 @@
       "title": {
         "so": "Reebista in dumarka si qasab ah loo dhaxlo ama loo dhibaateeyo",
         "ar": "النهي عن إرث النساء كرهًا والإضرار بهن",
-        "en": "Women may not be inherited or held to their harm"
+        "en": "Women may not be inherited against their will or held to their harm"
       },
       "explanation": {
         "so": "Ma bannaana in haweenka loo dhaxlo sida xoolaha, ama xaaska loo haysto si loogu dhibaateeyo inay meherka dib u celiso, haddii aysan samayn xumaan cad sida sinada.",
@@ -1082,7 +1082,7 @@
       "explanation": {
         "so": "Alle wuxuu xarrimay guurka hooyooyinka, gabdhaha, walaalaha, eedooyinka, habaryarta, gabdhaha walaalaha, hooyooyinka iyo walaalaha naas-nuujinta, iyo kuwa kale ee la xusay, iyo isku-darka laba walaalo ah.",
         "ar": "حرّم الله نكاح الأمهات والبنات والأخوات والعمات والخالات وبنات الأخ والأخت، والأمهات والأخوات من الرضاعة، وغيرهن ممن ذُكر، والجمع بين الأختين.",
-        "en": "Allah has forbidden marriage to mothers, daughters, sisters, paternal and maternal aunts, nieces, foster mothers and sisters, and the others listed, and to two sisters at once."
+        "en": "Allah has forbidden marriage to mothers, daughters, sisters, paternal and maternal aunts, nieces, mothers and sisters through nursing, and the others listed, and to two sisters at once."
       },
       "verses": [
         {
@@ -1156,10 +1156,10 @@
       "title": {
         "so": "Reebista xoolo-cunidda baadilka iyo isdilka",
         "ar": "النهي عن أكل الأموال بالباطل وقتل النفس",
-        "en": "Do not consume wealth wrongfully or kill"
+        "en": "Do not consume wealth wrongfully or kill one another"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa loo diiday inay xoolaha midba midka kale ka cunaan si baadil ah — marka laga reebo ganacsi raalli-ahaansho leh — iyo inay is dilaan.",
+        "so": "Mu'miniinta waxaa laga reebay inay xoolaha midba midka kale ka cunaan si baadil ah — marka laga reebo ganacsi raalli-ahaansho leh — iyo inay is dilaan.",
         "ar": "نُهي المؤمنون عن أكل أموال بعضهم بالباطل إلا تجارة عن تراضٍ، وعن قتل بعضهم بعضًا.",
         "en": "Believers are forbidden to consume one another's wealth wrongfully — except through trade by mutual consent — and to kill one another."
       },
@@ -1231,12 +1231,12 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Salaadda iyadoo la sakhraansan yahay ama janaabo",
+        "so": "Reebista u dhowaanshaha salaadda iyadoo la sakhraansan yahay ama la qabo janaabo",
         "ar": "النهي عن قربان الصلاة سكارى أو جنبًا",
         "en": "Do not approach prayer intoxicated or in major impurity"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa loo diiday inay tukadaan iyagoo sakhraansan ama janaabo qaba ilaa ay maydhaan; tayammum ayaa la sameeyaa marka biyo la waayo. Tani waxay ahayd ka hor xarrimidda khamriga gebi ahaanba.",
+        "so": "Mu'miniinta waxaa laga reebay inay tukadaan iyagoo sakhraansan ama janaabo qaba ilaa ay maydhaan; tayammum ayaa la sameeyaa marka biyo la waayo. Tani waxay ahayd ka hor xarrimidda khamriga gebi ahaanba.",
         "ar": "نُهي المؤمنون عن الصلاة وهم سكارى أو جنب حتى يغتسلوا، والتيمم عند فقد الماء؛ وكان ذلك قبل تحريم الخمر مطلقًا.",
         "en": "Believers are forbidden to pray while intoxicated or in major impurity until they bathe, with dry ablution when no water is found. This came before wine was forbidden entirely."
       },
@@ -1315,9 +1315,9 @@
         "en": "Warning: associating partners with Allah is not forgiven"
       },
       "explanation": {
-        "so": "Alle ma dhaafo in wax lala wadaajiyo, wuxuuna dhaafaa dambiyada ka yar cidduu doono.",
+        "so": "Alle la wadaajintu waa dambi aanu Alle dhaafin; dambiyada ka yar se wuu u dhaafaa cidduu doono.",
         "ar": "إن الله لا يغفر أن يُشرك به، ويغفر ما دون ذلك لمن يشاء.",
-        "en": "Allah does not forgive that partners be associated with Him, and forgives what is less than that to whom He wills."
+        "en": "Associating partners with Allah is a sin He does not forgive; lesser sins He forgives for whomever He wills."
       },
       "verses": [
         {
@@ -1392,7 +1392,7 @@
         "en": "Warning against miserliness and showing off"
       },
       "explanation": {
-        "so": "Alle ma jecla kuwa bakhaylka ah ee dadka bakhaylnimo fara, iyo kuwa wax u bixiya in dadku arkaan, Shaydaanna saaxiib ka dhigtay.",
+        "so": "Alle ma jecla kuwa bakhaylka ah ee dadka bakhaylnimo fara, iyo kuwa wax u bixiya in dadku arkaan; qofkii Shaydaanku saaxiib u yahay, saaxiib xun ayuu leeyahay.",
         "ar": "لا يحب الله الذين يبخلون ويأمرون الناس بالبخل، ولا الذين ينفقون رياء الناس، ومن كان الشيطان قرينه فساء قرينًا.",
         "en": "Allah does not love those who are miserly and urge others to be miserly, nor those who spend to be seen; whoever takes Satan as companion has an evil companion."
       },
@@ -1501,7 +1501,7 @@
         "en": "Warning against deliberately killing a believer"
       },
       "explanation": {
-        "so": "Qofkii si ula kac ah oo xaq darro ah u dila mu'min, abaalkiisu waa Jahannam, cadhada Alle iyo cadaab weyn.",
+        "so": "Qofkii si ula kac ah oo xaq darro ah u dila mu'min, abaalkiisu waa Jahannamo, cadhada Alle iyo cadaab weyn.",
         "ar": "من قتل مؤمنًا متعمدًا بغير حق فجزاؤه جهنم وغضب الله وعذاب عظيم.",
         "en": "Whoever kills a believer deliberately and unjustly, their recompense is Hell, Allah's anger and a great punishment."
       },
@@ -1580,9 +1580,9 @@
         "en": "Do not deny faith to one who shows Islam"
       },
       "explanation": {
-        "so": "Mu'miniinta marka ay u baxaan jihaad jidka Alle waxaa la faray inay hubiyaan, waxaana loo diiday inay ku yidhaahdaan qofka muujiya calaamado Islaam \"mu'min ma tihid\" iyagoo raadinaya dan adduun.",
+        "so": "Mu'miniinta marka ay u baxaan jihaad jidka Alle waxaa la faray inay hubiyaan, waxaana laga reebay inay ku yidhaahdaan qofka muujiya calaamado Islaam \"mu'min ma tihid\" iyagoo raadinaya dan adduun.",
         "ar": "أُمر المؤمنون إذا خرجوا للجهاد في سبيل الله بالتثبت، ونُهوا أن يقولوا لمن أظهر علامات الإسلام: لست مؤمنًا، طلبًا لعرض الدنيا.",
-        "en": "Believers going out to fight in Allah's cause are commanded to verify, and forbidden to say \"you are not a believer\" to someone showing signs of Islam, seeking worldly gain."
+        "en": "Believers going out for jihad in Allah's cause are commanded to verify, and forbidden to say \"you are not a believer\" to someone showing signs of Islam out of a desire for worldly gain."
       },
       "verses": [
         {
@@ -1734,9 +1734,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:d99f2c652d9fe13c"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:d99f2c652d9fe13c"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:d99f2c652d9fe13c"
+      }
     },
     "history": []
   }

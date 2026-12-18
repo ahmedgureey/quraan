@@ -1,0 +1,228 @@
+{
+  "surah": 51,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "051-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology",
+            "mistranslation",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Adh-Dhaariyaat waa suurad Makki ah. Waxay ku dhaaranaysaa in ballanta xisaabtu run tahay, waxayna tilmaamaysaa beenaalayaasha iyo kuwa wanaagga fala ee habeenkii tukada. Waxay muujinaysaa calaamadaha dhulka iyo naftaada, martidii Ibraahim, qowmkii Luud iyo ummadihii hore. Waxay dadka ugu yeedhaysaa inay Alle u cararaan, waxayna caddaynaysaa in jinniga iyo insiga loo abuuray inay Alle keligiis caabudaan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Adh-Dhaariyaat waa suurad Makki ah. Waxay ku dhaaranaysaa in abaalmarintu xaq tahay, waxayna tilmaamaysaa beenaalayaasha iyo kuwa wanaagga fala ee habeenkii tukada. Waxay muujinaysaa calaamadaha dhulka iyo nafaha dadka, martidii Ibraahiim, qowmkii Luud iyo ummadihii hore. Waxay dadka ugu yeedhaysaa inay Alle u cararaan, waxayna caddaynaysaa in jinniga iyo insiga loo abuuray inay Alle keligiis caabudaan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Ibraahim → Ibraahiim (glossary §1) الجزاء = recompense, not \"the promise of the reckoning\". الأنفس = human selves; \"naftaada\" (your self) shifted the addressee."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Adh-Dhariyat is a Makkan Surah. It swears that the promised reckoning is true, and describes the liars and the doers of good who pray at night. It points to the signs in the earth and in oneself, tells of Ibrahim's guests, the people of Lut and earlier nations, calls people to flee to Allah, and states that jinn and humans were created to worship Allah alone. The selected teachings are not a complete list.",
+          "after": "Adh-Dhariyat is a Makkan Surah. It swears that the recompense is true, and describes the liars and the doers of good who pray at night. It points to the signs in the earth and in oneself, tells of Abraham's guests, the people of Lot and earlier nations, calls people to flee to Allah, and states that jinn and humans were created to worship Allah alone. The selected teachings are not a complete list.",
+          "note": "Ibrahim → Abraham (glossary §1) Lut → Lot (English form, as glossary §1 does for other prophets) الجزاء = recompense (G40)."
+        }
+      ]
+    },
+    {
+      "claimId": "051-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "051-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle jinniga iyo insiga wuxuu u abuuray inay isaga keligiis caabudaan. al-Sacdi: cibaadadu waxay ka koobantahay aqoonta Alle, jacaylkiisa iyo u noqoshadiisa.",
+          "after": "Alle jinniga iyo insiga wuxuu u abuuray inay isaga keligiis caabudaan. al-Sacdi: cibaadadu waxay ka kooban tahay aqoonta Alle, jacaylkiisa iyo u noqoshadiisa.",
+          "note": "Two words."
+        }
+      ]
+    },
+    {
+      "claimId": "051-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Salaadda habeenka iyo dambi dhaaf weydiisashada waaberiga ka hor",
+          "after": "Salaadda habeenka iyo dambi-dhaaf weydiisiga waaberiga ka hor",
+          "note": "G67 form."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Kuwa wanaagga fala waxaa lagu ammaanay inay habeenkii wax yar seexdaan oo tukadaan, waaberiga ka horna Alle dambi dhaaf weydiistaan. al-Sacdi: dambi dhaaf weydiisashada waaberiga ka hor waxay leedahay fadli gaar ah.",
+          "after": "Kuwa wanaagga fala waxaa lagu ammaanay inay habeenkii wax yar seexdaan oo tukadaan, waaberiga ka horna Alle dambi-dhaaf weydiistaan. al-Sacdi: dambi-dhaaf weydiisiga waaberiga ka hor wuxuu leeyahay fadli gaar ah.",
+          "note": "G67 form (dambi-dhaaf weydiisiga)."
+        }
+      ]
+    },
+    {
+      "claimId": "051-c04",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Kuwa wanaagga fala hantidooda waxay qayb u yeelaan baahane weydiista iyo baahane aan weydiisan. al-Mukhtasar: waa wax ay iskood u bixiyaan; al-Muyassar iyo al-Sacdi: qaar waa waajib, qaarna waa sunno.",
+          "after": "Kuwa wanaagga fala hantidooda waxay qayb u yeelaan baahane weydiista iyo baahane aan weydiisan. al-Mukhtasar: waa wax ay iskood u bixiyaan; al-Muyassar iyo al-Sacdi: qaar waa waajib, qaarna waa la jecel yahay.",
+          "note": "مستحب → \"waa la jecel yahay\" (G §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "051-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "051-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "051-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "051-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: ka hadlidda Alle iyo Qur'aanka iyadoo aan cilmi la haysan",
+          "after": "Digniin: in Alle wax laga sheego iyadoo aan cilmi la haysan",
+          "note": "Arabic title speaks only of Allah; \"and the Quran\" was added."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against speaking about Allah and the Qur'an without knowledge",
+          "after": "Warning against speaking about Allah without knowledge",
+          "note": "Qur'an → Quran (glossary T08) Arabic title speaks only of Allah; \"and the Quran\" was added."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Beenaalayaashii mala ku hadlay ee ka hadlay Qur'aanka iyo Nebiga ﷺ waa la habaaray. al-Sacdi: waa kuwa Alle ka sheega wax aanay aqoon.",
+          "after": "Beenaalayaashii mala ku hadlay ee wax ka sheegay Qur'aanka iyo Nebiga ﷺ waa la habaaray. al-Sacdi: waa kuwa Alle ka sheega wax aanay aqoon.",
+          "note": "Repeated \"hadlay\" removed."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The conjecturing liars who spoke about the Qur'an and the Prophet ﷺ are cursed. al-Sa'di: those who say about Allah what they do not know.",
+          "after": "The conjecturing liars who spoke about the Quran and the Prophet ﷺ are cursed. al-Sa'di: those who say about Allah what they do not know.",
+          "note": "Qur'an → Quran (glossary T08)"
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

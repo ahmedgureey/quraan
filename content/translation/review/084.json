@@ -1,0 +1,151 @@
+{
+  "surah": 84,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "084-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Inshiqaq is a Makkan Surah. It describes the sky splitting and the earth stretched out, both obeying their Lord. It states that man is labouring towards his Lord and will meet Him, contrasts the one given his record in the right hand with the one given it behind his back, and reproaches those who neither believe nor submit when the Qur'an is recited. The selected teachings are not a complete list.",
+          "after": "Al-Inshiqaq is a Makkan Surah. It describes the sky splitting and the earth stretched out, both obeying their Lord. It states that man is labouring towards his Lord and will meet Him, contrasts the one given his record in the right hand with the one given it behind his back, and reproaches those who neither believe nor submit when the Quran is recited. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran"
+        }
+      ]
+    },
+    {
+      "claimId": "084-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Bini-aadamow, khayr ama shar ayaad camal falaysaa, Maalinta Qiyaamahana Alle ayaad la kulmi doontaa si uu kuugu abaal mariyo. al-Sacdi: abaalgud ayaad ka heli doontaa, fadligiisa haddaad nasiib leedahay ama caddaaladdiisa.",
+          "after": "Bini-aadamku khayr ama shar buu camal falaa, Maalinta Qiyaamahana Rabbigiis ayuu la kulmi doonaa si uu ugu abaal mariyo. al-Sacdi: abaalgud kama waayo: fadliga Alle haddii uu nasiib leeyahay, ama caddaaladdiisa.",
+          "note": "Somali addressed the reader (\"O man\") in the verse's style; the Arabic states it in the third person (his Lord)."
+        }
+      ]
+    },
+    {
+      "claimId": "084-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kan diiwaanka camalkiisa midigtiisa lagu siiyo, xisaab fudud ayaa loo samayn doonaa: camalkiisa ayaa loo bandhigaa iyadoon lagu qabanayn. al-Muyassar: isagoo Rabbigiis rumeeyey; al-Sacdi: Alle wuu u qiraa dembiyadiisa kadibna wuu u asturaa.",
+          "after": "Kan diiwaanka camalkiisa midigtiisa lagu siiyo, xisaab fudud ayaa loo samayn doonaa: camalkiisa ayaa loo bandhigaa iyadoon lagu qabanayn. al-Muyassar: isagoo Rabbigiis rumeeyey; al-Sacdi: Alle wuxuu ka qirsiiyaa dambiyadiisa, kadibna wuu u asturaa.",
+          "note": "يقرره = makes him acknowledge; Somali said Allah confesses to him."
+        }
+      ]
+    },
+    {
+      "claimId": "084-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kan diiwaankiisa gadaal laga siiyo, adduunka wuxuu ku dhex jiray qoyskiisa isagoo ku faraxsan gaalnimadiisa iyo dembiyadiisa, wuxuuna u maleeyey inaanu Rabbigiis u noqonayn. al-Muyassar: isagoo kibirsan oo aan cawaaqibta ka fikirin.",
+          "after": "Kan diiwaankiisa gadaal laga siiyo, adduunka wuxuu ku dhex jiray qoyskiisa isagoo ku faraxsan gaalnimadiisa iyo dambiyadiisa, wuxuuna u maleeyey inaanu Rabbigiis u noqonayn. al-Muyassar: isagoo faraxsan oo is-khiyaamaysan, oo aan cawaaqibta ka fikirin.",
+          "note": "مسرورًا مغرورًا = pleased and deluded (Somali said \"arrogant\"). dembi → dambi (glossary G67 spelling)"
+        }
+      ]
+    },
+    {
+      "claimId": "084-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Warning against unbelief and not submitting to the Qur'an",
+          "after": "Warning against disbelief and not submitting to the Quran",
+          "note": "Glossary G07: disbelief, not unbelief. Qur'an → Quran"
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Gaaladu ma rumeeyaan Alle iyo Maalinta Aakhiro, marka Qur'aanka loo akhriyana uma sujuudaan Rabbigood. al-Muyassar iyo al-Sacdi: uma hoggaansamaan Qur'aanka iyo amarradiisa iyo reebabkiisa.",
+          "after": "Gaaladu ma rumeeyaan Alle iyo Maalinta Aakhiro, marka Qur'aanka loo akhriyana uma sujuudaan Rabbigood. al-Muyassar iyo al-Sacdi: ma aqbalaan waxa uu keenay, umana hoggaansamaan amarradiisa iyo reebabkiisa.",
+          "note": "Restored \"do not accept what it brings\"."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The disbelievers do not believe in Allah and the Last Day, and they do not prostrate to their Lord on hearing the Qur'an. al-Muyassar and al-Sa'di: they do not submit to it or follow its commands and prohibitions.",
+          "after": "The disbelievers do not believe in Allah and the Last Day, and they do not prostrate to their Lord on hearing the Quran. al-Muyassar and al-Sa'di: they do not accept what it brings or follow its commands and prohibitions.",
+          "note": "لا يسلّمون بما جاء فيه = do not accept what it brings. Qur'an → Quran"
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "031",
   "number": 31,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 34,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Luqmaan waa suurad Makki ah. Waxay ku bilaabanaysaa in Qur'aanku hanuun iyo naxariis u yahay samafalayaasha. Waxay digaysaa kuwa hadal-madadaalo ku lumiya dadka, waxayna soo bandhigaysaa waanadii Luqmaan u diray wiilkiisa: tawxiidka, wanaagga waalidka, salaadda, amarka wanaagga, samirka iyo is-hoosaysiinta. Waxay ku dhammaanaysaa amarka taqwada iyo shanta arrimood ee Alle keligiis yaqaan. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Luqmaan waa suurad Makki ah. Waxay ku bilaabanaysaa in Qur'aanku hanuun iyo naxariis u yahay samafalayaasha. Waxay digaysaa kuwa hadal-madadaalo ku lumiya dadka, waxayna soo bandhigaysaa waanadii Luqmaan siiyey wiilkiisa: tawxiidka, wanaagga waalidka, salaadda, faridda wanaagga iyo reebidda xumaanta, samirka iyo is-hoosaysiinta. Waxay ku dhammaanaysaa amarka taqwada iyo shanta arrimood ee Alle keligiis yaqaan. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة لقمان سورة مكية. تبدأ ببيان أن القرآن هدى ورحمة للمحسنين، وتحذر ممن يختار لهو الحديث ليضل الناس، وتعرض وصايا لقمان لابنه: التوحيد، وبر الوالدين، وإقامة الصلاة، والأمر بالمعروف والنهي عن المنكر، والصبر، والتواضع، وتختم بالأمر بالتقوى وذكر الأمور الخمسة التي اختص الله بعلمها. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Luqman is a Makkan Surah. It opens by describing the Qur'an as guidance and mercy for those who do good, warns against those who choose distracting talk to mislead people, and presents Luqman's counsel to his son: tawhid, kindness to parents, prayer, enjoining good and forbidding evil, patience and humility. It closes with the command to fear Allah and the five matters whose knowledge is Allah's alone. The selected teachings are not a complete list."
+      "en": "Luqman is a Makkan Surah. It opens by describing the Quran as guidance and mercy for those who do good, warns against those who choose distracting talk to mislead people, and presents Luqman's counsel to his son: the oneness of Allah, kindness to parents, prayer, enjoining good and forbidding evil, patience and humility. It closes with the command to be mindful of Allah and the five matters whose knowledge is Allah's alone. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -176,7 +176,7 @@
         "en": "Kindness and gratitude to parents"
       },
       "explanation": {
-        "so": "Alle wuxuu insaanka u dardaarmay inuu waalidkiis adeeco oo u samo falo wixii aan dembi ahayn; hooyadiis waxay ku qaaday dhib dhib ka dambeeya. Waxaa la faray inuu Alle ku shukriyo, kadibna waalidkiis.",
+        "so": "Alle wuxuu insaanka u dardaarmay inuu waalidkiis adeeco oo u samo falo wixii aan dambi ahayn; Alle wuxuu xusay dhibka ay hooyadiis la kulantay markay uurka ku siddey. Waxaa la faray inuu Alle ku shukriyo, kadibna waalidkiis.",
         "ar": "أوصى الله الإنسان ببر والديه وطاعتهما فيما لا معصية فيه، وذكر ما لاقته أمه من المشقة في حمله، وأمره بشكر الله ثم شكر والديه.",
         "en": "Allah has enjoined on every person kindness and obedience to their parents in what is not sin, mentions the hardship the mother bore in carrying them, and commands gratitude to Allah and then to the parents."
       },
@@ -248,14 +248,14 @@
       "type": "explicit_command",
       "nature": "obligation",
       "title": {
-        "so": "Wanaagga waalidka xataa haddii ay gaalo yihiin",
+        "so": "La noolaanshaha waalidka si wanaagsan",
         "ar": "مصاحبة الوالدين بالمعروف",
-        "en": "Keeping good company with parents in all cases"
+        "en": "Keeping good company with parents"
       },
       "explanation": {
-        "so": "Xataa haddii waalidku ku dadaalaan inuu ilmahoodu shirki galo, waxaa la faray inuu adduunka si wanaagsan ula noolaado, raacana jidka kuwa Alle u noqda.",
+        "so": "Xataa haddii waalidku ku cadaadiyaan ilmahooda inuu shirki galo, ilmaha waxaa la faray inuu adduunka si wanaagsan ula noolaado, oo uu raaco jidka kuwa Alle ugu noqda tawxiid iyo adeecid.",
         "ar": "أُمر الولد بمصاحبة والديه في الدنيا بالمعروف ولو حرصا على حمله على الشرك، وباتباع طريق من رجع إلى الله بالتوحيد والطاعة.",
-        "en": "Even if parents press their child towards shirk, the child is commanded to keep good company with them in this world and to follow the path of those who turn to Allah."
+        "en": "Even if parents press their child towards shirk, the child is commanded to keep good company with them in this world and to follow the path of those who turn to Allah by affirming His oneness and obeying Him."
       },
       "verses": [
         {
@@ -330,7 +330,7 @@
         "en": "Prayer, enjoining good and patience"
       },
       "explanation": {
-        "so": "Luqmaan wuxuu wiilkiisa ku waaniyey inuu salaadda si buuxda u oogo, wanaagga faro, xumaanta ka reebo, kuna samro dhibka ka yimaada. al-Muyassar: si naxariis, jilicsanaan iyo xikmad leh, awooddiisa qiyaasteed.",
+        "so": "Luqmaan wuxuu wiilkiisa ku waaniyey inuu salaadda si buuxda u oogo, wanaagga faro, xumaanta ka reebo, kuna samro dhibka ka yimaada. al-Muyassar: si naxariis, jilicsanaan iyo xikmad leh, inta awooddiisu tahay.",
         "ar": "وصّى لقمان ابنه بإقامة الصلاة تامة، والأمر بالمعروف والنهي عن المنكر، والصبر على ما يصيبه من الأذى في ذلك، وقال الميسر: بلطف ولين وحكمة بحسب الجهد.",
         "en": "Luqman counselled his son to perform prayer fully, enjoin good, forbid evil and bear patiently the harm that comes with it. al-Muyassar: with gentleness, kindness and wisdom, as far as one is able."
       },
@@ -556,9 +556,9 @@
       "type": "derived_guidance",
       "nature": "belief",
       "title": {
-        "so": "Alle wuxuu keenayaa camal kasta",
+        "so": "Ogaanshaha Alle ee camallada oo dhan",
         "ar": "إحاطة الله بالأعمال",
-        "en": "Allah will bring forth every deed"
+        "en": "Allah's full knowledge of all deeds"
       },
       "explanation": {
         "so": "Luqmaan wuxuu wiilkiisa baray in camal kasta, xumaan ama wanaag, xataa haddii uu le'eg yahay xabbad khardal oo meel qarsoon ku jira, Alle uu keeni doono Maalinta Qiyaamaha oo uu ku abaalmarin doono.",
@@ -712,12 +712,12 @@
       "title": {
         "so": "Ka cabsashada Alle iyo Maalinta Qiyaamaha",
         "ar": "تقوى الله وخشية يوم القيامة",
-        "en": "Fearing Allah and the Day of Resurrection"
+        "en": "Mindfulness of Allah and fear of the Day of Resurrection"
       },
       "explanation": {
         "so": "Dadka waxaa la faray inay Rabbigood ka cabsadaan, ka digtoonaadaan maalin aanu waalid ilmihiisa waxba u tarayn, ilmuhuna waalidkiis.",
         "ar": "أُمر الناس بتقوى ربهم، والحذر من يوم لا ينفع فيه أبٌ ابنه ولا ابنٌ أباه بشيء.",
-        "en": "People are commanded to fear their Lord and beware of a Day when no parent will avail their child, nor any child their parent."
+        "en": "People are commanded to be mindful of their Lord and beware of a Day when no parent will avail their child, nor any child their parent."
       },
       "verses": [
         {
@@ -794,7 +794,7 @@
         "en": "Warning: shirk is a great wrong"
       },
       "explanation": {
-        "so": "Luqmaan wuxuu wiilkiisa ka reebay inuu Alle wax la caabudo, wuxuuna sheegay in shirkigu yahay dulmiga ugu weyn iyo dembiga ugu daran.",
+        "so": "Luqmaan wuxuu wiilkiisa ka reebay inuu Alle wax la caabudo, wuxuuna sheegay in shirkigu yahay dulmi weyn iyo dambiga ugu daran.",
         "ar": "نهى لقمان ابنه عن الشرك بالله، وبيّن أنه ظلم عظيم وأعظم الذنوب.",
         "en": "Luqman forbade his son to associate anything with Allah, explaining that shirk is a great wrong and the gravest sin."
       },
@@ -866,14 +866,14 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Ha adeecin waalidka haddii ay ku faraan shirki",
+        "so": "Waalidka looma adeeco shirkiga",
         "ar": "لا طاعة للوالدين في الشرك",
-        "en": "Do not obey parents in associating partners with Allah"
+        "en": "No obedience to parents in associating partners with Allah"
       },
       "explanation": {
-        "so": "Haddii waalidku ilmahooda ku dadaalaan inuu Alle wax la wadaajiyo, waxaa laga reebay inuu adeeco; makhluuq looma adeeco caasinimada Khaaliqa. al-Muyassar wuxuu ku daray: ama dembi kale.",
+        "so": "Haddii waalidku ku cadaadiyaan ilmahooda inuu Alle wax la wadaajiyo, waxaa laga reebay inuu adeeco; makhluuq looma adeeco caasinimada Khaaliqa. al-Muyassar wuxuu ku daray: ama haddii ay ku faraan dambi.",
         "ar": "نُهي الولد عن طاعة والديه إن حملاه على الشرك، إذ لا طاعة لمخلوق في معصية الخالق، وزاد الميسر: أو أمراه بمعصية.",
-        "en": "A child is forbidden to obey parents who press them to associate partners with Allah, for there is no obedience to a creature in disobeying the Creator. al-Muyassar adds: or any sin."
+        "en": "A child is forbidden to obey parents who press them to associate partners with Allah, for there is no obedience to a creature in disobeying the Creator. al-Muyassar adds: or if they command a sin."
       },
       "verses": [
         {
@@ -948,9 +948,9 @@
         "en": "Warning against arrogance and conceit"
       },
       "explanation": {
-        "so": "Luqmaan wuxuu wiilkiisa ka reebay inuu dadka wejiga ka jeediyo kibir darteed, ama dhulka ugu socdo isla-weyni; Alle ma jecla qof kasta oo isla weyn oo faan badan.",
+        "so": "Luqmaan wuxuu wiilkiisa ka reebay inuu dadka wejiga ka jeediyo kibir darteed, ama dhulka ugu socdo isla-weyni; Alle ma jecla qof kasta oo isla weyn, is-bogaadiya oo faan badan.",
         "ar": "نهى لقمان ابنه عن الإعراض بوجهه عن الناس تكبرًا، وعن المشي في الأرض بطرًا، لأن الله لا يحب المتكبر المعجب بنفسه المتباهي على الناس.",
-        "en": "Luqman forbade his son to turn his face away from people in arrogance or to walk the earth in conceit, for Allah does not love anyone arrogant and boastful."
+        "en": "Luqman forbade his son to turn his face away from people in arrogance or to walk the earth in conceit, for Allah does not love anyone arrogant, self-admiring and boastful."
       },
       "verses": [
         {
@@ -1102,7 +1102,7 @@
         "en": "Warning against blindly following forefathers"
       },
       "explanation": {
-        "so": "Markii loogu yeero inay raacaan waxyigii Alle soo dejiyey, way diideen oo waxay ku adkaysteen jidkii awoowayaashood, xataa haddii shaydaanku arrintaas ugu hoggaaminayo cadaabka Naarta ololaysa.",
+        "so": "Markii loogu yeero inay raacaan waxyigii Alle soo dejiyey, way diideen oo waxay ku adkaysteen jidkii awoowayaashood, xataa haddii Shaydaanku arrintaas ugu hoggaaminayo cadaabka Naarta ololaysa.",
         "ar": "إذا دُعي هؤلاء إلى اتباع الوحي الذي أنزله الله أبوا وتمسكوا بما كان عليه أسلافهم، ولو كان الشيطان يسوقهم بذلك إلى عذاب النار المستعرة.",
         "en": "When called to follow the revelation Allah sent down, they refused and held to the way of their forefathers, even if Satan was leading them by it to the punishment of the blazing Fire."
       },
@@ -1174,12 +1174,12 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Ha idinka khiyaamayn adduunka iyo khiyaamaystaha",
+        "so": "Reebitaanka ku khiyaamoobidda adduunka iyo Shaydaanka",
         "ar": "النهي عن الاغترار بالدنيا والشيطان",
-        "en": "Do not be deceived by this world or the Deceiver"
+        "en": "Prohibition of being deceived by this world and by Satan"
       },
       "explanation": {
-        "so": "Dadka waxaa laga reebay inay ku khiyaamoobaan nolosha adduunka iyo raaxadeeda, ama in khiyaamaystuhu ka khiyaameeyo Alle. al-Mukhtasar: waa shaydaanka; al-Muyassar: khiyaamayaasha jinni iyo insiba.",
+        "so": "Dadka waxaa laga reebay inay ku khiyaamoobaan nolosha adduunka iyo raaxadeeda, ama in khiyaamaystuhu ku khiyaameeyo arrinta Alle. al-Mukhtasar: waa Shaydaanka; al-Muyassar: khiyaamayaasha jinni iyo insiba.",
         "ar": "نُهي الناس عن الاغترار بالحياة الدنيا وشهواتها، وعن أن يخدعهم المخادع بالله، وهو الشيطان عند المختصر، وكل مخادع من الجن والإنس عند الميسر.",
         "en": "People are forbidden to be deceived by the life of this world and its pleasures, or to let the Deceiver deceive them about Allah. al-Mukhtasar: Satan; al-Muyassar: deceivers among jinn and humans."
       },
@@ -1254,9 +1254,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:81de81f9853eccc5"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:81de81f9853eccc5"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:81de81f9853eccc5"
+      }
     },
     "history": []
   }

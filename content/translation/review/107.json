@@ -1,0 +1,215 @@
+{
+  "surah": 107,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "107-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Al-Maacuun waa suurad Makki ah. Waxay sharraxaysaa kan beeniya abaalgudka: kan agoonta si qallafsan uga riixa xaqiisa, oo aan ku boorrin quudinta miskiinka. Waxay digniin u jeedinaysaa tukadayaasha salaaddooda ka halmaama, kuwa is-tusaya, iyo kuwa diida inay dadka ku caawiyaan alaab yar oo aan dhib lahayn. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Maacuun waa suurad Makki ah. Waxay sharraxaysaa kan beeniya abaalgudka: kan agoonta si qallafsan uga riixa xaqiisa, oo aan ku boorrin quudinta miskiinka. Waxay ku goodinaysaa tukadayaasha salaaddooda ka halmaama, kuwa is-tusaya, iyo kuwa diida inay dadka ku caawiyaan alaab yar oo aan dhib lahayn. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "تتوعد → ku goodinaysaa."
+        }
+      ]
+    },
+    {
+      "claimId": "107-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Marka laga soo qaado digniinta, al-Sacdi wuxuu sheegay in suuraddu ku boorrinayso ilaalinta salaadda iyo ikhlaaska dhammaan camallada. al-Muyassar: kuwa la canaanay cibaadada Rabbigood si wanaagsan uma aysan gudan, abuurkiisana uma samafalin.",
+          "after": "al-Sacdi wuxuu sheegay in suuraddu ku boorrinayso ilaalinta salaadda iyo ikhlaaska dhammaan camallada. al-Muyassar: kuwa la canaanay cibaadada Rabbigood si wanaagsan uma aysan gudan, abuurkiisana uma samafalin.",
+          "note": "\"Drawing on the warnings\" is not in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "From the warnings, al-Sa'di says the Surah urges guarding the prayer and sincerity in all deeds. al-Muyassar: those censured neither worshipped their Lord well nor did good to His creation.",
+          "after": "al-Sa'di says the Surah urges guarding the prayer and sincerity in all deeds. al-Muyassar: those censured neither worshipped their Lord well nor did good to His creation.",
+          "note": "\"From the warnings\" is not in the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "107-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "al-Sacdi: suuraddu waxay ku boorrinaysaa sharfidda agoonta iyo miskiinka, isu boorrinta quudintooda, iyo samafalka iyo bixinta waxyaabaha fudud sida amaahinta weelka, baaldiga iyo kitaabka.",
+          "after": "al-Sacdi: suuraddu waxay ku boorrinaysaa sharfidda agoonta iyo miskiinka, dadka kale ku boorrinta taas, iyo samafalka iyo bixinta waxyaabaha fudud sida amaahinta weelka, baaldiga iyo kitaabka.",
+          "note": "التحضيض على ذلك = urging others to honour them, not \"urging one another to feed them\"."
+        }
+      ]
+    },
+    {
+      "claimId": "107-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: riixidda agoonta iyo ka tagidda quudinta miskiinka",
+          "after": "Digniin: riixidda agoonta iyo ka tagidda ku boorrinta quudinta miskiinka",
+          "note": "Arabic: not urging the feeding of the poor (ترك الحض)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kan beeniya abaalgudka wuxuu agoonta si qallafsan uga riixaa xaqiisa qalbi adayg darteed, kuma boorriyo quudinta miskiinka, sidaas darteedna naftiisu ma quudiso. al-Sacdi: ma naxariisto, maxaa yeelay ajar ma rajeeyo, ciqaabna kama cabsado.",
+          "after": "Kan beeniya abaalgudka wuxuu agoonta si qallafsan uga riixaa xaqiisa qalbi adayg darteed, kuma boorriyo quudinta miskiinka, si ka sii darranna isagu ma quudiyo. al-Sacdi: ma naxariisto, maxaa yeelay ajar ma rajeeyo, ciqaabna kama cabsado.",
+          "note": "من باب أولى = \"all the more\", not \"therefore\"."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against pushing away the orphan and neglecting the poor",
+          "after": "Warning against pushing away the orphan and not urging the feeding of the poor",
+          "note": "Arabic: not urging the feeding of the poor."
+        }
+      ]
+    },
+    {
+      "claimId": "107-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: ka halmaanka salaadda iyo dayacaadda waqtigeeda",
+          "after": "Digniin: ka halmaanka salaadda iyo dayacaaddeeda",
+          "note": "Arabic: neglecting it (تضييعها), not \"neglecting its time\"."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Halaag iyo cadaab ayaa u sugan tukadayaasha salaaddooda ka halmaama, oo aan dan ka lahayn ilaa waqtigeedu ka dhaafo. al-Sacdi: waa kuwa dayaca, waqtigeeda ka taga, rukunnadeedana dhaafa; tani way ka duwan tahay halmaanka salaadda dhexdeeda, kaas oo qof walba ku dhaca.",
+          "after": "Goodin ayaa loo jeediyey tukadayaasha salaaddooda ka halmaama, oo aan dan ka lahayn ilaa waqtigeedu ka dhaafo. al-Sacdi: waa kuwa dayaca, waqtigeeda ka taga, rukunnadeedana dhaafa; tani way ka duwan tahay halmaanka salaadda dhexdeeda, kaas oo qof walba ku dhaca.",
+          "note": "Arabic: a threat (الوعيد); Somali asserted destruction and punishment."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "107-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "107-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waxaa la canaanay kuwa diida inay dadka ku caawiyaan wax aan dhib ku keenayn, sida amaahinta weelka. al-Sacdi: haddii ay wax yar diidaan xirsi darteed, sidee bay wax ka badan u bixin lahaayeen?",
+          "after": "Waxaa la canaanay kuwa diida inay dadka ku caawiyaan wax aan dhib ku keenayn, sida amaahinta weelka. al-Sacdi: haddii ay wax yar diidaan damac badan darteed, sidee bay wax ka badan u bixin lahaayeen?",
+          "note": "\"xirsi\" means amulet; Arabic حرص = greed."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

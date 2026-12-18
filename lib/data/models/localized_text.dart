@@ -1,4 +1,5 @@
 import '../../core/constants/app_language.dart';
+import '../content_exception.dart';
 import 'json_reader.dart';
 
 /// Text in Somali, Arabic and English, attached to one content item so
@@ -13,6 +14,14 @@ final class LocalizedText {
 
   factory LocalizedText.fromJson(Object? json, String path) {
     final r = JsonReader(json, path);
+    for (final k in r.keys) {
+      if (k != 'so' && k != 'ar' && k != 'en') {
+        throw ContentFormatException(
+          'unknown language key "$k" (allowed: so, ar, en)',
+          path: '$path.$k',
+        );
+      }
+    }
     String? value(String code) {
       final v = r.optString(code);
       if (!r.has(code)) r.raw(code); // throws "missing required field"

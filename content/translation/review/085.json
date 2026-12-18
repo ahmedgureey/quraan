@@ -1,0 +1,104 @@
+{
+  "surah": 85,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "085-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Al-Buruuj waa suurad Makki ah. Waxay ka warramaysaa kuwii godadka qoday oo mu'miniinta dab ku gubay iimaankooda dartiis, waxayna sheegaysaa in kuwa mu'miniinta dhibay oo aan toobad keenin cadaab u sugan yahay, mu'miniintana Janno. Waxay xusaysaa qabashada adag ee Alle, dambi dhaafkiisa iyo jacaylkiisa, iyo in Qur'aanku ku jiro Looxa la dhawray. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Buruuj waa suurad Makki ah. Waxay ka warramaysaa kuwii godadka qoday oo mu'miniinta dab ku gubay iimaankooda dartiis, waxayna sheegaysaa in kuwa mu'miniinta dhibay oo aan toobad keenin cadaab u sugan yahay, mu'miniintana Janno. Waxay xusaysaa qabashada adag ee Alle, dambi-dhaafkiisa iyo jacaylkiisa, iyo in Qur'aanku ku jiro Looxa la dhawray. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "dambi dhaaf → dambi-dhaaf (glossary G67)"
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Buruj is a Makkan Surah. It tells of the people of the ditch who burned believers for their faith, and states that those who persecute believers and do not repent face punishment, while believers have Paradise. It mentions Allah's severe seizing, His forgiveness and love, and that the Qur'an is in a Preserved Tablet. The selected teachings are not a complete list.",
+          "after": "Al-Buruj is a Makkan Surah. It tells of the people of the ditch who burned believers for their faith, and states that those who persecute believers and do not repent face punishment, while believers have Paradise. It mentions Allah's severe seizing, His forgiveness and love, and that the Quran is in a Preserved Tablet. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran"
+        }
+      ]
+    },
+    {
+      "claimId": "085-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle waa u dambi dhaafe kuwa toobad keena, wuuna jecel yahay awliyadiisa",
+          "after": "Alle waa u dambi-dhaafe kuwa toobad keena, wuuna jecel yahay awliyadiisa",
+          "note": "dambi dhaaf → dambi-dhaaf (glossary G67)"
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style",
+            "omitted_qualification",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle waa u dambi dhaafe addoomihiisa toobad keena, wuuna jecel yahay awliyadiisa ka cabsada. al-Sacdi: wuxuu dhaafaa dembiyada oo dhan qofkii toobad keena, wuuna cafiyaa qofkii dambi dhaaf weydiista.",
+          "after": "Alle waa u dambi-dhaafe addoomihiisa toobad keena, wuuna jecel yahay awliyadiisa Alle ka cabsada. al-Sacdi: wuxuu dhaafaa dambiyada oo dhan qofkii toobad keena, wuuna cafiyaa qofkii dambi-dhaaf weydiista oo u soo noqda.",
+          "note": "Object added to \"ka cabsada\"; restored أناب. dambi dhaaf → dambi-dhaaf (glossary G67) dembi → dambi (glossary G67 spelling)"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah forgives the sins of those of His servants who repent and loves His God-fearing allies. al-Sa'di: He forgives all sins for whoever repents and pardons whoever seeks His forgiveness.",
+          "after": "Allah forgives the sins of those of His servants who repent and loves His allies who are mindful of Him. al-Sa'di: He forgives all sins for whoever repents and pardons whoever seeks His forgiveness and turns back to Him.",
+          "note": "المتقين → mindful (glossary G62); restored أناب (turns back to Him)."
+        }
+      ]
+    },
+    {
+      "claimId": "085-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": []
+}

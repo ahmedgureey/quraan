@@ -1,0 +1,194 @@
+{
+  "surah": 75,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "075-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Qiyaamah waa suurad Makki ah. Waxay ku dhaartaa Maalinta Qiyaamaha iyo nafta canaanata, waxayna ku raddisaa kuwa beeniya soo noolaynta. Waxay sharraxaysaa calaamadaha Maalintaas, in bini-aadamku markhaati ka yahay naftiisa, jacaylka adduunka iyo ka tagidda aakhiro, xaaladda geerida, iyo in aan bini-aadamka la dayacayn. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Qiyaamah waa suurad Makki ah. Waxay ku dhaartaa Maalinta Qiyaamaha iyo nafta canaanata, waxayna ku raddisaa kuwa beeniya soo noolaynta. Waxay sharraxaysaa argagaxa Maalintaas, in bini-aadamku markhaati ka yahay naftiisa, jacaylka adduunka iyo ka tagidda aakhirada, xaaladda geerida, iyo in aan bini-aadamka la dayacayn. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "أهوال = terrors, not signs; aakhirada (glossary G30)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "omitted_qualification",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Qiyamah is a Makkan Surah. It swears by the Day of Resurrection and by the self-reproaching soul and answers those who deny resurrection. It describes that Day, that man is a witness against himself, the love of this fleeting life and neglect of the Hereafter, the moment of death, and that man is not left without purpose. The selected teachings are not a complete list.",
+          "after": "Al-Qiyamah is a Makkan Surah. It swears by the Day of Resurrection and by the self-reproaching soul and answers those who deny resurrection. It describes the terrors of that Day, that man is a witness against himself, the love of this fleeting life and neglect of the Hereafter, the moment of death, and that man is not left neglected. The selected teachings are not a complete list.",
+          "note": "أهوال = terrors (omitted); مهملًا = neglected."
+        }
+      ]
+    },
+    {
+      "claimId": "075-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Bini-aadamku wuu og yahay wixii uu sameeyey; xubnihiisa ayaa ka markhaati furaya, cudurdaar kasta oo uu keenana ma anfacayo. al-Sacdi: waa markhaati iyo xisaabiye naftiisa.",
+          "after": "Bini-aadamku waa markhaati ka dhan ah naftiisa: xubnihiisa ayaa ka markhaati furaya wixii uu kasbaday, cudurdaar kasta oo uu keenana ma anfacayo. al-Sacdi: waa markhaati iyo xisaabiye naftiisa.",
+          "note": "Matched to the Arabic (witness against himself)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Man knows what he did; his limbs testify against him, and no excuse he brings will help him. al-Sa'di: he is his own witness and reckoner.",
+          "after": "Man is a witness against himself: his limbs testify against him about what he earned, and any excuses he brings will not help him. al-Sa'di: he is his own witness and reckoner.",
+          "note": "Arabic says he is a witness against himself, not that he \"knows what he did\"."
+        }
+      ]
+    },
+    {
+      "claimId": "075-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "075-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: jacaylka adduunka iyo ka tagidda aakhiro",
+          "after": "Digniin: jacaylka adduunka iyo ka tagidda aakhirada",
+          "note": "aakhirada (glossary G30)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Sababta ay beeniyeyaashu u diideen soo noolaynta waa jacaylka adduunka degdegga ah iyo ka tagidda aakhiro, oo jidkeedu yahay adeecidda Alle. al-Sacdi: tani waa waxa keenay halmaanka iyo ka jeedsashada waanada Alle.",
+          "after": "Sababta ay beeniyeyaashu u diideen soo noolaynta waa jacaylka adduunka degdegga ah iyo ka tagidda aakhirada, oo jidkeedu yahay adeecidda Alle. al-Sacdi: tani waa waxa keenay halmaanka iyo ka jeedsashada waanada Alle.",
+          "note": "aakhirada (glossary G30)."
+        }
+      ]
+    },
+    {
+      "claimId": "075-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: rumaysad la'aan, salaad la'aan iyo isla weyni",
+          "after": "Digniin: beeninta, ka tagidda salaadda iyo isla weynida",
+          "note": "التكذيب = denial; \"rumaysad la'aan\" was loose."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "075-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: diidmada soo noolaynta si dembiga loogu sii jiro",
+          "after": "Digniin: diidmada soo noolaynta si dambiga loogu sii jiro",
+          "note": "dembi → dambi (glossary G67 spelling)"
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Bini-aadamku wuxuu diidaa soo noolaynta si uu ugu sii jiro dembiga isagoo aan wax ka celinayn. al-Sacdi: diidmadiisu kama timaado caddayn la'aan, ee waa rabitaankiisa inuu beeniyo.",
+          "after": "Bini-aadamku wuxuu diidaa soo noolaynta si uu ugu sii jiro dambiga isagoo aan wax ka celinayn. al-Sacdi: diidmadiisu kama timaado caddayn la'aan, ee waa rabitaankiisa inuu beeniyo.",
+          "note": "dembi → dambi (glossary G67 spelling)"
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

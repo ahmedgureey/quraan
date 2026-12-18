@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "032",
   "number": 32,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 30,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda As-Sajda waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku ka yimid Rabbiga caalamka, waxayna sheegaysaa abuurka samooyinka iyo insaanka, diidmada soo bixidda, ceebta dembiilayaasha Maalinta Qiyaamaha, iyo sifooyinka mu'miniinta sujuuda oo habeenkii tukada. Waxay xustaa Muuse iyo imaamyadii Banii Israa'iil ee samirka iyo yaqiinta lahaa. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda As-Sajda waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku ka yimid Rabbiga caalamka, waxayna sheegaysaa abuurka samooyinka iyo insaanka, diidmada soo bixidda, ceebta dambiilayaasha Maalinta Qiyaamaha, iyo sifooyinka mu'miniinta sujuuda oo habeenkii tukada. Waxay xustaa Muuse iyo imaamyadii Banii Israa'iil ee samirka iyo yaqiinta lahaa. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة السجدة سورة مكية. تقرر أن القرآن منزل من رب العالمين، وتذكر خلق السماوات والإنسان، وإنكار البعث، وذل المجرمين يوم القيامة، وصفات المؤمنين الذين يسجدون ويقومون الليل، وتذكر موسى وأئمة بني إسرائيل الذين صبروا وأيقنوا. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "As-Sajdah is a Makkan Surah. It affirms that the Qur'an is from the Lord of the worlds, speaks of the creation of the heavens and of man, the denial of resurrection and the disgrace of the criminals on the Day of Resurrection, and describes the believers who prostrate and pray at night. It mentions Musa and the leaders of the Children of Israel who were patient and certain. The selected teachings are not a complete list."
+      "en": "As-Sajdah is a Makkan Surah. It affirms that the Quran is from the Lord of the worlds, speaks of the creation of the heavens and of man, the denial of resurrection and the disgrace of the criminals on the Day of Resurrection, and describes the believers who prostrate and pray at night. It mentions Moses and the leaders of the Children of Israel who were patient and certain. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -171,12 +171,12 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Sujuudda iyo tasbiixa marka la waaniyo",
+        "so": "Sujuudda iyo tasbiixa marka aayaadka lagu waaniyo",
         "ar": "السجود والتسبيح عند التذكير بالآيات",
-        "en": "Prostrating and glorifying Allah when reminded"
+        "en": "Prostrating and glorifying Allah when reminded of His verses"
       },
       "explanation": {
-        "so": "Mu'miniinta dhabta ah waxaa lagu tilmaamay in marka aayaadka lagu waaniyo ay Alle u sujuudaan iyagoo ammaanaya, oo aanay iska weynayn cibaadadiisa.",
+        "so": "Mu'miniinta dhabta ah waxaa lagu tilmaamay in marka aayaadka lagu waaniyo ay Alle u sujuudaan iyagoo ku tasbiixsanaya ammaantiisa, oo aanay iska weynayn cibaadadiisa.",
         "ar": "وصف الله المؤمنين حقًا بأنهم إذا وُعظوا بآياته سجدوا له مسبحين بحمده، ولا يستكبرون عن عبادته.",
         "en": "True believers are described as falling in prostration and glorifying Allah with praise when reminded by His verses, never too proud to worship Him."
       },
@@ -248,7 +248,7 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Salaadda habeenka, cabsi iyo rajo, iyo bixinta",
+        "so": "Salaadda habeenka, baryada cabsi iyo rajo leh, iyo bixinta",
         "ar": "قيام الليل والدعاء خوفًا وطمعًا والإنفاق",
         "en": "Night prayer, calling on Allah in fear and hope, and spending"
       },
@@ -325,7 +325,7 @@
       "type": "derived_guidance",
       "nature": "moral_lesson",
       "title": {
-        "so": "Samirka iyo yaqiinta ayaa hoggaan keena",
+        "so": "Samirka iyo yaqiinta ayaa lagu gaadhaa hoggaaminta diinta",
         "ar": "بالصبر واليقين تُنال الإمامة في الدين",
         "en": "Patience and certainty lead to leadership in religion"
       },
@@ -407,7 +407,7 @@
         "en": "Gratitude for hearing, sight and understanding"
       },
       "explanation": {
-        "so": "Alle wuxuu dadka siiyey maqal, arag iyo qalbi ay wax ku fahmaan, wuxuuna ku canaantay in shukrigoodu yar yahay.",
+        "so": "Alle wuxuu dadka xusuusiyey nimcada maqalka, aragga iyo qalbiyada ay wax ku fahmaan, wuxuuna ku canaantay in shukrigoodu yar yahay.",
         "ar": "ذكّر الله الناس بنعمة الأسماع والأبصار والأفئدة، وعاب عليهم قلة شكرهم لها.",
         "en": "Allah reminds people of the gift of hearing, sight and hearts to understand, and reproaches how little they give thanks."
       },
@@ -486,7 +486,7 @@
         "en": "Warning against turning away from Allah's verses"
       },
       "explanation": {
-        "so": "Alle wuxuu sheegay inaan cidi ka daalimsanayn qof aayaadkiisa lagu waaniyey kadibna ka jeestay oo aan ka waano qaadan, iyo inuu dembiilayaasha ka aarsanayo.",
+        "so": "Alle wuxuu sheegay inaan cidi ka daalimsanayn qof aayaadkiisa lagu waaniyey kadibna ka jeestay oo aan ka waano qaadan, iyo inuu dambiilayaasha ka aarsanayo.",
         "ar": "أخبر الله أنه لا أحد أظلم ممن وُعظ بآياته فأعرض عنها ولم يتعظ، وأنه منتقم من المجرمين.",
         "en": "Allah states that no one does greater wrong than one who is reminded of His verses and turns away without heeding them, and that He will take retribution from the criminals."
       },
@@ -563,7 +563,7 @@
         "en": "Warning against heedlessness of meeting Allah"
       },
       "explanation": {
-        "so": "Dembiilayaasha waxaa la odhan doonaa: dhadhamiya cadaabka maadaama aad illowdeen la kulanka maalintan. al-Muyassar: iyagoo ku mashquulsan raaxada adduunka.",
+        "so": "Dambiilayaasha waxaa la odhan doonaa: dhadhamiya cadaabka maadaama aad ka gafleen la kulanka maalintan. al-Muyassar: iyo ku dhex-milmiddiinna raaxada adduunka.",
         "ar": "يقال للمجرمين: ذوقوا العذاب بسبب غفلتكم عن لقاء هذا اليوم، وقال الميسر: وانغماسكم في لذائذ الدنيا.",
         "en": "The criminals will be told to taste the punishment because they were heedless of meeting this Day. al-Muyassar: and immersed in the pleasures of this world."
       },
@@ -640,7 +640,7 @@
         "en": "Warning against regret that comes too late"
       },
       "explanation": {
-        "so": "Dembiilayaashu Maalinta Qiyaamaha madaxa ayay hoos u dhigi doonaan, waxayna weydiisan doonaan in adduunka loo celiyo si ay wanaag u sameeyaan; al-Sacdi: waqtigii celinta wuu dhammaaday.",
+        "so": "Dambiilayaashu Maalinta Qiyaamaha madaxa ayay hoos u dhigi doonaan, waxayna weydiisan doonaan in adduunka loo celiyo si ay wanaag u sameeyaan; al-Sacdi: waqtigii celinta wuu dhammaaday.",
         "ar": "ينكس المجرمون رؤوسهم يوم القيامة، ويسألون الرجوع إلى الدنيا ليعملوا صالحًا، وقال السعدي: قد فات وقت الرجوع.",
         "en": "On the Day of Resurrection the criminals will hang their heads and ask to be returned to the world to do good. al-Sa'di: the time for returning has passed."
       },
@@ -809,7 +809,7 @@
       "type": "derived_warning",
       "nature": "warning",
       "title": {
-        "so": "Digniin: ciqaabta yar ee adduunka",
+        "so": "Cadaabka yar waa digniin loogu baaqayo soo noqosho",
         "ar": "العذاب الأدنى تنبيه للرجوع",
         "en": "The lesser punishment as a call to return"
       },
@@ -889,9 +889,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:0e1040fa832b1873"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:0e1040fa832b1873"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:0e1040fa832b1873"
+      }
     },
     "history": []
   }

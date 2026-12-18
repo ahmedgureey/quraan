@@ -1,0 +1,409 @@
+{
+  "surah": 39,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "039-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Az-Zumar waa suurad Makki ah. Waxay ku bilaabanaysaa soo dejinta Kitaabka iyo amarka cibaadada Alle oo daacad loo yeelo, waxayna buriyaysaa marmarsiyada ah in ilaahyada kale Alle loogu dhowaado. Waxay is barbar dhigaysaa qofka habeenkii tukada iyo qofka Alle xusuusta dhibka keliya, waxay ugu yeedhaysaa dembiilayaasha inaanay ka quusan naxariista Alle oo toobad keenaan, waxayna ku dhammaanaysaa in kooxo loo kexeeyo Naarta iyo Jannada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Az-Zumar waa suurad Makki ah. Waxay ku bilaabantaa soo dejinta Kitaabka iyo amarka ah in cibaadada Alle daacad loo yeelo, waxayna buriysaa doodda kuwa Alle ka sokow yeesha gargaarayaal ay ku sheegaan inay Alle u dhoweeyaan. Waxay is barbar dhigtaa qofka habeenkii saacadihiisa Alle u cibaadeysta iyo qofka aan Rabbigiis xusuusan dhibka mooyee, waxay ugu yeedhaa kuwa naftooda ku xadgudbay inaanay ka quusan naxariista Alle oo ay toobad keenaan, waxayna ku dhammaataa dadka oo kooxo-kooxo loogu kexeeyo Naarta iyo Jannada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "المسرفين على أنفسهم = those who transgressed against themselves (not 'dembiilayaasha'); أولياء = protectors; القانت = devoted in worship."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Az-Zumar is a Makkan Surah. It opens with the revelation of the Book and the command to worship Allah with sincere devotion, refutes the excuse of taking intermediaries \"to bring us nearer\", contrasts the one who prays through the night with the one who calls on Allah only in hardship, calls those who have wronged themselves not to despair but to repent, and closes with people being led in groups to the Fire and to Paradise. The selected teachings are not a complete list.",
+          "after": "Az-Zumar is a Makkan Surah. It opens with the revelation of the Book and the command to worship Allah with sincere devotion, refutes the argument of those who take protectors besides Allah, claiming they bring them closer to Him, contrasts the one devoted in worship through the hours of the night with the one who remembers his Lord only in hardship, calls those who have transgressed against themselves not to despair but to repent, and closes with people being led in groups to the Fire and to Paradise. The selected teachings are not a complete list.",
+          "note": "Removed a quoted verse fragment (\"to bring us nearer\") and paraphrased the Arabic; لا يذكر ربه = does not remember his Lord."
+        }
+      ]
+    },
+    {
+      "claimId": "039-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuxuu Nabiga ﷺ faray inuu addoomada naftooda ku xadgudbay u sheego inaanay ka quusan naxariista Alle, maadaama uu dhaafo dembiyada oo dhan qofkii toobad keena; waxaana la faray inay Alle ugu noqdaan toobad oo isu dhiibaan ka hor intaan cadaabku iman.",
+          "after": "Alle wuxuu Nebiga ﷺ faray inuu addoomada naftooda ku xadgudbay u sheego inaanay ka quusan naxariista Alle, maadaama uu dhaafo dambiyada oo dhan qofkii toobad keena; waxaana la faray inay Alle ugu noqdaan toobad oo isu dhiibaan ka hor intaan cadaabku iman.",
+          "note": "Glossary: dembi→dambi, Nabiga→Nebiga."
+        }
+      ]
+    },
+    {
+      "claimId": "039-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "039-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Piety, patience, and Allah's wide earth",
+          "after": "Mindfulness of Allah, patience, and Allah's wide earth",
+          "note": "التقوى → mindfulness of Allah (glossary G62)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "grammar",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu Nabiga ﷺ faray inuu mu'miniinta u sheego inay Rabbigood ka cabsadaan, kuwa wanaag samaynayana wanaag ayaa loo ballanqaaday. Dhulka Alle waa ballaadhan yahay: al-Mukhtasar iyo al-Muyassar: u guura meel aad Alle ku caabudi kartaan; al-Sacdi: marka laydinka hor istaago cibaadadiisa dhul ka mid ah. Samirayaasha ajarkooda waxaa la siiyaa tiro iyo qiyaas la'aan.",
+          "after": "Alle wuxuu Nebiga ﷺ faray inuu mu'miniinta ku amro inay Rabbigood ka cabsadaan, kuwa wanaagga falana wanaag ayuu u ballanqaaday. Dhulka Alle wuu ballaadhan yahay: al-Mukhtasar iyo al-Muyassar: u guura meel aad Alle ku caabudi kartaan; al-Sacdi: marka laydinka hor istaago cibaadadiisa dhul ka mid ah. Samirayaasha ajarkooda waxaa la siiyaa tiro iyo qiyaas la'aan.",
+          "note": "Arabic: the Prophet is to command (يأمر) the believers, not merely tell them; 'waa ballaadhan yahay' grammar; Nabiga → Nebiga."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah commands the Prophet ﷺ to tell the believers to fear their Lord, and promises good to those who do good. Allah's earth is spacious — al-Mukhtasar and al-Muyassar: so emigrate to where you can worship Him; al-Sa'di: when prevented from worshipping Him in one land. The patient are given their reward without count or measure.",
+          "after": "Allah commands the Prophet ﷺ to command the believers to be mindful of their Lord, and promises good to those who do good. Allah's earth is spacious — al-Mukhtasar and al-Muyassar: so emigrate to where you can worship Him; al-Sa'di: when prevented from worshipping Him in one land. The patient are given their reward without count or measure.",
+          "note": "Arabic: أن يأمر (command), not 'tell'; تقوى → mindfulness."
+        }
+      ]
+    },
+    {
+      "claimId": "039-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Fearing Allah",
+          "after": "Mindfulness of Allah",
+          "note": "تقوى الله → mindfulness of Allah."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "After describing the punishment, Allah warns His servants and commands them to fear Him by obeying His commands and avoiding His prohibitions.",
+          "after": "After describing the punishment, Allah warns His servants and commands them to be mindful of Him by obeying His commands and avoiding His prohibitions.",
+          "note": "تقواه → be mindful of Him."
+        }
+      ]
+    },
+    {
+      "claimId": "039-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa ka fogaada cibaadada cid aan Alle ahayn oo toobad keena waxaa lagu bishaareeyey inay dhegaystaan hadalka, kala saaraan wanaagga iyo xumaanta, raacaan kan ugu wanaagsan. al-Muyassar iyo al-Sacdi: hadalka ugu wanaagsan waa kan Alle, kadib kan Rasuulkiisa.",
+          "after": "Alle wuxuu bishaareeyey kuwa ka fogaada cibaadada cid aan isaga ahayn oo isaga u noqda, ee dhegaysta hadalka, kala sooca wanaaggiisa iyo xumaantiisa, raacana kan ugu wanaagsan. al-Muyassar iyo al-Sacdi: hadalka ugu wanaagsan waa kan Alle, kadib kan Rasuulkiisa.",
+          "note": "Somali made listening the content of the good news; Arabic: good news is given to those who listen and follow the best."
+        }
+      ]
+    },
+    {
+      "claimId": "039-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qofka habeenkii sujuuda oo taagan, cadaabka aakhirada ka cabsada oo naxariista Rabbigiis rajeeya, isku mid ma aha qofka Alle xusuusta dhibka keliya; kuwa wax yaqaan iyo kuwa aan aqoon isku mid ma aha.",
+          "after": "Alle wuxuu is barbar dhigay qofka adeeca ee habeenka ku qaata isagoo sujuudsan oo taagan, aakhirada ka cabsanaya oo naxariista Rabbigiis rajaynaya, iyo qofka aan isaga caabudin dhibka mooyee; wuxuuna caddeeyey in kuwa wax yaqaan iyo kuwa aan wax aqoon aanay isku mid ahayn.",
+          "note": "Arabic: one who worships Him only in hardship (لا يعبده إلا في الشدة); restored 'obedient' and 'fears the Hereafter'."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares 2 runs of 4 and 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "039-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Nebiga ﷺ iyo nebiyadii ka horreeyey waxaa loo waxyooday in qofkii shirki sameeya camalkiisu baabba'ayo oo uu khasaare noqdo. al-Muyassar: camal wanaagsan lalama aqbalo shirki.",
+          "after": "Alle wuxuu u waxyooday Nebiga ﷺ iyo rasuulladii ka horreeyey in qofkii shirki sameeya camalkiisu baabba'o oo uu ka mid noqdo khasaarayaasha. al-Muyassar: camal wanaagsan lalama aqbalo shirki.",
+          "note": "Arabic says الرسل (messengers), not 'nebiyada'."
+        }
+      ]
+    },
+    {
+      "claimId": "039-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: dhexdhexaadiyayaal la qabsado",
+          "after": "Digniin: in dhexdhexaadiyayaal Alle ka sokow ah la yeesho",
+          "note": "Restored 'besides Allah'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Cibaadada daahirka ah waa Alle tiisa; kuwa qabsada ilaalinayaal kale iyagoo leh waxaannu u caabudnaa inay Alle noo dhoweeyaan, waa beenaalayaal gaalo ah.",
+          "after": "Alle wuxuu caddeeyey in diinta daahirka ahi isaga u gaar tahay, iyo in kuwa caabuda sanamyada isaga ka sokow ah oo gargaarayaal ka dhigta, iyagoo sheeganaya inay isaga u dhoweeyaan, ay yihiin beenaalayaal gaalo ah.",
+          "note": "Somali quoted the idolaters' words as in the verse; paraphrased as the Arabic does; restored 'idols' (الأوثان)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah makes clear that pure devotion belongs to Him alone, and that those who take protectors besides Him, claiming they worship them only to be brought nearer to Allah, are lying disbelievers.",
+          "after": "Allah makes clear that pure devotion belongs to Him alone, and that those who worship idols besides Him and take them as protectors, claiming that these bring them closer to Him, are lying disbelievers.",
+          "note": "Wording mirrored the verse; paraphrased as the Arabic does; restored 'idols' (الأوثان)."
+        }
+      ]
+    },
+    {
+      "claimId": "039-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Markii dhib qofka gaadho wuxuu u baryaa Alle keligiis, markii nimco la siiyana wuu illaawaa baryadiisii, Allena wax la wadaajiyaa.",
+          "after": "Markii dhib qofka gaadho wuxuu baryaa Rabbigiis isagoo u noqonaya, markii nimco la siiyana wuu illaawaa baryadiisii, Allena shariigyo u yeelaa.",
+          "note": "Removed added 'alone'; منيبًا = turning to Him; جعل لله شركاء = sets up partners."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "When harm touches a person he calls on his Lord alone, but once given a blessing he forgets his prayer and sets up partners with Allah.",
+          "after": "When harm touches a person he calls on his Lord, turning to Him, but once given a blessing he forgets his supplication and sets up partners with Allah.",
+          "note": "Removed added 'alone'; دعاء → supplication."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 6 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "039-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Qofka Alle laabtiisa u furay Islaamka isku mid ma aha qofka qalbigiisu ka adkaaday xusidda Alle; halaag ayaa u sugnaaday kuwa qalbigoodu adkaaday.",
+          "after": "Alle wuxuu caddeeyey in qofka uu laabtiisa Islaamka u furay aanu la mid ahayn qofka qalbigiisu ka adkaaday xusiddiisa, wuxuuna ku goodiyey kuwa qalbigoodu adkaaday.",
+          "note": "توعّد → 'ku goodiyey' (glossary §5)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah makes clear that one whose heart He has opened to Islam is not like one whose heart has hardened against His remembrance, and warns those with hardened hearts.",
+          "after": "Allah makes clear that one whose heart He has opened to Islam is not like one whose heart has hardened against His remembrance, and threatens those whose hearts are hardened.",
+          "note": "توعّد = threatened (glossary §5), not 'warns'."
+        }
+      ]
+    },
+    {
+      "claimId": "039-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dadka waxaa lagu boorriyey inay toobad keenaan ka hor inta aanay naf Maalinta Qiyaamaha ka qoomamayn sidii ay u dayacday xaqa Alle iyo jees jeeskii ay ku jees jeesi jirtay ehlu-iimaanka.",
+          "after": "Alle wuxuu ku boorriyey toobadda ka hor inta aanay naf Maalinta Qiyaamaha ka qoomamayn sidii ay u dayacday xaqa Alle iyo jees jeeskii ay ku jees jeesi jirtay dadka iimaanka leh.",
+          "note": "'ehlu-iimaanka' (calque) → 'dadka iimaanka leh'; Allah as subject (حثّ الله)."
+        }
+      ]
+    },
+    {
+      "claimId": "039-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": []
+}

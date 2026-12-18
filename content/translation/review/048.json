@@ -1,0 +1,191 @@
+{
+  "surah": 48,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "048-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "048-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Iimaanka, maamuuska Rasuulka ﷺ iyo tasbiixda",
+          "after": "Iimaanka, maamuuska Rasuulka ﷺ iyo tasbiixa Alle",
+          "note": "التسبيح → tasbiixa (G59)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa loo soo diray si dadku u rumeeyaan Alle iyo Rasuulkiisa, una weyneeyaan, una tasbiixsadaan Alle subax iyo galab. al-Mukhtasar iyo al-Sacdi: maamuuska iyo weyneyntu waa Rasuulka; al-Muyassar: waa Alle.",
+          "after": "Nebiga ﷺ waxaa loo soo diray si dadku u rumeeyaan Alle iyo Rasuulkiisa, una weyneeyaan oo u maamuusaan, una tasbiixsadaan Alle subax iyo galab. al-Mukhtasar iyo al-Sacdi: maamuuska iyo weyneyntu waa Rasuulka; al-Muyassar: waa Alle.",
+          "note": "Somali dropped the second verb (يوقروا)."
+        }
+      ]
+    },
+    {
+      "claimId": "048-c02",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "048-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Xudaybiyah, Alle wuxuu qalbiyada mu'miniinta ku dejiyey xasillooni iyo sugnaan, iimaankoodiina wuu kordhay. al-Sacdi: tani waa nimco Alle siiyo addoonkiisa xilliyada imtixaanka adag.",
+          "after": "Xudaybiyah, Alle wuxuu qalbiyada mu'miniinta ku dejiyey xasillooni iyo sugnaan, rumayntooda iyo iimaankooduna way kordheen. al-Sacdi: tani waa nimco Alle siiyo addoonkiisa xilliyada imtixaanka adag.",
+          "note": "Arabic: تصديقهم وإيمانهم."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "At al-Hudaybiyah Allah sent calm and steadiness down into the believers' hearts, and their faith increased. al-Sa'di: this is one of Allah's favours to His servant in times of trial.",
+          "after": "At al-Hudaybiyah Allah sent calm and steadiness down into the believers' hearts, and their conviction and faith increased. al-Sa'di: this is one of Allah's favours to His servant in times of trial.",
+          "note": "Arabic: تصديقهم وإيمانهم."
+        }
+      ]
+    },
+    {
+      "claimId": "048-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "048-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Munaafiqiinta iyo mushrikiinta waxay ku mala'awaaleen Alle inaanu diintiisa gargaarayn; cadaab iyo cadhada Alle ayaa lagu ballanqaaday.",
+          "after": "Munaafiqiinta iyo mushrikiinta waxay ku mala'awaaleen Alle inaanu diintiisa gargaarayn; Alle wuxuu ugu goodiyey cadaab iyo cadhadiisa.",
+          "note": "توعدهم = threatened; \"ballanqaad\" means a promise."
+        }
+      ]
+    },
+    {
+      "claimId": "048-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Carabtii reer guuraaga ahayd ee ka hartay inay Nebiga ﷺ la baxaan waxay ku marmarsiyoodeen inay hantidooda iyo ehelkooda ku mashquuleen, waxayna ka codsadeen inuu dambi dhaaf u weydiiyo; hadalkoodaas se xaqiiqo kuma lahayn qalbiyadooda.",
+          "after": "Carabtii reer guuraaga ahayd ee ka hartay inay Nebiga ﷺ la baxaan waxay ku marmarsiyoodeen inay hantidooda iyo ehelkooda ku mashquuleen, waxayna ka codsadeen inuu dambi-dhaaf u weydiiyo; hadalkoodaas se xaqiiqo kuma lahayn qalbiyadooda.",
+          "note": "G67 form."
+        }
+      ]
+    },
+    {
+      "claimId": "048-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: cadhada jaahiliyadda",
+          "after": "Digniin: kibirka jaahiliyadda",
+          "note": "حمية = zealous pride, not anger; matches the explanation."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "At al-Hudaybiyah the disbelievers held the arrogant pride of ignorance, which follows desire rather than truth. Allah sent calm down on His Messenger and the believers, so they did not answer in kind, and He bound them to the word of tawhid.",
+          "after": "At al-Hudaybiyah the disbelievers held the arrogant pride of ignorance, which follows desire rather than truth. Allah sent calm down on His Messenger and the believers, so they did not answer in kind, and He bound them to the word of the oneness of Allah (tawheed).",
+          "note": "G04."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

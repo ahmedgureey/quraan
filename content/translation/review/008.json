@@ -1,0 +1,432 @@
+{
+  "surah": 8,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "008-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Anfaal waa suurad Madani ah oo inta badan ku saabsan dagaalkii Badar. Waxay caddaysay in qaniimadu Alle iyo Rasuulkiisa u taallo, waxayna sifaysay mu'miniinta dhabta ah. Waxay xusuusinaysaa gargaarkii Alle ee Badar, waxayna ku amraysaa adeecidda Alle iyo Rasuulka, ilaalinta amaanada iyo cabsida Alle. Waxay kaloo dejinaysaa anshaxa la-kulanka cadowga, xeerarka heshiisyada iyo nabadda, maxaabiista, iyo isu-gargaarka mu'miniinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Anfaal waa suurad Madani ah oo inteeda badan soo degtay xilligii dagaalkii Badar. Waxay caddaysay in qaniimadu Alle iyo Rasuulkiisa u taallo, waxayna sifaysay mu'miniinta dhabta ah. Waxay xusuusinaysaa gargaarkii Alle ee Badar, waxayna ku amraysaa adeecidda Alle iyo Rasuulka, ilaalinta amaanada iyo cabsida Alle. Waxay kaloo dejinaysaa anshaxa la-kulanka cadowga, xeerarka heshiisyada iyo nabadda, maxaabiista, iyo isu-gargaarka mu'miniinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic نزل أكثرها: \"most of it was revealed\" was not rendered."
+        }
+      ]
+    },
+    {
+      "claimId": "008-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Cabsida Alle iyo isu-soo-dhaweynta",
+          "after": "Cabsida Alle iyo hagaajinta xidhiidhka dhexdooda",
+          "note": "إصلاح ذات البين = setting right relations between them."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Fearing Allah and reconciling with one another",
+          "after": "Mindfulness of Allah and reconciling with one another",
+          "note": "تقوى (G62)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to fear Allah, set right what is between them and stop quarrelling, and obey Allah and His Messenger. This came when they disputed over the spoils of Badr.",
+          "after": "Believers are commanded to be mindful of Allah, set right what is between them and stop quarrelling, and obey Allah and His Messenger. This came when they disputed over the spoils of Badr.",
+          "note": "تقوى (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "008-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'minka dhabta ahi marka Alle la xuso qalbigiisu wuu cabsadaa, aayadaha ayaa iimaankiisa kordhiya, Alle ayuu isku halleeyaa, salaadda wuu oogaa, wax ayuuna bixiyaa.",
+          "after": "Mu'minka dhabta ahi marka Alle la xuso qalbigiisu wuu cabsadaa, aayadaha ayaa iimaankiisa kordhiya, Alle ayuu isku halleeyaa, salaadda wuu oogaa, waxa Alle siiyeyna wax ayuu ka bixiyaa.",
+          "note": "\"from what Allah provided\" (مما رزقه الله) was missing."
+        }
+      ]
+    },
+    {
+      "claimId": "008-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay Alle iyo Rasuulkiisa adeecaan, uguna jawaabaan marka loogu yeero waxa noloshooda ku jirto, iyagoo garanaya in Alle u soo celin doono.",
+          "after": "Mu'miniinta waxaa la faray inay Alle iyo Rasuulkiisa adeecaan, uguna jawaabaan marka loogu yeero waxa noloshooda ku jirto, iyagoo hubsan in Isaga loo soo kulmin doono.",
+          "note": "موقنين = certain; يُحشرون = gathered (not returned)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to obey Allah and His Messenger and to respond when called to what gives them life, knowing that they will be gathered to Him.",
+          "after": "Believers are commanded to obey Allah and His Messenger and to respond when called to what gives them life, certain that they will be gathered to Him.",
+          "note": "موقنين = certain."
+        }
+      ]
+    },
+    {
+      "claimId": "008-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "008-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Adkaysi, xusidda Alle iyo midnimo marka cadowga la kulmo",
+          "after": "Adkaysi, xusidda Alle iyo adeecid marka cadowga la kulmo",
+          "note": "Arabic title has الطاعة (obedience), not unity."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Steadfastness, remembrance and unity when facing the enemy",
+          "after": "Steadfastness, remembrance of Allah and obedience when facing the enemy",
+          "note": "Arabic title has الطاعة (obedience), not unity."
+        }
+      ]
+    },
+    {
+      "claimId": "008-c06",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "008-p01",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay dhabarka u jeediyaan cadowga marka saffadu isu dhowaadaan, marka laga reebo qof u leexanaya xeelad dagaal ama ku biiraya koox Muslimiin ah.",
+          "after": "Mu'miniinta waxaa laga reebay inay dhabarka u jeediyaan cadowga marka saffadu isu dhowaadaan, marka laga reebo qof u leexanaya xeelad dagaal ama ku biiraya koox Muslimiin ah.",
+          "note": "نُهي → laga reebay (glossary §5). Unresolved item: wording kept at the Arabic level."
+        }
+      ]
+    },
+    {
+      "claimId": "008-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay noqdaan sida kuwa yidhaahda \"waan maqalnay\" iyagoon ka fiirsan oo aan waxba ka qaadan.",
+          "after": "Mu'miniinta waxaa laga reebay inay noqdaan sida kuwa yidhaahda \"waan maqalnay\" iyagoon ka fiirsan oo aan waxba ka qaadan.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 6 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "008-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: fitnada ka gudubta dulmiilayaasha",
+          "after": "Digniin: fitno ku faafta dulmiilaha iyo kuwa kaleba",
+          "note": "Arabic تعم الظالم وغيره."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuraddu waxay ka digaysaa ciqaab aan ku koobnayn kuwa dulmiga sameeya, marka dulmiga la arko oo aan la beddelin; tani waxay ku boorrinaysaa reebidda xumaha.",
+          "after": "Suuraddu waxay ka digaysaa ciqaab aan ku koobnayn kuwa dulmiga sameeya, marka dulmiga la arko oo aan la beddelin; tani waxay ku boorrinaysaa reebidda xumaanta.",
+          "note": "G70 form."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Surah warns of a punishment that does not strike only the wrongdoers when wrong appears and is not changed; this urges forbidding evil.",
+          "after": "The Surah warns of a punishment that does not strike only the wrongdoers when wrong appears and is not changed; this urges forbidding what is wrong.",
+          "note": "G70 form."
+        }
+      ]
+    },
+    {
+      "claimId": "008-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay khiyaameeyaan Alle iyo Rasuulka iyagoo ka tagaya amarradooda, iyo inay khiyaameeyaan amaanada loo dhiibtay.",
+          "after": "Mu'miniinta waxaa laga reebay inay khiyaameeyaan Alle iyo Rasuulka iyagoo ka tagaya amarradooda, iyo inay khiyaameeyaan amaanada loo dhiibtay.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "008-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Xoolaha iyo carruurtu waa imtixaan ka yimid Alle; waxay qofka ka jeedin karaan camalka aakhiro ama ku riixi karaan khiyaano.",
+          "after": "Xoolaha iyo carruurtu waa imtixaan ka yimid Alle; waxay qofka ka jeedin karaan camalka aakhirada ama ku riixi karaan khiyaano.",
+          "note": "G30 form."
+        }
+      ]
+    },
+    {
+      "claimId": "008-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay isku dhacaan oo kala qaybsamaan, maxaa yeelay taasi waxay keentaa daciifnimo iyo xoog-lumid.",
+          "after": "Mu'miniinta waxaa laga reebay inay isku dhacaan oo kala qaybsamaan, maxaa yeelay taasi waxay keentaa daciifnimo iyo xoog-lumid.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "008-p07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay noqdaan sida mushrikiintii u baxay kibir iyo is-tus, dadkana ka celinayay jidka Alle.",
+          "after": "Mu'miniinta waxaa laga reebay inay noqdaan sida mushrikiintii u baxay kibir iyo is-tus, dadkana ka celinayay jidka Alle.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Do not act out of arrogance and show",
+          "after": "Do not act out of arrogance and showing off",
+          "note": "Ungrammatical \"and show\"."
+        }
+      ]
+    },
+    {
+      "claimId": "008-p08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "008-p09",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "If treachery is feared from a people under treaty, the Messenger ﷺ is told to openly end the treaty first; a surprise attack would be betrayal, and Allah does not love the treacherous.",
+          "after": "If treachery is feared from a people under treaty, the Messenger ﷺ is commanded to openly end the treaty first; a surprise attack would be betrayal, and Allah does not love the treacherous.",
+          "note": "أُمر = commanded."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

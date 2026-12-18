@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "056",
   "number": 56,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 96,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Al-Waaqicah waa suurad Makki ah. Waxay sheegaysaa dhacdada Qiyaamaha iyo saddexda kooxood ee dadka: kuwa horreeya, ehlu-midigta iyo ehlu-bidixda. Waxay caddayn ka dhigaysaa abuurka aadanaha, beerta, biyaha iyo dabka, waxayna ku dhaaranaysaa in Qur'aanku sharaf leeyahay. Waxay ku dhammaanaysaa xaaladda qofka dhimanaya iyo amar tasbiix. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Al-Waaqicah waa suurad Makki ah. Waxay sheegaysaa dhacdada Qiyaamaha iyo saddexda kooxood ee dadka: kuwa horreeya, dadka midigta iyo dadka bidixda. Waxay caddayn ka dhigaysaa abuurka aadanaha, beerta, biyaha iyo dabka, waxayna ku dhaaranaysaa in Qur'aanku sharaf leeyahay. Waxay ku dhammaanaysaa xaaladda qofka dhimanaya iyo amar tasbiix. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الواقعة سورة مكية. تذكر الواقعة وأصناف الناس الثلاثة: السابقين وأصحاب اليمين وأصحاب الشمال، وتستدل بخلق الإنسان والزرع والماء والنار، وتقسم على كرم القرآن، وتختم بحال المحتضر والأمر بالتسبيح. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Al-Waqi'ah is a Makkan Surah. It describes the Event and the three groups of people: the foremost, the companions of the right and the companions of the left. It argues from the creation of humans, crops, water and fire, swears to the nobility of the Qur'an, and closes with the dying soul and the command to glorify Allah. The selected teachings are not a complete list."
+      "en": "Al-Waqi'ah is a Makkan Surah. It describes the Event and the three groups of people: the foremost, the companions of the right and the companions of the left. It argues from the creation of humans, crops, water and fire, swears to the nobility of the Quran, and closes with the dying soul and the command to glorify Allah. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -267,12 +267,12 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Tasbiixda Rabbiga weyn",
+        "so": "Tasbiixa Rabbiga weyn",
         "ar": "تسبيح الرب العظيم",
         "en": "Glorifying one's Lord, the Most Great"
       },
       "explanation": {
-        "so": "Nebiga ﷺ waxaa la faray inuu Rabbigiisa weyn ka nazaaheeyo wax aan ku habboonayn. al-Sacdi: oo ku ammaan qalbigaaga, carrabkaaga iyo xubnahaaga.",
+        "so": "Nebiga ﷺ waxaa la faray inuu Rabbigiisa weyn ka nasahnaysiiyo wax aan ku habboonayn. al-Sacdi: oo ku ammaan qalbigaaga, carrabkaaga iyo xubnahaaga.",
         "ar": "أُمر النبي ﷺ أن ينزه ربه العظيم عما لا يليق به، وقال السعدي: واحمده بقلبك ولسانك وجوارحك.",
         "en": "The Prophet ﷺ is commanded to declare his Lord, the Most Great, above all that is unfitting. al-Sa'di: and to praise Him with heart, tongue and limbs."
       },
@@ -344,12 +344,12 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Ku shukrinta biyaha macaan",
+        "so": "Ka mahadnaqidda Alle biyaha macaan",
         "ar": "شكر الله على الماء العذب",
         "en": "Thanking Allah for fresh water"
       },
       "explanation": {
-        "so": "Haddii Alle doono wuxuu biyaha ka dhigi lahaa milix aan la cabi karin; dadka waxaa lagu canaantay inaanay ugu shukrin inuu u soo dejiyey biyo macaan.",
+        "so": "Haddii Alle doono wuxuu biyaha ka dhigi lahaa milix aan waxba laga faa'iidin; dadka waxaa lagu canaantay inaanay ugu shukrin inuu u soo dejiyey biyo macaan.",
         "ar": "لو شاء الله لجعل الماء ملحًا لا يُنتفع به، وعوتب الناس على ترك شكره على إنزاله عذبًا.",
         "en": "Had Allah willed, He would have made the water too salty to use; people are rebuked for not thanking Him for sending it down fresh."
       },
@@ -503,7 +503,7 @@
         "en": "Reflecting on the first creation"
       },
       "explanation": {
-        "so": "Dadku waxay ogyihiin sida Alle markii hore u abuuray; waxaa lagu canaantay inaanay ka waanoobin in kan markii hore abuuray uu awood u leeyahay inuu soo celiyo.",
+        "so": "Dadku waxay og yihiin sida Alle markii hore u abuuray; waxaa lagu canaantay inaanay ka waanoobin in kan markii hore abuuray uu awood u leeyahay inuu soo celiyo.",
         "ar": "علم الناس النشأة الأولى، وعوتبوا على ترك الاعتبار بأن القادر على ابتداء خلقهم قادر على إعادتهم.",
         "en": "People know how they were first created; they are rebuked for not reflecting that the One who began their creation can bring them back."
       },
@@ -584,7 +584,7 @@
       "explanation": {
         "so": "Dadka waxaa lagu canaantay inay shukrigooda nimcada ka dhigaan beenin. al-Mukhtasar iyo al-Sacdi: roobka ayay xiddigaha u nisbeeyaan; al-Muyassar: waa canaanta kuwa Qur'aanka fudaydsada.",
         "ar": "عوتب الناس على جعل شكرهم للنعمة تكذيبًا، قال المختصر والسعدي: ينسبون المطر إلى الأنواء، وقال الميسر: فيه إنكار على من يتهاون بأمر القرآن.",
-        "en": "People are rebuked for making denial their thanks for His provision. al-Mukhtasar and al-Sa'di: they attribute rain to the stars; al-Muyassar: it rebukes those who take the Qur'an lightly."
+        "en": "People are rebuked for making denial their thanks for His provision. al-Mukhtasar and al-Sa'di: they attribute rain to the stars; al-Muyassar: it rebukes those who take the Quran lightly."
       },
       "verses": [
         {
@@ -654,12 +654,12 @@
       "type": "derived_warning",
       "nature": "warning",
       "title": {
-        "so": "Digniin: ku adkaysiga dembiyada waaweyn iyadoo aan toobad la keenin",
+        "so": "Digniin: ku adkaysiga dembiyada waaweyn",
         "ar": "التحذير من الإصرار على الذنوب العظيمة",
-        "en": "Warning against persisting in grave sins without repentance"
+        "en": "Warning against persisting in grave sins"
       },
       "explanation": {
-        "so": "Ehlu-bidixda waxaa lagu tilmaamay inay ku adkaysan jireen gaalnimo iyo dembi weyn. al-Muyassar: kamana fikirin toobad; al-Sacdi: toobad ma keenin, ka shallaayeenna ma aanay.",
+        "so": "Dadka bidixda waxaa lagu tilmaamay inay ku adkaysan jireen gaalnimo iyo dembi weyn. al-Muyassar: kamana fikirin toobad; al-Sacdi: toobad ma keenin, ka shallaayeenna ma aanay.",
         "ar": "وُصف أصحاب الشمال بالإصرار على الكفر والذنب العظيم، وقال الميسر: ولا ينوون التوبة، وقال السعدي: لا يتوبون ولا يندمون.",
         "en": "The companions of the left are described as persisting in disbelief and grave sin. al-Muyassar: with no intention of repenting; al-Sa'di: without repenting or feeling remorse."
       },
@@ -734,9 +734,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:0bf766c47a805609"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:0bf766c47a805609"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:0bf766c47a805609"
+      }
     },
     "history": []
   }

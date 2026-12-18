@@ -1,0 +1,91 @@
+{
+  "surah": 104,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "104-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Humazah waa suurad Makki ah. Waxay digniin culus u jeedinaysaa kan dadka xanta iyo ceebaynta badan, kan hammigiisu yahay ururinta iyo tirinta hantida oo u malaynaya inay ku waarin doonto. Waxay sheegaysaa inuu ku tuurmi doono Naarta Alle ee wax walba burburisa oo qalbiyada gaadha. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Humazah waa suurad Makki ah. Waxay ku goodinaysaa kan badiya xanta iyo ceebaynta dadka, kan hammigiisu yahay ururinta iyo tirinta hantida oo u malaynaya inay ku waarin doonto. Waxay sheegaysaa inuu ku tuurmi doono Naarta Alle ee la shiday, ee burburisa wax kasta oo lagu tuuro, qalbiyadana gaadha. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "تتوعد → ku goodinaysaa (G §5); \"kindled\" and \"what is cast into it\" were missing."
+        }
+      ]
+    },
+    {
+      "claimId": "104-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Halaag iyo cadaab culus ayaa u sugan kan badiya xanta dadka iyo ceebayntooda. al-Sacdi: hammaaz waa kan dadka ku ceebeeya tilmaan iyo fal, lammaazna waa kan hadal ku ceebeeya.",
+          "after": "Goodin culus ayaa loo jeediyey kan badiya xanta dadka iyo ceebayntooda. al-Sacdi: hammaaz waa kan dadka ku ceebeeya tilmaan iyo fal, lammaazna waa kan hadal ku ceebeeya.",
+          "note": "Arabic: a severe threat (الوعيد الشديد); Somali asserted destruction and punishment await."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "A severe threat is made against the one who often backbites and slanders people. al-Sa'di: the humazah faults people by gesture and deed, the lumazah by words.",
+          "after": "A severe threat is made against the one who often backbites and slanders people. al-Sa'di: the hammaz faults people by gesture and deed, the lammaz by words.",
+          "note": "Arabic uses الهماز / اللماز."
+        }
+      ]
+    },
+    {
+      "claimId": "104-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waxaa la canaanay kan hammigiisu yahay ururinta iyo tirinta hantida, una malaynaya inay ka badbaadin doonto dhimashada. al-Sacdi: ma doonayo inuu ku bixiyo jidadka khayrka iyo xidhiidhka qaraabada; bakhaylnimadu cimriga way gaabisaa, samafalkuna wuu kordhiyaa.",
+          "after": "Waxaa la canaanay kan hammigiisu yahay ururinta iyo tirinta hantida, una malaynaya inay ka badbaadin doonto dhimashada. al-Sacdi: ma doonayo inuu ku bixiyo jidadka khayrka iyo xidhiidhka qaraabada, isagoo aan ogayn in bakhaylnimadu cimriga gaabiso, samafalkuna kordhiyo.",
+          "note": "\"Not knowing that\" (ولم يدر) was missing."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

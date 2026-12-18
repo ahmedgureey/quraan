@@ -1,0 +1,64 @@
+{
+  "surah": 95,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "095-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic text shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "095-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle bini-aadamka wuxuu ku abuuray qaab ugu wanaagsan, kuwa rumeeya Alle oo camallo wanaagsan fala waxaa u sugan abaalgud joogto ah oo aan go'ayn, xataa haddii ay gaboobaan. al-Sacdi: nimcadan weyn waxay u baahan tahay shukri; inta badan abuurku way ka leexdeen.",
+          "after": "Alle bini-aadamka wuxuu ku abuuray qaab ugu wanaagsan, kuwa rumeeya Alle oo camallo wanaagsan fala waxaa u sugan abaalgud joogto ah oo aan go'ayn, xataa haddii ay gaboobaan. al-Sacdi: nimcadan weyn waxaa habboon in lagu mahadnaqo; inta badan abuurkuna way ka leexdeen ku mahadnaqidda kan nimcada bixiyey.",
+          "note": "ينبغي → 'should' (habboon); 'turn away from thanking the Giver' was cut to 'turn away'."
+        }
+      ]
+    },
+    {
+      "claimId": "095-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": []
+}

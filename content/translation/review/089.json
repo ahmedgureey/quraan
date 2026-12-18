@@ -1,0 +1,122 @@
+{
+  "surah": 89,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "089-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "089-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "089-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nafta mu'minka ah ee ku xasilloon iimaanka iyo camalka wanaagsan waxaa geerida iyo Maalinta Qiyaamaha lagu odhan doonaa: Rabbigaa ku noqo adigoo raalli ah oo laga raalli yahay. al-Muyassar iyo al-Sacdi: waa ku xasilloon xuska Alle.",
+          "after": "Nafta mu'minka ah ee ku xasilloon iimaanka iyo camalka wanaagsan, geerida iyo Maalinta Qiyaamaha waxaa lagu odhan doonaa inay Rabbigeed ku noqoto iyadoo ku raalli ah abaalgudkiisa, Alle-na uu ka raalli yahay. al-Muyassar iyo al-Sacdi: waa ku xasilloon xuska Alle.",
+          "note": "Direct address echoed the verse; recast as reported speech as in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The believer's soul, at peace with faith and good deeds, will be told at death and on the Day of Resurrection to return to its Lord, pleased and pleasing to Him. al-Muyassar and al-Sa'di: at peace with the remembrance of Allah.",
+          "after": "The believer's soul, at peace with faith and good deeds, will be told at death and on the Day of Resurrection to return to its Lord, pleased with His reward, with Allah pleased with it. al-Muyassar and al-Sa'di: at peace with the remembrance of Allah.",
+          "note": "\"pleased and pleasing\" echoed the verse; Arabic says pleased with His reward."
+        }
+      ]
+    },
+    {
+      "claimId": "089-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waxaa la canaanay kuwa aan agoonta ka sharfin rizqiga Alle siiyey, oo aan isu boorrin quudinta miskiinka aan haysan wax uu ku noolaado. al-Sacdi: taasi waxay ka timaaddaa bakhaylnimada iyo jacaylka adduunka ee qalbiyada ku adkaaday.",
+          "after": "Waxaa la canaanay kuwa aan agoonta ka sharfin rizqiga Alle siiyey, oo aan dadka kale ku boorrin quudinta miskiinka aan haysan wax uu ku noolaado. al-Sacdi: taasi waxay ka timaaddaa bakhaylnimada adduunka iyo jacaylkiisa daran.",
+          "note": "Arabic: urge others; al-Sa'di: avarice over the world and intense love of it (Somali added \"rooted in hearts\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Those who do not honour the orphan from what Allah gave them, and do not urge one another to feed the poor who lack food, are censured. al-Sa'di: this comes from avarice and a strong love of the world.",
+          "after": "Those who do not honour the orphan from what Allah gave them, and do not urge others to feed the poor who lack food, are censured. al-Sa'di: this comes from avarice and a strong love of the world.",
+          "note": "لا يحث غيره = does not urge others."
+        }
+      ]
+    },
+    {
+      "claimId": "089-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "089-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": []
+}

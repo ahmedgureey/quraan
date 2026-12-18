@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "050",
   "number": 50,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 45,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Qaaf waa suurad Makki ah. Waxay ka jawaabaysaa yaabka iyo beeninta soo bixidda, waxayna tilmaamaysaa samada, dhulka iyo roobka oo caddayn u ah. Waxay xusuusinaysaa ummadihii hore ee la halaagay, ogaanshaha Alle ee waxa naftu ku hadasho, malaa'igta qorta hadalka, dhimashada, Maalinta Qiyaamaha, Naarta iyo Jannada. Waxay ku dhammaanaysaa samir, tasbiix iyo xusuusin Qur'aan. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Qaaf waa suurad Makki ah. Waxay ka jawaabaysaa yaabka iyo beeninta soo-bixinta, waxayna tilmaamaysaa samada, dhulka iyo roobka oo caddayn u ah. Waxay xusuusinaysaa ummadihii hore ee la halaagay, ogaanshaha Alle ee waxa naftu ku waswaasto, labada malag ee qora hadalka, dhimashada, Maalinta Qiyaamaha, Naarta iyo Jannada. Waxay ku dhammaanaysaa samir, tasbiix iyo xusuusin Qur'aan. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة ق سورة مكية. ترد على التعجب من البعث وإنكاره، وتستدل بالسماء والأرض والمطر، وتذكّر بالأمم المهلكة، وعلم الله بما توسوس به النفس، والملكين الكاتبين للقول، والموت، ويوم القيامة، والنار والجنة، وتختم بالصبر والتسبيح والتذكير بالقرآن. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Qaf is a Makkan Surah. It answers the astonishment at and denial of resurrection, pointing to the sky, the earth and the rain as proof. It recalls the destroyed nations, Allah's knowledge of what the soul whispers, the angels recording speech, death, the Day of Resurrection, the Fire and Paradise. It closes with patience, glorification and reminding by the Qur'an. The selected teachings are not a complete list."
+      "en": "Qaf is a Makkan Surah. It answers the astonishment at and denial of resurrection, pointing to the sky, the earth and the rain as proof. It recalls the destroyed nations, Allah's knowledge of what the soul whispers, the two angels recording speech, death, the Day of Resurrection, the Fire and Paradise. It closes with patience, glorification and reminding by the Quran. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -240,7 +240,7 @@
         "en": "Reflecting on creation and turning back to Allah"
       },
       "explanation": {
-        "so": "Kuwa beeniyey soo bixidda waxaa lagu canaantay inaanay ka fiirsan samada sida loo dhisay oo xiddigaha loogu qurxiyey. Alle abuurkaas wuxuu ka dhigay cibro wax lagu arko iyo xusuusin u ah addoon kasta oo Rabbigiis ugu noqda adeecid.",
+        "so": "Kuwa beeniyey soo-bixinta waxaa lagu canaantay inaanay ka fiirsan samada sida loo dhisay oo xiddigaha loogu qurxiyey. Alle abuurkaas wuxuu ka dhigay cibro wax lagu arko iyo xusuusin u ah addoon kasta oo Rabbigiis ugu noqda adeecid.",
         "ar": "عوتب المكذبون بالبعث على ترك التأمل في السماء كيف بُنيت وزُيّنت بالنجوم، وجعل الله هذا الخلق عبرةً يُتبصَّر بها وتذكيرًا لكل عبد يرجع إلى ربه بالطاعة.",
         "en": "The deniers of resurrection are rebuked for not reflecting on how the sky was built and adorned with stars. Allah made this creation a lesson that gives insight and a reminder for every servant who returns to his Lord in obedience."
       },
@@ -365,7 +365,7 @@
         "en": "Guarding one's speech, since it is recorded"
       },
       "explanation": {
-        "so": "Alle wuxuu og yahay waxa naftu aadanaha ugu waswaasto, wuxuuna uga dhow yahay; eray kasta oo uu ku hadlo malag jooga ayaa ilaaliya oo qora. al-Sacdi: tani waxay qofka ugu yeedhaysaa inuu ka digtoonaado Abuuraha la socda qarsoodigiisa.",
+        "so": "Alle wuxuu og yahay waxa naftu aadanaha ugu waswaasto, wuxuuna uga dhow yahay; eray kasta oo uu ku hadlo malag jooga ayaa ilaaliya oo qora. al-Sacdi: tani waxay qofka ugu yeedhaysaa inuu ka digtoonaado Abuurihiisa.",
         "ar": "يعلم الله ما توسوس به نفس الإنسان وهو أقرب إليه، ولا يتكلم بكلمة إلا عنده ملك حاضر يراقبها ويكتبها، وقال السعدي: هذا مما يدعو الإنسان إلى مراقبة خالقه.",
         "en": "Allah knows what a person's soul whispers and is closer to him, and every word he speaks has an angel present who watches and records it. al-Sa'di: this calls a person to be mindful of his Creator."
       },
@@ -485,14 +485,14 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Cabsida Alle qarsoodiga iyo qalbi u noqda",
+        "so": "Ka cabsashada Alle meel qarsoon iyo qalbi Alle u noqda",
         "ar": "خشية الله بالغيب والقلب المنيب",
         "en": "Fearing Allah unseen, with a heart that turns to Him"
       },
       "explanation": {
         "so": "Jannada waxaa loo soo dhoweeyaa kuwa Alle ka cabsada, ee Alle uga baqay meel qarsoon oo aan cidi arkayn isaga mooyee, ulana kulma qalbi badanaa u noqda. al-Sacdi wuxuu sheegay in cabsida dadka hortooda oo keliya la muujiyo ay istus noqon karto, wuxuuna sheegay macne kale oo uu u arkay inuu ka muuqda: in Alle laga cabsado ka hor inta aan cadaabka la arkin.",
         "ar": "قُرّبت الجنة للمتقين الذين خافوا الله في السر حيث لا يراهم إلا هو، ولقوه بقلب كثير الرجوع إليه. وذكر السعدي أن الخشية أمام الناس وحدهم قد تكون رياءً، وذكر معنى آخر رآه الأظهر: خشية الله قبل معاينة العذاب.",
-        "en": "Paradise is brought near for the God-fearing, who feared Allah in private where only He sees them and met Him with a heart that often turns back to Him. al-Sa'di notes that fear shown only before people may be for show, and gives another meaning he considers more apparent: fearing Allah before the punishment is seen."
+        "en": "Paradise is brought near for those mindful of Allah, who feared Allah in private where only He sees them and met Him with a heart that often turns back to Him. al-Sa'di notes that fear shown only before people may be for show, and gives another meaning he considers more apparent: fearing Allah before the punishment is seen."
       },
       "verses": [
         {
@@ -687,7 +687,7 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Samirka iyo tasbiixda",
+        "so": "Samirka iyo tasbiixa",
         "ar": "الصبر والتسبيح",
         "en": "Patience and glorifying Allah"
       },
@@ -766,12 +766,12 @@
       "title": {
         "so": "Xusuusinta Qur'aanka",
         "ar": "التذكير بالقرآن",
-        "en": "Reminding with the Qur'an"
+        "en": "Reminding with the Quran"
       },
       "explanation": {
-        "so": "Nebiga ﷺ ma aha mid dadka ku qasba iimaanka; waxaa la faray inuu Qur'aanka ku xusuusiyo kuwa ka cabsada digniinta Alle.",
+        "so": "Nebiga ﷺ ma aha mid dadka ku qasba iimaanka; waxaa la faray inuu Qur'aanka ku xusuusiyo kuwa ka cabsada goodinta Alle.",
         "ar": "ليس النبي ﷺ مسلطًا يجبر الناس على الإيمان، وإنما أُمر أن يذكّر بالقرآن من يخاف الوعيد.",
-        "en": "The Prophet ﷺ does not compel people to believe; he is commanded to remind with the Qur'an those who fear Allah's warning."
+        "en": "The Prophet ﷺ does not compel people to believe; he is commanded to remind with the Quran those who fear Allah's threat of punishment."
       },
       "verses": [
         {
@@ -848,7 +848,7 @@
         "en": "Warning against heedlessness of death"
       },
       "explanation": {
-        "so": "Darxumada dhimashadu waxay la timaadaa xaq aan laga carari karin; waana wixii aadanaha halmaansani ka cararayey oo uu dib uga dhacayey.",
+        "so": "Sakaraadka dhimashadu waxay la timaadaa xaq aan laga carari karin; waana wixii aadanaha halmaansani ka cararayey oo uu dib uga dhacayey.",
         "ar": "تأتي شدة الموت بالحق الذي لا مهرب منه، وهي ما كان الإنسان الغافل يفرّ منه ويتأخر عنه.",
         "en": "The agony of death arrives with the truth from which there is no escape; it is what the heedless person used to flee from and put off."
       },
@@ -920,12 +920,12 @@
       "type": "derived_warning",
       "nature": null,
       "title": {
-        "so": "Digniin: sifooyinka ehlu-naarka",
+        "so": "Digniin: sifooyinka dadka Naarta",
         "ar": "التحذير من صفات أهل النار",
         "en": "Warning against the traits of the people of the Fire"
       },
       "explanation": {
-        "so": "Naarta waxaa lagu tuurayaa qof kasta oo gaalnimadiisu badan tahay oo xaqa ku cinaadsan, ka hor istaaga xuquuqda Alle waajibiyey, xadka Alle ka gudba oo addoomadiisa ku xadgudba, kana shakiya ballanka iyo digniinta Alle.",
+        "so": "Jahannamo waxaa lagu tuurayaa qof kasta oo gaalnimadiisu badan tahay oo xaqa ku cinaadsan, ka hor istaaga xuquuqda Alle waajibiyey, xadka Alle ka gudba oo addoomadiisa ku xadgudba, kana shakiya ballanka iyo digniinta Alle.",
         "ar": "يُلقى في جهنم كل كثير الكفر معاند للحق، يمنع ما أوجب الله عليه من الحقوق، ويتجاوز حدود الله ويعتدي على عباده، ويشك في وعد الله ووعيده.",
         "en": "Cast into Hell is everyone who persists in disbelief and stubbornly opposes the truth, withholds the rights Allah made due, oversteps Allah's limits and wrongs His servants, and doubts His promise and warning."
       },
@@ -997,12 +997,12 @@
       "type": "derived_warning",
       "nature": null,
       "title": {
-        "so": "Digniin: beeninta soo bixidda",
+        "so": "Digniin: beeninta soo-bixinta",
         "ar": "التحذير من إنكار البعث",
         "en": "Warning against denying resurrection"
       },
       "explanation": {
-        "so": "Kuwa beeniyey soo bixidda waxaa lagu canaantay inaanay ka fiirsan samada; al-Mukhtasar: kan abuuray samadan kama itaal darna soo nooleynta meydka.",
+        "so": "Kuwa beeniyey soo-bixinta waxaa lagu canaantay inaanay ka fiirsan samada; al-Mukhtasar: kan abuuray samadan kama itaal darna soo nooleynta meydka.",
         "ar": "عوتب منكرو البعث على ترك النظر في السماء، وقال المختصر: الذي خلقها لا يعجز عن بعث الموتى.",
         "en": "The deniers of resurrection are rebuked for not looking at the sky. al-Mukhtasar: the One who created it is not unable to raise the dead."
       },
@@ -1077,9 +1077,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:7e9ad854a59fefdc"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:7e9ad854a59fefdc"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:7e9ad854a59fefdc"
+      }
     },
     "history": []
   }

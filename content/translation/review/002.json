@@ -1,0 +1,459 @@
+{
+  "surah": 2,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "002-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Baqarah is a Madinan Surah with many subjects. It opens by describing the Quran as guidance for the God-fearing, describes believers, disbelievers and hypocrites, and calls all people to worship Allah alone. It recalls Adam, the history of the Children of Israel and the covenants taken from them, and Ibrahim's building of the Kaaba, followed by the change of the qibla.\n\nIt lays down many rulings for the believers — on worship such as fasting and Hajj, on retaliation and bequests, on marriage, divorce and maintenance, and on financial dealings, including the prohibition of riba and the recording of debts — and it closes with the faith and supplication of the Messenger and the believers. The teachings selected below are some of the most important; they are not a complete list of everything in the Surah.",
+          "after": "Al-Baqarah is a Madinan Surah with many subjects. It opens by describing the Quran as guidance for those mindful of Allah, describes believers, disbelievers and hypocrites, and calls all people to worship Allah alone. It recalls Adam, the history of the Children of Israel and the covenants taken from them, and Abraham's building of the Kaaba, followed by the change of the qibla.\n\nIt lays down many rulings for the believers — on worship such as fasting and Hajj, on retaliation and bequests, on marriage, divorce and maintenance, and on financial dealings, including the prohibition of riba and the recording of debts — and it closes with the faith and supplication of the Messenger and the believers. The teachings selected below are some of the most important; they are not a complete list of everything in the Surah.",
+          "note": "المتقين → mindful of Allah (G62); English prophet names per glossary §1."
+        }
+      ]
+    },
+    {
+      "claimId": "002-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "002-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to perform the prayer completely and correctly and to pay the obligatory zakah to those entitled to it. Every good they send ahead, they will find its reward with Allah.",
+          "after": "Believers are commanded to perform the prayer completely and correctly and to pay the obligatory zakah to those entitled to it. They will find with Allah the reward of every good they send ahead.",
+          "note": "Awkward word order."
+        }
+      ]
+    },
+    {
+      "claimId": "002-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to declare their faith in Allah, in the Quran and in what was revealed to Ibrahim, Musa, 'Isa and all the prophets, making no distinction between any of them, and to submit to Allah alone.",
+          "after": "Believers are commanded to declare their faith in Allah, in the Quran and in what was revealed to Abraham, Moses, Jesus and all the prophets, making no distinction between any of them, and to submit to Allah alone.",
+          "note": "English prophet names per glossary §1."
+        }
+      ]
+    },
+    {
+      "claimId": "002-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "002-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "002-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "002-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah commands the believers to take up all of Islam's teachings and leave none of them, not accepting some and abandoning others.",
+          "after": "Allah commands the believers to take up all the laws of Islam and leave none of them, not accepting some and abandoning others.",
+          "note": "شرائع = laws, not teachings."
+        }
+      ]
+    },
+    {
+      "claimId": "002-c08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "002-c09",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah commands the believers to spend from the lawful, good wealth He has provided, before the Day of Judgement, when there is no trade and no friendship that helps, and to give from the good, not the worthless.",
+          "after": "Allah commands the believers to spend from the lawful, good wealth He has provided, before the Day of Resurrection, when there is no trade and no friendship that helps, and to give from the good, not the worthless.",
+          "note": "Arabic يوم القيامة (G31)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "002-c10",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Marka mu'miniintu is deyntaan muddo go'an, waxay si caddaalad ah u qoraan: deynlahu wuu yeeriyaa isagoon waxba ka dhimin (ama wakiilkiisu haddii uusan awoodin), waxaana markhaati ka ah laba nin — ama nin iyo laba haween. Tani waxay ilaalisaa xuquuqda waxayna ka hortagtaa khilaafka. Tafsiirradu waxay ku kala duwan yihiin in amarka qoridda uu yahay waajib ama hanuun la jecel yahay.",
+          "after": "Marka mu'miniintu is deyntaan muddo go'an, waxay si caddaalad ah u qoraan: qofka deynta qabaa wuu yeeriyaa waxa lagu leeyahay isagoon waxba ka dhimin (ama waliyigiisu haddii uusan awoodin), waxaana markhaati ka ah laba nin — ama nin iyo laba haween. Tani waxay ilaalisaa xuquuqda waxayna ka hortagtaa khilaafka. Tafsiirradu waxay ku kala duwan yihiin in amarka qoridda uu yahay waajib ama hanuun la jecel yahay.",
+          "note": "\"deynlaha\" reads as the creditor; Arabic المدين is the debtor. وليّه = guardian, not agent."
+        }
+      ]
+    },
+    {
+      "claimId": "002-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuraddu waxay sifaynaysaa munaafiqiinta, kuwa muujiya iimaan oo qariya gaalnimo, una malaynaya inay khiyaanaynayaan Alle iyo mu'miniinta iyagoo khiyaanaynaya naftooda oo keliya. Waxay ka digaysaa cudurka shakiga iyo beenta ee qalbiga, kaas oo leh cadaab xanuun badan.",
+          "after": "Suuraddu waxay sifaynaysaa munaafiqiinta, kuwa muujiya iimaan oo qariya gaalnimo, una malaynaya inay khiyaanaynayaan Alle iyo mu'miniinta iyagoo khiyaanaynaya naftooda oo keliya. Waxay ka digaysaa cudurka qalbiga ee shakiga iyo beenta; munaafiqiintuna waxay mudan yihiin cadaab xanuun badan.",
+          "note": "Arabic ولهم عذاب أليم: the punishment is for the hypocrites, not attached to the disease."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Surah describes hypocrites, who show faith while hiding disbelief and think they deceive Allah and the believers while deceiving only themselves. It warns against the disease of doubt and lying in the heart, for which there is a painful punishment.",
+          "after": "The Surah describes hypocrites, who show faith while hiding disbelief and think they deceive Allah and the believers while deceiving only themselves. It warns against the disease of doubt and lying in the heart, and the hypocrites will have a painful punishment.",
+          "note": "Arabic ولهم عذاب أليم: the punishment is for the hypocrites."
+        }
+      ]
+    },
+    {
+      "claimId": "002-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuxuu dadka u diiday inay u yeelaan shariigyo ama wax la mid ah cibaadada, iyagoo og inuu Isaga keligiis yahay kan abuura, kan risiqa, kan cibaadada xaqa u leh.",
+          "after": "Alle wuxuu dadka ka reebay inay cibaadada ugu yeelaan shariigyo iyo wax la mid ah, iyagoo og inuu Isaga keligiis yahay kan wax abuura, kan wax arzuqa, kana mudan cibaadada.",
+          "note": "نهى → reebay (glossary §5); missing \"ugu\"; \"risiqa\" unclear."
+        }
+      ]
+    },
+    {
+      "claimId": "002-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Surah warns those who hide the clear proofs and guidance Allah revealed, after He made them clear to people, that they are cast out of His mercy — except those who repent, set things right and make known what they hid; Allah accepts their repentance.",
+          "after": "The Surah threatens those who hide the clear proofs and guidance Allah revealed, after He made them clear to people, with being cast out of His mercy — except those who repent, set things right and make known what they hid; Allah accepts their repentance.",
+          "note": "توعّد = threatened with (glossary §5), stronger than \"warns\"."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "002-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "002-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Forbidden foods",
+          "after": "Carrion, blood, pork and what is slaughtered for other than Allah are forbidden",
+          "note": "Arabic title names the four items; \"Forbidden foods\" overgeneralised."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Cuntooyinka xaaraanta ah",
+          "after": "Xaaraantinimada bakhtiga, dhiigga, hilibka doofaarka iyo wixii loo gawracay cid aan Alle ahayn",
+          "note": "Arabic title names the four items; Somali title overgeneralised."
+        }
+      ]
+    },
+    {
+      "claimId": "002-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "002-p07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuxuu ragga u diiday inay xaasaskooda furriinka kadib dib ugu celiyaan iyagoo ula jeeda inay dhibaateeyaan oo xuquuqdooda ku xadgudbaan, sidii jaahiliyadda la samayn jiray. Kii sidaas sameeya naftiisa ayuu dulmiyey.",
+          "after": "Alle wuxuu ragga ka reebay inay xaasaskooda furriinka kadib dib ugu celiyaan iyagoo ula jeeda inay dhibaateeyaan oo xuquuqdooda ku xadgudbaan, sidii jaahiliyadda la samayn jiray. Kii sidaas sameeya naftiisa ayuu dulmiyey.",
+          "note": "نهى → reebay (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "002-p08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Reebista in sadaqada lagu baabi'iyo faan iyo dhib",
+          "after": "Reebista in sadaqada lagu baabi'iyo ku-xusuusin iyo dhib",
+          "note": "المنّ = reminding the recipient of the favour, not boasting (faan)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu mu'miniinta u diiday inay abaalka sadaqadooda ku baabi'iyaan inay qofka la siiyey ku faanaan ama dhibaateeyaan; taasi waxay u egtahay qofka wax u bixiya in dadku arkaan, kaas oo abaalkiisu lumo.",
+          "after": "Alle wuxuu mu'miniinta ka reebay inay abaalka sadaqadooda ku baabi'iyaan inay qofka la siiyey ku xusuusiyaan wanaagga ay u galeen ama dhibaateeyaan; taasi waxay u egtahay qofka wax u bixiya in dadku arkaan, kaas oo abaalkiisu lumo.",
+          "note": "المنّ = reminding of the favour, not boasting; نهى → reebay."
+        }
+      ]
+    },
+    {
+      "claimId": "002-p09",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "002-p10",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu reebay qarinta markhaatiga: qofkii goob joog ka ahaa macaamil waa inuu markhaatigiisa bixiyaa haddii deynlahu dafiro waxa lagu leeyahay. Kii qariya qalbigiisu waa dambiile.",
+          "after": "Alle wuxuu reebay qarinta markhaatiga: qofkii goob joog ka ahaa macaamil waa inuu markhaatigiisa bixiyaa haddii qofka deynta qabaa dafiro waxa lagu leeyahay. Kii qariya qalbigiisu waa dambiile.",
+          "note": "\"deynlaha\" reads as the creditor; Arabic المدين is the debtor."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "The Arabic overview mentions الرسول without ﷺ (and the translations follow it); glossary §1 asks for ﷺ after the Messenger. Left unchanged for the coordinator to decide, since it is an Arabic content edit."
+  ]
+}

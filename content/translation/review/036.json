@@ -1,0 +1,420 @@
+{
+  "surah": 36,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "036-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ya-Sin is a Makkan Surah. It affirms the mission of the Prophet ﷺ and that warning benefits those who follow the Qur'an. It tells of the town, its messengers and the man who came from the far end of the city to counsel his people, presents Allah's signs on land, in the sky and at sea, the resurrection and reckoning, Allah's covenant with the children of Adam not to obey Satan, and proofs of resurrection. The selected teachings are not a complete list.",
+          "after": "Ya-Sin is a Makkan Surah. It affirms the mission of the Prophet ﷺ and that warning benefits those who follow the Quran. It tells of the town, its messengers and the man who came from the far end of the city to counsel his people, presents Allah's signs on land, in the sky and at sea, the resurrection and reckoning, Allah's covenant with the children of Adam not to obey Satan, and proofs of resurrection. The selected teachings are not a complete list.",
+          "note": "Glossary: Qur'an→Quran."
+        }
+      ]
+    },
+    {
+      "claimId": "036-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu Banii Aadam ku xusuusinayaa inuu rasuulladiisa ugu dardaarmay inaanay shaydaanka adeecin, maadaama uu cadow cad yahay, iyo inay Alle keligiis caabudaan; taasi waa jidka toosan.",
+          "after": "Alle wuxuu Banii Aadam xusuusinayaa inuu, isagoo adeegsanaya carrabka rasuulladiisa, u dardaarmay inaanay shaydaanka adeecin, maadaama uu cadow cad yahay, iyo inay isaga keligiis caabudaan; taasina waa jidka toosan.",
+          "note": "Somali said Allah enjoined His messengers; Arabic: He enjoined the children of Adam through His messengers (على ألسنة رسله)."
+        }
+      ]
+    },
+    {
+      "claimId": "036-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Raacidda Qur'aanka iyo ka cabsiga Alle meel qarsoon",
+          "after": "Raacidda Qur'aanka iyo ka cabsashada Raxmaanka iyadoo aan la arkin",
+          "note": "Arabic names al-Rahman (الرحمن), not 'Alle'; 'meel qarsoon' misread بالغيب."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waanada waxaa ka faa'iideysta qofka Qur'aanka rumeeya oo raaca, Allena ka cabsada xataa marka aan cidi arkayn; waxaa loo bishaareeyey dambi dhaaf iyo abaalmarin sharaf leh.",
+          "after": "Alle wuxuu caddeeyey in waanadu anfacdo qofka Qur'aanka rumeeya oo raaca, Rabbigiisna ka cabsada markuu keligiis yahay oo aan cidi arkayn; qofkaas waxaa loogu bishaareeyey dambi-dhaaf iyo ajar sharaf leh.",
+          "note": "Arabic: fears 'his Lord' in private; الأجر الكريم → 'ajar' (glossary G40); 'dambi-dhaaf' spelling (G67)."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Following the Qur'an and fearing the Most Merciful unseen",
+          "after": "Following the Quran and fearing the Most Merciful unseen",
+          "note": "Glossary: Qur'an→Quran."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah makes clear that warning benefits those who believe in and follow the Qur'an and fear their Lord in private when no one sees them, and gives them good news of forgiveness and a noble reward.",
+          "after": "Allah makes clear that warning benefits those who believe in and follow the Quran and fear their Lord in private when no one sees them, and gives them good news of forgiveness and a noble reward.",
+          "note": "Glossary: Qur'an→Quran."
+        }
+      ]
+    },
+    {
+      "claimId": "036-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu qoraa camalka dadka iyo raadka ay ka tagaan, wanaag sida sadaqo socota, cilmi anfacaya iyo ilmo wanaagsan, ama xumaan. al-Muyassar: qofka caqliga leh ha xisaabiyo naftiisa si uu tusaale wanaagsan u noqdo nolosha iyo geeriga kadibba.",
+          "after": "Alle wuxuu sheegay inuu qoro camalka addoomada iyo raadkooda ka dambeeya geeridooda: wanaag sida sadaqo socota, cilmi anfacaya iyo ilmo wanaagsan, ama xumaan. al-Muyassar: qofka caqliga leh ha xisaabiyo naftiisa si uu tusaale wanaagsan u noqdo noloshiisa iyo geeridiisa kadibba.",
+          "note": "Restored 'that remain after their death' (الباقية بعد موتهم)."
+        }
+      ]
+    },
+    {
+      "claimId": "036-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu dadka u abuuray miro aanay gacmahoodu samayn iyo xoolo ay ka faa'iideystaan, wuxuuna ku canaantay inaanay ku shukrin. al-Mukhtasar: shukrigu waa isaga keligiis oo la caabudo.",
+          "after": "Alle wuxuu dadka xusuusiyey mirihii uu u abuuray ee aanay gacmahoodu samayn, iyo xoolaha iyo waxtarkooda, wuxuuna ku canaantay inaanay shukrin. al-Mukhtasar: shukrigiisu waa in isaga keligiis la caabudo.",
+          "note": "Arabic says Allah 'reminded' people (ذكّر); Somali stated creation only."
+        }
+      ]
+    },
+    {
+      "claimId": "036-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "U doodidda xaqa iyo la-talinta qowmka",
+          "after": "Taageeridda xaqa iyo la-talinta qowmka",
+          "note": "نصرة الحق = supporting the truth."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nin ayaa meel fog ka yimid isagoo ku degdegaya inuu qowmkiisa ku boorriyo raacidda rasuullada. al-Muyassar: tani waxay muujinaysaa fadliga qofka ku dadaala amarka wanaagga iyo reebidda xumaanta.",
+          "after": "Nin ayaa magaalada darafkeeda fog ka yimid isagoo degdegaya, si uu qowmkiisa ugu waaniyo inay raacaan rasuullada. al-Muyassar: tani waxay muujinaysaa fadliga qofka ku dadaala faridda wanaagga iyo reebidda xumaanta.",
+          "note": "Restored 'far end of the city'; glossary G70 'faridda wanaagga iyo reebidda xumaanta'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "A man came hurrying from the far end of the city to urge his people to follow the messengers. al-Muyassar: this shows the virtue of whoever strives to enjoin good and forbid evil.",
+          "after": "A man came hurrying from the far end of the city to counsel his people to follow the messengers. al-Muyassar: this shows the virtue of whoever strives in enjoining what is right and forbidding what is wrong.",
+          "note": "Glossary G70 wording; ناصحًا = counselling."
+        }
+      ]
+    },
+    {
+      "claimId": "036-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu ka murugooday addoomada oo rasuul kasta oo u yimaada ku jees jeesa; Maalinta Qiyaamaha qoomamo ayaa ku dhici doonta.",
+          "after": "Alle wuxuu sheegay qoomamada addoomadu qabi doonaan Maalinta Qiyaamaha, maadaama aanu u iman rasuul aanay ku jees jeesin.",
+          "note": "Somali said Allah grieved over the servants; Arabic: Allah told of the servants' regret on the Day of Resurrection."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah tells of the regret of those people on the Day of Resurrection, since every messenger who came to them was mocked.",
+          "after": "Allah tells of the regret of His servants on the Day of Resurrection, since every messenger who came to them was mocked.",
+          "note": "العباد = the servants, not 'those people'."
+        }
+      ]
+    },
+    {
+      "claimId": "036-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: ku shugmeynta waanada",
+          "after": "Digniin: ku shugmeynta kuwa wax xusuusiya",
+          "note": "Arabic: those who remind (المذكّرين), not the reminder itself."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against treating reminders as a bad omen",
+          "after": "Warning against treating those who remind as a bad omen",
+          "note": "Arabic: those who remind (المذكّرين)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Rasuulladu waxay qowmkoodii u sheegeen in shugmadoodu ay la socoto, kana timid shirkigooda iyo dembiyadooda, ee aanay ka iman kuwa Alle ku xusuusiya.",
+          "after": "Rasuulladu waxay qowmkoodii u sheegeen in shugmadoodu ay la socoto, kana timid shirkigooda iyo dambiyadooda, ee aanay ka iman kuwa Alle ku xusuusiya.",
+          "note": "Glossary: dembi→dambi."
+        }
+      ]
+    },
+    {
+      "claimId": "036-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: diidda bixinta iyadoo qaddarka laga cudurdaaranayo",
+          "after": "Digniin: diidmada bixinta iyadoo qaddarka laga cudurdaaranayo",
+          "note": "'diidda' → 'diidmada'."
+        }
+      ]
+    },
+    {
+      "claimId": "036-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "036-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: addimadu way marag furi doonaan",
+          "after": "Markhaati-furka addimada Maalinta Qiyaamaha",
+          "note": "Arabic title is a statement (no 'warning'); also restored 'Day of Resurrection'."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning: the limbs will testify",
+          "after": "The limbs will testify on the Day of Resurrection",
+          "note": "Arabic title is a statement (no 'warning'); restored 'Day of Resurrection'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Maalinta Qiyaamaha afafka ayaa la xidhi doonaa, gacmaha iyo cagahana waxay marag ka furi doonaan waxay adduunka ku sameeyeen.",
+          "after": "Alle wuxuu sheegay in Maalinta Qiyaamaha afafka dambiilayaasha la xidhi doono oo aanay hadlin, gacmuhuna hadli doonaan, cagahuna marag ka furi doonaan waxay adduunka ku kasbadeen.",
+          "note": "Restored 'of the guilty' (المجرمين), 'so they do not speak' and 'the hands will speak'. Also dembi→dambi (glossary)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah states that on the Day of Resurrection the mouths of the guilty will be sealed, and their hands and feet will bear witness to what they did in the world.",
+          "after": "Allah states that on the Day of Resurrection the mouths of the guilty will be sealed so that they do not speak, their hands will speak and their feet will bear witness to what they did in the world.",
+          "note": "Restored 'so they do not speak' and 'the hands will speak'."
+        }
+      ]
+    },
+    {
+      "claimId": "036-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: ilaahyo kale oo la qabsado",
+          "after": "Digniin: in ilaahyo Alle ka sokow ah la yeesho",
+          "note": "Restored 'besides Allah'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mushrikiintu waxay qabsadeen ilaahyo ay rajaynayaan inay u gargaaraan, iyagoo aan xataa naftooda u gargaari karin.",
+          "after": "Mushrikiintu waxay Alle ka sokow yeesheen ilaahyo ay rajaynayaan inay u gargaaraan, iyagoo awood la'aan ah oo aan u gargaari karin, xataa naftoodana aan u gargaari karin.",
+          "note": "Restored 'besides Allah' and 'they cannot help them' (لا تنصرهم)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

@@ -1,0 +1,68 @@
+{
+  "surah": 106,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "106-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "added_interpretation",
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Quraysh waa suurad Makki ah. Waxay xusaysaa nimcada Alle ee Quraysh: amnigooda iyo socdaalladooda ganacsi ee jiilaalka iyo xagaaga, waxayna ugu baaqaysaa inay caabudaan Rabbiga Gurigan oo keliya, kan gaajada ka quudiyey, cabsidana ka nabadgeliyey. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Quraysh waa suurad Makki ah. Waxay xusaysaa nimcada Alle ee Quraysh: amnigooda iyo socdaalladooda joogtada ah ee jiilaalka iyo xagaaga, waxayna ugu baaqaysaa inay caabudaan Rabbiga Gurigan oo keliya, kan siiyey cunto gaajo kadib iyo amni cabsi kadib. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic says \"regular\" journeys, not \"trade\"; the last clause echoed the verse wording."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Quraysh is a Makkan Surah. It recalls Allah's favour to Quraysh in their security and their regular winter and summer trade journeys, and calls them to worship the Lord of this House alone, who gave them food after hunger and safety after fear. The selected teachings are not a complete list.",
+          "after": "Quraysh is a Makkan Surah. It recalls Allah's favour to Quraysh in their security and their regular winter and summer journeys, and calls them to worship the Lord of this House alone, who gave them food after hunger and safety after fear. The selected teachings are not a complete list.",
+          "note": "\"trade\" is not in the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "106-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Quraysh are told to worship Allah alone, the Lord of this sacred House, without partners, because He gave them food after hunger and safety after fear. al-Sa'di: ample provision and safety are among the greatest worldly favours, and they call for gratitude to Allah.",
+          "after": "Quraysh were commanded to worship Allah alone, the Lord of this sacred House, without partners, because He gave them food after hunger and safety after fear. al-Sa'di: ample provision and safety are among the greatest worldly favours, and they require gratitude to Allah.",
+          "note": "أُمرت = were commanded; الموجبة = require."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

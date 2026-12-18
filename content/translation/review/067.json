@@ -1,0 +1,167 @@
+{
+  "surah": 67,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "067-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "067-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Nolosha waa imtixaan: ugu camal wanaagsan",
+          "after": "Nolosha waa imtixaan: kee ugu camal wanaagsan",
+          "note": "Incomplete phrase."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu abuuray geerida iyo nolosha si uu dadka u imtixaamo kooda camal wanaagsan. al-Muyassar iyo al-Sacdi: kan ugu daacadsan; al-Sacdi: ugu saxsan. al-Muyassar: aayaddu waxay ku boorrinaysaa adeecaadka, kana celinaysaa dembiyada.",
+          "after": "Alle wuxuu abuuray geerida iyo nolosha si uu dadka u imtixaamo kooda ugu camal wanaagsan. al-Muyassar iyo al-Sacdi: kan ugu daacadsan; al-Sacdi: ugu saxsan. al-Muyassar: aayaddu waxay ku boorrinaysaa adeecaadka, kana celinaysaa dembiyada.",
+          "note": "أحسن = best (superlative); 'ugu' was missing."
+        }
+      ]
+    },
+    {
+      "claimId": "067-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Kuwa Rabbigood ka cabsada iyagoo aan la arkayn waxay leeyihiin dambi dhaaf iyo ajar weyn. al-Muyassar: ma caasiyaan isagoo dadka indhahooda ka maqan; al-Sacdi: xaaladahooda oo dhan.",
+          "after": "Kuwa Rabbigood ka cabsada iyagoo aan la arkayn waxay leeyihiin dambi-dhaaf iyo ajar weyn. al-Muyassar: ma caasiyaan iyagoo ka maqan indhaha dadka; al-Sacdi: xaaladahooda oo dhan.",
+          "note": "dambi-dhaaf (G67); agreement (they, not he)."
+        }
+      ]
+    },
+    {
+      "claimId": "067-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuu og yahay qarsoodiga iyo muuqda",
+          "after": "Alle wuu og yahay qarsoodiga iyo waxa muuqda",
+          "note": "Missing noun."
+        }
+      ]
+    },
+    {
+      "claimId": "067-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah made the earth easy to live on; people are invited to travel its regions and eat from the provision He brings out of it, and to Him alone they will be raised for judgement. al-Muyassar and al-Sa'di: it points to seeking provision and earning.",
+          "after": "Allah made the earth easy to live on; people are invited to travel its regions and eat from the provision He brings out of it, and to Him alone they will be raised for the Reckoning. al-Muyassar and al-Sa'di: it points to seeking provision and earning.",
+          "note": "الحساب → 'the Reckoning' (G34)."
+        }
+      ]
+    },
+    {
+      "claimId": "067-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "067-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "067-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to remind the polytheists that Allah brought them into being and gave them hearing, sight and hearts, yet their gratitude is little. al-Sa'di: He calls His servants to thank Him and worship Him alone.",
+          "after": "The Prophet ﷺ is commanded to remind the polytheists that Allah brought them into being and gave them hearing, sight and hearts, yet their gratitude is little. al-Sa'di: He calls His servants to thank Him and worship Him alone.",
+          "note": "أُمر = commanded; 'told' weakens it."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

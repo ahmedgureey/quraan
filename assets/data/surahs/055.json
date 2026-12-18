@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "055",
   "number": 55,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "madani",
   "ayahCount": 78,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
       "so": "Suuradda Ar-Raxmaan waxay ku bilaabanaysaa in Alle Qur'aanka baray, aadanahana baray inuu si cad u hadlo. Waxay tirinaysaa nimcooyinkiisa samada, dhulka, badaha iyo abuurka insiga iyo jinniga, iyadoo jinniga iyo insiga mar walba hor dhigaysa nimcooyinka Rabbigood. Waxay xusaysaa in wax walba dhammaan doonaan, xisaabta, Naarta, iyo labada Jannadood ee kuwa ka cabsada istaagga Rabbigood hortiisa. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الرحمن تبدأ بذكر تعليم الله القرآن، وتعليمه الإنسانَ الإفصاح عمّا في نفسه، وتعدد نعمه في السماء والأرض والبحار وخلق الإنس والجن، مع تكرار تقرير الثقلين بنعم ربهما، وتذكر فناء الخلق والحساب والنار، والجنتين لمن خاف القيام بين يدي ربه. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Ar-Rahman opens with Allah teaching the Qur'an and teaching humans to express themselves clearly. It lists His favours in the sky, the earth, the seas and the creation of humans and jinn, repeatedly confronting jinn and humans with their Lord's favours. It speaks of everything perishing, the reckoning, the Fire, and the two gardens for those who fear standing before their Lord. The selected teachings are not a complete list."
+      "en": "Ar-Rahman opens with Allah teaching the Quran and teaching humans to express themselves clearly. It lists His favours in the sky, the earth, the seas and the creation of humans and jinn, repeatedly confronting jinn and humans with their Lord's favours. It speaks of everything perishing, the reckoning, the Fire, and the two gardens for those who fear standing before their Lord. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -386,9 +386,9 @@
       "type": "derived_guidance",
       "nature": "belief",
       "title": {
-        "so": "Wanaagga abaalkiisu waa wanaag",
+        "so": "Alle wuxuu wanaag ku abaalmariyaa kuwa wanaagga fala",
         "ar": "جزاء المحسن أن يُحسَن إليه",
-        "en": "The reward of good is good"
+        "en": "Allah repays those who do good with good"
       },
       "explanation": {
         "so": "Qofkii wanaag fala, Alle wanaag ayuu ku abaalmariyaa. al-Sacdi: qofkii cibaadada Abuuraha wanaajiyey oo addoomadiisa anfacay.",
@@ -545,9 +545,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:c0dca487ccee164a"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:c0dca487ccee164a"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:c0dca487ccee164a"
+      }
     },
     "history": []
   }

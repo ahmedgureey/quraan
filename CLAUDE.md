@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 11 (AI-assisted content audit) complete; awaiting owner approval. Phase 12 (translation) NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited claim by claim against the cached Tafsir text by AI (CONTENT_VERIFICATION_REPORT.md). Nothing is reviewed by a scholar; every Surah stays `draft`. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 12 (AI-assisted translation review) complete; awaiting owner approval. Phase 13 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited claim by claim by AI (Phase 11), and their Somali and English were reviewed against the Arabic master by AI (Phase 12, TRANSLATION_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft` and every language `translated`. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -116,7 +116,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 
 ## 7. Content and data
 
-- Schema: `DATA_MODEL.md`, currently **v1**. A schema change requires a version bump, a validator update, a fixture update and owner approval.
+- Schema: `DATA_MODEL.md`, currently **v2** (Phase 12: per-language translation records). A schema change requires a version bump, a validator update, a fixture update and owner approval.
 - Content is edited only as JSON in `assets/data/`. Never hard-code content in Dart.
 - After any content or fixture change, run `dart run scripts/validate_content.dart`. Release builds run it with `--production`.
 - `surah_index.json` must stay in sync with the Surah files (the validator checks names, ayah counts, revelation and status).
@@ -221,4 +221,12 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Do not set `under_review`: the status must match a real reviewer's history entry (`R-NN`), and none exists (B-01).
 - Any later change to a Surah's teachings: update its audit record (keep `original`), raise `contentVersion` once, and re-run `content_audit.dart`.
 - Before writing Arabic content, run `dart run tool/research/verse_overlap.dart 4` (needs the cache): no run of 4+ words of Quranic wording. Keep drafting notes out of user-facing text (CONTENT_GUIDELINES §15).
-- Do not start Phase 12 (translation) before the owner approves it.
+- Arabic verse-wording check: `verse_overlap.dart` reads the verses quoted by both al-Sa'di and Ibn Kathir (Phase 12).
+
+## 18. Translation rules (Phase 12)
+
+- Translation status per language lives in `verification.translations.<lang>` (DATA_MODEL.md §5.3): `not_translated → translated → language_reviewed → meaning_reviewed → approved`. AI may set only `translated` (with `aiAssisted: true`). The other steps need a real reviewer's history entry with `language` and `translationStatus`; never write one.
+- `sourceHash` links a translation to the Arabic it was checked against. Run `dart run scripts/translation_link.dart --languages <langs> <from>-<to>` only after the so/en text was actually re-checked against the current Arabic; never to silence `TRANSLATION_SOURCE_CHANGED`. `--list` shows stale links.
+- Any change to so/en text: add the issue (with `before`/`after`) to `content/translation/review/NNN.json`, raise `contentVersion` once, then run `dart run scripts/translation_review.dart` (and `--check`, also a test). Generated: TRANSLATION_VERIFICATION_MATRIX.md, TRANSLATION_ISSUES_LOG.md, `reports/translation/`.
+- Never change the Arabic to fit a translation. Arabic meaning problems stay `open` for the scholar. Terms follow MULTILINGUAL_GLOSSARY.md and `content/translation/glossary.json`.
+- Do not start Phase 13 before the owner approves it.

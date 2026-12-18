@@ -1,0 +1,300 @@
+{
+  "surah": 45,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "045-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "intensity_change",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Jaathiyah waa suurad Makki ah. Waxay tilmaamaysaa calaamadaha Alle ee abuurka, dadka iyo xayawaanka, iyo waxa Alle dadka u sakhiray. Waxay u digaysaa beenaalaha dembiga badan ee aayadaha ka jeedsada ama ku jees jeesa, waxay sheegaysaa Banii Israa'iil iyo kala qaybsankoodii, shareecada Nebiga ﷺ, qofka hawadiisa ilaah ka dhigta, beeninta soo bixidda iyo ummad kasta oo jilba jabsatay Maalinta Xisaabta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Jaathiyah waa suurad Makki ah. Waxay tilmaamaysaa calaamadaha Alle ee abuurka, dadka iyo xayawaanka, iyo waxa Alle dadka u sakhiray. Waxay ku goodinaysaa beenaalaha dembiga badan ee aayadaha ka jeedsada ama ku jees jeesa, waxay sheegaysaa Banii Israa'iil iyo kala qaybsankoodii, shareecada Nebiga ﷺ, qofka hawadiisa ilaah ka dhigta, beeninta soo-bixinta iyo ummad kasta oo jilba jabsatay Maalinta Xisaabta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "تتوعد = threatens (G §5), not \"warns\". البعث → soo-bixinta (G35)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "intensity_change",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Jathiyah is a Makkan Surah. It points to Allah's signs in creation, in people and in animals, and to what He has made to serve people. It warns the sinful liar who turns from or mocks the verses, tells of the Children of Israel and their divisions, the clear way given to the Prophet ﷺ, the one who takes his desire as his god, the denial of resurrection, and every nation kneeling on the Day of Reckoning. The selected teachings are not a complete list.",
+          "after": "Al-Jathiyah is a Makkan Surah. It points to Allah's signs in creation, in people and in animals, and to what He has made to serve people. It threatens the sinful liar who turns from or mocks the verses, tells of the Children of Israel and their divisions, the revealed law on which the Prophet ﷺ was set, the one who takes his desire as his god, the denial of resurrection, and every nation kneeling on the Day of Reckoning. The selected teachings are not a complete list.",
+          "note": "تتوعد = threatens, not \"warns\". الشريعة = revealed law."
+        }
+      ]
+    },
+    {
+      "claimId": "045-c01",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu mu'miniinta u sheego inay dhaafaan kuwa dhibaya ee aan rajayn maalmaha Alle; Alle ayaa qolo kasta ku abaalmarin doona waxay kasbadeen. al-Sacdi: Alle wuxuu mu'miniinta faray akhlaaq wanaagsan iyo samir. Ibn Kathiir: tani waxay ahayd bilowgii Islaamka; markii dambe, markii mushrikiintu ku adkaysteen cadaawadda, mu'miniinta waxaa loo sharciyeeyay jihaad.",
+          "after": "Nebiga ﷺ waxaa la faray inuu mu'miniinta u sheego inay dhaafaan kuwa dhibaya ee aan rajayn maalmaha Alle; Alle ayaa qolo kasta ku abaalmarin doona waxay kasbadeen. al-Sacdi: Alle wuxuu mu'miniinta faray akhlaaq wanaagsan iyo samir. Ibn Kathiir: tani waxay ahayd bilowgii Islaamka; markii dambe, markii mushrikiintu ku adkaysteen madax-adayggooda, mu'miniinta waxaa loo sharciyeeyay jihaad.",
+          "note": "العناد = obstinacy, not enmity."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to tell the believers to overlook those who harm them and do not hope for Allah's days; Allah will repay every people for what they earned. al-Sa'di: Allah commands the believers to good character and patience. Ibn Kathir: this was at the beginning of Islam; later, when the polytheists persisted in hostility, fighting was prescribed for the believers.",
+          "after": "The Prophet ﷺ was commanded to tell the believers to overlook those who harm them and do not hope for Allah's days; Allah will repay every people for what they earned. al-Sa'di: Allah commands the believers to good character and patience. Ibn Kathir: this was at the beginning of Islam; later, when the polytheists persisted in obstinacy, striving (jihad) was prescribed for the believers.",
+          "note": "أُمر = commanded. Arabic uses الجهاد (G71: translate the word used); العناد = obstinacy."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "045-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah has made all that is in the heavens and the earth serve people, out of His bounty; in this are signs for those who reflect. al-Muyassar: so worship Him alone and set up no partner.",
+          "after": "Allah has made all that is in the heavens and the earth serve people, out of His bounty; people who reflect find signs in this. al-Muyassar: so worship Him alone and set up no partner.",
+          "note": "Read as a translation of the verse; rephrased."
+        }
+      ]
+    },
+    {
+      "claimId": "045-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Raacidda shareecada, ka fogaanshaha hawada",
+          "after": "Raacidda shareecada iyo ka fogaanshaha hawada",
+          "note": "Comma replaced by \"iyo\"."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "misleading"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "In al-Muyassar's sentence the masculine pronoun of حكمه may refer to Allah or the Prophet ﷺ, while Somali and English say \"its\" (the Sharia's). A human should confirm the referent."
+        }
+      ]
+    },
+    {
+      "claimId": "045-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "045-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "045-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: kala qaybsanka xaasidnimo darteed",
+          "after": "Digniin: kala qaybsanka xadgudub darteed",
+          "note": "بغيًا = transgression; Somali said envy."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against division out of rivalry",
+          "after": "Warning against division out of transgression",
+          "note": "بغيًا = transgression, not rivalry."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "misleading"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Banii Israa'iil kuma kala qaybsamin ilaa xaqa loo caddeeyey kadib, waxaana u horseeday xadgudub iyo raadinta madaxnimo. al-Muyassar: tani waa digniin ummaddan in ay jidkooda raacdo.",
+          "after": "Banii Israa'iil kuma kala qaybsamin ilaa ay xaqa garteen oo xujadu ku oogantay kadib, waxaana u horseeday xadgudub iyo raadinta madaxnimo. al-Muyassar: tani waa digniin ummaddan uga digaysa inay jidkooda raacdo.",
+          "note": "Dropped \"the proof was established against them\"; the al-Muyassar sentence read as urging the community to follow their path."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Children of Israel divided only after the truth had been made clear to them, out of rivalry and the desire for leadership. al-Muyassar: this warns this community against following their path.",
+          "after": "The Children of Israel divided only after they had come to know the truth and the proof had been established against them, out of transgression and the desire for leadership. al-Muyassar: this warns this community against following their path.",
+          "note": "Dropped \"the proof was established\"; بغيًا = transgression."
+        }
+      ]
+    },
+    {
+      "claimId": "045-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ehlu-naarka waxaa loo sheegi doonaa in cadaabkoodu ka dhashay inay aayadaha Alle ku jees jeeseen, nolosha adduunkuna khiyaamaysay.",
+          "after": "Dadka Naarta waxaa loo sheegi doonaa in cadaabkoodu ka dhashay inay aayadaha Alle ku jees jeeseen, nolosha adduunkuna ay khiyaamaysay.",
+          "note": "\"Ehlu-naarka\" → \"Dadka Naarta\" (النار → Naarta; avoid Ehlu- forms)."
+        }
+      ]
+    },
+    {
+      "claimId": "045-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: beeninta soo bixidda iyadoo mala la raacayo",
+          "after": "Digniin: beeninta soo-bixinta iyadoo mala la raacayo",
+          "note": "البعث → soo-bixinta (G35)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Kuwa diiday soo bixidda waxay yidhaahdeen nolosha adduunka ayaa keliya jirta; aqoon uma laha, mala keliya ayay raacaan. al-Mukhtasar: maluhu xaqa waxba kama taro.",
+          "after": "Kuwa diiday soo-bixinta waxay yidhaahdeen nolosha adduunka ayaa keliya jirta; aqoon uma laha, mala keliya ayay raacaan. al-Mukhtasar: maluhu xaqa waxba kama taro.",
+          "note": "البعث → soo-bixinta (G35)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The deniers of resurrection claimed there is only this worldly life; they have no knowledge, only conjecture. al-Mukhtasar: conjecture is of no avail against the truth.",
+          "after": "The deniers of resurrection claimed there is only this worldly life; they have no knowledge and follow only conjecture. al-Mukhtasar: conjecture is of no avail against the truth.",
+          "note": "Arabic: يتبعون الظن."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

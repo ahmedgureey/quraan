@@ -189,6 +189,8 @@ final class ContentValidator {
           ? 'INVALID_CLASSIFICATION'
           : where.endsWith('.status') || where.contains('.translations.')
           ? 'INVALID_VERIFICATION_STATE'
+          : e.message.startsWith('unknown language key')
+          ? 'INVALID_LOCALIZATION_KEY'
           : e.message == 'missing required field'
           ? 'MISSING_FIELD'
           : 'INVALID_FIELD';
@@ -369,15 +371,6 @@ final class ContentValidator {
           '$file.verification',
           'reviewedBy/reviewedAt required',
         );
-      }
-      for (final e in v.translations.entries) {
-        if (!e.value.isVerified) {
-          _error(
-            'TRANSLATION_NOT_VERIFIED',
-            '$file.verification.translations.${e.key.code}',
-            'is ${e.value.json}',
-          );
-        }
       }
       if (surah.overview.references.isEmpty) {
         _error(
@@ -563,13 +556,14 @@ final class ContentValidator {
       final languageRole =
           e.role == ReviewerRole.translator ||
           e.role == ReviewerRole.languageReviewer;
-      if (languageRole != (e.language != null)) {
+      if (languageRole && e.language == null) {
         _error(
           'INVALID_FIELD',
           '$where.language',
-          'translation steps (and only they) name a language',
+          'translation and language-review steps must name a language',
         );
       }
+      if (e.language != null) _checkLanguageStep(e, where);
     }
 
     // The latest Surah-level step must match the current status.
@@ -579,7 +573,7 @@ final class ContentValidator {
         'STATUS_HISTORY_MISMATCH',
         '$at.status',
         'status is ${v.status.json}, last review step says '
-            '${surahSteps.last.status.json}',
+            '${surahSteps.last.status!.json}',
       );
     }
     if (v.status == VerificationStatus.revisionRequired && surahSteps.isEmpty) {
@@ -590,34 +584,107 @@ final class ContentValidator {
       );
     }
 
-    // Per-language translation review.
+    // Per-language translation records (DATA_MODEL.md §5.1).
+    final canonical = canonicalHash(raw);
     for (final l in AppLanguage.values) {
       final steps = [...v.history.where((e) => e.language == l)];
-      final status = v.translations[l]!;
+      final t = v.translations[l]!;
+      final status = t.status;
       final where = '$at.translations.${l.code}';
-      if (steps.isNotEmpty && steps.last.status != status) {
+      if (steps.isNotEmpty && steps.last.translationStatus != status) {
         _error(
           'STATUS_HISTORY_MISMATCH',
           where,
-          'is ${status.json}, last review step says ${steps.last.status.json}',
+          'is ${status.json}, last review step says '
+              '${steps.last.translationStatus?.json}',
         );
       }
-      if (status.isVerified) {
-        final approval = steps.lastWhereOrNull((e) => e.status.isVerified);
+      if (status.isHumanReviewed && steps.isEmpty) {
+        _error(
+          'MISSING_APPROVAL_RECORD',
+          where,
+          '${status.json} needs a review entry for this language',
+        );
+      }
+      final missing = _missingTexts(surah, l);
+      final hasText = surah.contentStatus != ContentStatus.pending;
+      if (status != TranslationStatus.notTranslated && missing > 0) {
+        _error(
+          'TRANSLATION_STATUS',
+          where,
+          'is ${status.json} but $missing text(s) are missing in ${l.code}',
+        );
+      } else if (status == TranslationStatus.notTranslated &&
+          missing == 0 &&
+          hasText) {
+        _warn(
+          'TRANSLATION_STATUS',
+          where,
+          'every text is present; status should be translated',
+        );
+      }
+      if (status != TranslationStatus.notTranslated) {
+        if (t.sourceHash == null || t.sourceContentVersion == null) {
+          _error(
+            'MISSING_FIELD',
+            where,
+            'sourceContentVersion and sourceHash link the translation to '
+                'the Arabic it was made from',
+          );
+        } else {
+          if (t.sourceContentVersion! < 1 ||
+              t.sourceContentVersion! > version) {
+            _error(
+              'INCONSISTENT_VERSION',
+              '$where.sourceContentVersion',
+              'v${t.sourceContentVersion} does not exist (current is v$version)',
+            );
+          }
+          if (t.sourceHash != canonical) {
+            final message =
+                'the Arabic content changed after this text was '
+                '${status.isHumanReviewed ? 'reviewed' : 'translated'} '
+                '(v${t.sourceContentVersion}); retranslate or re-review';
+            if (status.isHumanReviewed || _production) {
+              _error('TRANSLATION_SOURCE_CHANGED', where, message);
+            } else {
+              _warn('TRANSLATION_SOURCE_CHANGED', where, message);
+            }
+          }
+        }
+      }
+      if (status.isApproved) {
+        final approval = steps.lastWhereOrNull(
+          (e) => e.translationStatus == TranslationStatus.approved,
+        );
+        bool reviewedAt(TranslationStatus s) => steps.any(
+          (e) => e.translationStatus == s && e.contentVersion == version,
+        );
         if (approval == null) {
           _error(
             'MISSING_APPROVAL_RECORD',
             where,
-            'verified translation has no review entry for this language',
+            'approved translation has no approval entry for this language',
           );
         } else if (approval.contentVersion != version) {
           _error(
             'APPROVAL_OUTDATED',
             where,
-            'translation was reviewed for v${approval.contentVersion}, '
+            'translation was approved for v${approval.contentVersion}, '
                 'content is now v$version',
           );
+        } else if (!reviewedAt(TranslationStatus.languageReviewed) ||
+            !reviewedAt(TranslationStatus.meaningReviewed)) {
+          _error(
+            'MISSING_APPROVAL_RECORD',
+            where,
+            'approval needs a language review and a meaning review of '
+                'v$version',
+          );
         }
+      }
+      if ((_production || v.status.isVerified) && !status.isApproved) {
+        _error('TRANSLATION_NOT_APPROVED', where, 'is ${status.json}');
       }
     }
 
@@ -663,7 +730,7 @@ final class ContentValidator {
     }
     final approval = surahSteps.lastWhereOrNull(
       (e) =>
-          e.status.isVerified &&
+          (e.status?.isVerified ?? false) &&
           e.role == ReviewerRole.scholar &&
           e.reviewerId == v.reviewedBy &&
           e.date == v.reviewedAt &&
@@ -733,7 +800,9 @@ final class ContentValidator {
       );
     }
     if (surah.status.isVerified ||
-        surah.verification.translations.values.any((s) => s.isVerified)) {
+        surah.verification.translations.values.any(
+          (t) => t.status.isHumanReviewed,
+        )) {
       _error(
         'INVALID_VERIFICATION_STATE',
         '$file.verification',
@@ -972,6 +1041,7 @@ final class ContentValidator {
   void _checkText(LocalizedText text, String at, VerificationStatus status) {
     final strictTranslations = _production || status.isVerified;
     _checkTranslations(text, at, strict: strictTranslations);
+    _checkScript(text, at);
 
     for (final l in AppLanguage.values) {
       final value = text.of(l);
@@ -1000,6 +1070,87 @@ final class ContentValidator {
       }
     }
   }
+
+  /// Who may record each language step (CONTENT_VERIFICATION_WORKFLOW.md
+  /// §14): only people; AI and scripts never write history.
+  void _checkLanguageStep(ReviewEvent e, String where) {
+    final allowed = switch (e.translationStatus!) {
+      TranslationStatus.notTranslated => const <ReviewerRole>{},
+      TranslationStatus.translated => const {ReviewerRole.translator},
+      TranslationStatus.languageReviewed => const {
+        ReviewerRole.languageReviewer,
+      },
+      TranslationStatus.meaningReviewed || TranslationStatus.approved => const {
+        ReviewerRole.languageReviewer,
+        ReviewerRole.scholar,
+      },
+    };
+    if (!allowed.contains(e.role)) {
+      _error(
+        'TRANSLATION_ROLE',
+        '$where.role',
+        '${e.role.json} cannot record ${e.translationStatus!.json}',
+      );
+    }
+  }
+
+  int _missingTexts(Surah surah, AppLanguage l) {
+    final texts = [
+      surah.overview.text,
+      for (final t in [...surah.commands, ...surah.prohibitions]) ...[
+        t.title,
+        t.explanation,
+      ],
+    ];
+    return texts.where((x) => x.of(l) == null).length;
+  }
+
+  /// Script and character integrity of one language value (Phase 12).
+  void _checkScript(LocalizedText text, String at) {
+    for (final l in AppLanguage.values) {
+      final value = text.of(l);
+      if (value == null) continue;
+      final where = '$at.${l.code}';
+      if (_brokenChars.hasMatch(value)) {
+        _error(
+          'TEXT_INTEGRITY',
+          where,
+          'replacement or bidi control characters (never reverse text by '
+              'hand; layout direction comes from the locale)',
+        );
+      }
+      final arabicLetters = _arabicLetter.allMatches(value).length;
+      if (l == AppLanguage.ar) {
+        if (arabicLetters == 0 || _latinWord.hasMatch(value)) {
+          _error(
+            'TEXT_INTEGRITY',
+            where,
+            'Arabic text must be in Arabic script without Latin words',
+          );
+        }
+      } else if (_arabicWord.hasMatch(value)) {
+        _error(
+          'TEXT_INTEGRITY',
+          where,
+          '${l.code} text contains Arabic-script words (only ﷺ is allowed)',
+        );
+      }
+    }
+    final so = text.so, en = text.en, ar = text.ar;
+    if (so != null && en != null && so.length > 20 && so == en) {
+      _warn('UNTRANSLATED_TEXT', '$at.so', 'identical to the English text');
+    }
+    for (final (code, value) in [('so', so), ('en', en)]) {
+      if (value != null && value == ar) {
+        _error('UNTRANSLATED_TEXT', '$at.$code', 'identical to the Arabic');
+      }
+    }
+  }
+
+  static final _brokenChars = RegExp('[\uFFFD\u202A-\u202E\u2066-\u2069]');
+  static final _arabicLetter = RegExp('[\u0621-\u064A]');
+  static final _arabicWord = RegExp('[\u0621-\u064A]{2,}');
+  static final _latinWord = RegExp('[A-Za-z]{2,}');
 
   void _checkTranslations(
     LocalizedText text,

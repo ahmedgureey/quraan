@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "085",
   "number": 85,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 22,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Al-Buruuj waa suurad Makki ah. Waxay ka warramaysaa kuwii godadka qoday oo mu'miniinta dab ku gubay iimaankooda dartiis, waxayna sheegaysaa in kuwa mu'miniinta dhibay oo aan toobad keenin cadaab u sugan yahay, mu'miniintana Janno. Waxay xusaysaa qabashada adag ee Alle, dambi dhaafkiisa iyo jacaylkiisa, iyo in Qur'aanku ku jiro Looxa la dhawray. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Al-Buruuj waa suurad Makki ah. Waxay ka warramaysaa kuwii godadka qoday oo mu'miniinta dab ku gubay iimaankooda dartiis, waxayna sheegaysaa in kuwa mu'miniinta dhibay oo aan toobad keenin cadaab u sugan yahay, mu'miniintana Janno. Waxay xusaysaa qabashada adag ee Alle, dambi-dhaafkiisa iyo jacaylkiisa, iyo in Qur'aanku ku jiro Looxa la dhawray. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة البروج سورة مكية. تذكر أصحاب الأخدود الذين أحرقوا المؤمنين لإيمانهم، وأن من فتن المؤمنين ثم لم يتب فله العذاب، وللمؤمنين الجنة، وتذكر شدة بطش الله ومغفرته ومحبته، وأن القرآن في لوح محفوظ. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Al-Buruj is a Makkan Surah. It tells of the people of the ditch who burned believers for their faith, and states that those who persecute believers and do not repent face punishment, while believers have Paradise. It mentions Allah's severe seizing, His forgiveness and love, and that the Qur'an is in a Preserved Tablet. The selected teachings are not a complete list."
+      "en": "Al-Buruj is a Makkan Surah. It tells of the people of the ditch who burned believers for their faith, and states that those who persecute believers and do not repent face punishment, while believers have Paradise. It mentions Allah's severe seizing, His forgiveness and love, and that the Quran is in a Preserved Tablet. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -171,14 +171,14 @@
       "type": "derived_guidance",
       "nature": "belief",
       "title": {
-        "so": "Alle waa u dambi dhaafe kuwa toobad keena, wuuna jecel yahay awliyadiisa",
+        "so": "Alle waa u dambi-dhaafe kuwa toobad keena, wuuna jecel yahay awliyadiisa",
         "ar": "الله يغفر لمن تاب ويحب أولياءه",
         "en": "Allah forgives those who repent and loves His allies"
       },
       "explanation": {
-        "so": "Alle waa u dambi dhaafe addoomihiisa toobad keena, wuuna jecel yahay awliyadiisa ka cabsada. al-Sacdi: wuxuu dhaafaa dembiyada oo dhan qofkii toobad keena, wuuna cafiyaa qofkii dambi dhaaf weydiista.",
+        "so": "Alle waa u dambi-dhaafe addoomihiisa toobad keena, wuuna jecel yahay awliyadiisa Alle ka cabsada. al-Sacdi: wuxuu dhaafaa dambiyada oo dhan qofkii toobad keena, wuuna cafiyaa qofkii dambi-dhaaf weydiista oo u soo noqda.",
         "ar": "الله غفور لذنوب من تاب من عباده، ويحب أولياءه من المتقين، وقال السعدي: يغفر الذنوب جميعها لمن تاب، ويعفو عمن استغفره وأناب.",
-        "en": "Allah forgives the sins of those of His servants who repent and loves His God-fearing allies. al-Sa'di: He forgives all sins for whoever repents and pardons whoever seeks His forgiveness."
+        "en": "Allah forgives the sins of those of His servants who repent and loves His allies who are mindful of Him. al-Sa'di: He forgives all sins for whoever repents and pardons whoever seeks His forgiveness and turns back to Him."
       },
       "verses": [
         {
@@ -382,9 +382,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:5cd6a1accdebba62"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:5cd6a1accdebba62"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:5cd6a1accdebba62"
+      }
     },
     "history": []
   }

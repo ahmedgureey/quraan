@@ -1,0 +1,634 @@
+{
+  "surah": 7,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "007-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation",
+            "spelling",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Acraaf waa suurad Makki ah. Waxay ku amraysaa raacidda waxa Alle soo dejiyey, waxayna sheegaysaa qisadii Aadam iyo Iblīs iyo digniinta Shaydaanka ee \"Bani Aadamow\". Waxay muujinaysaa muuqaallada aakhiro iyo dadka Al-Acraaf, waxayna ka sheekaynaysaa nebiyadii Nuux, Huud, Saalix, Luud, Shucayb iyo Muuse, iyo sida Alle ula dhaqmo qoomamka beeniya. Waxay ku dhammaanaysaa magacyada Alle ee wanaagsan, anshaxa la-dhaqanka dadka, dhegaysiga Qur'aanka iyo xusidda Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Acraaf waa suurad Makki ah. Waxay ku amraysaa raacidda waxa Alle soo dejiyey, waxayna sheegaysaa qisadii Aadam iyo Ibliis iyo sida Bani Aadam looga digay Shaydaanka. Waxay muujinaysaa muuqaallada aakhirada iyo dadka Al-Acraaf, waxayna ka sheekaynaysaa nebiyadii Nuux, Huud, Saalix, Luud, Shucayb iyo Muuse, iyo sida Alle ula dhaqmo qoomamka beeniya. Waxay ku dhammaanaysaa magacyada Alle ee wanaagsan, anshaxa la-dhaqanka dadka, dhegaysiga Qur'aanka iyo xusidda Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Somali read as \"Satan's warning\"; Arabic: warning the children of Adam against Satan. \"Iblīs\" → Ibliis (G14, no macron). G30 form."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "omitted_qualification",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-A'raf is a Makkan Surah. It commands following what Allah revealed, tells of Adam and Iblis with the warnings to the \"children of Adam\", describes scenes of the Hereafter and the people of al-A'raf, recounts Nuh, Hud, Salih, Lut, Shu'ayb and Musa, and shows Allah's way with nations that deny. It closes with Allah's beautiful names, conduct with people, listening to the Quran and remembrance of Allah. The selected teachings are not a complete list.",
+          "after": "Al-A'raf is a Makkan Surah. It commands following what Allah revealed, tells of Adam and Iblis and the warning to the children of Adam against Satan, describes scenes of the Hereafter and the people of al-A'raf, recounts Noah, Hud, Salih, Lut, Shu'ayb and Moses, and shows Allah's way with nations that deny. It closes with Allah's beautiful names, conduct with people, listening to the Quran and remembrance of Allah. The selected teachings are not a complete list.",
+          "note": "\"against Satan\" (من الشيطان) was missing; English prophet names per glossary §1."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-A'raf is a Makkan Surah. It commands following what Allah revealed, tells of Adam and Iblis and the warning to the children of Adam against Satan, describes scenes of the Hereafter and the people of al-A'raf, recounts Noah, Hud, Salih, Lut, Shu'ayb and Moses, and shows Allah's way with nations that deny. It closes with Allah's beautiful names, conduct with people, listening to the Quran and remembrance of Allah. The selected teachings are not a complete list.",
+          "after": "Al-A'raf is a Makkan Surah. It commands following what Allah revealed, tells of Adam and Iblis and the warning to the children of Adam against Satan, describes scenes of the Hereafter and the people of al-A'raf, recounts Noah, Hud, Salih, Lot, Shu'ayb and Moses, and shows Allah's way with nations that deny. It closes with Allah's beautiful names, conduct with people, listening to the Quran and remembrance of Allah. The selected teachings are not a complete list.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "007-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "007-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The garment of piety is best",
+          "after": "The garment of mindfulness of Allah is best",
+          "note": "التقوى → mindfulness of Allah (G62)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah gave people clothing to cover themselves and clothing for adornment, but the garment of piety — doing what He commands and avoiding what He forbids — is better.",
+          "after": "Allah gave people clothing to cover themselves and clothing for adornment, but the garment of mindfulness of Allah (taqwa) — doing what He commands and avoiding what He forbids — is better.",
+          "note": "التقوى (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "007-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qurxinta salaadda iyo cunista waxyaabaha wanaagsan",
+          "after": "Isqurxinta marka la tukanayo iyo cunista waxyaabaha wanaagsan",
+          "note": "\"Qurxinta salaadda\" meant beautifying the prayer; Arabic: taking adornment at prayer."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dressing well for prayer and enjoying good things",
+          "after": "Dressing well for prayer and eating good things",
+          "note": "Arabic الأكل (eating)."
+        }
+      ]
+    },
+    {
+      "claimId": "007-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay Rabbigood u baryaan si is-hoosaysiin iyo qarsoodi ah, daacad u ah, iyagoo ka cabsanaya ciqaabtiisa oo rajaynaya abaalkiisa; Alle ma jecla kuwa ku xadgudba baryada.",
+          "after": "Mu'miniinta waxaa la faray inay Rabbigood u baryaan si is-hoosaysiin iyo qarsoodi ah, iyagoo daacad ah, iyagoo ka cabsanaya ciqaabtiisa oo rajaynaya abaalkiisa; Alle ma jecla kuwa ku xadgudba baryada.",
+          "note": "Agreement of \"sincerely\"."
+        }
+      ]
+    },
+    {
+      "claimId": "007-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Messenger ﷺ is told to announce that he is Allah's Messenger to all people, and people are commanded to believe in him and follow him so that they may be guided.",
+          "after": "The Messenger ﷺ is commanded to announce that he is Allah's Messenger to all people, and people are commanded to believe in him and follow him so that they may be guided.",
+          "note": "أُمر = commanded."
+        }
+      ]
+    },
+    {
+      "claimId": "007-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Baryida Alle magacyadiisa wanaagsan",
+          "after": "Ku baryida Alle magacyadiisa wanaagsan",
+          "note": "Missing \"ku\"."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuxuu leeyahay magacyo wanaagsan; waxaa la faray in lagu baryo, loona daayo kuwa ka leexda xaqa magacyadiisa.",
+          "after": "Alle wuxuu leeyahay magacyada ugu wanaagsan; waxaa la faray in lagu baryo, loona daayo kuwa ka leexda xaqa magacyadiisa.",
+          "note": "الحسنى = most beautiful."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "007-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Cafis, farista wanaagga iyo iska-jeedinta jaahiliinta",
+          "after": "Cafis, faridda wanaagga iyo iska-jeedinta jaahiliinta",
+          "note": "G70 term."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Rasuulka ﷺ waxaa la faray inuu dadka ka aqbalo waxa u fudud, faro wanaagga, kana jeesto jaahiliinta; al-Muyassar: isaga iyo ummaddiisaba.",
+          "after": "Rasuulka ﷺ waxaa la faray inuu dadka ka aqbalo waxa u fudud, faro wanaagga, kana jeesto jaahiliinta; al-Muyassar wuxuu sheegay inay khusayso isaga iyo ummaddiisaba.",
+          "note": "Telegraphic attribution rewritten as a sentence."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Messenger ﷺ is commanded to accept from people what comes easily to them, to enjoin what is good and to turn away from the ignorant; al-Muyassar: he and his community.",
+          "after": "The Messenger ﷺ is commanded to accept from people what comes easily to them, to enjoin what is good and to turn away from the ignorant; al-Muyassar says this applies to him and his community.",
+          "note": "Telegraphic attribution rewritten as a sentence."
+        }
+      ]
+    },
+    {
+      "claimId": "007-c08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The mindful, when touched by a whisper from Satan, remember Allah, repent and see clearly again.",
+          "after": "The mindful, when touched by a whisper from Satan, remember Allah, repent and see the truth.",
+          "note": "أبصروا الحق."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 6 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "007-c09",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "007-c10",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Messenger ﷺ is commanded to remember his Lord within himself, humbly and in awe, in a moderate voice, morning and evening, and not to be among the heedless.",
+          "after": "The Messenger ﷺ is commanded to remember his Lord within himself, humbly and in fear, in a moderate voice, morning and evening, and not to be among the heedless.",
+          "note": "خيفة → fear."
+        }
+      ]
+    },
+    {
+      "claimId": "007-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dadka waxaa loo diiday inay raacaan awliyo kale — shayaadiin ama culimo xun — iyagoo ka tagaya waxa Alle soo dejiyey.",
+          "after": "Dadka waxaa laga reebay inay raacaan awliyo kale — shayaadiin ama culimo xun — iyagoo ka tagaya waxa Alle soo dejiyey.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "007-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ha u oggolaanina Shaydaanka inuu idin khiyaaneeyo",
+          "after": "Digniin ka dhan ah fitnada Shaydaanka",
+          "note": "Translations followed the type, not the Arabic title (التحذير من فتنة الشيطان)."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Do not let Satan deceive you",
+          "after": "Warning against Satan's temptation",
+          "note": "Translations followed the type, not the Arabic title."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Type is explicit_prohibition and the explanation says نُهي, but the Arabic title says التحذير (warning). Scholar to decide title or type."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Bani Aadam waxaa loo diiday inuu Shaydaanku khiyaaneeyo isagoo macsiyadda u qurxinaya, sidii uu u khiyaaneeyey waalidkood Aadam iyo Xaawa.",
+          "after": "Bani Aadam waxaa laga reebay inay u oggolaadaan in Shaydaanku khiyaaneeyo isagoo macsiyadda u qurxinaya, sidii uu u khiyaaneeyey waalidkood Aadam iyo Xaawa.",
+          "note": "نُهي → laga reebay; subject agreement."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The children of Adam are warned not to let Satan deceive them by making sin attractive, as he deceived their parents Adam and Hawwa.",
+          "after": "The children of Adam are forbidden to let Satan deceive them by making sin attractive, as he deceived their parents Adam and Eve.",
+          "note": "نُهي = forbidden, not warned; English name form."
+        }
+      ]
+    },
+    {
+      "claimId": "007-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Waxaa la diiday in laga gudbo dhexdhexaadnimada cunista iyo cabbitaanka; Alle ma jecla kuwa xad-dhaafa.",
+          "after": "Waxaa laga reebay in laga gudbo dhexdhexaadnimada cunista iyo cabbitaanka; Alle ma jecla kuwa xad-dhaafa.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "007-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "007-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Waxaa la diiday in dhulka lagu fasaadiyo macsiyado kadib markii Alle ku hagaajiyey diritaanka rasuullada.",
+          "after": "Waxaa laga reebay in dhulka lagu fasaadiyo macsiyadaha kadib markii Alle ku hagaajiyey diritaanka rasuullada.",
+          "note": "نُهي → laga reebay."
+        }
+      ]
+    },
+    {
+      "claimId": "007-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: beeninta iyo macsiyaddu waxay keenaan halaag",
+          "after": "Digniin ka dhan ah beeninta iyo macsiyadda",
+          "note": "Title added \"bring ruin\"; Arabic title only warns against denial and sins."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning: denial and sin bring ruin",
+          "after": "Warning against denial and sin",
+          "note": "Title added \"bring ruin\"."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Haddii dadka magaalooyinku rumayn lahaayeen oo taqwo yeelan lahaayeen, barako ayaa u furmi lahayd; laakiin way beeniyeen, waxaana lagu qabtay dembiyadooda.",
+          "after": "Haddii dadka magaalooyinku rumayn lahaayeen oo taqwo yeelan lahaayeen, barako ayaa u furmi lahayd; laakiin way beeniyeen, waxaana lagu qabtay dambiyadooda.",
+          "note": "Glossary spelling dambi."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Had the people of the towns believed and been mindful, blessings would have opened to them; but they denied and were seized for their sins.",
+          "after": "Had the people of the towns believed and been mindful of Allah, blessings would have opened to them; but they denied and were seized for their sins.",
+          "note": "اتقوا (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "007-p07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa nicmooyinka lagu sii daayo iyagoo beeninaya waa la sii jiidayaa; cidna kama nabad gasho qorshaha Alle marka laga reebo kuwa khasaaray.",
+          "after": "Kuwa nicmooyinka lagu sii daayo iyagoo beeninaya waa la sii jiidayaa; cidna kuma kadsoomo inay ka nabad-gasho sii-jiidista Alle iyo ciqaabtiisa, marka laga reebo kuwa khasaaray.",
+          "note": "Arabic: none is deluded into feeling safe from Allah's drawing-on and punishment except the losers."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Those given respite and blessings while denying are being led on; none feels safe from Allah's plan except the losers.",
+          "after": "Those given respite and blessings while denying are being led on; none is deluded into feeling safe from Allah's gradual drawing-on and His punishment except the losers.",
+          "note": "Arabic: لا يغترّ بالأمن من استدراج الله وعقوبته."
+        }
+      ]
+    },
+    {
+      "claimId": "007-p08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Jinni iyo insi badan ayaa leh qalbiyo aan wax ku garanayn, indho aan wax ku arkayn iyo dhego aan wax ku maqlayn; waxay la mid yihiin xoolaha ama ka sii lumay — kuwaasi waa kuwa halmaamay.",
+          "after": "Jinni iyo insi badan uma isticmaalaan qalbiyadooda garashada, indhahooda aragga, dhegahoodana maqalka; waxay la mid yihiin xoolaha, xitaa way ka sii lumsan yihiin, kuwaasina waa kuwa halmaamay.",
+          "note": "Read as a verse translation; paraphrased. \"or further astray\" → \"even more astray\" (بل)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Many jinn and humans have hearts they do not understand with, eyes they do not see with and ears they do not hear with; they are like cattle or further astray — they are the heedless.",
+          "after": "Many jinn and humans do not use their hearts to understand, their eyes to see or their ears to hear; they are like cattle, even more astray, and they are the heedless.",
+          "note": "Read as a verse translation; paraphrased. بل = even, not \"or\"."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic repeats the verse wording almost verbatim (قلوب لا يفقهون بها ... أولئك هم الغافلون). Not changed; needs rephrasing."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

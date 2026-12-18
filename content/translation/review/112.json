@@ -1,0 +1,86 @@
+{
+  "surah": 112,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "112-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "112-c01",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Caddaynta kelinimada Alle oo laga hubo",
+          "after": "Caddaynta kelinimada Alle iyadoo la hubo lana garanayo",
+          "note": "Arabic: with certainty and knowledge (عن يقين ومعرفة); \"knowledge\" was missing."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Declaring Allah's oneness with conviction",
+          "after": "Declaring Allah's oneness with certainty and understanding",
+          "note": "\"and knowledge\" (ومعرفة) was missing."
+        }
+      ]
+    },
+    {
+      "claimId": "112-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "112-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "112-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": [
+    "112-c01 is unresolved (explicit_command addressed to the Messenger ﷺ). Translations keep \"a direct command to the Messenger ﷺ\" and do not widen it to every believer."
+  ]
+}

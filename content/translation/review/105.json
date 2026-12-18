@@ -1,0 +1,89 @@
+{
+  "surah": 105,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "105-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "105-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu difaacaa Gurigiisa; awooddiisa iyo naxariistiisa",
+          "after": "Alle wuxuu difaacaa Gurigiisa, awooddiisana wuu muujiyaa",
+          "note": "Arabic title: protects His House and shows His power; \"mercy\" was added and \"shows\" dropped."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Waxa Alle ku sameeyey ciidankii maroodiga ee doonayey inay Kacbada dumiyaan wuxuu tilmaamayaa awoodda Alle iyo weynidiisa, naxariistiisa addoomihiisa, tawxiidkiisa iyo run ahaanshaha Rasuulkiisa. al-Sacdi: waxay dhacday sannadkii Nebiga ﷺ dhashay, waxayna ka mid noqotay horudhacyada risaaladiisa.",
+          "after": "Waxa Alle ku sameeyey ciidankii maroodiga ee doonayey inay Kacbada dumiyaan wuxuu tilmaamayaa awoodda Alle iyo weynidiisa, naxariistiisa addoomihiisa, tawxiidkiisa iyo run ahaanshaha Rasuulkiisa. al-Sacdi: waxay dhacday sannadkii Rasuulka Alle ﷺ dhashay, waxayna ka mid noqotay horudhacyada risaaladiisa.",
+          "note": "رسول الله → Rasuulka Alle (G18)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "What Allah did to the army of the elephant when they sought to destroy the Ka'bah is a sign of His power and greatness, His mercy to His servants, His oneness and His Messenger's truthfulness. al-Sa'di: it happened in the year the Prophet ﷺ was born and was among the forerunners of his mission.",
+          "after": "What Allah did to the army of the elephant when they sought to destroy the Ka'bah is a sign of His power and greatness, His mercy to His servants, His oneness and His Messenger's truthfulness. al-Sa'di: it happened in the year the Messenger of Allah ﷺ was born and was among the forerunners of his mission.",
+          "note": "رسول الله → the Messenger of Allah (G18)."
+        }
+      ]
+    },
+    {
+      "claimId": "105-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah brought to nothing the plan of those who sought to destroy the Ka'bah; they gained nothing of what they hoped for. al-Sa'di: Allah spared people their evil and turned their plot back on them.",
+          "after": "Allah brought to nothing the plan of those who sought to destroy the Ka'bah; they gained nothing of what they hoped for. al-Sa'di: Allah warded off their evil and turned their plot back on them.",
+          "note": "\"people\" was not in the Arabic (كفى الله شرهم)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

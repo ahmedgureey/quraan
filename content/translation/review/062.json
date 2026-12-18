@@ -1,0 +1,165 @@
+{
+  "surah": 62,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "062-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Jumu'ah is a Madinan Surah. It recalls Allah's favour in sending a messenger who recites His verses, purifies and teaches the Book and wisdom; it gives the example of those entrusted with the Torah who did not act on it, and states that death will meet everyone. It closes with the Friday prayer. Detailed legal rulings are not summarised. The selected teachings are not a complete list.",
+          "after": "Al-Jumu'ah is a Madinan Surah. It recalls Allah's favour in sending a messenger who recites His verses, purifies and teaches the Book and wisdom; it gives the example of those entrusted with the Torah who did not act on it, and states that death will meet everyone. It closes with rulings on the Friday prayer. Detailed legal rulings are not summarised. The selected teachings are not a complete list.",
+          "note": "Arabic: بأحكام صلاة الجمعة."
+        }
+      ]
+    },
+    {
+      "claimId": "062-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "062-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "When the prayer is over, believers are told to disperse in the land, seek Allah's bounty and remember Him much. al-Mukhtasar: through lawful earning, without the search for provision making them forget Allah. al-Sa'di: trade invites heedlessness, so much remembrance is commanded.",
+          "after": "When the prayer is over, believers are commanded to disperse in the land, seek Allah's bounty and remember Him much. al-Mukhtasar: through lawful earning, without the search for provision making them forget Allah. al-Sa'di: trade invites heedlessness, so much remembrance is commanded.",
+          "note": "أُمر = commanded; 'told' weakens it."
+        }
+      ]
+    },
+    {
+      "claimId": "062-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Geerida laga cararayo way la kulmaysaa dadka, kadibna waxaa loo celin doonaa Alle oo ka warramaya camalkooda, kuna abaalmarinaya.",
+          "after": "Geerida laga cararayo way la kulmaysaa dadka, kadibna waxaa loo celin doonaa Alle, Ogaha waxa maqan iyo waxa muuqda, oo uga warrami doona camalkooda kuna abaalmarin doona.",
+          "note": "عالم الغيب والشهادة was dropped."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "4-word run shared with 62:8 (Knower of the unseen and the seen). Reviewer to decide."
+        }
+      ]
+    },
+    {
+      "claimId": "062-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are told to leave trade when the call to the Friday prayer is made. al-Mukhtasar: so that it does not distract them from obedience; al-Muyassar: buying too, and everything that distracts from it. al-Sa'di: this command to leave trade is limited to the time of the prayer.",
+          "after": "Believers are commanded to leave trade when the call to the Friday prayer is made. al-Mukhtasar: so that it does not distract them from obedience; al-Muyassar: buying too, and everything that distracts from it. al-Sa'di: this command to leave trade is limited to the time of the prayer.",
+          "note": "أُمر = commanded; 'told' weakens it."
+        }
+      ]
+    },
+    {
+      "claimId": "062-p02",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "unresolved_religious",
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Audit scholarQuestion (none_insufficient_evidence): may the 62:5 parable be titled as a general warning about knowledge without action, or should the title name those entrusted with the Torah? Translations follow the Arabic title as is."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwii Tawraadda la siiyey ee aan ku camal falin waxaa lagu masaalay dameer kutub sida oo aan ogayn waxa ku jira.",
+          "after": "Kuwii Tawraadda loo dhiibay ee aan ku camal falin waxaa lagu masaalay dameer kutub sida oo aan ogayn waxa ku jira.",
+          "note": "حُمّلوا = were entrusted/made to carry, not simply 'given' (matches the overview)."
+        }
+      ]
+    },
+    {
+      "claimId": "062-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": []
+}

@@ -1,0 +1,305 @@
+{
+  "surah": 47,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "047-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Muxammad waa suurad Madani ah. Waxay is barbar dhigaysaa camalka mu'miniinta iyo gaalada iyo cidda xaqa raacda iyo cidda baadilka raacda. Waxay ka hadlaysaa xukunno dagaal, Jannada iyo Naarta, munaafiqiinta ka cabsada dagaalka, fasaadka iyo goynta qaraabada, ka fiirsashada Qur'aanka, adeecidda Alle iyo Rasuulka, iyo bixinta jidka Alle. Xukunnada dagaalka lama soo koobin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Muxammad waa suurad Madani ah. Waxay is barbar dhigaysaa camalka mu'miniinta iyo gaalada iyo cidda xaqa raacda iyo cidda baadilka raacda. Waxay ka hadlaysaa xukunno dagaal, Jannada iyo Naarta, munaafiqiinta ka cabsada dagaalka, fasaadka iyo goynta qaraabada, ka fiirsashada Qur'aanka, adeecidda Alle iyo Rasuulka, iyo ku bixinta jidka Alle. Xukunnada dagaalka lama soo koobin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "الإنفاق في سبيل الله → ku bixinta jidka Alle (G54)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Muhammad is a Madinan Surah. It contrasts the deeds of believers and disbelievers and those who follow the truth with those who follow falsehood. It contains rulings on fighting, describes Paradise and the Fire, the hypocrites who dread fighting, corruption and severing kinship, reflecting on the Qur'an, obeying Allah and the Messenger, and spending in Allah's cause. The rulings on fighting are not summarised. The selected teachings are not a complete list.",
+          "after": "Muhammad is a Madinan Surah. It contrasts the deeds of believers and disbelievers and those who follow the truth with those who follow falsehood. It contains rulings on fighting, describes Paradise and the Fire, the hypocrites who dread fighting, corruption and severing kinship, reflecting on the Quran, obeying Allah and the Messenger, and spending in Allah's cause. The rulings on fighting are not summarised. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran (glossary T08)"
+        }
+      ]
+    },
+    {
+      "claimId": "047-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "047-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ogaanshaha tawxiidka iyo dambi dhaaf weydiisashada",
+          "after": "Ogaanshaha tawxiidka iyo dambi-dhaaf weydiisiga",
+          "note": "G67 form."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Knowing tawhid and seeking forgiveness",
+          "after": "Knowing the oneness of Allah and seeking forgiveness",
+          "note": "tawhid → the oneness of Allah (G04)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu hubaal ogaado in aan ilaah xaq ah jirin Alle mooyee, inuu dambi dhaaf weydiisto, una weydiisto mu'miniinta iyo mu'minaadka. al-Sacdi: aqoonta tawxiidku waa waajib qof kasta saaran.",
+          "after": "Nebiga ﷺ waxaa la faray inuu hubaal ogaado in aan ilaah xaq ah jirin Alle mooyee, inuu dambigiisa dambi-dhaaf uga weydiisto, una weydiisto mu'miniinta iyo mu'minaadka. al-Sacdi: aqoonta tawxiidku waa waajib qof kasta saaran.",
+          "note": "Somali dropped \"for his sin\" (لذنبه)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is commanded to know with certainty that there is no true god but Allah, and to seek forgiveness for his sin and for the believing men and women. al-Sa'di: knowledge of tawhid is an individual obligation on every person.",
+          "after": "The Prophet ﷺ is commanded to know with certainty that there is no true god but Allah, and to seek forgiveness for his sin and for the believing men and women. al-Sa'di: knowledge of the oneness of Allah (tawheed) is an individual obligation on every person.",
+          "note": "tawhid → oneness of Allah (tawheed) (G04)."
+        }
+      ]
+    },
+    {
+      "claimId": "047-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Reflecting on the Qur'an",
+          "after": "Reflecting on the Quran",
+          "note": "Qur'an → Quran (glossary T08)"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Those who turn away are rebuked for not reflecting on the Qur'an. al-Mukhtasar and al-Sa'di: had they reflected, it would have led them to every good and kept them from every evil.",
+          "after": "Those who turn away are rebuked for not reflecting on the Quran. al-Mukhtasar and al-Sa'di: had they reflected, it would have led them to every good and kept them from every evil.",
+          "note": "Qur'an → Quran (glossary T08)"
+        }
+      ]
+    },
+    {
+      "claimId": "047-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo ballanqaaday in haddii ay taageeraan diinta Alle uu iyaga taageerayo oo cagahooda sugayo. al-Muyassar: jihaad, ku xukunka Kitaabkiisa, fulinta amarradiisa iyo ka fogaanshaha reebabkiisa; al-Sacdi: oogidda diinta, ugu yeedhidda iyo jihaadka.",
+          "after": "Mu'miniinta waxaa loo ballanqaaday in haddii ay taageeraan diinta Alle uu iyaga taageerayo oo cagahooda sugayo. al-Muyassar: jihaad, ku xukunka Kitaabkiisa, fulinta amarradiisa iyo ka fogaanshaha reebabkiisa; al-Sacdi: oogidda diintiisa, ugu yeedhiddeeda iyo jihaadka cadaawayaashiisa.",
+          "note": "Somali dropped \"His enemies\" (جهاد أعدائه)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are promised that if they support Allah's religion He will support them and make their feet firm. al-Muyassar: by striving, judging by His Book, obeying His commands and avoiding His prohibitions; al-Sa'di: by upholding His religion, calling to it and striving against its enemies.",
+          "after": "Believers are promised that if they support Allah's religion He will support them and make their feet firm. al-Muyassar: by striving (jihad), judging by His Book, obeying His commands and avoiding His prohibitions; al-Sa'di: by upholding His religion, calling to it and striving against His enemies.",
+          "note": "الجهاد: name the term once (G71). أعدائه = His (Allah's) enemies."
+        }
+      ]
+    },
+    {
+      "claimId": "047-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah increases in guidance those who accept guidance and grants them piety.",
+          "after": "Allah increases in guidance those who accept guidance and grants them success in mindfulness of Allah (taqwa).",
+          "note": "وفقهم للتقوى: \"enables them to\", and taqwa → mindfulness of Allah."
+        }
+      ]
+    },
+    {
+      "claimId": "047-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loogu yeedhay inay qayb ka mid ah xoolahooda ku bixiyaan jidka Alle, oo aan dhammaantood la weydiisan. al-Muyassar wuxuu ku xidhay jihaadka iyo taageerada diinta.",
+          "after": "Mu'miniinta waxaa loogu yeedhay inay qayb ka mid ah xoolahooda ku bixiyaan jidka Alle, oo aan dhammaantood la weydiisan. al-Muyassar wuxuu ku xidhay ku bixinta jihaadka iyo taageerada diinta.",
+          "note": "Arabic: spending in jihad."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are called to spend part of their wealth — not all of it — in Allah's cause. al-Muyassar links it to spending on striving and supporting the religion.",
+          "after": "Believers are called to spend part of their wealth — not all of it — in Allah's cause. al-Muyassar links it to spending on striving (jihad) and supporting the religion.",
+          "note": "Arabic الجهاد (G71)."
+        }
+      ]
+    },
+    {
+      "claimId": "047-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "047-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "047-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "047-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "047-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

@@ -1,0 +1,186 @@
+{
+  "surah": 90,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "090-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Balad waa suurad Makki ah. Waxay ku dhaartaa magaalada xurmaysan, waxayna sheegaysaa in bini-aadamka loo abuuray dhib iyo dadaal. Waxay canaanaysaa kan hantidiisa ku faana ee u maleeya in aan la arkayn, waxayna xusuusinaysaa nimcooyinka indhaha, carrabka iyo labada jid. Waxay sharraxaysaa jidka adag: xorraynta addoon, quudinta agoon qaraabo ah ama miskiin wakhti gaajo, iyo iimaanka iyo isu dardaarminta samirka iyo naxariista. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Balad waa suurad Makki ah. Waxay ku dhaartaa magaalada xurmaysan, waxayna sheegaysaa in bini-aadamka loo abuuray dhib iyo dadaal. Waxay canaanaysaa kan ku faana hantida uu bixiyey ee u maleeya inaanu Alle arkayn, waxayna xusuusinaysaa nimcooyinka indhaha, carrabka iyo labada jid. Waxay sharraxaysaa jidka adag: xorraynta addoon, quudinta agoon qaraabo ah ama miskiin wakhti gaajo, iyo iimaanka iyo isu dardaarminta samirka iyo naxariista. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic: boasts of spending his wealth, thinking Allah does not see him; Somali said boasts of wealth and 'is not seen'."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Balad is a Makkan Surah. It swears by the sacred city and states that man was created in toil. It censures the one who boasts of spending his wealth and thinks no one sees him, and recalls the gifts of eyes, tongue and the two paths. It describes the steep path: freeing a slave, feeding an orphaned relative or a destitute person in a time of hunger, and faith with mutual counsel to patience and mercy. The selected teachings are not a complete list.",
+          "after": "Al-Balad is a Makkan Surah. It swears by the sacred city and states that man was created in toil. It censures the one who boasts of spending his wealth, thinking Allah does not see him, and recalls the gifts of eyes, tongue and the two paths. It describes the steep path: freeing a slave, feeding an orphaned relative or a destitute person in a time of hunger, and faith with mutual counsel to patience and mercy. The selected teachings are not a complete list.",
+          "note": "Arabic names Allah as the one he thinks does not see him; English said 'no one'."
+        }
+      ]
+    },
+    {
+      "claimId": "090-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Jidka adag ee qofka Jannada u gudbiya waxaa ka mid ah xorraynta qof addoon ah. al-Mukhtasar: lab iyo dhaddig; al-Muyassar: qof mu'min ah; al-Sacdi: xorrayn ama ka caawin bixinta heshiiska xorriyadda, iyo xataa sii mudan, furashada maxbuuska Muslimka ah.",
+          "after": "Jidka adag ee qofka iyo Jannada u dhexeeya waxaa ka mid ah xorraynta qof addoon ah. al-Mukhtasar: lab iyo dhaddig; al-Muyassar: qof mu'min ah; al-Sacdi: xorrayn ama ka caawin bixinta heshiiska xorriyadda, si ka sii mudanna, furashada maxbuuska Muslimka ah.",
+          "note": "Arabic: the steep path that separates a person from Paradise; Somali said it carries him across to Paradise. Also smoother 'all the more'."
+        }
+      ]
+    },
+    {
+      "claimId": "090-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "090-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "090-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ku mahadnaqidda nimcooyinka iyo kala doorashada labada jid",
+          "after": "Ku mahadnaqidda nimcooyinka iyo doorashada jidka khayrka",
+          "note": "Arabic title: choosing the path of good, not choosing between the two paths."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu bini-aadamka siiyey indho uu wax ku arko, wuxuuna baray jidka khayrka iyo jidka xumaanta. al-Sacdi: nimcooyinkani waxay addoonka ku waajibiyaan inuu guto xuquuqda Alle, ku shukriyo, oonu dembi ugu adeegsan.",
+          "after": "Alle wuxuu bini-aadamka siiyey indho uu wax ku arko, wuxuuna baray jidka khayrka iyo jidka baadilka. al-Sacdi: nimcooyinkani waxay addoonka ku waajibiyaan inuu guto xuquuqda Alle, ku shukriyo, oo aanu ugu adeegsan dembiyadiisa.",
+          "note": "Arabic: path of falsehood (الباطل), not 'evil'; grammar of the last clause."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Gratitude for one's faculties and choosing the path of good",
+          "after": "Gratitude for Allah's favours and choosing the path of good",
+          "note": "Arabic says gratitude for favours (النعم); 'faculties' narrowed it."
+        }
+      ]
+    },
+    {
+      "claimId": "090-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: ku faanka hanti la khasaariyey iyo malaynta inaan Alle arkayn",
+          "after": "Digniin: ku faanka hanti shahwooyin lagu bixiyey iyo malaynta inaanu Alle arkayn",
+          "note": "Arabic: boasting of spending on desires; Somali said 'wasted wealth'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Bini-aadamku wuxuu ku faanaa hanti badan oo uu bixiyey, isagoo u malaynaya inaan cidna awood u lahayn oo aan Alle arkayn ama xisaabinayn: halkee buu ka helay, maxuuse ku bixiyey? al-Sacdi: bixinta shahwada iyo dembiyada Alle wuxuu ugu yeedhay halaag, maxaa yeelay ma anfacdo bixiyaha.",
+          "after": "Bini-aadamku wuxuu ku faanaa hanti badan oo uu bixiyey, isagoo u malaynaya inaanay cidna awood u lahayn isaga, iyo inaanu Alle arkayn oo aanu ku xisaabinayn meesha uu ka helay iyo waxa uu ku bixiyey. al-Sacdi: Alle wuxuu bixinta shahwooyinka iyo dembiyada ugu yeedhay halaagid hanti, maxaa yeelay ma anfacdo bixiyaha.",
+          "note": "Clarified who has no power over him and the reckoning clause; word order."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against boasting of squandered wealth and thinking Allah does not see",
+          "after": "Warning against boasting of spending on desires and thinking Allah does not see",
+          "note": "Arabic: spending on desires (الإنفاق في الشهوات)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

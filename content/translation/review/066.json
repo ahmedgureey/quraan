@@ -1,0 +1,183 @@
+{
+  "surah": 66,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "066-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "At-Tahrim is a Madinan Surah. It opens with an event in the Prophet's ﷺ household, whose details the tafsirs explain differently, and states that Allah has prescribed expiation for oaths. It commands believers to protect themselves and their families from the Fire and to repent sincerely, and closes with examples: the wives of Nuh and Lut, Pharaoh's wife, and Maryam. The selected teachings are not a complete list.",
+          "after": "At-Tahrim is a Madinan Surah. It opens with an event in the Prophet's ﷺ household, on whose details the Tafsir works differ, and states that Allah has prescribed expiation for oaths. It commands believers to protect themselves and their families from the Fire and to repent sincerely, and closes with examples: the wives of Noah and Lot, Pharaoh's wife, and Mary. The selected teachings are not a complete list.",
+          "note": "Glossary §5 (اختلف → the Tafsir works differ) and §1 names."
+        }
+      ]
+    },
+    {
+      "claimId": "066-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay naftooda iyo qoysaskooda ka ilaaliyaan Naar dadka iyo dhagxaanta lagu shido. al-Muyassar iyo al-Sacdi: in la fuliyo amarka Alle laguna dhowro reebabkiisa, qoyskana lagu ilaaliyo wixii naftu ku ilaalisay.",
+          "after": "Mu'miniinta waxaa la faray inay naftooda iyo qoysaskooda ka ilaaliyaan Naar dadka iyo dhagxaanta lagu shido. al-Muyassar iyo al-Sacdi: in la fuliyo amarka Alle laguna dhowro reebabkiisa, qoyskana lagu ilaaliyo waxa naftu lagu ilaaliyo.",
+          "note": "بما تُحفظ به النفس = by what the self is protected with."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "4-word run shared with 66:6 (fire whose fuel is people and stones). Reviewer to decide."
+        }
+      ]
+    },
+    {
+      "claimId": "066-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay Alle ugu toobad keenaan toobad daacad ah, iyadoo la rajaynayo in xumaatooda la tirtiro oo Jannada la geliyo. al-Muyassar: ku noqosho adeec oo aan dembi ka dambayn.",
+          "after": "Mu'miniinta waxaa la faray inay Alle ugu toobad keenaan toobad daacad ah, iyadoo la rajaynayo in xumaatooda la tirtiro oo Jannada la geliyo. al-Muyassar: noqosho aan caasinimo ka dambayn.",
+          "note": "'adeec' (obedience) is not in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are commanded to turn to Allah in sincere repentance, in hope that their misdeeds are removed and they enter Paradise. al-Muyassar: a return to obedience with no sin after it.",
+          "after": "Believers are commanded to turn to Allah in sincere repentance, in hope that their misdeeds are removed and they enter Paradise. al-Muyassar: a return after which there is no disobedience.",
+          "note": "'to obedience' is not in the Arabic."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "4-word run shared with 66:8 (to Allah in sincere repentance). Reviewer to decide."
+        }
+      ]
+    },
+    {
+      "claimId": "066-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The example of Pharaoh's wife and Maryam",
+          "after": "The example of Pharaoh's wife and Mary",
+          "note": "Glossary §1: Mary."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu mu'miniinta tusaale ugu soo qaatay haweeneydii Fircoon, oo weydiisatay guri Jannada ah iyo inay ka badbaado Fircoon iyo camalkiisa, iyo Maryan oo xifdisay sharafteeda, rumaysay ereyada Rabbigeed, adeecdayna. al-Mukhtasar iyo al-Muyassar: la noolaanshaha gaalada wax ma yeelo haddii mu'minku xaqa ku adkaado.",
+          "after": "Alle wuxuu mu'miniinta tusaale ugu soo qaatay haweeneydii Fircoon, oo weydiisatay guri Jannada ah iyo inay ka badbaado Fircoon iyo camalkiisa, iyo Maryan oo xifdisay sharafteeda, rumaysay ereyada Rabbigeed, adeecdayna. al-Mukhtasar iyo al-Muyassar: xidhiidhka ay gaalada la lahaayeen waxba uma dhimin inta ay toosnaayeen.",
+          "note": "صلتهم = their ties, not 'living among'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah gives believers the example of Pharaoh's wife, who asked for a house in Paradise and rescue from Pharaoh and his deeds, and of Maryam, who guarded her chastity, believed her Lord's words and was devout. al-Mukhtasar and al-Muyassar: living among disbelievers does not harm believers who stay upright.",
+          "after": "Allah gives believers the example of Pharaoh's wife, who asked for a house in Paradise and rescue from Pharaoh and his deeds, and of Mary, who guarded her chastity, believed her Lord's words and was devout. al-Mukhtasar and al-Muyassar: their ties to disbelievers did not harm them as long as they stayed upright.",
+          "note": "صلتهم = their ties (to disbelieving relatives), not 'living among'; name per glossary."
+        }
+      ]
+    },
+    {
+      "claimId": "066-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The wives of Nuh and Lut were married to two righteous servants but betrayed them in religion, and that bond did not help them. al-Sa'di: a disbeliever's tie to a believer brings him no benefit.",
+          "after": "The wives of Noah and Lot were married to two righteous servants but betrayed them in religion, and that bond did not help them. al-Sa'di: a disbeliever's tie to a believer brings him no benefit.",
+          "note": "Glossary §1 names."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "Prophet names in English now follow glossary §1 (Noah, Lot, Mary)."
+  ]
+}

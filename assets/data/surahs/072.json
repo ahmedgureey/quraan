@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "072",
   "number": 72,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 28,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Al-Jinn waa suurad Makki ah. Waxay ka warramaysaa koox jinni ah oo Qur'aanka dhegaysatay oo rumaysay, iyo waxay ka sheegeen tawxiidka iyo xaaladdooda. Waxay xusaysaa in masaajiddu Alle u gaar yihiin, in Nebigu ﷺ aanu cidna dhib iyo dan midna u hayn oo uu gaadhsiiye keliya yahay, iyo in Alle keligiis og yahay waxa maqan, marka laga reebo waxa uu u muujiyo rasuul uu doortay. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Al-Jinn waa suurad Makki ah. Waxay ka warramaysaa koox jinni ah oo Qur'aanka dhegaysatay oo rumaysay, iyo waxay ka sheegeen tawxiidka iyo xaaladdooda. Waxay xusaysaa in masaajiddu Alle u gaar yihiin, in Nebigu ﷺ aanu cidna dhib iyo hanuun midna u hayn oo uu gaadhsiiye keliya yahay, iyo in Alle keligiis og yahay waxa maqan, marka laga reebo waxa uu u muujiyo rasuul uu doortay oo uu raalli ka yahay. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الجن سورة مكية. تخبر عن نفر من الجن استمعوا القرآن فآمنوا، وما قالوه في التوحيد وأحوالهم، وتقرر أن المساجد لله، وأن النبي ﷺ لا يملك لأحد ضرًّا ولا رشدًا وإنما هو مبلّغ، وأن الله وحده عالم الغيب إلا ما يُطلع عليه من يختاره ويرضاه من الرسل. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Al-Jinn is a Makkan Surah. It tells of a group of jinn who listened to the Qur'an and believed, and what they said about Allah's oneness and their own condition. It states that places of worship belong to Allah, that the Prophet ﷺ controls neither harm nor guidance for anyone and only conveys, and that Allah alone knows the unseen except what He discloses to a messenger He chooses. The selected teachings are not a complete list."
+      "en": "Al-Jinn is a Makkan Surah. It tells of a group of jinn who listened to the Quran and believed, and what they said about Allah's oneness and their own condition. It states that places of worship belong to Allah, that the Prophet ﷺ controls neither harm nor guidance for anyone and only conveys, and that Allah alone knows the unseen except what He discloses to a messenger He chooses and approves. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -176,7 +176,7 @@
         "en": "Steadfastness on the way of Islam"
       },
       "explanation": {
-        "so": "Haddii jinniga iyo insiguba ku toosnaadaan jidka Islaamka, Alle wuxuu siin lahaa biyo badan iyo nimcooyin, si uu u imtixaamo inay ku shukrinayaan. al-Sacdi: waxa ka hor istaagay waa dulmigooda iyo xadgudubkooda.",
+        "so": "Haddii jinniga iyo bini-aadamkuba ku toosnaadaan jidka Islaamka, Alle wuxuu siin lahaa biyo badan iyo nimcooyin, si uu u imtixaamo inay ku shukrinayaan. al-Sacdi: waxa ka hor istaagay waa dulmigooda iyo xadgudubkooda.",
         "ar": "لو استقام الجن والإنس على طريق الإسلام لسقاهم الله ماءً كثيرًا وأمدهم بالنعم ليختبرهم أيشكرون، وقال السعدي: لم يمنعهم ذلك إلا ظلمهم وعدوانهم.",
         "en": "Had jinn and humans kept to the way of Islam, Allah would have given them abundant water and favours, to test whether they would be grateful. al-Sa'di: only their wrongdoing and transgression kept it from them."
       },
@@ -253,9 +253,9 @@
         "en": "Allah alone knows the unseen"
       },
       "explanation": {
-        "so": "Alle waa ogaha waxa maqan, cidna kuma muujiyo waxa maqan, marka laga reebo rasuul uu raalli ka yahay, oo uu tuso waxa uu doono, malaa'igana ilaalo uga dhigo. al-Sacdi: wuxuu keligiis og yahay qalbiyada, siraha iyo waxa maqan.",
+        "so": "Alle keligiis ayaa og waxa maqan, cidna kuma muujiyo waxa maqan, marka laga reebo rasuul uu doorto, oo uu tuso waxa uu doono, malaa'igana ilaalo uga dhigo. al-Sacdi: wuxuu keligiis og yahay qalbiyada, siraha iyo waxa maqan.",
         "ar": "الله وحده يعلم ما غاب، ولا يُطلع عليه أحدًا إلا من اختاره من الرسل، فيطلعه على ما شاء ويحفظه بالملائكة، وقال السعدي: انفرد بعلم الضمائر والأسرار والغيب.",
-        "en": "Allah is the Knower of the unseen and discloses it to no one except a messenger He approves, to whom He shows what He wills, guarded by angels. al-Sa'di: He alone knows what is in hearts, secrets and the unseen."
+        "en": "Allah alone knows the unseen and discloses it to no one except a messenger He chooses, to whom He shows what He wills and whom He guards with angels. al-Sa'di: He alone knows what is in hearts, secrets and the unseen."
       },
       "verses": [
         {
@@ -325,14 +325,14 @@
       "type": "derived_guidance",
       "nature": "belief",
       "title": {
-        "so": "Cidna, xataa Nebiga, ma hayso dhib iyo dan",
+        "so": "Cid aan Alle ahayn uma hayso dhib iyo dan cid kale",
         "ar": "لا يملك أحد ضرًّا ولا نفعًا لغيره من دون الله",
-        "en": "No one, not even the Prophet, controls harm or benefit"
+        "en": "No one besides Allah controls harm or benefit for others"
       },
       "explanation": {
-        "so": "Nebiga ﷺ waxaa la faray inuu yidhaahdo: dhib idinkama celin karo, dan idiinma keeni karo, haddaan Alle caasiyana cidna iga ma badbaadin karto. al-Sacdi: haddii Rasuulka, oo ah kan ugu dhammaystiran abuurka, aanu waxba hayn, dadka kale ayaa ka sii mudan.",
+        "so": "Nebiga ﷺ waxaa la faray inuu u sheego inaanu dhib ka celin karin, danna u keeni karin, iyo in haddii uu Alle caasiyo aanay cidna ka badbaadin karin. al-Sacdi: haddii Rasuulka, oo ah kan ugu dhammaystiran abuurka, aanu waxba hayn, dadka kale ayaa ka sii mudan.",
         "ar": "أُمر النبي ﷺ أن يخبرهم أنه لا يقدر على دفع ضر عنهم ولا جلب نفع لهم، وأنه لا ينقذه من الله أحد إن عصاه، وقال السعدي: إذا كان الرسول وهو أكمل الخلق لا يملك ذلك فغيره من باب أولى.",
-        "en": "The Prophet ﷺ is told to say: I have no power to harm you or guide you, and no one can protect me from Allah. al-Sa'di: if the Messenger, the most perfect of creation, has no such power, others have it even less."
+        "en": "The Prophet ﷺ is commanded to tell them that he cannot ward off harm from them or bring them benefit, and that no one could save him from Allah if he disobeyed Him. al-Sa'di: if the Messenger, the most perfect of creation, has no such power, others have it even less."
       },
       "verses": [
         {
@@ -404,14 +404,14 @@
       "type": "explicit_prohibition",
       "nature": "prohibition",
       "title": {
-        "so": "Masaajidda Alle la kala ha baryina cid kale",
+        "so": "Reebidda in masaajidda lagu baryo cid aan Alle ahayn",
         "ar": "النهي عن دعاء غير الله في المساجد",
         "en": "Do not call upon anyone besides Allah in places of worship"
       },
       "explanation": {
-        "so": "Masaajiddu waa Alle, sidaas darteed Alle la kala ha baryina cid kale. al-Sacdi: midna, ducada cibaadada iyo ducada weydiisashada; al-Muyassar: daacadnimada ducada iyo cibaadada Alle u yeela.",
+        "so": "Masaajiddu waxay u yihiin cibaadada Alle keligiis, sidaas darteed cid kale laguma caabudo, cidna lalama baryo isaga. al-Sacdi: midna, ducada cibaadada iyo ducada weydiisashada; al-Muyassar: daacadnimada ducada iyo cibaadada Alle u yeela.",
         "ar": "المساجد لعبادة الله وحده فلا يُعبد فيها غيره ولا يُدعى معه أحد، قال السعدي: لا دعاء عبادة ولا دعاء مسألة، وقال الميسر: وأخلصوا له الدعاء والعبادة فيها.",
-        "en": "Places of worship belong to Allah, so call upon no one besides Allah. al-Sa'di: neither in the prayer of worship nor in asking; al-Muyassar: devote supplication and worship in them to Him alone."
+        "en": "Places of worship are for the worship of Allah alone, so no one else is to be worshipped in them or called upon along with Him. al-Sa'di: neither the supplication of worship nor the supplication of asking; al-Muyassar: devote supplication and worship in them to Him alone."
       },
       "verses": [
         {
@@ -558,14 +558,14 @@
       "type": "derived_warning",
       "nature": null,
       "title": {
-        "so": "Digniin: ka jeedsashada xuska Rabbiga",
+        "so": "Digniin: ka jeedsashada xuska Alle",
         "ar": "التحذير من الإعراض عن ذكر الله",
-        "en": "Warning against turning away from the Lord's remembrance"
+        "en": "Warning against turning away from Allah's remembrance"
       },
       "explanation": {
-        "so": "Qofkii ka jeedsada xuska Rabbigiis, wuxuu gelinayaa cadaab adag. al-Sacdi: xuska Alle waa kitaabkiisa, qofkii aan raacin oo ka halmaamay.",
+        "so": "Qofkii ka jeedsada Qur'aanka iyo waanadiisa, Rabbigiis wuxuu geliyaa cadaab adag oo dhib badan. al-Sacdi: waa qofkii ka jeedsada xuska Alle oo ah kitaabkiisa, oo aan raacin.",
         "ar": "من أعرض عن القرآن ومواعظه أدخله ربه عذابًا شاقًّا، وقال السعدي: من أعرض عن ذكر الله الذي هو كتابه فلم يتبعه.",
-        "en": "Whoever turns away from his Lord's remembrance, He will make him enter a severe punishment. al-Sa'di: remembrance here is His Book; this is whoever does not follow it."
+        "en": "Whoever turns away from the Quran and its admonitions, his Lord will make him enter an arduous punishment. al-Sa'di: this is whoever turns away from Allah's remembrance, which is His Book, and does not follow it."
       },
       "verses": [
         {
@@ -640,9 +640,9 @@
         "en": "Warning against disobeying Allah and His Messenger"
       },
       "explanation": {
-        "so": "Nebigu ﷺ wuxuu leeyahay gaadhsiinta farriinta Alle; qofkii caasiya Alle iyo Rasuulkiisa wuxuu mudan yahay Naarta Jahannamo. al-Sacdi: waxaa loola jeedaa caasinimada gaalnimada ah; dembi kaliya ahi ma keeno ku waarid Naarta.",
+        "so": "Waxa keliya ee Nebiga ﷺ saaran waa gaadhsiinta farriinta Alle; qofkii caasiya Alle iyo Rasuulkiisa hoygiisu waa Naarta. al-Sacdi: waxaa loola jeedaa caasinimada gaalnimada ah; dambi kaliya ahi ma keeno ku waarid Naarta.",
         "ar": "ليس للنبي ﷺ إلا تبليغ رسالة الله، ومن عصى الله ورسوله فمصيره النار، وقال السعدي: المراد المعصية الكفرية، وأما مجرد المعصية فلا يوجب الخلود في النار.",
-        "en": "The Prophet ﷺ has only to convey Allah's message; whoever disobeys Allah and His Messenger has the fire of Hell. al-Sa'di: this means disobedience that amounts to disbelief; mere sin does not bring eternity in the Fire."
+        "en": "The Prophet ﷺ has only to convey Allah's message; whoever disobeys Allah and His Messenger has the Fire as his destination. al-Sa'di: this means disobedience that amounts to disbelief; mere sin does not bring eternity in the Fire."
       },
       "verses": [
         {
@@ -715,9 +715,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:16ac4ed6372303bd"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:16ac4ed6372303bd"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:16ac4ed6372303bd"
+      }
     },
     "history": []
   }

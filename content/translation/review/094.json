@@ -1,0 +1,79 @@
+{
+  "surah": 94,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "094-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ash-Sharh is a Makkan Surah. It reminds the Prophet ﷺ of Allah's favours: his breast opened, his burden removed and his mention raised. It promises that relief comes with hardship, and tells him that when he is free of his work he should strive in worship and turn to Allah alone. The selected teachings are not a complete list.",
+          "after": "Ash-Sharh is a Makkan Surah. It reminds the Prophet ﷺ of Allah's favours: his breast opened, his burden removed and his mention raised. It promises that relief comes with hardship, and commands him, when he is free of his work, to strive in worship and turn to Allah alone. The selected teachings are not a complete list.",
+          "note": "تأمره = commands; \"should\" weakened it."
+        }
+      ]
+    },
+    {
+      "claimId": "094-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dhibka iyo cidhiidhiga waxaa la socda fudayd iyo faraj. al-Mukhtasar: markaad taas ogaato, dhibka qolkaagu yuusan ku cabsi gelin oo yuusan kaa celin dacwada; al-Sacdi: waa bishaaro weyn: mar kasta oo dhib jiro, fududaan ayaa la socota.",
+          "after": "Dhibka iyo cidhiidhiga waxaa la socda fudayd iyo faraj. al-Mukhtasar: markaad taas ogaato, dhibka qoomkaagu kuu geysanayo yuusan ku cabsi gelin oo yuusan kaa celin dacwada; al-Sacdi: waa bishaaro weyn: mar kasta oo dhib jiro, fududaan ayaa la socota.",
+          "note": "Typo 'qolkaagu' (your room) for 'qoomkaagu' (your people)."
+        }
+      ]
+    },
+    {
+      "claimId": "094-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told that when he is free of his work he should strive in worshipping his Lord and turn his hopes to Allah alone. al-Sa'di: Allah commanded His Messenger first and the believers after him; do not be like those who, when free, turn to play and away from remembering their Lord.",
+          "after": "The Prophet ﷺ was commanded, when free of his work, to strive in worshipping his Lord and to turn his hopes to Allah alone. al-Sa'di: Allah commanded His Messenger primarily, and the believers as his followers; do not be like those who, when free, turn to play and away from remembering their Lord.",
+          "note": "أُمر = was commanded; أصلًا/تبعًا is primary/by extension, not 'first/after' in time."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

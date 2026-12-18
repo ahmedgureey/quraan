@@ -1,0 +1,163 @@
+{
+  "surah": 81,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "081-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda At-Takwiir waa suurad Makki ah. Waxay sharraxaysaa calaamadaha Maalinta Qiyaamaha: qorraxda, xiddigaha, buuraha iyo badaha oo is beddela, gabadhii nolosha lagu aasay oo la weydiiyo, iyo in naf kastaa ogaato waxay hormarisay. Waxay caddaynaysaa in Qur'aanku yahay hadal uu keenay rasuul sharaf leh, oo yahay waano u ah qofkii doona inuu toosnaado. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda At-Takwiir waa suurad Makki ah. Waxay sharraxaysaa argagaxa Maalinta Qiyaamaha: qorraxda, xiddigaha, buuraha iyo badaha oo is beddela, gabadhii nolosha lagu aasay oo la weydiiyo, iyo in naf kastaa ogaato waxay hormarisay. Waxay caddaynaysaa in Qur'aanku yahay hadal uu keenay rasuul sharaf leh, oo yahay waano u ah qofkii doona inuu toosnaado. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "أهوال = terrors, not signs."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "At-Takwir is a Makkan Surah. It describes the upheavals of the Day of Resurrection: the sun, stars, mountains and seas transformed, the girl buried alive being questioned, and every soul knowing what it sent ahead. It states that the Qur'an is brought by a noble messenger and is a reminder for whoever wishes to be upright. The selected teachings are not a complete list.",
+          "after": "At-Takwir is a Makkan Surah. It describes the upheavals of the Day of Resurrection: the sun, stars, mountains and seas transformed, the girl buried alive being questioned, and every soul knowing what it sent ahead. It states that the Quran is brought by a noble messenger and is a reminder for whoever wishes to be upright. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran"
+        }
+      ]
+    },
+    {
+      "claimId": "081-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qur'aanku waa waano; ku toosnaanta xaqa",
+          "after": "Qur'aanku waa waano u ah qofkii doona inuu toosnaado",
+          "note": "Title fragment made a full phrase matching the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Qur'an is a reminder for whoever wishes to be upright",
+          "after": "The Quran is a reminder for whoever wishes to be upright",
+          "note": "Qur'an → Quran"
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Qur'aanku waa xusuusin iyo waano u ah jinniga iyo insiga, gaar ahaan qofkii doona inuu ku toosnaado jidka xaqa. al-Sacdi: waxay ku xusuustaan Rabbigood, amarrada iyo reebabka.",
+          "after": "Qur'aanku waa xusuusin iyo waano u ah jinniga iyo bini-aadamka, qofkii doona inuu ku toosnaado jidka xaqa. al-Sacdi: waxay ku xusuustaan Rabbigood, amarradiisa iyo reebabkiisa.",
+          "note": "\"insiga\" calque → bini-aadamka; \"gaar ahaan\" (especially) not in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Qur'an is a reminder and admonition for jinn and humans, for whoever wishes to keep to the path of truth. al-Sa'di: through it they remember their Lord and His commands and prohibitions.",
+          "after": "The Quran is a reminder and admonition for jinn and humans, for whoever wishes to keep to the path of truth. al-Sa'di: through it they remember their Lord and His commands and prohibitions.",
+          "note": "Qur'an → Quran"
+        }
+      ]
+    },
+    {
+      "claimId": "081-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Marka calaamadahaasi dhacaan, naf kastaa waxay ogaan doontaa camalkii ay maalintaas u hormarisay, khayr ama shar. al-Sacdi: waxa ay camal ka hormarisay ayaa u soo hor jeedi doona.",
+          "after": "Marka argagaxaasi dhacaan, naf kastaa waxay ogaan doontaa camalkii ay hormarisay, khayr ama shar. al-Sacdi: waxa ay camal ka hormarisay ayaa u soo hor jeedi doona.",
+          "note": "الأهوال = terrors; \"for that day\" not in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "When those events occur, every soul will know the good or evil it sent ahead for that Day. al-Sa'di: the deeds it sent ahead will be present before it.",
+          "after": "When those events occur, every soul will know the good or evil it sent ahead. al-Sa'di: the deeds it sent ahead will be present before it.",
+          "note": "\"for that Day\" is not in the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "081-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Gabadhii nolosha lagu aasay ayaa Maalinta Qiyaamaha la weydiin doonaa dembiga loo dilay. al-Sacdi: jaahiliyaddu way aasi jirtay gabdhaha iyagoo nool, cabsi faqri dartiis; iyadu dembi ma lahayn, su'aashuna waa canaan iyo cambaarayn u ah kuwii dilay; al-Muyassar: waa su'aal lagu raaxaysiinayo iyada laguna ceebaynayo kii aasay.",
+          "after": "Gabadhii nolosha lagu aasay ayaa Maalinta Qiyaamaha la weydiin doonaa dambiga loo dilay. al-Sacdi: jaahiliyaddu way aasi jirtay gabdhaha iyagoo nool, cabsi faqri dartiis; iyadu dambi ma lahayn, su'aashuna waa canaan iyo cambaarayn u ah kuwii dilay; al-Muyassar: waa su'aal lagu raaxaysiinayo iyada laguna ceebaynayo kii aasay.",
+          "note": "dembi → dambi (glossary G67 spelling)"
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

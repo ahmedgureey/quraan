@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "054",
   "number": 54,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 55,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Al-Qamar waa suurad Makki ah. Waxay sheegaysaa in Saacaddu soo dhowaatay iyo in mushrikiintu ka jeedsadaan calaamadaha. Waxay xusaysaa qowmkii Nuux, Caad, Thamuud, qowmkii Luud iyo Fircoon, iyadoo ku celcelinaysa in Qur'aanka loo fududeeyey xusuusta. Waxay ku dhammaanaysaa in wax walba qadar ku dhacaan oo la qoray, iyo abaalmarinta kuwa Alle ka cabsada. Suuradu waa sheekooyin u badan; casharro yar ayaa laga doortay.",
+      "so": "Suuradda Al-Qamar waa suurad Makki ah. Waxay sheegaysaa in Saacaddu soo dhowaatay iyo in mushrikiintu ka jeedsadaan calaamadaha. Waxay xusaysaa qowmkii Nuux, Caad, Thamuud, qowmkii Luud iyo Fircoon, iyadoo ku celcelinaysa in Qur'aanka loo fududeeyey xusuusta. Waxay ku dhammaanaysaa in wax walba qadar ku dhacaan oo la qoray, iyo abaalmarinta kuwa Alle ka cabsada. Suuraddu waa sheekooyin u badan; casharro yar ayaa laga doortay.",
       "ar": "سورة القمر سورة مكية. تذكر اقتراب الساعة وإعراض المشركين عن الآيات، وقصص قوم نوح وعاد وثمود وقوم لوط وفرعون، مع تكرار أن القرآن ميسر للذكر، وتختم بأن كل شيء بقدر ومكتوب، وجزاء المتقين. وأكثر السورة قصص، فاختيرت منها تعاليم قليلة.",
-      "en": "Al-Qamar is a Makkan Surah. It speaks of the Hour drawing near and the polytheists turning from the signs, and recalls the people of Nuh, 'Ad, Thamud, the people of Lut and Pharaoh, repeating that the Qur'an is made easy to remember. It closes with everything happening by decree and being recorded, and the reward of the God-fearing. The Surah is mostly narrative, so only a few teachings are selected."
+      "en": "Al-Qamar is a Makkan Surah. It speaks of the Hour drawing near and the polytheists turning from the signs, and recalls the people of Noah, 'Ad, Thamud, the people of Lot and Pharaoh, repeating that the Quran is made easy to remember. It closes with everything happening by decree and being recorded, and the reward of those mindful of Allah. The Surah is mostly narrative, so only a few teachings are selected."
     },
     "references": [
       {
@@ -235,14 +235,14 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Qur'aanka waa la fududeeyey ee ha laga waanoobo",
+        "so": "Qur'aanka waxaa loo fududeeyey xusuusta",
         "ar": "القرآن ميسر للذكر",
-        "en": "The Qur'an is made easy, so take heed of it"
+        "en": "The Quran is made easy for remembrance"
       },
       "explanation": {
         "so": "Alle wuxuu fududeeyey erayada Qur'aanka si loo akhriyo loona xifdiyo, macnihiisana si loo fahmo, si dadku u xusuustaan oo uga waanoobaan, wuxuuna ugu yeedhay inay ka waanoobaan. al-Muyassar: aayadan iyo kuwa la midka ah waxay ku boorrinayaan akhris badan, barasho iyo barid.",
         "ar": "سهّل الله ألفاظ القرآن للتلاوة والحفظ ومعانيه للفهم، ليتذكر الناس ويتعظوا، ودعاهم إلى الاتعاظ به، وقال الميسر: في هذه الآية ونظائرها حث على الاستكثار من تلاوته وتعلمه وتعليمه.",
-        "en": "Allah made the Qur'an's words easy to recite and memorise and its meanings easy to understand, so that people remember and take heed, and He invites them to take heed. al-Muyassar: this verse and those like it urge much recitation, learning and teaching of it."
+        "en": "Allah made the Quran's words easy to recite and memorise and its meanings easy to understand, so that people remember and take heed, and He invites them to take heed. al-Muyassar: this verse and those like it urge much recitation, learning and teaching of it."
       },
       "verses": [
         {
@@ -521,7 +521,7 @@
         "en": "Warning: every deed is recorded"
       },
       "explanation": {
-        "so": "Wax kasta oo dadku sameeyaan, mid yar iyo mid weynba, waa qoran yahay, waana lagu abaalmarin doonaa. al-Sacdi: tani waa xaqiiqada qadarka.",
+        "so": "Wax kasta oo dadku sameeyaan, mid yar iyo mid weynba, waa qoran yahay, waana lagu abaalmarin doonaa. al-Sacdi: tani waa xaqiiqada qadaa'a iyo qadarka.",
         "ar": "كل ما عمله العباد من صغير وكبير مكتوب، وسيجازون عليه، وقال السعدي: هذا حقيقة القضاء والقدر.",
         "en": "Everything people do, small or great, is written down, and they will be repaid for it. al-Sa'di: this is the reality of divine decree."
       },
@@ -644,9 +644,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:7d77178c8d844607"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:7d77178c8d844607"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:7d77178c8d844607"
+      }
     },
     "history": []
   }

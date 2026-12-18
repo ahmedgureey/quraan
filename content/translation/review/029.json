@@ -1,0 +1,434 @@
+{
+  "surah": 29,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "029-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling",
+            "added_interpretation",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Cankabuut waa suurad Makki ah. Waxay ku bilaabanaysaa in iimaanka la imtixaamo. Waxay sheegaysaa wanaagga waalidka, qisooyinka Nuux, Ibraahim, Luud, Shucayb iyo ummadihii la halaagay, tusaalaha guriga caarada, salaadda iyo doodda ehlul-kitaabka, hijrada, iyo in adduunku yahay ciyaar. Waxay ku dhammaanaysaa in kuwa Alle dartiis u dadaala la hanuuniyo. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Cankabuut waa suurad Makki ah. Waxay ku bilaabanaysaa in iimaanka la imtixaamo. Waxay sheegaysaa wanaagga waalidka, qisooyinka Nuux, Ibraahiim, Luud, Shucayb iyo ummadihii la halaagay, tusaalaha guriga caarada, salaadda iyo doodda Ahlul-Kitaabka, hijrada, iyo xaqiiqada adduunka. Waxay ku dhammaanaysaa in kuwa jidka Alle ku dadaala la hanuuniyo. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Ibraahim → Ibraahiim (glossary §1) Arabic حقيقة الدنيا (the reality of this world), not \"play\"; في سبيل الله; Ahlul-Kitaabka (G20)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology",
+            "added_interpretation",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-'Ankabut is a Makkan Surah. It opens with the testing of faith and speaks of kindness to parents, the stories of Nuh, Ibrahim, Lut, Shu'ayb and destroyed nations, the parable of the spider's house, prayer and dialogue with the People of the Book, emigration, and the world as play. It closes with guidance for those who strive for Allah. The selected teachings are not a complete list.",
+          "after": "Al-'Ankabut is a Makkan Surah. It opens with the testing of faith and speaks of kindness to parents, the stories of Noah, Abraham, Lut, Shu'ayb and destroyed nations, the parable of the spider's house, prayer and debate with the People of the Book, emigration, and the true nature of this world. It closes with guidance for those who strive in Allah's cause. The selected teachings are not a complete list.",
+          "note": "Ibrahim → Abraham (glossary §1) Nuh → Noah (glossary §1) Arabic حقيقة الدنيا, مجادلة (debate), في سبيل الله."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-'Ankabut is a Makkan Surah. It opens with the testing of faith and speaks of kindness to parents, the stories of Noah, Abraham, Lut, Shu'ayb and destroyed nations, the parable of the spider's house, prayer and debate with the People of the Book, emigration, and the true nature of this world. It closes with guidance for those who strive in Allah's cause. The selected teachings are not a complete list.",
+          "after": "Al-'Ankabut is a Makkan Surah. It opens with the testing of faith and speaks of kindness to parents, the stories of Noah, Abraham, Lot, Shu'ayb and destroyed nations, the parable of the spider's house, prayer and debate with the People of the Book, emigration, and the true nature of this world. It closes with guidance for those who strive in Allah's cause. The selected teachings are not a complete list.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "029-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu sheegay in aan dadka lagu dayn inay yidhaahdaan \"waan rumaysannay\" iyagoo aan la imtixaamin, sidii ummadihii hore loo imtixaamay, si runlowga iyo beenlowga loo kala saaro.",
+          "after": "Alle wuxuu caddeeyey in qofkii sheegta iimaan aan la dayn isagoo aan la imtixaamin, sidii ummadihii hore loo imtixaamay, si runlowga iyo beenlowga loo kala saaro.",
+          "note": "Quoted words echoed the verse; the Arabic speaks of whoever claims faith."
+        }
+      ]
+    },
+    {
+      "claimId": "029-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuxuu insaanka u dardaarmay inuu waalidkiis u samo falo, al-Muyassar: hadal iyo ficilba.",
+          "after": "Alle wuxuu insaanka u dardaarmay inuu waalidkiis u samo falo; al-Muyassar: hadal iyo ficilba.",
+          "note": "Punctuation."
+        }
+      ]
+    },
+    {
+      "claimId": "029-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Reciting the Qur'an and establishing prayer",
+          "after": "Reciting the Quran and establishing prayer",
+          "note": "Qur'an → Quran (G16)"
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu akhriyo waxa loo waxyooday oo uu oogo salaadda. Salaadda si buuxda loo oogo waxay qofka ka celisaa dembiyada iyo xumaanta, xusidda Allena waa ka weyn tahay.",
+          "after": "Nebiga ﷺ waxaa la faray inuu akhriyo waxa loo waxyooday oo uu oogo salaadda. Salaadda si buuxda loo oogo waxay qofka ka celisaa dambiyada iyo xumaanta, xusidda Allena waa ka weyn tahay.",
+          "note": "dembi → dambi (G67)"
+        }
+      ]
+    },
+    {
+      "claimId": "029-c04",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "U doodidda ehlul-kitaabka si wanaagsan",
+          "after": "La doodidda Ahlul-Kitaabka habka ugu wanaagsan",
+          "note": "Ahlul-Kitaabka (G20); Arabic الأحسن: the best way."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Dialogue with the People of the Book in the best way",
+          "after": "Debating with the People of the Book in the best way",
+          "note": "Arabic مجادلة: debate, not dialogue."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are told to argue with Jews and Christians only in the best manner, except the wrongdoers among them, and to declare their faith in what was revealed to them and to the People of the Book, and that their God is One. Al-Mukhtasar and al-Muyassar explain the wrongdoers as the obstinate who declare war on the believers; al-Sa'di as those who argue only to prevail, not to seek the truth.",
+          "after": "Believers are commanded to argue with Jews and Christians only in the best manner, except the wrongdoers among them, and to declare their faith in what was revealed to them and to the People of the Book, and that their God is One. Al-Mukhtasar and al-Muyassar explain the wrongdoers as the obstinate who declare war on the believers; al-Sa'di as those who argue only to prevail, not to seek the truth.",
+          "note": "Arabic أُمر: commanded."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "unresolved_religious"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Audit scholar question: whether the neutral two-view wording of the exception is acceptable. Translations keep both views with their attributions."
+        }
+      ]
+    },
+    {
+      "claimId": "029-c05",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay Alle keligiis caabudaan, dhulkiisuna waa ballaadhan yahay. al-Mukhtasar: inay ka hijroodaan dhul aanay ku caabudi karin; al-Muyassar: haddii ay ku cidhiidhi yihiin muujinta iimaanka.",
+          "after": "Mu'miniinta waxaa la faray inay Alle keligiis caabudaan, dhulkiisuna wuu ballaadhan yahay. al-Mukhtasar: inay ka hijroodaan dhul aanay ku caabudi karin; al-Muyassar: haddii ay ku cidhiidhi yihiin muujinta iimaanka.",
+          "note": "Grammar."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "unresolved_religious"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Audit scholar question: the \"obligation\" nature and its application today. Translations keep the conditions as attributed views and state no ruling."
+        }
+      ]
+    },
+    {
+      "claimId": "029-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Abaalmarinta ugu fiican waxaa lagu ammaanay kuwa ku samra adeecidda Alle iyo ka fogaanshaha caasinimada, Rabbigoodna ku tala-saarta.",
+          "after": "Alle wuxuu ammaanay abaalka kuwa ku samra adeecidda Alle iyo ka fogaanshaha caasinimada, oo isaga keligiis ku tala-saarta.",
+          "note": "Garbled sentence; Arabic: Allah praised the reward; reliance on Him alone (وحده)."
+        }
+      ]
+    },
+    {
+      "claimId": "029-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa Alle dartiis u dadaala waa la hanuuniyaa",
+          "after": "Hanuunka kuwa jidka Alle ku dadaala",
+          "note": "Arabic في سبيل الله; nominal title."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Those who strive for Allah are guided",
+          "after": "Guidance for those who strive in Allah's cause",
+          "note": "Arabic في سبيل الله; nominal title."
+        }
+      ]
+    },
+    {
+      "claimId": "029-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ha adeecin waalidka haddii ay ku faraan shirki",
+          "after": "Waalidka looma adeeco shirkiga",
+          "note": "Follows the nominal Arabic title."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Do not obey parents in associating partners with Allah",
+          "after": "No obedience to parents in associating partners with Allah",
+          "note": "Follows the nominal Arabic title."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Haddii waalidku qofka ku dadaalaan inuu Alle wax la wadaajiyo, waxaa laga reebay inuu adeeco. al-Mukhtasar: makhluuq looma adeeco caasinimada Khaaliqa.",
+          "after": "Haddii waalidku qofka ku cadaadiyaan inuu Alle wax la wadaajiyo, waxaa laga reebay inuu adeeco. al-Mukhtasar: makhluuq looma adeeco caasinimada Khaaliqa.",
+          "note": "Arabic حملاه: press him."
+        }
+      ]
+    },
+    {
+      "claimId": "029-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Gaaladu waxay mu'miniinta u ballanqaadeen inay dembiyadooda qaadi doonaan haddii ay raacaan; Alle wuxuu sheegay inaanay waxba ka qaadi doonin, balse ay qaadi doonaan dembigooda iyo dembiga kuwa ay lumiyeen.",
+          "after": "Gaaladu waxay mu'miniinta ugu yeereen inay raacaan, iyagoo sheeganaya inay dambiyadooda qaadi doonaan; Alle wuxuu sheegay inaanay waxba ka qaadi doonin, balse ay qaadi doonaan dambiyadooda iyo dambiyada kuwa ay lumiyeen.",
+          "note": "dembi → dambi (G67) Arabic: invited them, claiming (زاعمين); not a promise. dembi → dambi."
+        }
+      ]
+    },
+    {
+      "claimId": "029-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Shucayb wuxuu qowmkiisa ugu baaqay inay Alle keligiis caabudaan, maalinta aakhirana rajeeyaan, wuxuuna ka reebay inay dhulka fasaad ku faafiyaan.",
+          "after": "Shucayb wuxuu qowmkiisa ugu baaqay inay Alle keligiis caabudaan, Maalinta Aakhirona rajeeyaan, wuxuuna ka reebay inay dhulka fasaad ku faafiyaan iyagoo dambiyo falaya.",
+          "note": "Arabic بالمعاصي (through sins); اليوم الآخر → Maalinta Aakhiro (G33)."
+        }
+      ]
+    },
+    {
+      "claimId": "029-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu sheegay in nolosha adduunku tahay madadaalo iyo ciyaar, nolosha dhabta ahna ay tahay tan aakhirada.",
+          "after": "Alle wuxuu sheegay in nolosha adduunku tahay madadaalo qalbiyada ah iyo ciyaar, nolosha dhabta ahna ay tahay tan aakhirada.",
+          "note": "Arabic لهو للقلوب."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah states that the life of this world is amusement and play, and that true life is the life of the Hereafter.",
+          "after": "Allah states that the life of this world is amusement for the hearts and play, and that true life is the life of the Hereafter.",
+          "note": "Arabic لهو للقلوب."
+        }
+      ]
+    },
+    {
+      "claimId": "029-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": [
+    "جاهد في سبيل الله rendered \"strive in Allah's cause\" / \"jidka Alle ku dadaal\" (G54, G71).",
+    "Somali \"ehlul-kitaabka\" → \"Ahlul-Kitaabka\" (G20)."
+  ]
+}

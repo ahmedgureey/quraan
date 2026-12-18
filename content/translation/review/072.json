@@ -1,0 +1,322 @@
+{
+  "surah": 72,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "072-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Jinn waa suurad Makki ah. Waxay ka warramaysaa koox jinni ah oo Qur'aanka dhegaysatay oo rumaysay, iyo waxay ka sheegeen tawxiidka iyo xaaladdooda. Waxay xusaysaa in masaajiddu Alle u gaar yihiin, in Nebigu ﷺ aanu cidna dhib iyo dan midna u hayn oo uu gaadhsiiye keliya yahay, iyo in Alle keligiis og yahay waxa maqan, marka laga reebo waxa uu u muujiyo rasuul uu doortay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Jinn waa suurad Makki ah. Waxay ka warramaysaa koox jinni ah oo Qur'aanka dhegaysatay oo rumaysay, iyo waxay ka sheegeen tawxiidka iyo xaaladdooda. Waxay xusaysaa in masaajiddu Alle u gaar yihiin, in Nebigu ﷺ aanu cidna dhib iyo hanuun midna u hayn oo uu gaadhsiiye keliya yahay, iyo in Alle keligiis og yahay waxa maqan, marka laga reebo waxa uu u muujiyo rasuul uu doortay oo uu raalli ka yahay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "رشدًا = guidance (Somali said \"benefit\"); restored \"and approves\" (يرضاه)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "omitted_qualification",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Jinn is a Makkan Surah. It tells of a group of jinn who listened to the Qur'an and believed, and what they said about Allah's oneness and their own condition. It states that places of worship belong to Allah, that the Prophet ﷺ controls neither harm nor guidance for anyone and only conveys, and that Allah alone knows the unseen except what He discloses to a messenger He chooses. The selected teachings are not a complete list.",
+          "after": "Al-Jinn is a Makkan Surah. It tells of a group of jinn who listened to the Quran and believed, and what they said about Allah's oneness and their own condition. It states that places of worship belong to Allah, that the Prophet ﷺ controls neither harm nor guidance for anyone and only conveys, and that Allah alone knows the unseen except what He discloses to a messenger He chooses and approves. The selected teachings are not a complete list.",
+          "note": "Restored يرضاه. Qur'an → Quran"
+        }
+      ]
+    },
+    {
+      "claimId": "072-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Haddii jinniga iyo insiguba ku toosnaadaan jidka Islaamka, Alle wuxuu siin lahaa biyo badan iyo nimcooyin, si uu u imtixaamo inay ku shukrinayaan. al-Sacdi: waxa ka hor istaagay waa dulmigooda iyo xadgudubkooda.",
+          "after": "Haddii jinniga iyo bini-aadamkuba ku toosnaadaan jidka Islaamka, Alle wuxuu siin lahaa biyo badan iyo nimcooyin, si uu u imtixaamo inay ku shukrinayaan. al-Sacdi: waxa ka hor istaagay waa dulmigooda iyo xadgudubkooda.",
+          "note": "\"insiga\" is an Arabic calque; use bini-aadamka."
+        }
+      ]
+    },
+    {
+      "claimId": "072-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle waa ogaha waxa maqan, cidna kuma muujiyo waxa maqan, marka laga reebo rasuul uu raalli ka yahay, oo uu tuso waxa uu doono, malaa'igana ilaalo uga dhigo. al-Sacdi: wuxuu keligiis og yahay qalbiyada, siraha iyo waxa maqan.",
+          "after": "Alle keligiis ayaa og waxa maqan, cidna kuma muujiyo waxa maqan, marka laga reebo rasuul uu doorto, oo uu tuso waxa uu doono, malaa'igana ilaalo uga dhigo. al-Sacdi: wuxuu keligiis og yahay qalbiyada, siraha iyo waxa maqan.",
+          "note": "Arabic: Allah alone; اختاره = chooses."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah is the Knower of the unseen and discloses it to no one except a messenger He approves, to whom He shows what He wills, guarded by angels. al-Sa'di: He alone knows what is in hearts, secrets and the unseen.",
+          "after": "Allah alone knows the unseen and discloses it to no one except a messenger He chooses, to whom He shows what He wills and whom He guards with angels. al-Sa'di: He alone knows what is in hearts, secrets and the unseen.",
+          "note": "Arabic: Allah alone (وحده); اختاره = chooses; angels guard the messenger."
+        }
+      ]
+    },
+    {
+      "claimId": "072-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Cidna, xataa Nebiga, ma hayso dhib iyo dan",
+          "after": "Cid aan Alle ahayn uma hayso dhib iyo dan cid kale",
+          "note": "Matched to the Arabic title."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "No one, not even the Prophet, controls harm or benefit",
+          "after": "No one besides Allah controls harm or benefit for others",
+          "note": "Arabic title has no \"not even the Prophet\"; it says \"besides Allah\" and \"for another\"."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu yidhaahdo: dhib idinkama celin karo, dan idiinma keeni karo, haddaan Alle caasiyana cidna iga ma badbaadin karto. al-Sacdi: haddii Rasuulka, oo ah kan ugu dhammaystiran abuurka, aanu waxba hayn, dadka kale ayaa ka sii mudan.",
+          "after": "Nebiga ﷺ waxaa la faray inuu u sheego inaanu dhib ka celin karin, danna u keeni karin, iyo in haddii uu Alle caasiyo aanay cidna ka badbaadin karin. al-Sacdi: haddii Rasuulka, oo ah kan ugu dhammaystiran abuurka, aanu waxba hayn, dadka kale ayaa ka sii mudan.",
+          "note": "Quoted speech recast as reported, as in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to say: I have no power to harm you or guide you, and no one can protect me from Allah. al-Sa'di: if the Messenger, the most perfect of creation, has no such power, others have it even less.",
+          "after": "The Prophet ﷺ is commanded to tell them that he cannot ward off harm from them or bring them benefit, and that no one could save him from Allah if he disobeyed Him. al-Sa'di: if the Messenger, the most perfect of creation, has no such power, others have it even less.",
+          "note": "Quoted speech read like a verse translation; Arabic says ward off harm / bring benefit (English said \"harm you or guide you\")."
+        }
+      ]
+    },
+    {
+      "claimId": "072-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Masaajidda Alle la kala ha baryina cid kale",
+          "after": "Reebidda in masaajidda lagu baryo cid aan Alle ahayn",
+          "note": "Ungrammatical title rewritten to match the Arabic."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Masaajiddu waa Alle, sidaas darteed Alle la kala ha baryina cid kale. al-Sacdi: midna, ducada cibaadada iyo ducada weydiisashada; al-Muyassar: daacadnimada ducada iyo cibaadada Alle u yeela.",
+          "after": "Masaajiddu waxay u yihiin cibaadada Alle keligiis, sidaas darteed cid kale laguma caabudo, cidna lalama baryo isaga. al-Sacdi: midna, ducada cibaadada iyo ducada weydiisashada; al-Muyassar: daacadnimada ducada iyo cibaadada Alle u yeela.",
+          "note": "Restored \"no one else is worshipped in them\"; grammar fixed."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Places of worship belong to Allah, so call upon no one besides Allah. al-Sa'di: neither in the prayer of worship nor in asking; al-Muyassar: devote supplication and worship in them to Him alone.",
+          "after": "Places of worship are for the worship of Allah alone, so no one else is to be worshipped in them or called upon along with Him. al-Sa'di: neither the supplication of worship nor the supplication of asking; al-Muyassar: devote supplication and worship in them to Him alone.",
+          "note": "Restored \"no one else is worshipped in them\"."
+        }
+      ]
+    },
+    {
+      "claimId": "072-p02",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "072-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: ka jeedsashada xuska Rabbiga",
+          "after": "Digniin: ka jeedsashada xuska Alle",
+          "note": "ذكر الله → xuska Alle."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Warning against turning away from the Lord's remembrance",
+          "after": "Warning against turning away from Allah's remembrance",
+          "note": "ذكر الله → Allah's remembrance (not \"the Lord's\")."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qofkii ka jeedsada xuska Rabbigiis, wuxuu gelinayaa cadaab adag. al-Sacdi: xuska Alle waa kitaabkiisa, qofkii aan raacin oo ka halmaamay.",
+          "after": "Qofkii ka jeedsada Qur'aanka iyo waanadiisa, Rabbigiis wuxuu geliyaa cadaab adag oo dhib badan. al-Sacdi: waa qofkii ka jeedsada xuska Alle oo ah kitaabkiisa, oo aan raacin.",
+          "note": "Matched to the Arabic; removed added \"forgot it\"."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Whoever turns away from his Lord's remembrance, He will make him enter a severe punishment. al-Sa'di: remembrance here is His Book; this is whoever does not follow it.",
+          "after": "Whoever turns away from the Quran and its admonitions, his Lord will make him enter an arduous punishment. al-Sa'di: this is whoever turns away from Allah's remembrance, which is His Book, and does not follow it.",
+          "note": "Text read like a verse translation; Arabic speaks of turning from the Quran and its admonitions."
+        }
+      ]
+    },
+    {
+      "claimId": "072-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "style",
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Nebigu ﷺ wuxuu leeyahay gaadhsiinta farriinta Alle; qofkii caasiya Alle iyo Rasuulkiisa wuxuu mudan yahay Naarta Jahannamo. al-Sacdi: waxaa loola jeedaa caasinimada gaalnimada ah; dembi kaliya ahi ma keeno ku waarid Naarta.",
+          "after": "Waxa keliya ee Nebiga ﷺ saaran waa gaadhsiinta farriinta Alle; qofkii caasiya Alle iyo Rasuulkiisa hoygiisu waa Naarta. al-Sacdi: waxaa loola jeedaa caasinimada gaalnimada ah; dambi kaliya ahi ma keeno ku waarid Naarta.",
+          "note": "النار → Naarta (not Jahannamo); مصيره = destination. dembi → dambi (glossary G67 spelling)"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ has only to convey Allah's message; whoever disobeys Allah and His Messenger has the fire of Hell. al-Sa'di: this means disobedience that amounts to disbelief; mere sin does not bring eternity in the Fire.",
+          "after": "The Prophet ﷺ has only to convey Allah's message; whoever disobeys Allah and His Messenger has the Fire as his destination. al-Sa'di: this means disobedience that amounts to disbelief; mere sin does not bring eternity in the Fire.",
+          "note": "النار → the Fire."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

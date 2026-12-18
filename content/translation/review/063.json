@@ -1,0 +1,202 @@
+{
+  "surah": 63,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "063-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Munaafiquun waa suurad Madani ah. Waxay tilmaamaysaa munaafiqiintii Madiina ee iimaanka muujiyey oo gaalnimo qariyey: dhaarahooda beenta ah, muuqaalkooda iyo hadalkooda soo jiidashada leh, iyo erayadoodii ka dhanka ahaa Muslimiinta. Waxay caddaynaysaa in khasnadaha rizqiga iyo sharaftu Alle iska leeyihiin. Waxay ku dhammaanaysaa digniin ah in hantida iyo carruurtu aanay ka mashquulin xuska Alle, iyo amar ah in la bixiyo geerida ka hor. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Munaafiquun waa suurad Madani ah. Waxay tilmaamaysaa munaafiqiintii Madiina ee iimaanka muujiyey oo gaalnimo qariyey: dhaarahooda beenta ah, muuqaalkooda iyo hadalkooda soo jiidashada leh, iyo erayadoodii ka dhanka ahaa Muslimiinta. Waxay caddaynaysaa in khasnadaha rizqiga iyo sharaftu Alle iska leeyihiin. Waxay ku dhammaanaysaa reebid ah in hantida iyo carruurtu aanay ka mashquulin xuska Alle, iyo amar ah in la bixiyo geerida ka hor. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic النهي = prohibition; 'digniin' (warning) weakened it."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Munafiqun is a Madinan Surah. It describes the hypocrites of Madinah who showed faith and hid disbelief: their false oaths, impressive looks and speech, and their words against the Muslims. It states that the treasuries of provision and honour belong to Allah, and closes by forbidding distraction by wealth and children from remembering Allah and commanding spending before death. The selected teachings are not a complete list.",
+          "after": "Al-Munafiqun is a Madinan Surah. It describes the hypocrites of Madinah who showed faith and hid disbelief: their false oaths, impressive looks and speech, and their words against the Muslims. It states that the treasuries of provision and honour belong to Allah, and closes by prohibiting distraction by wealth and children from remembering Allah and commanding spending before death. The selected teachings are not a complete list.",
+          "note": "النهي → 'prohibiting'."
+        }
+      ]
+    },
+    {
+      "claimId": "063-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "063-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Rizqiga iyo sharaftu waa Alle",
+          "after": "Rizqiga iyo sharafta waxaa iska leh Alle",
+          "note": "لله = belong to Allah; 'waa Alle' (are Allah) was wrong."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Khasnadaha rizqiga ee samooyinka iyo dhulka waxay gacanta ugu jiraan Alle keligiis, wuxuuna ka siiyaa cidduu doono. Sharaftu waa Alle, Rasuulkiisa iyo mu'miniinta, ee ma aha munaafiqiinta, oo aan taas garanayn (al-Mukhtasar, al-Muyassar).",
+          "after": "Khasnadaha rizqiga ee samooyinka iyo dhulka waxay gacanta ugu jiraan Alle keligiis, wuxuuna ka siiyaa cidduu doono. Sharafta waxaa leh Alle, Rasuulkiisa iyo mu'miniinta, ma aha munaafiqiinta, kuwaas oo aan taas garanayn (al-Mukhtasar, al-Muyassar).",
+          "note": "العزة لله = honour belongs to Allah; 'waa Alle' was wrong."
+        }
+      ]
+    },
+    {
+      "claimId": "063-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Hantida iyo carruurtu yaanay idinka mashquulin xuska Alle",
+          "after": "Reebidda in hantida iyo carruurtu ka mashquuliyaan xuska Alle",
+          "note": "Somali title was a translation of the verse; rewritten as a statement of the prohibition."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "verse_wording",
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Let not wealth and children distract you from remembering Allah",
+          "after": "Prohibition on being distracted by wealth and children from remembering Allah",
+          "note": "English title was a translation of the verse; rewritten as a statement of the prohibition."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic title is an 8-word quotation of 63:9. English and Somali titles were rewritten; the Arabic title needs rephrasing by a reviewer."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are forbidden to let their wealth and children distract them from remembering Allah; those who do are the losers. al-Mukhtasar: from prayer and other obligations; al-Muyassar: from worshipping and obeying Allah.",
+          "after": "Believers are prohibited from letting their wealth and children distract them from remembering Allah; those who do are the losers. al-Mukhtasar: from prayer and other obligations; al-Muyassar: from worshipping and obeying Allah.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "063-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "063-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: ku khiyaamoobidda muuqaalka iyo hadal qurxoon",
+          "after": "Digniin: ku khiyaanoobidda muuqaalka iyo hadal qurxoon",
+          "note": "Consistent spelling with 057-p02 (khiyaano)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Munaafiqiinta jidhkoodu wuu soo jiidan jiray, hadalkooduna wuu macaanaa, laakiin waxay ahaayeen sida qoryo darbi ku tiirsan. al-Sacdi: wax akhlaaq fiican iyo hanuun ah gadaashooda ma jirin.",
+          "after": "Munaafiqiinta jidhkoodu wuu soo jiidan jiray, hadalkoodana waa la dhegaysan jiray, laakiin waxay ahaayeen sida qoryo darbi ku tiirsan. al-Sacdi: wax akhlaaq fiican iyo hanuun ah gadaashooda ma jirin.",
+          "note": "تُسمع = were listened to, not 'were sweet'."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

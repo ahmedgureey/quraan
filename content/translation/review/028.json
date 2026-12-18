@@ -1,0 +1,408 @@
+{
+  "surah": 28,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "028-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Qasas waa suurad Makki ah. Waxay si faahfaahsan u sheegaysaa qisada Muuse: dhalashadiisa iyo Fircoon, dilkii Qibdiga iyo toobaddiisa, Madyan, risaaladda iyo halaagga Fircoon. Waxay ka jawaabaysaa marmarsiyooyinka Quraysh, waxay sheegaysaa qisada Qaaruun iyo hantidiisa, waxayna ku dhammaanaysaa in aakhiradu u sugnaatay kuwa aan doonayn kibir iyo fasaad. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Qasas waa suurad Makki ah. Waxay si faahfaahsan u sheegaysaa qisada Muuse: dhalashadiisa iyo Fircoon, dilkii Qibdiga iyo toobaddiisa, Madyan, risaaladda iyo halaagga Fircoon. Waxay ka jawaabaysaa marmarsiyooyinka Quraysh, waxay sheegaysaa qisada Qaaruun iyo hantidiisa, waxayna ku dhammaanaysaa in nimcada aakhiradu u sugnaatay kuwa aan doonayn kibir iyo fasaad. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic نعيم الآخرة: the bliss of the Hereafter."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Qasas is a Makkan Surah. It tells the story of Musa in detail: his birth under Pharaoh, the killing of the Copt and his repentance, Madyan, his mission and Pharaoh's destruction. It answers the excuses of Quraysh, tells the story of Qarun and his wealth, and closes by stating that the Hereafter is for those who seek neither arrogance nor corruption. The selected teachings are not a complete list.",
+          "after": "Al-Qasas is a Makkan Surah. It tells the story of Moses in detail: his birth under Pharaoh, the killing of the Copt and his repentance, Madyan, his mission and Pharaoh's destruction. It answers the excuses of Quraysh, tells the story of Qarun and his wealth, and closes by stating that the bliss of the Hereafter is for those who seek neither arrogance nor corruption. The selected teachings are not a complete list.",
+          "note": "Musa → Moses (glossary §1) Arabic نعيم الآخرة: the bliss of the Hereafter."
+        }
+      ]
+    },
+    {
+      "claimId": "028-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Muuse wuxuu qirtay inuu naftiisa dulmiyey markuu Qibdiga dilay, wuxuuna Alle weydiistay dambi dhaaf; Alle wuu u dambi dhaafay.",
+          "after": "Muuse wuxuu qirtay inuu naftiisa dulmiyey markuu Qibdiga dilay, wuxuuna Rabbigiis weydiistay dambi dhaaf; Alle wuu u dambi dhaafay.",
+          "note": "Arabic ربه: his Lord."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Musa admitted that he had wronged himself by killing the Copt and asked his Lord for forgiveness, and Allah forgave him.",
+          "after": "Moses admitted that he had wronged himself by killing the Copt and asked his Lord for forgiveness, and Allah forgave him.",
+          "note": "Musa → Moses (glossary §1)"
+        }
+      ]
+    },
+    {
+      "claimId": "028-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Gabadhii waxay aabbaheed kula talisay inuu Muuse shaqaaleysiiyo, maadaama uu leeyahay awood uu shaqada ku qabto iyo aaminnimo uu wax ku dhawro.",
+          "after": "Mid ka mid ah labadii gabdhood waxay aabbaheed kula talisay inuu Muuse shaqaaleysiiyo, maadaama uu leeyahay awood uu shaqada ku qabto iyo aaminnimo uu wax ku dhawro.",
+          "note": "Arabic إحدى البنتين: one of the two daughters."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "One of the daughters advised her father to hire Musa because he combined strength for the work with trustworthiness in what he was given.",
+          "after": "One of the daughters advised her father to hire Moses because he combined strength for the work with trustworthiness in keeping what he was entrusted with.",
+          "note": "Musa → Moses (glossary §1) Arabic حفظ ما يؤتمن عليه."
+        }
+      ]
+    },
+    {
+      "claimId": "028-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Xumaanta ku celi wanaag, kana jeeso hadalka aan faa'iidada lahayn",
+          "after": "In xumaanta wanaag lagu celiyo iyo ka jeesashada hadalka aan faa'iidada lahayn",
+          "note": "Arabic title is nominal; imperative removed from a derived item."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta ehlul-kitaabka ah waxaa lagu ammaanay samir, inay xumaanta wanaag ku celiyaan, wax bixiyaan, oo ka jeestaan hadalka baadilka ah markay maqlaan; ajarkoodana laba jeer ayaa la siiyaa.",
+          "after": "Mu'miniinta Ahlul-Kitaabka waxaa lagu ammaanay samirkooda, inay xumaanta wanaag ku celiyaan, wax bixiyaan, oo ka jeestaan baadilka markay maqlaan; Alle wuxuu u ballanqaaday ajar laban-laab ah.",
+          "note": "ehlul-kitaabka → Ahlul-Kitaabka (G20); Arabic: He promised them the double reward (وعدهم)."
+        }
+      ]
+    },
+    {
+      "claimId": "028-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "028-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ku raadso aakhirada waxa Alle ku siiyey",
+          "after": "In aakhirada lagu raadiyo waxa Alle bixiyey",
+          "note": "Arabic title is nominal; imperative removed from a derived item."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qowmkii Qaaruun waxay kula taliyeen inuu hantida Alle siiyey ku raadsado aakhirada, aanu illoobin qaybtiisa xalaasha ah ee adduunka, wanaag u sameeyo dadka sidii Alle ugu wanaajiyey, fasaadna aanu raadin.",
+          "after": "Qowmkii Qaaruun waxay kula taliyeen inuu hantida Alle siiyey ku raadsado aakhirada, aanu illoobin qaybtiisa xalaasha ah ee adduunka, wanaag sameeyo sidii Alle ugu wanaajiyey, fasaadna aanu raadin.",
+          "note": "\"to people\" is not in the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "028-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Aakhiradu waa kuwa aan doonayn kibir iyo fasaad",
+          "after": "Nimcada aakhiradu waxay u sugnaatay kuwa aan doonayn kibir iyo fasaad",
+          "note": "Arabic نعيم الآخرة: the bliss of the Hereafter."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Hereafter is for those who seek neither arrogance nor corruption",
+          "after": "The bliss of the Hereafter is for those who seek neither arrogance nor corruption",
+          "note": "Arabic نعيم الآخرة."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah has made the bliss of the Hereafter for those who seek neither arrogance against the truth nor corruption in the land; the good end belongs to the God-fearing.",
+          "after": "Allah has made the bliss of the Hereafter for those who seek neither arrogance against the truth nor corruption in the land; the good end belongs to those mindful of Allah.",
+          "note": "أهل التقوى → mindful of Allah (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "028-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: kibirka iyo kala qaybinta dadka",
+          "after": "Digniin: xad-gudubka iyo kala qaybinta dadka",
+          "note": "Arabic الطغيان: tyranny, not arrogance."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Fircoon wuu isla weynaaday, dadkii wuu kala qaybiyey, koox buu daciifiyey, wuxuuna ka mid ahaa kuwa fasaada.",
+          "after": "Fircoon wuu xad-gudbay oo dadka ku xoogsaday, dadkii dalkiisa kooxo buu u kala qaybiyey, koox ka mid ahna wuu daciifiyey, wuxuuna ka mid ahaa kuwa fasaada.",
+          "note": "Arabic طغى وتسلّط: tyranny and domination."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Pharaoh was tyrannical, divided his people into factions, oppressed one group of them, and was among the corrupters.",
+          "after": "Pharaoh was tyrannical and domineering, divided the people of his land into factions, oppressed one group of them, and was among the corrupters.",
+          "note": "Arabic تسلّط; أهل بلده."
+        }
+      ]
+    },
+    {
+      "claimId": "028-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "028-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qaaruun wuu isla weynaaday; qowmkiisii waxay ka reebeen farxadda kibirka leh, maadaama aanu Alle jeclayn kuwa sidaas yeela.",
+          "after": "Qaaruun wuu isla weynaaday; qowmkiisii waxay kula taliyeen inuusan ku farxin farxad kibir leh, maadaama aanu Alle jeclayn kuwa sidaas yeela.",
+          "note": "Arabic نصحوه: they advised him."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qarun behaved arrogantly; his people warned him against arrogant exultation, since Allah does not love those who exult so.",
+          "after": "Qarun behaved arrogantly; his people advised him not to exult arrogantly, since Allah does not love those who exult so.",
+          "note": "Arabic نصحوه: they advised him."
+        }
+      ]
+    },
+    {
+      "claimId": "028-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qaaruun waxaa laga reebay inuu fasaad ka raadiyo dhulka, maadaama Alle neceb yahay kuwa fasaada.",
+          "after": "Qaaruun waxaa laga reebay inuu dhulka fasaad ku raadiyo isagoo dambiyo falaya, maadaama Alle neceb yahay kuwa fasaada.",
+          "note": "Arabic بالمعاصي: through sins."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qarun was told not to seek corruption in the land through sin, since Allah detests those who spread corruption.",
+          "after": "Qarun was forbidden to seek corruption in the land through sins, since Allah detests those who spread corruption.",
+          "note": "Arabic نُهي: forbidden."
+        }
+      ]
+    },
+    {
+      "claimId": "028-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: baryidda ilaah kale",
+          "after": "Digniin: caabudidda wax aan Alle ahayn",
+          "note": "Arabic عبادة: worship, not calling on."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against calling on another god",
+          "after": "Warning against worshipping other than Allah",
+          "note": "Arabic عبادة: worship."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "Moses per glossary §1; Qarun left as is (not in the glossary)."
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "081",
   "number": 81,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 29,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda At-Takwiir waa suurad Makki ah. Waxay sharraxaysaa calaamadaha Maalinta Qiyaamaha: qorraxda, xiddigaha, buuraha iyo badaha oo is beddela, gabadhii nolosha lagu aasay oo la weydiiyo, iyo in naf kastaa ogaato waxay hormarisay. Waxay caddaynaysaa in Qur'aanku yahay hadal uu keenay rasuul sharaf leh, oo yahay waano u ah qofkii doona inuu toosnaado. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda At-Takwiir waa suurad Makki ah. Waxay sharraxaysaa argagaxa Maalinta Qiyaamaha: qorraxda, xiddigaha, buuraha iyo badaha oo is beddela, gabadhii nolosha lagu aasay oo la weydiiyo, iyo in naf kastaa ogaato waxay hormarisay. Waxay caddaynaysaa in Qur'aanku yahay hadal uu keenay rasuul sharaf leh, oo yahay waano u ah qofkii doona inuu toosnaado. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة التكوير سورة مكية. تصف أهوال يوم القيامة من تكوير الشمس وانكدار النجوم وتسيير الجبال وتسجير البحار، وسؤال الطفلة المدفونة حية، وأن كل نفس تعلم ما قدمت، وتقرر أن القرآن قول رسول كريم، وأنه موعظة لمن شاء أن يستقيم. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "At-Takwir is a Makkan Surah. It describes the upheavals of the Day of Resurrection: the sun, stars, mountains and seas transformed, the girl buried alive being questioned, and every soul knowing what it sent ahead. It states that the Qur'an is brought by a noble messenger and is a reminder for whoever wishes to be upright. The selected teachings are not a complete list."
+      "en": "At-Takwir is a Makkan Surah. It describes the upheavals of the Day of Resurrection: the sun, stars, mountains and seas transformed, the girl buried alive being questioned, and every soul knowing what it sent ahead. It states that the Quran is brought by a noble messenger and is a reminder for whoever wishes to be upright. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -171,14 +171,14 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Qur'aanku waa waano; ku toosnaanta xaqa",
+        "so": "Qur'aanku waa waano u ah qofkii doona inuu toosnaado",
         "ar": "القرآن موعظة لمن أراد الاستقامة",
-        "en": "The Qur'an is a reminder for whoever wishes to be upright"
+        "en": "The Quran is a reminder for whoever wishes to be upright"
       },
       "explanation": {
-        "so": "Qur'aanku waa xusuusin iyo waano u ah jinniga iyo insiga, gaar ahaan qofkii doona inuu ku toosnaado jidka xaqa. al-Sacdi: waxay ku xusuustaan Rabbigood, amarrada iyo reebabka.",
+        "so": "Qur'aanku waa xusuusin iyo waano u ah jinniga iyo bini-aadamka, qofkii doona inuu ku toosnaado jidka xaqa. al-Sacdi: waxay ku xusuustaan Rabbigood, amarradiisa iyo reebabkiisa.",
         "ar": "القرآن تذكير وموعظة للجن والإنس، لمن شاء منهم أن يستقيم على طريق الحق، وقال السعدي: يتذكرون به ربهم والأوامر والنواهي.",
-        "en": "The Qur'an is a reminder and admonition for jinn and humans, for whoever wishes to keep to the path of truth. al-Sa'di: through it they remember their Lord and His commands and prohibitions."
+        "en": "The Quran is a reminder and admonition for jinn and humans, for whoever wishes to keep to the path of truth. al-Sa'di: through it they remember their Lord and His commands and prohibitions."
       },
       "verses": [
         {
@@ -253,9 +253,9 @@
         "en": "Every soul will know what it sent ahead"
       },
       "explanation": {
-        "so": "Marka calaamadahaasi dhacaan, naf kastaa waxay ogaan doontaa camalkii ay maalintaas u hormarisay, khayr ama shar. al-Sacdi: waxa ay camal ka hormarisay ayaa u soo hor jeedi doona.",
+        "so": "Marka argagaxaasi dhacaan, naf kastaa waxay ogaan doontaa camalkii ay hormarisay, khayr ama shar. al-Sacdi: waxa ay camal ka hormarisay ayaa u soo hor jeedi doona.",
         "ar": "إذا وقعت تلك الأهوال علمت كل نفس ما قدمت من خير أو شر، وقال السعدي: ما حضر لديها من الأعمال التي قدمتها.",
-        "en": "When those events occur, every soul will know the good or evil it sent ahead for that Day. al-Sa'di: the deeds it sent ahead will be present before it."
+        "en": "When those events occur, every soul will know the good or evil it sent ahead. al-Sa'di: the deeds it sent ahead will be present before it."
       },
       "verses": [
         {
@@ -332,7 +332,7 @@
         "en": "Warning against burying girls alive"
       },
       "explanation": {
-        "so": "Gabadhii nolosha lagu aasay ayaa Maalinta Qiyaamaha la weydiin doonaa dembiga loo dilay. al-Sacdi: jaahiliyaddu way aasi jirtay gabdhaha iyagoo nool, cabsi faqri dartiis; iyadu dembi ma lahayn, su'aashuna waa canaan iyo cambaarayn u ah kuwii dilay; al-Muyassar: waa su'aal lagu raaxaysiinayo iyada laguna ceebaynayo kii aasay.",
+        "so": "Gabadhii nolosha lagu aasay ayaa Maalinta Qiyaamaha la weydiin doonaa dambiga loo dilay. al-Sacdi: jaahiliyaddu way aasi jirtay gabdhaha iyagoo nool, cabsi faqri dartiis; iyadu dambi ma lahayn, su'aashuna waa canaan iyo cambaarayn u ah kuwii dilay; al-Muyassar: waa su'aal lagu raaxaysiinayo iyada laguna ceebaynayo kii aasay.",
         "ar": "تُسأل الطفلة المدفونة حية يوم القيامة: بأي جريمة قُتلت؟ وقال السعدي: كانت الجاهلية تدفن البنات أحياء خشية الفقر، ومعلوم أنه لا ذنب لها، ففي هذا توبيخ لقاتليها، وقال الميسر: سؤال تطييب لها وتبكيت لوائدها.",
         "en": "The girl buried alive will be asked on the Day of Resurrection for what crime she was killed. al-Sa'di: people before Islam buried girls alive for fear of poverty; she had no sin, so the question rebukes her killers. al-Muyassar: it comforts her and shames the one who buried her."
       },
@@ -407,9 +407,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:28b7bee4e3c72242"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:28b7bee4e3c72242"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:28b7bee4e3c72242"
+      }
     },
     "history": []
   }

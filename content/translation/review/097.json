@@ -1,0 +1,104 @@
+{
+  "surah": 97,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "097-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Qadr is a Makkan Surah. It states that the Qur'an was sent down on the Night of Decree, one of the nights of Ramadan; that this night is full of good; that the angels and Jibril descend in it with every matter Allah has decreed; and that it is peace until dawn. The selected teachings are not a complete list.",
+          "after": "Al-Qadr is a Makkan Surah. It states that the Quran was sent down on the Night of Decree, one of the nights of Ramadan; that this night is full of good; that the angels and Jibril descend in it with every matter Allah has decreed; and that it is peace until dawn. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran (G16)."
+        }
+      ]
+    },
+    {
+      "claimId": "097-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Habeenka Qadarka waa habeen khayr weyn leh: camalka wanaagsan ee lagu sameeyo wuxuu ka khayr badan yahay camalka kun bilood oo aan habeenkaas ku jirin. al-Mukhtasar: qofkii u istaaga iimaan iyo ajar raadin; al-Sacdi: waa nimco Alle ugu deeqay ummaddan.",
+          "after": "Habeenka Qadarka waa habeen khayr weyn leh: camalka wanaagsan ee lagu sameeyo wuxuu ka khayr badan yahay camalka kun bilood oo aan habeenkaas ku jirin. al-Mukhtasar: qofkii salaad ku istaaga isagoo rumaysan oo ajar raadinaya; al-Sacdi: waa nimco Alle ugu deeqay ummaddan.",
+          "note": "Clearer rendering of قامها إيمانًا واحتسابًا."
+        }
+      ]
+    },
+    {
+      "claimId": "097-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu Qur'aanka soo dejiyey habeenka sharafta leh ee Qadarka, oo ka mid ah habeenada Ramadaan. al-Sacdi: waxaa loo magacaabay Qadar weynida qaddarkiisa darteed, iyo inuu habeenkaas qaddaro waxa sanadka dhici doona.",
+          "after": "Alle wuxuu Qur'aanka soo dejiyey habeenka sharafta leh ee Qadarka, oo ka mid ah habeenada Ramadaan. al-Sacdi: waxaa loo magacaabay Qadar weynida qaddarkiisa darteed, iyo in habeenkaas la qaddaro waxa sanadka dhici doona sida cimriyada iyo rizqiga.",
+          "note": "Arabic names life spans and provisions; passive يقدَّر kept."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Qur'an was sent down on the Night of Decree",
+          "after": "The Quran was sent down on the Night of Decree",
+          "note": "Qur'an → Quran."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah sent down the Qur'an on the Night of Decree and honour, one of the nights of Ramadan. al-Sa'di: it is so named for its great worth, and because what will happen in the year is decreed in it.",
+          "after": "Allah sent down the Quran on the Night of Decree and honour, one of the nights of Ramadan. al-Sa'di: it is so named for its great worth, and because what will happen in the year, such as life spans and provisions, is decreed in it.",
+          "note": "Qur'an → Quran; Arabic names life spans and provisions (الآجال والأرزاق)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

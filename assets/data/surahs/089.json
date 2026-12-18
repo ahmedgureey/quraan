@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "089",
   "number": 89,
   "names": {
@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 30,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -269,9 +269,9 @@
         "en": "The soul at peace with faith and the remembrance of Allah"
       },
       "explanation": {
-        "so": "Nafta mu'minka ah ee ku xasilloon iimaanka iyo camalka wanaagsan waxaa geerida iyo Maalinta Qiyaamaha lagu odhan doonaa: Rabbigaa ku noqo adigoo raalli ah oo laga raalli yahay. al-Muyassar iyo al-Sacdi: waa ku xasilloon xuska Alle.",
+        "so": "Nafta mu'minka ah ee ku xasilloon iimaanka iyo camalka wanaagsan, geerida iyo Maalinta Qiyaamaha waxaa lagu odhan doonaa inay Rabbigeed ku noqoto iyadoo ku raalli ah abaalgudkiisa, Alle-na uu ka raalli yahay. al-Muyassar iyo al-Sacdi: waa ku xasilloon xuska Alle.",
         "ar": "يقال لنفس المؤمن المطمئنة إلى الإيمان والعمل الصالح عند الموت ويوم القيامة أن تعود إلى ربها وهي راضية بثوابه وقد رضي الله عنها، وقال الميسر والسعدي: المطمئنة إلى ذكر الله.",
-        "en": "The believer's soul, at peace with faith and good deeds, will be told at death and on the Day of Resurrection to return to its Lord, pleased and pleasing to Him. al-Muyassar and al-Sa'di: at peace with the remembrance of Allah."
+        "en": "The believer's soul, at peace with faith and good deeds, will be told at death and on the Day of Resurrection to return to its Lord, pleased with His reward, with Allah pleased with it. al-Muyassar and al-Sa'di: at peace with the remembrance of Allah."
       },
       "verses": [
         {
@@ -348,9 +348,9 @@
         "en": "Warning against not honouring the orphan and not urging feeding the poor"
       },
       "explanation": {
-        "so": "Waxaa la canaanay kuwa aan agoonta ka sharfin rizqiga Alle siiyey, oo aan isu boorrin quudinta miskiinka aan haysan wax uu ku noolaado. al-Sacdi: taasi waxay ka timaaddaa bakhaylnimada iyo jacaylka adduunka ee qalbiyada ku adkaaday.",
+        "so": "Waxaa la canaanay kuwa aan agoonta ka sharfin rizqiga Alle siiyey, oo aan dadka kale ku boorrin quudinta miskiinka aan haysan wax uu ku noolaado. al-Sacdi: taasi waxay ka timaaddaa bakhaylnimada adduunka iyo jacaylkiisa daran.",
         "ar": "ذُمّ من لا يكرم اليتيم مما أعطاه الله، ولا يحث غيره على إطعام الفقير الذي لا يجد قوته، وقال السعدي: وذلك لأجل الشح على الدنيا ومحبتها الشديدة.",
-        "en": "Those who do not honour the orphan from what Allah gave them, and do not urge one another to feed the poor who lack food, are censured. al-Sa'di: this comes from avarice and a strong love of the world."
+        "en": "Those who do not honour the orphan from what Allah gave them, and do not urge others to feed the poor who lack food, are censured. al-Sa'di: this comes from avarice and a strong love of the world."
       },
       "verses": [
         {
@@ -577,9 +577,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:07e4db0ff05d0847"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:07e4db0ff05d0847"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:07e4db0ff05d0847"
+      }
     },
     "history": []
   }

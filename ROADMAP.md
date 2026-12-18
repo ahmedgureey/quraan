@@ -238,7 +238,15 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - New tools: `tool/research/audit_packet.dart`, `tool/research/verse_overlap.dart` and `scripts/content_audit.dart`, plus a `DUPLICATE_CONTENT` warning.
 - **Not done:** human source check, scholar review and `under_review` (no reviewer, B-01); printed editions (B-03); systematic Ibn Kathir comparison (60 / 986 claims); CONTENT_PRODUCTION_REPORT.md (a Phase 10 deliverable that is still missing).
 
-## Phase 12 — Translation (NOT authorized; requires owner approval and approved Arabic content)
+## Phase 12 — Multilingual Translation & Semantic Consistency ✅ AI-assisted translation review done (2026-12-18); human language review and approval NOT done
+
+**Actual status:** see TRANSLATION_REPORT.md.
+- Schema v2: per-language translation records (status, AI flag, source version and Arabic hash), new validator codes, and `translation_link.dart` / `translation_review.dart`.
+- All 986 claims were compared by AI in so/en against the Arabic master: 748 Somali and 641 English issues fixed. 110 Arabic issues stay open for the scholar, 93 of them verse wording. 41 claims are religiously unresolved. Every language is `translated` (AI); none is reviewed or approved.
+- Deliverables: TRANSLATION_REPORT.md, TRANSLATION_VERIFICATION_MATRIX.md, TRANSLATION_ISSUES_LOG.md, MULTILINGUAL_GLOSSARY.md, TRANSLATION_REVIEW_GUIDELINES.md, `content/translation/`, `reports/translation/`.
+- **Not done:** native-speaker language review, meaning review and approval (B-01); Arabic verse-wording fixes; on-device tests.
+
+## Phase 13 — NOT authorized (requires owner approval)
 
 ### Phase 5b — Full Search (owner: Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.

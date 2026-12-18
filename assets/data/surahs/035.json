@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "035",
   "number": 35,
   "names": {
@@ -9,11 +9,11 @@
   },
   "revelation": "makki",
   "ayahCount": 45,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Faadir waa suurad Makki ah. Waxay ku bilaabanaysaa ammaanta Alle ee abuuray samooyinka iyo dhulka, waxayna dadka xusuusinaysaa nimcooyinka Alle, kana digaysaa khiyaanada adduunka iyo shaydaanka. Waxay soo bandhigaysaa calaamooyinka abuurka, baahida dadku u qabaan Alle, in aanu qofna dembi qof kale qaadi doonin, ammaanta kuwa Qur'aanka akhriya oo salaadda ooga, iyo dulqaadka Alle ee ciqaabta dib u dhiga. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Faadir waa suurad Makki ah. Waxay ku bilaabantaa ammaanta Alle ee abuuray samooyinka iyo dhulka, waxayna dadka xusuusisaa nimcooyinka Alle, kana digtaa khiyaanada adduunka iyo shaydaanka. Waxay soo bandhigtaa calaamooyinka abuurka, baahida dadku u qabaan Alle, iyo in aanu qofna dambi qof kale qaadi doonin. Waxay ammaantaa kuwa Kitaabka akhriya oo salaadda ooga, waxayna ku dhammaataa dulqaadka Alle iyo sida uu u siiyo muhlad. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة فاطر سورة مكية. تبدأ بحمد الله فاطر السماوات والأرض، وتذكّر الناس بنعم الله، وتحذر من غرور الدنيا والشيطان، وتعرض آيات الخلق، وفقر الناس إلى الله، وأنه لا تحمل نفس وزر أخرى، وتثني على الذين يتلون الكتاب ويقيمون الصلاة، وتختم بحلم الله وإمهاله. والتعاليم المختارة ليست حصرًا لما في السورة.",
       "en": "Fatir is a Makkan Surah. It opens with the praise of Allah, Originator of the heavens and the earth, reminds people of His favours, warns against the deception of this world and of Satan, presents the signs of creation, people's need of Allah, and the rule that no soul bears another's burden. It praises those who recite the Book and establish prayer, and closes with Allah's forbearance in delaying punishment. The selected teachings are not a complete list."
     },
@@ -176,7 +176,7 @@
         "en": "Remembering Allah's favours"
       },
       "explanation": {
-        "so": "Dadka waxaa la faray inay xusuustaan nimcada Alle ee ay ku qanacsan yihiin qalbiga, ku ammaanaan carrabka, kuna adeecaan addimada; ma jiro abuure kale oo rizqi siiya.",
+        "so": "Dadka waxaa la faray inay xusuustaan nimcada Alle ee korkooda ah: iyagoo qalbiga ku qiraya, carrabka ku ammaanaya, addimadana ku adeecaya; maxaa yeelay ma jiro abuure kale oo iyaga rizqi siiya.",
         "ar": "أُمر الناس بذكر نعمة الله عليهم: اعترافًا بالقلب، وثناءً باللسان، وانقيادًا بالجوارح، إذ لا خالق غيره يرزقهم.",
         "en": "People are commanded to remember Allah's favour upon them: acknowledging it in the heart, praising Him with the tongue and obeying with the limbs, since there is no creator besides Him who provides for them."
       },
@@ -330,7 +330,7 @@
         "en": "Seeking honour from Allah through obedience"
       },
       "explanation": {
-        "so": "Qofkii doonaya sharaf adduun iyo aakhiro ha ka raadsado Alle, maadaama sharafta oo dhami isaga tahay, lagana helo adeecitaankiisa; hadalka wanaagsan ayaa u kora, camalka wanaagsanna kor buu u qaadaa. al-Muyassar: qofkii makhluuq ku sharaf raadsada Alle ayaa dulleeya.",
+        "so": "Qofkii doonaya sharaf adduunka ama aakhirada ha ka raadsado Alle, maadaama sharafta oo dhami isaga tahay, lagana helo oo keliya adeecitaankiisa; hadalka wanaagsan ayaa u kora, camalka wanaagsanna kor buu u qaadaa. al-Muyassar: qofkii makhluuq ku sharaf raadsada Alle ayaa dulleeya.",
         "ar": "من أراد العزة في الدنيا أو الآخرة فليطلبها من الله، فالعزة له جميعًا، ولا تنال إلا بطاعته، وإليه يصعد الكلم الطيب والعمل الصالح يرفعه، وقال الميسر: من اعتز بالمخلوق أذله الله.",
         "en": "Whoever wants honour in this world or the next should seek it from Allah, to whom all honour belongs, and it is gained only through obeying Him; good words rise to Him and good deeds raise them. al-Muyassar: whoever seeks honour through created beings, Allah humbles."
       },
@@ -402,7 +402,7 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Akhriska Qur'aanka, salaadda iyo bixinta",
+        "so": "Akhriska Kitaabka, oogidda salaadda iyo bixinta",
         "ar": "تلاوة الكتاب وإقامة الصلاة والإنفاق",
         "en": "Reciting the Book, establishing prayer and spending"
       },
@@ -479,12 +479,12 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Cilmigu wuxuu keenaa cabsida Alle",
+        "so": "Aqoonta Alle waxay keentaa ka cabsashadiisa",
         "ar": "العلم بالله سبب لخشيته",
         "en": "Knowledge of Allah leads to fearing Him"
       },
       "explanation": {
-        "so": "Alle waxaa si dhab ah uga cabsada kuwa garanaya sifooyinkiisa, sharcigiisa iyo calaamooyinka awoodiisa.",
+        "so": "Alle wuxuu caddeeyey in kuwa si dhab ah uga cabsada ay yihiin uun kuwa isaga garanaya, maadaama ay yaqaanaan sifooyinkiisa, sharcigiisa iyo calaamooyinka awoodiisa.",
         "ar": "بيّن الله أنه إنما يخشاه حق الخشية العالمون به، لمعرفتهم بصفاته وشرعه ودلائل قدرته.",
         "en": "Allah makes clear that those who truly fear Him are those who know Him — His attributes, His law and the signs of His power."
       },
@@ -638,7 +638,7 @@
         "en": "Racing ahead in good deeds"
       },
       "explanation": {
-        "so": "Ummadda Qur'aanka la dhaxalsiiyey waxay u qaybsan yihiin: mid naftiisa dulmiya, mid dhexdhexaad ah oo waajibaadka fuliya, iyo mid khayrka ku hormara Alle idankiis; tanina waa fadliga weyn.",
+        "so": "Alle wuxuu caddeeyey in kuwa ummaddan ka mid ah ee Kitaabka la dhaxalsiiyey ay u qaybsan yihiin: qaar naftooda dulmiya, qaar dhexdhexaad ah oo waajibaadka fuliya, iyo qaar khayrka ku hormara Alle idankiis; tanina waa fadliga weyn.",
         "ar": "بيّن الله أن الذين أورثهم الكتاب من هذه الأمة منهم ظالم لنفسه، ومنهم مقتصد يؤدي الواجبات، ومنهم سابق بالخيرات بإذن الله، وذلك هو الفضل الكبير.",
         "en": "Allah explains that among those of this community given the Book are some who wrong themselves, some who keep to the middle by doing the obligations, and some who race ahead in good deeds by His leave — and that is the great bounty."
       },
@@ -794,7 +794,7 @@
         "en": "Warning against evil deeds made to seem good"
       },
       "explanation": {
-        "so": "Qofka shaydaanku u qurxiyey camalkiisa xun oo wanaag u arkay isku mid ma aha qofka Alle hanuuniyey.",
+        "so": "Alle wuxuu caddeeyey in qofka shaydaanku u qurxiyey camalkiisa xun oo wanaag u arkay aanu la mid ahayn qofka Alle hanuuniyey oo xaqa xaq u arkay.",
         "ar": "بيّن الله أن من زيّن له الشيطان عمله السيئ فرآه حسنًا لا يستوي مع من هداه الله فرأى الحق حقًا.",
         "en": "Allah makes clear that one whose evil deeds Satan has made attractive, so that he sees them as good, is not like one whom Allah has guided to see the truth as truth."
       },
@@ -866,12 +866,12 @@
       "type": "derived_warning",
       "nature": "warning",
       "title": {
-        "so": "Qof kastaa dembigiisa ayuu ka masuul yahay",
+        "so": "Qof kastaa dambigiisa ayuu ka masuul yahay",
         "ar": "لا تحمل نفس ذنب غيرها",
         "en": "Each soul answers for its own sins"
       },
       "explanation": {
-        "so": "Qof kasta dembigiisa ayuu qaadaa; qofka dembiyadu cuslaadeen haddii uu cid u yeedho inay wax ka qaaddo, waxba lagama qaado, xataa haddii uu qaraabo dhow yahay.",
+        "so": "Qof kasta dambigiisa ayuu qaadaa; qofka dambiyadu cuslaadeen haddii uu cid u yeedho inay wax ka qaaddo, waxba lagama qaado, xataa haddii uu qaraabo dhow yahay.",
         "ar": "بيّن الله أن كل نفس تحمل ذنبها، وأن المثقلة بالذنوب إن دعت أحدًا ليحمل عنها شيئًا لم يُحمل عنها ولو كان قريبًا.",
         "en": "Allah makes clear that each soul bears its own sin, and that one weighed down by sins who calls on another to carry some of it will find none carried, even by a close relative."
       },
@@ -948,9 +948,9 @@
         "en": "Warning against evil scheming and arrogance"
       },
       "explanation": {
-        "so": "Gaaladii Quraysh waxay si adag ugu dhaarteen in haddii digniin-bixiye u yimaado ay ka toosnaan doonaan kana xaq raacsanaan doonaan umadaha kale, balse markuu u yimid xaqa ayay ka sii fogaadeen. Alle wuxuu caddeeyay in dhaartoodu aanay ka imaan ujeeddo wanaagsan ee ay ahayd kibir iyo khiyaano, dhagarta xunna ay ku dhacdo kuwa sameeya oo keliya.",
+        "so": "Gaaladii Quraysh waxay si adag ugu dhaarteen in haddii rasuul digniin bixiya u yimaado ay ka toosnaan doonaan kana xaq raacsanaan doonaan umadaha kale, balse markuu u yimid xaqa ayay ka sii fogaadeen. Alle wuxuu caddeeyey in dhaartoodu aanay ka imaan ujeeddo wanaagsan, balse ay ahayd kibir iyo khiyaano, iyo in dhagarta xumi ay ku dhacdo oo keliya kuwa sameeya.",
         "ar": "أقسم كفار قريش أيمانًا مؤكدة لئن جاءهم رسول منذر ليكونن أكثر استقامة واتباعًا للحق من غيرهم، فلما جاءهم ازدادوا بعدًا عن الحق. وبيّن الله أن إقسامهم لم يكن عن نية حسنة بل استكبارًا وخداعًا، وأن المكر السيئ لا يحيط إلا بأهله.",
-        "en": "The disbelievers of Quraysh swore firm oaths that if a warner came to them they would be more upright than other nations, yet when he came they only turned further from the truth. Allah makes clear that their oaths came not from good intent but from arrogance and deception, and that evil scheming only engulfs those who devise it."
+        "en": "The disbelievers of Quraysh swore firm oaths that if a messenger came to warn them they would be more upright and more faithful to the truth than other nations, yet when he came they only turned further from the truth. Allah makes clear that their oaths came not from good intent but from arrogance and deception, and that evil scheming only engulfs those who devise it."
       },
       "verses": [
         {
@@ -1025,7 +1025,7 @@
         "en": "Warning against wasting one's lifetime"
       },
       "explanation": {
-        "so": "Ehlu-naarku waxay weydiisan doonaan in la soo saaro si ay wanaag u sameeyaan; waxaa la xusuusin doonaa in la siiyey cimri ku filan oo ay waano ku qaataan, digaaguna u yimid.",
+        "so": "Dadka Naarta waxay u qayli doonaan in la soo saaro si ay wanaag u sameeyaan; waxaa la xusuusin doonaa in la siiyey cimri ku filan oo ay waano ku qaataan, iyo in digniin-bixiyuhu u yimid.",
         "ar": "يستغيث أهل النار طالبين الخروج ليعملوا صالحًا، فيُذكَّرون بأنهم أُعطوا من العمر ما يكفي للتذكر، وأن النذير قد جاءهم.",
         "en": "The people of the Fire will cry out to be released to do good, and will be reminded that they were given a lifespan long enough to take heed, and that a warner had come to them."
       },
@@ -1100,9 +1100,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:73823722035f8dff"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:73823722035f8dff"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:73823722035f8dff"
+      }
     },
     "history": []
   }

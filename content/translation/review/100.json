@@ -1,0 +1,52 @@
+{
+  "surah": 100,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "100-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "100-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Marka Alle meyyidka qabuuraha ka soo saaro xisaab dartiis, waxaa la muujin doonaa waxa laabaha ku jira ee niyado iyo caqiido ah, khayr ama shar. Rabbigood maalintaas aad buu uga war hayaa, wuuna ku abaal marin doonaa. al-Sacdi: sirtu waxay noqotaa mid muuqata.",
+          "after": "Marka Alle meydadka qabuuraha ka soo saaro xisaab dartiis, waxaa la muujin doonaa waxa laabaha ku jira ee niyado iyo caqiido ah, khayr ama shar. Rabbigood maalintaas aad buu uga war hayaa, wuuna ku abaal marin doonaa. al-Sacdi: sirtu waxay noqotaa mid muuqata.",
+          "note": "Plural \"the dead\" is meydadka."
+        }
+      ]
+    },
+    {
+      "claimId": "100-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": []
+}

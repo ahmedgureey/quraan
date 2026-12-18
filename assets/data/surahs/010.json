@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "010",
   "number": 10,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 109,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Yuunus waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku xaq yahay iyo in Alle keligiis yahay Abuuraha iyo Maamulaha, waxayna ka jawaabaysaa shakiga mushrikiinta ee waxyiga, soo-bixinta iyo shafeecada. Waxay muujinaysaa sida insaanku Alle u baryo marka uu dhib galo oo u illoobo marka laga dulqaado, iyo degdegga dhammaadka adduunka. Waxay ka sheekaynaysaa Nuux, Muuse iyo Fircoon, iyo qoomkii Yuunus oo iimaankoodu anfacay. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Yuunus waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku xaq yahay iyo in Alle keligiis yahay Abuuraha iyo Maamulaha, waxayna ka jawaabaysaa shakiga mushrikiinta ee waxyiga, soo-bixinta iyo shafeecada. Waxay muujinaysaa sida insaanku Alle u baryo marka uu dhib galo oo u illoobo marka laga dulqaado, iyo sida degdegga ah ee nolosha adduunku u baaba'do. Waxay ka sheekaynaysaa Nuux, Muuse iyo Fircoon, iyo qoomkii Yuunus oo iimaankoodu anfacay. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة يونس سورة مكية. تقرر صدق القرآن وأن الله وحده الخالق المدبر، وتردّ شبهات المشركين في الوحي والبعث والشفاعة، وتصف حال الإنسان يدعو الله في الضر وينساه بعد كشفه، وسرعة زوال الدنيا، وتقص خبر نوح وموسى وفرعون، وقوم يونس الذين نفعهم إيمانهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Yunus is a Makkan Surah. It affirms that the Quran is true and that Allah alone creates and governs, answers the polytheists' doubts about revelation, resurrection and intercession, describes how people call on Allah in hardship and forget Him once relieved, and how quickly this world passes. It tells of Nuh, of Musa and Pharaoh, and of the people of Yunus whose faith benefited them. The selected teachings are not a complete list."
+      "en": "Yunus is a Makkan Surah. It affirms that the Quran is true and that Allah alone creates and governs, answers the polytheists' doubts about revelation, resurrection and intercession, describes how people call on Allah in hardship and forget Him once relieved, and how quickly this world passes. It tells of Noah, of Moses and Pharaoh, and of the people of Jonah whose faith benefited them. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -109,12 +109,12 @@
       "title": {
         "so": "Caabudidda Alle keligiis, Abuuraha iyo Maamulaha",
         "ar": "عبادة الله وحده الخالق المدبر",
-        "en": "Worshipping Allah alone, the Creator and Disposer"
+        "en": "Worshipping Allah alone, the Creator who governs all"
       },
       "explanation": {
-        "so": "Alle, kan abuuray samooyinka iyo dhulka oo maamula arrimaha caalamka, ayaa ah Rabbigiinna xaqa ah; cidna uma shafeeci karto Isaga ogolaanshihiisa kadib mooyee — sidaas darteed Isaga keligiis caabuda oo waano qaata.",
+        "so": "Alle, kan abuuray samooyinka iyo dhulka oo maamula arrimaha caalamka, ayaa ah kan keliya ee xaqa u leh in aad caabuddaan; cidna uma shafeeci karto Isaga ogolaanshihiisa kadib mooyee — sidaas darteed Isaga keligiis caabuda oo waano qaata.",
         "ar": "إن معبودكم بحق هو الله الذي أوجد السماوات والأرض ويدبر شؤون الكون، ولا يشفع أحد عنده إلا بعد أن يأذن له، فأفردوه بالعبادة واتعظوا.",
-        "en": "Allah, who brought the heavens and the earth into being and governs the affairs of the universe, is your true Lord; no one intercedes with Him except after He permits — so worship Him alone and take heed."
+        "en": "Allah, who brought the heavens and the earth into being and governs the affairs of the universe, is the One truly worthy of your worship; no one intercedes with Him except after He permits — so worship Him alone and take heed."
       },
       "verses": [
         {
@@ -184,12 +184,12 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Waxaa laydinka dhigay kuwo la imtixaanayo",
+        "so": "Ku-xigeennimada dhulka waa imtixaan camal",
         "ar": "الاستخلاف في الأرض ابتلاء للعمل",
-        "en": "Made successors on earth, to be tested by our deeds"
+        "en": "Succession on earth as a test of deeds"
       },
       "explanation": {
-        "so": "Dadka waxaa laga dhigay kuwo ku xiga ummadihii la halaagay, si loo eego sida ay u camal falaan — khayr iyo shar — loogana abaal mariyo.",
+        "so": "Alle wuxuu dadka dhulka uga dhigay kuwo ku xiga ummadihii la halaagay, si uu u eego sida ay u camal falaan — khayr iyo shar — uguna abaal mariyo.",
         "ar": "جعل الله الناس خلائف في الأرض بعد الأمم المهلكة لينظر كيف يعملون خيرًا أو شرًا فيجازيهم.",
         "en": "Allah made people successors on earth after the destroyed nations to see how they act, good or evil, and to repay them."
       },
@@ -261,14 +261,14 @@
       "type": "explicit_command",
       "nature": null,
       "title": {
-        "so": "Ku farxidda Qur'aanka: waano, daawo, hanuun iyo naxariis",
+        "so": "Ku farxidda fadliga iyo naxariista Alle: Qur'aanku waa waano, daawo iyo hanuun",
         "ar": "الفرح بفضل الله ورحمته: القرآن موعظة وشفاء وهدى",
-        "en": "Rejoicing in the Quran: admonition, healing, guidance and mercy"
+        "en": "Rejoicing in Allah's bounty and mercy: the Quran as admonition, healing and guidance"
       },
       "explanation": {
-        "so": "Qur'aanku waa waano, daawo u ah shakiga qalbiga, hanuun iyo naxariis mu'miniinta; Rasuulka ﷺ waxaa la faray inuu dadka ugu yeero inay ku farxaan fadliga iyo naxariista Alle, oo ka khayr badan xoolaha adduunka ee ay ururiyaan.",
+        "so": "Qur'aanku waa waano, daawo u ah cudurrada qalbiyada, hanuun iyo naxariis mu'miniinta; Rasuulka ﷺ waxaa la faray inuu dadka ugu yeero inay ku farxaan fadliga iyo naxariista Alle, oo ka khayr badan xoolaha adduunka ee ay ururiyaan.",
         "ar": "القرآن موعظة، وشفاء لأمراض القلوب، وهدى ورحمة للمؤمنين، وأُمر الرسول ﷺ أن يدعو الناس إلى الفرح بفضل الله ورحمته، فذلك خير من متاع الدنيا الذي يجمعونه.",
-        "en": "The Quran is admonition, healing for the ailments of hearts, guidance and mercy for believers; the Messenger ﷺ is told to call people to rejoice in Allah's bounty and mercy, which is better than the worldly goods they amass."
+        "en": "The Quran is admonition, healing for the ailments of hearts, guidance and mercy for believers; the Messenger ﷺ is commanded to call people to rejoice in Allah's bounty and mercy, which is better than the worldly goods they amass."
       },
       "verses": [
         {
@@ -340,7 +340,7 @@
       "title": {
         "so": "Awliyada Alle: iimaan iyo taqwo",
         "ar": "أولياء الله هم المؤمنون المتقون",
-        "en": "Allah's allies are those with faith and piety"
+        "en": "Allah's allies are the believers who are mindful of Him"
       },
       "explanation": {
         "so": "Awliyada Alle cabsi iyo murugo midna ma qabaan; waa kuwa rumeeyey oo Alle ka cabsada iyagoo fulinaya amarradiisa kana fogaanaya waxa uu reebay.",
@@ -422,7 +422,7 @@
       "explanation": {
         "so": "Haddii Alle doono, dadka dhulka ku nool oo dhan iimaan bay keeni lahaayeen; Rasuulka ﷺ awood uma laha inuu dadka ku qasbo iimaanka.",
         "ar": "لو أراد الله لآمن أهل الأرض جميعًا، وليس في قدرة الرسول ﷺ أن يُجبر الناس على الإيمان.",
-        "en": "Had Allah wished, every inhabitant of the earth would have come to faith; the Messenger ﷺ has no power to force people into belief."
+        "en": "Had Allah wished, every inhabitant of the earth would have come to faith; the Messenger ﷺ has no power to force people into faith."
       },
       "verses": [
         {
@@ -499,9 +499,9 @@
         "en": "Standing upright in the religion, sincerely"
       },
       "explanation": {
-        "so": "Rasuulka ﷺ waxaa la faray inuu ku toosnaado diinta Islaamka isagoo ka leexday wax kasta oo kale; al-Muyassar: amarkani waa ummadda oo dhan.",
+        "so": "Rasuulka ﷺ waxaa la faray inuu ku toosnaado diinta Islaamka isagoo ka leexday wax kasta oo kale; al-Muyassar wuxuu sheegay in amarkani u socdo ummadda oo dhan.",
         "ar": "أُمر الرسول ﷺ أن يقيم وجهه للدين حنيفًا مستقيمًا عليه، وفي الميسر أن الخطاب للأمة كلها.",
-        "en": "The Messenger ﷺ is commanded to set his face firmly to the religion, turning from all else; al-Muyassar: this is addressed to the whole community."
+        "en": "The Messenger ﷺ is commanded to set his face firmly to the religion, turning from all else; according to al-Muyassar, this is addressed to the whole community."
       },
       "verses": [
         {
@@ -732,9 +732,9 @@
         "en": "Warning: your transgression rebounds on yourselves"
       },
       "explanation": {
-        "so": "Kadib markii Alle badbaadiyo, qaarkood dhulka fasaad ayay ka sameeyaan; dadka waxaa loo sheegay in xadgudubkoodu iyaga ku soo noqonayo.",
+        "so": "Kadib markii Alle badbaadiyo, waxay dhulka fasaad ku sameeyaan dulmi iyo xadgudub; dadka waxaa loo sheegay in cawaaqibta xadgudubkoodu iyaga keligood ku soo noqonayso.",
         "ar": "بعد أن ينجيهم الله يفسدون في الأرض ظلمًا وعدوانًا، فقيل للناس: إن عاقبة عدوانكم راجعة عليكم وحدكم.",
-        "en": "After Allah rescues them, some transgress on earth unjustly; people are told that their transgression is only against themselves."
+        "en": "After Allah rescues them, they spread corruption on earth through wrongdoing and aggression; people are told that the consequence of their aggression falls on them alone."
       },
       "verses": [
         {
@@ -804,14 +804,14 @@
       "type": "derived_warning",
       "nature": null,
       "title": {
-        "so": "Digniin: ha ku khiyaamoobin adduunka degdegga ah",
+        "so": "Digniin: ku khiyaamoobidda adduunka dhammaanaya",
         "ar": "التحذير من الاغترار بالدنيا الزائلة",
         "en": "Warning against being deceived by this fleeting world"
       },
       "explanation": {
-        "so": "Nolosha adduunku waa sida dhir roob ka baxday oo qurxoonaatay, kadibna si lama filaan ah u baabba'day — sidaas ayay u dhammaataa.",
+        "so": "Nolosha adduunku waa sida dhir roob soo saaray oo qurxoonaatay, kadibna amarka Alle si lama filaan ah ugu yimid oo ay noqotay wax la gooyay — sidaas ayay u baaba'daa.",
         "ar": "مثل الحياة الدنيا كنبات أخرجه المطر فازدان، ثم أتاه أمر الله فجأة فصار حصيدًا، فهكذا تزول.",
-        "en": "The life of this world is like plants brought out by rain that flourish and then are suddenly destroyed — so it passes away."
+        "en": "The life of this world is like plants brought out by rain that flourish, then Allah's command comes upon them suddenly and they become a reaped field — so it passes away."
       },
       "verses": [
         {
@@ -886,9 +886,9 @@
         "en": "Warning against following conjecture instead of knowledge"
       },
       "explanation": {
-        "so": "Mushrikiinta badankood waxay raacaan male iyo shaki; malehu wax kama tari karo xaqa iyo hubaasha.",
+        "so": "Mushrikiinta badankood male keliya ayay raacaan; malehuna ma buuxin karo booska cilmiga xaqa ah, waxna ma tarayo.",
         "ar": "أكثر المشركين لا يتبعون إلا ظنًا، والظن لا يقوم مقام العلم بالحق ولا ينفع شيئًا.",
-        "en": "Most of the polytheists follow only conjecture, and conjecture is of no use in place of truth."
+        "en": "Most of the polytheists follow nothing but conjecture, and conjecture cannot take the place of knowledge of the truth and is of no benefit at all."
       },
       "verses": [
         {
@@ -1040,9 +1040,9 @@
         "en": "Do not call on anything besides Allah"
       },
       "explanation": {
-        "so": "Rasuulka ﷺ waxaa loo diiday inuu noqdo mid shirki sameeya ama baryo waxa aan anfacayn waxna yeelayn; al-Muyassar: ummadda oo dhan ayaa loola jeedaa.",
+        "so": "Rasuulka ﷺ waxaa loo diiday inuu ka mid noqdo mushrikiinta ama uu baryo wax aan Alle ahayn oo aan wax u tarin dhibna ka celin; al-Muyassar wuxuu sheegay in ummadda oo dhan loola jeedo.",
         "ar": "نُهي الرسول ﷺ أن يكون من المشركين أو يدعو سوى الله ممن لا يجلب له نفعًا ولا يدفع عنه ضرًّا، وفي الميسر أن الخطاب للأمة كلها.",
-        "en": "The Messenger ﷺ is forbidden to be among those who associate partners or to call on what neither benefits nor harms; al-Muyassar: addressed to the whole community."
+        "en": "The Messenger ﷺ is forbidden to be among those who associate partners with Allah or to call on anything besides Allah that can neither benefit nor harm him; according to al-Muyassar, this is addressed to the whole community."
       },
       "verses": [
         {
@@ -1131,9 +1131,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:8d70038b2df8fd3a"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:8d70038b2df8fd3a"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:8d70038b2df8fd3a"
+      }
     },
     "history": []
   }

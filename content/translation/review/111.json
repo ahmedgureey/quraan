@@ -1,0 +1,89 @@
+{
+  "surah": 111,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "111-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Masad waa suurad Makki ah. Waxay sheegaysaa khasaaraha Abuu Lahab, adeerkii Nebiga ﷺ, oo dhibi jiray, iyo inaanay hantidiisa iyo carruurtiisu waxba u tarin. Waxay sheegaysaa inuu isaga iyo xaaskiisa oo qodxanta dariiqa Nebiga ﷺ dhigi jirtay ay geli doonaan Naar holcaysa. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Masad waa suurad Makki ah. Waxay sheegaysaa khasaaraha Abuu Lahab, adeerkii Nebiga ﷺ, oo dhibi jiray, iyo inaanay hantidiisa iyo carruurtiisu waxba u tarin. Waxay sheegaysaa inuu isaga iyo xaaskiisa oo qodxanta dariiqa Nebiga ﷺ dhigi jirtay ay Maalinta Qiyaamaha geli doonaan Naar holcaysa. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "\"On the Day of Resurrection\" (يوم القيامة) was missing."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Masad is a Makkan Surah. It declares the loss of Abu Lahab, the Prophet's ﷺ uncle who harmed him, and that his wealth and children did not help him. It says he and his wife, who laid thorns in the Prophet's ﷺ path, will enter a flaming Fire. The selected teachings are not a complete list.",
+          "after": "Al-Masad is a Makkan Surah. It declares the loss of Abu Lahab, the Prophet's ﷺ uncle who harmed him, and that his wealth and children did not help him. It says he and his wife, who laid thorns in the Prophet's ﷺ path, will enter a flaming Fire on the Day of Resurrection. The selected teachings are not a complete list.",
+          "note": "\"On the Day of Resurrection\" was missing."
+        }
+      ]
+    },
+    {
+      "claimId": "111-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: cadaawadda Rasuulka ﷺ iyo dhibaataynta",
+          "after": "Digniin: cadaawadda Rasuulka ﷺ iyo dhibaateyntiisa",
+          "note": "Object of \"harming\" was missing."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Warning against enmity toward the Messenger ﷺ and harming him",
+          "after": "Warning against enmity towards the Messenger ﷺ and harming him",
+          "note": "British \"towards\"."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

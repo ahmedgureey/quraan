@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "030",
   "number": 30,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 60,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
       "so": "Suuradda Ar-Ruum waa suurad Makki ah. Waxay ku bilaabanaysaa jabkii Ruum iyo ballanka guushooda. Waxay ku baaqaysaa ka fiirsashada abuurka iyo ummadihii hore, waxay soo bandhigaysaa calaamooyinka Alle (abuurka insaanka, xaasaska, luqadaha, hurdada, roobka), waxayna amraysaa in loo toosnaado diinta fidrada, qaraabada xaqooda la siiyo, lagana digtoonaado kala qaybsanaanta. Waxay ku dhammaanaysaa amarka samirka. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الروم سورة مكية. تبدأ بهزيمة الروم والوعد بنصرهم، وتدعو إلى التفكر في الخلق وفي الأمم السابقة، وتعرض آيات الله في خلق الإنسان والأزواج والألسنة والنوم والمطر، وتأمر بالاستقامة على دين الفطرة وإعطاء القريب حقه، وتحذر من التفرق، وتختم بالأمر بالصبر. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Ar-Rum is a Makkan Surah. It opens with the defeat of the Romans and the promise of their victory, calls for reflection on creation and on earlier nations, presents Allah's signs (human creation, spouses, languages, sleep, rain), commands turning wholly to the natural religion and giving relatives their due, warns against division, and closes with the command to be patient. The selected teachings are not a complete list."
+      "en": "Ar-Rum is a Makkan Surah. It opens with the defeat of the Romans and the promise of their victory, calls for reflection on creation and on earlier nations, presents Allah's signs (human creation, spouses, languages, sleep, rain), commands steadfastness in the religion of the natural disposition (fitrah) and giving relatives their due, warns against division, and closes with the command to be patient. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -178,7 +178,7 @@
       "explanation": {
         "so": "Waxaa la faray in Alle la tasbiixsado oo la ammaano fiidka, subaxa, galabta iyo duhurka. al-Mukhtasar wuxuu waqtiyadan ku xidhay shanta salaadood.",
         "ar": "أُمر بتسبيح الله وحمده في المساء والصباح والعشي ووقت الظهر، وربط المختصر هذه الأوقات بالصلوات الخمس.",
-        "en": "Allah is to be glorified and praised in the evening, the morning, the late afternoon and at midday. al-Mukhtasar links these times to the five prayers."
+        "en": "The command is to glorify and praise Allah in the evening, the morning, the late afternoon and at midday. al-Mukhtasar links these times to the five prayers."
       },
       "verses": [
         {
@@ -282,14 +282,14 @@
       "type": "derived_guidance",
       "nature": "belief",
       "title": {
-        "so": "Mawaddada iyo naxariista xaaska",
+        "so": "Jacaylka iyo naxariista u dhexeeya lammaanaha",
         "ar": "المودة والرحمة بين الزوجين",
         "en": "Love and mercy between spouses"
       },
       "explanation": {
-        "so": "Calaamooyinka Alle waxaa ka mid ah inuu dadka u abuuray xaasas ay ku xasilaan, oo uu dhexdooda dhigay jacayl iyo naxariis.",
+        "so": "Calaamooyinka Alle ee muujinaya awooddiisa waxaa ka mid ah inuu dadka uga abuuray xaasas jinsigooda ah oo ay ku xasilaan, oo uu lammaanaha dhexdooda dhigay jacayl iyo naxariis.",
         "ar": "من آيات الله الدالة على قدرته أنه خلق للناس أزواجًا من جنسهم يسكنون إليهم، وجعل بين الزوجين محبة وشفقة.",
-        "en": "Among Allah's signs is that He created spouses for people to find rest with, and placed love and compassion between husband and wife."
+        "en": "Among Allah's signs pointing to His power is that He created for people spouses of their own kind, with whom they find rest, and placed love and compassion between husband and wife."
       },
       "verses": [
         {
@@ -361,10 +361,10 @@
       "title": {
         "so": "U toosnaanta diinta fidrada",
         "ar": "الاستقامة على دين الفطرة",
-        "en": "Turning wholly to the natural religion"
+        "en": "Steadfastness in the religion of the natural disposition (fitrah)"
       },
       "explanation": {
-        "so": "Waxaa la faray in loo toosnaado diinta Alle, laga leexdo wax kasta oo kale, maadaama ay tahay fidrada dadka lagu abuuray. al-Mukhtasar: Nebiga iyo kuwa la jira; al-Muyassar: Nebiga iyo kuwa raaca.",
+        "so": "Waxaa la faray in loo toosnaado diinta Alle, laga leexdo wax kasta oo kale, maadaama ay tahay fidrada dadka lagu abuuray. al-Mukhtasar: Rasuulka iyo kuwa la jira; al-Muyassar: Rasuulka iyo kuwa raaca.",
         "ar": "أُمر بالتوجه إلى الدين الذي شرعه الله مائلًا عن غيره، وهو الفطرة التي خلق الناس عليها، قال المختصر: الرسول ومن معه، وقال الميسر: الرسول ومن اتبعه.",
         "en": "The command is to turn wholly to the religion Allah ordained, away from all else, as it is the nature people were created upon. al-Mukhtasar: the Messenger and those with him; al-Muyassar: the Messenger and those who follow him."
       },
@@ -438,12 +438,12 @@
       "title": {
         "so": "Toobad, taqwo iyo salaad",
         "ar": "الإنابة والتقوى وإقامة الصلاة",
-        "en": "Repentance, piety and prayer"
+        "en": "Turning to Allah, mindfulness of Him and prayer"
       },
       "explanation": {
         "so": "Mu'miniinta waxaa la faray inay Alle ugu noqdaan toobad, ka cabsadaan iyagoo fulinaya amarkiisa kana fogaanaya reebabkiisa, oo ay salaadda si buuxda u oogaan.",
         "ar": "أُمر المؤمنون بالرجوع إلى الله بالتوبة، وتقواه بامتثال أوامره واجتناب نواهيه، وأداء الصلاة على أكمل وجه.",
-        "en": "The believers are commanded to return to Allah in repentance, to fear Him by obeying His commands and avoiding His prohibitions, and to perform prayer fully."
+        "en": "The believers are commanded to return to Allah in repentance, to be mindful of Him by obeying His commands and avoiding His prohibitions, and to perform prayer fully."
       },
       "verses": [
         {
@@ -520,7 +520,7 @@
       "explanation": {
         "so": "Waxaa la faray in qaraabada la siiyo xaqooda xidhiidh iyo wanaag, miskiinka waxa baahidiisa daboola, socotada go'dayna; taasi waa khayr kuwa doonaya wejiga Alle.",
         "ar": "أُمر بإعطاء القريب حقه من البر والصلة، والمحتاج ما يدفع حاجته، والمسافر المنقطع، وذلك خير لمن يريد وجه الله.",
-        "en": "The command is to give relatives their due of kindness and ties, the needy what meets their need, and the stranded traveller; this is best for those who seek the Face of Allah."
+        "en": "The command is to give relatives their due of kindness and ties, the needy what meets their need, and the stranded traveller; this is good for those who seek the Face of Allah."
       },
       "verses": [
         {
@@ -597,9 +597,9 @@
         "en": "Patience"
       },
       "explanation": {
-        "so": "Nebiga ﷺ waxaa la faray inuu ku samro beeninta qowmkiisa, maadaama ballanka Alle xaq yahay, iyo inaanay kuwa aan yaqiinta lahayn ka dhaqaajin.",
+        "so": "Nebiga ﷺ waxaa la faray inuu ku samro beeninta qowmkiisa, maadaama ballanka Alle xaq yahay, iyo inaanay kuwa aan yaqiinta lahayn ku kicin samir-darro.",
         "ar": "أُمر النبي ﷺ بالصبر على تكذيب قومه، لأن وعد الله حق، وألا يحمله من لا يقين عندهم على الجزع.",
-        "en": "The Prophet ﷺ is commanded to be patient with his people's denial, since Allah's promise is true, and not to let those without certainty unsettle him."
+        "en": "The Prophet ﷺ is commanded to be patient with his people's denial, since Allah's promise is true, and not to let those without certainty drive him to impatience."
       },
       "verses": [
         {
@@ -671,12 +671,12 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Ha noqonina mushrikiin diinta kala qaybiya",
+        "so": "Reebitaanka shirkiga iyo kala qaybinta diinta",
         "ar": "النهي عن الشرك والتفرق في الدين",
-        "en": "Do not be among the polytheists who split the religion"
+        "en": "Prohibition of associating partners with Allah and of splitting the religion"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa laga reebay inay noqdaan mushrikiinta diintooda kala qaybiyey oo kooxo noqday, koox walbana ku faraxsan tahay waxa ay haysato. al-Muyassar wuxuu ku daray ahlul-ahwaa iyo bidcada.",
+        "so": "Mu'miniinta waxaa laga reebay inay ka mid noqdaan mushrikiinta diintooda beddelay oo kooxo noqday, koox walbana ku faraxsan tahay waxa ay haysato. al-Muyassar wuxuu ku daray dadka hawada raaca iyo kuwa bidcada leh.",
         "ar": "نُهي المؤمنون أن يكونوا من المشركين الذين بدّلوا دينهم وصاروا فرقًا، كل فرقة معجبة بما عندها، وزاد الميسر أهل الأهواء والبدع.",
         "en": "The believers are forbidden to be among the polytheists who changed their religion and became factions, each pleased with what it has. al-Muyassar adds the people of desires and innovation."
       },
@@ -801,9 +801,9 @@
         "en": "Warning about giving that seeks increase from people"
       },
       "explanation": {
-        "so": "Waxa la bixiyo iyadoo laga doonayo in lagu soo celiyo korodh, Alle agtiisa ajarkiisu ma koro; waxa loo bixiyo sakada iyo sadaqada wejiga Alle dartiis ayaa labanlaaba. al-Muyassar ayaa si cad u xusay amaahda ribada.",
+        "so": "Waxa la bixiyo iyadoo laga doonayo in lagu soo celiyo korodh, Alle agtiisa ajarkiisu ma koro; waxa loo bixiyo sakada iyo sadaqada wejiga Alle dartiis waa la laban-laabaa. al-Muyassar ayaa si cad u xusay amaahda ribada.",
         "ar": "بيّن الله أن ما يُدفع للناس بقصد أن يُرد بزيادة لا ينمو أجره عنده، وأن ما يُعطى زكاة وصدقة لوجهه يُضاعف، وصرّح الميسر بقرض الربا.",
-        "en": "Allah makes clear that what is given in order to be repaid with increase does not grow with Him, while what is given as zakat and charity for His sake is multiplied. Only al-Muyassar names the usurious loan."
+        "en": "Allah makes clear that the reward of what is given to people in order to be repaid with increase does not grow with Him, while what is given as zakah and charity for His sake is multiplied. al-Muyassar explicitly mentions the usurious loan."
       },
       "verses": [
         {
@@ -875,14 +875,14 @@
       "type": "derived_warning",
       "nature": "warning",
       "title": {
-        "so": "Digniin: fasaadku wuxuu ka dhashaa dembiyada",
+        "so": "Digniin: fasaadku wuxuu ka dhashaa dambiyada",
         "ar": "التحذير من المعاصي سبب الفساد",
         "en": "Warning: corruption comes from sins"
       },
       "explanation": {
-        "so": "Fasaad (abaar, roob yari, cudurro) ayaa ka muuqday berriga iyo badda dembiyada dadka darteed; Alle wuxuu dhadhamiyaa qayb ka mid ah camalladooda si ay ugu soo noqdaan.",
+        "so": "Fasaad (abaar, roob yari, cudurro) ayaa ka muuqday berriga iyo badda dambiyada dadka darteed; Alle wuxuu dhadhansiinayaa abaalka qaar ka mid ah camalladooda, iyadoo la rajaynayo inay toobad keenaan.",
         "ar": "أخبر الله أن الفساد من جدب وقلة مطر وكثرة أمراض ظهر في البر والبحر بسبب معاصي الناس، ليذيقهم جزاء بعض أعمالهم رجاء أن يتوبوا.",
-        "en": "Allah states that corruption (drought, little rain, disease) has appeared on land and sea because of people's sins, so that they taste part of what they did and may turn back."
+        "en": "Allah states that corruption (drought, little rain, disease) has appeared on land and sea because of people's sins, so that He may make them taste the recompense of some of their deeds, in the hope that they repent."
       },
       "verses": [
         {
@@ -957,7 +957,7 @@
         "en": "Warning against arrogance in ease and despair in hardship"
       },
       "explanation": {
-        "so": "Dadka badankood markay nimco helaan way ku kibraan, markay dhib gaadho dembiyadooda darteedna way quustaan.",
+        "so": "Alle wuxuu sheegay xaalka dad badan: markay nimco helaan farxad kibir leh ayay ku farxaan, markay dhib gaadho dambiyadooda darteedna naxariistiisa way ka quustaan.",
         "ar": "وصف الله حال كثير من الناس: يفرحون بالنعمة فرح بطر، وإذا أصابتهم شدة بسبب معاصيهم يئسوا من رحمته.",
         "en": "Allah describes many people: they exult arrogantly in blessings, and when hardship strikes them because of their sins, they despair of His mercy."
       },
@@ -1034,7 +1034,7 @@
         "en": "Warning: disbelief harms the disbeliever"
       },
       "explanation": {
-        "so": "Ciqaabta gaalnimadu waxay ku noqotaa gaalka laftiisa; kuwa iimaan iyo camal wanaagsan leh naftooda ayay u diyaarinayaan Jannada.",
+        "so": "Cidhibta gaalnimadu waxay ku noqotaa gaalka laftiisa; kuwa iimaan iyo camal wanaagsan leh naftooda ayay u diyaarinayaan hoyga Jannada.",
         "ar": "بيّن الله أن عاقبة الكفر تعود على الكافر نفسه، وأن المؤمنين العاملين الصالحات يمهدون لأنفسهم منازل الجنة.",
         "en": "Allah makes clear that the consequence of disbelief falls on the disbeliever, and that believers who do good are preparing their own place in Paradise."
       },
@@ -1109,9 +1109,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:efafbbd998e1cf6b"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:efafbbd998e1cf6b"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:efafbbd998e1cf6b"
+      }
     },
     "history": []
   }

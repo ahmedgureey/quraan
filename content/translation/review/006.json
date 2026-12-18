@@ -1,0 +1,515 @@
+{
+  "surah": 6,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "006-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Ancaam waa suurad Makki ah oo ku saabsan tawxiidka. Waxay muujinaysaa calaamadaha Alle ee abuurta, waxayna buriyaysaa shirkiga iyo caqiidooyinka mushrikiinta — xarrimidda xoolaha iyo beeraha iyo dilka carruurta. Waxay ka sheekaynaysaa doodii Ibraahiim iyo silsiladda nebiyada, waxayna ku dhammaanaysaa toban waxyaabood oo Alle xarrimay ama dardaarmay (6:151–153), iyo daacadnimada cibaadada Alle keligiis. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Ancaam waa suurad Makki ah oo ku saabsan tawxiidka. Waxay muujinaysaa calaamadaha Alle ee abuurta, waxayna buriyaysaa shirkiga iyo caqiidooyinka mushrikiinta — xarrimidda xoolaha iyo beeraha iyo dilka carruurta. Waxay ka sheekaynaysaa doodii Ibraahiim iyo silsiladda nebiyada, waxayna ku dhammaanaysaa tobanka dardaaran ee aayadaha 151–153, iyo daacadnimada cibaadada Alle keligiis. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic says \"the ten charges\"; \"forbade or\" was added."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-An'am is a Makkan Surah affirming the oneness of Allah. It shows Allah's signs in creation, refutes associating partners with Him and the polytheists' beliefs about forbidden cattle and crops and the killing of children, recalls Ibrahim's argument and the line of prophets, and closes with the ten charges of 6:151–153 and devoting all worship to Allah alone. The selected teachings are not a complete list.",
+          "after": "Al-An'am is a Makkan Surah affirming the oneness of Allah. It shows Allah's signs in creation, refutes associating partners with Him and the polytheists' beliefs about forbidden cattle and crops and the killing of children, recalls Abraham's argument and the line of prophets, and closes with the ten charges of 6:151–153 and devoting all worship to Allah alone. The selected teachings are not a complete list.",
+          "note": "English prophet names per glossary §1."
+        }
+      ]
+    },
+    {
+      "claimId": "006-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "006-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kan sifooyinkaas leh ayaa ah Rabbigiinna; ilaah kale ma jiro, wax walba wuu abuuray, sidaas darteed Isaga keligiis caabuda.",
+          "after": "Kan sifooyinkaas leh ayaa ah Rabbigiinna; ma jiro ilaah xaq ah oo aan Isaga ahayn, wax walba wuu abuuray, sidaas darteed Isaga keligiis caabuda.",
+          "note": "Arabic لا معبود بحق سواه: \"worthy of worship / true\" was dropped."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The One with these attributes is your Lord; there is no god but Him, the Creator of all things, so worship Him alone.",
+          "after": "The One with these attributes is your Lord; there is no god worthy of worship but Him, the Creator of all things, so worship Him alone.",
+          "note": "Arabic لا معبود بحق سواه: \"worthy of worship\" was dropped."
+        }
+      ]
+    },
+    {
+      "claimId": "006-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah created the gardens and crops; people are told to eat of them, give their due on harvest day, and not be excessive.",
+          "after": "Allah created the gardens and crops; He commanded eating from them and giving their due on harvest day, and forbade excess.",
+          "note": "أمر / نهى = commanded / forbade; \"told to\" was weaker."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle ayaa abuuray beeraha iyo dhirta; waxaa la faray in laga cuno, xaqooda la bixiyo maalinta la goosto, oo aan xad-dhaaf la samayn.",
+          "after": "Alle ayaa abuuray beeraha iyo dhirta; waxaa la faray in laga cuno, xaqooda la bixiyo maalinta la goosto, xad-dhaafkana wuu reebay.",
+          "note": "نهى عن الإسراف rendered as an explicit prohibition."
+        }
+      ]
+    },
+    {
+      "claimId": "006-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Wanaagga waalidka",
+          "after": "U wanaag-falidda waalidka",
+          "note": "الإحسان إلى = doing good to."
+        }
+      ]
+    },
+    {
+      "claimId": "006-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Waxaa la faray in cabbirka iyo miisaanka si caddaalad ah loo buuxiyo, in hadalka la caddaaleeyo xataa qaraabo, iyo in ballanka Alle la oofiyo; naf lama saaro wax ka badan awooddeeda.",
+          "after": "Waxaa la faray in cabbirka iyo miisaanka si caddaalad ah loo buuxiyo, in hadalka la caddaaleeyo xataa haddii uu qaraabo yahay, iyo in ballanka Alle la oofiyo; naf lama saaro wax ka badan awooddeeda.",
+          "note": "Incomplete phrase."
+        }
+      ]
+    },
+    {
+      "claimId": "006-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "006-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Rasuulka ﷺ waxaa la faray inuu caddeeyo in salaaddiisa, gowraciisa, noloshiisa iyo geeridiisu ay Alle u dhan yihiin, oo aan shariig lahayn.",
+          "after": "Rasuulka ﷺ waxaa la faray inuu caddeeyo in salaaddiisa, gowraciisa, noloshiisa iyo geeridiisu ay u dhan yihiin Alle, Rabbiga caalamyada, oo aan shariig lahayn.",
+          "note": "\"Lord of the worlds\" (رب العالمين) was missing."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 6 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "006-c08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "006-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "006-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuxuu xarrimay dilka carruurta cabsi faqri, maxaa yeelay Isaga ayaa risiqa waalidka iyo carruurtaba.",
+          "after": "Alle wuxuu xarrimay dilka carruurta cabsi faqri dartiis, maxaa yeelay Isaga ayaa risiqa waalidka iyo carruurtaba.",
+          "note": "Missing \"dartiis\"."
+        }
+      ]
+    },
+    {
+      "claimId": "006-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "006-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Reebista dilka naf xaq la'aan",
+          "after": "Reebista dilka naf xurmaysan xaq la'aan",
+          "note": "المعصومة (protected) missing from the title."
+        }
+      ]
+    },
+    {
+      "claimId": "006-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ha u dhowaanina xoolaha agoonta",
+          "after": "Ha u dhowaanina xoolaha agoonta, waxa u wanaagsan mooyee",
+          "note": "Exception (إلا بما يصلحه) was dropped from the title."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ilaaliyeyaasha waxaa loo diiday inay u dhowaadaan xoolaha agoonta marka laga reebo waxa u wanaagsan, ilaa uu qaangaadho oo garaad yeesho.",
+          "after": "Ilaaliyeyaasha waxaa laga reebay inay u dhowaadaan xoolaha agoonta marka laga reebo waxa u wanaagsan, ilaa uu qaangaadho oo garaad yeesho.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Guardians are forbidden to approach an orphan's property except in the way that improves it, until the orphan matures.",
+          "after": "Guardians are forbidden to approach an orphan's property except in the way that improves it, until the orphan reaches maturity and sound judgement.",
+          "note": "ويرشد was missing."
+        }
+      ]
+    },
+    {
+      "claimId": "006-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Waxaa la diiday in la raaco jidadka baadilka ah, maxaa yeelay waxay ka kala fogeeyaan jidka Alle ee toosan.",
+          "after": "Waxaa laga reebay in la raaco jidadka lumitaanka, maxaa yeelay waxay ka kala fogeeyaan jidka Alle ee toosan.",
+          "note": "نُهي → laga reebay; سبل الضلال = paths of misguidance."
+        }
+      ]
+    },
+    {
+      "claimId": "006-p07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ha caayina waxa kuwa kale caabudaan",
+          "after": "Ha caayina ilaahyada mushrikiinta",
+          "note": "Arabic names the polytheists' gods, not \"others\"."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Do not insult what others worship",
+          "after": "Do not insult the gods of the polytheists",
+          "note": "Arabic names the polytheists' gods, not \"others\"."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay caayaan waxa mushrikiintu caabudaan, si aanay iyagu Alle u caayin jahli iyo xadgudub dartiis.",
+          "after": "Mu'miniinta waxaa laga reebay inay caayaan waxa mushrikiintu caabudaan, si aanay iyagu Alle u caayin jahli iyo xadgudub dartiis.",
+          "note": "نُهي → laga reebay."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "006-p08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "006-p09",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Muslimiinta waxaa loo diiday inay cunaan xayawaan aan magaca Alle lagu xusin marka la gawracayo.",
+          "after": "Muslimiinta waxaa laga reebay inay cunaan xayawaan aan magaca Alle lagu xusin marka la gawracayo.",
+          "note": "نُهي → laga reebay. Unresolved item: wording kept at the Arabic level of generality."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic title shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "006-p10",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa diintooda kala qaybiya oo kooxo noqda, Rasuulku ﷺ wax xidhiidh ah lama leh; xukunkooda Alle ayaa iska leh.",
+          "after": "Rasuulku ﷺ wax xidhiidh ah lama laha kuwa diintooda kala qaybiya oo kooxo isu qaybiya; arrintooda Alle ayaa iska leh.",
+          "note": "\"lama leh\" ungrammatical; reordered as a paraphrase rather than a verse rendering."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Those who split their religion into sects — the Messenger ﷺ has nothing to do with them; their judgement rests with Allah.",
+          "after": "The Messenger ﷺ has nothing to do with those who divide their religion and form factions; their case rests with Allah.",
+          "note": "Read as a verse translation; paraphrased."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic reuses the verse wording (الذين فرّقوا دينهم وكانوا شيعًا ... أمرهم إلى الله). Not changed; needs rephrasing."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

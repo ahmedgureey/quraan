@@ -1,0 +1,396 @@
+{
+  "surah": 12,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "012-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Yusuf tells the full story of the Prophet Yusuf: his dream, his brothers' envy, the well, the house of the 'Aziz and the trial of his wife, prison, interpreting dreams, charge of Egypt's stores, and the family's reunion. It shows the patience of Ya'qub and Yusuf, chastity, reliance on Allah, forgiveness, and never despairing of Allah's mercy; in their stories is a lesson for people of understanding. The selected teachings are not a complete list.",
+          "after": "Yusuf tells the full story of the Prophet Joseph: his dream, his brothers' envy, the well, the house of the 'Aziz and the trial of his wife, prison, interpreting dreams, charge of Egypt's stores, and the family's reunion. It shows the patience of Ya'qub and Joseph, chastity, reliance on Allah, forgiveness, and never despairing of Allah's mercy; in their stories is a lesson for people of understanding. The selected teachings are not a complete list.",
+          "note": "Glossary §1: English prophet name Joseph."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Yuusuf waxay ka sheekaynaysaa qisadii Nebi Yuusuf oo dhammaystiran: riyadiisa, xaasidnimadii walaalihiis, ceelka, gurigii Caziizka iyo imtixaankii haweeneyda, xabsiga, tafsiirka riyooyinka, maamulka kaydka Masar, iyo isu-imaatinka qoyska. Waxay muujinaysaa samirkii Yacquub iyo Yuusuf, daahirnimada, tawakkulka, cafiska iyo in aan laga quusan naxariista Alle. Sheekooyinkan waxaa loo sheegay inay cashar u noqdaan kuwa caqliga leh. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Yuusuf waxay ka sheekaynaysaa qisadii Nebi Yuusuf oo dhammaystiran: riyadiisa, xaasidnimadii walaalihiis, ceelka, gurigii Caziizka iyo imtixaankii haweeneyda, xabsiga, tafsiirka riyooyinka, maamulka kaydka Masar, iyo isu-imaatinka qoyska. Waxay muujinaysaa samirkii Yacquub iyo Yuusuf, daahirnimada, tawakkulka, cafiska iyo in aan laga quusan naxariista Alle. Qisooyinkooda waxaa ku jira cibra kuwa caqliga leh. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "في قصصهم عبرة = in their stories is a lesson; 'loo sheegay' was awkward."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Yusuf tells the full story of the Prophet Joseph: his dream, his brothers' envy, the well, the house of the 'Aziz and the trial of his wife, prison, interpreting dreams, charge of Egypt's stores, and the family's reunion. It shows the patience of Ya'qub and Joseph, chastity, reliance on Allah, forgiveness, and never despairing of Allah's mercy; in their stories is a lesson for people of understanding. The selected teachings are not a complete list.",
+          "after": "Yusuf tells the full story of the Prophet Joseph: his dream, his brothers' envy, the well, the house of the 'Aziz and the trial of his wife, prison, interpreting dreams, charge of Egypt's stores, and the family's reunion. It shows the patience of Jacob and Joseph, chastity, reliance on Allah, forgiveness, and never despairing of Allah's mercy; in their stories is a lesson for people of understanding. The selected teachings are not a complete list.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "012-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Worshipping Allah alone — Yusuf's call",
+          "after": "Worshipping Allah alone — Joseph's call",
+          "note": "Glossary §1: English prophet name Joseph."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "In prison Yusuf made clear that what is worshipped besides Allah are names without reality, and that Allah commanded that none be worshipped but Him; that is the upright religion.",
+          "after": "In prison Joseph made clear that what is worshipped besides Allah are names without reality, and that Allah commanded that none be worshipped but Him; that is the upright religion.",
+          "note": "Glossary §1: English prophet name Joseph."
+        }
+      ]
+    },
+    {
+      "claimId": "012-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ya'qub showed beautiful patience without complaining to people, and made clear that he raised the complaint of his deep distress and sorrow to Allah alone.",
+          "after": "Jacob showed beautiful patience without complaining to people, and made clear that he raised the complaint of his deep distress and sorrow to Allah alone.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "012-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Markii xumaan loogu yeeray, Yuusuf wuxuu magan galay Alle wuuna diiday; al-Sacdi wuxuu sheegay in samirkiisa doorashadu ka ajar badan yahay imtixaannadii kale.",
+          "after": "Markii xumaan loogu yeeray, Yuusuf wuxuu magan galay Alle wuuna diiday; al-Sacdi wuxuu sheegay in samirkani ahaa samir doorasho, oo ajarkiisu ka weyn yahay.",
+          "note": "Garbled; now matches 'patience by choice, greater in reward' without the added comparison."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "When Yusuf was invited to indecency he sought refuge in Allah and refused; al-Sa'di notes this was patience by choice, and greater in reward.",
+          "after": "When Joseph was invited to indecency he sought refuge in Allah and refused; al-Sa'di notes this was patience by choice, and greater in reward.",
+          "note": "Glossary §1: English prophet name Joseph."
+        }
+      ]
+    },
+    {
+      "claimId": "012-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The reward of piety and patience is never lost",
+          "after": "The reward of mindfulness of Allah and patience is never lost",
+          "note": "التقوى → mindfulness of Allah (G62), not piety."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Yusuf explained that whoever fears Allah and remains patient will be rewarded, for Allah never lets the reward of those who do good go to nothing.",
+          "after": "Joseph explained that whoever is mindful of Allah and remains patient will be rewarded, for Allah never lets the reward of those who do good go to nothing.",
+          "note": "اتقى → mindful of Allah (G62), not 'fears'; Joseph per glossary."
+        }
+      ]
+    },
+    {
+      "claimId": "012-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Yusuf told his brothers there was no blame on them that day and asked Allah to forgive them; He is the Most Merciful of the merciful.",
+          "after": "Joseph told his brothers there was no blame on them that day and asked Allah to forgive them; He is the Most Merciful of the merciful.",
+          "note": "Glossary §1: English prophet name Joseph."
+        }
+      ]
+    },
+    {
+      "claimId": "012-c06",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Rasuulka ﷺ waxaa la faray inuu sheego in jidkiisu yahay u yeeridda Alle keligiis iyadoo xujo cad la haysto — isaga iyo kuwa raacaba.",
+          "after": "Rasuulka ﷺ waxaa la faray inuu sheego in jidkiisu yahay u yeeridda Alle iyadoo xujo cad la haysto — isaga iyo kuwa raacaba.",
+          "note": "'keligiis' (alone) is not in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Messenger ﷺ is commanded to say: this is my way — I call to Allah with clear insight, I and those who follow me.",
+          "after": "The Messenger ﷺ is commanded to declare that his way is calling to Allah on the basis of clear insight, both he and those who follow him.",
+          "note": "English read as a translation of the verse itself; rewritten as a paraphrase of the Arabic, same scope (followers included)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "unresolved_religious"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic reproduces the verse's own wording after 'أن يقول' (direct quotation of 12:108). Not changed (rule 2); scholar/editor to reword as a paraphrase, together with the open scholarQuestion on this claim."
+        }
+      ]
+    },
+    {
+      "claimId": "012-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Yacquub wuxuu wiilashiisa u sheegay inaanay ka quusan faraj-ka iyo naxariista Alle; kuwa gaalada ah mooyee cidi kama quusato.",
+          "after": "Yacquub wuxuu wiilashiisa u sheegay inaanay ka quusan farajka iyo naxariista Alle; kuwa gaalada ah mooyee cidi kama quusato.",
+          "note": "Stray hyphen."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ya'qub told his sons not to despair of Allah's relief and mercy; none despairs of it except the disbelieving people.",
+          "after": "Jacob told his sons not to despair of Allah's relief and mercy; none despairs of it except the disbelieving people.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "012-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: Shaydaanku waa cadow cad; xaasidnimada",
+          "after": "Digniin: dhagarta Shaydaanka iyo xaasidnimada",
+          "note": "Arabic title: warning against Satan's scheming and envy."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning: Satan is a clear enemy; beware of envy",
+          "after": "Warning against Satan's scheming and envy",
+          "note": "Arabic title: التحذير من كيد الشيطان والحسد."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Yacquub wuxuu Yuusuf u sheegay inuusan riyadiisa u sheegin walaalihiis si aanay u xasdin oo dabin ugu dhigin; Shaydaanku insaanka waa cadow cad.",
+          "after": "Yacquub wuxuu Yuusuf u diiday inuu riyadiisa u sheego walaalihiis si aanay u xasdin oo dabin ugu dhigin; Shaydaanku insaanka waa cadow cad.",
+          "note": "نهى = forbade, not 'told not to'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ya'qub told Yusuf not to tell his brothers his dream lest they envy him and plot against him; Satan is a clear enemy to people.",
+          "after": "Ya'qub forbade Joseph to tell his brothers his dream lest they envy him and plot against him; Satan is a clear enemy to people.",
+          "note": "نهى = forbade; Joseph per glossary."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ya'qub forbade Joseph to tell his brothers his dream lest they envy him and plot against him; Satan is a clear enemy to people.",
+          "after": "Jacob forbade Joseph to tell his brothers his dream lest they envy him and plot against him; Satan is a clear enemy to people.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "012-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The soul greatly urges a person towards sin, except those to whom Allah shows mercy and protects.",
+          "after": "The soul often drives a person towards sin, except those to whom Allah shows mercy and whom He protects.",
+          "note": "كثيرًا ما تدفع = often drives."
+        }
+      ]
+    },
+    {
+      "claimId": "012-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": [
+    "English prophet names follow glossary §1 (Joseph). Ya'qub is not in the glossary list and is kept as transliterated; proposing 'Jacob' is a glossary decision."
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "surah": 26,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "026-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Ash-Shucaraa' waa suurad Makki ah. Waxay ku bilaabanaysaa murugada Nebiga ﷺ ee ka timid diidmada qowmkiisa. Waxay sheegaysaa qisooyinka Muuse iyo Fircoon, Ibraahim, Nuux, Huud, Saalix, Luud iyo Shucayb; mid kasta waxay ku dhammaataa iyadoo tilmaamaysa cibrada ku jirta. Waxay xaqiijinaysaa in Qur'aanku ka yimid Rabbiga caalamka, waxayna ku dhammaanaysaa amarro Nebiga loo jeediyey iyo sharraxaadda gabayaaga. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ash-Shucaraa' waa suurad Makki ah. Waxay ku bilaabanaysaa murugada Nebiga ﷺ ee ka timid diidmada qowmkiisa. Waxay sheegaysaa qisooyinka Muuse iyo Fircoon, Ibraahiim, Nuux, Huud, Saalix, Luud iyo Shucayb; mid kasta waxay ku dhammaataa iyadoo tilmaamaysa cibrada ku jirta. Waxay xaqiijinaysaa in Qur'aanku ka yimid Rabbiga caalamka, waxayna ku dhammaanaysaa amarro Nebiga loo jeediyey iyo sharraxaadda gabayaaga. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Ibraahim → Ibraahiim (glossary §1)"
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ash-Shu'ara' is a Makkan Surah. It opens with the Prophet's ﷺ grief at his people's refusal and recounts Musa and Pharaoh, Ibrahim, Nuh, Hud, Salih, Lut and Shu'ayb, each ending by pointing to the lesson in it. It affirms that the Qur'an is sent down by the Lord of the worlds and ends with commands to the Prophet ﷺ and a description of the poets. The selected teachings are not a complete list.",
+          "after": "Ash-Shu'ara' is a Makkan Surah. It opens with the Prophet's ﷺ grief at his people's refusal and recounts Moses and Pharaoh, Abraham, Noah, Hud, Salih, Lut and Shu'ayb, each ending by pointing to the lesson in it. It affirms that the Quran is sent down by the Lord of the worlds and ends with commands to the Prophet ﷺ and a description of the poets. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran (G16) Ibrahim → Abraham (glossary §1) Musa → Moses (glossary §1) Nuh → Noah (glossary §1)"
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ash-Shu'ara' is a Makkan Surah. It opens with the Prophet's ﷺ grief at his people's refusal and recounts Moses and Pharaoh, Abraham, Noah, Hud, Salih, Lut and Shu'ayb, each ending by pointing to the lesson in it. It affirms that the Quran is sent down by the Lord of the worlds and ends with commands to the Prophet ﷺ and a description of the poets. The selected teachings are not a complete list.",
+          "after": "Ash-Shu'ara' is a Makkan Surah. It opens with the Prophet's ﷺ grief at his people's refusal and recounts Moses and Pharaoh, Abraham, Noah, Hud, Salih, Lot and Shu'ayb, each ending by pointing to the lesson in it. It affirms that the Quran is sent down by the Lord of the worlds and ends with commands to the Prophet ﷺ and a description of the poets. The selected teachings are not a complete list.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "026-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "punctuation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Maalinta Qiyaamaha hanti iyo carruur waxba ma tarayaan, qofka Alle ugu yimaada qalbi nabadqaba mooyee: al-Mukhtasar: qalbi ka nabadqaba shirki, nifaaq, riyo iyo isla-weyni.",
+          "after": "Maalinta Qiyaamaha hanti iyo carruur waxba ma tarayaan, qofka Rabbigiis ugu yimaada qalbi nabadqaba mooyee; al-Mukhtasar: qalbi ka nabadqaba shirki, nifaaq, riyo iyo isla-weyni.",
+          "note": "Arabic ربه (his Lord); punctuation."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "On the Day of Resurrection neither wealth nor children will help, except whoever comes to Allah with a sound heart; al-Mukhtasar: free of shirk, hypocrisy, showing off and conceit.",
+          "after": "On the Day of Resurrection neither wealth nor children will help, except whoever comes to his Lord with a sound heart; al-Mukhtasar: free of shirk, hypocrisy, showing off and conceit.",
+          "note": "Arabic ربه (his Lord)."
+        }
+      ]
+    },
+    {
+      "claimId": "026-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Fearing Allah and obeying the messenger",
+          "after": "Being mindful of Allah and obeying the messenger",
+          "note": "تقوى → mindfulness (G62)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Rasuul kasta wuxuu qowmkiisa ku yidhi: Alle ka cabsada, i adeeca; al-Mukhtasar: adinkoo fulinaya amarradiisa, kana fogaanaya reebabkiisa.",
+          "after": "Rasuul kasta wuxuu qowmkiisa ugu yeedhay inay Alle ka cabsadaan oo ay isaga adeecaan waxa uu Alle ka gaadhsiinayo; al-Mukhtasar: iyagoo fulinaya amarradiisa, kana fogaanaya reebabkiisa.",
+          "note": "Quoted imperative read as the verse itself; rewritten after the Arabic paraphrase."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Each messenger told his people: fear Allah and obey me; al-Mukhtasar: by doing what He commands and avoiding what He forbids.",
+          "after": "Each messenger called his people to be mindful of Allah and to obey him in what he conveyed from Allah; al-Mukhtasar: by doing what He commands and avoiding what He forbids.",
+          "note": "Quoted imperative read as the verse itself; rewritten after the Arabic paraphrase. تقوى → mindfulness."
+        }
+      ]
+    },
+    {
+      "claimId": "026-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dhammaystirka kayl-ka iyo miisaanka",
+          "after": "Dhammaystirka kaylka iyo miisaanka",
+          "note": "kayl-ka → kaylka."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Shucayb wuxuu qowmkiisa faray inay kayl-ka dhammaystiraan, aanay noqon kuwa wax ka dhimma, kuna miisaamaan miisaanka toosan.",
+          "after": "Shucayb wuxuu qowmkiisa faray inay kaylka dhammaystiraan, aanay noqon kuwa wax ka dhimma, kuna miisaamaan miisaanka toosan.",
+          "note": "kayl-ka → kaylka."
+        }
+      ]
+    },
+    {
+      "claimId": "026-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu ka digo qaraabadiisa ugu dhow, kuwa ugu dhowba kuwa ugu dhow.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ka digo qaraabadiisa ugu dhow, isagoo ka bilaabaya kuwa ugu dhow.",
+          "note": "Awkward literal phrase."
+        }
+      ]
+    },
+    {
+      "claimId": "026-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "026-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ku tala-saarashada Alle",
+          "after": "Ku tala-saarashada Alle, Kan adkaada ee naxariista badan",
+          "note": "Arabic title names the Mighty, the Merciful."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu arrimihiisa oo dhan ku tala-saarto Alle ee adkaada ee naxariista. al-Sacdi: taasi waa kaalmada ugu weyn ee addoonka ku caawisa fulinta waxa la faray.",
+          "after": "Nebiga ﷺ waxaa la faray inuu arrimihiisa oo dhan ku tala-saarto Alle, Kan adkaada ee naxariista badan. al-Sacdi: taasi waa kaalmada ugu weyn ee addoonka ku caawisa fulinta waxa la faray.",
+          "note": "Grammar."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is commanded to rely in all his affairs on the Mighty, the Merciful. al-Sa'di: the greatest help for a servant in doing what he is commanded is relying on his Lord.",
+          "after": "The Prophet ﷺ is commanded to rely in all his affairs on Allah, the Mighty, the Merciful. al-Sa'di: the greatest help for a servant in doing what he is commanded is relying on his Lord.",
+          "note": "Arabic names Allah."
+        }
+      ]
+    },
+    {
+      "claimId": "026-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Waxaa laga reebay in Alle lala caabudo ilaah kale, si aan loogu noqon kuwa la cadaabo. al-Sacdi: reebabku asal ahaan waa Rasuulka, ummaddiisuna waxay ku raacaysaa.",
+          "after": "Waxaa laga reebay in Alle lala caabudo ilaah kale, si aan loogu noqon kuwa la cadaabo. al-Sacdi: reebabku asal ahaan wuxuu u socdaa Rasuulka, ummaddiisuna way ku daydaa.",
+          "note": "Ungrammatical; Arabic أسوة له."
+        }
+      ]
+    },
+    {
+      "claimId": "026-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Saalix wuxuu qowmkiisa ka reebay inay adeecaan xad-gudbayaasha, kuwa dhulka fasaadiya oo aan naftooda hagaajin.",
+          "after": "Saalix wuxuu qowmkiisa ka reebay inay adeecaan xad-gudbayaasha, kuwa macaasida faafiya oo aan naftooda hagaajin.",
+          "note": "Arabic ينشرون المعاصي: spread sins."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Salih forbade his people to follow the transgressors, who spread sin in the land and do not reform themselves.",
+          "after": "Salih forbade his people to follow the transgressors, who spread sins and do not reform themselves.",
+          "note": "Arabic does not say \"in the land\"; المعاصي plural."
+        }
+      ]
+    },
+    {
+      "claimId": "026-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: kibirka iyo xoog-sheegashada",
+          "after": "Digniin: dhismaha aan micnaha lahayn iyo xoog-sheegashada",
+          "note": "Arabic العبث (futility), not arrogance."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Huud wuxuu qowmkiisa ku canaantay dhismayaal aan faa'iido lahayn iyo inay markay qof qabtaan u qabtaan si xoog-sheegasho ah oo naxariis la'aan ah.",
+          "after": "Huud wuxuu qowmkiisa ku canaantay dhismayaashooda aan micnaha lahayn, iyo inay dadka ku xoogsadaan si kibir iyo naxariis darro ah.",
+          "note": "Literal phrase echoed the verse; rewritten after the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Hud rebuked his people for pointless building and for striking at people as tyrants, without mercy.",
+          "after": "Hud rebuked his people for their pointless building and for treating people with tyrannical violence, without mercy.",
+          "note": "Phrase echoed the verse; rewritten after the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "026-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Warning against the indecency of Lut's people",
+          "after": "Warning against the indecency of Lot's people",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Lut rebuked his people for approaching men and leaving the spouses Allah created for them; this is transgression.",
+          "after": "Lot rebuked his people for approaching men and leaving the spouses Allah created for them; this is transgression.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "026-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "026-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Gabayaaga waxaa raaca kuwa baadiyey; waxay yidhaahdaan waxa aanay samayn. Waxaa laga reebay kuwa rumeeyey, camal wanaagsan sameeyey, Allena aad u xusay.",
+          "after": "Alle wuxuu sheegay in gabayaaga ay raacaan kuwa baadiyey, oo ay yidhaahdaan waxa aanay samayn; wuxuuna ka dhex saaray kuwooda mu'miniinta ah ee camal wanaagsan sameeya oo Alle aad u xusa.",
+          "note": "\"laga reebay\" could be read as \"forbidden\"; Arabic: Allah excepted the believers among them."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Poets are followed by those astray and say what they do not do, except those who believe, do good and remember Allah much.",
+          "after": "Allah describes the poets as followed by those who stray and as saying what they do not do, and He excepts the believers among them who do good deeds and remember Allah much.",
+          "note": "Arabic: Allah describes; the exception is for the believers among the poets."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "English prophet names changed to glossary §1 forms (Moses, Abraham, Noah). Hud, Salih, Lut and Shu'ayb are not in the glossary and were left as they are; the glossary should decide them.",
+    "Somali \"kayl-ka\" → \"kaylka\"."
+  ]
+}

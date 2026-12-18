@@ -1,0 +1,333 @@
+{
+  "surah": 21,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "021-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Al-Anbiyaa' waa suurad Makki ah. Waxay ku bilaabanaysaa in xisaabtii dadka soo dhowaatay iyagoo ka mashquulsan. Waxay sheegaysaa in rasuul kasta loo waxyooday in aan Alle mooyee ilaah kale jirin, waxayna soo koobaysaa qisooyinka nebiyo badan: Muuse, Ibraahim, Luud, Nuux, Daa'uud, Sulaymaan, Ayuub, Yuunus, Zakariyaa iyo Maryan. Waxay ku dhammaanaysaa in Nebiga ﷺ loo soo diray naxariis. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Anbiyaa' waa suurad Makki ah. Waxay ku bilaabanaysaa in xisaabtii dadka soo dhowaatay iyagoo ka mashquulsan. Waxay sheegaysaa in rasuul kasta loo waxyooday in aan Alle mooyee ilaah kale jirin, waxayna soo koobaysaa qisooyinka nebiyo badan: Muuse, Ibraahiim, Luud, Nuux, Daa'uud, Sulaymaan, Ayuub, Yuunus, Zakariyaa iyo Maryam. Waxay ku dhammaanaysaa in Nebiga ﷺ loo soo diray naxariis. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Glossary §1 forms Ibraahiim, Maryam."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Anbiya' is a Makkan Surah. It opens with the nearness of people's reckoning while they are heedless, states that every messenger was inspired that there is no god but Allah, and recounts many prophets: Musa, Ibrahim, Lut, Nuh, Dawud, Sulayman, Ayyub, Yunus, Zakariyya and Maryam. It closes by stating that the Prophet ﷺ was sent as a mercy. The selected teachings are not a complete list.",
+          "after": "Al-Anbiya' is a Makkan Surah. It opens with the nearness of people's reckoning while they are heedless, states that every messenger was inspired that there is no god but Allah, and recounts many prophets: Moses, Abraham, Lut, Noah, Dawud, Sulayman, Ayyub, Yunus, Zechariah and Mary. It closes by stating that the Prophet ﷺ was sent as a mercy. The selected teachings are not a complete list.",
+          "note": "Glossary §1 English names."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Anbiya' is a Makkan Surah. It opens with the nearness of people's reckoning while they are heedless, states that every messenger was inspired that there is no god but Allah, and recounts many prophets: Moses, Abraham, Lut, Noah, Dawud, Sulayman, Ayyub, Yunus, Zechariah and Mary. It closes by stating that the Prophet ﷺ was sent as a mercy. The selected teachings are not a complete list.",
+          "after": "Al-Anbiya' is a Makkan Surah. It opens with the nearness of people's reckoning while they are heedless, states that every messenger was inspired that there is no god but Allah, and recounts many prophets: Moses, Abraham, Lot, Noah, David, Solomon, Job, Jonah, Zechariah and Mary. It closes by stating that the Prophet ﷺ was sent as a mercy. The selected teachings are not a complete list.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "021-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The religion of all the prophets is one: tawhid. Allah is your Lord, so worship Him alone; every messenger was inspired with this same message.",
+          "after": "The religion of all the prophets is one: the oneness of Allah (tawheed). Allah is your Lord, so worship Him alone; every messenger was inspired with this same message.",
+          "note": "G04."
+        }
+      ]
+    },
+    {
+      "claimId": "021-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Naf kasta hubaal way dhiman doontaa. Alle wuxuu dadka ku imtixaanaa waajibaadka, nimcooyinka iyo dhibaatooyinka, kadibna isaga ayaa loo celin doonaa.",
+          "after": "Naf kasta hubaal way dhiman doontaa. Alle wuxuu dadka ku imtixaanaa waajibaadka, nicmooyinka iyo dhibaatooyinka, kadibna isaga ayaa loo celin doonaa.",
+          "note": "Consistent spelling nicmo."
+        }
+      ]
+    },
+    {
+      "claimId": "021-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ayuub wuxuu Rabbigii baryay markii dhibi ku dhacday, Alle wuu ka aqbalay oo dhibkii ka qaaday. al-Mukhtasar: qisadu waa xusuusin caabud kasta si uu u samro sida Ayuub u samray.",
+          "after": "Ayuub wuxuu Rabbigiis baryay markii dhibi ku dhacday, Alle wuu ka aqbalay oo dhibkii ka qaaday. al-Mukhtasar wuxuu sheegay in taasi xusuusin u tahay caabid kasta si uu u samro sida Ayuub u samray.",
+          "note": "Rabbigii → Rabbigiis; 'caabud' (worship) → 'caabid' (worshipper); attribution as a clause."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ayyub called on his Lord when harm struck him, and Allah answered and removed it. al-Mukhtasar: the story is a reminder for every worshipper to be patient as Ayyub was.",
+          "after": "Ayyub called on his Lord when harm struck him, and Allah answered and removed it. According to al-Mukhtasar, this is a reminder for every worshipper to be patient as Ayyub was.",
+          "note": "Attribution as a sentence; ذلك = this."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Patience in hardship, like Ayyub",
+          "after": "Patience in hardship, like Job",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ayyub called on his Lord when harm struck him, and Allah answered and removed it. According to al-Mukhtasar, this is a reminder for every worshipper to be patient as Ayyub was.",
+          "after": "Job called on his Lord when harm struck him, and Allah answered and removed it. According to al-Mukhtasar, this is a reminder for every worshipper to be patient as Job was.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "021-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Barida Alle marka la cidhiidhyoobo",
+          "after": "Baryida Alle marka la cidhiidhyoobo",
+          "note": "Barida → Baryida."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Yunus called on his Lord in the darkness, confessing his wrong; Allah answered and saved him from distress. In the same way He saves the believers.",
+          "after": "Jonah called on his Lord in the darkness, confessing his wrong; Allah answered and saved him from distress. In the same way He saves the believers.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "021-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Zakariyya and his family hastened to good deeds, called on Allah in hope and fear, and were humble before Him.",
+          "after": "Zechariah and his family hastened to good deeds, called on Allah in hope and fear, and were humble before Him.",
+          "note": "Glossary §1."
+        }
+      ]
+    },
+    {
+      "claimId": "021-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu dadka u sheego in Ilaahooda xaqa ahi yahay mid keliya, oo ay u hoggaansamaan.",
+          "after": "Nebiga ﷺ waxaa la faray inuu dadka u sheego in Ilaahoodu yahay Ilaah keliya, sidaas darteedna ha u hoggaansamaan.",
+          "note": "'xaqa' (true) not in the Arabic; restored the directive فأسلموا له."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to tell people that their God is One, so they should submit to Him.",
+          "after": "The Prophet ﷺ is commanded to tell people that their God is One, so they should submit to Him.",
+          "note": "أُمر = commanded."
+        }
+      ]
+    },
+    {
+      "claimId": "021-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "021-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "021-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Maalinta Qiyaamaha waxaa la dhigi doonaa miisaanno caddaalad ah; naf waxba lagama dulmiyo, xataa haddii camalku aad u yar yahay.",
+          "after": "Maalinta Qiyaamaha waxaa la dhigi doonaa miisaanno caddaalad ah; naf lagama dhimo xasanaadkeeda, laguma kordhiyo xumaanteeda, xataa haddii camalku aad u yar yahay.",
+          "note": "Restored both halves (no reduction of good deeds, no addition to bad deeds)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Just scales will be set up on the Day of Resurrection; no soul will be wronged in the least, however small the deed.",
+          "after": "Just scales will be set up on the Day of Resurrection; no soul will have its good deeds reduced or its bad deeds increased, however small the deed.",
+          "note": "Restored both halves of the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "021-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah told the polytheists that they and the idols they worship besides Him, and those who were content to be worshipped, are fuel for Jahannam.",
+          "after": "Allah told the polytheists that they and the idols they worship besides Him, and those who were content to be worshipped, are fuel for Hell.",
+          "note": "جهنم → Hell (G38)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

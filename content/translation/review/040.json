@@ -1,0 +1,371 @@
+{
+  "surah": 40,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "040-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ghafir is a Makkan Surah. It opens with Allah's attributes — He forgives sin, accepts repentance and is severe in punishment — and the angels' prayer for believers who repent. It tells of Musa, Pharaoh and the believing man of Pharaoh's family, of followers and leaders disputing in the Fire, the command to call upon Allah, and that faith no longer helps once the punishment is seen. The selected teachings are not a complete list.",
+          "after": "Ghafir is a Makkan Surah. It opens with Allah's attributes — He forgives sin, accepts repentance and is severe in punishment — and the angels' supplication for believers who repent. It tells of Moses, Pharaoh and the believing man of Pharaoh's family, of followers and leaders disputing in the Fire, the command to call upon Allah, and that faith does not benefit once the punishment is seen. The selected teachings are not a complete list.",
+          "note": "دعاء الملائكة → supplication (glossary G57), not 'prayer'; Musa → Moses."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Ghaafir waa suurad Makki ah. Waxay ku bilaabanaysaa sifooyinka Alle — inuu dembiga dhaafo, toobadda aqbalo, ciqaabtiisuna daran tahay — iyo malaa'igta u ducaysa mu'miniinta toobad keena. Waxay sheegaysaa qisada Muuse iyo Fircoon iyo ninkii mu'minka ahaa ee qoyska Fircoon, doodda raacayaasha iyo madaxda Naarta, amarka ducada, iyo in iimaanku aanu anfacayn marka cadaabka la arko. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ghaafir waa suurad Makki ah. Waxay ku bilaabanaysaa sifooyinka Alle — inuu dambiga dhaafo, toobadda aqbalo, ciqaabtiisuna daran tahay — iyo malaa'igta u ducaysa mu'miniinta toobad keena. Waxay sheegaysaa qisada Muuse iyo Fircoon iyo ninkii mu'minka ahaa ee qoyska Fircoon, doodda raacayaasha iyo madaxda Naarta, amarka ducada, iyo in iimaanku aanu anfacayn marka cadaabka la arko. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Glossary: dembi→dambi."
+        }
+      ]
+    },
+    {
+      "claimId": "040-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "040-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle u baryo si daacad ah",
+          "after": "Ducada iyo cibaadada oo Alle loo daacadeeyo",
+          "note": "Arabic title covers supplication and worship; previous imperative was ungrammatical ('u baryo')."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Calling on Allah with sincere devotion",
+          "after": "Devoting supplication and worship sincerely to Allah",
+          "note": "Arabic title includes worship (والعبادة)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay Alle u baryaan oo u adeecaan si daacad ah oo aan shirki lahayn, xataa haddii gaaladu karhaan. al-Muyassar: hana dan ka yeelanina cadhadooda.",
+          "after": "Mu'miniinta waxaa la faray inay Alle baryaan oo adeecaan iyagoo daacad u ah oo aan shirki samaynayn, xataa haddii gaaladu karhaan. al-Muyassar: hana dan ka yeelanina iyaga.",
+          "note": "Arabic فلا تبالوا بهم = pay no heed to them; 'their anger' was added."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are commanded to call on Allah and obey Him with sincere devotion, free of shirk, even if the disbelievers dislike it. al-Muyassar: pay no heed to their anger.",
+          "after": "Believers are commanded to call on Allah and obey Him with sincere devotion, free of shirk, even if the disbelievers dislike it. al-Muyassar: so pay no heed to them.",
+          "note": "Arabic فلا تبالوا بهم = pay no heed to them; 'their anger' was added."
+        }
+      ]
+    },
+    {
+      "claimId": "040-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ninkii mu'minka ahaa wuxuu qowmkiisa u sheegay in nolosha adduunku tahay raaxo yar oo dhammaata, aakhiraduna tahay guriga deggenaanshaha; qofkii wanaag sameeya isagoo mu'min ah, lab iyo dhaddig, Jannada ayuu gelayaa.",
+          "after": "Ninkii mu'minka ahaa ee qoyska Fircoon wuxuu qowmkiisa u caddeeyey in nolosha adduunku tahay raaxo yar oo dhammaata, aakhiraduna tahay guriga deggenaanshaha, iyo in qofkii mu'min ah oo camal wanaagsan sameeya, lab iyo dhaddigba, uu Jannada gelayo.",
+          "note": "Restored 'of Pharaoh's family' (مؤمن آل فرعون)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The believing man told his people that the life of this world is a brief, passing enjoyment and the Hereafter is the lasting home, and that whoever does good as a believer, male or female, will enter Paradise.",
+          "after": "The believing man of Pharaoh's family made clear to his people that the life of this world is a brief, passing enjoyment and the Hereafter is the lasting home, and that whoever does good as a believer, male or female, will enter Paradise.",
+          "note": "Restored 'of Pharaoh's family'."
+        }
+      ]
+    },
+    {
+      "claimId": "040-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "040-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Malaa'igtu waxay u duceeyaan kuwa toobad keena",
+          "after": "Malaa'igtu waxay dambi-dhaaf u weydiiyaan kuwa toobad keena",
+          "note": "استغفار = seeking forgiveness, not general supplication."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The angels pray for those who repent",
+          "after": "The angels seek forgiveness for those who repent",
+          "note": "استغفار = seeking forgiveness, not 'pray for'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Malaa'igta Carshiga sida iyo kuwa ku wareegsan waxay Alle nazaaheeyaan, waxayna dambi dhaaf u weydiiyaan mu'miniinta toobad keena oo jidkiisa raaca.",
+          "after": "Alle wuxuu sheegay in malaa'igta Carshiga sida iyo kuwa ku wareegsan ay Alle nasahnaysiiyaan, oo ay dambi-dhaaf u weydiiyaan mu'miniinta toobad keenay oo jidkiisa raacay.",
+          "note": "تنزيه → 'nasahnaysiin' (glossary G59); 'dambi-dhaaf' (G67)."
+        }
+      ]
+    },
+    {
+      "claimId": "040-c06",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology",
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Samir, dambi dhaaf weydiisasho iyo tasbiix",
+          "after": "Samirka, dambi-dhaaf weydiisiga iyo tasbiixa",
+          "note": "Glossary G67 form 'dambi-dhaaf weydiisiga'."
+        }
+      ]
+    },
+    {
+      "claimId": "040-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa ku dooda aayaadka Alle si ay u buriyaan iyagoo aan caddayn haysan, doodahoodu waa wax Alle iyo mu'miniintu aad u neceb yihiin; sidaas ayuu Alle u shaabadeeyaa qalbiga qof kasta oo kibra.",
+          "after": "Kuwa ku dooda aayaadka Alle si ay u buriyaan iyagoo aan caddayn haysan, doodahoodu waa wax Alle iyo mu'miniintu aad u neceb yihiin; sidaas ayuu Alle u shaabadeeyaa qalbiga qof kasta oo kibirsan oo gardarro badan.",
+          "note": "Restored 'tyrant' (متجبر)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic title shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "040-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa iska weyneeya inay Alle keligiis caabudaan oo baryaan, Maalinta Qiyaamaha Jahannamo ayay galayaan iyagoo dullaysan.",
+          "after": "Alle wuxuu ku goodiyey kuwa iska weyneeya inay isaga keligiis caabudaan oo baryaan inay Maalinta Qiyaamaha galayaan Jahannamo iyagoo dullaysan.",
+          "note": "Arabic توعّد (threatened); Somali stated it without the threat by Allah."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah warns that those too proud to devote their worship and supplication to Him alone will enter Hell humbled on the Day of Resurrection.",
+          "after": "Allah threatens those too proud to devote their worship and supplication to Him alone with entering Hell humbled on the Day of Resurrection.",
+          "note": "توعّد = threatened with (glossary §5), not 'warns'."
+        }
+      ]
+    },
+    {
+      "claimId": "040-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ehlu-naarka raacayaashu waxay madaxdoodii kibirsanaa ku eedayn doonaan inay lumiyeen, waxayna weydiin doonaan inay cadaabka wax uga qaadaan; waxba kuma taraan.",
+          "after": "Raacayaasha Naarta ku jira waxay la doodi doonaan madaxdoodii kibirsanayd ee lumisay, waxayna weydiisan doonaan inay cadaabka wax uga qaadaan, laakiin waxba uma taraan.",
+          "note": "'Ehlu-naarka' calque removed; يحتج = argue against; 'kuma taraan' → 'uma taraan'."
+        }
+      ]
+    },
+    {
+      "claimId": "040-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Markii ay cadaabka arkeen ayay iimaan sheegteen, laakiin iimaankoodu ma anfacin; taasi waa sunnada Alle ee ummadaha. al-Muyassar: maadaama uu ahaa iimaan qasab ah ee aan doorasho ahayn.",
+          "after": "Markii ay cadaabka arkeen ayay iimaan qirteen, laakiin iimaankoodu ma anfacin; taasina waa sunnada Alle ee addoomadiisa. al-Muyassar: maadaama uu ahaa iimaan qasab ah, oo aan ahayn mid ikhtiyaar ah.",
+          "note": "في عباده = with His servants (not 'nations'); fixed 'ee aan' construction."
+        }
+      ]
+    },
+    {
+      "claimId": "040-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style",
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ehlu-naarka waxaa loo sheegi doonaa in cadaabkoodu ka dhashay farxaddii ay baadilka ku farxeen iyo isla-weynidoodii. al-Muyassar: dembiyada, kibirka iyo xadgudubka dadka.",
+          "after": "Dadka Naarta waxaa loo sheegi doonaa in cadaabkoodu ka dhashay farxaddii ay baadilka ku farxeen iyo isla-weynidoodii. al-Muyassar: dambiyada, kibirka iyo xadgudubka dadka.",
+          "note": "'Ehlu-naarka' (calque) → 'Dadka Naarta'. Also dembi→dambi (glossary)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

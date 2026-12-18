@@ -1,0 +1,483 @@
+{
+  "surah": 24,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "024-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda An-Nuur waa suurad Madani ah oo Alle waajibiyey ku dhaqanka axkaamteeda. Waxay ka hadlaysaa ciqaabta sinada iyo qadhafka, li'aanka, sheekadii beenta ahayd ee Caa'isha lagu sheegay iyo casharradeeda, fasax-weydiisiga guryaha, indho-dhawrka iyo cismada, guurka, tusaalaha nuurka Alle, iyo adeecidda Alle iyo Rasuulka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda An-Nuur waa suurad Madani ah oo Alle waajibiyey ku dhaqanka axkaamteeda. Waxay ka hadlaysaa ciqaabta sinada iyo qadhafka, li'aanka, dhacdadii beenta (al-ifk) iyo casharradeeda, fasax-weydiisiga guryaha, indho-dhawrka iyo cismada, guurka, tusaalaha nuurka Alle, iyo adeecidda Alle iyo Rasuulka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic names the incident of the slander only; the name was added in translation."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "An-Nur is a Madinan Surah whose rulings Allah made binding. It deals with the penalties for zina and false accusation, li'an, the slander against 'A'isha and its lessons, asking permission to enter homes, lowering the gaze and guarding chastity, marriage, the parable of Allah's light, and obedience to Allah and the Messenger. The selected teachings are not a complete list.",
+          "after": "An-Nur is a Madinan Surah whose rulings Allah made binding. It deals with the penalties for zina and false accusation, li'an, the incident of the slander (al-ifk) and its lessons, asking permission to enter homes, lowering the gaze and guarding chastity, marriage, the parable of Allah's light, and obedience to Allah and the Messenger. The selected teachings are not a complete list.",
+          "note": "Arabic names the incident of the slander only; the name was added in translation."
+        }
+      ]
+    },
+    {
+      "claimId": "024-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "U malee mu'miniinta wanaag, caddaynna dalbo",
+          "after": "Wanaag u maleynta mu'miniinta iyo dalbashada caddaynta",
+          "note": "Arabic title is nominal; imperative removed."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Think well of believers and demand proof",
+          "after": "Thinking well of believers and asking for proof",
+          "note": "Arabic title is nominal; derived item was phrased as a direct command."
+        }
+      ]
+    },
+    {
+      "claimId": "024-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "intensity_change",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ahlu-fadliga iyo kuwa hantida haystaa yaanay ku dhaaran inay joojiyaan kaalmada qaraabadooda baahan sabab dembi; ha cafiyeen oo ha dhaafeen. al-Mukhtasar wuxuu sheegay sababta: Abu Bakar iyo Misdax.",
+          "after": "Ahlu-fadliga iyo kuwa hantida haysta waxaa laga reebay inay ku dhaartaan inay joojiyaan kaalmada qaraabadooda baahan dambi dartiis, waxaana la faray inay cafiyaan oo dhaafaan. al-Mukhtasar wuxuu sheegay sababta: Abu Bakar iyo Misdax.",
+          "note": "dembi → dambi (G67) Arabic says forbidden and commanded; jussive \"yaanay / ha\" weakened it. Grammar of \"haystaa\", \"sabab dembi\"."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "People of virtue and means should not swear to stop supporting needy relatives because of a sin; let them pardon and overlook. al-Mukhtasar names the occasion: Abu Bakr and Mistah.",
+          "after": "People of virtue and means were forbidden to swear to cut off their giving to needy relatives because of a sin, and were commanded to pardon and overlook. al-Mukhtasar names the occasion: Abu Bakr and Mistah.",
+          "note": "Arabic says نُهي (forbidden) and أُمروا (commanded); English had \"should not\" and \"let them\"."
+        }
+      ]
+    },
+    {
+      "claimId": "024-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "024-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "024-c05",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "unresolved_religious"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Audit scholar question on details of 24:31 (scope of \"their women\", face covering). Translations follow the Arabic and add none of these details."
+        }
+      ]
+    },
+    {
+      "claimId": "024-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Dhammaantiin Alle u toobad keena",
+          "after": "Toobadda Alle loo keeno, dhammaan mu'miniinta",
+          "note": "Imperative title read as the verse itself; Arabic title is nominal."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Turn to Allah in repentance, all of you",
+          "after": "Repentance to Allah by all the believers",
+          "note": "Imperative title read as the verse itself; Arabic title is nominal."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta oo dhan waxaa la faray inay Alle u toobad keenaan si ay u liibaanaan.",
+          "after": "Mu'miniinta oo dhan waxaa la faray inay Alle u toobad keenaan iyagoo rajaynaya inay liibaanaan.",
+          "note": "Arabic رجاء الفلاح: hoping for success."
+        }
+      ]
+    },
+    {
+      "claimId": "024-c07",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "unresolved_religious"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Audit scholar question: grade of the command to marry off the unmarried (al-Sa'di vs silence of the others). Translations keep the Arabic \"commanded\" without stating a grade."
+        }
+      ]
+    },
+    {
+      "claimId": "024-c08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Obeying Allah and the Messenger, prayer and zakat",
+          "after": "Obeying Allah and the Messenger, prayer and zakah",
+          "note": "zakat → zakah (G52)"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Messenger ﷺ is told to command them to obey Allah and the Messenger outwardly and inwardly; they are also commanded to perform prayer properly and give zakat, hoping for mercy.",
+          "after": "The Messenger ﷺ is told to command them to obey Allah and the Messenger outwardly and inwardly; they are also commanded to perform prayer properly and give zakah, hoping for mercy.",
+          "note": "zakat → zakah (G52)"
+        }
+      ]
+    },
+    {
+      "claimId": "024-p01",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "unresolved_religious"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Audit scholar question: penalty wording and whether to mention Sunnah additions. Translations add nothing."
+        }
+      ]
+    },
+    {
+      "claimId": "024-p02",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa ku eedeeya dad cafiif ah sino, oo aan keenin afar markhaati, waxaa lagu xukumay ciqaab, markhaatigoodana lama aqbalo; kuwa toobad keena oo wanaajiya Alle waa u dambi dhaafaa, al-Mukhtasar iyo al-Sacdi waxay sheegeen in markaas markhaatigooda la aqbalo. Kuwa ku eedeeya haweenka mu'miniinta ah ee cafiifka ah ee aan waxba ka ogayn waa la lacnaday adduunka iyo aakhiraba.",
+          "after": "Kuwa ku eedeeya dad cafiif ah sino, oo aan keenin afar markhaati, waxaa lagu xukumay ciqaab, markhaatigoodana lama aqbalo; kuwa toobad keena oo wanaajiya Alle waa u dambi dhaafaa, al-Mukhtasar iyo al-Sacdi waxay sheegeen in markaas markhaatigooda la aqbalo. Kuwa ku eedeeya haweenka mu'miniinta ah ee cafiifka ah ee aan waxba ka ogayn waxaa laga fogeeyey naxariista Alle adduunka iyo aakhiraba.",
+          "note": "Arabic: expelled from Allah's mercy."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Those who accuse chaste people without bringing four witnesses are penalised and their testimony rejected; Allah forgives those who repent and reform, and al-Mukhtasar and al-Sa'di say their testimony is then accepted. Those who accuse chaste, unaware believing women are cursed in this world and the next.",
+          "after": "Those who accuse chaste people without bringing four witnesses are penalised and their testimony rejected; Allah forgives those who repent and reform, and al-Mukhtasar and al-Sa'di say their testimony is then accepted. Those who accuse chaste, unaware believing women are cast out of Allah's mercy in this world and the Hereafter.",
+          "note": "Arabic explains the curse as expulsion from Allah's mercy (طُرد من رحمة الله)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "unresolved_religious"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Audit scholar question: whether to state that the repentant accuser's testimony is accepted (al-Sa'di signals a difference). Translations keep the attribution to al-Mukhtasar and al-Sa'di."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "024-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waxay beentii carrabkooda ku kala qaadeen iyagoo aan aqoon u lahayn, waxayna u maleeyeen wax fudud, iyadoo Alle agtiisa ay weyn tahay.",
+          "after": "Alle wuxuu ku canaantay kuwii beentii kala gudbiyey oo ka hadlay wax aanay aqoon u lahayn, iyagoo u maleynaya wax fudud, iyadoo ay Alle agtiisa ku weyn tahay.",
+          "note": "Same as English."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "They passed the slander from tongue to tongue and said what they had no knowledge of, thinking it trivial while it is grave with Allah.",
+          "after": "Allah faulted those who passed on the slander and spoke of what they had no knowledge of, thinking it a small matter while it is grave with Allah.",
+          "note": "\"From tongue to tongue\" echoed the verse; the Arabic states that Allah faulted them."
+        }
+      ]
+    },
+    {
+      "claimId": "024-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa jecel in foolxumadu ku faafto mu'miniinta dhexdooda waxaa u sugnaaday cadaab xanuun badan adduunka iyo aakhirada.",
+          "after": "Alle wuxuu cadaab xanuun badan oo adduunka iyo aakhiraba ah ugu goodiyey kuwa jecel in xumaanuhu, oo uu qadhafku ka mid yahay, ku faafaan mu'miniinta dhexdooda.",
+          "note": "Same as English."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Those who love that indecency should spread among the believers will have a painful punishment in this world and the next.",
+          "after": "Allah threatens those who love that evils, including false accusation, should spread among the believers with a painful punishment in this world and the next.",
+          "note": "Arabic: Allah threatened (توعّد); evils \"including false accusation\" (ومنها القذف)."
+        }
+      ]
+    },
+    {
+      "claimId": "024-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "verse_wording",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ha raacina tallaabooyinka shaydaanka",
+          "after": "Reebitaanka raacidda tallaabooyinka Shaydaanka",
+          "note": "Imperative title removed; Shaydaanka capitalised (G14)."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Do not follow the footsteps of Satan",
+          "after": "Prohibition of following Satan's footsteps",
+          "note": "Imperative title read as the verse itself; Arabic title is nominal."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa laga reebay inay raacaan jidadka shaydaanka, maadaama uu faro foolxumada iyo xumaanta.",
+          "after": "Mu'miniinta waxaa laga reebay inay raacaan jidadka Shaydaanka ee uu baadilka ku qurxiyo, maadaama uu ugu yeero foolxumada iyo xumaanta.",
+          "note": "Same as English; Arabic يدعو (calls to); Shaydaanka."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are forbidden to follow Satan's ways, since he calls to indecency and wrong.",
+          "after": "Believers are forbidden to follow Satan's ways of making falsehood look attractive, since he calls to shameful deeds and wrong.",
+          "note": "Arabic: in making falsehood attractive (في تزيين الباطل)."
+        }
+      ]
+    },
+    {
+      "claimId": "024-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": [
+    "Somali \"shaydaanka\" capitalised as \"Shaydaanka\" (G14)."
+  ]
+}

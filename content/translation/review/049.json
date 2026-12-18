@@ -1,0 +1,466 @@
+{
+  "surah": 49,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "049-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Al-Xujuraat waa suurad Madani ah. Waxay barataa edebta mu'minku la leeyahay Alle iyo Rasuulkiisa ﷺ, hubinta warka uu keeno qof faasiq ah, heshiisiinta mu'miniinta isdagaalamay iyo walaalnimada iimaanka. Waxay reebaysaa jees jeeska, ceebaynta, naaneysta xun, malaha xun, basaasidda iyo xanta, waxayna caddaynaysaa in sharafta Alle agtiisa ay tahay taqwada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Xujuraat waa suurad Madani ah. Waxay baraysaa edebta mu'minku la leeyahay Alle iyo Rasuulkiisa ﷺ, hubinta warka uu keeno qof faasiq ah, heshiisiinta mu'miniinta isdagaalamay iyo walaalnimada iimaanka. Waxay reebaysaa jees jeeska, ceebaynta, naaneysta xun, malaha xun, basaasidda iyo xanta, waxayna caddaynaysaa in sharafta Alle agtiisa ay tahay taqwada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "\"barataa\" means \"learns\"; \"baraysaa\" = teaches."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Hujurat is a Madinan Surah. It teaches believers proper conduct towards Allah and His Messenger ﷺ, verifying news brought by a wrongdoer, reconciling believers who fight, and the brotherhood of faith. It forbids mockery, fault-finding, offensive nicknames, suspicion, spying and backbiting, and makes clear that honour with Allah lies in piety. The selected teachings are not a complete list.",
+          "after": "Al-Hujurat is a Madinan Surah. It teaches believers proper conduct towards Allah and His Messenger ﷺ, verifying news brought by a wrongdoer, reconciling believers who fight, and the brotherhood of faith. It forbids mockery, fault-finding, offensive nicknames, suspicion, spying and backbiting, and makes clear that honour with Allah lies in mindfulness of Allah (taqwa). The selected teachings are not a complete list.",
+          "note": "التقوى (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "049-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Taqwada iyo raacidda amarka Alle",
+          "after": "Taqwada Alle iyo raacidda amarkiisa",
+          "note": "Arabic تقوى الله."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Piety and following Allah's command",
+          "after": "Mindfulness of Allah and following His command",
+          "note": "تقوى → mindfulness of Allah (G62)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan iyagoo amarradiisa fulinaya reebabkiisana ka fogaanaya, iyagoo og inuu maqlo hadalladooda oo uu ogyahay ficilladooda.",
+          "after": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan iyagoo amarradiisa fulinaya reebabkiisana ka fogaanaya; isagu wuu maqlaa hadalladooda, wuuna og yahay ficilladooda.",
+          "note": "Arabic states the fact; \"knowing that\" was added. ogyahay → og yahay."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are commanded to fear Allah by obeying His commands and avoiding His prohibitions, knowing that He hears what they say and knows what they do.",
+          "after": "Believers are commanded to be mindful of Allah by obeying His commands and avoiding His prohibitions; He hears what they say and knows what they do.",
+          "note": "تقوى → be mindful of Allah (G62). Arabic states the fact; \"knowing that\" was added."
+        }
+      ]
+    },
+    {
+      "claimId": "049-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "049-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "049-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "049-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "added_interpretation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniintu waa walaalo diinta ah; walaalnimadaasi waxay waajib ka dhigaysaa in la heshiisiiyo marka ay khilaafaan. al-Sacdi: waxay keenaysaa inuu u jeclaado waxa naftiisa u jecel yahay.",
+          "after": "Mu'miniintu waa walaalo diinta ah; walaalnimadaasi waxay keenaysaa in dhexdooda la heshiisiiyo. al-Sacdi: waxay waajib ka dhigaysaa inuu walaalkiis u jeclaado waxa uu naftiisa u jecel yahay.",
+          "note": "تقتضي (entails) was rendered \"makes obligatory\", while al-Sa'di's توجب was weakened; \"when they disagree\" was added; \"his brother\" was dropped."
+        }
+      ]
+    },
+    {
+      "claimId": "049-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Honour lies in piety",
+          "after": "Honour lies in mindfulness of Allah",
+          "note": "التقوى (G62)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Dadka oo dhan waxay ka yimaadeen hal aabbe iyo hal hooyo, waxaana loo yeelay shucuub iyo qabaa'il si ay isu barteen; kan ugu sharaf badan Alle agtiisa waa kan ugu taqwo badan.",
+          "after": "Dadka oo dhan waxaa laga abuuray hal aabbe iyo hal hooyo, waxaana laga dhigay shucuub iyo qabaa'il si ay isu bartaan; kan ugu sharaf badan Alle agtiisa waa kan ugu taqwo badan.",
+          "note": "خُلق = were created; \"barteen\" (past) → \"bartaan\"."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "All people come from one father and one mother, and were made into peoples and tribes so that they might know one another; the most honoured with Allah is the most pious.",
+          "after": "All people were created from one father and one mother, and were made into peoples and tribes so that they might know one another; the most honoured with Allah is the one most mindful of Him.",
+          "note": "خُلق = were created. أتقاهم (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "049-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "049-c08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "049-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ha horumarin Alle iyo Rasuulkiisa",
+          "after": "Ha ka horumarina Alle iyo Rasuulkiisa",
+          "note": "\"Ha horumarin Alle\" read as \"do not advance Allah\"; the preposition \"ka\" was missing."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa laga reebay inay hadal ama fal ku horumaraan Alle iyo Rasuulkiisa. al-Muyassar: tani waa digniin ka dhan ah in diinta wax cusub lagu soo kordhiyo.",
+          "after": "Mu'miniinta waxaa laga reebay inay hadal ama fal ka horumaraan Alle iyo Rasuulkiisa. al-Muyassar: tani waa digniin ka dhan ah in diinta wax cusub lagu soo kordhiyo.",
+          "note": "Preposition: \"ka horumarid\" = going ahead of."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic title shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "049-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "049-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Jees jeeska",
+          "after": "Ka reebidda jees jeeska",
+          "note": "Explicit prohibition: the Somali title was a bare noun and did not say it is prohibited (Arabic: النهي عن)."
+        }
+      ]
+    },
+    {
+      "claimId": "049-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ceebaynta iyo naaneysta xun",
+          "after": "Ka reebidda ceebaynta iyo naaneysta xun",
+          "note": "Explicit prohibition: the Somali title was a bare noun and did not say it is prohibited (Arabic: النهي عن)."
+        }
+      ]
+    },
+    {
+      "claimId": "049-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Malaha xun",
+          "after": "Ka reebidda mala badan",
+          "note": "Explicit prohibition: the Somali title was a bare noun (\"bad suspicion\"); Arabic: النهي عن كثير من الظن."
+        }
+      ]
+    },
+    {
+      "claimId": "049-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Basaasidda",
+          "after": "Ka reebidda basaasidda",
+          "note": "Explicit prohibition: the Somali title was a bare noun and did not say it is prohibited (Arabic: النهي عن)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa laga reebay inay raadiyaan ceebaha iyo sirta mu'miniinta kale.",
+          "after": "Mu'miniinta waxaa laga reebay inay raadiyaan ceebaha iyo sirta muslimiinta kale.",
+          "note": "Arabic: المسلمين."
+        }
+      ]
+    },
+    {
+      "claimId": "049-p07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Xanta",
+          "after": "Ka reebidda xanta",
+          "note": "Explicit prohibition: the Somali title was a bare noun and did not say it is prohibited (Arabic: النهي عن)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are forbidden from mentioning their brother in his absence with what he dislikes. It is likened to eating his dead flesh, and they are told to detest it.",
+          "after": "Believers are forbidden from mentioning their brother in his absence with what he dislikes. It is likened to eating his dead flesh, and they are commanded to detest it.",
+          "note": "أُمروا = commanded."
+        }
+      ]
+    },
+    {
+      "claimId": "049-p08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "049-p09",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ was told to answer the Bedouins who claimed complete faith that they should only say they had entered Islam, since faith had not yet entered their hearts. al-Muyassar: the verse rebukes anyone who displays faith while his deeds testify otherwise.",
+          "after": "The Prophet ﷺ was commanded to answer the Bedouins who claimed complete faith that they should only say they had entered Islam, since faith had not yet entered their hearts. al-Muyassar: the verse rebukes anyone who displays faith while his deeds testify otherwise.",
+          "note": "أُمر = commanded."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

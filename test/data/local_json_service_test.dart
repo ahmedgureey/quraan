@@ -63,7 +63,7 @@ void main() {
     test('unsupported schema → UnsupportedSchemaException', () async {
       final svc = service({
         ...files,
-        'surahs/001.json': enc(surah(schemaVersion: 2)),
+        'surahs/001.json': enc(surah(schemaVersion: 3)),
       });
       final idx = await svc.loadIndex();
       await expectLater(

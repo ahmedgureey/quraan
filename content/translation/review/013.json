@@ -1,0 +1,192 @@
+{
+  "surah": 13,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "013-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Ar-Racd waxay caddaynaysaa in Kitaabku xaq yahay, waxayna muujinaysaa calaamadaha Alle ee samooyinka, dhulka, dhirta iyo onkodka. Waxay ku sifaynaysaa xaqa iyo baadilka masaal xumbo iyo bir ah, waxayna tilmaamaysaa sifooyinka kuwa caqliga leh: oofinta ballanka, xidhiidhka qaraabada, samirka, salaadda iyo bixinta. Waxay sheegaysaa in qalbiyadu ku degaan xusidda Alle, iyo in Alle aanu beddelin xaalka qoom ilaa ay iyagu is beddelaan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ar-Racd waxay caddaynaysaa in Kitaabku xaq yahay, waxayna muujinaysaa calaamadaha Alle ee samooyinka, dhulka, dhirta iyo onkodka. Waxay ku sifaynaysaa xaqa iyo baadilka masaal xumbo iyo bir ah, waxayna tilmaamaysaa sifooyinka kuwa caqliga leh: oofinta ballanka, xidhiidhka qaraabada, samirka, salaadda iyo bixinta. Waxay sheegaysaa in qalbiyadu ku degaan xusidda Alle, iyo in Alle aanu qoom ka wareejin nicmo ay ku jiraan ilaa ay iyagu ka leexdaan shukrigii iyo adeecaddii ay ku jireen. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic specifies a blessing (نعمة) and turning from gratitude and obedience."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "verse_wording",
+            "omitted_qualification",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ar-Ra'd affirms that the Book is the truth and shows Allah's signs in the heavens, the earth, plants and thunder. It likens truth and falsehood to metal and foam, describes people of understanding — who keep their covenant, join ties, are patient, pray and give — and states that hearts find rest in the remembrance of Allah, and that Allah does not change a people's condition until they change themselves. The selected teachings are not a complete list.",
+          "after": "Ar-Ra'd affirms that the Book is the truth and shows Allah's signs in the heavens, the earth, plants and thunder. It likens truth and falsehood to metal and foam, describes people of understanding — who keep their covenant, keep ties of kinship, are patient, pray and give — and states that hearts find rest in the remembrance of Allah, and that Allah does not take away a blessing a people enjoy until they themselves turn away from the gratitude and obedience they had shown. The selected teachings are not a complete list.",
+          "note": "Last clause read as a verse translation; now paraphrases the Arabic incl. gratitude and obedience. 'join ties' → kinship."
+        }
+      ]
+    },
+    {
+      "claimId": "013-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "013-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "013-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "013-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta qalbigoodu wuxuu ku degaa xusidda Alle — tasbiix, xamdi, akhrinta iyo dhegaysiga Qur'aanka; xusidda Alle ayaa qalbiyadu ku xasilaan.",
+          "after": "Mu'miniinta qalbigoodu wuxuu ku degaa xusidda Alle — tasbiix, xamdi, akhrinta iyo dhegaysiga Qur'aanka; xusidda Alle oo keliya ayaa qalbiyadu ku xasilaan.",
+          "note": "Restored 'alone' (وحده)."
+        }
+      ]
+    },
+    {
+      "claimId": "013-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: nicmada waa la beddelaa marka dadku is beddelaan",
+          "after": "Digniin: in nicmada lagu lumiyo macsiyad",
+          "note": "Arabic title: warning against losing blessings through sins."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation",
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning: blessings change when people change themselves",
+          "after": "Warning against losing blessings through disobedience",
+          "note": "Old title echoed the verse and dropped 'through sins'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle ma beddelo nicmada qoom ilaa ay iyagu ka beddelaan adeecidda iyo shukriga una beddelaan macsiyad.",
+          "after": "Alle qoom kama wareejiyo nicmo ay ku jiraan ilaa ay iyagu ka leexdaan adeecaddii iyo shukrigii ay ku jireen oo ay u leexdaan macsiyad.",
+          "note": "Closer to يحوّل قومًا عن نعمة هم فيها."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah does not change a people's blessing until they change their own state from obedience and gratitude to disobedience.",
+          "after": "Allah does not take away a blessing a people enjoy until they themselves turn from obedience and gratitude to disobedience.",
+          "note": "Old wording read as a verse translation; now a paraphrase of the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "013-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "013-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle ayaa risiqa ballaadhiya oo cidhiidhiya cidduu doono; gaaladu waxay ku farxeen nolosha adduunka, iyadoo aakhirada marka la barbar dhigo ay tahay raaxo yar.",
+          "after": "Alle ayaa risiqa ballaadhiya oo cidhiidhiya cidduu doono; gaaladu waxay ku farxeen nolosha adduunka, iyadoo aakhirada marka la barbar dhigo ay tahay raaxo yar oo dhammaanaysa.",
+          "note": "Restored 'fleeting' (زائلًا)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

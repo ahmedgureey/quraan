@@ -1,0 +1,477 @@
+{
+  "surah": 10,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "010-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "misleading"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Yuunus waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku xaq yahay iyo in Alle keligiis yahay Abuuraha iyo Maamulaha, waxayna ka jawaabaysaa shakiga mushrikiinta ee waxyiga, soo-bixinta iyo shafeecada. Waxay muujinaysaa sida insaanku Alle u baryo marka uu dhib galo oo u illoobo marka laga dulqaado, iyo degdegga dhammaadka adduunka. Waxay ka sheekaynaysaa Nuux, Muuse iyo Fircoon, iyo qoomkii Yuunus oo iimaankoodu anfacay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Yuunus waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku xaq yahay iyo in Alle keligiis yahay Abuuraha iyo Maamulaha, waxayna ka jawaabaysaa shakiga mushrikiinta ee waxyiga, soo-bixinta iyo shafeecada. Waxay muujinaysaa sida insaanku Alle u baryo marka uu dhib galo oo u illoobo marka laga dulqaado, iyo sida degdegga ah ee nolosha adduunku u baaba'do. Waxay ka sheekaynaysaa Nuux, Muuse iyo Fircoon, iyo qoomkii Yuunus oo iimaankoodu anfacay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "سرعة زوال الدنيا = how quickly worldly life passes; old wording read as 'the world ending soon'."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Yunus is a Makkan Surah. It affirms that the Quran is true and that Allah alone creates and governs, answers the polytheists' doubts about revelation, resurrection and intercession, describes how people call on Allah in hardship and forget Him once relieved, and how quickly this world passes. It tells of Nuh, of Musa and Pharaoh, and of the people of Yunus whose faith benefited them. The selected teachings are not a complete list.",
+          "after": "Yunus is a Makkan Surah. It affirms that the Quran is true and that Allah alone creates and governs, answers the polytheists' doubts about revelation, resurrection and intercession, describes how people call on Allah in hardship and forget Him once relieved, and how quickly this world passes. It tells of Noah, of Moses and Pharaoh, and of the people of Yunus whose faith benefited them. The selected teachings are not a complete list.",
+          "note": "Glossary §1 English prophet names."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Yunus is a Makkan Surah. It affirms that the Quran is true and that Allah alone creates and governs, answers the polytheists' doubts about revelation, resurrection and intercession, describes how people call on Allah in hardship and forget Him once relieved, and how quickly this world passes. It tells of Noah, of Moses and Pharaoh, and of the people of Yunus whose faith benefited them. The selected teachings are not a complete list.",
+          "after": "Yunus is a Makkan Surah. It affirms that the Quran is true and that Allah alone creates and governs, answers the polytheists' doubts about revelation, resurrection and intercession, describes how people call on Allah in hardship and forget Him once relieved, and how quickly this world passes. It tells of Noah, of Moses and Pharaoh, and of the people of Jonah whose faith benefited them. The selected teachings are not a complete list.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "010-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Worshipping Allah alone, the Creator and Disposer",
+          "after": "Worshipping Allah alone, the Creator who governs all",
+          "note": "'Disposer' is archaic for المدبر."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle, kan abuuray samooyinka iyo dhulka oo maamula arrimaha caalamka, ayaa ah Rabbigiinna xaqa ah; cidna uma shafeeci karto Isaga ogolaanshihiisa kadib mooyee — sidaas darteed Isaga keligiis caabuda oo waano qaata.",
+          "after": "Alle, kan abuuray samooyinka iyo dhulka oo maamula arrimaha caalamka, ayaa ah kan keliya ee xaqa u leh in aad caabuddaan; cidna uma shafeeci karto Isaga ogolaanshihiisa kadib mooyee — sidaas darteed Isaga keligiis caabuda oo waano qaata.",
+          "note": "معبودكم بحق = your true object of worship, not 'Lord'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah, who brought the heavens and the earth into being and governs the affairs of the universe, is your true Lord; no one intercedes with Him except after He permits — so worship Him alone and take heed.",
+          "after": "Allah, who brought the heavens and the earth into being and governs the affairs of the universe, is the One truly worthy of your worship; no one intercedes with Him except after He permits — so worship Him alone and take heed.",
+          "note": "معبودكم بحق = your true object of worship, not 'Lord'."
+        }
+      ]
+    },
+    {
+      "claimId": "010-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waxaa laydinka dhigay kuwo la imtixaanayo",
+          "after": "Ku-xigeennimada dhulka waa imtixaan camal",
+          "note": "Title dropped 'successors on earth' (الاستخلاف في الأرض)."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Made successors on earth, to be tested by our deeds",
+          "after": "Succession on earth as a test of deeds",
+          "note": "'our deeds' was not in the Arabic; plain wording."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Dadka waxaa laga dhigay kuwo ku xiga ummadihii la halaagay, si loo eego sida ay u camal falaan — khayr iyo shar — loogana abaal mariyo.",
+          "after": "Alle wuxuu dadka dhulka uga dhigay kuwo ku xiga ummadihii la halaagay, si uu u eego sida ay u camal falaan — khayr iyo shar — uguna abaal mariyo.",
+          "note": "Restored 'on earth' and Allah as the subject."
+        }
+      ]
+    },
+    {
+      "claimId": "010-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ku farxidda Qur'aanka: waano, daawo, hanuun iyo naxariis",
+          "after": "Ku farxidda fadliga iyo naxariista Alle: Qur'aanku waa waano, daawo iyo hanuun",
+          "note": "Arabic title: rejoicing in Allah's bounty and mercy; the Quran is admonition, healing and guidance."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Rejoicing in the Quran: admonition, healing, guidance and mercy",
+          "after": "Rejoicing in Allah's bounty and mercy: the Quran as admonition, healing and guidance",
+          "note": "Arabic title: rejoicing in Allah's bounty and mercy, not 'in the Quran'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qur'aanku waa waano, daawo u ah shakiga qalbiga, hanuun iyo naxariis mu'miniinta; Rasuulka ﷺ waxaa la faray inuu dadka ugu yeero inay ku farxaan fadliga iyo naxariista Alle, oo ka khayr badan xoolaha adduunka ee ay ururiyaan.",
+          "after": "Qur'aanku waa waano, daawo u ah cudurrada qalbiyada, hanuun iyo naxariis mu'miniinta; Rasuulka ﷺ waxaa la faray inuu dadka ugu yeero inay ku farxaan fadliga iyo naxariista Alle, oo ka khayr badan xoolaha adduunka ee ay ururiyaan.",
+          "note": "أمراض القلوب = diseases of hearts, not only doubt."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Quran is admonition, healing for the ailments of hearts, guidance and mercy for believers; the Messenger ﷺ is told to call people to rejoice in Allah's bounty and mercy, which is better than the worldly goods they amass.",
+          "after": "The Quran is admonition, healing for the ailments of hearts, guidance and mercy for believers; the Messenger ﷺ is commanded to call people to rejoice in Allah's bounty and mercy, which is better than the worldly goods they amass.",
+          "note": "أُمر = commanded (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "010-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah's allies are those with faith and piety",
+          "after": "Allah's allies are the believers who are mindful of Him",
+          "note": "المتقون → mindful of Allah, not 'piety' (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "010-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Had Allah wished, every inhabitant of the earth would have come to faith; the Messenger ﷺ has no power to force people into belief.",
+          "after": "Had Allah wished, every inhabitant of the earth would have come to faith; the Messenger ﷺ has no power to force people into faith.",
+          "note": "إيمان → faith (G08)."
+        }
+      ]
+    },
+    {
+      "claimId": "010-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Rasuulka ﷺ waxaa la faray inuu ku toosnaado diinta Islaamka isagoo ka leexday wax kasta oo kale; al-Muyassar: amarkani waa ummadda oo dhan.",
+          "after": "Rasuulka ﷺ waxaa la faray inuu ku toosnaado diinta Islaamka isagoo ka leexday wax kasta oo kale; al-Muyassar wuxuu sheegay in amarkani u socdo ummadda oo dhan.",
+          "note": "Incomplete clause."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Messenger ﷺ is commanded to set his face firmly to the religion, turning from all else; al-Muyassar: this is addressed to the whole community.",
+          "after": "The Messenger ﷺ is commanded to set his face firmly to the religion, turning from all else; according to al-Muyassar, this is addressed to the whole community.",
+          "note": "Attribution as a sentence."
+        }
+      ]
+    },
+    {
+      "claimId": "010-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "010-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "010-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kadib markii Alle badbaadiyo, qaarkood dhulka fasaad ayay ka sameeyaan; dadka waxaa loo sheegay in xadgudubkoodu iyaga ku soo noqonayo.",
+          "after": "Kadib markii Alle badbaadiyo, waxay dhulka fasaad ku sameeyaan dulmi iyo xadgudub; dadka waxaa loo sheegay in cawaaqibta xadgudubkoodu iyaga keligood ku soo noqonayso.",
+          "note": "'Some of them' was not in the Arabic; restored 'alone' (وحدكم)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "After Allah rescues them, some transgress on earth unjustly; people are told that their transgression is only against themselves.",
+          "after": "After Allah rescues them, they spread corruption on earth through wrongdoing and aggression; people are told that the consequence of their aggression falls on them alone.",
+          "note": "'Some' was not in the Arabic; restored 'alone' (وحدكم) and 'corruption' (يفسدون)."
+        }
+      ]
+    },
+    {
+      "claimId": "010-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: ha ku khiyaamoobin adduunka degdegga ah",
+          "after": "Digniin: ku khiyaamoobidda adduunka dhammaanaya",
+          "note": "'degdegga ah' means hasty, not fleeting (الزائلة)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nolosha adduunku waa sida dhir roob ka baxday oo qurxoonaatay, kadibna si lama filaan ah u baabba'day — sidaas ayay u dhammaataa.",
+          "after": "Nolosha adduunku waa sida dhir roob soo saaray oo qurxoonaatay, kadibna amarka Alle si lama filaan ah ugu yimid oo ay noqotay wax la gooyay — sidaas ayay u baaba'daa.",
+          "note": "Restored 'Allah's command came' (أتاه أمر الله)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The life of this world is like plants brought out by rain that flourish and then are suddenly destroyed — so it passes away.",
+          "after": "The life of this world is like plants brought out by rain that flourish, then Allah's command comes upon them suddenly and they become a reaped field — so it passes away.",
+          "note": "Restored 'Allah's command' (أتاه أمر الله)."
+        }
+      ]
+    },
+    {
+      "claimId": "010-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mushrikiinta badankood waxay raacaan male iyo shaki; malehu wax kama tari karo xaqa iyo hubaasha.",
+          "after": "Mushrikiinta badankood male keliya ayay raacaan; malehuna ma buuxin karo booska cilmiga xaqa ah, waxna ma tarayo.",
+          "note": "Added 'shaki' removed; 'only' restored; second clause now matches لا يقوم مقام العلم بالحق."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Most of the polytheists follow only conjecture, and conjecture is of no use in place of truth.",
+          "after": "Most of the polytheists follow nothing but conjecture, and conjecture cannot take the place of knowledge of the truth and is of no benefit at all.",
+          "note": "Restored 'knowledge of the truth' and 'of no benefit at all'."
+        }
+      ]
+    },
+    {
+      "claimId": "010-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "010-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Rasuulka ﷺ waxaa loo diiday inuu noqdo mid shirki sameeya ama baryo waxa aan anfacayn waxna yeelayn; al-Muyassar: ummadda oo dhan ayaa loola jeedaa.",
+          "after": "Rasuulka ﷺ waxaa loo diiday inuu ka mid noqdo mushrikiinta ama uu baryo wax aan Alle ahayn oo aan wax u tarin dhibna ka celin; al-Muyassar wuxuu sheegay in ummadda oo dhan loola jeedo.",
+          "note": "Restored 'besides Allah' (سوى الله); clearer benefit/harm; attribution grammar."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Messenger ﷺ is forbidden to be among those who associate partners or to call on what neither benefits nor harms; al-Muyassar: addressed to the whole community.",
+          "after": "The Messenger ﷺ is forbidden to be among those who associate partners with Allah or to call on anything besides Allah that can neither benefit nor harm him; according to al-Muyassar, this is addressed to the whole community.",
+          "note": "Restored 'besides Allah' (سوى الله)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

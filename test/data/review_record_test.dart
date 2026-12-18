@@ -104,7 +104,9 @@ void main() {
 
     test('a translation reviewed for an older version is outdated', () {
       final s = surah(contentVersion: 2);
-      history(s).firstWhere((e) => e['language'] == 'so')['contentVersion'] = 1;
+      history(s).lastWhere(
+        (e) => e['language'] == 'so' && e['status'] == 'approved',
+      )['contentVersion'] = 1;
       expectCode(check([s]), 'APPROVAL_OUTDATED');
     });
 
@@ -216,7 +218,11 @@ void main() {
 
     test('translation status must match its latest step', () {
       final s = draftWith([
-        event(role: 'translator', status: 'under_review', language: 'so'),
+        event(
+          role: 'language_reviewer',
+          status: 'language_reviewed',
+          language: 'so',
+        ),
       ]);
       expectCode(check([s]), 'STATUS_HISTORY_MISMATCH');
     });

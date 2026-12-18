@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "000",
   "number": 0,
   "names": {
@@ -156,7 +156,11 @@
     "reviewedAt": null,
     "approvedContentVersion": null,
     "approvedContentHash": null,
-    "translations": { "so": "placeholder", "ar": "placeholder", "en": "placeholder" },
+    "translations": {
+      "so": { "status": "not_translated", "aiAssisted": false, "sourceContentVersion": null, "sourceHash": null },
+      "ar": { "status": "not_translated", "aiAssisted": false, "sourceContentVersion": null, "sourceHash": null },
+      "en": { "status": "not_translated", "aiAssisted": false, "sourceContentVersion": null, "sourceHash": null }
+    },
     "history": []
   }
 }

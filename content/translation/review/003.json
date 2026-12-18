@@ -1,0 +1,598 @@
+{
+  "surah": 3,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "003-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Aali-Cimraan waa suurad Madani ah. Waxay caddaynaysaa kelinimada Alle iyo in Islaamku yahay diinta uu aqbalo, waxayna ka sheekaynaysaa qoyska Cimraan, Maryam, Zakariyaa iyo Ciise, waxayna la doodaysaa Ahlul-Kitaabka. Waxay mu'miniinta ku amraysaa taqwo, isku-xidhnaan iyo amar-bil-macruuf, waxayna ka faa'iidaynaysaa casharradii dagaallada Badar iyo Uxud: samir, tawakkul, adeecid iyo tashi. Waxay ku dhammaanaysaa ka-fiirsashada abuurta iyo baryooyinka kuwa caqliga leh. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Aali-Cimraan waa suurad Madani ah. Waxay caddaynaysaa kelinimada Alle iyo in Islaamku yahay diinta uu aqbalo, waxayna ka sheekaynaysaa qoyska Cimraan, Maryam, Zakariyaa iyo Ciise, waxayna la doodaysaa Ahlul-Kitaabka. Waxay mu'miniinta ku amraysaa taqwo, isku-xidhnaan iyo faridda wanaagga, waxayna soo saaraysaa casharrada dagaallada Badar iyo Uxud: samir, tawakkul, adeecid iyo tashi. Waxay ku dhammaanaysaa ka-fiirsashada abuurta iyo baryooyinka kuwa caqliga leh. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "G70 term instead of Arabic loan phrase; تستخلص = draws out."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Aal Imran is a Madinan Surah. It affirms Allah's oneness and that Islam is the religion He accepts, tells of the family of Imran, Maryam, Zakariyya and Isa, and argues with the People of the Book. It commands the believers to be mindful of Allah, hold together and enjoin what is right, draws lessons from the battles of Badr and Uhud — patience, reliance on Allah, obedience and consultation — and closes with reflection on creation and the prayers of people of understanding. The selected teachings are not a complete list.",
+          "after": "Aal Imran is a Madinan Surah. It affirms Allah's oneness and that Islam is the religion He accepts, tells of the family of Imran, Mary, Zechariah and Jesus, and argues with the People of the Book. It commands the believers to be mindful of Allah, hold together and enjoin what is right, draws lessons from the battles of Badr and Uhud — patience, reliance on Allah, obedience and consultation — and closes with reflection on creation and the supplications of people of understanding. The selected teachings are not a complete list.",
+          "note": "English names per glossary §1; دعاء → supplication (G57)."
+        }
+      ]
+    },
+    {
+      "claimId": "003-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Jacaylka Alle waa raacidda Rasuulka",
+          "after": "Jacaylka Alle oo lagu muujiyo raacidda Rasuulka ﷺ",
+          "note": "Arabic \"through following\"; honorific ﷺ was missing."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "style",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Loving Allah means following the Messenger",
+          "after": "Loving Allah through following the Messenger ﷺ",
+          "note": "Arabic \"through following\"; honorific ﷺ was missing."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Rasuulka ﷺ waxaa la faray inuu dadka u sheego in qofka sheegta inuu Alle jecel yahay uu waajib ku yahay inuu isaga raaco si muuqata iyo si qarsoon; markaas ayuu Alle jeclaadaa oo dambiyadiisa u dhaafaa. Waxaa kale oo la faray inuu dadka ku amro inay Alle iyo Rasuulkiisa adeecaan.",
+          "after": "Rasuulka ﷺ waxaa la faray inuu dadka u sheego in qofka sheegta inuu Alle jecel yahay uu waajib ku yahay inuu isaga raaco si muuqata iyo si qarsoon; markaas ayuu helayaa jacaylka Alle iyo dambi-dhaafkiisa. Waxaa kale oo la faray inuu dadka ku amro inay Alle iyo Rasuulkiisa adeecaan.",
+          "note": "Somali read as \"he comes to love Allah\"; Arabic: he attains Allah's love and forgiveness."
+        }
+      ]
+    },
+    {
+      "claimId": "003-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "003-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares 2 runs of 4 and 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "003-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Taqwo dhab ah iyo ku dhimashada Islaamka",
+          "after": "Taqwo dhab ah iyo ku adkaysiga Islaamka",
+          "note": "الثبات = steadfastness, not \"dying on\"."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "True mindfulness of Allah until death as a Muslim",
+          "after": "True mindfulness of Allah and holding firm to Islam",
+          "note": "Closer to the Arabic title."
+        }
+      ]
+    },
+    {
+      "claimId": "003-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay si wadajir ah ugu dhegaan Kitaabka iyo Sunnada, xusuustaana nicmada Alle ee ka dhigtay walaalo kadib cadaawad.",
+          "after": "Mu'miniinta waxaa la faray inay si wadajir ah ugu dhegaan Kitaabka iyo Sunnada, xusuustaana nicmada Alle ee isu soo dhoweeyey qalbiyadooda kadib cadaawad.",
+          "note": "Arabic says He united their hearts; \"brothers\" was taken from the verse, not the Arabic content."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are commanded to hold fast together to the Book and the Sunnah and to remember Allah's favour in making them brothers after enmity.",
+          "after": "Believers are commanded to hold fast together to the Book and the Sunnah and to remember Allah's favour in uniting their hearts after enmity.",
+          "note": "Arabic says He united their hearts; \"brothers\" was taken from the verse, not the Arabic content."
+        }
+      ]
+    },
+    {
+      "claimId": "003-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ugu yeeridda khayrka iyo amar-bil-macruuf",
+          "after": "Ugu yeeridda khayrka, faridda wanaagga iyo reebidda xumaanta",
+          "note": "Title dropped \"forbidding wrong\" (النهي عن المنكر); G70 term."
+        }
+      ]
+    },
+    {
+      "claimId": "003-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "003-c08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Naxariista Alle darteed ayuu Nebigu ﷺ u jilicsanaa; waxaa la faray inuu saaxiibbadiis cafiyo, u dambi-dhaaf weyddiisto, la tashado, kadibna Alle isku halleeyo marka uu go'aansado.",
+          "after": "Naxariista Alle darteed ayuu Nebigu ﷺ ugu jilicsanaa saaxiibbadiis; waxaa la faray inuu cafiyo, u dambi-dhaaf weyddiisto, la tashado, kadibna Alle isku halleeyo marka uu go'aansado.",
+          "note": "\"with his companions\" belongs to the gentleness clause as in the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "003-c09",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "003-c10",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Samir, adkaysi iyo taqwo",
+          "after": "Samir, ka samir-badnaansho, ilaalin iyo taqwo",
+          "note": "Arabic title has four elements (المصابرة والمرابطة); two were missing."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Patience, endurance and mindfulness of Allah",
+          "after": "Patience, outlasting in patience, standing guard and mindfulness of Allah",
+          "note": "Arabic title has four elements; المرابطة was missing."
+        }
+      ]
+    },
+    {
+      "claimId": "003-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay gaalada ka dhigtaan awliyo ay jecel yihiin oo ay u gargaaraan halkii mu'miniinta, marka laga reebo qof ka baqaya dhibkooda marka uu awooddooda ku hoos jiro.",
+          "after": "Mu'miniinta waxaa laga reebay inay gaalada ka dhigtaan awliyo ay jecel yihiin oo ay u gargaaraan halkii mu'miniinta, marka laga reebo qof ka baqaya dhibkooda marka uu awooddooda ku hoos jiro.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "003-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay kala qaybsamaan oo ku kala duwanaadaan diintooda kadib markii caddaymuhu u yimaadeen, sidii kuwii ka horreeyey.",
+          "after": "Mu'miniinta waxaa laga reebay inay kala qaybsamaan oo ku kala duwanaadaan diintooda kadib markii caddaymuhu u yimaadeen, sidii kuwii ka horreeyey.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "003-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay sir-hayaal ka dhigtaan kuwa aan mu'minka ahayn oo cadaawaddoodu muuqato, siraha muslimiintana u sheegaan.",
+          "after": "Mu'miniinta waxaa laga reebay inay sir-hayaal ka dhigtaan kuwa aan mu'minka ahayn oo cadaawaddoodu muuqato, siraha muslimiintana u sheegaan.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "003-p04",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay cunaan ribada, taas oo jaahiliyadda deynta laban-laab uga dhigi jirtay, waxaana la faray inay Alle ka cabsadaan. Tafsiirradu waxay sheegaan in xusidda laban-laabku ay muujinayso xumaanta ribada, iyo in ribadu xaaraan tahay xataa haddii korodhku yar yahay.",
+          "after": "Mu'miniinta waxaa laga reebay inay cunaan ribada, taas oo jaahiliyadda deynta laban-laab uga dhigi jirtay, waxaana la faray inay Alle ka cabsadaan. Xusidda laban-laabku waxay muujinaysaa sida ay ribadu u xun tahay, ribaduna waa xaaraan xataa haddii korodhku yar yahay.",
+          "note": "Arabic states this directly; the translation added an attribution to the commentaries. Unresolved disputed flag; wording now matches the Arabic exactly, no firmer."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are forbidden to consume riba, which in pre-Islamic practice multiplied a debt many times over, and are commanded to be mindful of Allah. The commentaries explain that the mention of multiplying shows how grave it is, and that riba is forbidden even when the increase is small.",
+          "after": "Believers are forbidden to consume riba, which in pre-Islamic practice multiplied a debt many times over, and are commanded to be mindful of Allah. The mention of multiplying draws attention to how grave it is, and riba is forbidden even when the increase is small.",
+          "note": "Arabic states this directly; the translation added an attribution to the commentaries. Unresolved disputed flag; wording now matches the Arabic, no firmer."
+        }
+      ]
+    },
+    {
+      "claimId": "003-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay daciifaan ama ka murugoodaan wixii ku dhacay maalintii Uxud, maxaa yeelay iyagaa sarreeya haddii ay mu'miniin yihiin.",
+          "after": "Mu'miniinta waxaa laga reebay inay daciifaan ama ka murugoodaan wixii ku dhacay maalintii Uxud, maxaa yeelay iyagaa sarreeya haddii ay mu'miniin yihiin.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Do not weaken or despair",
+          "after": "Do not weaken or grieve",
+          "note": "الحزن = grief, not despair."
+        }
+      ]
+    },
+    {
+      "claimId": "003-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay la mid noqdaan gaalada sheegta in walaalahood dhintay ay dhimasho ka badbaadi lahaayeen haddii ay la joogi lahaayeen, iyagoo diidaya in nolosha iyo dhimashadu Alle gacantiisa ku jirto.",
+          "after": "Mu'miniinta waxaa laga reebay inay la mid noqdaan gaalada sheegta in walaalahood dhintay ay dhimasho ka badbaadi lahaayeen haddii ay la joogi lahaayeen, iyagoo diidaya in nolosha iyo dhimashadu Alle gacantiisa ku jirto.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "003-p07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin ka dhan ah khiyaanada maalka guud",
+          "after": "Digniin ka dhan ah khiyaanada qaniimada",
+          "note": "الغلول concerns the spoils, not public property in general."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Warning against taking from shared spoils",
+          "after": "Warning against secretly taking from the spoils",
+          "note": "\"shared\" not in Arabic; the act is secret taking."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Qofkii si qarsoodi ah wax uga qaata qaniimada wuxuu maalinta qiyaame iman doonaa isagoo sita, si loogu sharafdhaco hortooda dadka.",
+          "after": "Qofkii si qarsoodi ah wax uga qaata qaniimada wuxuu Maalinta Qiyaamaha iman doonaa isagoo sita wixii uu qaatay, waxaana lagu fadeexayn doonaa abuurta oo dhan hortooda.",
+          "note": "G31 spelling; object of \"carrying\" missing; \"before creation\"."
+        }
+      ]
+    },
+    {
+      "claimId": "003-p08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa ku bakhayla waxa Alle siiyey oo xaqa Alle ka celiya ha u malaynin in taasi u wanaagsan tahay; maalinta qiyaame waxay qoorta ugu noqon doontaa silsilad.",
+          "after": "Kuwa ku bakhayla waxa Alle siiyey oo xaqa Alle ka celiya ha u malaynin in taasi u wanaagsan tahay; Maalinta Qiyaamaha waxa ay ku bakhayleen ayaa qoorta looga xidhi doonaa.",
+          "note": "G31 spelling; يُطوَّقونه = made a collar round their necks, not a chain."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "003-p09",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Naf kastaa geeri way dhadhamin doontaa, ajarkana maalinta qiyaame ayaa si buuxda loo bixiyaa; nolosha adduunku waa raaxo khiyaano ah.",
+          "after": "Qof kastaa wuu dhiman doonaa, ajarkana si buuxda ayaa loo bixin doonaa Maalinta Qiyaamaha; nolosha adduunkuna waa raaxo keliya oo dadka khiyaanaysa.",
+          "note": "Read as a verse translation; paraphrased. G31 spelling."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Every soul will taste death and rewards are paid in full on the Day of Resurrection; the life of this world is only deceptive enjoyment.",
+          "after": "Everyone will die, and people are paid their rewards in full on the Day of Resurrection; the life of this world offers only enjoyment that deceives.",
+          "note": "Read as a verse translation; paraphrased."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic reproduces verse wording (كل نفس ذائقة الموت; متاع الغرور). Not changed; scholar/coordinator to rephrase."
+        }
+      ]
+    },
+    {
+      "claimId": "003-p10",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": []
+}

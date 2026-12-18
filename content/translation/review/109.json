@@ -1,0 +1,69 @@
+{
+  "surah": 109,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "109-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "intensity_change",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Kafirun is a Makkan Surah. The Prophet ﷺ is told to declare openly to the disbelievers that he does not worship what they worship, nor do they worship the One he worships, Allah alone, and that their religion and his are distinct. It is a declaration of tawhid and of disassociation from shirk. The selected teachings are not a complete list.",
+          "after": "Al-Kafirun is a Makkan Surah. The Prophet ﷺ is commanded to declare openly to the disbelievers that he does not worship what they worship, nor do they worship the One he worships, Allah alone, and that their religion and his are distinct. It is a declaration of the oneness of Allah (tawheed) and of disowning the association of partners with Allah (shirk). The selected teachings are not a complete list.",
+          "note": "يُؤمر = is commanded; tawhid/shirk per G04/G05."
+        }
+      ]
+    },
+    {
+      "claimId": "109-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu gaalada si cad ugu sheego inaanu caabudin, hadda iyo mustaqbalka, sanamyada ay caabudaan, oo uu caabudo Alle keligiis. al-Sacdi: waa ka bari noqosho, dibadda iyo gudahaba, waxa laga caabudo Alle sokadiis. Ugu dambayn wuxuu kala saaray labada kooxood: diintooda iyo diintiisa.",
+          "after": "Nebiga ﷺ waxaa la faray inuu gaalada si cad ugu sheego inaanu caabudin, hadda iyo mustaqbalka, sanamyada ay caabudaan, oo uu caabudo Alle keligiis. al-Sacdi: waa ka bari noqosho, dibadda iyo gudahaba, waxa laga caabudo Alle sokadiis. Kadibna wuu kala soocay labada kooxood oo kala gooyey.",
+          "note": "Arabic: he distinguished and separated the two groups; \"their religion and his\" was added here."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to declare openly to the disbelievers that he does not, now or in the future, worship the idols they worship, and that he worships Allah alone. al-Sa'di: a disowning, outward and inward, of what is worshipped besides Allah; then the two groups and their religions are set apart.",
+          "after": "The Prophet ﷺ was commanded to declare openly to the disbelievers that he does not, now or in the future, worship the idols they worship, and that he worships Allah alone. al-Sa'di: a disowning, outward and inward, of what is worshipped besides Allah; then he distinguished and separated the two groups.",
+          "note": "أُمر = was commanded; \"their religions\" was added."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

@@ -1,0 +1,172 @@
+{
+  "surah": 83,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "083-overview",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "omitted_qualification",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Mutaffifiin waa suurad Makki ah. Waxay ku bilaabanaysaa digniin culus oo ku socota kuwa miisaanka iyo kaylka nuqsaama: naftooda si buuxda u qaata, dadkana u nuqsaama. Waxay sharraxaysaa diiwaanka kuwa xun iyo kuwa wanaagsan, sida dembiyadu qalbiga u daboolaan, nimcada kuwa wanaagsan, iyo sidii dembiilayaashu ugu jees-jeesi jireen mu'miniinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Mutaffifiin waa suurad Makki ah. Waxay ku bilaabanaysaa digniin culus oo ku socota kuwa miisaanka iyo kaylka nuqsaama: naftooda si buuxda u qaata, dadkana u nuqsaama. Waxay sharraxaysaa diiwaanka kuwa xun iyo kuwa wanaagsan, sida dambiyadu qalbiga u daboolaan, nimcada kuwa wanaagsan, iyo sidii dambiilayaashu ugu jees-jeesi jireen mu'miniinta adduunka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Restored \"in this world\". dembi → dambi (glossary G67 spelling)"
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Mutaffifin is a Makkan Surah. It opens with a severe threat against those who cheat in measure and weight, taking in full for themselves and giving short to others. It speaks of the records of the wicked and the righteous, how sins cover the heart, the bliss of the righteous, and how the guilty used to mock the believers. The selected teachings are not a complete list.",
+          "after": "Al-Mutaffifin is a Makkan Surah. It opens with a severe threat against those who cheat in measure and weight, taking in full for themselves and giving short to others. It speaks of the records of the wicked and the righteous, how sins cover the heart, the bliss of the righteous, and how the guilty used to mock the believers in this world. The selected teachings are not a complete list.",
+          "note": "Restored \"in this world\" (في الدنيا)."
+        }
+      ]
+    },
+    {
+      "claimId": "083-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "083-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Halaag iyo cadaab culus ayaa u sugan kuwa marka ay dadka wax ka qaadanayaan si buuxda u qaata, marka ay wax siinayaanna kaylka iyo miisaanka u nuqsaama. Ma ogyihiin in loo soo bixin doono xisaab? al-Sacdi: tani waa xatooyo hantida dadka; waxa ku dhiirri geliyey waa iimaan la'aanta Maalinta Aakhiro; al-Muyassar: qofka xada kaylka iyo miisaanka ayaa ka mudan digniinta.",
+          "after": "Goodin culus ayaa u sugan kuwa marka ay dadka wax ka qaadanayaan si buuxda u qaata, marka ay wax siinayaanna kaylka iyo miisaanka u nuqsaama. Miyaanay hubin in loo soo bixin doono xisaab? al-Sacdi: tani waa xatooyo hantida dadka; waxa ku dhiirri geliyey waa iimaan la'aanta Maalinta Aakhiro; al-Muyassar: qofka xada kaylka iyo miisaanka ayaa ka mudan digniinta.",
+          "note": "Arabic: a severe threat (وعيد); \"ruin\" came from the verse; يوقنون = be certain."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "A severe threat is made against those who take full measure from others but give short measure and weight when they give. Do they not expect to be raised for the reckoning? al-Sa'di: this is theft of people's property, and their lack of faith in the Last Day made them bold; al-Muyassar: whoever steals through measures deserves the threat even more.",
+          "after": "A severe threat is made against those who take full measure from others but give short measure and weight when they give. Are they not certain they will be raised for the reckoning? al-Sa'di: this is theft of people's property, and their lack of faith in the Last Day made them bold; al-Muyassar: whoever steals through measures deserves the threat even more.",
+          "note": "يوقنون = are certain."
+        }
+      ]
+    },
+    {
+      "claimId": "083-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: dembiyada oo qalbiga dabool ku noqda",
+          "after": "Digniin: dambiyada oo qalbiga dabool ku noqda",
+          "note": "dembi → dambi (glossary G67 spelling)"
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Waxa ay kasbadeen ee dembiyo ah ayaa qabsaday oo daboolay qalbiyadooda, sidaas darteed ma arkaan xaqa. al-Muyassar: dembiyada badan ayaa qalbiyadooda ka xijaabay rumaynta.",
+          "after": "Waxa ay kasbadeen ee dambiyo ah ayaa qabsaday oo daboolay qalbiyadooda, sidaas darteed ma arkaan xaqa. al-Muyassar: dambiyada badan ayaa qalbiyadooda ka xijaabay rumaynta.",
+          "note": "dembi → dambi (glossary G67 spelling)"
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "083-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation",
+            "omitted_qualification",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Dembiilayaashu adduunka waxay ku qosli jireen mu'miniinta, isu il-jabin jireen markay ag maraan, kuna faraxsanaan jireen, waxayna odhan jireen kuwani waa lumeen. al-Sacdi: waxay isku darsadeen xumaan iyo nabadgelyo, iyagoo Alle been ka sheegaya.",
+          "after": "Dambiilayaashu adduunka waxay ku qosli jireen mu'miniinta, isu il-jabin jireen markay ag maraan, qoysaskoodana ugu noqon jireen iyagoo faraxsan, waxayna odhan jireen kuwani waa lumeen. al-Sacdi: waxay isku darsadeen xumaanta ugu daran iyo nabadgelyo adduunka.",
+          "note": "Removed \"lying about Allah\" (not in the Arabic); restored \"returned to their families\", \"the worst\" and \"in this world\". dembi → dambi (glossary G67 spelling)"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "In this world the guilty laughed at the believers, winked at each other as they passed, went home pleased, and called them misguided. al-Sa'di: they combined the worst conduct with feeling safe.",
+          "after": "In this world the guilty laughed at the believers, winked at each other as they passed, went home pleased, and called them misguided. al-Sa'di: they combined the worst conduct with feeling safe in this world.",
+          "note": "Restored \"in this world\"."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

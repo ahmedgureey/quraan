@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "062",
   "number": 62,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "madani",
   "ayahCount": 11,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
       "so": "Suuradda Al-Jumucah waa suurad Madani ah. Waxay xusaysaa nimcada Alle ee ah inuu u diray Rasuul akhriya aayadihiisa, daahiriya, barana Kitaabka iyo xikmadda. Waxay tusaale u soo qaadanaysaa kuwii Tawraadda loo dhiibay oo aan ku camal falin, waxayna xusaysaa in geeridu qof walba la kulmayso. Waxay ku dhammaanaysaa xukunnada salaadda Jimcaha. Xukunnada fiqiga ee faahfaahsan lama soo koobin. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الجمعة سورة مدنية. تذكر منة الله ببعثة رسول يتلو آياته ويزكي ويعلم الكتاب والحكمة، وتضرب مثلًا لمن حُمّلوا التوراة ثم لم يعملوا بها، وتقرر أن الموت ملاقٍ كل أحد، وتختم بأحكام صلاة الجمعة. ولم تُلخّص تفاصيل الأحكام الفقهية. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Al-Jumu'ah is a Madinan Surah. It recalls Allah's favour in sending a messenger who recites His verses, purifies and teaches the Book and wisdom; it gives the example of those entrusted with the Torah who did not act on it, and states that death will meet everyone. It closes with the Friday prayer. Detailed legal rulings are not summarised. The selected teachings are not a complete list."
+      "en": "Al-Jumu'ah is a Madinan Surah. It recalls Allah's favour in sending a messenger who recites His verses, purifies and teaches the Book and wisdom; it gives the example of those entrusted with the Torah who did not act on it, and states that death will meet everyone. It closes with rulings on the Friday prayer. Detailed legal rulings are not summarised. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -257,7 +257,7 @@
       "explanation": {
         "so": "Markii salaadda la dhammeeyo, mu'miniinta waxaa la faray inay dhulka ku kala firdhaan oo fadliga Alle raadsadaan, oo Alle aad u xusaan. al-Mukhtasar: kasbi xalaal ah; raadinta rizqigu yaanay ka illowsiin xuska Alle. al-Sacdi: ganacsigu waa meel laga halmaamo, sidaas darteed ayaa xus badan la faray.",
         "ar": "إذا قضيت الصلاة أُمر المؤمنون أن ينتشروا في الأرض ويبتغوا من فضل الله ويذكروه كثيرًا، قال المختصر: بالكسب الحلال، ولا ينسكم البحث عن الرزق ذكر الله، وقال السعدي: لما كان الاشتغال بالتجارة مظنة الغفلة أمر بالإكثار من ذكره.",
-        "en": "When the prayer is over, believers are told to disperse in the land, seek Allah's bounty and remember Him much. al-Mukhtasar: through lawful earning, without the search for provision making them forget Allah. al-Sa'di: trade invites heedlessness, so much remembrance is commanded."
+        "en": "When the prayer is over, believers are commanded to disperse in the land, seek Allah's bounty and remember Him much. al-Mukhtasar: through lawful earning, without the search for provision making them forget Allah. al-Sa'di: trade invites heedlessness, so much remembrance is commanded."
       },
       "verses": [
         {
@@ -332,7 +332,7 @@
         "en": "Death will meet everyone"
       },
       "explanation": {
-        "so": "Geerida laga cararayo way la kulmaysaa dadka, kadibna waxaa loo celin doonaa Alle oo ka warramaya camalkooda, kuna abaalmarinaya.",
+        "so": "Geerida laga cararayo way la kulmaysaa dadka, kadibna waxaa loo celin doonaa Alle, Ogaha waxa maqan iyo waxa muuqda, oo uga warrami doona camalkooda kuna abaalmarin doona.",
         "ar": "الموت الذي يفرون منه ملاقيهم، ثم يُردون إلى عالم الغيب والشهادة فينبئهم بأعمالهم ويجازيهم عليها.",
         "en": "The death people flee from will meet them; then they return to the Knower of the unseen and the seen, who informs them of their deeds and repays them."
       },
@@ -413,7 +413,7 @@
       "explanation": {
         "so": "Mu'miniinta waxaa la faray inay iibka ka tagaan markii salaadda Jimcaha loo yeedho. al-Mukhtasar: si aanu adeecidda uga mashquulin; al-Muyassar: iibsiga iyo wax kasta oo ka mashquuliya. al-Sacdi: amarkan ah in iibka laga tago wuxuu ku eg yahay muddada salaadda.",
         "ar": "أُمر المؤمنون بترك البيع إذا نودي لصلاة الجمعة، قال المختصر: لئلا يشغلهم عن الطاعة، وقال الميسر: وكذلك الشراء وجميع ما يشغلهم عنها، وقال السعدي: والأمر بترك البيع خاص بمدة الصلاة.",
-        "en": "Believers are told to leave trade when the call to the Friday prayer is made. al-Mukhtasar: so that it does not distract them from obedience; al-Muyassar: buying too, and everything that distracts from it. al-Sa'di: this command to leave trade is limited to the time of the prayer."
+        "en": "Believers are commanded to leave trade when the call to the Friday prayer is made. al-Mukhtasar: so that it does not distract them from obedience; al-Muyassar: buying too, and everything that distracts from it. al-Sa'di: this command to leave trade is limited to the time of the prayer."
       },
       "verses": [
         {
@@ -490,7 +490,7 @@
         "en": "Warning against carrying knowledge without acting on it"
       },
       "explanation": {
-        "so": "Kuwii Tawraadda la siiyey ee aan ku camal falin waxaa lagu masaalay dameer kutub sida oo aan ogayn waxa ku jira.",
+        "so": "Kuwii Tawraadda loo dhiibay ee aan ku camal falin waxaa lagu masaalay dameer kutub sida oo aan ogayn waxa ku jira.",
         "ar": "مُثّل الذين حُمّلوا التوراة ثم لم يعملوا بها بالحمار يحمل كتبًا لا يدري ما فيها.",
         "en": "Those entrusted with the Torah who did not act on it are likened to a donkey carrying books without knowing what is in them."
       },
@@ -642,9 +642,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:73256c909e3aaa5f"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:73256c909e3aaa5f"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:73256c909e3aaa5f"
+      }
     },
     "history": []
   }

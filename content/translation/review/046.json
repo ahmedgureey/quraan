@@ -1,0 +1,318 @@
+{
+  "surah": 46,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "046-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Ahqaf is a Makkan Surah. It affirms that creation has a purpose and rebukes those who call on what cannot answer. It speaks of those who stand firm, kindness to parents and the prayer of one who reaches maturity, the son who defies his parents, Hud and the people of 'Ad, and a group of jinn who listened to the Qur'an and warned their people. It closes with the patience of the messengers of firm resolve. The selected teachings are not a complete list.",
+          "after": "Al-Ahqaf is a Makkan Surah. It affirms that creation has a purpose and rebukes those who call on what cannot answer. It speaks of those who stand firm, kindness to parents and the supplication of one who reaches maturity, the son who defies his parents, Hud and the people of 'Ad, and a group of jinn who listened to the Quran and warned their people. It closes with the patience of the messengers of firm resolve. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran (glossary T08) دعاء → supplication (G57)."
+        }
+      ]
+    },
+    {
+      "claimId": "046-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "046-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The prayer of one who reaches maturity: gratitude, good deeds, repentance",
+          "after": "The supplication of one who reaches maturity: gratitude, good deeds, repentance",
+          "note": "دعاء → supplication (G57)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qofka mu'minka ah ee xooggiisa gaadha wuxuu Alle ka baryaa inuu ku mudnaado shukriga nimcadiisa iyo tan waalidkiis, camal uu ka raalli yahay, iyo caruur wanaagsan, wuxuuna u toobad keenaa.",
+          "after": "Qofka mu'minka ah marka uu xooggiisa gaadho wuxuu Alle ka baryaa inuu u suurtageliyo ka mahadnaqidda nimcadiisa uu u galladay isaga iyo waalidkiis, iyo camal wanaagsan oo uu ka raalli yahay, iyo inuu caruurtiisa u wanaajiyo; wuxuuna u caddeeyaa toobaddiisa.",
+          "note": "يوفقه = enable/grant success; Somali said \"deserve\" (mudnaado). Also \"announced his repentance\" (أعلن)."
+        }
+      ]
+    },
+    {
+      "claimId": "046-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa yidhi Rabbigayo waa Alle, kadibna ku toosnaaday iimaanka iyo camalka wanaagsan, cabsi iyo murugo midna ma qabaan.",
+          "after": "Kuwa qirta in Alle yahay Rabbigood, kadibna ku taagnaada iimaanka iyo camalka wanaagsan, cabsi iyo murugo midna ma qabaan.",
+          "note": "Rephrased so it does not read as a translation of the verse."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Those who say \"our Lord is Allah\" and then stand firm in faith and good deeds will have no fear and will not grieve.",
+          "after": "Those who affirm that Allah is their Lord and then remain steadfast in faith and good deeds will be free of fear and grief.",
+          "note": "Read as a translation of the verse (quoted words); rephrased."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "The Arabic sentence repeats the verse's own wording almost in full (the affirmation formula and the closing phrase about fear and grief). verse_overlap at 4 words did not flag it, but a human should rephrase the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "046-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ka jawaabidda dacwada Rasuulka ﷺ",
+          "after": "Ka jawaabidda kan Alle u yeedha",
+          "note": "Arabic: the caller to Allah (داعي الله), not \"the Messenger's call\"."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kooxdii jinniga ahayd ee Qur'aanka dhegaysatay waxay qowmkoodii ugu yeedheen inay ka jawaabaan Nebiga ﷺ oo rumeeyaan, si Alle u dhaafo dembiyadooda una badbaadiyo cadaab xanuun badan.",
+          "after": "Kooxdii jinniga ahayd waxay qowmkoodii ugu yeedheen inay ka jawaabaan Nebiga ﷺ oo rumeeyaan, si Alle u dhaafo dembiyadooda una badbaadiyo cadaab xanuun badan.",
+          "note": "This sentence of the Arabic does not mention listening to the Quran."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The jinn who listened to the Qur'an called their people to respond to the Prophet ﷺ and believe, so that Allah would forgive their sins and save them from a painful punishment.",
+          "after": "The group of jinn called their people to respond to the Prophet ﷺ and believe, so that Allah would forgive their sins and save them from a painful punishment.",
+          "note": "Qur'an → Quran (glossary T08) This sentence of the Arabic does not mention listening to the Quran."
+        }
+      ]
+    },
+    {
+      "claimId": "046-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 6 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "046-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Dadka ugu lumsan waa qofka caabuda wax aan Alle ahayn oo aan ka aqbalayn baryadiisa ilaa Maalinta Qiyaamaha, kana war la' baryadiisa.",
+          "after": "Dadka ugu lumsan waa qofka caabuda wax aan Alle ahayn oo aan ka jawaabayn baryadiisa ilaa Maalinta Qiyaamaha, kana war la' baryadiisa.",
+          "note": "يجيب = answer."
+        }
+      ]
+    },
+    {
+      "claimId": "046-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: caasinimada waalidka iyo beeninta soo bixidda",
+          "after": "Digniin: caasinimada waalidka iyo beeninta soo-bixinta",
+          "note": "البعث → soo-bixinta (G35)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Wiilkii waalidkiis ku caayay markay iimaanka iyo soo bixidda ugu yeedheen, iyagoo Alle uga baryaya hanuunkiisa. al-Sacdi: tani waa xaaladda ugu xun ee caasiga.",
+          "after": "Waxaa la sheegay wiilkii waalidkiis quudhsi kula hadlay markay ugu yeedheen inuu rumeeyo soo-bixinta, iyagoo Alle uga gargaar baryaya. al-Sacdi: tani waa xaaladda caasiga, waana xaaladda ugu xun.",
+          "note": "Arabic: called him to believe in the resurrection (not \"faith and resurrection\"); يستغيثان = imploring help, not \"for his guidance\"; sentence had no main verb."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The son is described who spoke with contempt to his parents when they called him to believe in the resurrection while they prayed for his guidance. al-Sa'di: this is the state of the undutiful child, the worst of states.",
+          "after": "The son is described who spoke with contempt to his parents when they called him to believe in the resurrection while they implored Allah's help for him. al-Sa'di: this is the state of the undutiful child, the worst of states.",
+          "note": "يستغيثان الله له = imploring Allah's help for him; \"guidance\" was added."
+        }
+      ]
+    },
+    {
+      "claimId": "046-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "046-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: ku isticmaalidda maqalka, aragga iyo caqliga waxa Alle cadhaysiiya",
+          "after": "Digniin: hawl-gab ka dhigidda maqalka, aragga iyo caqliga",
+          "note": "تعطيل = leaving unused/disabling; Somali title described al-Muyassar's point instead."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against misusing hearing, sight and understanding",
+          "after": "Warning against leaving hearing, sight and reason unused",
+          "note": "تعطيل = leaving unused, not \"misusing\"; العقل = reason."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

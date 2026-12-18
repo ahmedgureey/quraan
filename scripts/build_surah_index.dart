@@ -14,6 +14,8 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:hanuunkaquraanka/data/models/content_metadata.dart';
+
 const root = 'assets/data';
 
 void main(List<String> args) {
@@ -79,7 +81,7 @@ void main(List<String> args) {
   }
 
   File('$root/surah_index.json').writeAsStringSync(
-    '${enc.convert({'schemaVersion': 1, 'surahs': entries})}\n',
+    '${enc.convert({'schemaVersion': kContentSchemaVersion, 'surahs': entries})}\n',
   );
   stdout.writeln(
     'Index: ${entries.length} Surahs · created $created pending files · synced $synced existing files',
@@ -94,7 +96,7 @@ Map<String, Object?> _pendingSurah(
   String revelation,
   int ayahCount,
 ) => {
-  'schemaVersion': 1,
+  'schemaVersion': kContentSchemaVersion,
   'id': id,
   'number': number,
   'names': names,
@@ -114,9 +116,8 @@ Map<String, Object?> _pendingSurah(
     'reviewedBy': null,
     'reviewedAt': null,
     'translations': {
-      'so': 'placeholder',
-      'ar': 'placeholder',
-      'en': 'placeholder',
+      for (final l in ['so', 'ar', 'en'])
+        l: {'status': 'not_translated', 'aiAssisted': false},
     },
   },
 };

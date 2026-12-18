@@ -1,0 +1,128 @@
+{
+  "surah": 88,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "088-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Ghaashiyah waa suurad Makki ah. Waxay sharraxaysaa Maalinta daboosha, wejiyada cadaabka ku jira iyo wejiyada nimcada ku jira. Waxay dadka ugu baaqaysaa inay ka fiirsadaan geela, samada, buuraha iyo dhulka. Waxay Nebiga ﷺ faraysaa inuu waaniyo, iyadoo aanu ahayn mid ku khasba, waxayna sheegaysaa in kan ka jeesta cadaab weyn u sugan yahay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Ghaashiyah waa suurad Makki ah. Waxay sharraxaysaa Maalinta Qiyaamaha, wejiyada cadaabka ku jira iyo wejiyada nimcada ku jira. Waxay dadka ugu baaqaysaa inay ka fiirsadaan geela, samada, buuraha iyo dhulka. Waxay Nebiga ﷺ faraysaa inuu waaniyo, iyadoo aanu ahayn mid ku khasba, waxayna sheegaysaa in kan ka jeesta oo gaaloobo uu u sugan yahay cadaabka ugu weyn. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic says يوم القيامة; restored \"and disbelieves\"; الأكبر = the greatest."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Ghashiyah is a Makkan Surah. It describes the overwhelming Day, the faces in punishment and the faces in bliss. It calls people to consider camels, the sky, the mountains and the earth. It commands the Prophet ﷺ to remind, as one who does not compel, and states that whoever turns away faces the greatest punishment. The selected teachings are not a complete list.",
+          "after": "Al-Ghashiyah is a Makkan Surah. It describes the Day of Resurrection, the faces in punishment and the faces in bliss. It calls people to consider camels, the sky, the mountains and the earth. It commands the Prophet ﷺ to remind, as one who does not compel, and states that whoever turns away and disbelieves faces the greatest punishment. The selected teachings are not a complete list.",
+          "note": "Arabic says يوم القيامة; restored \"and disbelieves\" (وكفر)."
+        }
+      ]
+    },
+    {
+      "claimId": "088-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dadka waxaa lagu baaqay inay ka fiirsadaan sida Alle u abuuray geela oo uu bini-aadamka ugu sakhiray, samada sida uu kor ugu qaaday, buuraha sida uu dhulka ugu xasiliyey, iyo dhulka sida uu u fidiyey. al-Sacdi: waa dhiirri gelin loo jeediyey kuwa aan rumaynin iyo dadka kale inay ka fikiraan abuurka Alle ee tilmaamaya tawxiidkiisa.",
+          "after": "Dadka waxaa lagu baaqay inay ka fiirsadaan sida Alle u abuuray geela oo uu bini-aadamka ugu sakhiray, samada sida uu kor ugu qaaday, buuraha sida uu dhulka ugu xasiliyey, iyo dhulka sida uu u fidiyey. al-Sacdi: waa dhiirri gelin loo jeediyey beeniyeyaasha iyo dadka kale inay ka fikiraan abuurka Alle ee tilmaamaya tawxiidkiisa.",
+          "note": "المكذبين = the deniers."
+        }
+      ]
+    },
+    {
+      "claimId": "088-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to remind; he is only a reminder, not one who compels faith, and success in believing is in Allah's hand alone. al-Sa'di: once he has done what is due, no blame remains on him.",
+          "after": "The Prophet ﷺ is commanded to remind; he is only a reminder, not one who compels faith, and success in believing is in Allah's hand alone. al-Sa'di: once he has done what is due, no blame remains on him.",
+          "note": "أُمر → \"commanded\" (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "088-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kan ka jeesta iimaanka oo gaaloobo, Alle wuxuu cadaabi doonaa cadaabka ugu weyn. al-Muyassar: kan ka jeesta xusuusinta oo ku adkaysta gaalnimadiisa; al-Sacdi: kan ka jeesta adeecidda.",
+          "after": "Kan ka jeesta iimaanka oo gaaloobo, Alle wuxuu ku cadaabi doonaa cadaabka ugu weyn. al-Muyassar: kan ka jeesta xusuusinta oo ku adkaysta gaalnimadiisa; al-Sacdi: kan ka jeesta adeecidda oo gaaloobay.",
+          "note": "Grammar; restored al-Sa'di's \"and disbelieves\"."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Whoever turns away from faith and disbelieves, Allah will punish with the greatest punishment. al-Muyassar: turns from the reminder and persists in disbelief; al-Sa'di: turns away from obedience and disbelieves.",
+          "after": "Whoever turns away from faith and disbelieves, Allah will punish him with the greatest punishment. al-Muyassar: turns from the reminder and persists in disbelief; al-Sa'di: turns away from obedience and disbelieves.",
+          "note": "Missing object."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

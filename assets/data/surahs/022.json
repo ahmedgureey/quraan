@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "022",
   "number": 22,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "madani",
   "ayahCount": 78,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Al-Xajj waxay ku bilaabanaysaa amarka dadka in ay Rabbigood ka cabsadaan iyo cabsida Saacadda. Waxay keenaysaa caddaymaha soo bixidda, waxay sheegaysaa Ibraahim iyo Baytka, baaqa Xajka iyo cibaadooyinkiisa, qurbaanka iyo ujeeddadiisa, ogolaanshaha dagaalka ee kuwa la dulmiyey, waxayna ku dhammaanaysaa amarka mu'miniinta in ay rukuucaan, sujuudaan, Rabbigood caabudaan oo khayr falaan. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Al-Xajj waxay ku bilaabanaysaa amarka dadka in ay Rabbigood ka cabsadaan iyo cabsida Saacadda. Waxay keenaysaa caddaymaha soo bixidda, waxay sheegaysaa Ibraahiim iyo Baytka, baaqa Xajka iyo cibaadooyinkiisa, qurbaanka iyo ujeeddadiisa, fasaxa dagaal ee loo bixiyey kuwa la dulmiyey, waxayna ku dhammaanaysaa amarka mu'miniinta in ay rukuucaan, sujuudaan, Rabbigood caabudaan oo khayr falaan. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "تبدأ سورة الحج بأمر الناس بتقوى ربهم وبهول الساعة، وتسوق أدلة البعث، وتذكر إبراهيم والبيت، والأذان بالحج ومناسكه، والهدي ومقصده، والإذن بالقتال للمظلومين، وتختم بأمر المؤمنين بالركوع والسجود وعبادة ربهم وفعل الخير. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Al-Hajj opens by commanding people to fear their Lord and describing the terror of the Hour. It gives proofs of resurrection, tells of Ibrahim and the House, the call to Hajj and its rites, the sacrifice and its purpose, and the permission to fight for those who were wronged, and closes by commanding the believers to bow, prostrate, worship their Lord and do good. The selected teachings are not a complete list."
+      "en": "Al-Hajj opens by commanding people to be mindful of their Lord and describing the terror of the Hour. It gives proofs of resurrection, tells of Abraham and the House, the call to Hajj and its rites, the sacrifice and its purpose, and the permission to fight for those who were wronged, and closes by commanding the believers to bow, prostrate, worship their Lord and do good. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -189,12 +189,12 @@
       "title": {
         "so": "Ka cabsashada Rabbiga",
         "ar": "تقوى الرب",
-        "en": "Fearing your Lord"
+        "en": "Mindfulness of one's Lord"
       },
       "explanation": {
-        "so": "Dadka oo dhan waxaa la faray inay Rabbigood ka cabsadaan iyagoo fulinaya amarkiisa kana fogaanaya waxa uu reebay, maadaama gariirka Saacaddu weyn yahay.",
+        "so": "Dadka oo dhan waxaa la faray inay Rabbigood ka cabsadaan iyagoo fulinaya amarkiisa kana fogaanaya waxa uu reebay, maadaama argagaxa la socda imaatinka Saacaddu uu weyn yahay.",
         "ar": "أُمر الناس جميعًا بتقوى ربهم بامتثال أوامره واجتناب نواهيه، لعظم ما يصاحب قيام الساعة من أهوال.",
-        "en": "All people are commanded to fear their Lord by doing what He commands and avoiding what He forbids, because of the great terror of the Hour."
+        "en": "All people are commanded to be mindful of their Lord (taqwa) by doing what He commands and avoiding what He forbids, because of the great terrors that accompany the coming of the Hour."
       },
       "verses": [
         {
@@ -269,9 +269,9 @@
         "en": "Hajj and completing its rites"
       },
       "explanation": {
-        "so": "Ibraahim waxaa la faray inuu dadka ugu yeero Xajka Baytka; al-Muyassar: in loo sheego waajibnimada Xajka. Xujaajtu waxay dhammaystiraan cibaadooyinkooda, way oofiyaan nidarradooda, wayna dawaafaan Kacbada.",
+        "so": "Ibraahiim waxaa la faray inuu dadka ugu yeero Xajka Baytka; al-Muyassar: in loo sheego waajibnimada Xajka. Kadib xujaajtu waxay dhammaystiraan cibaadooyinkooda inta ka hartay, way oofiyaan nidarradooda, wayna dawaafaan Kacbada.",
         "ar": "أُمر إبراهيم أن يدعو الناس إلى حج البيت، وقال الميسر: أن يعلمهم بوجوبه، ثم يُتم الحجاج ما بقي من مناسكهم ويوفون بما أوجبوه على أنفسهم ويطوفون بالكعبة.",
-        "en": "Ibrahim was commanded to call people to Hajj to the House; al-Muyassar: to inform them that it is obligatory. Pilgrims then complete their remaining rites, fulfil their vows and circle the Ka'ba."
+        "en": "Abraham was commanded to call people to Hajj to the House; al-Muyassar: to inform them that it is obligatory. Pilgrims then complete their remaining rites, fulfil their vows and circle the Ka'ba."
       },
       "verses": [
         {
@@ -399,7 +399,7 @@
       "explanation": {
         "so": "Weynaynta waxa Alle xurmeeyey waa khayr qofka u ah Rabbigiis agtiisa, weynaynta calaamadaha diintana waxay ka timaaddaa taqwada quluubta.",
         "ar": "بيّن الله أن تعظيم ما حرّمه خير لصاحبه عند ربه، وأن تعظيم معالم الدين الظاهرة ناشئ عن تقوى القلوب.",
-        "en": "Honouring what Allah has made sacred is better for a person with their Lord, and honouring the visible rites of the religion comes from piety of the heart."
+        "en": "Honouring what Allah has made sacred is better for a person with their Lord, and honouring the visible rites of the religion comes from mindfulness of Allah (taqwa) in the hearts."
       },
       "verses": [
         {
@@ -600,12 +600,12 @@
       "title": {
         "so": "Ujeeddada qurbaanka waa taqwada",
         "ar": "مقصود الهدي التقوى",
-        "en": "The aim of the sacrifice is piety"
+        "en": "The aim of the sacrifice is mindfulness of Allah"
       },
       "explanation": {
-        "so": "Alle waxa gaadha ma aha hilibka iyo dhiigga qurbaanka, waa taqwada iyo ikhlaaska ku jira.",
+        "so": "Alle wuxuu caddeeyey in ujeeddada qurbaanku aanay ahayn hilibkiisa iyo dhiiggiisa, balse ay tahay ikhlaaska iyo taqwada lagu bixiyo.",
         "ar": "بيّن الله أن المقصود من الهدي ليس لحمه ودمه، وإنما الإخلاص والتقوى فيه.",
-        "en": "Allah makes clear that the purpose of the sacrifice is not its meat or blood but the sincerity and piety in it."
+        "en": "Allah makes clear that the purpose of the sacrifice is not its meat or blood but the sincerity and mindfulness of Allah (taqwa) in it."
       },
       "verses": [
         {
@@ -675,14 +675,14 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Sifooyinka kuwa la gargaaro",
+        "so": "Sifooyinka kuwa loo ballanqaaday gargaarka",
         "ar": "صفات الموعودين بالنصر",
         "en": "Qualities of those promised help"
       },
       "explanation": {
-        "so": "Kuwa Alle u ballanqaaday gargaar waa kuwa, haddii awood la siiyo, salaadda ooga, sakada bixiya, wanaagga fara, xumaantana reeba.",
+        "so": "Kuwa Alle u ballanqaaday gargaar waa kuwa, haddii awood la siiyo, salaadda ooga, sakada bixiya, faraan waxa Alle faray, reebaanna waxa uu reebay.",
         "ar": "وصف الله الموعودين بنصره بأنهم إذا مُكّنوا أدّوا الصلاة والزكاة، وأمروا بما أمر الله به، ونهوا عما نهى عنه.",
-        "en": "Those promised Allah's help are described as people who, once given power, keep up prayer and zakat, enjoin what Allah commands and forbid what He forbids."
+        "en": "Those promised Allah's help are described as people who, once given power, keep up prayer and zakah, enjoin what Allah commands and forbid what He forbids."
       },
       "verses": [
         {
@@ -757,7 +757,7 @@
         "en": "Bowing, prostrating, worship and doing good"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa la faray inay salaaddooda ku rukuucaan oo ku sujuudaan, Rabbigood caabudaan, khayrna sameeyaan si ay u liibaanaan.",
+        "so": "Mu'miniinta waxaa la faray inay salaaddooda ku rukuucaan oo ku sujuudaan, Rabbigood caabudaan, khayrna sameeyaan iyagoo rajaynaya inay liibaanaan.",
         "ar": "أُمر المؤمنون بالركوع والسجود في صلاتهم، وبعبادة ربهم وحده، وبفعل الخير رجاء الفلاح.",
         "en": "The believers are commanded to bow and prostrate in their prayer, to worship their Lord alone and to do good, hoping for success."
       },
@@ -829,14 +829,14 @@
       "type": "explicit_command",
       "nature": "obligation",
       "title": {
-        "so": "Ku dadaalidda jidka Alle iyo ku xidhnaanshaha Alle",
+        "so": "Ku dadaalidda Alle dartiis iyo ku xidhnaanshaha Alle",
         "ar": "الجهاد في الله والاعتصام به",
         "en": "Striving for Allah and holding fast to Him"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa la faray inay Alle dartiis u dadaalaan si daacad ah; Alle wuxuu u doortay diin aan cidhiidhi lahayn oo ah diinta Ibraahim. Waxaa kale oo la faray salaadda, sakada iyo ku xidhnaanshaha Alle.",
+        "so": "Mu'miniinta waxaa la faray inay Alle dartiis u dadaalaan si daacad ah; Alle ayaa doortay, diintoodana wuxuu ka dhigay mid fudud oo aan cidhiidhi lahayn, oo ah diinta Ibraahiim. Waxaa kale oo la faray salaadda, sakada iyo ku xidhnaanshaha Alle.",
         "ar": "أُمر المؤمنون بالجهاد في الله خالصًا لوجهه، وقد اختارهم وجعل دينهم سمحًا لا حرج فيه، ملة إبراهيم، وأُمروا بإقامة الصلاة وإيتاء الزكاة والاعتصام بالله.",
-        "en": "The believers are commanded to strive sincerely for Allah; He chose them and made their religion free of hardship, the way of Ibrahim. They are also commanded to keep up prayer, give zakat and hold fast to Allah."
+        "en": "The believers are commanded to strive sincerely for Allah; He chose them and made their religion free of hardship, the way of Abraham. They are also commanded to keep up prayer, pay the zakah and hold fast to Allah."
       },
       "verses": [
         {
@@ -1039,7 +1039,7 @@
       "type": "derived_warning",
       "nature": null,
       "title": {
-        "so": "Digniin: cibaadada shaki iyo gees ah",
+        "so": "Digniin: in Alle lagu caabudo shaki",
         "ar": "التحذير من العبادة على شك",
         "en": "Warning against worshipping Allah in doubt"
       },
@@ -1121,9 +1121,9 @@
         "en": "Warning against barring from the Sacred Mosque and wrongdoing there"
       },
       "explanation": {
-        "so": "Kuwa dadka ka celiya jidka Alle iyo Masjidka Xurmada leh, iyo qof kasta oo ku talagala inuu dulmi ku sameeyo gudihiisa, waxaa loogu hanjabay cadaab xanuun badan.",
+        "so": "Kuwa dadka ka celiya jidka Alle iyo Masjidka Xurmada leh, iyo qof kasta oo si ula kac ah ugu talagala inuu dambi ku galo gudihiisa, waxaa loogu hanjabay cadaab xanuun badan.",
         "ar": "توعّد الله من يصد الناس عن سبيله وعن المسجد الحرام، ومن يقصد فيه معصية متعمدًا، بعذاب أليم.",
-        "en": "Allah threatens with a painful punishment those who bar people from His path and from the Sacred Mosque, and anyone who deliberately intends wrongdoing there."
+        "en": "Allah threatens with a painful punishment those who bar people from His path and from the Sacred Mosque, and anyone who deliberately sets out to commit a sin there."
       },
       "verses": [
         {
@@ -1350,9 +1350,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:ab644a30ba4d1ac0"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:ab644a30ba4d1ac0"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:ab644a30ba4d1ac0"
+      }
     },
     "history": []
   }

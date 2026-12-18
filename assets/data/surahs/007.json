@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "007",
   "number": 7,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 206,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Al-Acraaf waa suurad Makki ah. Waxay ku amraysaa raacidda waxa Alle soo dejiyey, waxayna sheegaysaa qisadii Aadam iyo Iblīs iyo digniinta Shaydaanka ee \"Bani Aadamow\". Waxay muujinaysaa muuqaallada aakhiro iyo dadka Al-Acraaf, waxayna ka sheekaynaysaa nebiyadii Nuux, Huud, Saalix, Luud, Shucayb iyo Muuse, iyo sida Alle ula dhaqmo qoomamka beeniya. Waxay ku dhammaanaysaa magacyada Alle ee wanaagsan, anshaxa la-dhaqanka dadka, dhegaysiga Qur'aanka iyo xusidda Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Al-Acraaf waa suurad Makki ah. Waxay ku amraysaa raacidda waxa Alle soo dejiyey, waxayna sheegaysaa qisadii Aadam iyo Ibliis iyo sida Bani Aadam looga digay Shaydaanka. Waxay muujinaysaa muuqaallada aakhirada iyo dadka Al-Acraaf, waxayna ka sheekaynaysaa nebiyadii Nuux, Huud, Saalix, Luud, Shucayb iyo Muuse, iyo sida Alle ula dhaqmo qoomamka beeniya. Waxay ku dhammaanaysaa magacyada Alle ee wanaagsan, anshaxa la-dhaqanka dadka, dhegaysiga Qur'aanka iyo xusidda Alle. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الأعراف سورة مكية. تأمر باتباع ما أنزل الله، وتقص خبر آدم وإبليس وتحذير بني آدم من الشيطان، وتصف مشاهد الآخرة وأهل الأعراف، وتقص أخبار نوح وهود وصالح ولوط وشعيب وموسى، وسنة الله في الأمم المكذبة، وتُختم بالأسماء الحسنى وأدب معاملة الناس والاستماع للقرآن وذكر الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Al-A'raf is a Makkan Surah. It commands following what Allah revealed, tells of Adam and Iblis with the warnings to the \"children of Adam\", describes scenes of the Hereafter and the people of al-A'raf, recounts Nuh, Hud, Salih, Lut, Shu'ayb and Musa, and shows Allah's way with nations that deny. It closes with Allah's beautiful names, conduct with people, listening to the Quran and remembrance of Allah. The selected teachings are not a complete list."
+      "en": "Al-A'raf is a Makkan Surah. It commands following what Allah revealed, tells of Adam and Iblis and the warning to the children of Adam against Satan, describes scenes of the Hereafter and the people of al-A'raf, recounts Noah, Hud, Salih, Lot, Shu'ayb and Moses, and shows Allah's way with nations that deny. It closes with Allah's beautiful names, conduct with people, listening to the Quran and remembrance of Allah. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -202,12 +202,12 @@
       "title": {
         "so": "Dharka taqwadu waa kan ugu khayrka badan",
         "ar": "لباس التقوى خير",
-        "en": "The garment of piety is best"
+        "en": "The garment of mindfulness of Allah is best"
       },
       "explanation": {
         "so": "Alle wuxuu dadka siiyey dhar cawrada qariya iyo dhar qurux ah, laakiin dharka taqwada — fulinta amarrada iyo ka fogaanshaha xaaraanta — ayaa ka khayr badan.",
         "ar": "أنعم الله على الناس بلباس يستر العورات ولباس للزينة، ولباس التقوى بفعل الأوامر واجتناب النواهي خير من ذلك.",
-        "en": "Allah gave people clothing to cover themselves and clothing for adornment, but the garment of piety — doing what He commands and avoiding what He forbids — is better."
+        "en": "Allah gave people clothing to cover themselves and clothing for adornment, but the garment of mindfulness of Allah (taqwa) — doing what He commands and avoiding what He forbids — is better."
       },
       "verses": [
         {
@@ -277,9 +277,9 @@
       "type": "explicit_command",
       "nature": null,
       "title": {
-        "so": "Qurxinta salaadda iyo cunista waxyaabaha wanaagsan",
+        "so": "Isqurxinta marka la tukanayo iyo cunista waxyaabaha wanaagsan",
         "ar": "أخذ الزينة عند الصلاة والأكل من الطيبات",
-        "en": "Dressing well for prayer and enjoying good things"
+        "en": "Dressing well for prayer and eating good things"
       },
       "explanation": {
         "so": "Bani Aadam waxaa la faray inay xidhaan dhar cawrada qariya oo nadiif ah marka ay tukanayaan, oo ay cunaan oo cabbaan waxyaabaha wanaagsan ee Alle xalaaleeyey.",
@@ -359,7 +359,7 @@
         "en": "Calling on Allah humbly, privately, in fear and hope"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa la faray inay Rabbigood u baryaan si is-hoosaysiin iyo qarsoodi ah, daacad u ah, iyagoo ka cabsanaya ciqaabtiisa oo rajaynaya abaalkiisa; Alle ma jecla kuwa ku xadgudba baryada.",
+        "so": "Mu'miniinta waxaa la faray inay Rabbigood u baryaan si is-hoosaysiin iyo qarsoodi ah, iyagoo daacad ah, iyagoo ka cabsanaya ciqaabtiisa oo rajaynaya abaalkiisa; Alle ma jecla kuwa ku xadgudba baryada.",
         "ar": "أُمر المؤمنون أن يدعوا ربهم تضرعًا وخفية مخلصين، خوفًا من عقابه وطمعًا في ثوابه، والله لا يحب المعتدين في الدعاء.",
         "en": "Believers are commanded to call on their Lord humbly and privately, sincerely, in fear of His punishment and hope of His reward; Allah does not love those who transgress in supplication."
       },
@@ -438,7 +438,7 @@
       "explanation": {
         "so": "Rasuulka ﷺ waxaa la faray inuu dadka oo dhan u sheego inuu yahay Rasuulka Alle ee loo soo diray dhammaantood, waxaana la faray in la rumeeyo oo la raaco si loo hanuunsado.",
         "ar": "أُمر الرسول ﷺ أن يعلن أنه رسول الله إلى الناس جميعًا، وأُمر الناس بالإيمان به واتباعه لعلهم يهتدون.",
-        "en": "The Messenger ﷺ is told to announce that he is Allah's Messenger to all people, and people are commanded to believe in him and follow him so that they may be guided."
+        "en": "The Messenger ﷺ is commanded to announce that he is Allah's Messenger to all people, and people are commanded to believe in him and follow him so that they may be guided."
       },
       "verses": [
         {
@@ -508,12 +508,12 @@
       "type": "explicit_command",
       "nature": null,
       "title": {
-        "so": "Baryida Alle magacyadiisa wanaagsan",
+        "so": "Ku baryida Alle magacyadiisa wanaagsan",
         "ar": "دعاء الله بأسمائه الحسنى",
         "en": "Calling on Allah by His beautiful names"
       },
       "explanation": {
-        "so": "Alle wuxuu leeyahay magacyo wanaagsan; waxaa la faray in lagu baryo, loona daayo kuwa ka leexda xaqa magacyadiisa.",
+        "so": "Alle wuxuu leeyahay magacyada ugu wanaagsan; waxaa la faray in lagu baryo, loona daayo kuwa ka leexda xaqa magacyadiisa.",
         "ar": "لله الأسماء الحسنى، فأُمر الناس أن يدعوه بها، وأن يتركوا الذين يُلحدون في أسمائه.",
         "en": "Allah has the most beautiful names; people are commanded to call on Him by them and to leave those who deviate regarding His names."
       },
@@ -585,14 +585,14 @@
       "type": "explicit_command",
       "nature": null,
       "title": {
-        "so": "Cafis, farista wanaagga iyo iska-jeedinta jaahiliinta",
+        "so": "Cafis, faridda wanaagga iyo iska-jeedinta jaahiliinta",
         "ar": "أخذ العفو والأمر بالعرف والإعراض عن الجاهلين",
         "en": "Pardon, enjoin good and turn away from the ignorant"
       },
       "explanation": {
-        "so": "Rasuulka ﷺ waxaa la faray inuu dadka ka aqbalo waxa u fudud, faro wanaagga, kana jeesto jaahiliinta; al-Muyassar: isaga iyo ummaddiisaba.",
+        "so": "Rasuulka ﷺ waxaa la faray inuu dadka ka aqbalo waxa u fudud, faro wanaagga, kana jeesto jaahiliinta; al-Muyassar wuxuu sheegay inay khusayso isaga iyo ummaddiisaba.",
         "ar": "أُمر الرسول ﷺ أن يقبل من الناس ما سهل عليهم، ويأمر بالمعروف، ويعرض عن الجاهلين؛ وفي الميسر: هو وأمته.",
-        "en": "The Messenger ﷺ is commanded to accept from people what comes easily to them, to enjoin what is good and to turn away from the ignorant; al-Muyassar: he and his community."
+        "en": "The Messenger ﷺ is commanded to accept from people what comes easily to them, to enjoin what is good and to turn away from the ignorant; al-Muyassar says this applies to him and his community."
       },
       "verses": [
         {
@@ -669,7 +669,7 @@
       "explanation": {
         "so": "Kuwa Alle ka cabsada marka waswaas Shaydaan ku dhaco way xusuustaan Alle, toobad keenaan, oo arkaan xaqa.",
         "ar": "المتقون إذا مسّهم طائف من الشيطان تذكروا الله فتابوا وأبصروا الحق.",
-        "en": "The mindful, when touched by a whisper from Satan, remember Allah, repent and see clearly again."
+        "en": "The mindful, when touched by a whisper from Satan, remember Allah, repent and see the truth."
       },
       "verses": [
         {
@@ -823,7 +823,7 @@
       "explanation": {
         "so": "Rasuulka ﷺ waxaa la faray inuu Rabbigiis ku xuso naftiisa si is-hoosaysiin iyo cabsi leh, cod dhexdhexaad ah, subax iyo galab, oo aanu noqon kuwa halmaama.",
         "ar": "أُمر الرسول ﷺ أن يذكر ربه في نفسه تضرعًا وخيفة، بصوت متوسط، في الغدو والآصال، ولا يكون من الغافلين.",
-        "en": "The Messenger ﷺ is commanded to remember his Lord within himself, humbly and in awe, in a moderate voice, morning and evening, and not to be among the heedless."
+        "en": "The Messenger ﷺ is commanded to remember his Lord within himself, humbly and in fear, in a moderate voice, morning and evening, and not to be among the heedless."
       },
       "verses": [
         {
@@ -900,7 +900,7 @@
         "en": "Do not follow other patrons besides Allah"
       },
       "explanation": {
-        "so": "Dadka waxaa loo diiday inay raacaan awliyo kale — shayaadiin ama culimo xun — iyagoo ka tagaya waxa Alle soo dejiyey.",
+        "so": "Dadka waxaa laga reebay inay raacaan awliyo kale — shayaadiin ama culimo xun — iyagoo ka tagaya waxa Alle soo dejiyey.",
         "ar": "نُهي الناس عن اتباع أولياء غير الله كالشياطين وعلماء السوء، تاركين ما أُنزل إليهم.",
         "en": "People are forbidden to follow other patrons — devils or misguiding scholars — leaving what was sent down to them."
       },
@@ -972,14 +972,14 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Ha u oggolaanina Shaydaanka inuu idin khiyaaneeyo",
+        "so": "Digniin ka dhan ah fitnada Shaydaanka",
         "ar": "التحذير من فتنة الشيطان",
-        "en": "Do not let Satan deceive you"
+        "en": "Warning against Satan's temptation"
       },
       "explanation": {
-        "so": "Bani Aadam waxaa loo diiday inuu Shaydaanku khiyaaneeyo isagoo macsiyadda u qurxinaya, sidii uu u khiyaaneeyey waalidkood Aadam iyo Xaawa.",
+        "so": "Bani Aadam waxaa laga reebay inay u oggolaadaan in Shaydaanku khiyaaneeyo isagoo macsiyadda u qurxinaya, sidii uu u khiyaaneeyey waalidkood Aadam iyo Xaawa.",
         "ar": "نُهي بنو آدم أن يفتنهم الشيطان بتزيين المعصية كما فتن أبويهم آدم وحواء.",
-        "en": "The children of Adam are warned not to let Satan deceive them by making sin attractive, as he deceived their parents Adam and Hawwa."
+        "en": "The children of Adam are forbidden to let Satan deceive them by making sin attractive, as he deceived their parents Adam and Eve."
       },
       "verses": [
         {
@@ -1054,7 +1054,7 @@
         "en": "Do not be excessive"
       },
       "explanation": {
-        "so": "Waxaa la diiday in laga gudbo dhexdhexaadnimada cunista iyo cabbitaanka; Alle ma jecla kuwa xad-dhaafa.",
+        "so": "Waxaa laga reebay in laga gudbo dhexdhexaadnimada cunista iyo cabbitaanka; Alle ma jecla kuwa xad-dhaafa.",
         "ar": "نُهي عن مجاوزة حد الاعتدال في الأكل والشرب، والله لا يحب المسرفين.",
         "en": "People are forbidden to go beyond moderation in eating and drinking; Allah does not love the excessive."
       },
@@ -1208,7 +1208,7 @@
         "en": "Do not spread corruption on earth"
       },
       "explanation": {
-        "so": "Waxaa la diiday in dhulka lagu fasaadiyo macsiyado kadib markii Alle ku hagaajiyey diritaanka rasuullada.",
+        "so": "Waxaa laga reebay in dhulka lagu fasaadiyo macsiyadaha kadib markii Alle ku hagaajiyey diritaanka rasuullada.",
         "ar": "نُهي عن الإفساد في الأرض بالمعاصي بعد أن أصلحها الله ببعثة الرسل.",
         "en": "People are forbidden to spread corruption on earth through sins after Allah set it right by sending the messengers."
       },
@@ -1280,14 +1280,14 @@
       "type": "derived_warning",
       "nature": null,
       "title": {
-        "so": "Digniin: beeninta iyo macsiyaddu waxay keenaan halaag",
+        "so": "Digniin ka dhan ah beeninta iyo macsiyadda",
         "ar": "التحذير من التكذيب والمعاصي",
-        "en": "Warning: denial and sin bring ruin"
+        "en": "Warning against denial and sin"
       },
       "explanation": {
-        "so": "Haddii dadka magaalooyinku rumayn lahaayeen oo taqwo yeelan lahaayeen, barako ayaa u furmi lahayd; laakiin way beeniyeen, waxaana lagu qabtay dembiyadooda.",
+        "so": "Haddii dadka magaalooyinku rumayn lahaayeen oo taqwo yeelan lahaayeen, barako ayaa u furmi lahayd; laakiin way beeniyeen, waxaana lagu qabtay dambiyadooda.",
         "ar": "لو آمن أهل القرى واتقوا لفُتحت عليهم البركات، ولكن كذّبوا فأُخذوا بذنوبهم.",
-        "en": "Had the people of the towns believed and been mindful, blessings would have opened to them; but they denied and were seized for their sins."
+        "en": "Had the people of the towns believed and been mindful of Allah, blessings would have opened to them; but they denied and were seized for their sins."
       },
       "verses": [
         {
@@ -1362,9 +1362,9 @@
         "en": "Warning against feeling safe from Allah's plan"
       },
       "explanation": {
-        "so": "Kuwa nicmooyinka lagu sii daayo iyagoo beeninaya waa la sii jiidayaa; cidna kama nabad gasho qorshaha Alle marka laga reebo kuwa khasaaray.",
+        "so": "Kuwa nicmooyinka lagu sii daayo iyagoo beeninaya waa la sii jiidayaa; cidna kuma kadsoomo inay ka nabad-gasho sii-jiidista Alle iyo ciqaabtiisa, marka laga reebo kuwa khasaaray.",
         "ar": "من أُمهل وأُنعم عليه وهو مكذّب فهو مستدرَج، ولا يغترّ بالأمن من استدراج الله وعقوبته إلا أهل الخسران.",
-        "en": "Those given respite and blessings while denying are being led on; none feels safe from Allah's plan except the losers."
+        "en": "Those given respite and blessings while denying are being led on; none is deluded into feeling safe from Allah's gradual drawing-on and His punishment except the losers."
       },
       "verses": [
         {
@@ -1439,9 +1439,9 @@
         "en": "Warning against heedlessness"
       },
       "explanation": {
-        "so": "Jinni iyo insi badan ayaa leh qalbiyo aan wax ku garanayn, indho aan wax ku arkayn iyo dhego aan wax ku maqlayn; waxay la mid yihiin xoolaha ama ka sii lumay — kuwaasi waa kuwa halmaamay.",
+        "so": "Jinni iyo insi badan uma isticmaalaan qalbiyadooda garashada, indhahooda aragga, dhegahoodana maqalka; waxay la mid yihiin xoolaha, xitaa way ka sii lumsan yihiin, kuwaasina waa kuwa halmaamay.",
         "ar": "كثير من الجن والإنس لهم قلوب لا يفقهون بها، وأعين لا يبصرون بها، وآذان لا يسمعون بها، كالأنعام بل أضل، أولئك هم الغافلون.",
-        "en": "Many jinn and humans have hearts they do not understand with, eyes they do not see with and ears they do not hear with; they are like cattle or further astray — they are the heedless."
+        "en": "Many jinn and humans do not use their hearts to understand, their eyes to see or their ears to hear; they are like cattle, even more astray, and they are the heedless."
       },
       "verses": [
         {
@@ -1514,9 +1514,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:a06c5b10a6fc1c16"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:a06c5b10a6fc1c16"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:a06c5b10a6fc1c16"
+      }
     },
     "history": []
   }

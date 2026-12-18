@@ -1,0 +1,143 @@
+{
+  "surah": 19,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "019-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Maryam is a Makkan Surah. It tells of Zakariyya's prayer and the birth of Yahya, the birth of 'Isa and Maryam's innocence, Ibrahim's call to his father, and the qualities of Musa, Isma'il and Idris. It mentions generations who neglected prayer and strongly refutes the claim that the Most Merciful has taken a son. The selected teachings are not a complete list.",
+          "after": "Maryam is a Makkan Surah. It tells of Zechariah's supplication and the birth of Yahya, the birth of Jesus and Mary's innocence, Abraham's call to his father, and the qualities of Moses, Isma'il and Idris. It mentions generations who neglected the prayer and strongly refutes the claim that the Most Merciful has taken a son. The selected teachings are not a complete list.",
+          "note": "Glossary §1 names (Zechariah, Jesus, Mary, Abraham, Moses; Surah name kept); دعاء = supplication (G57)."
+        }
+      ]
+    },
+    {
+      "claimId": "019-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "019-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "019-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Wanaagga waalidka — tusaalaha Yaxye iyo Ciise",
+          "after": "Baarriga waalidka — tusaalaha Yaxye iyo Ciise",
+          "note": "بر الوالدين → baarriga waalidka (G76)."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dutifulness to parents — the example of Yahya and 'Isa",
+          "after": "Dutifulness to parents — the example of Yahya and Jesus",
+          "note": "Glossary §1."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Yahya is praised for being dutiful to his parents, and 'Isa said Allah made him dutiful to his mother, not arrogant or disobedient.",
+          "after": "Yahya is praised for being dutiful to his parents, and Jesus said Allah made him dutiful to his mother, not arrogant or disobedient.",
+          "note": "Glossary §1."
+        }
+      ]
+    },
+    {
+      "claimId": "019-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "019-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Sheegashada in Raxmaanku ilmo yeeshay waa wax aad u xun oo samooyinka iyo dhulku u dhowaanayaan inay ka dillaacaan; Raxmaanka uma qalanto inuu ilmo yeesho.",
+          "after": "Sheegashada in Raxmaanku ilmo yeeshay waa wax aad u xun oo samooyinku u dhowaanayaan inay ka dillaacaan; Raxmaanka uma qalanto inuu ilmo yeesho.",
+          "note": "'and the earth' is not in the Arabic."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

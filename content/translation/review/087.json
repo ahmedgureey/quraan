@@ -1,0 +1,195 @@
+{
+  "surah": 87,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "087-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Aclaa waa suurad Makki ah. Waxay ku bilaabanaysaa amar ah in la nasahiyo magaca Rabbiga Sare ee abuuray, qaddaray oo hanuuniyey. Waxay Nebiga ﷺ u ballanqaadaysaa inuu Qur'aanka akhrin doono, waxayna faraysaa waanada; qofka Alle ka cabsada ayaa ka faa'iidaysta. Waxay sheegaysaa in uu guulaystay kan naftiisa daahiriya, Rabbigiis xusa oo tukada, waxayna ka digaysaa doorbidka adduunka, iyadoo aakhiro ka khayr badan tahay oo ka waarid badan tahay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Aclaa waa suurad Makki ah. Waxay ku bilaabanaysaa amar ah in la nasahiyo magaca Rabbiga Sare ee abuuray, qaddaray oo hanuuniyey. Waxay Nebiga ﷺ u ballanqaadaysaa in Qur'aanka la akhrisiin doono, waxayna faraysaa waanada; qofka Alle ka cabsada ayaa ka faa'iidaysta. Waxay sheegaysaa in uu guulaystay kan naftiisa daahiriya, Rabbigiis xusa oo tukada, waxayna ka digaysaa doorbidka adduunka, iyadoo aakhirada ka khayr badan tahay oo ka waarid badan tahay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "إقرائه = making him recite (being taught), not that he will recite. aakhiro → aakhirada (glossary G30)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-A'la is a Makkan Surah. It opens by commanding the glorification of the name of the Most High Lord who created, ordained and guided. It promises the Prophet ﷺ that he will be taught the Qur'an, commands him to remind, and says the one who fears Allah takes heed. It declares successful the one who purifies himself, remembers his Lord and prays, and warns against preferring this world when the Hereafter is better and more lasting. The selected teachings are not a complete list.",
+          "after": "Al-A'la is a Makkan Surah. It opens by commanding the glorification of the name of the Most High Lord who created, ordained and guided. It promises the Prophet ﷺ that he will be taught the Quran, commands him to remind, and says the one who fears Allah takes heed. It declares successful the one who purifies himself, remembers his Lord and prays, and warns against preferring this world when the Hereafter is better and more lasting. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran"
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic text shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "087-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to glorify his Most High Lord, uttering His name when remembering Him. al-Muyassar: above any partner or flaw; al-Sa'di: Allah commands His glorification, which includes remembering and worshipping Him and humbling oneself before His majesty.",
+          "after": "The Prophet ﷺ is commanded to glorify his Most High Lord, uttering His name when remembering Him. al-Muyassar: above any partner or flaw; al-Sa'di: Allah commands His glorification, which includes remembering and worshipping Him and humbling oneself before His majesty.",
+          "note": "أُمر → \"commanded\" (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "087-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Waa guulaystay kan naftiisa ka daahiriya shirkiga iyo dembiyada, Rabbigiisna ku xusa xusyada la sharciyeeyey, salaaddana u tukada sida loo baahan yahay. al-Muyassar: kan naftiisa ka daahiriya akhlaaqda xun, oo salaadda waqtigeeda ku ooga; al-Sacdi: salaaddu waa miisaanka iimaanka.",
+          "after": "Waa guulaystay kan naftiisa ka daahiriya shirkiga iyo dambiyada, Rabbigiisna ku xusa xusyada la sharciyeeyey, salaaddana u tukada sida loo baahan yahay. al-Muyassar: kan naftiisa ka daahiriya akhlaaqda xun, oo salaadda waqtigeeda ku ooga; al-Sacdi: salaaddu waa miisaanka iimaanka.",
+          "note": "dembi → dambi (glossary G67 spelling)"
+        }
+      ]
+    },
+    {
+      "claimId": "087-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu dadka ku waaniyo waxyiga, inta waanadu la maqlayo. al-Muyassar: u gaar yeel xusuusinta kan laga rajaynayo; al-Sacdi: mafhuumkeedu waa haddii xusuusintu xumaan kordhinayso ama khayr dhimayso, lama amro.",
+          "after": "Nebiga ﷺ waxaa la faray inuu dadka ku waaniyo Qur'aanka, inta waanadu la maqlayo. al-Muyassar: u gaar yeel xusuusinta kan laga rajaynayo; al-Sacdi: mafhuumkeedu waa haddii xusuusintu xumaan kordhinayso ama khayr dhimayso, lama amro.",
+          "note": "Arabic: بالقرآن."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to admonish people with the revelation as long as the reminder is heard. al-Muyassar: direct reminders to those expected to take heed; al-Sa'di: by implication, if reminding increases evil or reduces good, it is not commanded.",
+          "after": "The Prophet ﷺ is commanded to admonish people with the Quran as long as the reminder is heard. al-Muyassar: direct reminders to those expected to take heed; al-Sa'di: by implication, if reminding increases evil or reduces good, it is not commanded.",
+          "note": "Arabic: بالقرآن. أُمر → \"commanded\" (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "087-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Qofka Alle ka cabsada ayaa waanada ka faa'iidaysta. al-Sacdi: ka cabsiga Alle iyo ogaanshaha inuu ku abaal marin doono camalkiisa ayaa addoonka ka celiya dembiyada oo ku dadaaliya khayrka.",
+          "after": "Qofka Alle ka cabsada ayaa waanada ka faa'iidaysta. al-Sacdi: ka cabsiga Alle iyo ogaanshaha inuu ku abaal marin doono camalkiisa ayaa addoonka ka celiya dambiyada oo ku dadaaliya khayrka.",
+          "note": "dembi → dambi (glossary G67 spelling)"
+        }
+      ]
+    },
+    {
+      "claimId": "087-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: doorbidka adduunka iyo aakhiro oo laga tago",
+          "after": "Digniin: doorbidka adduunka iyo aakhirada oo laga tago",
+          "note": "aakhiro → aakhirada (glossary G30)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dadku waxay ka hormariyaan nolosha adduunka aakhiro, iyadoo aakhiro ka khayr badan oo ka waarid badan tahay. al-Sacdi: mu'minka caqliga lihi ma doorto wax liita oo ka dhaafo wax wanaagsan, kumana iibsado raaxo saacad ah murug weligeed ah.",
+          "after": "Dadku waxay ka hormariyaan nolosha adduunka aakhirada, iyadoo aakhirada ka khayr badan oo ka waarid badan tahay. al-Sacdi: mu'minka caqliga lihi ma doorto wax liita oo ka dhaafo wax wanaagsan, kumana iibsado raaxo saacad ah murug weligeed ah.",
+          "note": "aakhiro → aakhirada (glossary G30)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

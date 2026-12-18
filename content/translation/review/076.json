@@ -1,0 +1,245 @@
+{
+  "surah": 76,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "076-overview",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Insaan waa suurad Madani ah. Waxay xusaysaa abuurka bini-aadamka iyo in loo muujiyey jidka hanuunka si uu u noqdo mahadnaq ama gaal. Waxay sifaynaysaa kuwa wanaagsan: inay oofiyaan waxay naftooda ku waajibiyeen, Maalinta ka cabsadaan, oo masaakiinta, agoonta iyo maxaabiista Alle dartiis u quudiyaan, iyo abaalgudkooda. Waxay Nebiga ﷺ faraysaa samir, xusidda Alle iyo salaadda habeenka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Insaan waa suurad Madani ah. Waxay xusaysaa abuurka bini-aadamka iyo in loo muujiyey jidka hanuunka si uu u noqdo mahadnaq ama gaal. Waxay sifaynaysaa kuwa wanaagsan: inay oofiyaan waxay naftooda ku waajibiyeen, Maalinta Qiyaamaha ka cabsadaan, oo masaakiinta, agoonta iyo maxaabiista Alle dartiis u quudiyaan, iyo abaalgudkooda. Waxay Nebiga ﷺ faraysaa samir, xusidda Alle iyo salaadda habeenka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "يوم القيامة → Maalinta Qiyaamaha (was only \"the Day\")."
+        }
+      ]
+    },
+    {
+      "claimId": "076-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Oofinta waxa naftaada ku waajibisay iyo ka cabsiga Maalinta",
+          "after": "Oofinta waxa addoonku naftiisa ku waajibiyey iyo ka cabsiga Maalinta Aakhiro",
+          "note": "اليوم الآخر → Maalinta Aakhiro; \"naftaada\" (yourself) changed to the servant himself, as in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Fulfilling what one has bound oneself to, and fearing the Day",
+          "after": "Fulfilling what one has bound oneself to, and fearing the Last Day",
+          "note": "اليوم الآخر → the Last Day."
+        }
+      ]
+    },
+    {
+      "claimId": "076-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "076-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuxuu kuwa wanaagsan ugu abaal mariyey Jannada samirkooda dartiis. al-Mukhtasar iyo al-Sacdi: samir adeecidda, samir ka-fogaanshaha dembiyada, iyo samir qaddarka Alle; al-Muyassar: samirka adeecidda.",
+          "after": "Alle wuxuu kuwa wanaagsan ugu abaal mariyey Jannada samirkooda dartiis. al-Mukhtasar iyo al-Sacdi: samir adeecidda, samir ka-fogaanshaha dambiyada, iyo samir qaddarka Alle; al-Muyassar: samirka adeecidda.",
+          "note": "dembi → dambi (glossary G67 spelling)"
+        }
+      ]
+    },
+    {
+      "claimId": "076-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "076-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to be patient with his Lord's judgement, to remember Him morning and evening and to prostrate to Him at night. al-Mukhtasar explains it as the prayers at those times; al-Muyassar: remembrance and supplication morning and evening; al-Sa'di: it includes the prescribed prayers, their voluntary prayers and remembrance.",
+          "after": "The Prophet ﷺ is commanded to be patient with his Lord's judgement, to remember Him morning and evening and to prostrate to Him at night. al-Mukhtasar explains it as the prayers at those times; al-Muyassar: remembrance and supplication morning and evening; al-Sa'di: it includes the prescribed prayers, their voluntary prayers and remembrance.",
+          "note": "أُمر → \"commanded\" (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "076-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: adeecidda dembiilaha iyo gaalka",
+          "after": "Digniin: adeecidda dambiilaha iyo gaalka",
+          "note": "dembi → dambi (glossary G67 spelling)"
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "added_interpretation",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa loo sheegay inaanu adeecin dembiile waxa uu dembi ugu yeedhayo, iyo gaal waxa uu gaalnimo ugu yeedhayo. al-Sacdi: kuwa cinaadka ah ee doonaya inay xaqa ka celiyaan.",
+          "after": "Nebiga ﷺ waxaa laga reebay inuu adeeco dambiile waxa uu dambi ugu yeedhayo, iyo gaal waxa uu gaalnimo ugu yeedhayo. al-Sacdi: kuwa cinaadka ah ee doonaya inay isaga leexiyaan.",
+          "note": "نُهي = reebay; al-Sa'di says \"turn him away\", Somali added \"from the truth\". dembi → dambi (glossary G67 spelling)"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told not to obey a sinner in the sin he calls to, nor a disbeliever in the disbelief he calls to. al-Sa'di: those who stubbornly try to turn him away.",
+          "after": "The Prophet ﷺ was prohibited from obeying a sinner in the sin he calls to, or a disbeliever in the disbelief he calls to. al-Sa'di: those who stubbornly try to turn him away.",
+          "note": "نُهي = prohibited (glossary §5); \"told not to\" understated it."
+        }
+      ]
+    },
+    {
+      "claimId": "076-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: jacaylka adduunka iyo ka tagidda Maalinta culus",
+          "after": "Digniin: jacaylka adduunka iyo ka tagidda camalka maalin culus",
+          "note": "Arabic: neglecting work for a heavy Day."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against loving this world and neglecting a heavy Day",
+          "after": "Warning against loving this world and neglecting deeds for a heavy Day",
+          "note": "Arabic: neglecting work for a heavy Day."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mushrikiintu waxay jecel yihiin nolosha adduunka, oo ka tagaan shaqada aakhiro iyo maalin culus. al-Sacdi: waxay ka doorbidaan adduunka oo ku qanacsan yihiin, camalkana way dayacaan.",
+          "after": "Mushrikiintu waxay jecel yihiin nolosha adduunka, oo ka tagaan camalka loogu talagalay maalin culus. al-Sacdi: waxay ka doorbidaan adduunka oo ku qanacsan yihiin, camalkana way dayacaan.",
+          "note": "Garbled phrase fixed to the Arabic (work for a heavy Day)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The idolaters love this worldly life and neglect working for a heavy Day. al-Sa'di: they prefer what is hasty, rest content with it and neglect deeds.",
+          "after": "The polytheists love this worldly life and neglect working for a heavy Day. al-Sa'di: they prefer what is hasty, rest content with it and neglect deeds.",
+          "note": "المشركون → the polytheists (glossary G06)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "076-overview is unresolved (Makkan/Madinan question in the audit record); Somali and English state \"Madinan\" exactly as the Arabic does and were not made firmer."
+  ]
+}

@@ -1,7 +1,10 @@
 // DEVELOPMENT RESEARCH TOOL — not part of the app (Phase 11 audit).
 // Finds Arabic content text that repeats Quranic wording. The verse text is
-// taken from the { … } segments that al-Sa'di quotes in the cached Tafsir
-// (tool/research/cache/{S}_saadi.txt); the app never contains it. Words are
+// taken from the { … } and ( … ) segments that al-Sa'di and Ibn Kathir quote
+// in the cached Tafsir (tool/research/cache/{S}_saadi.txt and
+// {S}_ibn-kathir.txt); the app never contains it. Phase 12 added Ibn Kathir
+// and parentheses: al-Sa'di's braces alone missed many verse runs, because he
+// often splits a verse into short quoted pieces. Words are
 // compared without diacritics and with common letter variants unified.
 //
 //   dart run tool/research/verse_overlap.dart [minWords] [surah...]
@@ -18,13 +21,17 @@ void main(List<String> args) {
   for (var n = 1; n <= 114; n++) {
     if (only.isNotEmpty && !only.contains(n)) continue;
     final id = n.toString().padLeft(3, '0');
-    final cache = File('tool/research/cache/${n}_saadi.txt');
-    if (!cache.existsSync()) continue;
+    final caches = [
+      for (final source in ['saadi', 'ibn-kathir'])
+        File('tool/research/cache/${n}_$source.txt'),
+    ].where((f) => f.existsSync()).toList();
+    if (caches.isEmpty) continue;
     final verses = <List<String>>[
-      for (final m in RegExp(
-        r'\{([^}]*)\}',
-      ).allMatches(cache.readAsStringSync()))
-        words(m[1]!),
+      for (final cache in caches)
+        for (final m in RegExp(
+          r'[({]([^(){}]*)[)}]',
+        ).allMatches(cache.readAsStringSync()))
+          words(m[1]!),
     ];
     final grams = <String>{};
     for (final v in verses) {

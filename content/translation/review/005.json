@@ -1,0 +1,491 @@
+{
+  "surah": 5,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "005-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Ma'idah is a Madinan Surah. It opens with the command to fulfil covenants and sets out lawful and forbidden food, the rules of ihram, purification for prayer, justice even towards enemies, and judging by what Allah revealed. It recalls the covenants of the Children of Israel and the Christians, the two sons of Adam, wine and gambling, expiation for oaths, and the story of the table spread for Isa. The selected teachings are not a complete list.",
+          "after": "Al-Ma'idah is a Madinan Surah. It opens with the command to fulfil covenants and sets out lawful and forbidden food, the rules of ihram, purification for prayer, justice even towards enemies, and judging by what Allah revealed. It recalls the covenants of the Children of Israel and the Christians, the two sons of Adam, wine and gambling, expiation for oaths, and the story of the table spread for Jesus. The selected teachings are not a complete list.",
+          "note": "English prophet names per glossary §1."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Al-Maa'idah waa suurad Madani ah. Waxay ku bilaabantaa amarka oofinta ballamada, waxayna caddaynaysaa cuntada xalaasha iyo xaaraanta, xukunnada ixraamka, daahirnimada salaadda, caddaaladda xataa cadowga, iyo xukumidda waxa Alle soo dejiyey. Waxay ka sheekaynaysaa ballamadii Banii Israa'iil iyo Nasaarada, labadii wiil ee Aadam, khamriga iyo khamaarka, kafaaradda dhaarta, iyo qisadii miiska (al-maa'idah) ee Ciise. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Maa'idah waa suurad Madani ah. Waxay ku bilaabantaa amarka oofinta ballamada, waxayna caddaynaysaa cuntada xalaasha iyo xaaraanta, xukunnada ixraamka, daahirnimada salaadda, caddaaladda xataa xagga cadowga, iyo xukumidda waxa Alle soo dejiyey. Waxay ka sheekaynaysaa ballamadii Banii Israa'iil iyo Nasaarada, labadii wiil ee Aadam, khamriga iyo khamaarka, kafaaradda dhaarta, iyo qisadii miiska (al-maa'idah) ee Ciise. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Missing relational word (\"towards\")."
+        }
+      ]
+    },
+    {
+      "claimId": "005-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "005-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Cooperating in righteousness and piety",
+          "after": "Cooperating in righteousness and mindfulness of Allah",
+          "note": "التقوى → mindfulness of Allah (G62), not piety."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to help one another in righteousness and piety, and to be mindful of Allah.",
+          "after": "Believers are commanded to help one another in righteousness and mindfulness of Allah (taqwa), and to be mindful of Allah.",
+          "note": "التقوى → mindfulness of Allah (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "005-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ka hor salaadda, qofka aan daahirka ahayn waa inuu wuduu' qaato; qofka janaabada qaba waa inuu qubaysto; marka biyo la waayo ama la isticmaali waayo waxaa la sameeyaa tayammum ciid nadiif ah.",
+          "after": "Ka hor salaadda, qofka aan daahirka ahayn wuxuu qaataa wuduu'; qofka janaabada qaba wuu qubaystaa; qofkii aan biyo helin ama aan isticmaali karin wuxuu tayammum ku sameeyaa ciid nadiif ah.",
+          "note": "Arabic is descriptive (يتوضأ، يغتسل، يتيمم); Somali \"waa inuu\" was firmer than the Arabic wording. Also \"who cannot use it\" now attached to the person as in the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "005-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Caddaalad xataa marka cadow la necebyahay",
+          "after": "Caddaalad xataa qofka aad necebtahay",
+          "note": "Closer to the Arabic (من تبغضه)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay Alle dartiis u taagnaadaan oo si caddaalad ah u markhaati furaan; nacaybka qoom kale yaanu ku riixin caddaalad-darro, maxaa yeelay caddaaladdu waa u dhowdahay taqwada.",
+          "after": "Mu'miniinta waxaa la faray inay Alle dartiis u taagnaadaan oo si caddaalad ah u markhaati furaan; nacaybka qoom kale yaanu ku riixin caddaalad-darro, maxaa yeelay caddaaladdu waxay u dhowdahay taqwada.",
+          "note": "Verb construction."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to stand firm for Allah and testify with justice, and not to let hatred of a people lead them to injustice; justice is nearer to piety.",
+          "after": "Believers are commanded to stand firm for Allah and testify with justice, and not to let hatred of a people lead them to injustice; justice is nearer to mindfulness of Allah.",
+          "note": "التقوى (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "005-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mindfulness and seeking nearness to Allah",
+          "after": "Mindfulness of Allah and seeking nearness to Him",
+          "note": "Object of mindfulness missing."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan, una dhowaadaan adeecitaankiisa, kuna dadaalaan jidkiisa si ay u liibaanaan.",
+          "after": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan, kuna dhowaadaan adeecitaankiisa, kuna dadaalaan jidkiisa si ay u liibaanaan.",
+          "note": "\"through obedience\" needs \"ku\"."
+        }
+      ]
+    },
+    {
+      "claimId": "005-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "005-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dhaarta la ula jeedo ee la jebiyo waxaa kafaaro u ah quudinta toban masaakiin, ama dharkooda, ama xorayn addoon; haddii aan la helin, saddex maalmood ayaa la soomaa. Dhaarta aan ula jeedo lagu xisaabin.",
+          "after": "Dhaarta la ula jeedo ee la jebiyo waxaa kafaaro u ah quudinta toban masaakiin, ama dharkooda, ama xorayn addoon; haddii aan la helin, saddex maalmood ayaa la soomaa. Dhaarta aan loola jeedin laguma xisaabiyo.",
+          "note": "Ungrammatical negative."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares 2 runs of 5 and 6 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "005-c08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Hagaajinta nafta iyo amar-bil-macruuf",
+          "after": "Hagaajinta nafta iyo faridda wanaagga",
+          "note": "G70 term."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay naftooda hagaajiyaan; qofka lumay ma dhibi karo haddii ay hanuunsan yihiin — hanuunkaasna waxaa ka mid ah farista wanaagga iyo reebista xumaha.",
+          "after": "Mu'miniinta waxaa la faray inay naftooda hagaajiyaan; qofka lumay ma dhibi karo haddii ay hanuunsan yihiin — hanuunkaasna waxaa ka mid ah faridda wanaagga iyo reebidda xumaanta.",
+          "note": "G70 term."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to take care of their own souls; those who stray cannot harm them if they are guided — and being guided includes enjoining good and forbidding evil.",
+          "after": "Believers are commanded to reform themselves; those who stray cannot harm them if they are guided — and being guided includes enjoining good and forbidding evil.",
+          "note": "إصلاح أنفسهم = reforming themselves."
+        }
+      ]
+    },
+    {
+      "claimId": "005-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay xalaaleeyaan xurmooyinka Alle — sida waxa ixraamka iyo Xaramka laga reebay — iyo inay isku kaalmeeyaan dambiga iyo xadgudubka.",
+          "after": "Mu'miniinta waxaa laga reebay inay xalaaleeyaan xurmooyinka Alle — sida waxa ixraamka iyo Xaramka laga reebay — iyo inay isku kaalmeeyaan dambiga iyo xadgudubka.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "005-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "005-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "005-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Reebista isbahaysiga ka dhan ah mu'miniinta",
+          "after": "Reebista in Yahuudda iyo Nasaarada laga dhigto awliyo",
+          "note": "Somali title replaced the Arabic subject with al-Muyassar's restriction."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay Yahuudda iyo Nasaarada ka dhigtaan awliyo iyo xulafo ay u gargaaraan — al-Muyassar: ka dhan ah mu'miniinta.",
+          "after": "Mu'miniinta waxaa laga reebay inay Yahuudda iyo Nasaarada ka dhigtaan awliyo iyo xulafo ay u gargaaraan; al-Muyassar wuxuu reebkan ku xaddiday in loo gargaaro iyaga oo ka dhan ah mu'miniinta.",
+          "note": "Telegraphic attribution rewritten as a sentence; نُهي → laga reebay."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are forbidden to take Jews and Christians as allies and confederates — al-Muyassar specifies: as supporters against the believers.",
+          "after": "Believers are forbidden to take Jews and Christians as allies and confederates; al-Muyassar limits this to supporting them against the believers.",
+          "note": "Telegraphic attribution rewritten as a sentence (قيّده)."
+        }
+      ]
+    },
+    {
+      "claimId": "005-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay naftooda ka xarrimaan cuntada, cabbitaanka iyo guurka xalaasha ah iyagoo cibaado u arka, iyo inay xadgudbaan xuduudda Alle.",
+          "after": "Mu'miniinta waxaa laga reebay inay naftooda ka xarrimaan cuntada, cabbitaanka iyo guurka xalaasha ah iyagoo adduunka ka fogaanaya ama cibaado u arka, iyo inay xadgudbaan xuduudda Alle.",
+          "note": "تزهدًا (asceticism) was missing; نُهي → laga reebay."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are forbidden to deny themselves lawful food, drink and marriage as a form of devotion, and to transgress Allah's limits.",
+          "after": "Believers are forbidden to deny themselves lawful food, drink and marriage as asceticism or a form of devotion, and to transgress Allah's limits.",
+          "note": "تزهدًا was missing."
+        }
+      ]
+    },
+    {
+      "claimId": "005-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Khamriga, khamaarka, taagaha iyo fallaadhaha faalka",
+          "after": "Ka fogaanshaha khamriga, khamaarka, dhagxaanta loo gawraco iyo fallaadhaha faalka",
+          "note": "Title lacked the instruction to avoid (اجتناب); term for الأنصاب aligned with the explanation."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic title shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares 2 runs of 9 and 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "005-p07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay weyddiiyaan waxyaabo aan loo baahnayn oo haddii la caddeeyo dhib ku keeni lahaa.",
+          "after": "Mu'miniinta waxaa laga reebay inay weyddiiyaan waxyaabo aan loo baahnayn oo haddii la caddeeyo dhib ku keeni lahaa.",
+          "note": "نُهي → laga reebay (glossary §5)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are forbidden to ask about things they do not need which, if disclosed, would burden them.",
+          "after": "Believers are forbidden to ask about things they do not need which, if disclosed, would distress them.",
+          "note": "تسؤهم = distress."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "الخمر is rendered \"wine\" in the English overview and \"intoxicants\" in 005-p06; both are defensible, but the glossary has no entry. Left for the glossary owner."
+  ]
+}

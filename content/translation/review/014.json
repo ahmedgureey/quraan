@@ -1,0 +1,228 @@
+{
+  "surah": 14,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "014-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Ibraahiim waxay sheegaysaa in Kitaabka loo soo dejiyey si dadka looga saaro gaalnimada, jahliga iyo baadida loona geeyo iimaanka, cilmiga iyo hanuunka. Waxay xusuusinaysaa Muuse iyo qoomkiisa iyo in shukrigu kordhiyo nicmada, iyo halgankii rasuullada iyo qoomamkooda. Waxay masaal ka dhigtay erayga wanaagsan (tawxiidka) geed wanaagsan, waxayna sheegaysaa doodda Shaydaanka maalinta qiyaame iyo baryooyinka Ibraahiim ee Makka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ibraahiim waxay sheegaysaa in Kitaabka loo soo dejiyey si dadka looga saaro gaalnimada, jahliga iyo baadida loona geeyo iimaanka, cilmiga iyo hanuunka. Waxay xusuusinaysaa Muuse iyo qoomkiisa iyo in shukrigu kordhiyo nicmada, iyo halgankii rasuullada iyo qoomamkooda. Waxay masaal ka dhigtay erayga wanaagsan (tawxiidka) geed wanaagsan, waxayna sheegaysaa khudbadda Shaydaanka ee Maalinta Qiyaamaha iyo baryooyinkii Ibraahiim ee Makka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "خطبة = speech, not 'argument'; Maalinta Qiyaamaha (G31)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ibrahim explains that the Book was sent to bring people out of disbelief, ignorance and misguidance into faith, knowledge and guidance. It recalls Musa and his people and that gratitude increases blessings, the struggle of the messengers with their nations, the parable of the good word (the word of tawhid) as a good tree, Satan's speech on the Day of Judgement, and Ibrahim's prayers for Makkah. The selected teachings are not a complete list.",
+          "after": "Ibrahim explains that the Book was sent to bring people out of disbelief, ignorance and misguidance into faith, knowledge and guidance. It recalls Moses and his people and that gratitude increases blessings, the struggle of the messengers with their nations, the parable of the good word (the word of tawheed) as a good tree, Satan's speech on the Day of Resurrection, and Abraham's prayers for Makkah. The selected teachings are not a complete list.",
+          "note": "يوم القيامة → Day of Resurrection; tawheed spelling (G04); glossary names Moses, Abraham (Surah name kept)."
+        }
+      ]
+    },
+    {
+      "claimId": "014-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "014-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "014-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Erayga tawxiidka — \"Laa ilaaha illallaah\" — waa sida geed timireed oo xididdadiisu dhulka ku adag yihiin laamahiisuna cirka u kaceen, midhaha wanaagsanna joogto u bixiya.",
+          "after": "Erayga tawxiidka — \"Laa ilaaha illallaah\" — waa sida geed wanaagsan oo ah geedka timirta, oo xididdadiisu dhulka ku adag yihiin laamahiisuna cirka u kaceen, midhihiisana joogto u bixiya.",
+          "note": "Restored 'good tree'; 'good fruit' adjective was not in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The word of tawhid — \"there is no god but Allah\" — is like a good tree, the date palm, firmly rooted with branches reaching the sky, giving its fruit constantly.",
+          "after": "The word of tawheed — \"there is no god but Allah\" — is like a good tree, the date palm, firmly rooted with branches reaching the sky, giving its fruit constantly.",
+          "note": "Spelling per G04."
+        }
+      ]
+    },
+    {
+      "claimId": "014-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "014-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology",
+            "style",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ibrahim's prayer: kept from idols, and prayer in one's offspring",
+          "after": "Abraham's supplication: being kept from idols, and prayer established among his offspring",
+          "note": "دعاء = supplication (G57), not to be confused with salah; Abraham per glossary; clearer wording."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ibraahiim wuxuu Rabbigiis ka baryay in Makka laga dhigo magaalo amaan ah, in isaga iyo carruurtiisa laga fogeeyo caabudidda sanamyada, iyo inay noqdaan kuwa salaadda ooga.",
+          "after": "Ibraahiim wuxuu Rabbigiis ka baryay in Makka laga dhigo magaalo amaan ah, in isaga iyo carruurtiisa laga fogeeyo caabudidda sanamyada, iyo in isaga iyo farcankiisa laga dhigo kuwa salaadda ooga.",
+          "note": "Arabic: him and his offspring (ذريته), not only 'they'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ibrahim asked his Lord to make Makkah a safe land, to keep him and his sons away from worshipping idols, and to make him and his offspring establish prayer.",
+          "after": "Abraham asked his Lord to make Makkah a safe land, to keep him and his sons away from worshipping idols, and to make him and his offspring establish prayer.",
+          "note": "Glossary §1."
+        }
+      ]
+    },
+    {
+      "claimId": "014-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "014-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Maalinta qiyaame Shaydaanku wuxuu odhan doonaa: Alle ballan run ah ayuu idin siiyey wuuna idiinku oofiyey, anna ballan been ah ayaan idin siiyey kumana oofin; awood aan idinku qasbo inaad i raacdaan ma lahayn, ee naftiinna canaanta.",
+          "after": "Maalinta Qiyaamaha Shaydaanku wuxuu odhan doonaa: Alle ballan run ah ayuu idin siiyey wuuna idiinku oofiyey, anna ballan been ah ayaan idin siiyey kumana oofin; awood aan idinku qasbo inaad i raacdaan ma lahayn, ee naftiinna canaanta.",
+          "note": "G31."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "On the Day of Judgement Satan will say: Allah promised you truly and fulfilled it, while I promised you falsely and did not keep it; I had no power to force you to follow me, so blame yourselves.",
+          "after": "On the Day of Resurrection Satan will say: Allah promised you truly and fulfilled it, while I promised you falsely and did not keep it; I had no power to force you to follow me, so blame yourselves.",
+          "note": "يوم القيامة → Day of Resurrection (G31)."
+        }
+      ]
+    },
+    {
+      "claimId": "014-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle ma halmaamo camalka dulmiilayaasha; wuxuu dib u dhigaa ciqaabtooda maalin indhuhu ka kor istaagi doonaan.",
+          "after": "Alle ma halmaamo camalka dulmiilayaasha, ee wuu og yahay; wuxuu keliya dib ugu dhigaa ciqaabtooda Maalinta Qiyaamaha, maalinta indhuhu kor u fiirsan doonaan iyagoo ka naxsan cabsida waxa ay arkaan.",
+          "note": "Restored 'He knows them', 'Day of Resurrection' and 'from the terror of what they see'."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

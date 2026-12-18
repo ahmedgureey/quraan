@@ -1,0 +1,378 @@
+{
+  "surah": 18,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "018-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Kahf waa suurad Makki ah. Waxay ammaanaysaa Alle oo soo dejiyey Kitaab toosan, waxayna ka sheekaynaysaa afar qiso: dhallinyaradii godka, ninkii labada beerood lahaa, Muuse iyo Al-Khadir, iyo Dul-Qarnayn. Waxay caddaynaysaa in qurxinta dhulku imtixaan tahay, in camallada wanaagsani hadhaan, iyo in qofka rajeeya abaalmarinta Rabbigiis marka uu la kulmo uu sameeyo camal shareecada waafaqsan, Alle keligiisna caabudo isagoo aan shariig la yeelin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Kahf waa suurad Makki ah. Waxay ammaanaysaa Alle oo soo dejiyey Kitaab toosan, waxayna ka sheekaynaysaa afar qiso: dhallinyaradii godka, ninkii labada beerood lahaa, Muuse iyo Al-Khadir, iyo Dul-Qarnayn. Waxay caddaynaysaa in qurxinta dhulku imtixaan tahay, in camallada wanaagsan ee hadhaa ay khayr badan yihiin, iyo in qofka rajeeya abaalmarinta Rabbigiis marka uu la kulmo uu sameeyo camal shareecada waafaqsan, Alle keligiisna caabudo isagoo aan shariig la yeelin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic says lasting good deeds are better (خير); 'better' was missing."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "intensity_change",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Al-Kahf is a Makkan Surah. It praises Allah for sending down an upright Book and tells four stories: the youths of the cave, the owner of the two gardens, Musa and al-Khadir, and Dhul-Qarnayn. It shows that the adornment of the earth is a test, that lasting good deeds are better, and that whoever hopes for their Lord's reward on meeting Him should do deeds that accord with His law and worship Him alone without partners. The selected teachings are not a complete list.",
+          "after": "Al-Kahf is a Makkan Surah. It praises Allah for sending down an upright Book and tells four stories: the youths of the cave, the owner of the two gardens, Moses and al-Khadir, and Dhul-Qarnayn. It shows that the adornment of the earth is a test, that lasting good deeds are better, and that whoever hopes for their Lord's reward on meeting Him must do deeds that accord with His law and worship Him alone without partners. The selected teachings are not a complete list.",
+          "note": "فعليه = it is incumbent (must), not 'should'; Moses per glossary."
+        }
+      ]
+    },
+    {
+      "claimId": "018-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Whoever hopes for their Lord's reward on meeting Him should do deeds in accordance with the Shari'a and devote worship to Allah alone, associating no partner with Him.",
+          "after": "Whoever hopes for their Lord's reward on meeting Him must do deeds in accordance with His law and devote worship to Allah alone, associating no partner with Him.",
+          "note": "فعليه = must, not 'should'; شرعه = His law."
+        }
+      ]
+    },
+    {
+      "claimId": "018-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waxaa la reebay in la yidhaahdo \"berri waan samayn doonaa\" iyadoo aan lagu xidhin mashiiadda Alle — \"In shaa Allaah\". al-Sacdi: in kasta oo Nebiga ﷺ loo jeediyey, khitaabku waa guud.",
+          "after": "Waxaa la reebay in qofku yidhaahdo \"berri waan samayn doonaa\" isagoo aan ku xidhin mashiiadda Alle; al-Sacdi wuxuu sheegay in khitaabku guud u yahay dhammaan kuwa diinta lagu waajibiyey.",
+          "note": "The Arabic has no 'In shaa Allaah' formula and no mention of the Prophet ﷺ; al-Sa'di's remark is only that the address is general."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation",
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "One should not say \"I will do this tomorrow\" without tying it to Allah's will — \"in sha' Allah\". al-Sa'di: though addressed to the Prophet ﷺ, the address is general.",
+          "after": "It is prohibited to say \"I will do this tomorrow\" without tying it to Allah's will; al-Sa'di says the address is general to all who are accountable.",
+          "note": "نُهي = prohibited, not 'should not'; removed the added formula and the added 'addressed to the Prophet ﷺ'."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Item is explicit_command, but the Arabic explanation is worded as a prohibition (نُهي). Translations follow the Arabic; scholar to decide the type or wording."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 7 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "018-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "018-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Hantida iyo carruurtu waa qurxinta nolosha adduunka, camallada wanaagsan ee hadhana ayaa ka khayr badan abaal iyo rajo ahaanba.",
+          "after": "Hantida iyo carruurtu waxay qurxiyaan nolosha adduunka, laakiin camallada wanaagsan ee waara ayaa abaal ahaan ka khayr badan, waana waxa ugu wanaagsan ee wax laga rajeeyo.",
+          "note": "Read as a translation of the verse; now a paraphrase."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Wealth and children are the adornment of worldly life, but lasting good deeds are better in reward and better in hope.",
+          "after": "Wealth and children adorn worldly life, but good deeds that endure bring a better reward and are the better thing to hope for.",
+          "note": "Read as a translation of the verse; now a paraphrase."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic reproduces the verse's wording (wealth and children ... lasting good deeds better in reward and hope) almost verbatim; verse_overlap.dart reports 0 because al-Sa'di's quoted segments differ. Not changed (rule 2); editor to paraphrase."
+        }
+      ]
+    },
+    {
+      "claimId": "018-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: qurxinta dhulku waa imtixaan",
+          "after": "Digniin: ku khiyaamoobidda qurxinta dhulka",
+          "note": "Arabic title: warning against being deceived by the earth's adornment."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning: the earth's adornment is a test",
+          "after": "Warning against being deceived by the earth's adornment",
+          "note": "Arabic title: التحذير من الاغترار بزينة الأرض."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu ka dhigay waxa dhulka korkiisa ah qurxin si uu u imtixaamo kuwa camal ahaan ugu wanaagsan.",
+          "after": "Alle wuxuu ka dhigay waxa dhulka korkiisa ah qurxin u ah si uu dadka ugu imtixaamo midkooda camal ahaan ugu wanaagsan.",
+          "note": "Old text: 'to test those who are best'; Arabic: to test which of them is best."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah made what is on the earth an adornment to test who is best in deeds.",
+          "after": "Allah made what is on the earth an adornment for it, to test people as to which of them is best in deeds.",
+          "note": "Closer to the Arabic."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "018-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ha addeecin qofka qalbigiisu mashquulsan yahay",
+          "after": "Ha adeecin qofka qalbigiisu gaaflan yahay",
+          "note": "addeecin → adeecin; غافل = heedless."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa loo diiday inuu addeeco qofka qalbigiisa laga dhigay mid ka mashquulsan xusidda Alle, hawadiisana raacay.",
+          "after": "Nebiga ﷺ waxaa loo diiday inuu adeeco qofka Alle qalbigiisa ka dhigay mid ka gaaflan xusiddiisa, hawadiisana raacay.",
+          "note": "Arabic names Allah as the one who made the heart heedless (أغفل الله قلبه); spelling adeeco."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is forbidden to obey one whose heart has been made heedless of Allah's remembrance and who follows his desires.",
+          "after": "The Prophet ﷺ is forbidden to obey one whose heart Allah has made heedless of His remembrance and who follows his desires.",
+          "note": "Arabic names Allah as the agent (أغفل الله قلبه)."
+        }
+      ]
+    },
+    {
+      "claimId": "018-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ibliis wuu ka baxay addeecidda Rabbigiis; sidee dadku isaga iyo farcankiisa ugu yeelanayaan saaxiibbo ay addeecaan beddelka Alle, iyagoo cadowgooda ah?",
+          "after": "Ibliis wuu ka baxay adeecidda Rabbigiis; sidee dadku isaga iyo farcankiisa ugu yeelanayaan saaxiibbo ay adeecaan halkii ay Alle adeeci lahaayeen, iyagoo cadowgooda ah?",
+          "note": "addeec- → adeec-; 'beddelka Alle' → clearer clause."
+        }
+      ]
+    },
+    {
+      "claimId": "018-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "018-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa camal ahaan ugu khasaaraha badan waa kuwa dadaalkoodu adduunka ku lumay iyagoo moodaya inay wanaag samaynayaan, oo beeniyey aayadaha Rabbigood iyo la kulankiisa.",
+          "after": "Kuwa camal ahaan ugu khasaaraha badan waa kuwa dadaalkoodu adduunka ku lumay iyagoo moodaya inay wanaag samaynayaan, oo ka gaaloobay aayadaha tilmaamaya kelinimada Rabbigood iyo la kulankiisa.",
+          "note": "Restored 'signs indicating His oneness'; كفروا = disbelieved, not 'denied'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Those who lose most in their deeds are those whose effort in this life is wasted while they think they are doing well — those who disbelieved in the signs of their Lord's oneness and in meeting Him.",
+          "after": "Those who lose most in their deeds are those whose effort in this life is wasted while they think they are doing well — those who disbelieved in the signs pointing to their Lord's oneness and in meeting Him.",
+          "note": "Closer to الآيات الدالة على توحيد ربهم."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

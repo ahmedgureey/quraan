@@ -1,0 +1,291 @@
+{
+  "surah": 74,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "074-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Al-Muddaththir waa suurad Makki ah. Waxay ku bilaabanaysaa amarro Nebiga ﷺ loogu jeediyey: inuu dadka u digo, Rabbigiis weyneeyo, nafsaddiisa iyo dharkiisa daahiriyo, sanamyada ka fogaado oo samro. Waxay ka warramaysaa nin ka hor yimid Qur'aanka, Naarta Saqar, in naf kastaa ku xidhan tahay waxay kasbatay, iyo sababaha ay dembiilayaashu sheegeen ee ay Naarta ku galeen. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Muddaththir waa suurad Makki ah. Waxay ku bilaabanaysaa amarro Nebiga ﷺ loogu jeediyey: inuu dadka u digo, Rabbigiis weyneeyo, nafsaddiisa iyo dharkiisa daahiriyo, sanamyada ka fogaado oo samro. Waxay ka warramaysaa nin ka hor yimid Qur'aanka, Naarta Saqar, in naf kastaa ku xidhan tahay waxay kasbatay, iyo sababaha ay dambiilayaashu sheegeen ee ay Naarta ku galeen. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "dembi → dambi (glossary G67 spelling)"
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Muddaththir is a Makkan Surah. It opens with commands to the Prophet ﷺ to warn, magnify his Lord, purify himself and his garments, shun idols and be patient. It describes a man who opposed the Qur'an, the Fire of Saqar, that every soul is held by what it earned, and the reasons the guilty give for entering the Fire. The selected teachings are not a complete list.",
+          "after": "Al-Muddaththir is a Makkan Surah. It opens with commands to the Prophet ﷺ to warn, magnify his Lord, purify himself and his garments, shun idols and be patient. It describes a man who opposed the Quran, the Fire of Saqar, that every soul is held by what it earned, and the reasons the guilty give for entering the Fire. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran"
+        }
+      ]
+    },
+    {
+      "claimId": "074-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu kaco oo dadka uga digo cadaabka Alle, Rabbigiisna weyneeyo. al-Sacdi: weynee tawxiidka, ujeeddada digniintaadana ka dhig wejiga Alle.",
+          "after": "Nebiga ﷺ waxaa la faray inuu kaco oo dadka uga digo cadaabka Alle, Rabbigiisna weyneeyo. al-Sacdi: ku weynee tawxiidka, ujeeddada digniintaadana ka dhig wejiga Alle.",
+          "note": "Arabic: magnify Him through tawheed; Somali said \"magnify tawheed\"."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to rise and warn people of Allah's punishment and to magnify his Lord. al-Sa'di: magnify Him through His oneness and make your aim in warning the face of Allah.",
+          "after": "The Prophet ﷺ is commanded to rise and warn people of Allah's punishment and to magnify his Lord. al-Sa'di: magnify Him through His oneness and make your aim in warning the face of Allah.",
+          "note": "أُمر → \"commanded\" (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "074-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray daahirin. al-Mukhtasar: nafsaddaada dembiyada ka daahiri, dharkaagana najaasada; al-Muyassar: dharka najaasada ka daahiri, daahirnimada muuqataa waa dhammaystirka daahirnimada gudaha; al-Sacdi: waxay suurtowdaa in loola jeedo camalka oo dhan.",
+          "after": "Nebiga ﷺ waxaa la faray daahirin. al-Mukhtasar: nafsaddaada dambiyada ka daahiri, dharkaagana najaasada; al-Muyassar: daahirnimada muuqataa waxay ka mid tahay dhammaystirka daahirnimada gudaha; al-Sacdi: waxay suurtowdaa in loola jeedo camalka oo dhan.",
+          "note": "Removed a clause the Arabic does not attribute to al-Muyassar; من تمام = part of completing. dembi → dambi (glossary G67 spelling)"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to purify. al-Mukhtasar: purify yourself of sins and your garments of impurities; al-Muyassar: outward purity completes inner purity; al-Sa'di: \"garments\" may mean all of one's deeds.",
+          "after": "The Prophet ﷺ is commanded to purify. al-Mukhtasar: purify yourself of sins and your garments of impurities; al-Muyassar: outward purity completes inner purity; al-Sa'di: \"garments\" may mean all of one's deeds.",
+          "note": "أُمر → \"commanded\" (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "074-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu ka fogaado cibaadada sanamyada. al-Muyassar: iyo camallada shirkiga oo dhan; al-Sacdi: waxay suurtowdaa inay ka mid tahay ka tagidda dembiyada yar iyo waaweynba.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ka fogaado cibaadada sanamyada. al-Muyassar: iyo camallada shirkiga oo dhan; al-Sacdi: waxay suurtowdaa inay ka mid tahay ka tagidda dambiyada yar iyo waaweynba.",
+          "note": "dembi → dambi (glossary G67 spelling)"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to keep away from the worship of idols. al-Muyassar: and all acts of shirk; al-Sa'di: it may also mean all evil deeds, small and great.",
+          "after": "The Prophet ﷺ is commanded to keep away from the worship of idols. al-Muyassar: and all acts of shirk; al-Sa'di: it may also mean all evil deeds, small and great.",
+          "note": "أُمر → \"commanded\" (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "074-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to be patient for his Lord. al-Mukhtasar: with the harm he meets; al-Muyassar: in keeping the commands and prohibitions; al-Sa'di: seek reward through patience, intending Allah's face.",
+          "after": "The Prophet ﷺ is commanded to be patient for his Lord. al-Mukhtasar: with the harm he meets; al-Muyassar: in keeping the commands and prohibitions; al-Sa'di: seek reward through patience, intending Allah's face.",
+          "note": "أُمر → \"commanded\" (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "074-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle waa ka mudan in laga cabsado oo waa dambi dhaafe",
+          "after": "Alle waa ka mudan in laga cabsado iyo inuu dambi-dhaafo",
+          "note": "Arabic: worthy to forgive; parallel structure."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah is worthy of being feared and of forgiving",
+          "after": "Allah is worthy of mindfulness (taqwa) and of forgiving",
+          "note": "يُتّقى is taqwa, not fear (glossary G62)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qur'aanku waa waano; qofkii doona wuu ku waantoobaa. Alle waa kan mudan in laga cabsado oo amarradiisa la fuliyo, waana kan mudan inuu u dambi dhaafo addoomihiisa marka ay toobad keenaan.",
+          "after": "Qur'aanku waa waano; qofkii doona wuu ku waantoobaa. Alle waa kan mudan in laga cabsado oo amarradiisa la fuliyo, reebabkiisana laga fogaado, waana kan mudan inuu u dambi-dhaafo addoomihiisa marka ay toobad keenaan.",
+          "note": "Restored \"avoiding His prohibitions\" (اجتناب نواهيه). dambi dhaaf → dambi-dhaaf (glossary G67)"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Qur'an is a reminder; whoever wills takes heed. Allah is worthy of being feared by obeying His commands and avoiding what He forbids, and worthy of forgiving His servants' sins when they repent.",
+          "after": "The Quran is a reminder; whoever wills takes heed. Allah is worthy of mindfulness (taqwa), shown by obeying His commands and avoiding what He forbids, and worthy of forgiving His servants' sins when they repent.",
+          "note": "يُتقى → mindfulness (taqwa). Qur'an → Quran"
+        }
+      ]
+    },
+    {
+      "claimId": "074-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "mistranslation",
+            "spelling"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Dembiilayaasha Naarta ku jira waxay sheegeen inaanay tukan jirin, miskiinka quudin jirin, la hadli jireen dadka baadilka ah, oo Maalinta Jasada beenin jireen ilaa geeridu u timid. al-Sacdi: daacadnimo Alle uma lahayn, wax tarna uma lahayn abuurka u baahan.",
+          "after": "Dambiilayaasha Naarta ku jira waxay sheegeen inaanay tukan jirin, miskiinka quudin jirin, baadilka ku dhex dhacsanaan jireen iyagoo la jira dadkiisa, oo Maalinta Abaal-marinta beenin jireen ilaa geeridu u timid. al-Sacdi: daacadnimo Alle uma lahayn, wax tarna uma lahayn abuurka u baahan.",
+          "note": "يخوضون في الباطل = plunged into falsehood with its people (not \"talked with\"); يوم الجزاء → Maalinta Abaal-marinta. dembi → dambi (glossary G67 spelling)"
+        }
+      ]
+    },
+    {
+      "claimId": "074-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "074-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The idolaters are asked what turned them away from the Qur'an and its admonitions, likened to wild donkeys fleeing a lion. al-Sa'di: turning aside, heedless of it.",
+          "after": "The polytheists are asked what turned them away from the Quran and its admonitions, likened to wild donkeys fleeing a lion. al-Sa'di: turning aside, heedless of it.",
+          "note": "المشركون → the polytheists (glossary G06). Qur'an → Quran"
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

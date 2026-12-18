@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "018",
   "number": 18,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 110,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Al-Kahf waa suurad Makki ah. Waxay ammaanaysaa Alle oo soo dejiyey Kitaab toosan, waxayna ka sheekaynaysaa afar qiso: dhallinyaradii godka, ninkii labada beerood lahaa, Muuse iyo Al-Khadir, iyo Dul-Qarnayn. Waxay caddaynaysaa in qurxinta dhulku imtixaan tahay, in camallada wanaagsani hadhaan, iyo in qofka rajeeya abaalmarinta Rabbigiis marka uu la kulmo uu sameeyo camal shareecada waafaqsan, Alle keligiisna caabudo isagoo aan shariig la yeelin. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Al-Kahf waa suurad Makki ah. Waxay ammaanaysaa Alle oo soo dejiyey Kitaab toosan, waxayna ka sheekaynaysaa afar qiso: dhallinyaradii godka, ninkii labada beerood lahaa, Muuse iyo Al-Khadir, iyo Dul-Qarnayn. Waxay caddaynaysaa in qurxinta dhulku imtixaan tahay, in camallada wanaagsan ee hadhaa ay khayr badan yihiin, iyo in qofka rajeeya abaalmarinta Rabbigiis marka uu la kulmo uu sameeyo camal shareecada waafaqsan, Alle keligiisna caabudo isagoo aan shariig la yeelin. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الكهف سورة مكية. تحمد الله على إنزال الكتاب القيم، وتقص أربع قصص: أصحاب الكهف، وصاحب الجنتين، وموسى والخضر، وذا القرنين، وتبيّن أن زينة الأرض ابتلاء، وأن الباقيات الصالحات خير، وأن من يرجو ثواب ربه يوم لقائه فعليه بالعمل الموافق لشرعه، وإخلاص العبادة لله وحده دون شريك. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Al-Kahf is a Makkan Surah. It praises Allah for sending down an upright Book and tells four stories: the youths of the cave, the owner of the two gardens, Musa and al-Khadir, and Dhul-Qarnayn. It shows that the adornment of the earth is a test, that lasting good deeds are better, and that whoever hopes for their Lord's reward on meeting Him should do deeds that accord with His law and worship Him alone without partners. The selected teachings are not a complete list."
+      "en": "Al-Kahf is a Makkan Surah. It praises Allah for sending down an upright Book and tells four stories: the youths of the cave, the owner of the two gardens, Moses and al-Khadir, and Dhul-Qarnayn. It shows that the adornment of the earth is a test, that lasting good deeds are better, and that whoever hopes for their Lord's reward on meeting Him must do deeds that accord with His law and worship Him alone without partners. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -146,7 +146,7 @@
       "explanation": {
         "so": "Qofkii rajeeya abaalmarinta Rabbigiis marka uu la kulmo ha sameeyo camal shareecada waafaqsan, cibaadadana Alle keligiis ha u kaliyeeyo, cidna yuusan la wadaajin.",
         "ar": "من كان يرجو ثواب ربه يوم لقائه فعليه أن يعمل عملًا موافقًا لشرعه، وأن يخلص العبادة لله وحده فلا يجعل معه فيها شريكًا.",
-        "en": "Whoever hopes for their Lord's reward on meeting Him should do deeds in accordance with the Shari'a and devote worship to Allah alone, associating no partner with Him."
+        "en": "Whoever hopes for their Lord's reward on meeting Him must do deeds in accordance with His law and devote worship to Allah alone, associating no partner with Him."
       },
       "verses": [
         {
@@ -221,9 +221,9 @@
         "en": "Tie future plans to Allah's will"
       },
       "explanation": {
-        "so": "Waxaa la reebay in la yidhaahdo \"berri waan samayn doonaa\" iyadoo aan lagu xidhin mashiiadda Alle — \"In shaa Allaah\". al-Sacdi: in kasta oo Nebiga ﷺ loo jeediyey, khitaabku waa guud.",
+        "so": "Waxaa la reebay in qofku yidhaahdo \"berri waan samayn doonaa\" isagoo aan ku xidhin mashiiadda Alle; al-Sacdi wuxuu sheegay in khitaabku guud u yahay dhammaan kuwa diinta lagu waajibiyey.",
         "ar": "نُهي أن يقول المرء لشيء: إني فاعل ذلك غدًا إلا أن يعلّقه بمشيئة الله، وقال السعدي: الخطاب عام للمكلفين.",
-        "en": "One should not say \"I will do this tomorrow\" without tying it to Allah's will — \"in sha' Allah\". al-Sa'di: though addressed to the Prophet ﷺ, the address is general."
+        "en": "It is prohibited to say \"I will do this tomorrow\" without tying it to Allah's will; al-Sa'di says the address is general to all who are accountable."
       },
       "verses": [
         {
@@ -391,9 +391,9 @@
         "en": "Lasting good deeds are better"
       },
       "explanation": {
-        "so": "Hantida iyo carruurtu waa qurxinta nolosha adduunka, camallada wanaagsan ee hadhana ayaa ka khayr badan abaal iyo rajo ahaanba.",
+        "so": "Hantida iyo carruurtu waxay qurxiyaan nolosha adduunka, laakiin camallada wanaagsan ee waara ayaa abaal ahaan ka khayr badan, waana waxa ugu wanaagsan ee wax laga rajeeyo.",
         "ar": "المال والبنون زينة الحياة الدنيا، والباقيات الصالحات خير ثوابًا وخير أملًا.",
-        "en": "Wealth and children are the adornment of worldly life, but lasting good deeds are better in reward and better in hope."
+        "en": "Wealth and children adorn worldly life, but good deeds that endure bring a better reward and are the better thing to hope for."
       },
       "verses": [
         {
@@ -465,14 +465,14 @@
       "type": "derived_warning",
       "nature": null,
       "title": {
-        "so": "Digniin: qurxinta dhulku waa imtixaan",
+        "so": "Digniin: ku khiyaamoobidda qurxinta dhulka",
         "ar": "التحذير من الاغترار بزينة الأرض",
-        "en": "Warning: the earth's adornment is a test"
+        "en": "Warning against being deceived by the earth's adornment"
       },
       "explanation": {
-        "so": "Alle wuxuu ka dhigay waxa dhulka korkiisa ah qurxin si uu u imtixaamo kuwa camal ahaan ugu wanaagsan.",
+        "so": "Alle wuxuu ka dhigay waxa dhulka korkiisa ah qurxin u ah si uu dadka ugu imtixaamo midkooda camal ahaan ugu wanaagsan.",
         "ar": "جعل الله ما على الأرض زينة لها ليبلو الناس أيهم أحسن عملًا.",
-        "en": "Allah made what is on the earth an adornment to test who is best in deeds."
+        "en": "Allah made what is on the earth an adornment for it, to test people as to which of them is best in deeds."
       },
       "verses": [
         {
@@ -542,14 +542,14 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Ha addeecin qofka qalbigiisu mashquulsan yahay",
+        "so": "Ha adeecin qofka qalbigiisu gaaflan yahay",
         "ar": "النهي عن طاعة من أغفل الله قلبه",
         "en": "Do not obey one whose heart is heedless"
       },
       "explanation": {
-        "so": "Nebiga ﷺ waxaa loo diiday inuu addeeco qofka qalbigiisa laga dhigay mid ka mashquulsan xusidda Alle, hawadiisana raacay.",
+        "so": "Nebiga ﷺ waxaa loo diiday inuu adeeco qofka Alle qalbigiisa ka dhigay mid ka gaaflan xusiddiisa, hawadiisana raacay.",
         "ar": "نُهي النبي ﷺ عن طاعة من أغفل الله قلبه عن ذكره واتبع هواه.",
-        "en": "The Prophet ﷺ is forbidden to obey one whose heart has been made heedless of Allah's remembrance and who follows his desires."
+        "en": "The Prophet ﷺ is forbidden to obey one whose heart Allah has made heedless of His remembrance and who follows his desires."
       },
       "verses": [
         {
@@ -624,7 +624,7 @@
         "en": "Warning against taking Iblis and his offspring as allies"
       },
       "explanation": {
-        "so": "Ibliis wuu ka baxay addeecidda Rabbigiis; sidee dadku isaga iyo farcankiisa ugu yeelanayaan saaxiibbo ay addeecaan beddelka Alle, iyagoo cadowgooda ah?",
+        "so": "Ibliis wuu ka baxay adeecidda Rabbigiis; sidee dadku isaga iyo farcankiisa ugu yeelanayaan saaxiibbo ay adeecaan halkii ay Alle adeeci lahaayeen, iyagoo cadowgooda ah?",
         "ar": "خرج إبليس عن طاعة ربه، فكيف يتخذه الناس هو وأولاده أولياء يطيعونهم بدل طاعة الله وهم أعداء لهم؟",
         "en": "Iblis departed from obedience to his Lord; how then can people take him and his offspring as allies, obeying them instead of Allah, when they are their enemies?"
       },
@@ -778,9 +778,9 @@
         "en": "Warning about those whose deeds are the greatest loss"
       },
       "explanation": {
-        "so": "Kuwa camal ahaan ugu khasaaraha badan waa kuwa dadaalkoodu adduunka ku lumay iyagoo moodaya inay wanaag samaynayaan, oo beeniyey aayadaha Rabbigood iyo la kulankiisa.",
+        "so": "Kuwa camal ahaan ugu khasaaraha badan waa kuwa dadaalkoodu adduunka ku lumay iyagoo moodaya inay wanaag samaynayaan, oo ka gaaloobay aayadaha tilmaamaya kelinimada Rabbigood iyo la kulankiisa.",
         "ar": "أعظم الناس خسرانًا لأعمالهم من ضاع سعيهم في الدنيا وهم يظنون أنهم محسنون، وهم الذين كفروا بالآيات الدالة على توحيد ربهم، وكفروا بلقائه.",
-        "en": "Those who lose most in their deeds are those whose effort in this life is wasted while they think they are doing well — those who disbelieved in the signs of their Lord's oneness and in meeting Him."
+        "en": "Those who lose most in their deeds are those whose effort in this life is wasted while they think they are doing well — those who disbelieved in the signs pointing to their Lord's oneness and in meeting Him."
       },
       "verses": [
         {
@@ -885,9 +885,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:64f4051c1659cc75"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:64f4051c1659cc75"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:64f4051c1659cc75"
+      }
     },
     "history": []
   }

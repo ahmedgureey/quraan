@@ -1,0 +1,220 @@
+{
+  "surah": 56,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "056-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Al-Waaqicah waa suurad Makki ah. Waxay sheegaysaa dhacdada Qiyaamaha iyo saddexda kooxood ee dadka: kuwa horreeya, ehlu-midigta iyo ehlu-bidixda. Waxay caddayn ka dhigaysaa abuurka aadanaha, beerta, biyaha iyo dabka, waxayna ku dhaaranaysaa in Qur'aanku sharaf leeyahay. Waxay ku dhammaanaysaa xaaladda qofka dhimanaya iyo amar tasbiix. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Waaqicah waa suurad Makki ah. Waxay sheegaysaa dhacdada Qiyaamaha iyo saddexda kooxood ee dadka: kuwa horreeya, dadka midigta iyo dadka bidixda. Waxay caddayn ka dhigaysaa abuurka aadanaha, beerta, biyaha iyo dabka, waxayna ku dhaaranaysaa in Qur'aanku sharaf leeyahay. Waxay ku dhammaanaysaa xaaladda qofka dhimanaya iyo amar tasbiix. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "\"ehlu-\" forms replaced with plain Somali \"dadka\"."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Waqi'ah is a Makkan Surah. It describes the Event and the three groups of people: the foremost, the companions of the right and the companions of the left. It argues from the creation of humans, crops, water and fire, swears to the nobility of the Qur'an, and closes with the dying soul and the command to glorify Allah. The selected teachings are not a complete list.",
+          "after": "Al-Waqi'ah is a Makkan Surah. It describes the Event and the three groups of people: the foremost, the companions of the right and the companions of the left. It argues from the creation of humans, crops, water and fire, swears to the nobility of the Quran, and closes with the dying soul and the command to glorify Allah. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran (glossary T08)"
+        }
+      ]
+    },
+    {
+      "claimId": "056-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Tasbiixda Rabbiga weyn",
+          "after": "Tasbiixa Rabbiga weyn",
+          "note": "G59 form."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu Rabbigiisa weyn ka nazaaheeyo wax aan ku habboonayn. al-Sacdi: oo ku ammaan qalbigaaga, carrabkaaga iyo xubnahaaga.",
+          "after": "Nebiga ﷺ waxaa la faray inuu Rabbigiisa weyn ka nasahnaysiiyo wax aan ku habboonayn. al-Sacdi: oo ku ammaan qalbigaaga, carrabkaaga iyo xubnahaaga.",
+          "note": "\"nazaaheeyo\" is not standard Somali; G59 uses \"nasahnaysiin\"."
+        }
+      ]
+    },
+    {
+      "claimId": "056-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ku shukrinta biyaha macaan",
+          "after": "Ka mahadnaqidda Alle biyaha macaan",
+          "note": "Arabic: شكر الله; Somali title dropped Allah."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Haddii Alle doono wuxuu biyaha ka dhigi lahaa milix aan la cabi karin; dadka waxaa lagu canaantay inaanay ugu shukrin inuu u soo dejiyey biyo macaan.",
+          "after": "Haddii Alle doono wuxuu biyaha ka dhigi lahaa milix aan waxba laga faa'iidin; dadka waxaa lagu canaantay inaanay ugu shukrin inuu u soo dejiyey biyo macaan.",
+          "note": "لا يُنتفع به = of no benefit, not only \"undrinkable\"."
+        }
+      ]
+    },
+    {
+      "claimId": "056-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "056-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dadku waxay ogyihiin sida Alle markii hore u abuuray; waxaa lagu canaantay inaanay ka waanoobin in kan markii hore abuuray uu awood u leeyahay inuu soo celiyo.",
+          "after": "Dadku waxay og yihiin sida Alle markii hore u abuuray; waxaa lagu canaantay inaanay ka waanoobin in kan markii hore abuuray uu awood u leeyahay inuu soo celiyo.",
+          "note": "Two words."
+        }
+      ]
+    },
+    {
+      "claimId": "056-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "People are rebuked for making denial their thanks for His provision. al-Mukhtasar and al-Sa'di: they attribute rain to the stars; al-Muyassar: it rebukes those who take the Qur'an lightly.",
+          "after": "People are rebuked for making denial their thanks for His provision. al-Mukhtasar and al-Sa'di: they attribute rain to the stars; al-Muyassar: it rebukes those who take the Quran lightly.",
+          "note": "Qur'an → Quran (glossary T08)"
+        }
+      ]
+    },
+    {
+      "claimId": "056-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: ku adkaysiga dembiyada waaweyn iyadoo aan toobad la keenin",
+          "after": "Digniin: ku adkaysiga dembiyada waaweyn",
+          "note": "Arabic title has no \"without repentance\"."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against persisting in grave sins without repentance",
+          "after": "Warning against persisting in grave sins",
+          "note": "Arabic title has no \"without repentance\"."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ehlu-bidixda waxaa lagu tilmaamay inay ku adkaysan jireen gaalnimo iyo dembi weyn. al-Muyassar: kamana fikirin toobad; al-Sacdi: toobad ma keenin, ka shallaayeenna ma aanay.",
+          "after": "Dadka bidixda waxaa lagu tilmaamay inay ku adkaysan jireen gaalnimo iyo dembi weyn. al-Muyassar: kamana fikirin toobad; al-Sacdi: toobad ma keenin, ka shallaayeenna ma aanay.",
+          "note": "\"Ehlu-\" form replaced with plain Somali, as in the overview."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

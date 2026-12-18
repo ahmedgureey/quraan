@@ -1,0 +1,440 @@
+{
+  "surah": 23,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "023-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Mu'minun is a Makkan Surah. It opens with the qualities of the successful believers: humility in prayer, turning from idle talk, zakat, guarding chastity, keeping trusts and guarding the prayers. It describes the stages of human creation, the stories of Nuh and other messengers, the splitting of their followers, and those who hasten to good deeds, and closes by stating that people were not created in vain. The selected teachings are not a complete list.",
+          "after": "Al-Mu'minun is a Makkan Surah. It opens with the qualities of the successful believers: humility in prayer, turning from idle talk, zakah, guarding chastity, keeping trusts and guarding the prayers. It describes the stages of human creation, the stories of Noah and other messengers, the splitting of their followers, and those who hasten to good deeds, and closes by stating that people were not created in vain. The selected teachings are not a complete list.",
+          "note": "zakat → zakah (G52) Nuh → Noah (glossary §1)"
+        }
+      ]
+    },
+    {
+      "claimId": "023-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Among the successful believers are those humble in their prayer, hearts freed for it and limbs still. al-Sa'di: describing them urges others to take on these qualities.",
+          "after": "Among the successful believers are those humble in their prayer, their hearts devoted to it and their limbs at rest. al-Sa'di: describing them urges others to take on these qualities.",
+          "note": "Fragment rewritten as natural English."
+        }
+      ]
+    },
+    {
+      "claimId": "023-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Paying zakat and purifying the soul",
+          "after": "Paying zakah and purifying the soul",
+          "note": "zakat → zakah (G52)"
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers pay the zakat of their wealth of every kind and purify their souls of vices.",
+          "after": "Believers pay the zakah of their wealth of every kind and purify their souls of vices.",
+          "note": "zakat → zakah (G52)"
+        }
+      ]
+    },
+    {
+      "claimId": "023-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "023-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "023-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Cun xalaasha wanaagsan oo samee camal wanaagsan",
+          "after": "Cunidda xalaasha wanaagsan iyo samaynta camal wanaagsan",
+          "note": "Arabic title is nominal; imperative removed."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Eat good lawful food and do good deeds",
+          "after": "Eating good, lawful food and doing good deeds",
+          "note": "Arabic title is nominal; the imperative presented a derived item as a direct command to the reader."
+        }
+      ]
+    },
+    {
+      "claimId": "023-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa Rabbigood ka cabsada, aayadihiisa rumeeya, shirkina ka fogaada, wanaag bay sameeyaan iyagoo ka cabsanaya in aan laga aqbalin, waxayna u degdegaan khayrka.",
+          "after": "Kuwa Rabbigood ka cabsada iyagoo iimaan iyo samaan leh, rumeeya aayadaha kitaabkiisa, kaligiis caabuda oo aan waxba la wadaajin, wanaag bay sameeyaan iyagoo ka cabsanaya in aan laga aqbalin, waxayna u degdegaan camallada wanaagsan.",
+          "note": "Same omissions as English."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Those in awe of their Lord, who believe in His signs and associate no one with Him, do good while fearing it may not be accepted, and they hasten to good deeds.",
+          "after": "Those who are in awe of their Lord despite their faith and good deeds, who believe in the verses of His Book and worship Him alone, associating nothing with Him, do good while fearing it may not be accepted from them, and they hasten to good deeds.",
+          "note": "Arabic includes \"despite their faith and excellence\" (مع إيمانهم وإحسانهم), \"verses of His Book\" and affirming His oneness."
+        }
+      ]
+    },
+    {
+      "claimId": "023-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle naf kuma culaysiiyo wax ka badan awooddeeda",
+          "after": "Waajibku wuxuu ku eg yahay awoodda qofka",
+          "note": "Title read as a translation of the verse; now follows the Arabic title."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah burdens no soul beyond its capacity",
+          "after": "Obligation only within one's capacity",
+          "note": "Title read as a translation of the verse; now follows the Arabic title."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle naf kuma waajibiyo wax aanay awoodin, camalladooduna waxay ku qoran yihiin kitaab xaqa sheegaya; cidna lama dulmiyo.",
+          "after": "Alle naf kuma waajibiyo wax aanay awoodin, camalladooduna waxay ku qoran yihiin kitaab xaqa ku marag kaca; cidna lama dulmiyo.",
+          "note": "Arabic يشهد بالحق: bears witness to the truth."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah does not burden any soul beyond what it can do; deeds are recorded in a book that speaks the truth, and no one is wronged.",
+          "after": "Allah does not burden any soul beyond what it can do; deeds are recorded in a record that testifies to the truth, and no one is wronged.",
+          "note": "Arabic يشهد بالحق: bears witness to the truth."
+        }
+      ]
+    },
+    {
+      "claimId": "023-c08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "verse_wording",
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Xumaanta ku celi wanaag",
+          "after": "In xumaanta lagu celiyo wanaag",
+          "note": "Imperative title removed; Arabic title is nominal."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "verse_wording",
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Repel evil with what is better",
+          "after": "Meeting harm with what is better",
+          "note": "Imperative title read as the verse itself; Arabic title is nominal."
+        }
+      ]
+    },
+    {
+      "claimId": "023-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "023-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers guard their chastity from adultery and indecency; whoever seeks beyond what Allah has made lawful has crossed from the lawful to the forbidden.",
+          "after": "Believers guard their chastity from unlawful sexual relations (zina) and indecency; whoever seeks beyond what Allah has made lawful has crossed from the lawful to the forbidden.",
+          "note": "Arabic الزنا covers more than adultery."
+        }
+      ]
+    },
+    {
+      "claimId": "023-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwii raacay rasuullada waxay diintooda u kala qaybiyeen kooxo, koox walbana waxay ku faraxsan tahay waxa ay haysato; al-Muyassar: iyagoo la faray inay midoobaan.",
+          "after": "Kuwii raacay rasuullada waxay diintooda u kala qaybiyeen kooxo, koox walbana waxay ku faraxsan tahay waxa ay haysato; al-Muyassar: kadib markii la faray inay midoobaan.",
+          "note": "Arabic بعدما: after they were commanded."
+        }
+      ]
+    },
+    {
+      "claimId": "023-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style",
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: hanti iyo carruur maaha calaamad khayr",
+          "after": "Digniin: ku khiyaamoobidda hantida iyo carruurta",
+          "note": "Follows the Arabic title; also \"maaha\" spelling."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Warning: wealth and children are not proof of favour",
+          "after": "Warning against being deluded by wealth and children",
+          "note": "Follows the Arabic title (الاغترار)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Gaaladu waxay moodaan in hantida iyo carruurta la siiyey ay tahay khayr loo degdegay, balse waa imtixaan iyo sii-daynta; ma dareemaan.",
+          "after": "Gaaladu waxay moodaan in hantida iyo carruurta la siiyey ay tahay khayr loo degdegay, balse waa imtixaan iyo dabin tartiib ah, iyaguse ma dareemaan.",
+          "note": "Clearer Somali for استدراج."
+        }
+      ]
+    },
+    {
+      "claimId": "023-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuxuu canaantay kuwa u malaynaya in dadka loo abuuray ciyaar — amar, reebban, abaal iyo ciqaab la'aan — oo aan isaga loo soo celinayn.",
+          "after": "Alle wuxuu canaantay kuwa u malaynaya in dadka loo abuuray ciyaar — amar, reebid, abaal iyo ciqaab la'aan — oo aan isaga loo soo celinayn.",
+          "note": "Noun form."
+        }
+      ]
+    },
+    {
+      "claimId": "023-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qofkii Alle la barya ilaah kale xujo uma hayo; xisaabtiisu Rabbigiis ayay u taal, gaaladuna ma liibaanaan.",
+          "after": "Qofkii Alle la caabuda ilaah kale xujo uma hayo; xisaabtiisu Rabbigiis ayay u taal, gaaladuna ma liibaanaan.",
+          "note": "Arabic explanation says عبد (worships)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Whoever calls on another god with Allah has no proof for it; their reckoning is with their Lord, and the disbelievers will not succeed.",
+          "after": "Whoever worships another besides Allah has no proof for it; their reckoning is with their Lord, and the disbelievers will not succeed.",
+          "note": "Arabic explanation says عبد (worships)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "English prophet names changed to the glossary §1 forms (Noah)."
+  ]
+}

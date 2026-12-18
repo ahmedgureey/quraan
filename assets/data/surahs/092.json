@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "092",
   "number": 92,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 21,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
       "so": "Suuradda Al-Layl waa suurad Makki ah. Waxay ku dhaartaa habeenka, maalinta iyo abuurka lab iyo dhaddig, in camalka dadku kala duwan yahay. Kan wax bixiya, Alle ka cabsada, rumeeyana abaalgudka, khayrka ayaa loo fududeeyaa; kan bakhaylo, iska kaafiyo, beeniyana, sharka ayaa loo fududeeyaa. Waxay ka digaysaa Naarta, waxayna ammaanaysaa kan hantidiisa u bixiya wejiga Alle. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الليل سورة مكية. تقسم بالليل والنهار وخلق الذكر والأنثى على أن سعي الناس مختلف؛ فمن أعطى واتقى وصدّق بالجزاء يُسّر للخير، ومن بخل واستغنى وكذّب يُسّر للشر، وتنذر من النار، وتثني على من ينفق ماله ابتغاء وجه الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Al-Layl is a Makkan Surah. It swears by the night, the day and the creation of male and female that people's efforts differ. Whoever gives, fears Allah and affirms the reward is eased towards good; whoever is stingy, thinks himself self-sufficient and denies is eased towards evil. It warns of the Fire and praises the one who spends his wealth seeking Allah's face. The selected teachings are not a complete list."
+      "en": "Al-Layl is a Makkan Surah. It swears by the night, the day and the creation of male and female that people's efforts differ. Whoever gives, is mindful of Allah and affirms the reward is eased towards good; whoever is stingy, thinks himself self-sufficient and denies is eased towards evil. It warns of the Fire and praises the one who spends his wealth seeking Allah's face. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -173,12 +173,12 @@
       "title": {
         "so": "Bixinta, ka cabsiga Alle iyo rumaynta abaalgudka",
         "ar": "العطاء والتقوى والتصديق بالجزاء",
-        "en": "Giving, fearing Allah and affirming the reward"
+        "en": "Giving, mindfulness of Allah and affirming the reward"
       },
       "explanation": {
-        "so": "Kan bixiya waxa ku waajibka ah sida sakada iyo nafaqada, ka dhawrsada waxa Alle reebay, rumeeyana ballanka Alle, Alle wuxuu u fududeeyaa camalka wanaagsan. al-Sacdi: bixintu waxay ka kooban tahay cibaadooyinka maalka iyo jidhka.",
+        "so": "Kan bixiya waxa ku waajibka ah sida sakada, nafaqada iyo kafaaraadka, ka dhawrsada waxa Alle reebay, rumeeyana ballanka Alle, Alle wuxuu u fududeeyaa camalka wanaagsan. al-Sacdi: bixintu waxay ka kooban tahay cibaadooyinka maalka iyo jidhka.",
         "ar": "من بذل ما يلزمه من زكاة ونفقة وكفارة، واتقى ما نهى الله عنه، وصدّق بما وعد الله، يسّر الله له العمل الصالح، وقال السعدي: يدخل في العطاء العبادات المالية والبدنية.",
-        "en": "Whoever gives what is due, such as zakat, maintenance and expiation, guards against what Allah forbade, and affirms Allah's promise, Allah makes good deeds easy for him. al-Sa'di: giving includes acts of worship of wealth and of the body."
+        "en": "Whoever gives what is due, such as zakah, maintenance and expiation, guards against what Allah forbade, and affirms Allah's promise, Allah makes good deeds easy for him. al-Sa'di: giving includes financial and bodily acts of worship."
       },
       "verses": [
         {
@@ -253,9 +253,9 @@
         "en": "Spending for Allah's sake alone"
       },
       "explanation": {
-        "so": "Kan Alle ka cabsada wuxuu hantidiisa u bixiyaa si uu naftiisa u daahiriyo, isagoon u bixin si uu ugu abaal gudo nimco qof kale u galay, wejiga Rabbigiis ee sare oo keliya ayuu doonayaa.",
+        "so": "Qofka ugu taqwada badan wuxuu hantidiisa u bixiyaa si uu dembiyada uga daahirsado, isagoon u bixin si uu ugu abaal gudo nimco qof kale u galay, wejiga Rabbigiis ee sare oo keliya ayuu doonayaa.",
         "ar": "الأتقى ينفق ماله ليتطهر من الذنوب، لا ليكافئ نعمة أسداها إليه أحد، وإنما يريد وجه ربه الأعلى.",
-        "en": "The God-fearing person spends his wealth to purify himself, not to repay a favour someone did him; he seeks only the face of his Most High Lord."
+        "en": "The one most mindful of Allah spends his wealth to purify himself of sins, not to repay a favour someone did him; he seeks only the face of his Most High Lord."
       },
       "verses": [
         {
@@ -329,7 +329,7 @@
       "title": {
         "so": "Digniin: bakhaylnimada iyo iska kaafinta Alle",
         "ar": "التحذير من البخل والاستغناء عن الله",
-        "en": "Warning against stinginess and acting self-sufficient before Allah"
+        "en": "Warning against stinginess and feeling no need of Allah"
       },
       "explanation": {
         "so": "Kan ku bakhaylo waxa ku waajibka ah, isku kaafiya hantidiisa oo aan Alle fadligiisa weydiisan, beeniyana ballanka Alle, sharka ayaa loo fududeeyaa, hantidiisuna waxba uma taro marka uu halaagsamo. al-Sacdi: wuxuu ka tagay cibaadada Alle, ma uusan arag baahida uu u qabo Rabbigiis.",
@@ -423,9 +423,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:06290e39103d8fcc"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:06290e39103d8fcc"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:06290e39103d8fcc"
+      }
     },
     "history": []
   }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "002",
   "number": 2,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "madani",
   "ayahCount": 286,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
       "so": "Suuradda Al-Baqarah waa suurad Madani ah oo maaddooyin badan ka hadasha. Waxay ku bilaabantaa in Qur'aanku hanuun u yahay kuwa Alle ka cabsada, waxayna sifaynaysaa mu'miniinta, gaalada iyo munaafiqiinta, waxayna dadka oo dhan ugu yeeraysaa inay Alle keligiis caabudaan. Waxay xusuusinaysaa qisadii Aadam, taariikhda Banii Israa'iil iyo ballamadii laga qaaday, iyo Ibraahiim oo dhisay Kacbada, kadibna beddelidda qiblada.\n\nWaxay mu'miniinta u dejinaysaa xukunno badan — cibaadada sida soonka iyo xajka, qisaaska iyo dardaaranka, guurka, furriinka iyo nafaqada, iyo macaamilka lacagta, oo ay ku jiraan xaaraantinimada ribada iyo qoridda deynta — waxayna ku dhammaanaysaa iimaanka iyo baryada Rasuulka iyo mu'miniinta. Casharrada hoos lagu doortay waa qaar ka mid ah kuwa ugu muhiimsan; ma aha liis dhammaystiran oo ah wax kasta oo suuradda ku jira.",
       "ar": "سورة البقرة سورة مدنية متعددة الموضوعات. تبدأ ببيان أن القرآن هدى للمتقين، وتصف المؤمنين والكافرين والمنافقين، وتدعو الناس جميعًا إلى عبادة الله وحده. وتذكّر بقصة آدم، وبأحوال بني إسرائيل وما أُخذ عليهم من المواثيق، وبإبراهيم وبنائه الكعبة، ثم بتحويل القبلة.\n\nوتشرع للمؤمنين أحكامًا كثيرة: في العبادات كالصيام والحج، وفي القصاص والوصية، والنكاح والطلاق والنفقة، وفي المعاملات المالية ومنها تحريم الربا وكتابة الدين، وتُختم بإيمان الرسول والمؤمنين ودعائهم. والتعاليم المختارة هنا نماذج من أهمها، وليست حصرًا لكل ما في السورة.",
-      "en": "Al-Baqarah is a Madinan Surah with many subjects. It opens by describing the Quran as guidance for the God-fearing, describes believers, disbelievers and hypocrites, and calls all people to worship Allah alone. It recalls Adam, the history of the Children of Israel and the covenants taken from them, and Ibrahim's building of the Kaaba, followed by the change of the qibla.\n\nIt lays down many rulings for the believers — on worship such as fasting and Hajj, on retaliation and bequests, on marriage, divorce and maintenance, and on financial dealings, including the prohibition of riba and the recording of debts — and it closes with the faith and supplication of the Messenger and the believers. The teachings selected below are some of the most important; they are not a complete list of everything in the Surah."
+      "en": "Al-Baqarah is a Madinan Surah with many subjects. It opens by describing the Quran as guidance for those mindful of Allah, describes believers, disbelievers and hypocrites, and calls all people to worship Allah alone. It recalls Adam, the history of the Children of Israel and the covenants taken from them, and Abraham's building of the Kaaba, followed by the change of the qibla.\n\nIt lays down many rulings for the believers — on worship such as fasting and Hajj, on retaliation and bequests, on marriage, divorce and maintenance, and on financial dealings, including the prohibition of riba and the recording of debts — and it closes with the faith and supplication of the Messenger and the believers. The teachings selected below are some of the most important; they are not a complete list of everything in the Surah."
     },
     "references": [
       {
@@ -223,7 +223,7 @@
       "explanation": {
         "so": "Mu'miniinta waxaa la faray inay salaadda u tukadaan si dhammaystiran oo sax ah, sakada waajibka ahna siiyaan kuwa xaqa u leh. Khayr kasta oo ay hor u dirsadaan, abaalkiisa ayay Alle agtiisa ka helayaan.",
         "ar": "أُمر المؤمنون بأداء الصلاة تامة على وجهها الصحيح، وإخراج الزكاة المفروضة إلى مستحقيها، وكل خير يقدمونه يجدون ثوابه عند الله.",
-        "en": "Believers are commanded to perform the prayer completely and correctly and to pay the obligatory zakah to those entitled to it. Every good they send ahead, they will find its reward with Allah."
+        "en": "Believers are commanded to perform the prayer completely and correctly and to pay the obligatory zakah to those entitled to it. They will find with Allah the reward of every good they send ahead."
       },
       "verses": [
         {
@@ -302,7 +302,7 @@
       "explanation": {
         "so": "Mu'miniinta waxaa la faray inay caddeeyaan iimaankooda Alle, Qur'aanka iyo waxa loo soo dejiyey Ibraahiim, Muuse, Ciise iyo nebiyada kale oo dhan, iyagoon kala soocin midkoodna, oo ay Alle keligiis u hoggaansamaan.",
         "ar": "أُمر المؤمنون أن يعلنوا إيمانهم بالله وبالقرآن وبما أُنزل على إبراهيم وموسى وعيسى وسائر الأنبياء، لا يفرّقون بين أحد منهم، وأن يكونوا منقادين لله وحده.",
-        "en": "Believers are commanded to declare their faith in Allah, in the Quran and in what was revealed to Ibrahim, Musa, 'Isa and all the prophets, making no distinction between any of them, and to submit to Allah alone."
+        "en": "Believers are commanded to declare their faith in Allah, in the Quran and in what was revealed to Abraham, Moses, Jesus and all the prophets, making no distinction between any of them, and to submit to Allah alone."
       },
       "verses": [
         {
@@ -628,7 +628,7 @@
       "explanation": {
         "so": "Alle wuxuu mu'miniinta faray inay qaataan dhammaan shareecooyinka Islaamka, waxba ka dhaafin, oo aanay qaar qaadan qaarna ka tegin.",
         "ar": "أمر الله المؤمنين أن يأخذوا بجميع شرائع الإسلام ولا يتركوا منها شيئًا، فلا يؤمنوا ببعض ويتركوا بعضًا.",
-        "en": "Allah commands the believers to take up all of Islam's teachings and leave none of them, not accepting some and abandoning others."
+        "en": "Allah commands the believers to take up all the laws of Islam and leave none of them, not accepting some and abandoning others."
       },
       "verses": [
         {
@@ -853,7 +853,7 @@
       "explanation": {
         "so": "Alle wuxuu mu'miniinta faray inay wax ka bixiyaan xoolaha xalaasha ah ee wanaagsan ee uu siiyey, ka hor Maalinta Qiyaamaha oo aan lahayn ganacsi iyo saaxiibtinimo wax tarta, iyo inay bixiyaan kan wanaagsan ee aanay bixin kan xun.",
         "ar": "أمر الله المؤمنين أن ينفقوا مما رزقهم من المال الحلال الطيب قبل يوم القيامة الذي لا بيع فيه ولا صداقة تنفع، وأن يقصدوا الطيب لا الرديء.",
-        "en": "Allah commands the believers to spend from the lawful, good wealth He has provided, before the Day of Judgement, when there is no trade and no friendship that helps, and to give from the good, not the worthless."
+        "en": "Allah commands the believers to spend from the lawful, good wealth He has provided, before the Day of Resurrection, when there is no trade and no friendship that helps, and to give from the good, not the worthless."
       },
       "verses": [
         {
@@ -980,7 +980,7 @@
         "en": "Recording deferred debts in writing"
       },
       "explanation": {
-        "so": "Marka mu'miniintu is deyntaan muddo go'an, waxay si caddaalad ah u qoraan: deynlahu wuu yeeriyaa isagoon waxba ka dhimin (ama wakiilkiisu haddii uusan awoodin), waxaana markhaati ka ah laba nin — ama nin iyo laba haween. Tani waxay ilaalisaa xuquuqda waxayna ka hortagtaa khilaafka. Tafsiirradu waxay ku kala duwan yihiin in amarka qoridda uu yahay waajib ama hanuun la jecel yahay.",
+        "so": "Marka mu'miniintu is deyntaan muddo go'an, waxay si caddaalad ah u qoraan: qofka deynta qabaa wuu yeeriyaa waxa lagu leeyahay isagoon waxba ka dhimin (ama waliyigiisu haddii uusan awoodin), waxaana markhaati ka ah laba nin — ama nin iyo laba haween. Tani waxay ilaalisaa xuquuqda waxayna ka hortagtaa khilaafka. Tafsiirradu waxay ku kala duwan yihiin in amarka qoridda uu yahay waajib ama hanuun la jecel yahay.",
         "ar": "إذا تعامل المؤمنون بدين إلى أجل محدد كتبوه بالعدل، ويملي المدين ما عليه دون نقص أو يملي عنه وليّه إن عجز، ويُشهدون عليه رجلين أو رجلًا وامرأتين؛ حفظًا للحقوق ودفعًا للنزاع. وتختلف التفاسير في الأمر بالكتابة: هل هو للوجوب أم للإرشاد والندب.",
         "en": "When believers take on a debt for a fixed term, they write it down fairly: the debtor dictates without reducing anything (or a guardian does so for one unable to), and two men — or one man and two women — witness it. This protects rights and prevents disputes. The commentaries differ on whether the instruction to write is obligatory or a recommended guidance."
       },
@@ -1078,9 +1078,9 @@
         "en": "Warning against hypocrisy"
       },
       "explanation": {
-        "so": "Suuraddu waxay sifaynaysaa munaafiqiinta, kuwa muujiya iimaan oo qariya gaalnimo, una malaynaya inay khiyaanaynayaan Alle iyo mu'miniinta iyagoo khiyaanaynaya naftooda oo keliya. Waxay ka digaysaa cudurka shakiga iyo beenta ee qalbiga, kaas oo leh cadaab xanuun badan.",
+        "so": "Suuraddu waxay sifaynaysaa munaafiqiinta, kuwa muujiya iimaan oo qariya gaalnimo, una malaynaya inay khiyaanaynayaan Alle iyo mu'miniinta iyagoo khiyaanaynaya naftooda oo keliya. Waxay ka digaysaa cudurka qalbiga ee shakiga iyo beenta; munaafiqiintuna waxay mudan yihiin cadaab xanuun badan.",
         "ar": "تصف السورة المنافقين الذين يُظهرون الإيمان ويُبطنون الكفر، ويظنون أنهم يخادعون الله والمؤمنين وإنما يخدعون أنفسهم، وتحذّر من مرض القلوب بالشك والكذب، ولهم عذاب أليم.",
-        "en": "The Surah describes hypocrites, who show faith while hiding disbelief and think they deceive Allah and the believers while deceiving only themselves. It warns against the disease of doubt and lying in the heart, for which there is a painful punishment."
+        "en": "The Surah describes hypocrites, who show faith while hiding disbelief and think they deceive Allah and the believers while deceiving only themselves. It warns against the disease of doubt and lying in the heart, and the hypocrites will have a painful punishment."
       },
       "verses": [
         {
@@ -1155,7 +1155,7 @@
         "en": "Do not set up partners with Allah"
       },
       "explanation": {
-        "so": "Alle wuxuu dadka u diiday inay u yeelaan shariigyo ama wax la mid ah cibaadada, iyagoo og inuu Isaga keligiis yahay kan abuura, kan risiqa, kan cibaadada xaqa u leh.",
+        "so": "Alle wuxuu dadka ka reebay inay cibaadada ugu yeelaan shariigyo iyo wax la mid ah, iyagoo og inuu Isaga keligiis yahay kan wax abuura, kan wax arzuqa, kana mudan cibaadada.",
         "ar": "نهى الله الناس أن يجعلوا له شركاء ونظراء في العبادة، وهم يعلمون أنه وحده الخالق الرازق المستحق للعبادة.",
         "en": "Allah forbids people to set up partners or equals to Him in worship, while they know that He alone creates, provides and deserves worship."
       },
@@ -1234,7 +1234,7 @@
       "explanation": {
         "so": "Suuraddu waxay ugu goodisay kuwa qariya caddaymaha iyo hanuunka Alle soo dejiyey, kadib markii uu dadka u caddeeyey, in laga fogeeyo naxariistiisa — marka laga reebo kuwa toobad keena, wax hagaajiya oo caddeeya waxay qarin jireen; Alle toobaddooda wuu aqbalaa.",
         "ar": "توعّدت السورة الذين يُخفون ما أنزل الله من البينات والهدى بعد أن بيّنه للناس بالطرد من رحمته، إلا من تاب وأصلح وبيّن ما كتمه، فإن الله يتوب عليه.",
-        "en": "The Surah warns those who hide the clear proofs and guidance Allah revealed, after He made them clear to people, that they are cast out of His mercy — except those who repent, set things right and make known what they hid; Allah accepts their repentance."
+        "en": "The Surah threatens those who hide the clear proofs and guidance Allah revealed, after He made them clear to people, with being cast out of His mercy — except those who repent, set things right and make known what they hid; Allah accepts their repentance."
       },
       "verses": [
         {
@@ -1403,9 +1403,9 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Cuntooyinka xaaraanta ah",
+        "so": "Xaaraantinimada bakhtiga, dhiigga, hilibka doofaarka iyo wixii loo gawracay cid aan Alle ahayn",
         "ar": "تحريم الميتة والدم ولحم الخنزير وما ذُبح لغير الله",
-        "en": "Forbidden foods"
+        "en": "Carrion, blood, pork and what is slaughtered for other than Allah are forbidden"
       },
       "explanation": {
         "so": "Alle wuxuu xarrimay bakhtiga aan si sharci ah loo gawracin, dhiigga daadanaya, hilibka doofaarka, iyo wixii lagu gawracay magac aan ahayn Alle. Qofkii baahi daran ku qasabto inuu wax ka cuno, isagoon ka badin inta baahidu tahay, dambi ma saarna.",
@@ -1596,7 +1596,7 @@
         "en": "Do not take a wife back in order to harm her"
       },
       "explanation": {
-        "so": "Alle wuxuu ragga u diiday inay xaasaskooda furriinka kadib dib ugu celiyaan iyagoo ula jeeda inay dhibaateeyaan oo xuquuqdooda ku xadgudbaan, sidii jaahiliyadda la samayn jiray. Kii sidaas sameeya naftiisa ayuu dulmiyey.",
+        "so": "Alle wuxuu ragga ka reebay inay xaasaskooda furriinka kadib dib ugu celiyaan iyagoo ula jeeda inay dhibaateeyaan oo xuquuqdooda ku xadgudbaan, sidii jaahiliyadda la samayn jiray. Kii sidaas sameeya naftiisa ayuu dulmiyey.",
         "ar": "نهى الله الأزواج أن يراجعوا زوجاتهم بعد الطلاق بقصد الإضرار بهن والاعتداء على حقوقهن، كما كان يُفعل في الجاهلية، ومن صنع ذلك كان هو الظالم لنفسه.",
         "en": "Allah forbids husbands to take back their wives after divorce with the intention of harming them and violating their rights, as was done in the pre-Islamic era. Whoever does so wrongs himself."
       },
@@ -1687,12 +1687,12 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Reebista in sadaqada lagu baabi'iyo faan iyo dhib",
+        "so": "Reebista in sadaqada lagu baabi'iyo ku-xusuusin iyo dhib",
         "ar": "النهي عن إبطال الصدقة بالمنّ والأذى",
         "en": "Do not cancel charity with reminders or hurt"
       },
       "explanation": {
-        "so": "Alle wuxuu mu'miniinta u diiday inay abaalka sadaqadooda ku baabi'iyaan inay qofka la siiyey ku faanaan ama dhibaateeyaan; taasi waxay u egtahay qofka wax u bixiya in dadku arkaan, kaas oo abaalkiisu lumo.",
+        "so": "Alle wuxuu mu'miniinta ka reebay inay abaalka sadaqadooda ku baabi'iyaan inay qofka la siiyey ku xusuusiyaan wanaagga ay u galeen ama dhibaateeyaan; taasi waxay u egtahay qofka wax u bixiya in dadku arkaan, kaas oo abaalkiisu lumo.",
         "ar": "نهى الله المؤمنين أن يُبطلوا ثواب صدقاتهم بالمنّ على من أعطوه أو إيذائه، فذلك يشبه حال من ينفق رياءً فيذهب ثواب عمله.",
         "en": "Allah forbids the believers to cancel the reward of their charity by reminding the recipient of it or hurting them; this resembles one who spends to be seen by people, whose reward is lost."
       },
@@ -1932,7 +1932,7 @@
         "en": "Do not conceal testimony"
       },
       "explanation": {
-        "so": "Alle wuxuu reebay qarinta markhaatiga: qofkii goob joog ka ahaa macaamil waa inuu markhaatigiisa bixiyaa haddii deynlahu dafiro waxa lagu leeyahay. Kii qariya qalbigiisu waa dambiile.",
+        "so": "Alle wuxuu reebay qarinta markhaatiga: qofkii goob joog ka ahaa macaamil waa inuu markhaatigiisa bixiyaa haddii qofka deynta qabaa dafiro waxa lagu leeyahay. Kii qariya qalbigiisu waa dambiile.",
         "ar": "نهى الله عن كتمان الشهادة، فمن شهد معاملة وأنكر المدين ما عليه فعليه أن يؤدي شهادته، ومن كتمها فقلبه آثم.",
         "en": "Allah forbids concealing testimony: whoever witnessed a transaction must give their testimony if the debtor denies what they owe. Whoever conceals it has a sinful heart."
       },
@@ -2007,9 +2007,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:bd197eecb8f3467e"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:bd197eecb8f3467e"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:bd197eecb8f3467e"
+      }
     },
     "history": []
   }

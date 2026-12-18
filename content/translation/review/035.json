@@ -1,0 +1,330 @@
+{
+  "surah": 35,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "035-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation",
+            "style",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Faadir waa suurad Makki ah. Waxay ku bilaabanaysaa ammaanta Alle ee abuuray samooyinka iyo dhulka, waxayna dadka xusuusinaysaa nimcooyinka Alle, kana digaysaa khiyaanada adduunka iyo shaydaanka. Waxay soo bandhigaysaa calaamooyinka abuurka, baahida dadku u qabaan Alle, in aanu qofna dembi qof kale qaadi doonin, ammaanta kuwa Qur'aanka akhriya oo salaadda ooga, iyo dulqaadka Alle ee ciqaabta dib u dhiga. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Faadir waa suurad Makki ah. Waxay ku bilaabantaa ammaanta Alle ee abuuray samooyinka iyo dhulka, waxayna dadka xusuusisaa nimcooyinka Alle, kana digtaa khiyaanada adduunka iyo shaydaanka. Waxay soo bandhigtaa calaamooyinka abuurka, baahida dadku u qabaan Alle, iyo in aanu qofna dambi qof kale qaadi doonin. Waxay ammaantaa kuwa Kitaabka akhriya oo salaadda ooga, waxayna ku dhammaataa dulqaadka Alle iyo sida uu u siiyo muhlad. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic says الكتاب (the Book), not 'Qur'aanka'; إمهاله = granting respite; dembi → dambi."
+        }
+      ]
+    },
+    {
+      "claimId": "035-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Dadka waxaa la faray inay xusuustaan nimcada Alle ee ay ku qanacsan yihiin qalbiga, ku ammaanaan carrabka, kuna adeecaan addimada; ma jiro abuure kale oo rizqi siiya.",
+          "after": "Dadka waxaa la faray inay xusuustaan nimcada Alle ee korkooda ah: iyagoo qalbiga ku qiraya, carrabka ku ammaanaya, addimadana ku adeecaya; maxaa yeelay ma jiro abuure kale oo iyaga rizqi siiya.",
+          "note": "'ku qanacsan yihiin' means 'are content with'; Arabic says acknowledging it in the heart (اعترافًا بالقلب)."
+        }
+      ]
+    },
+    {
+      "claimId": "035-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "035-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qofkii doonaya sharaf adduun iyo aakhiro ha ka raadsado Alle, maadaama sharafta oo dhami isaga tahay, lagana helo adeecitaankiisa; hadalka wanaagsan ayaa u kora, camalka wanaagsanna kor buu u qaadaa. al-Muyassar: qofkii makhluuq ku sharaf raadsada Alle ayaa dulleeya.",
+          "after": "Qofkii doonaya sharaf adduunka ama aakhirada ha ka raadsado Alle, maadaama sharafta oo dhami isaga tahay, lagana helo oo keliya adeecitaankiisa; hadalka wanaagsan ayaa u kora, camalka wanaagsanna kor buu u qaadaa. al-Muyassar: qofkii makhluuq ku sharaf raadsada Alle ayaa dulleeya.",
+          "note": "Restored 'only' (لا تنال إلا بطاعته) and 'or' between this world and the next."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 6 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "035-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Akhriska Qur'aanka, salaadda iyo bixinta",
+          "after": "Akhriska Kitaabka, oogidda salaadda iyo bixinta",
+          "note": "Arabic says الكتاب (the Book) and إقامة الصلاة (establishing the prayer)."
+        }
+      ]
+    },
+    {
+      "claimId": "035-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Cilmigu wuxuu keenaa cabsida Alle",
+          "after": "Aqoonta Alle waxay keentaa ka cabsashadiisa",
+          "note": "Arabic: knowledge of Allah (العلم بالله), not knowledge in general."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle waxaa si dhab ah uga cabsada kuwa garanaya sifooyinkiisa, sharcigiisa iyo calaamooyinka awoodiisa.",
+          "after": "Alle wuxuu caddeeyey in kuwa si dhab ah uga cabsada ay yihiin uun kuwa isaga garanaya, maadaama ay yaqaanaan sifooyinkiisa, sharcigiisa iyo calaamooyinka awoodiisa.",
+          "note": "Restored the restriction 'only' (إنما) and 'those who know Him'."
+        }
+      ]
+    },
+    {
+      "claimId": "035-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "035-c07",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ummadda Qur'aanka la dhaxalsiiyey waxay u qaybsan yihiin: mid naftiisa dulmiya, mid dhexdhexaad ah oo waajibaadka fuliya, iyo mid khayrka ku hormara Alle idankiis; tanina waa fadliga weyn.",
+          "after": "Alle wuxuu caddeeyey in kuwa ummaddan ka mid ah ee Kitaabka la dhaxalsiiyey ay u qaybsan yihiin: qaar naftooda dulmiya, qaar dhexdhexaad ah oo waajibaadka fuliya, iyo qaar khayrka ku hormara Alle idankiis; tanina waa fadliga weyn.",
+          "note": "Arabic: those of this community given the Book (الكتاب), not 'the community given the Qur'aan'."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares 2 runs of 4 and 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "035-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "035-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qofka shaydaanku u qurxiyey camalkiisa xun oo wanaag u arkay isku mid ma aha qofka Alle hanuuniyey.",
+          "after": "Alle wuxuu caddeeyey in qofka shaydaanku u qurxiyey camalkiisa xun oo wanaag u arkay aanu la mid ahayn qofka Alle hanuuniyey oo xaqa xaq u arkay.",
+          "note": "Restored 'so he sees the truth as truth' (فرأى الحق حقًا)."
+        }
+      ]
+    },
+    {
+      "claimId": "035-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Qof kastaa dembigiisa ayuu ka masuul yahay",
+          "after": "Qof kastaa dambigiisa ayuu ka masuul yahay",
+          "note": "Glossary: dembi→dambi."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Qof kasta dembigiisa ayuu qaadaa; qofka dembiyadu cuslaadeen haddii uu cid u yeedho inay wax ka qaaddo, waxba lagama qaado, xataa haddii uu qaraabo dhow yahay.",
+          "after": "Qof kasta dambigiisa ayuu qaadaa; qofka dambiyadu cuslaadeen haddii uu cid u yeedho inay wax ka qaaddo, waxba lagama qaado, xataa haddii uu qaraabo dhow yahay.",
+          "note": "Glossary: dembi→dambi."
+        }
+      ]
+    },
+    {
+      "claimId": "035-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Gaaladii Quraysh waxay si adag ugu dhaarteen in haddii digniin-bixiye u yimaado ay ka toosnaan doonaan kana xaq raacsanaan doonaan umadaha kale, balse markuu u yimid xaqa ayay ka sii fogaadeen. Alle wuxuu caddeeyay in dhaartoodu aanay ka imaan ujeeddo wanaagsan ee ay ahayd kibir iyo khiyaano, dhagarta xunna ay ku dhacdo kuwa sameeya oo keliya.",
+          "after": "Gaaladii Quraysh waxay si adag ugu dhaarteen in haddii rasuul digniin bixiya u yimaado ay ka toosnaan doonaan kana xaq raacsanaan doonaan umadaha kale, balse markuu u yimid xaqa ayay ka sii fogaadeen. Alle wuxuu caddeeyey in dhaartoodu aanay ka imaan ujeeddo wanaagsan, balse ay ahayd kibir iyo khiyaano, iyo in dhagarta xumi ay ku dhacdo oo keliya kuwa sameeya.",
+          "note": "Arabic says 'a warning messenger' (رسول منذر); fixed 'ee ay ahayd' grammar."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The disbelievers of Quraysh swore firm oaths that if a warner came to them they would be more upright than other nations, yet when he came they only turned further from the truth. Allah makes clear that their oaths came not from good intent but from arrogance and deception, and that evil scheming only engulfs those who devise it.",
+          "after": "The disbelievers of Quraysh swore firm oaths that if a messenger came to warn them they would be more upright and more faithful to the truth than other nations, yet when he came they only turned further from the truth. Allah makes clear that their oaths came not from good intent but from arrogance and deception, and that evil scheming only engulfs those who devise it.",
+          "note": "Restored 'messenger' and 'following the truth' (واتباعًا للحق)."
+        }
+      ]
+    },
+    {
+      "claimId": "035-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style",
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ehlu-naarku waxay weydiisan doonaan in la soo saaro si ay wanaag u sameeyaan; waxaa la xusuusin doonaa in la siiyey cimri ku filan oo ay waano ku qaataan, digaaguna u yimid.",
+          "after": "Dadka Naarta waxay u qayli doonaan in la soo saaro si ay wanaag u sameeyaan; waxaa la xusuusin doonaa in la siiyey cimri ku filan oo ay waano ku qaataan, iyo in digniin-bixiyuhu u yimid.",
+          "note": "'Ehlu-naarku' (Arabic calque) → 'Dadka Naarta'; يستغيث = cry for help; 'digaaguna' is not standard Somali."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

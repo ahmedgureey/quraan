@@ -74,8 +74,8 @@ void main() {
       expect(s.status, VerificationStatus.verified);
       expect(s.verification.reviewedBy, 'R-01');
       expect(
-        s.verification.translations[AppLanguage.so],
-        VerificationStatus.verified,
+        s.verification.translations[AppLanguage.so]!.status,
+        TranslationStatus.approved,
       );
     });
 

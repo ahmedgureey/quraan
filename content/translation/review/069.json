@@ -1,0 +1,244 @@
+{
+  "surah": 69,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "069-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Xaaqqah waa suurad Makki ah. Waxay sharraxaysaa Qiyaamaha xaqa ah iyo ummadihii beeniyey ee la halaagay: Thamuud, Caad, Fircoon iyo qowmkii Luud, iyo daadkii. Waxay sharraxaysaa afuufidda suurka, qofka buuggiisa midigta lagu siiyo iyo kan bidixda lagu siiyo, iyo sababta ciqaabta. Waxay ku dhammaanaysaa in Qur'aanku yahay hadalka Alle, waano u ah kuwa taqwada leh, iyo amar tasbiix. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Xaaqqah waa suurad Makki ah. Waxay sharraxaysaa Qiyaamaha xaqa ah iyo ummadihii beeniyey ee la halaagay: Thamuud, Caad, Fircoon iyo magaalooyinkii la rogay, iyo daadkii. Waxay sharraxaysaa afuufidda suurka, qofka buuggiisa midigta lagu siiyo iyo kan bidixda lagu siiyo, iyo sababta ciqaabta. Waxay ku dhammaanaysaa in Qur'aanku yahay hadalka Alle, waano u ah kuwa taqwada leh, iyo amar tasbiix. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "المؤتفكات = the overturned cities; naming Lot's people adds an identification the Arabic does not make."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Haqqah is a Makkan Surah. It describes the inevitable Hour and the destroyed nations who denied: Thamud, 'Ad, Pharaoh and the overturned cities, and the Flood. It describes the blowing of the Horn, the one given his record in the right hand and the one given it in the left, and the cause of punishment. It closes with the Qur'an as Allah's word and a reminder for the God-fearing, and a command to glorify. The selected teachings are not a complete list.",
+          "after": "Al-Haqqah is a Makkan Surah. It describes the Resurrection as a certain reality and the destroyed nations who denied: Thamud, 'Ad, Pharaoh and the overturned cities, and the Flood. It describes the blowing of the Horn, the one given his record in the right hand and the one given it in the left, and the cause of punishment. It closes with the Quran as Allah's word and a reminder for those mindful of Allah, and a command to glorify. The selected teachings are not a complete list.",
+          "note": "القيامة → Resurrection; المتقين → mindful of Allah (G62); Quran (T08)."
+        }
+      ]
+    },
+    {
+      "claimId": "069-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qofka buuggiisa midigta lagu siiyo wuxuu leeyahay: adduunka ayaan ku hubay inaan la kulmi doono xisaabtayda. al-Muyassar: sidaas darteed ayuu iimaan iyo camal wanaagsan ugu diyaargaroobay; al-Sacdi: rumaynta soo bixidda iyo u diyaargarowga.",
+          "after": "Qofka buuggiisa midigta lagu siiyo wuxuu leeyahay: adduunka ayaan ku hubay inaan la kulmi doono abaalkayga. al-Muyassar: sidaas darteed ayuu iimaan iyo camal wanaagsan ugu diyaargaroobay; al-Sacdi: rumaynta soo bixidda iyo u diyaargarowga.",
+          "note": "جزائي = recompense, not 'xisaab'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The one given his record in his right hand says: I was certain I would meet my account. al-Muyassar: so he prepared for it with faith and good deeds; al-Sa'di: belief in the resurrection and preparing for it.",
+          "after": "The one given his record in his right hand says that in the world he was certain he would meet his recompense. al-Muyassar: so he prepared for it with faith and good deeds; al-Sa'di: belief in the resurrection and preparing for it.",
+          "note": "جزائي = recompense, not 'account'; في الدنيا omitted."
+        }
+      ]
+    },
+    {
+      "claimId": "069-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is told to declare his Lord above all that is unfitting and to remember His great name; al-Muyassar words it generally. al-Sa'di: by praising the attributes of His majesty, beauty and perfection.",
+          "after": "The Prophet ﷺ is commanded to declare his Lord above all that is unfitting and to remember His great name; al-Muyassar words it generally. al-Sa'di: by praising the attributes of His majesty, beauty and perfection.",
+          "note": "أُمر = commanded; 'told' weakens it."
+        }
+      ]
+    },
+    {
+      "claimId": "069-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Qur'an is a reminder for the God-fearing",
+          "after": "The Quran is a reminder for those mindful of Allah",
+          "note": "المتقين → mindful of Allah (G62); Quran (T08)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The Qur'an is a reminder for those who fear Allah, obeying His commands and avoiding His prohibitions. al-Sa'di: it reminds them of beliefs, good character and the Law.",
+          "after": "The Quran is a reminder for those mindful of Allah, obeying His commands and avoiding His prohibitions. al-Sa'di: it reminds them of beliefs, good character and the Law.",
+          "note": "المتقين → mindful of Allah (G62); Quran (T08)."
+        }
+      ]
+    },
+    {
+      "claimId": "069-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Sababta ciqaabta qofka buuggiisa bidixda lagu siiyey: ma rumayn jirin Alle weyn, mana ku boorrin jirin quudinta miskiinka. al-Sacdi: qalbigiisa naxariis kuma jirin.",
+          "after": "Sababta ciqaabta qofka buuggiisa bidixda lagu siiyey: ma rumayn jirin Alle weyn, mana ku boorrin jirin quudinta miskiinka. al-Sacdi: qalbigiisa kuma jirin naxariis uu ugu naxariisto faqiirada.",
+          "note": "يرحم بها الفقراء was dropped."
+        }
+      ]
+    },
+    {
+      "claimId": "069-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qofka buuggiisa bidixda lagu siiyo wuxuu leeyahay: hantidaydu waxba ii ma tarin, awooddaydiina way iga lumtay. al-Sacdi: aakhiradiisa waxba uma hormarin.",
+          "after": "Qofka buuggiisa bidixda lagu siiyo wuxuu sheegayaa in hantidiisu waxba ka celin cadaabka Alle, oo ay ka lumeen awooddii iyo sharaftii uu isku hallayn jiray. al-Sacdi: aakhiradiisa waxba uma hormarin.",
+          "note": "'from Allah's punishment' and 'standing he relied on' were omitted."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The one given his record in his left hand says: my wealth has not helped me, my power has gone. al-Sa'di: he sent nothing of it ahead for his Hereafter.",
+          "after": "The one given his record in his left hand says that his wealth did not shield him at all from Allah's punishment, and the power and standing he relied on are gone. al-Sa'di: he sent nothing of it ahead for his Hereafter.",
+          "note": "'from Allah's punishment' and 'standing he relied on' were omitted."
+        }
+      ]
+    },
+    {
+      "claimId": "069-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Warning: denying the Qur'an ends in regret",
+          "after": "Warning: denying the Quran ends in regret",
+          "note": "Glossary T08: 'Quran'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Beeninta Qur'aanka waxay noqonaysaa qoomamo weyn Maalinta Qiyaamaha. al-Sacdi: markay arkaan waxa loo ballanqaaday ayay ka qoomamoon inaanay ku hanuunin.",
+          "after": "Beeninta Qur'aanka waxay noqonaysaa qoomamo weyn Maalinta Qiyaamaha. al-Sacdi: waxay ka qoomamoon doonaan inaanay ku hanuunin.",
+          "note": "'markay arkaan waxa loo ballanqaaday' is not in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Denying the Qur'an will be a great regret on the Day of Resurrection. al-Sa'di: when they see what they were promised, they regret not having been guided by it.",
+          "after": "Denying the Quran will be a great regret on the Day of Resurrection. al-Sa'di: they will regret that they were not guided by it.",
+          "note": "'when they see what they were promised' is not in the Arabic; Quran (T08)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

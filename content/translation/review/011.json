@@ -1,0 +1,241 @@
+{
+  "surah": 11,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "011-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Huud waa suurad Makki ah. Waxay ku amraysaa in Alle keligiis la caabudo, dambi-dhaaf la weyddiisto oo toobad loo keeno, waxayna caddaynaysaa in Qur'aanku Alle ka yimid. Waxay sheegaysaa qisooyinka Nuux, Huud, Saalix, Ibraahiim, Luud, Shucayb iyo Muuse, iyo sida qoomamkii beeniyey loo halaagay. Waxay ku dhammaanaysaa amarka istiqaamada, salaadda iyo samirka, iyo digniinta u janjeeridda dulmiilayaasha. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Huud waa suurad Makki ah. Waxay ku amraysaa in Alle keligiis la caabudo, dambi-dhaaf la weyddiisto oo toobad loo keeno, waxayna caddaynaysaa in Qur'aanku Alle ka yimid. Waxay sheegaysaa qisooyinka Nuux, Huud, Saalix, Ibraahiim, Luud, Shucayb iyo Muuse, iyo sida qoomamkii beeniyey loo halaagay. Waxay ku dhammaanaysaa amarka istiqaamada, salaadda iyo samirka, iyo reebidda u janjeeridda dulmiilayaasha. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "النهي = prohibition, not a warning (glossary §5)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "intensity_change",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Hud is a Makkan Surah. It commands worship of Allah alone, seeking forgiveness and repentance, and affirms that the Quran is from Allah. It tells of Nuh, Hud, Salih, Ibrahim, Lut, Shu'ayb and Musa and the destruction of the nations that denied, and closes with the command to stand firm, pray and be patient, and the warning against inclining to wrongdoers. The selected teachings are not a complete list.",
+          "after": "Hud is a Makkan Surah. It commands worship of Allah alone, seeking forgiveness and repentance, and affirms that the Quran is from Allah. It tells of Noah, Hud, Salih, Abraham, Lut, Shu'ayb and Moses and the destruction of the nations that denied, and closes with the command to stand firm, pray and be patient, and the prohibition of inclining towards wrongdoers. The selected teachings are not a complete list.",
+          "note": "النهي = prohibition, not warning; glossary English prophet names."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Hud is a Makkan Surah. It commands worship of Allah alone, seeking forgiveness and repentance, and affirms that the Quran is from Allah. It tells of Noah, Hud, Salih, Abraham, Lut, Shu'ayb and Moses and the destruction of the nations that denied, and closes with the command to stand firm, pray and be patient, and the prohibition of inclining towards wrongdoers. The selected teachings are not a complete list.",
+          "after": "Hud is a Makkan Surah. It commands worship of Allah alone, seeking forgiveness and repentance, and affirms that the Quran is from Allah. It tells of Noah, Hud, Salih, Abraham, Lot, Shu'ayb and Moses and the destruction of the nations that denied, and closes with the command to stand firm, pray and be patient, and the prohibition of inclining towards wrongdoers. The selected teachings are not a complete list.",
+          "note": "Coordinator consistency pass: English prophet names per MULTILINGUAL_GLOSSARY §1."
+        }
+      ]
+    },
+    {
+      "claimId": "011-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "011-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "011-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Rasuulka ﷺ iyo mu'miniintii la toobad keenay waxaa la faray inay ku taagnaadaan jidka toosan sidii Alle u amray: fuliya amarradiisa kana fogaada waxa uu reebay.",
+          "after": "Rasuulka ﷺ iyo mu'miniintii la toobad keenay waxaa la faray inay ku taagnaadaan jidka toosan sidii Alle u amray: iyagoo fulinaya amarradiisa kana fogaanaya waxa uu reebay.",
+          "note": "Imperatives mid-sentence; now a participle clause."
+        }
+      ]
+    },
+    {
+      "claimId": "011-c04",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "011-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "011-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Kuwa wax hagaajiya waxay ilaaliyaan magaalooyinka",
+          "after": "Wax-hagaajintu waa ka-badbaadka halaagga",
+          "note": "Arabic title: setting things right is safety from destruction."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Those who set things right protect their towns",
+          "after": "Setting things right protects from destruction",
+          "note": "Closer to الإصلاح أمان من الهلاك."
+        }
+      ]
+    },
+    {
+      "claimId": "011-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "011-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "011-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Cidna kama dulmi badna qof Alle been u nisbeeya — sida inuu shariig ama ilmo leeyahay; maalinta qiyaame Rabbigood ayaa loo bandhigayaa.",
+          "after": "Cidna kama dulmi badna qof Alle been u nisbeeya — sida inuu shariig ama ilmo leeyahay; kuwaasi waxaa la hor istaajin doonaa Rabbigood.",
+          "note": "'Maalinta qiyaame' was not in the Arabic; follows يُوقفون بين يدي ربهم."
+        }
+      ]
+    },
+    {
+      "claimId": "011-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "011-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay u janjeeraan dulmiilayaasha — sasabasho ama jacayl — si aanay Naartu u taaban.",
+          "after": "Mu'miniinta waxaa loo diiday inay u janjeeraan dulmiilayaasha — sasabasho, jacayl ama raalli ka ahaanshaha dulmigooda — si aanay Naartu u taaban.",
+          "note": "Restored 'approving their wrong' (رضا بظلمهم)."
+        }
+      ]
+    },
+    {
+      "claimId": "011-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": []
+}

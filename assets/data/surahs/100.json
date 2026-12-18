@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "100",
   "number": 100,
   "names": {
@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 11,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -144,7 +144,7 @@
         "en": "What hearts conceal will be brought out"
       },
       "explanation": {
-        "so": "Marka Alle meyyidka qabuuraha ka soo saaro xisaab dartiis, waxaa la muujin doonaa waxa laabaha ku jira ee niyado iyo caqiido ah, khayr ama shar. Rabbigood maalintaas aad buu uga war hayaa, wuuna ku abaal marin doonaa. al-Sacdi: sirtu waxay noqotaa mid muuqata.",
+        "so": "Marka Alle meydadka qabuuraha ka soo saaro xisaab dartiis, waxaa la muujin doonaa waxa laabaha ku jira ee niyado iyo caqiido ah, khayr ama shar. Rabbigood maalintaas aad buu uga war hayaa, wuuna ku abaal marin doonaa. al-Sacdi: sirtu waxay noqotaa mid muuqata.",
         "ar": "إذا أخرج الله الأموات من القبور للحساب أُبرز ما في الصدور من النيات والاعتقادات من خير أو شر، وربهم بهم يومئذ خبير يجازيهم، وقال السعدي: فصار السر علانية والباطن ظاهرًا.",
         "en": "When Allah brings the dead out of their graves for the reckoning, the intentions and beliefs in hearts, good or evil, will be brought out. Their Lord is fully aware of them that Day and will repay them. al-Sa'di: the secret becomes open and the hidden apparent."
       },
@@ -330,9 +330,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:542ec1a0e6cd8666"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:542ec1a0e6cd8666"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:542ec1a0e6cd8666"
+      }
     },
     "history": []
   }

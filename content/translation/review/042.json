@@ -1,0 +1,409 @@
+{
+  "surah": 42,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "042-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "omitted_qualification",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Ash-Shuuraa waa suurad Makki ah. Waxay sheegaysaa waxyiga iyo weynaanta Alle, in diinta loo jideeyey dhammaan nebiyada ay tahay mid oo la faray in la oogo oo aan lagu kala qaybsamin, in khilaafka loo celiyo Alle, rizqiga iyo musiibooyinka, iyo sifooyinka mu'miniinta: tawakkulka, ka fogaanshaha dembiyada waaweyn, cafiska, salaadda, tashiga iyo bixinta. Waxay ku dhammaanaysaa ugu yeedhidda in Alle loo jawaabo ka hor maalinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ash-Shuuraa waa suurad Makki ah. Waxay sheegtaa waxyiga iyo weynaanta Alle, in diinta loo jideeyey dhammaan nebiyada ay tahay mid, oo la faray in la oogo oo aan lagu kala qaybsamin, in khilaafka loo celiyo Alle, rizqiga iyo musiibooyinka, iyo sifooyinka mu'miniinta: tawakkulka, ka fogaanshaha dambiyada waaweyn, cafiska, salaadda, tashiga iyo bixinta. Waxay ku dhammaataa ugu yeedhidda in Alle loo jawaabo ka hor maalin aan dib loo celin karin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Restored 'a Day that cannot be turned back' (يوم لا مرد له); dembi → dambi."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ash-Shura is a Makkan Surah. It speaks of revelation and Allah's majesty, of the one religion ordained for all the prophets — to be established without division — of referring disputes to Allah, of provision and calamities, and of the qualities of believers: reliance on Allah, avoiding major sins, forgiveness, prayer, consultation and spending. It closes by calling people to respond to their Lord before a Day that cannot be turned back. The selected teachings are not a complete list.",
+          "after": "Ash-Shura is a Makkan Surah. It speaks of revelation and Allah's majesty, of the one religion ordained for all the prophets — to be established without division — of referring disputes to Allah, of provision and calamities, and of the qualities of believers: reliance on Allah, avoiding major sins, pardoning, prayer, consultation and spending. It closes by calling people to respond to Allah before a Day that cannot be turned back. The selected teachings are not a complete list.",
+          "note": "العفو = pardoning (not 'forgiveness', which is مغفرة); الاستجابة لله = respond to Allah."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic text shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "042-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "U jawaab Rabbigaa ka hor Maalinta",
+          "after": "U jawaabidda Rabbiga ka hor Maalinta Qiyaamaha",
+          "note": "Arabic: before the Day of Resurrection (قبل يوم القيامة)."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Responding to one's Lord before the Day",
+          "after": "Responding to one's Lord before the Day of Resurrection",
+          "note": "Arabic: يوم القيامة."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Dadka waxaa la faray inay Rabbigood u jawaabaan iyagoo ku degdegaya fulinta amarradiisa, kana fogaanaya reebabkiisa, dib-u-dhiggana ka tagaya, ka hor intaan Maalinta Qiyaamaha iman.",
+          "after": "Dadka waxaa la faray inay Rabbigood u jawaabaan iyagoo ku degdegaya fulinta amarradiisa, kana fogaanaya reebabkiisa, dib-u-dhiggana ka tagaya, ka hor intaan iman Maalinta Qiyaamaha oo aan dib loo celin karin.",
+          "note": "Restored 'which cannot be turned back' (الذي لا مرد له)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "042-c02",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu dadka u jideeyey diintii uu u dardaarmay Nuux, Ibraahim, Muuse iyo Ciise, iyo tii loo waxyooday Nebiga ﷺ: in diinta la oogo oo aan lagu kala qaybsamin.",
+          "after": "Alle wuxuu dadka u jideeyey diintii uu u dardaarmay Nuux, Ibraahiim, Muuse iyo Ciise, iyo tii uu u waxyooday Nebigiisa ﷺ; nuxurkeeduna waa in diinta la oogo oo aan lagu kala qaybsamin.",
+          "note": "Ibraahiim (glossary §1); restored 'its essence' (خلاصته)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah has ordained for people the religion He enjoined on Nuh, Ibrahim, Musa and 'Isa and revealed to His Prophet ﷺ: to establish the religion and not be divided in it.",
+          "after": "Allah has ordained for people the religion He enjoined on Noah, Abraham, Moses and Jesus and revealed to His Prophet ﷺ; its essence is to establish the religion and not be divided in it.",
+          "note": "English prophet names per glossary §1; restored 'its essence' (خلاصته)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 6 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "042-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Khilaafka u celi Alle iyo Rasuulkiisa",
+          "after": "Khilaafka oo loo celiyo Alle iyo Rasuulkiisa",
+          "note": "Arabic title is nominal; Somali used an imperative for a derived item."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Wax kasta oo dadku ku kala duwanaadaan oo diinta ah, xukunkiisu waa Alle, waxaana loo celiyaa Kitaabkiisa iyo Sunnada Rasuulkiisa ﷺ.",
+          "after": "Wax kasta oo dadku ku kala duwanaadaan oo arrimaha diintooda ah, xukunkiisu wuxuu u noqdaa Alle: waxaa loo celiyaa Kitaabkiisa iyo Sunnada Rasuulkiisa ﷺ.",
+          "note": "'xukunkiisu waa Alle' was ungrammatical."
+        }
+      ]
+    },
+    {
+      "claimId": "042-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nimcada aakhiro waxaa loo diyaariyey kuwa rumeeyey oo Rabbigood isku halleeya, ka fogaada dembiyada waaweyn iyo xumaanta foosha xun, oo markay cadhoodaan cafiya.",
+          "after": "Nimcada aakhirada ee waaraysa waxaa loo diyaariyey mu'miniinta Rabbigood keligiis isku halleeya, ka fogaada dambiyada waaweyn iyo dambiyada foosha xun, oo markay cadhoodaan cafiya kuwii xumeeyey.",
+          "note": "Restored 'lasting' (الدائم), 'on their Lord alone' (وحده) and 'those who wronged them'. Also dembi→dambi (glossary)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The bliss of the Hereafter is for those who believe and rely on their Lord, avoid major sins and indecencies, and forgive when they are angry.",
+          "after": "The lasting bliss of the Hereafter is prepared for the believers who rely on their Lord alone, keep away from major sins and shameful acts of disobedience, and when angered pardon those who wronged them.",
+          "note": "Restored 'lasting', 'alone' (وحده) and 'those who wronged them'."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Sifooyinka mu'miniinta: tawakkul iyo ka fogaanshaha dembiyada waaweyn",
+          "after": "Sifooyinka mu'miniinta: tawakkul iyo ka fogaanshaha dambiyada waaweyn",
+          "note": "Glossary: dembi→dambi."
+        }
+      ]
+    },
+    {
+      "claimId": "042-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa lagu ammaanay inay Rabbigood u jawaabaan, salaadda oogaan, arrimahooda ku tashadaan, waxa la siiyeyna ka bixiyaan.",
+          "after": "Mu'miniinta waxaa lagu ammaanay inay Rabbigood u jawaabeen, salaadda ooganeen, arrimahoodu tashi dhexdooda ah yihiin, waxa Alle siiyeyna ay ka bixiyaan.",
+          "note": "Restored 'what Allah provided them' (مما رزقهم الله)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers are praised for responding to their Lord, establishing prayer, conducting their affairs by consultation and spending from what they are given.",
+          "after": "Believers are praised for responding to their Lord, establishing prayer, conducting their affairs by consultation among themselves and spending from what Allah has provided them.",
+          "note": "Restored 'what Allah provided them' and 'among themselves'."
+        }
+      ]
+    },
+    {
+      "claimId": "042-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ciqaabta xumaantu waa mid la mid ah oo aan dheeri lahayn; laakiin qofkii cafiya oo heshiisiiya ajarkiisu Alle ayuu ka sugan yahay. Qofkii ku samra dhibka oo dhaafa, taasi waa arrimaha go'aanka adag.",
+          "after": "Xumaanta waxaa lagu celiyaa mid la mid ah oo aan dheeri lahayn; qofkii se cafiya xumeeyaha oo heshiisiiya isaga iyo walaalkiis, ajarkiisu Alle agtiisa ayuu ku sugan yahay. Qofkii ku samra dhibka oo iska dhaafa, taasi waxay ka mid tahay arrimaha la ammaano ee u baahan go'aan adag.",
+          "note": "Arabic: among praiseworthy matters that need resolve; restored 'between him and his brother'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Recompense for a wrong is its like without excess; but whoever pardons and makes peace has his reward with Allah, and whoever bears harm patiently and forgives shows true resolve.",
+          "after": "A wrong is answered with its like, without excess; whoever pardons the wrongdoer and sets things right between himself and his brother has his reward with Allah, and whoever patiently bears harm and overlooks it — that is among the praiseworthy matters that require firm resolve.",
+          "note": "Arabic: among praiseworthy matters that require resolve (not 'shows true resolve'); restored 'between him and his brother'."
+        }
+      ]
+    },
+    {
+      "claimId": "042-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The religion ordained for all the prophets includes not being divided in it. al-Muyassar: it is established through tawhid and obedience to Allah.",
+          "after": "The religion ordained for all the prophets includes not being divided in it. al-Muyassar: it is established through the oneness of Allah and obedience to Him.",
+          "note": "التوحيد → 'the oneness of Allah' (glossary G04)."
+        }
+      ]
+    },
+    {
+      "claimId": "042-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "042-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: musiibooyinku waa dembiyada",
+          "after": "Musiibooyinka iyo dambiyada qofku kasbado",
+          "note": "Somali said 'calamities are sins'; Arabic: calamities come because of what was earned."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Musiibada qofka gaadha naftiisa ama xoolihiisa waxay ka timaaddaa dembiyada uu kasbaday, Allena wax badan ayuu dhaafaa.",
+          "after": "Musiibada qofka gaadha naftiisa ama xoolihiisa waxay ka timaaddaa dambiyada uu kasbaday, Allena wax badan ayuu dhaafaa.",
+          "note": "Glossary: dembi→dambi."
+        }
+      ]
+    },
+    {
+      "claimId": "042-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Whoever seeks the Hereafter through his deeds has them multiplied; whoever seeks this world alone is given his share of it and has no share in the Hereafter.",
+          "after": "Whoever seeks the reward of the Hereafter through his deeds has it multiplied; whoever seeks this world alone is given what was allotted to him of it and has no share in the Hereafter.",
+          "note": "Arabic: the reward (ثواب) of the Hereafter is multiplied; 'what was allotted' (ما قُسم له)."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

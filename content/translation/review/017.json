@@ -1,0 +1,480 @@
+{
+  "surah": 17,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "017-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda Al-Israa' waa suurad Makki ah. Waxay ku bilaabanaysaa safarkii habeenka ee Nebiga ﷺ laga soo qaaday Masjidka Xaramka ilaa Masjidka Aqsa. Waxay sheegaysaa taariikhda Banii Israa'iil iyo in Qur'aanku ku hanuuniyo jidka ugu toosan. Waxaa ku jira qayb ballaadhan oo amarro iyo reebanno ah (17:22–39): tawxiidka, wanaagga waalidka, xuquuqda qaraabada, ka fogaanshaha xumaanta, iyo dhexdhexaadnimada bixinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Israa' waa suurad Makki ah. Waxay ku bilaabanaysaa safarkii habeenka ee Nebiga ﷺ laga soo qaaday Masjidka Xaramka ilaa Masjidka Aqsa. Waxay sheegaysaa taariikhda Banii Israa'iil iyo in Qur'aanku ku hanuuniyo jidka ugu toosan. Waxaa ku jira qayb ballaadhan oo amarro iyo reebanno ah (17:22–39): tawxiidka, baarriga waalidka, xuquuqda qaraabada, ka fogaanshaha foolxumooyinka, iyo dhexdhexaadnimada bixinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "بر الوالدين → baarriga waalidka (G76); الفواحش = indecencies, not general 'evil'."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Isra is a Makkan Surah. It opens with the Prophet's ﷺ night journey from al-Masjid al-Haram to al-Masjid al-Aqsa, recounts the history of the Children of Israel, and states that the Quran guides to what is most upright. It contains a comprehensive passage of commands and prohibitions (17:22–39): tawhid, kindness to parents, the rights of relatives, avoiding indecency and moderation in spending. The selected teachings are not a complete list.",
+          "after": "Al-Isra is a Makkan Surah. It opens with the Prophet's ﷺ night journey from al-Masjid al-Haram to al-Masjid al-Aqsa, recounts the history of the Children of Israel, and states that the Quran guides to what is most upright. It contains a comprehensive passage of commands and prohibitions (17:22–39): the oneness of Allah (tawheed), kindness to parents, the rights of relatives, avoiding indecency and moderation in spending. The selected teachings are not a complete list.",
+          "note": "G04."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic text shares a run of 6 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "017-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuxuu xukumay oo waajib ka dhigay in aan cid kale la caabudin, iyo in waalidka loo wanaaggeeyo, gaar ahaan marka ay gaboobaan, iyadoo lagula hadlo hadal sharaf leh.",
+          "after": "Alle wuxuu xukumay oo waajib ka dhigay in aan cid kale la caabudin, wuxuuna amray in waalidka loo wanaaggeeyo, gaar ahaan marka ay gaboobaan, oo lagula hadlo hadal sharaf leh.",
+          "note": "Arabic separates 'decreed and obligated' (worship) from 'commanded' (parents)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah has decreed and obligated that none be worshipped but Him, and that parents be treated with kindness, especially in old age, and spoken to with noble words.",
+          "after": "Allah has decreed and made it obligatory that none be worshipped but Him, and He commanded kindness to parents, especially in old age, and speaking to them with noble words.",
+          "note": "Arabic separates 'decreed and obligated' (worship) from 'commanded' (parents)."
+        }
+      ]
+    },
+    {
+      "claimId": "017-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Humility towards parents and praying for them",
+          "after": "Humility towards parents and supplicating for them",
+          "note": "الدعاء = supplication (G57), not salah."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waxaa la faray in waalidka loo is-hoosaysiiyo naxariis darteed, loona duceeyo: \"Rabbiyow u naxariiso sidii ay ii koriyeen anigoo yar.\" al-Muyassar: nolol iyo geeriba.",
+          "after": "Waxaa la faray in waalidka loo is-hoosaysiiyo naxariis darteed, loona duceeyo in Alle u naxariisto sidii ay qofka u koriyeen isagoo yar — nolol iyo geeriba (al-Muyassar).",
+          "note": "Quoted supplication was a translation of the verse; now reported speech paraphrasing the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "One is commanded to be humble towards parents out of mercy and to pray: \"My Lord, have mercy on them as they raised me when I was small\" — in life and after death (al-Muyassar).",
+          "after": "One is commanded to be humble towards parents out of mercy, and to supplicate for them, asking Allah to have mercy on them as they raised one when small — in life and after death (al-Muyassar).",
+          "note": "Quoted supplication was a translation of the verse; now reported speech. دعاء → supplicate."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic quotes the verse's supplication verbatim (رب ارحمهما كما ربياني صغيرًا). verse_overlap.dart (which only sees the segments al-Sa'di quotes) reports 0, but this run matches the verse wording. Not changed (rule 2); editor/scholar to reword as a paraphrase."
+        }
+      ]
+    },
+    {
+      "claimId": "017-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "017-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Waxaa la faray in la oofiyo ballanka, maxaa yeelay ballanka waa la weydiin doonaa maalinta qiyaame.",
+          "after": "Waxaa la faray in la oofiyo ballanka, maxaa yeelay ballanka waa la weydiin doonaa Maalinta Qiyaamaha.",
+          "note": "G31."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Covenants must be fulfilled, for every covenant will be asked about on the Day of Judgement.",
+          "after": "One is commanded to fulfil covenants, for every covenant will be asked about on the Day of Resurrection.",
+          "note": "يوم القيامة → Day of Resurrection; أُمر rendered as 'commanded'."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic reproduces إن العهد كان مسؤولًا. verse_overlap.dart (which only sees the segments al-Sa'di quotes) reports 0, but this run matches the verse wording. Not changed (rule 2); editor/scholar to reword as a paraphrase."
+        }
+      ]
+    },
+    {
+      "claimId": "017-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Messenger ﷺ is told to tell the believers to say what is best to one another, for Satan sows discord among them.",
+          "after": "The Messenger ﷺ is commanded to tell the believers to say what is best to one another, for Satan sows discord among them.",
+          "note": "أُمر = commanded."
+        }
+      ]
+    },
+    {
+      "claimId": "017-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waxaa la faray in salaadda si dhammaystiran loo oogo laga bilaabo gacan-ku-dhigga qorraxda ilaa mugdiga habeenka (Duhur, Casar, Maqrib, Cishe), iyo salaadda Subax.",
+          "after": "Waxaa la faray in salaadda si dhammaystiran loo oogo laga bilaabo marka qorraxdu bartamaha cirka ka leexato ilaa mugdiga habeenka (Duhur, Casar, Maqrib, Cishe), iyo salaadda Subax.",
+          "note": "'gacan-ku-dhigga qorraxda' does not mean زوال الشمس (the sun's decline from its zenith)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Prayer is to be established fully from the sun's decline until the dark of night (Dhuhr, 'Asr, Maghrib, 'Isha) and the dawn prayer.",
+          "after": "One is commanded to establish the prayer fully from the sun's decline until the dark of night (Dhuhr, 'Asr, Maghrib, 'Isha), and the dawn prayer.",
+          "note": "أُمر rendered as 'commanded'."
+        }
+      ]
+    },
+    {
+      "claimId": "017-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ha ku odhan waalidka \"uf\" ha canaananin",
+          "after": "Ha ku odhan waalidka \"uf\" hana canaanan",
+          "note": "Missing conjunction."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Marka waalidka mid ama labaduba gaboobaan, waxaa la reebay in lagu yidhaa xitaa \"uf\", ama la canaanto ama si qallafsan loola hadlo.",
+          "after": "Marka waalidka mid ama labaduba gaboobaan, waxaa la reebay in lagu yidhaa \"uf\" ama la canaanto.",
+          "note": "'even' and 'speaking harshly' were added to the Arabic's two items."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "When one or both parents reach old age, it is forbidden to say even \"uff\" to them, rebuke them or speak harshly.",
+          "after": "When one or both parents reach old age, it is forbidden to say \"uff\" to them or to scold them.",
+          "note": "'even' and 'speak harshly' were added to the Arabic's two items."
+        }
+      ]
+    },
+    {
+      "claimId": "017-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Waxaa la reebay in hantida lagu bixiyo macsiyad ama si khasaare ah; kuwa hantida ku bixiya macsiyadda iyo kuwa khasaariyaa waa walaalaha shayaadiinta, iyagoo addeeca.",
+          "after": "Waxaa la reebay in hantida lagu bixiyo macsiyad ama si khasaare ah; kuwa hantida ku bixiya macsiyadda iyo kuwa khasaariya waa walaalaha shayaadiinta, iyagoo adeeca.",
+          "note": "khasaariyaa → khasaariya; addeeca → adeeca."
+        }
+      ]
+    },
+    {
+      "claimId": "017-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "017-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic reproduces إن قتلهم كان خطأً كبيرًا. verse_overlap.dart (which only sees the segments al-Sa'di quotes) reports 0, but this run matches the verse wording. Not changed (rule 2); editor/scholar to reword as a paraphrase."
+        }
+      ]
+    },
+    {
+      "claimId": "017-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waxaa la reebay in loo dhowaado sinada iyo waxyaabaha u horseeda; waa foolxumo jid xun.",
+          "after": "Waxaa la reebay in loo dhowaado sinada iyo waxyaabaha u horseeda, maxaa yeelay waa fal fool xun iyo jid xun oo la qaado.",
+          "note": "Closing phrase echoed the verse; now an explanatory paraphrase."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Coming near adultery and what leads to it is forbidden; it is an indecency and an evil path.",
+          "after": "Coming near adultery and what leads to it is forbidden, because it is a shameful deed and a wicked course to take.",
+          "note": "Closing phrase read as a verse translation; now a paraphrase."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic reproduces إنه كان فاحشة وساء سبيلًا. verse_overlap.dart (which only sees the segments al-Sa'di quotes) reports 0, but this run matches the verse wording. Not changed (rule 2); editor/scholar to reword as a paraphrase."
+        }
+      ]
+    },
+    {
+      "claimId": "017-p06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ha u dhowaanina hantida agoonta",
+          "after": "Hantida agoonta ha u dhowaanina waxa u roon mooyee",
+          "note": "Restored the exception (إلا بما هو أصلح له)."
+        }
+      ]
+    },
+    {
+      "claimId": "017-p07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "017-p08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waxaa la reebay in dhulka lagu socdo kibir iyo isla-weyni; ma dillaacin kartid dhulka, dhererkaaguna ma gaadhayo buuraha.",
+          "after": "Waxaa la reebay in dhulka lagu socdo kibir iyo isla-weyni; qofku ma dillaacin karo dhulka, dhererkiisuna ma gaadhayo buuraha.",
+          "note": "Second-person address read as a verse translation; now third person as in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Walking the earth in arrogance and conceit is forbidden; you cannot tear the earth apart or match the mountains in height.",
+          "after": "Walking the earth in arrogance and conceit is forbidden; one can neither tear the earth apart nor match the mountains in height.",
+          "note": "Second-person address read as a verse translation; now third person as in the Arabic."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "Several Arabic explanations in the 17:22–39 passage reuse short runs of verse wording; the Somali and English were paraphrased where they read as verse translations, the Arabic is left for the editor (open issues)."
+  ]
+}

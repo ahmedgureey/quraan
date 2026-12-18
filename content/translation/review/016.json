@@ -1,0 +1,298 @@
+{
+  "surah": 16,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "016-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda An-Naxl waa suurad Makki ah. Waxay si ballaadhan u xusuusinaysaa nicmooyinka Alle — xoolaha, roobka, dalagga, badda, shinnida iyo malabka — si dadku ugu mahadnaqaan oo Isaga keligiis u caabudaan. Waxay beeninaysaa shirkiga, waxay amraysaa cadaaladda, wanaagga iyo xidhiidhka qaraabada, oofinta ballanka, iyo u yeeridda Alle xikmad iyo waano wanaagsan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda An-Naxl waa suurad Makki ah. Waxay si ballaadhan u xusuusinaysaa nicmooyinka Alle — xoolaha, roobka, dalagga, badda, shinnida iyo malabka — si dadku ugu mahadnaqaan oo Isaga keligiis u caabudaan. Waxay beeninaysaa shirkiga, waxay amraysaa cadaaladda, wanaagga iyo siinta qaraabada, oofinta ballanka, iyo u yeeridda Alle xikmad iyo waano wanaagsan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "إيتاء ذي القربى = giving to relatives, not 'ties'."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic text shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "016-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic title shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "016-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "016-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qofkii camal wanaagsan sameeya — lab ama dhedig — isagoo mu'min ah, Alle wuxuu siinayaa nolol wanaagsan adduunka iyo ajarkiisa oo dhan aakhirada; iimaanku waa shardiga ansaxnimada camalka (al-Sacdi).",
+          "after": "Qofkii camal wanaagsan sameeya — lab ama dhedig — isagoo mu'min ah, Alle wuxuu siinayaa nolol wanaagsan wuxuuna ku abaal marinayaa ajarkiisa; iimaanku waa shardiga ansaxnimada camalka (al-Sacdi).",
+          "note": "'in this world', 'in the Hereafter' and 'all of it' are not in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Whoever does good, male or female, as a believer, Allah grants a good life and their full reward; faith is the condition for deeds to be valid (al-Sa'di).",
+          "after": "Whoever does good, male or female, as a believer, Allah grants a good life and repays them their reward; faith is the condition for deeds to be valid (al-Sa'di).",
+          "note": "'full' is not in the Arabic (جزاه أجره)."
+        }
+      ]
+    },
+    {
+      "claimId": "016-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "016-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "016-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Rasuulka ﷺ iyo kuwa raacaba waxaa la faray inay u yeeraan diinta Alle xikmad, waano wanaagsan iyo dood ugu wanaagsan.",
+          "after": "Rasuulka ﷺ iyo kuwa raacaba waxaa la faray inay ugu yeeraan jidka Alle xikmad, waano wanaagsan iyo dood qaabka ugu wanaagsan ah.",
+          "note": "سبيل الله = Allah's way; clearer 'best manner of argument'."
+        }
+      ]
+    },
+    {
+      "claimId": "016-c07",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "If you seek to punish those who wronged you, punish only to the same degree; but if you are patient, that is better.",
+          "after": "Whoever seeks to punish someone who wronged them must punish only in equal measure, without exceeding it; yet being patient is better.",
+          "note": "Direct-address wording read as a verse translation; now a third-person paraphrase. Strength unchanged; the open permission-vs-command question is left to the scholar."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "unresolved_religious"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic ends with a run of the verse's own wording (ولئن صبرتم لهو خير) and keeps the verse's second-person form. Not changed (rule 2); editor/scholar to reword, together with the open scholarQuestion."
+        }
+      ]
+    },
+    {
+      "claimId": "016-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic title shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "016-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "016-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Cuntooyinka la reebay iyo xaaladda dhibaatada",
+          "after": "Cuntooyinka la xarrimay iyo xaaladda qasabka",
+          "note": "حرّم → xarrimay (glossary §5)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "terminology",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu reebay bakhtiga, dhiigga la daadiyey, hilibka doofaarka iyo waxa loo gowracay cid aan Alle ahayn; qofkii dhibaato ku qasabto isagoo aan xad-gudbayn, Alle waa dambi dhaafe naxariista.",
+          "after": "Alle wuxuu xarrimay bakhtiga, dhiigga la daadiyey, hilibka doofaarka iyo waxa loo gowracay cid aan Alle ahayn; qofkii qasab ku khasbo isagoo aan doonayn oo aan xadka dhaafin, Alle waa Dambi-dhaafe, Naxariis badan.",
+          "note": "حرّم → xarrimay; restored both conditions (غير باغ ولا عاد); fixed 'dambi dhaafe naxariista'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah has forbidden carrion, poured-out blood, pork, and what is slaughtered for other than Allah; whoever is forced by necessity, without desire or excess, Allah is Forgiving, Merciful.",
+          "after": "Allah has forbidden carrion, poured-out blood, pork, and what is slaughtered for other than Allah; whoever is forced by necessity, without wilfully seeking it or going beyond the limit, Allah is Forgiving, Merciful.",
+          "note": "Clearer rendering of غير باغ ولا عاد."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "016-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Hadalkan waxaa loo jeediyay mushrikiinta: yeyan wax ku tilmaamin xalaal ama xaaraan been ay Alle u nisbeynayaan. As-Sacdi wuxuu ka dhigay mid guud: qofna yuusan iska xalaalayn ama iska xaaraamayn. Qofkii Alle been ku sheega khayr ma gaadho.",
+          "after": "Hadalkan waxaa loo jeediyay mushrikiinta: yeyan wax ku tilmaamin xalaal ama xaaraan been ay Alle u nisbeynayaan. al-Sacdi wuxuu ka dhigay mid guud: qofna yuusan iska xalaalayn ama iska xaaraamayn. Qofkii Alle been ku sheega khayr ma gaadho.",
+          "note": "Consistent form 'al-Sacdi'."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

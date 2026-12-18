@@ -1,0 +1,64 @@
+{
+  "surah": 113,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "113-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "113-c01",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "113-p01",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "open",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Refuge is sought from the evil of the envier when he acts on his envy. al-Muyassar: one who resents people and wants the favours Allah gave them to vanish and harm to befall them; al-Sa'di: the envier loves to see a blessing removed and works for it; the one who casts the evil eye is included.",
+          "after": "Seeking refuge from the evil of the envier, when he acts on his envy, is commanded. al-Muyassar: one who resents people and wants the favours Allah gave them to vanish and harm to befall them; al-Sa'di: the envier loves to see a blessing removed and works for it; the one who casts the evil eye is included.",
+          "note": "أُمر بالاستعاذة = seeking refuge is commanded; English only described it."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "open",
+          "note": "Somali word for the one who casts the evil eye (العائن), 'cayn-dhaliyuhu', is unusual; a native reviewer should confirm or replace it."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "113-c01 and 113-p01 are unresolved. Translations keep the attributions (al-Mukhtasar and al-Muyassar: addressed to the Messenger; al-Sa'di: general wording) and present 113-p01 as a command to seek refuge, as the Arabic does."
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "029",
   "number": 29,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 69,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Al-Cankabuut waa suurad Makki ah. Waxay ku bilaabanaysaa in iimaanka la imtixaamo. Waxay sheegaysaa wanaagga waalidka, qisooyinka Nuux, Ibraahim, Luud, Shucayb iyo ummadihii la halaagay, tusaalaha guriga caarada, salaadda iyo doodda ehlul-kitaabka, hijrada, iyo in adduunku yahay ciyaar. Waxay ku dhammaanaysaa in kuwa Alle dartiis u dadaala la hanuuniyo. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Al-Cankabuut waa suurad Makki ah. Waxay ku bilaabanaysaa in iimaanka la imtixaamo. Waxay sheegaysaa wanaagga waalidka, qisooyinka Nuux, Ibraahiim, Luud, Shucayb iyo ummadihii la halaagay, tusaalaha guriga caarada, salaadda iyo doodda Ahlul-Kitaabka, hijrada, iyo xaqiiqada adduunka. Waxay ku dhammaanaysaa in kuwa jidka Alle ku dadaala la hanuuniyo. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة العنكبوت سورة مكية. تبدأ بابتلاء الإيمان، وتذكر بر الوالدين، وقصص نوح وإبراهيم ولوط وشعيب والأمم المهلكة، ومثل بيت العنكبوت، والصلاة ومجادلة أهل الكتاب، والهجرة، وحقيقة الدنيا، وتختم بهداية من جاهد في سبيل الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Al-'Ankabut is a Makkan Surah. It opens with the testing of faith and speaks of kindness to parents, the stories of Nuh, Ibrahim, Lut, Shu'ayb and destroyed nations, the parable of the spider's house, prayer and dialogue with the People of the Book, emigration, and the world as play. It closes with guidance for those who strive for Allah. The selected teachings are not a complete list."
+      "en": "Al-'Ankabut is a Makkan Surah. It opens with the testing of faith and speaks of kindness to parents, the stories of Noah, Abraham, Lot, Shu'ayb and destroyed nations, the parable of the spider's house, prayer and debate with the People of the Book, emigration, and the true nature of this world. It closes with guidance for those who strive in Allah's cause. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -176,7 +176,7 @@
         "en": "Faith is tested"
       },
       "explanation": {
-        "so": "Alle wuxuu sheegay in aan dadka lagu dayn inay yidhaahdaan \"waan rumaysannay\" iyagoo aan la imtixaamin, sidii ummadihii hore loo imtixaamay, si runlowga iyo beenlowga loo kala saaro.",
+        "so": "Alle wuxuu caddeeyey in qofkii sheegta iimaan aan la dayn isagoo aan la imtixaamin, sidii ummadihii hore loo imtixaamay, si runlowga iyo beenlowga loo kala saaro.",
         "ar": "بيّن الله أن من ادّعى الإيمان لا يُترك دون اختبار، كما اختُبرت الأمم قبله، ليظهر الصادق من الكاذب.",
         "en": "Allah makes clear that those who claim faith are not left untested, as earlier nations were tested, so that the truthful and the liars become distinct."
       },
@@ -301,7 +301,7 @@
         "en": "Kindness to parents"
       },
       "explanation": {
-        "so": "Alle wuxuu insaanka u dardaarmay inuu waalidkiis u samo falo, al-Muyassar: hadal iyo ficilba.",
+        "so": "Alle wuxuu insaanka u dardaarmay inuu waalidkiis u samo falo; al-Muyassar: hadal iyo ficilba.",
         "ar": "أوصى الله الإنسان ببر والديه والإحسان إليهما، قال الميسر: بالقول والعمل.",
         "en": "Allah has enjoined on every person kindness to their parents; al-Muyassar: in word and deed."
       },
@@ -375,10 +375,10 @@
       "title": {
         "so": "Akhriska Qur'aanka iyo salaadda",
         "ar": "تلاوة القرآن وإقامة الصلاة",
-        "en": "Reciting the Qur'an and establishing prayer"
+        "en": "Reciting the Quran and establishing prayer"
       },
       "explanation": {
-        "so": "Nebiga ﷺ waxaa la faray inuu akhriyo waxa loo waxyooday oo uu oogo salaadda. Salaadda si buuxda loo oogo waxay qofka ka celisaa dembiyada iyo xumaanta, xusidda Allena waa ka weyn tahay.",
+        "so": "Nebiga ﷺ waxaa la faray inuu akhriyo waxa loo waxyooday oo uu oogo salaadda. Salaadda si buuxda loo oogo waxay qofka ka celisaa dambiyada iyo xumaanta, xusidda Allena waa ka weyn tahay.",
         "ar": "أُمر النبي ﷺ بتلاوة ما أوحي إليه وإقامة الصلاة، وبيّن الله أن الصلاة التامة تمنع صاحبها من المعاصي والمنكرات، وأن ذكر الله أعظم.",
         "en": "The Prophet ﷺ is commanded to recite what is revealed to him and to establish prayer. Allah states that prayer performed fully keeps a person from sins and wrongdoing, and that remembering Allah is greater."
       },
@@ -450,14 +450,14 @@
       "type": "explicit_command",
       "nature": null,
       "title": {
-        "so": "U doodidda ehlul-kitaabka si wanaagsan",
+        "so": "La doodidda Ahlul-Kitaabka habka ugu wanaagsan",
         "ar": "مجادلة أهل الكتاب بالأسلوب الأحسن",
-        "en": "Dialogue with the People of the Book in the best way"
+        "en": "Debating with the People of the Book in the best way"
       },
       "explanation": {
         "so": "Mu'miniinta waxaa la faray inaanay Yuhuudda iyo Nasaarada la doodin si aan ahayn habka ugu wanaagsan, marka laga reebo kuwa iyaga ka mid ah ee dulmiga sameeya, oo ay u sheegaan inay rumaysan yihiin waxa iyaga iyo kuwaasba loo soo dejiyey, iyo in Ilaahoodu mid yahay. Al-Mukhtasar iyo al-Muyassar waxay dulmiyayaasha ku fasireen kuwa cinaadka ah ee dagaal ku dhawaaqay mu'miniinta; al-Sacdi wuxuu ku fasiray kuwa u dooda inay guulaystaan ee aan xaqa raadin.",
         "ar": "أُمر المؤمنون ألا يجادلوا اليهود والنصارى إلا بالأسلوب الأحسن، إلا الظالمين منهم، وأن يعلنوا إيمانهم بما أنزل إليهم وإلى أهل الكتاب، وأن معبودهم واحد. وفسّر المختصر والميسر الظالمين بالمعاندين الذين أعلنوا الحرب على المؤمنين، وفسّرهم السعدي بمن يجادل للمغالبة لا لطلب الحق.",
-        "en": "Believers are told to argue with Jews and Christians only in the best manner, except the wrongdoers among them, and to declare their faith in what was revealed to them and to the People of the Book, and that their God is One. Al-Mukhtasar and al-Muyassar explain the wrongdoers as the obstinate who declare war on the believers; al-Sa'di as those who argue only to prevail, not to seek the truth."
+        "en": "Believers are commanded to argue with Jews and Christians only in the best manner, except the wrongdoers among them, and to declare their faith in what was revealed to them and to the People of the Book, and that their God is One. Al-Mukhtasar and al-Muyassar explain the wrongdoers as the obstinate who declare war on the believers; al-Sa'di as those who argue only to prevail, not to seek the truth."
       },
       "verses": [
         {
@@ -535,7 +535,7 @@
         "en": "Emigrating when one cannot worship Allah"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa la faray inay Alle keligiis caabudaan, dhulkiisuna waa ballaadhan yahay. al-Mukhtasar: inay ka hijroodaan dhul aanay ku caabudi karin; al-Muyassar: haddii ay ku cidhiidhi yihiin muujinta iimaanka.",
+        "so": "Mu'miniinta waxaa la faray inay Alle keligiis caabudaan, dhulkiisuna wuu ballaadhan yahay. al-Mukhtasar: inay ka hijroodaan dhul aanay ku caabudi karin; al-Muyassar: haddii ay ku cidhiidhi yihiin muujinta iimaanka.",
         "ar": "أُمر المؤمنون بعبادة الله وحده وأرضه واسعة، قال المختصر: بالهجرة من أرض لا يتمكنون فيها من عبادته، وقال الميسر: إن كانوا في ضيق من إظهار الإيمان.",
         "en": "Believers are commanded to worship Allah alone, His earth being wide. al-Mukhtasar: by emigrating from a land where they cannot worship Him; al-Muyassar: if they are constrained in showing their faith."
       },
@@ -615,7 +615,7 @@
         "en": "Patience and reliance on Allah"
       },
       "explanation": {
-        "so": "Abaalmarinta ugu fiican waxaa lagu ammaanay kuwa ku samra adeecidda Alle iyo ka fogaanshaha caasinimada, Rabbigoodna ku tala-saarta.",
+        "so": "Alle wuxuu ammaanay abaalka kuwa ku samra adeecidda Alle iyo ka fogaanshaha caasinimada, oo isaga keligiis ku tala-saarta.",
         "ar": "أثنى الله على جزاء من صبروا على طاعته وعن معصيته، وتوكلوا عليه وحده.",
         "en": "Allah praises the reward of those who are patient in obeying Him and avoiding sin, and who rely on Him alone."
       },
@@ -687,9 +687,9 @@
       "type": "derived_guidance",
       "nature": "belief",
       "title": {
-        "so": "Kuwa Alle dartiis u dadaala waa la hanuuniyaa",
+        "so": "Hanuunka kuwa jidka Alle ku dadaala",
         "ar": "هداية المجاهدين في سبيل الله",
-        "en": "Those who strive for Allah are guided"
+        "en": "Guidance for those who strive in Allah's cause"
       },
       "explanation": {
         "so": "Alle wuxuu ballanqaaday inuu jidka toosan ku hanuuniyo kuwa isaga raallinimadiisa u dadaala, wuxuuna la jiraa samafalayaasha isagoo u gargaaraya oo taageeraya.",
@@ -766,12 +766,12 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Ha adeecin waalidka haddii ay ku faraan shirki",
+        "so": "Waalidka looma adeeco shirkiga",
         "ar": "لا طاعة للوالدين في الشرك",
-        "en": "Do not obey parents in associating partners with Allah"
+        "en": "No obedience to parents in associating partners with Allah"
       },
       "explanation": {
-        "so": "Haddii waalidku qofka ku dadaalaan inuu Alle wax la wadaajiyo, waxaa laga reebay inuu adeeco. al-Mukhtasar: makhluuq looma adeeco caasinimada Khaaliqa.",
+        "so": "Haddii waalidku qofka ku cadaadiyaan inuu Alle wax la wadaajiyo, waxaa laga reebay inuu adeeco. al-Mukhtasar: makhluuq looma adeeco caasinimada Khaaliqa.",
         "ar": "نُهي الإنسان عن طاعة والديه إن حملاه على الشرك، قال المختصر: لا طاعة لمخلوق في معصية الخالق.",
         "en": "A person is forbidden to obey their parents if they press them to associate partners with Allah. al-Mukhtasar: no obedience to a creature in disobeying the Creator."
       },
@@ -848,7 +848,7 @@
         "en": "Warning about those who mislead others"
       },
       "explanation": {
-        "so": "Gaaladu waxay mu'miniinta u ballanqaadeen inay dembiyadooda qaadi doonaan haddii ay raacaan; Alle wuxuu sheegay inaanay waxba ka qaadi doonin, balse ay qaadi doonaan dembigooda iyo dembiga kuwa ay lumiyeen.",
+        "so": "Gaaladu waxay mu'miniinta ugu yeereen inay raacaan, iyagoo sheeganaya inay dambiyadooda qaadi doonaan; Alle wuxuu sheegay inaanay waxba ka qaadi doonin, balse ay qaadi doonaan dambiyadooda iyo dambiyada kuwa ay lumiyeen.",
         "ar": "دعا الكفار المؤمنين إلى اتباعهم زاعمين أنهم يحملون عنهم ذنوبهم، فأخبر الله أنهم لا يحملون عنهم شيئًا، وأنهم يحملون أوزارهم وأوزار من أضلوهم.",
         "en": "The disbelievers invited the believers to follow them, claiming they would carry their sins; Allah states they will carry none of them, but will bear their own sins and those of the people they misled."
       },
@@ -973,7 +973,7 @@
         "en": "Warning against spreading corruption"
       },
       "explanation": {
-        "so": "Shucayb wuxuu qowmkiisa ugu baaqay inay Alle keligiis caabudaan, maalinta aakhirana rajeeyaan, wuxuuna ka reebay inay dhulka fasaad ku faafiyaan.",
+        "so": "Shucayb wuxuu qowmkiisa ugu baaqay inay Alle keligiis caabudaan, Maalinta Aakhirona rajeeyaan, wuxuuna ka reebay inay dhulka fasaad ku faafiyaan iyagoo dambiyo falaya.",
         "ar": "دعا شعيب قومه إلى عبادة الله وحده ورجاء اليوم الآخر، ونهاهم عن الإفساد في الأرض بالمعاصي.",
         "en": "Shu'ayb called his people to worship Allah alone and hope for the Last Day, and forbade them to spread corruption in the land through sin."
       },
@@ -1050,9 +1050,9 @@
         "en": "Warning against being deceived by this world"
       },
       "explanation": {
-        "so": "Alle wuxuu sheegay in nolosha adduunku tahay madadaalo iyo ciyaar, nolosha dhabta ahna ay tahay tan aakhirada.",
+        "so": "Alle wuxuu sheegay in nolosha adduunku tahay madadaalo qalbiyada ah iyo ciyaar, nolosha dhabta ahna ay tahay tan aakhirada.",
         "ar": "أخبر الله أن الحياة الدنيا لهو للقلوب ولعب، وأن الحياة الحقيقية هي حياة الآخرة.",
-        "en": "Allah states that the life of this world is amusement and play, and that true life is the life of the Hereafter."
+        "en": "Allah states that the life of this world is amusement for the hearts and play, and that true life is the life of the Hereafter."
       },
       "verses": [
         {
@@ -1202,9 +1202,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:f446923aba366b1f"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:f446923aba366b1f"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:f446923aba366b1f"
+      }
     },
     "history": []
   }

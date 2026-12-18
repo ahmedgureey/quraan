@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "095",
   "number": 95,
   "names": {
@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 8,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -128,7 +128,7 @@
         "en": "Faith and good deeds bring a reward without end"
       },
       "explanation": {
-        "so": "Alle bini-aadamka wuxuu ku abuuray qaab ugu wanaagsan, kuwa rumeeya Alle oo camallo wanaagsan fala waxaa u sugan abaalgud joogto ah oo aan go'ayn, xataa haddii ay gaboobaan. al-Sacdi: nimcadan weyn waxay u baahan tahay shukri; inta badan abuurku way ka leexdeen.",
+        "so": "Alle bini-aadamka wuxuu ku abuuray qaab ugu wanaagsan, kuwa rumeeya Alle oo camallo wanaagsan fala waxaa u sugan abaalgud joogto ah oo aan go'ayn, xataa haddii ay gaboobaan. al-Sacdi: nimcadan weyn waxaa habboon in lagu mahadnaqo; inta badan abuurkuna way ka leexdeen ku mahadnaqidda kan nimcada bixiyey.",
         "ar": "خلق الله الإنسان في أعدل خلق، والذين آمنوا بالله وعملوا الصالحات لهم ثواب دائم غير مقطوع وإن هرموا، وقال السعدي: هذه النعمة العظيمة ينبغي القيام بشكرها، وأكثر الخلق منحرفون عن شكر المنعم.",
         "en": "Allah created man in the most balanced form; those who believe in Allah and do good deeds have a lasting reward that is never cut off, even if they grow old. al-Sa'di: this great favour calls for gratitude, yet most people turn away from thanking the Giver."
       },
@@ -334,9 +334,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:a88b8173aaf56c3c"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:a88b8173aaf56c3c"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:a88b8173aaf56c3c"
+      }
     },
     "history": []
   }

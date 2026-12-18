@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "017",
   "number": 17,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 111,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Al-Israa' waa suurad Makki ah. Waxay ku bilaabanaysaa safarkii habeenka ee Nebiga ﷺ laga soo qaaday Masjidka Xaramka ilaa Masjidka Aqsa. Waxay sheegaysaa taariikhda Banii Israa'iil iyo in Qur'aanku ku hanuuniyo jidka ugu toosan. Waxaa ku jira qayb ballaadhan oo amarro iyo reebanno ah (17:22–39): tawxiidka, wanaagga waalidka, xuquuqda qaraabada, ka fogaanshaha xumaanta, iyo dhexdhexaadnimada bixinta. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Al-Israa' waa suurad Makki ah. Waxay ku bilaabanaysaa safarkii habeenka ee Nebiga ﷺ laga soo qaaday Masjidka Xaramka ilaa Masjidka Aqsa. Waxay sheegaysaa taariikhda Banii Israa'iil iyo in Qur'aanku ku hanuuniyo jidka ugu toosan. Waxaa ku jira qayb ballaadhan oo amarro iyo reebanno ah (17:22–39): tawxiidka, baarriga waalidka, xuquuqda qaraabada, ka fogaanshaha foolxumooyinka, iyo dhexdhexaadnimada bixinta. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الإسراء سورة مكية. تبدأ بالإسراء بالنبي ﷺ من المسجد الحرام إلى المسجد الأقصى، وتذكر خبر بني إسرائيل، وأن القرآن يرشد إلى أقوم الطرق، وفيها مقطع جامع للأوامر والنواهي (١٧: ٢٢–٣٩): التوحيد، وبر الوالدين، وحق القرابة، واجتناب الفواحش، والاعتدال في الإنفاق. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Al-Isra is a Makkan Surah. It opens with the Prophet's ﷺ night journey from al-Masjid al-Haram to al-Masjid al-Aqsa, recounts the history of the Children of Israel, and states that the Quran guides to what is most upright. It contains a comprehensive passage of commands and prohibitions (17:22–39): tawhid, kindness to parents, the rights of relatives, avoiding indecency and moderation in spending. The selected teachings are not a complete list."
+      "en": "Al-Isra is a Makkan Surah. It opens with the Prophet's ﷺ night journey from al-Masjid al-Haram to al-Masjid al-Aqsa, recounts the history of the Children of Israel, and states that the Quran guides to what is most upright. It contains a comprehensive passage of commands and prohibitions (17:22–39): the oneness of Allah (tawheed), kindness to parents, the rights of relatives, avoiding indecency and moderation in spending. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -112,9 +112,9 @@
         "en": "Worship Allah alone and be good to parents"
       },
       "explanation": {
-        "so": "Alle wuxuu xukumay oo waajib ka dhigay in aan cid kale la caabudin, iyo in waalidka loo wanaaggeeyo, gaar ahaan marka ay gaboobaan, iyadoo lagula hadlo hadal sharaf leh.",
+        "so": "Alle wuxuu xukumay oo waajib ka dhigay in aan cid kale la caabudin, wuxuuna amray in waalidka loo wanaaggeeyo, gaar ahaan marka ay gaboobaan, oo lagula hadlo hadal sharaf leh.",
         "ar": "قضى الله وأوجب ألا يُعبد غيره، وأمر بالإحسان إلى الوالدين خاصة عند الكبر، وأن يقال لهما قول كريم.",
-        "en": "Allah has decreed and obligated that none be worshipped but Him, and that parents be treated with kindness, especially in old age, and spoken to with noble words."
+        "en": "Allah has decreed and made it obligatory that none be worshipped but Him, and He commanded kindness to parents, especially in old age, and speaking to them with noble words."
       },
       "verses": [
         {
@@ -186,12 +186,12 @@
       "title": {
         "so": "Is-hoosaysiinta waalidka iyo u-ducaynta",
         "ar": "خفض الجناح للوالدين والدعاء لهما",
-        "en": "Humility towards parents and praying for them"
+        "en": "Humility towards parents and supplicating for them"
       },
       "explanation": {
-        "so": "Waxaa la faray in waalidka loo is-hoosaysiiyo naxariis darteed, loona duceeyo: \"Rabbiyow u naxariiso sidii ay ii koriyeen anigoo yar.\" al-Muyassar: nolol iyo geeriba.",
+        "so": "Waxaa la faray in waalidka loo is-hoosaysiiyo naxariis darteed, loona duceeyo in Alle u naxariisto sidii ay qofka u koriyeen isagoo yar — nolol iyo geeriba (al-Muyassar).",
         "ar": "أُمر بالتواضع للوالدين رحمة بهما، والدعاء لهما: رب ارحمهما كما ربياني صغيرًا، أحياءً وأمواتًا (الميسر).",
-        "en": "One is commanded to be humble towards parents out of mercy and to pray: \"My Lord, have mercy on them as they raised me when I was small\" — in life and after death (al-Muyassar)."
+        "en": "One is commanded to be humble towards parents out of mercy, and to supplicate for them, asking Allah to have mercy on them as they raised one when small — in life and after death (al-Muyassar)."
       },
       "verses": [
         {
@@ -343,9 +343,9 @@
         "en": "Fulfilling covenants"
       },
       "explanation": {
-        "so": "Waxaa la faray in la oofiyo ballanka, maxaa yeelay ballanka waa la weydiin doonaa maalinta qiyaame.",
+        "so": "Waxaa la faray in la oofiyo ballanka, maxaa yeelay ballanka waa la weydiin doonaa Maalinta Qiyaamaha.",
         "ar": "أُمر بالوفاء بالعهد، إن العهد كان مسؤولًا عنه يوم القيامة.",
-        "en": "Covenants must be fulfilled, for every covenant will be asked about on the Day of Judgement."
+        "en": "One is commanded to fulfil covenants, for every covenant will be asked about on the Day of Resurrection."
       },
       "verses": [
         {
@@ -422,7 +422,7 @@
       "explanation": {
         "so": "Rasuulka ﷺ waxaa la faray inuu mu'miniinta u sheego inay is-dhexdooda ku hadlaan hadalka ugu wanaagsan, maxaa yeelay Shaydaanku wuxuu dhex gelinayaa colaad.",
         "ar": "أُمر الرسول ﷺ أن يقول للمؤمنين: قولوا التي هي أحسن، فإن الشيطان ينزغ بينهم.",
-        "en": "The Messenger ﷺ is told to tell the believers to say what is best to one another, for Satan sows discord among them."
+        "en": "The Messenger ﷺ is commanded to tell the believers to say what is best to one another, for Satan sows discord among them."
       },
       "verses": [
         {
@@ -497,9 +497,9 @@
         "en": "Establishing prayer at its times"
       },
       "explanation": {
-        "so": "Waxaa la faray in salaadda si dhammaystiran loo oogo laga bilaabo gacan-ku-dhigga qorraxda ilaa mugdiga habeenka (Duhur, Casar, Maqrib, Cishe), iyo salaadda Subax.",
+        "so": "Waxaa la faray in salaadda si dhammaystiran loo oogo laga bilaabo marka qorraxdu bartamaha cirka ka leexato ilaa mugdiga habeenka (Duhur, Casar, Maqrib, Cishe), iyo salaadda Subax.",
         "ar": "أُمر بإقامة الصلاة تامة من زوال الشمس إلى ظلمة الليل (الظهر والعصر والمغرب والعشاء) وصلاة الفجر.",
-        "en": "Prayer is to be established fully from the sun's decline until the dark of night (Dhuhr, 'Asr, Maghrib, 'Isha) and the dawn prayer."
+        "en": "One is commanded to establish the prayer fully from the sun's decline until the dark of night (Dhuhr, 'Asr, Maghrib, 'Isha), and the dawn prayer."
       },
       "verses": [
         {
@@ -571,14 +571,14 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Ha ku odhan waalidka \"uf\" ha canaananin",
+        "so": "Ha ku odhan waalidka \"uf\" hana canaanan",
         "ar": "النهي عن التأفف من الوالدين ونهرهما",
         "en": "Do not say \"uff\" to parents or rebuke them"
       },
       "explanation": {
-        "so": "Marka waalidka mid ama labaduba gaboobaan, waxaa la reebay in lagu yidhaa xitaa \"uf\", ama la canaanto ama si qallafsan loola hadlo.",
+        "so": "Marka waalidka mid ama labaduba gaboobaan, waxaa la reebay in lagu yidhaa \"uf\" ama la canaanto.",
         "ar": "نُهي عند كبر الوالدين أو أحدهما عن قول «أفّ» لهما، وعن نهرهما.",
-        "en": "When one or both parents reach old age, it is forbidden to say even \"uff\" to them, rebuke them or speak harshly."
+        "en": "When one or both parents reach old age, it is forbidden to say \"uff\" to them or to scold them."
       },
       "verses": [
         {
@@ -653,7 +653,7 @@
         "en": "Do not squander wealth"
       },
       "explanation": {
-        "so": "Waxaa la reebay in hantida lagu bixiyo macsiyad ama si khasaare ah; kuwa hantida ku bixiya macsiyadda iyo kuwa khasaariyaa waa walaalaha shayaadiinta, iyagoo addeeca.",
+        "so": "Waxaa la reebay in hantida lagu bixiyo macsiyad ama si khasaare ah; kuwa hantida ku bixiya macsiyadda iyo kuwa khasaariya waa walaalaha shayaadiinta, iyagoo adeeca.",
         "ar": "نُهي عن إنفاق المال في المعصية أو على وجه الإسراف، والمنفقون أموالهم في المعاصي والمسرفون هم إخوان الشياطين في طاعتهم.",
         "en": "Spending wealth on sin or wastefully is forbidden; those who spend on sin and squander are brothers of the devils, obeying them."
       },
@@ -900,9 +900,9 @@
         "en": "Do not come near adultery"
       },
       "explanation": {
-        "so": "Waxaa la reebay in loo dhowaado sinada iyo waxyaabaha u horseeda; waa foolxumo jid xun.",
+        "so": "Waxaa la reebay in loo dhowaado sinada iyo waxyaabaha u horseeda, maxaa yeelay waa fal fool xun iyo jid xun oo la qaado.",
         "ar": "نُهي عن قربان الزنا ودواعيه، إنه كان فاحشة وساء سبيلًا.",
-        "en": "Coming near adultery and what leads to it is forbidden; it is an indecency and an evil path."
+        "en": "Coming near adultery and what leads to it is forbidden, because it is a shameful deed and a wicked course to take."
       },
       "verses": [
         {
@@ -972,7 +972,7 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Ha u dhowaanina hantida agoonta",
+        "so": "Hantida agoonta ha u dhowaanina waxa u roon mooyee",
         "ar": "النهي عن التصرف في مال اليتيم إلا بما هو أصلح له",
         "en": "Do not touch an orphan's wealth except to improve it"
       },
@@ -1133,9 +1133,9 @@
         "en": "Do not walk the earth in arrogance"
       },
       "explanation": {
-        "so": "Waxaa la reebay in dhulka lagu socdo kibir iyo isla-weyni; ma dillaacin kartid dhulka, dhererkaaguna ma gaadhayo buuraha.",
+        "so": "Waxaa la reebay in dhulka lagu socdo kibir iyo isla-weyni; qofku ma dillaacin karo dhulka, dhererkiisuna ma gaadhayo buuraha.",
         "ar": "نُهي عن المشي في الأرض تكبرًا واختيالًا، فلن يخرق الأرض ولن يبلغ الجبال طولًا.",
-        "en": "Walking the earth in arrogance and conceit is forbidden; you cannot tear the earth apart or match the mountains in height."
+        "en": "Walking the earth in arrogance and conceit is forbidden; one can neither tear the earth apart nor match the mountains in height."
       },
       "verses": [
         {
@@ -1208,9 +1208,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:07617a6b17ada52c"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:07617a6b17ada52c"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:07617a6b17ada52c"
+      }
     },
     "history": []
   }

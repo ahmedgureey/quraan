@@ -130,7 +130,7 @@ void main() {
   testWidgets('unsupported schema version shows an update message', (
     tester,
   ) async {
-    await launchWithFiles(tester, filesWith(enc(surah(schemaVersion: 2))));
+    await launchWithFiles(tester, filesWith(enc(surah(schemaVersion: 3))));
     await openSurah(tester, 1);
     expect(
       find.text('This content needs a newer version of the app.'),

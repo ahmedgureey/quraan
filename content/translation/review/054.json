@@ -1,0 +1,135 @@
+{
+  "surah": 54,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "054-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda Al-Qamar waa suurad Makki ah. Waxay sheegaysaa in Saacaddu soo dhowaatay iyo in mushrikiintu ka jeedsadaan calaamadaha. Waxay xusaysaa qowmkii Nuux, Caad, Thamuud, qowmkii Luud iyo Fircoon, iyadoo ku celcelinaysa in Qur'aanka loo fududeeyey xusuusta. Waxay ku dhammaanaysaa in wax walba qadar ku dhacaan oo la qoray, iyo abaalmarinta kuwa Alle ka cabsada. Suuradu waa sheekooyin u badan; casharro yar ayaa laga doortay.",
+          "after": "Suuradda Al-Qamar waa suurad Makki ah. Waxay sheegaysaa in Saacaddu soo dhowaatay iyo in mushrikiintu ka jeedsadaan calaamadaha. Waxay xusaysaa qowmkii Nuux, Caad, Thamuud, qowmkii Luud iyo Fircoon, iyadoo ku celcelinaysa in Qur'aanka loo fududeeyey xusuusta. Waxay ku dhammaanaysaa in wax walba qadar ku dhacaan oo la qoray, iyo abaalmarinta kuwa Alle ka cabsada. Suuraddu waa sheekooyin u badan; casharro yar ayaa laga doortay.",
+          "note": "Suuradu → Suuraddu."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Qamar is a Makkan Surah. It speaks of the Hour drawing near and the polytheists turning from the signs, and recalls the people of Nuh, 'Ad, Thamud, the people of Lut and Pharaoh, repeating that the Qur'an is made easy to remember. It closes with everything happening by decree and being recorded, and the reward of the God-fearing. The Surah is mostly narrative, so only a few teachings are selected.",
+          "after": "Al-Qamar is a Makkan Surah. It speaks of the Hour drawing near and the polytheists turning from the signs, and recalls the people of Noah, 'Ad, Thamud, the people of Lot and Pharaoh, repeating that the Quran is made easy to remember. It closes with everything happening by decree and being recorded, and the reward of those mindful of Allah. The Surah is mostly narrative, so only a few teachings are selected.",
+          "note": "Qur'an → Quran (glossary T08) Nuh → Noah (glossary §1) Lut → Lot (English form, as glossary §1 does for other prophets) المتقين (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "054-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Qur'aanka waa la fududeeyey ee ha laga waanoobo",
+          "after": "Qur'aanka waxaa loo fududeeyey xusuusta",
+          "note": "Arabic title is a statement (ميسر للذكر); the Somali added an imperative (\"so take heed\")."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology",
+            "classification_mismatch"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Qur'an is made easy, so take heed of it",
+          "after": "The Quran is made easy for remembrance",
+          "note": "Qur'an → Quran (glossary T08) Arabic title is a statement; \"so take heed of it\" turned it into an imperative."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Allah made the Qur'an's words easy to recite and memorise and its meanings easy to understand, so that people remember and take heed, and He invites them to take heed. al-Muyassar: this verse and those like it urge much recitation, learning and teaching of it.",
+          "after": "Allah made the Quran's words easy to recite and memorise and its meanings easy to understand, so that people remember and take heed, and He invites them to take heed. al-Muyassar: this verse and those like it urge much recitation, learning and teaching of it.",
+          "note": "Qur'an → Quran (glossary T08)"
+        }
+      ]
+    },
+    {
+      "claimId": "054-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "054-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "054-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Wax kasta oo dadku sameeyaan, mid yar iyo mid weynba, waa qoran yahay, waana lagu abaalmarin doonaa. al-Sacdi: tani waa xaqiiqada qadarka.",
+          "after": "Wax kasta oo dadku sameeyaan, mid yar iyo mid weynba, waa qoran yahay, waana lagu abaalmarin doonaa. al-Sacdi: tani waa xaqiiqada qadaa'a iyo qadarka.",
+          "note": "Arabic: القضاء والقدر."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

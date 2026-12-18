@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "041",
   "number": 41,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 54,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Fussilat waa suurad Makki ah. Waxay ku bilaabanaysaa Qur'aanka aayadihiisa la faahfaahiyey iyo dadka badankiisa oo ka jeedsada. Waxay sheegaysaa abuurka samooyinka iyo dhulka, halaagii Caad iyo Thamuud, maalinta maqalka, aragga iyo maqaarku ka marag kacaan qofka, kuwa toosnaada iyo malaa'igta u soo degta, fadliga ugu yeedhidda Alle iyo ka celinta xumaanta wanaag. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Fussilat waa suurad Makki ah. Waxay ku bilaabantaa Qur'aanka aayadihiisa la faahfaahiyey iyo dadka badankood oo ka jeedsada. Waxay sheegtaa abuurka samooyinka iyo dhulka, halaagii Caad iyo Thamuud, markhaati-furka maqalka, aragga iyo maqaarka Maalinta Qiyaamaha, kuwa toosnaada iyo malaa'igta ku soo degta, fadliga in dadka loogu yeedho Alle, iyo in xumaanta lagu celiyo wanaag. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة فصلت سورة مكية. تبدأ بالقرآن المفصّلة آياته وإعراض أكثر الناس عنه، وتذكر خلق السماوات والأرض، وهلاك عاد وثمود، وشهادة السمع والأبصار والجلود يوم القيامة، والذين استقاموا وتنزّل الملائكة عليهم، وفضل الدعوة إلى الله ودفع السيئة بالحسنة. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Fussilat is a Makkan Surah. It opens with the Qur'an whose verses are made distinct and with most people turning away from it. It tells of the creation of the heavens and the earth, the destruction of 'Ad and Thamud, the Day when hearing, sight and skin testify, those who stand firm and the angels who descend on them, the merit of calling to Allah and repelling evil with good. The selected teachings are not a complete list."
+      "en": "Fussilat is a Makkan Surah. It opens with the Quran whose verses are made distinct and with most people turning away from it. It tells of the creation of the heavens and the earth, the destruction of 'Ad and Thamud, the testimony of hearing, sight and skin on the Day of Resurrection, those who stand firm and the angels who descend on them, the merit of calling to Allah and repelling evil with good. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -176,7 +176,7 @@
         "en": "Prostrating to Allah alone"
       },
       "explanation": {
-        "so": "Habeenka, maalinta, qorraxda iyo dayaxu waa calaamadaha Alle. Dadka waxaa la faray inay u sujuudaan Alle keligiis ee abuuray, ee aanay u sujuudin qorraxda iyo dayaxa.",
+        "so": "Habeenka, maalinta, qorraxda iyo dayaxu waxay ka mid yihiin calaamadaha Alle. Dadka waxaa la faray inay u sujuudaan Alle keligiis oo iyaga abuuray, oo aanay u sujuudin qorraxda iyo dayaxa.",
         "ar": "الليل والنهار والشمس والقمر من آيات الله، وأُمر الناس أن يسجدوا لله وحده الذي خلقهن لا للشمس ولا للقمر.",
         "en": "Night, day, the sun and the moon are among Allah's signs. People are commanded to prostrate to Allah alone, who created them, and not to the sun or the moon."
       },
@@ -253,9 +253,9 @@
         "en": "Affirming Allah as Lord and standing firm"
       },
       "explanation": {
-        "so": "Kuwa qirta in Alle keligiis yahay Rabbigood, kadibna ku adkaysta fulinta amarradiisa iyo ka fogaanshaha reebabkiisa, malaa'igtu waxay ugu soo degaysaa bishaaro. al-Sacdi: tani waa ku dhiirrigelin in lagu daydo.",
+        "so": "Kuwa qirta in Alle keligiis yahay Rabbigood, kadibna ku adkaysta fulinta amarradiisa iyo ka fogaanshaha reebabkiisa, malaa'igtu waxay ugu soo degtaa bishaaro. al-Sacdi: arrintaas waxaa si dadban ugu jirta ku dhiirrigelin in lagu daydo.",
         "ar": "الذين أقرّوا بأن الله وحده ربهم، ثم ثبتوا على امتثال أوامره واجتناب نواهيه، تتنزل عليهم الملائكة بالبشرى، وقال السعدي: في ضمن ذلك الحث على الاقتداء بهم.",
-        "en": "Those who affirm that Allah alone is their Lord and then remain steadfast in obeying His commands and avoiding His prohibitions receive the angels with good news. al-Sa'di: this implicitly urges following their example."
+        "en": "Those who affirm that Allah alone is their Lord and then remain steadfast in obeying His commands and avoiding His prohibitions — the angels descend upon them with good news. al-Sa'di: this implicitly urges following their example."
       },
       "verses": [
         {
@@ -402,7 +402,7 @@
       "type": "derived_guidance",
       "nature": "moral_lesson",
       "title": {
-        "so": "Xumaanta ku celi wanaag",
+        "so": "Xumaanta oo wanaag lagu celiyo",
         "ar": "دفع السيئة بالحسنة",
         "en": "Repelling evil with good"
       },
@@ -563,7 +563,7 @@
       "explanation": {
         "so": "Qofkii camal wanaagsan sameeya, faa'iidadiisu isaga ayay u noqotaa; qofkii xumaan sameeyana dhibkeedu isaga ayuu ku noqdaa. Alle addoomadiisa ma dulmiyo. al-Sacdi: tani waxay ku boorrinaysaa khayrka.",
         "ar": "من عمل صالحًا فنفعه عائد إليه، ومن أساء فضرره عليه، وما الله بظلام للعبيد، وقال السعدي: في هذا حث على فعل الخير.",
-        "en": "Whoever does good benefits himself, and whoever does evil harms himself; Allah wrongs no one. al-Sa'di: this urges doing good."
+        "en": "Whoever does good, its benefit returns to him, and whoever does evil, its harm is upon him; Allah does not wrong His servants. al-Sa'di: this urges doing good."
       },
       "verses": [
         {
@@ -712,12 +712,12 @@
       "type": "derived_warning",
       "nature": null,
       "title": {
-        "so": "Digniin: malaynta in Alle aanu wax ogayn",
+        "so": "Digniin: malaynta in camalka Alle ka qarsoomi karo",
         "ar": "التحذير من ظن خفاء الأعمال على الله",
         "en": "Warning against assuming Allah does not know one's deeds"
       },
       "explanation": {
-        "so": "Kuwa dembiyada galay waxay u maleeyeen in wax badan oo ay samaynayaan Alle ka qarsoon yihiin; malahaas xun ayaa halaagay. Maqalkooda, araggooda iyo maqaarkooda ayaa ka marag kacay.",
+        "so": "Kuwa dambiyada galay waxay u maleeyeen in wax badan oo ay samaynayaan Alle ka qarsoon yihiin; malahaas xun ayaa halaagay. Maqalkooda, araggooda iyo maqaarkooda ayaa ka marag kacay.",
         "ar": "ظن مرتكبو المعاصي أن كثيرًا من أعمالهم يخفى على الله، فأهلكهم ظنهم السيئ، وشهدت عليهم أسماعهم وأبصارهم وجلودهم.",
         "en": "Those who committed sins assumed that much of what they did was hidden from Allah; that bad assumption ruined them, and their hearing, sight and skin testified against them."
       },
@@ -789,14 +789,14 @@
       "type": "derived_warning",
       "nature": null,
       "title": {
-        "so": "Digniin: kibirka iyo ku faanidda xoog",
+        "so": "Digniin: kibirka iyo ku khiyaamoobidda xoogga",
         "ar": "التحذير من الاستكبار والاغترار بالقوة",
-        "en": "Warning against arrogance and pride in strength"
+        "en": "Warning against arrogance and being deluded by strength"
       },
       "explanation": {
-        "so": "Qowmkii Caad waxay dhulka ku kibreen xaqdarro, waxayna ku khiyaanoobeen xooggooda, iyagoo illaaway in Alle ee abuuray uu ka xoog badan yahay.",
+        "so": "Qowmkii Caad waxay xaqdarro ugu kibreen dadka, waxayna ku khiyaamoobeen xooggooda, iyagoo illaaway in Alle oo abuuray uu iyaga ka xoog badan yahay.",
         "ar": "تكبّر قوم عاد على العباد بلا حق واغترّوا بقوتهم، ونسوا أن خالقهم سبحانه أعظم منهم قوة.",
-        "en": "The people of 'Ad were arrogant on earth without right and were deluded by their strength, forgetting that Allah who created them is stronger."
+        "en": "The people of 'Ad were arrogant towards people without right and were deluded by their strength, forgetting that Allah who created them is greater than them in strength."
       },
       "verses": [
         {
@@ -945,12 +945,12 @@
       "title": {
         "so": "Digniin: dadka ka celinta Qur'aanka",
         "ar": "التحذير من الصد عن القرآن",
-        "en": "Warning against turning people away from the Qur'an"
+        "en": "Warning against turning people away from the Quran"
       },
       "explanation": {
         "so": "Gaaladu waxay isku dardaarmeen inaanay Qur'aanka dhegaysan, buuqna ka sameeyaan marka la akhrinayo si ay uga adkaadaan. Tani waxaa lagu sheegay hab canaan ah.",
         "ar": "تواصى الكفار ألا يسمعوا القرآن وأن يلغوا عند قراءته ليغلبوا، وذُكر ذلك ذمًّا لهم.",
-        "en": "The disbelievers urged one another not to listen to the Qur'an and to make noise during its recitation in order to prevail. This is related in condemnation."
+        "en": "The disbelievers urged one another not to listen to the Quran and to make noise during its recitation in order to prevail. This is related in condemnation."
       },
       "verses": [
         {
@@ -1025,7 +1025,7 @@
         "en": "Warning against despairing of Allah's mercy"
       },
       "explanation": {
-        "so": "Qofku kama daalo weydiisashada khayrka adduunka, laakiin markii dhib gaadho wuu ka quustaa naxariista Alle. al-Muyassar: taasi waxay ka timaaddaa malaha xun ee Rabbigiis.",
+        "so": "Qofku kama daalo weydiisashada khayrka, laakiin markii shar gaadho wuu ka quustaa naxariista Alle. al-Muyassar: taasi waxay ka timaaddaa malaha xun ee uu Rabbigiis ka qabo.",
         "ar": "لا يملّ الإنسان من طلب الخير، فإذا أصابه شر يئس من رحمة الله، وقال الميسر: بسوء الظن بربه.",
         "en": "A person never tires of asking for good, yet when harm touches him he despairs of Allah's mercy. al-Muyassar: from a bad opinion of his Lord."
       },
@@ -1100,9 +1100,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:74bd0f5ef0c6c832"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:74bd0f5ef0c6c832"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:74bd0f5ef0c6c832"
+      }
     },
     "history": []
   }

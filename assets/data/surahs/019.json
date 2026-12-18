@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "019",
   "number": 19,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 98,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
       "so": "Suuradda Maryam waa suurad Makki ah. Waxay ka sheekaynaysaa baryadii Zakariyaa iyo dhalashada Yaxye, dhalashada Ciise iyo daahirnimada Maryam, yeeristii Ibraahiim ee aabbihiis, iyo sifooyinka Muuse, Ismaaciil iyo Idriis. Waxay sheegaysaa jiilal salaadda dayacay, waxayna si adag u beeninaysaa sheegashada in Raxmaanku ilmo yeeshay. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة مريم سورة مكية. تقص دعاء زكريا وولادة يحيى، وولادة عيسى وبراءة مريم، ودعوة إبراهيم لأبيه، وصفات موسى وإسماعيل وإدريس، وتذكر خلفًا أضاعوا الصلاة، وتردّ بشدة على من زعم أن للرحمن ولدًا. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Maryam is a Makkan Surah. It tells of Zakariyya's prayer and the birth of Yahya, the birth of 'Isa and Maryam's innocence, Ibrahim's call to his father, and the qualities of Musa, Isma'il and Idris. It mentions generations who neglected prayer and strongly refutes the claim that the Most Merciful has taken a son. The selected teachings are not a complete list."
+      "en": "Maryam is a Makkan Surah. It tells of Zechariah's supplication and the birth of Yahya, the birth of Jesus and Mary's innocence, Abraham's call to his father, and the qualities of Moses, Isma'il and Idris. It mentions generations who neglected the prayer and strongly refutes the claim that the Most Merciful has taken a son. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -261,14 +261,14 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Wanaagga waalidka — tusaalaha Yaxye iyo Ciise",
+        "so": "Baarriga waalidka — tusaalaha Yaxye iyo Ciise",
         "ar": "بر الوالدين — قدوة يحيى وعيسى",
-        "en": "Dutifulness to parents — the example of Yahya and 'Isa"
+        "en": "Dutifulness to parents — the example of Yahya and Jesus"
       },
       "explanation": {
         "so": "Yaxye waxaa lagu ammaanay inuu waalidkiis u wanaagsanaa, Ciisena wuxuu sheegay in Alle ka dhigay mid hooyadiis u wanaagsan, oo aan kibir iyo caasinimo lahayn.",
         "ar": "مُدح يحيى بأنه كان برًّا بوالديه، وذكر عيسى أن الله جعله برًّا بوالدته ولم يجعله جبارًا شقيًا.",
-        "en": "Yahya is praised for being dutiful to his parents, and 'Isa said Allah made him dutiful to his mother, not arrogant or disobedient."
+        "en": "Yahya is praised for being dutiful to his parents, and Jesus said Allah made him dutiful to his mother, not arrogant or disobedient."
       },
       "verses": [
         {
@@ -474,7 +474,7 @@
         "en": "Warning against claiming the Most Merciful has a son"
       },
       "explanation": {
-        "so": "Sheegashada in Raxmaanku ilmo yeeshay waa wax aad u xun oo samooyinka iyo dhulku u dhowaanayaan inay ka dillaacaan; Raxmaanka uma qalanto inuu ilmo yeesho.",
+        "so": "Sheegashada in Raxmaanku ilmo yeeshay waa wax aad u xun oo samooyinku u dhowaanayaan inay ka dillaacaan; Raxmaanka uma qalanto inuu ilmo yeesho.",
         "ar": "نسبة الولد إلى الرحمن قول منكر شنيع تكاد السماوات تتشقق منه، ولا يليق اتخاذ الولد بالرحمن.",
         "en": "Saying that the Most Merciful has taken a son is a monstrous claim at which the heavens almost burst; it does not befit the Most Merciful to take a son."
       },
@@ -581,9 +581,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:a44451d664745e4e"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:a44451d664745e4e"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:a44451d664745e4e"
+      }
     },
     "history": []
   }

@@ -21,6 +21,8 @@ final class JsonReader {
 
   bool has(String key) => _map.containsKey(key);
 
+  Iterable<String> get keys => _map.keys;
+
   Object? raw(String key) {
     if (!_map.containsKey(key)) {
       throw ContentFormatException('missing required field', path: _at(key));

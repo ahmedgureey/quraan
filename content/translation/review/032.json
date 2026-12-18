@@ -1,0 +1,275 @@
+{
+  "surah": 32,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "032-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Suuradda As-Sajda waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku ka yimid Rabbiga caalamka, waxayna sheegaysaa abuurka samooyinka iyo insaanka, diidmada soo bixidda, ceebta dembiilayaasha Maalinta Qiyaamaha, iyo sifooyinka mu'miniinta sujuuda oo habeenkii tukada. Waxay xustaa Muuse iyo imaamyadii Banii Israa'iil ee samirka iyo yaqiinta lahaa. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda As-Sajda waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku ka yimid Rabbiga caalamka, waxayna sheegaysaa abuurka samooyinka iyo insaanka, diidmada soo bixidda, ceebta dambiilayaasha Maalinta Qiyaamaha, iyo sifooyinka mu'miniinta sujuuda oo habeenkii tukada. Waxay xustaa Muuse iyo imaamyadii Banii Israa'iil ee samirka iyo yaqiinta lahaa. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "dembi → dambi (G67)"
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "As-Sajdah is a Makkan Surah. It affirms that the Qur'an is from the Lord of the worlds, speaks of the creation of the heavens and of man, the denial of resurrection and the disgrace of the criminals on the Day of Resurrection, and describes the believers who prostrate and pray at night. It mentions Musa and the leaders of the Children of Israel who were patient and certain. The selected teachings are not a complete list.",
+          "after": "As-Sajdah is a Makkan Surah. It affirms that the Quran is from the Lord of the worlds, speaks of the creation of the heavens and of man, the denial of resurrection and the disgrace of the criminals on the Day of Resurrection, and describes the believers who prostrate and pray at night. It mentions Moses and the leaders of the Children of Israel who were patient and certain. The selected teachings are not a complete list.",
+          "note": "Qur'an → Quran (G16) Musa → Moses (glossary §1)"
+        }
+      ]
+    },
+    {
+      "claimId": "032-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Sujuudda iyo tasbiixa marka la waaniyo",
+          "after": "Sujuudda iyo tasbiixa marka aayaadka lagu waaniyo",
+          "note": "Arabic بالآيات."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Prostrating and glorifying Allah when reminded",
+          "after": "Prostrating and glorifying Allah when reminded of His verses",
+          "note": "Arabic بالآيات."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta dhabta ah waxaa lagu tilmaamay in marka aayaadka lagu waaniyo ay Alle u sujuudaan iyagoo ammaanaya, oo aanay iska weynayn cibaadadiisa.",
+          "after": "Mu'miniinta dhabta ah waxaa lagu tilmaamay in marka aayaadka lagu waaniyo ay Alle u sujuudaan iyagoo ku tasbiixsanaya ammaantiisa, oo aanay iska weynayn cibaadadiisa.",
+          "note": "Arabic مسبحين بحمده."
+        }
+      ]
+    },
+    {
+      "claimId": "032-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Salaadda habeenka, cabsi iyo rajo, iyo bixinta",
+          "after": "Salaadda habeenka, baryada cabsi iyo rajo leh, iyo bixinta",
+          "note": "Arabic الدعاء (supplication) was missing."
+        }
+      ]
+    },
+    {
+      "claimId": "032-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Samirka iyo yaqiinta ayaa hoggaan keena",
+          "after": "Samirka iyo yaqiinta ayaa lagu gaadhaa hoggaaminta diinta",
+          "note": "Arabic الإمامة في الدين."
+        }
+      ]
+    },
+    {
+      "claimId": "032-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle wuxuu dadka siiyey maqal, arag iyo qalbi ay wax ku fahmaan, wuxuuna ku canaantay in shukrigoodu yar yahay.",
+          "after": "Alle wuxuu dadka xusuusiyey nimcada maqalka, aragga iyo qalbiyada ay wax ku fahmaan, wuxuuna ku canaantay in shukrigoodu yar yahay.",
+          "note": "Arabic ذكّر (reminded them of the gift)."
+        }
+      ]
+    },
+    {
+      "claimId": "032-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Alle wuxuu sheegay inaan cidi ka daalimsanayn qof aayaadkiisa lagu waaniyey kadibna ka jeestay oo aan ka waano qaadan, iyo inuu dembiilayaasha ka aarsanayo.",
+          "after": "Alle wuxuu sheegay inaan cidi ka daalimsanayn qof aayaadkiisa lagu waaniyey kadibna ka jeestay oo aan ka waano qaadan, iyo inuu dambiilayaasha ka aarsanayo.",
+          "note": "dembi → dambi (G67)"
+        }
+      ]
+    },
+    {
+      "claimId": "032-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Dembiilayaasha waxaa la odhan doonaa: dhadhamiya cadaabka maadaama aad illowdeen la kulanka maalintan. al-Muyassar: iyagoo ku mashquulsan raaxada adduunka.",
+          "after": "Dambiilayaasha waxaa la odhan doonaa: dhadhamiya cadaabka maadaama aad ka gafleen la kulanka maalintan. al-Muyassar: iyo ku dhex-milmiddiinna raaxada adduunka.",
+          "note": "dembi → dambi (G67) Arabic غفلتكم (heedlessness) and انغماسكم (your immersion)."
+        }
+      ]
+    },
+    {
+      "claimId": "032-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dembiilayaashu Maalinta Qiyaamaha madaxa ayay hoos u dhigi doonaan, waxayna weydiisan doonaan in adduunka loo celiyo si ay wanaag u sameeyaan; al-Sacdi: waqtigii celinta wuu dhammaaday.",
+          "after": "Dambiilayaashu Maalinta Qiyaamaha madaxa ayay hoos u dhigi doonaan, waxayna weydiisan doonaan in adduunka loo celiyo si ay wanaag u sameeyaan; al-Sacdi: waqtigii celinta wuu dhammaaday.",
+          "note": "dembi → dambi (G67)"
+        }
+      ]
+    },
+    {
+      "claimId": "032-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "032-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: ciqaabta yar ee adduunka",
+          "after": "Cadaabka yar waa digniin loogu baaqayo soo noqosho",
+          "note": "Somali title said \"of this world\"; the Arabic title does not, and the sources differ (al-Sa'di includes the barzakh)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 4 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    }
+  ],
+  "surahNotes": [
+    "Somali \"dembiilayaasha\" → \"dambiilayaasha\" (G67 spelling)."
+  ]
+}

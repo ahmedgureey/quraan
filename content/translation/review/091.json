@@ -1,0 +1,137 @@
+{
+  "surah": 91,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "091-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Ash-Shams is a Makkan Surah. It swears by the sun, moon, day, night, sky, earth and the soul that Allah made the soul know the paths of good and evil, that whoever purifies his soul succeeds, and whoever buries it in sin fails. It recalls how Thamud denied their prophet Salih and were destroyed. The selected teachings are not a complete list.",
+          "after": "Ash-Shams is a Makkan Surah. It swears by the sun, moon, day, night, sky, earth and the soul, affirming that Allah made the soul know the paths of good and evil, that whoever purifies his soul succeeds, and whoever buries it in sin fails. It recalls how Thamud denied their prophet Salih and were destroyed. The selected teachings are not a complete list.",
+          "note": "The oath and its subject ran together ambiguously."
+        }
+      ]
+    },
+    {
+      "claimId": "091-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Alle nafta wuxuu u fahamsiiyey waxa xun si ay uga fogaato iyo waxa wanaagsan si ay u samayso. Waxaa guulaystay kan naftiisa ku qurxiya akhlaaqda wanaagsan oo ka nadiifiya xumaha. al-Sacdi: waa inuu ka daahiriyo dembiyada, ku kor qaado adeecidda Alle, cilmi waxtar leh iyo camal wanaagsan.",
+          "after": "Alle nafta wuxuu u fahamsiiyey waxa xun si ay uga fogaato iyo waxa wanaagsan si ay u samayso. Waxaa guulaystay kan naftiisa ku qurxiya akhlaaqda wanaagsan oo ka nadiifiya xumaha. al-Sacdi: wuxuu ka daahiriyey dembiyada, kor ugu qaaday adeecidda Alle, kuna sarraysiiyey cilmi waxtar leh iyo camal wanaagsan.",
+          "note": "Arabic describes what the successful one did; Somali 'waa inuu' made it an obligation."
+        }
+      ]
+    },
+    {
+      "claimId": "091-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waa khasaaray kan naftiisa ku qariya dembiyada iyo xumaha. al-Sacdi: kan ku wasakheeya akhlaaq xun, ka taga waxa kamilaya, oo adeegsada waxa fool xumeeya.",
+          "after": "Waa khasaaray kan naftiisa ku qariya dembiyada iyo xumaha. al-Sacdi: kan ku wasakheeya akhlaaq xun, ka taga waxa kamilaya oo kobciya, oo adeegsada waxa fool xumeeya.",
+          "note": "Arabic: leaves what perfects it and makes it grow (ويُنمّيها); second verb was missing."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Whoever hides his soul away in sins and wrongdoing fails. al-Sa'di: he stains it with vices, leaves what perfects it, and uses what disgraces it.",
+          "after": "Whoever hides his soul away in sins and wrongdoing fails. al-Sa'di: he stains it with vices, leaves what perfects it and makes it grow, and uses what disgraces it.",
+          "note": "Arabic ويُنمّيها was missing."
+        }
+      ]
+    },
+    {
+      "claimId": "091-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: xad gudub iyo ku raacidda xumaanta",
+          "after": "Digniin: xad-gudubka iyo ku raalli ahaanshaha xumaanta",
+          "note": "Arabic: approving of wrongdoing (الرضا بالمنكر); Somali said 'following'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Thamuud waxay nebigooda u beeniyeen xad gudubkooda dembiyada. Kan ugu xun ayaa dilay hasha, kuwa kalena way ku raalli ahaayeen, sidaas darteed dembiga way la wadaageen, cadaabkuna wuu wada gaadhay. al-Sacdi: kibirkooda iyo ka sarraysiinta xaqa.",
+          "after": "Thamuud waxay nebigooda u beeniyeen xad gudubkooda dembiyada. Kan ugu xun ayaa dilay hasha, kuwa kalena way ku raalli ahaayeen, sidaas darteed dembiga way la wadaageen, cadaabkuna wuu wada gaadhay. al-Sacdi: xad-gudubkooda iyo iska-sarraysiintooda xaqa darteed.",
+          "note": "Arabic طغيان = transgression, not arrogance."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Thamud denied their prophet because of their excess in sin. The most wretched of them killed the she-camel with the others' approval, so they shared the sin and the punishment covered them all. al-Sa'di: because of their arrogance and rising above the truth.",
+          "after": "Thamud denied their prophet because of their excess in sin. The most wretched of them killed the she-camel with the others' approval, so they shared the sin and the punishment covered them all. al-Sa'di: because of their transgression and holding themselves above the truth.",
+          "note": "Arabic طغيان = transgression, not arrogance; 'rising above the truth' was misleading."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

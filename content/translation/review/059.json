@@ -1,0 +1,290 @@
+{
+  "surah": 59,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "059-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Al-Hashr is a Madinan Surah. It tells of the expulsion of Banu al-Nadir and its lesson for people of insight, the ruling on fay' (wealth gained without fighting), the qualities of the Emigrants, the Ansar and those who came after them, and the hypocrites' false promises. It closes with the command to piety and self-examination and with Allah's names. The rules for dividing fay' are not summarised. The selected teachings are not a complete list.",
+          "after": "Al-Hashr is a Madinan Surah. It tells of the expulsion of Banu al-Nadir and its lesson for people of insight, the ruling on fay' (wealth gained without fighting), the qualities of the Emigrants, the Ansar and those who came after them, and the hypocrites' false promises. It closes with the command to mindfulness of Allah (taqwa) and self-examination and with Allah's names. The rules for dividing fay' are not summarised. The selected teachings are not a complete list.",
+          "note": "تقوى → 'mindfulness of Allah' (glossary G62), not 'piety'/'fear'."
+        }
+      ]
+    },
+    {
+      "claimId": "059-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Piety and examining what one has sent ahead",
+          "after": "Mindfulness of Allah and self-examination",
+          "note": "تقوى → 'mindfulness of Allah' (glossary G62), not 'piety'/'fear'. Title follows محاسبة النفس."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan, oo naf kastaa ay eegto waxay u hormarisay Maalinta Qiyaamaha. al-Sacdi: taqwada Alle qarsoodi iyo muuqaal, xaalad kasta.",
+          "after": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan, oo naf kastaa ay eegto waxay u hormarisay Maalinta Qiyaamaha. al-Sacdi: ku dhegganaanshaha taqwada Alle qarsoodi iyo muuqaal, xaalad kasta.",
+          "note": "لزوم (holding to) was omitted."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to fear Allah and that every soul look at what it has sent ahead for the Day of Resurrection. al-Sa'di: holding to piety in private and in public, in every state.",
+          "after": "Believers are commanded to be mindful of Allah, and every soul is to look at what it has sent ahead for the Day of Resurrection. al-Sa'di: holding to mindfulness of Him in private and in public, in every state.",
+          "note": "تقوى → 'mindfulness of Allah' (glossary G62), not 'piety'/'fear'."
+        }
+      ]
+    },
+    {
+      "claimId": "059-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa la faray inay qaataan waxa Rasuulku siiyo, kana joogsadaan waxa uu ka reebo, oo ay Alle ka cabsadaan. al-Mukhtasar wuxuu ku koobay hantida fay'-ga; al-Muyassar iyo al-Sacdi: aayaddu waa asal u ah waajibnimada raacidda Sunnada.",
+          "after": "Mu'miniinta waxaa la faray inay qaataan waxa Rasuulku siiyo, kana joogsadaan waxa uu ka reebo, oo ay Alle ka cabsadaan. al-Mukhtasar wuxuu ku koobay hantida fay'-ga; al-Muyassar: aayaddu waa asal u ah waajibnimada ku camal-falka Sunnada; al-Sacdi: tani waxay koobaysaa asalka diinta iyo laamaheeda.",
+          "note": "Somali attributed al-Muyassar's statement to al-Sa'di as well and dropped al-Sa'di's own point (foundations and branches)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are commanded to take what the Messenger gives them, refrain from what he forbids and fear Allah. al-Mukhtasar limits it to fay' wealth; al-Muyassar: the verse is a basis for the obligation to follow the Sunnah; al-Sa'di: it covers the foundations and branches of religion.",
+          "after": "Believers are commanded to take what the Messenger gives them, refrain from what he forbids and be mindful of Allah. al-Mukhtasar limits it to fay' wealth; al-Muyassar: the verse is a basis for the obligation to follow the Sunnah; al-Sa'di: it covers the foundations and branches of religion.",
+          "note": "تقوى → 'mindfulness of Allah' (glossary G62), not 'piety'/'fear'."
+        }
+      ]
+    },
+    {
+      "claimId": "059-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "059-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Kuwa ka dambeeyey Muhaajiriinta iyo Ansaarta waxaa lagu ammaanay inay Alle ka baryaan dambi dhaaf iyaga iyo walaalahood hore, iyo inaan qalbigooda lagu ridin xiqdi mu'min kasta.",
+          "after": "Kuwa ka dambeeyey Muhaajiriinta iyo Ansaarta waxaa lagu ammaanay inay Alle ka baryaan dambi-dhaaf iyaga iyo walaalahood hore, iyo inaanu qalbigooda ku ridin xiqdi ay u qabaan mu'min kasta.",
+          "note": "dambi-dhaaf (G67); clearer: rancour towards any believer, asked of Allah."
+        }
+      ]
+    },
+    {
+      "claimId": "059-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Reflecting on the Qur'an",
+          "after": "Reflecting on the Quran",
+          "note": "Glossary T08: 'Quran'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Haddii Qur'aanka buur lagu soo dejin lahaa, waxay u khushuuci lahayd oo u kala jajabmi lahayd cabsida Alle darteed. al-Muyassar: aayaddu waxay ku boorrinaysaa ka fiirsashada Qur'aanka iyo fahamka macnihiisa.",
+          "after": "Alle wuxuu tusaale u soo qaadanayaa in buur, haddii Qur'aanka lagu soo dejin lahaa, ay u khushuuci lahayd oo kala dillaaci lahayd cabsida Alle darteed. al-Muyassar: aayaddu waxay ku boorrinaysaa ka fiirsashada Qur'aanka iyo fahamka macnihiisa.",
+          "note": "First sentence read as a translation of the verse; rewritten as a paraphrase."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "terminology"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Had the Qur'an been sent down on a mountain, it would have humbled itself and split apart in awe of Allah. al-Muyassar: the verse urges reflection on the Qur'an and understanding its meanings.",
+          "after": "Allah gives the example that a mountain, were the Quran sent down upon it, would be humbled and crack apart in awe of Him. al-Muyassar: the verse urges reflection on the Quran and understanding its meanings.",
+          "note": "First sentence read as a translation of the verse; rewritten as a paraphrase. Qur'an → Quran."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Arabic repeats a 9-word run of the verse 59:21 (mountain humbled and split apart). verse_overlap.dart (Sa'di braces only) does not catch it; a reviewer should decide whether to rephrase the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "059-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Believers are forbidden to be like those who forgot Allah by abandoning His command, so He made them forget themselves; they are the defiantly disobedient.",
+          "after": "Believers are prohibited from being like those who forgot Allah by abandoning His command, so He made them forget themselves; they are the defiantly disobedient.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        }
+      ]
+    },
+    {
+      "claimId": "059-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Waxa Banii Nadiir ku dhacay wuxuu ka dhashay inay ka horyimaadeen Alle iyo Rasuulkiisa — al-Mukhtasar: gaalnimadooda iyo jebintii axdiyada; qofkii Alle ka horyimaada, Alle ciqaabtiisu way adag tahay. Dadka aragtida leh waxaa la faray inay ka waanoobaan.",
+          "after": "Waxa Banii Nadiir ku dhacay wuxuu ka dhashay inay ka horyimaadeen Alle iyo Rasuulkiisa — al-Mukhtasar: gaalnimadooda iyo jebintii axdiyada; qofkii Alle cadaawada oo amarkiisa ka horyimaada, Alle ciqaabtiisu way adag tahay. Dadka aragtida leh waxaa la faray inay ka waanoobaan.",
+          "note": "يعادِ الله ويخالف أمره: both parts now rendered."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "What befell Banu al-Nadir came from their opposing Allah and His Messenger — al-Mukhtasar: through their disbelief and their breaking of covenants; Allah's punishment of whoever opposes Him is severe. People of insight are told to take heed.",
+          "after": "What befell Banu al-Nadir came from their opposing Allah and His Messenger — al-Mukhtasar: through their disbelief and their breaking of covenants; Allah's punishment of whoever shows enmity to Him and goes against His command is severe. People of insight are commanded to take heed.",
+          "note": "يخالف أمره omitted; أُمر rendered 'told'."
+        }
+      ]
+    },
+    {
+      "claimId": "059-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "added_interpretation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: ballanta beenta ah iyo kicinta",
+          "after": "Digniin: ballamada beenta ah",
+          "note": "'iyo kicinta' (incitement) is not in the Arabic title."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

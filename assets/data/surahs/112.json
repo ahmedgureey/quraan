@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "112",
   "number": 112,
   "names": {
@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 4,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -75,9 +75,9 @@
       "type": "explicit_command",
       "nature": "belief",
       "title": {
-        "so": "Caddaynta kelinimada Alle oo laga hubo",
+        "so": "Caddaynta kelinimada Alle iyadoo la hubo lana garanayo",
         "ar": "إعلان توحيد الله عن يقين ومعرفة",
-        "en": "Declaring Allah's oneness with conviction"
+        "en": "Declaring Allah's oneness with certainty and understanding"
       },
       "explanation": {
         "so": "Suuraddu waxay ku bilaabantaa amar toos ah oo Rasuulka ﷺ lagu farayo inuu caddeeyo in Alle yahay Mid keli ah. Taas waxaa lagu dhawaaqaa iyadoo la hubo, la rumaysan yahay, macnaheedana la garanayo: Alle kaligiis ayaa leh ilaahnimada, rabbinimada, iyo magacyada iyo sifooyinka kaamilka ah.",
@@ -420,9 +420,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:b7772538ab9e23fd"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:b7772538ab9e23fd"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:b7772538ab9e23fd"
+      }
     },
     "history": []
   }

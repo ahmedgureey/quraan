@@ -1,0 +1,426 @@
+{
+  "surah": 30,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "030-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ar-Rum is a Makkan Surah. It opens with the defeat of the Romans and the promise of their victory, calls for reflection on creation and on earlier nations, presents Allah's signs (human creation, spouses, languages, sleep, rain), commands turning wholly to the natural religion and giving relatives their due, warns against division, and closes with the command to be patient. The selected teachings are not a complete list.",
+          "after": "Ar-Rum is a Makkan Surah. It opens with the defeat of the Romans and the promise of their victory, calls for reflection on creation and on earlier nations, presents Allah's signs (human creation, spouses, languages, sleep, rain), commands steadfastness in the religion of the natural disposition (fitrah) and giving relatives their due, warns against division, and closes with the command to be patient. The selected teachings are not a complete list.",
+          "note": "Arabic الاستقامة على دين الفطرة; \"turning wholly\" echoed the verse."
+        }
+      ]
+    },
+    {
+      "claimId": "030-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah is to be glorified and praised in the evening, the morning, the late afternoon and at midday. al-Mukhtasar links these times to the five prayers.",
+          "after": "The command is to glorify and praise Allah in the evening, the morning, the late afternoon and at midday. al-Mukhtasar links these times to the five prayers.",
+          "note": "Arabic أُمر: an explicit command."
+        }
+      ]
+    },
+    {
+      "claimId": "030-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Mawaddada iyo naxariista xaaska",
+          "after": "Jacaylka iyo naxariista u dhexeeya lammaanaha",
+          "note": "Arabic loanword replaced with plain Somali."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Calaamooyinka Alle waxaa ka mid ah inuu dadka u abuuray xaasas ay ku xasilaan, oo uu dhexdooda dhigay jacayl iyo naxariis.",
+          "after": "Calaamooyinka Alle ee muujinaya awooddiisa waxaa ka mid ah inuu dadka uga abuuray xaasas jinsigooda ah oo ay ku xasilaan, oo uu lammaanaha dhexdooda dhigay jacayl iyo naxariis.",
+          "note": "Same as English."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Among Allah's signs is that He created spouses for people to find rest with, and placed love and compassion between husband and wife.",
+          "after": "Among Allah's signs pointing to His power is that He created for people spouses of their own kind, with whom they find rest, and placed love and compassion between husband and wife.",
+          "note": "Arabic الدالة على قدرته and من جنسهم were missing."
+        }
+      ]
+    },
+    {
+      "claimId": "030-c03",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "verse_wording",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Turning wholly to the natural religion",
+          "after": "Steadfastness in the religion of the natural disposition (fitrah)",
+          "note": "Arabic الاستقامة; \"turning wholly\" echoed the verse."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Waxaa la faray in loo toosnaado diinta Alle, laga leexdo wax kasta oo kale, maadaama ay tahay fidrada dadka lagu abuuray. al-Mukhtasar: Nebiga iyo kuwa la jira; al-Muyassar: Nebiga iyo kuwa raaca.",
+          "after": "Waxaa la faray in loo toosnaado diinta Alle, laga leexdo wax kasta oo kale, maadaama ay tahay fidrada dadka lagu abuuray. al-Mukhtasar: Rasuulka iyo kuwa la jira; al-Muyassar: Rasuulka iyo kuwa raaca.",
+          "note": "Arabic الرسول → Rasuulka (G18)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "unresolved_religious"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Audit scholar question: is this singular imperative to the Messenger, extended by the sources to his followers, correctly an explicit command? Translations keep the attributions."
+        }
+      ]
+    },
+    {
+      "claimId": "030-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology",
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Repentance, piety and prayer",
+          "after": "Turning to Allah, mindfulness of Him and prayer",
+          "note": "Arabic الإنابة (turning back) and التقوى (mindfulness, G62)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "The believers are commanded to return to Allah in repentance, to fear Him by obeying His commands and avoiding His prohibitions, and to perform prayer fully.",
+          "after": "The believers are commanded to return to Allah in repentance, to be mindful of Him by obeying His commands and avoiding His prohibitions, and to perform prayer fully.",
+          "note": "تقوى → mindfulness (G62)."
+        }
+      ]
+    },
+    {
+      "claimId": "030-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The command is to give relatives their due of kindness and ties, the needy what meets their need, and the stranded traveller; this is best for those who seek the Face of Allah.",
+          "after": "The command is to give relatives their due of kindness and ties, the needy what meets their need, and the stranded traveller; this is good for those who seek the Face of Allah.",
+          "note": "Arabic خير: good, not \"best\"."
+        }
+      ]
+    },
+    {
+      "claimId": "030-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku samro beeninta qowmkiisa, maadaama ballanka Alle xaq yahay, iyo inaanay kuwa aan yaqiinta lahayn ka dhaqaajin.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ku samro beeninta qowmkiisa, maadaama ballanka Alle xaq yahay, iyo inaanay kuwa aan yaqiinta lahayn ku kicin samir-darro.",
+          "note": "Arabic الجزع."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "The Prophet ﷺ is commanded to be patient with his people's denial, since Allah's promise is true, and not to let those without certainty unsettle him.",
+          "after": "The Prophet ﷺ is commanded to be patient with his people's denial, since Allah's promise is true, and not to let those without certainty drive him to impatience.",
+          "note": "Arabic الجزع: impatience/anxiety."
+        }
+      ]
+    },
+    {
+      "claimId": "030-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ha noqonina mushrikiin diinta kala qaybiya",
+          "after": "Reebitaanka shirkiga iyo kala qaybinta diinta",
+          "note": "Imperative title read as the verse itself; Arabic title is nominal."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Do not be among the polytheists who split the religion",
+          "after": "Prohibition of associating partners with Allah and of splitting the religion",
+          "note": "Imperative title read as the verse itself; Arabic title is nominal."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa laga reebay inay noqdaan mushrikiinta diintooda kala qaybiyey oo kooxo noqday, koox walbana ku faraxsan tahay waxa ay haysato. al-Muyassar wuxuu ku daray ahlul-ahwaa iyo bidcada.",
+          "after": "Mu'miniinta waxaa laga reebay inay ka mid noqdaan mushrikiinta diintooda beddelay oo kooxo noqday, koox walbana ku faraxsan tahay waxa ay haysato. al-Muyassar wuxuu ku daray dadka hawada raaca iyo kuwa bidcada leh.",
+          "note": "Arabic بدّلوا (changed) their religion; \"among\"; loanword phrase replaced."
+        }
+      ]
+    },
+    {
+      "claimId": "030-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Waxa la bixiyo iyadoo laga doonayo in lagu soo celiyo korodh, Alle agtiisa ajarkiisu ma koro; waxa loo bixiyo sakada iyo sadaqada wejiga Alle dartiis ayaa labanlaaba. al-Muyassar ayaa si cad u xusay amaahda ribada.",
+          "after": "Waxa la bixiyo iyadoo laga doonayo in lagu soo celiyo korodh, Alle agtiisa ajarkiisu ma koro; waxa loo bixiyo sakada iyo sadaqada wejiga Alle dartiis waa la laban-laabaa. al-Muyassar ayaa si cad u xusay amaahda ribada.",
+          "note": "Grammar."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "added_interpretation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah makes clear that what is given in order to be repaid with increase does not grow with Him, while what is given as zakat and charity for His sake is multiplied. Only al-Muyassar names the usurious loan.",
+          "after": "Allah makes clear that the reward of what is given to people in order to be repaid with increase does not grow with Him, while what is given as zakah and charity for His sake is multiplied. al-Muyassar explicitly mentions the usurious loan.",
+          "note": "zakat → zakah (G52) \"Only\" was added; Arabic أجره (its reward)."
+        }
+      ]
+    },
+    {
+      "claimId": "030-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Digniin: fasaadku wuxuu ka dhashaa dembiyada",
+          "after": "Digniin: fasaadku wuxuu ka dhashaa dambiyada",
+          "note": "dembi → dambi (G67)"
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "omitted_qualification",
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Fasaad (abaar, roob yari, cudurro) ayaa ka muuqday berriga iyo badda dembiyada dadka darteed; Alle wuxuu dhadhamiyaa qayb ka mid ah camalladooda si ay ugu soo noqdaan.",
+          "after": "Fasaad (abaar, roob yari, cudurro) ayaa ka muuqday berriga iyo badda dambiyada dadka darteed; Alle wuxuu dhadhansiinayaa abaalka qaar ka mid ah camalladooda, iyadoo la rajaynayo inay toobad keenaan.",
+          "note": "dembi → dambi (G67) Same as English."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification",
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Allah states that corruption (drought, little rain, disease) has appeared on land and sea because of people's sins, so that they taste part of what they did and may turn back.",
+          "after": "Allah states that corruption (drought, little rain, disease) has appeared on land and sea because of people's sins, so that He may make them taste the recompense of some of their deeds, in the hope that they repent.",
+          "note": "Arabic جزاء بعض أعمالهم and رجاء أن يتوبوا."
+        }
+      ]
+    },
+    {
+      "claimId": "030-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "mistranslation",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Dadka badankood markay nimco helaan way ku kibraan, markay dhib gaadho dembiyadooda darteedna way quustaan.",
+          "after": "Alle wuxuu sheegay xaalka dad badan: markay nimco helaan farxad kibir leh ayay ku farxaan, markay dhib gaadho dambiyadooda darteedna naxariistiisa way ka quustaan.",
+          "note": "dembi → dambi (G67) Arabic كثير من الناس (many, not most), فرح بطر, من رحمته."
+        }
+      ]
+    },
+    {
+      "claimId": "030-p05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ciqaabta gaalnimadu waxay ku noqotaa gaalka laftiisa; kuwa iimaan iyo camal wanaagsan leh naftooda ayay u diyaarinayaan Jannada.",
+          "after": "Cidhibta gaalnimadu waxay ku noqotaa gaalka laftiisa; kuwa iimaan iyo camal wanaagsan leh naftooda ayay u diyaarinayaan hoyga Jannada.",
+          "note": "Arabic عاقبة (consequence) and منازل الجنة."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

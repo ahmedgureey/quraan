@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "011",
   "number": 11,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 123,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Huud waa suurad Makki ah. Waxay ku amraysaa in Alle keligiis la caabudo, dambi-dhaaf la weyddiisto oo toobad loo keeno, waxayna caddaynaysaa in Qur'aanku Alle ka yimid. Waxay sheegaysaa qisooyinka Nuux, Huud, Saalix, Ibraahiim, Luud, Shucayb iyo Muuse, iyo sida qoomamkii beeniyey loo halaagay. Waxay ku dhammaanaysaa amarka istiqaamada, salaadda iyo samirka, iyo digniinta u janjeeridda dulmiilayaasha. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda Huud waa suurad Makki ah. Waxay ku amraysaa in Alle keligiis la caabudo, dambi-dhaaf la weyddiisto oo toobad loo keeno, waxayna caddaynaysaa in Qur'aanku Alle ka yimid. Waxay sheegaysaa qisooyinka Nuux, Huud, Saalix, Ibraahiim, Luud, Shucayb iyo Muuse, iyo sida qoomamkii beeniyey loo halaagay. Waxay ku dhammaanaysaa amarka istiqaamada, salaadda iyo samirka, iyo reebidda u janjeeridda dulmiilayaasha. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة هود سورة مكية. تأمر بعبادة الله وحده والاستغفار والتوبة، وتقرر أن القرآن من عند الله، وتقص أخبار نوح وهود وصالح وإبراهيم ولوط وشعيب وموسى وإهلاك الأمم المكذبة، وتُختم بالأمر بالاستقامة والصلاة والصبر والنهي عن الركون إلى الظالمين. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Hud is a Makkan Surah. It commands worship of Allah alone, seeking forgiveness and repentance, and affirms that the Quran is from Allah. It tells of Nuh, Hud, Salih, Ibrahim, Lut, Shu'ayb and Musa and the destruction of the nations that denied, and closes with the command to stand firm, pray and be patient, and the warning against inclining to wrongdoers. The selected teachings are not a complete list."
+      "en": "Hud is a Makkan Surah. It commands worship of Allah alone, seeking forgiveness and repentance, and affirms that the Quran is from Allah. It tells of Noah, Hud, Salih, Abraham, Lot, Shu'ayb and Moses and the destruction of the nations that denied, and closes with the command to stand firm, pray and be patient, and the prohibition of inclining towards wrongdoers. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -298,7 +298,7 @@
         "en": "Standing firm as commanded"
       },
       "explanation": {
-        "so": "Rasuulka ﷺ iyo mu'miniintii la toobad keenay waxaa la faray inay ku taagnaadaan jidka toosan sidii Alle u amray: fuliya amarradiisa kana fogaada waxa uu reebay.",
+        "so": "Rasuulka ﷺ iyo mu'miniintii la toobad keenay waxaa la faray inay ku taagnaadaan jidka toosan sidii Alle u amray: iyagoo fulinaya amarradiisa kana fogaanaya waxa uu reebay.",
         "ar": "أُمر الرسول ﷺ ومن تاب معه من المؤمنين بالاستقامة كما أمرهم الله، بفعل الأوامر واجتناب النواهي.",
         "en": "The Messenger ﷺ and the believers who repented with him are commanded to stand firm on the straight path as Allah commanded, doing what He commands and avoiding what He forbids."
       },
@@ -526,9 +526,9 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "Kuwa wax hagaajiya waxay ilaaliyaan magaalooyinka",
+        "so": "Wax-hagaajintu waa ka-badbaadka halaagga",
         "ar": "الإصلاح أمان من الهلاك",
-        "en": "Those who set things right protect their towns"
+        "en": "Setting things right protects from destruction"
       },
       "explanation": {
         "so": "Alle ma halaago magaalo dadkeedu wax hagaajinayaan oo ka fogaanayaan fasaadka iyo dulmiga; wuxuu halaagaa marka ay fasaadiyaan.",
@@ -764,7 +764,7 @@
         "en": "Warning against inventing lies about Allah"
       },
       "explanation": {
-        "so": "Cidna kama dulmi badna qof Alle been u nisbeeya — sida inuu shariig ama ilmo leeyahay; maalinta qiyaame Rabbigood ayaa loo bandhigayaa.",
+        "so": "Cidna kama dulmi badna qof Alle been u nisbeeya — sida inuu shariig ama ilmo leeyahay; kuwaasi waxaa la hor istaajin doonaa Rabbigood.",
         "ar": "لا أحد أشد ظلمًا ممن نسب إلى الله الكذب بادعاء الشريك أو الولد له، وهؤلاء يُوقفون بين يدي ربهم.",
         "en": "None is more unjust than one who invents lies about Allah — such as ascribing to Him a partner or a son; they will be brought before their Lord."
       },
@@ -918,7 +918,7 @@
         "en": "Do not incline towards the wrongdoers"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa loo diiday inay u janjeeraan dulmiilayaasha — sasabasho ama jacayl — si aanay Naartu u taaban.",
+        "so": "Mu'miniinta waxaa loo diiday inay u janjeeraan dulmiilayaasha — sasabasho, jacayl ama raalli ka ahaanshaha dulmigooda — si aanay Naartu u taaban.",
         "ar": "نُهي المؤمنون عن الميل إلى الظالمين بمداهنة أو مودة أو رضا بظلمهم، فتمسهم النار.",
         "en": "Believers are forbidden to incline towards wrongdoers — through flattery, affection or approving their wrong — lest the Fire touch them."
       },
@@ -1072,9 +1072,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:9fa17c8ffbdabfb3"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:9fa17c8ffbdabfb3"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:9fa17c8ffbdabfb3"
+      }
     },
     "history": []
   }

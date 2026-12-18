@@ -1,0 +1,395 @@
+{
+  "surah": 9,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "009-overview",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda At-Tawbah waa suurad Madani ah oo aan ku bilaabmin \"Bismillaah\". Waxay ka hadlaysaa heshiisyadii mushrikiinta iyo waqtiga loo qabtay, duullaankii Tabuuk, iyo sifooyinka munaafiqiinta iyo marmarsiyooyinkooda. Waxay caddaynaysaa kuwa sakada mutaysta, sifooyinka mu'miniinta, qaddarinta jacaylka Alle iyo Rasuulka, iyo in Alle aqbalo toobadda — sida saddexdii dib u dhacday. Inta badan xukunnadeeda dagaalku waxay ku xidhan yihiin xaalado gaar ah. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda At-Tawbah waa suurad Madani ah oo aan ku bilaabmin \"Bismillaah\". Waxay ka hadlaysaa heshiisyadii mushrikiinta iyo waqtiga loo qabtay, duullaankii Tabuuk, iyo sifooyinka munaafiqiinta iyo marmarsiyooyinkooda. Waxay caddaynaysaa kuwa sakada mutaysta, sifooyinka mu'miniinta, ka hormarinta jacaylka Alle iyo Rasuulkiisa, iyo in Alle aqbalo toobadda — sida saddexdii dib u dhacday. Inta badan xukunnadeeda dagaalku waxay ku xidhan yihiin xaalado gaar ah. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "تقديم = putting first, not 'valuing'."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "intensity_change"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda At-Tawbah waa suurad Madani ah oo aan ku bilaabmin \"Bismillaah\". Waxay ka hadlaysaa heshiisyadii mushrikiinta iyo waqtiga loo qabtay, duullaankii Tabuuk, iyo sifooyinka munaafiqiinta iyo marmarsiyooyinkooda. Waxay caddaynaysaa kuwa sakada mutaysta, sifooyinka mu'miniinta, qaddarinta jacaylka Alle iyo Rasuulka, iyo in Alle aqbalo toobadda — sida saddexdii dib u dhacday. Inta badan xukunnadeeda dagaalku waxay ku xidhan yihiin xaalado gaar ah. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda At-Tawbah waa suurad Madani ah oo aan ku bilaabmin \"Bismillaah\". Waxay ka hadlaysaa heshiisyadii mushrikiinta iyo waqtiga loo qabtay, duullaankii Tabuuk, iyo sifooyinka munaafiqiinta iyo marmarsiyooyinkooda. Waxay caddaynaysaa kuwa sakada mutaysta, sifooyinka mu'miniinta, qaddarinta jacaylka Alle iyo Rasuulka, iyo in Alle aqbalo toobadda — sida saddexdii dib u dhacday. Xukunno badan oo dagaalka ku saabsan oo ku jira waxay ku xidhan yihiin xaalado gaar ah. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "كثير = many; Somali 'inta badan' (most) was firmer than the Arabic on an unresolved sentence."
+        }
+      ]
+    },
+    {
+      "claimId": "009-c01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Muslims are commanded to complete the treaty to its term with polytheists who kept it, neither reducing it nor helping any enemy against them; Allah loves the mindful.",
+          "after": "Muslims are commanded to complete the treaty to its term with polytheists who kept it, neither reducing it nor helping any enemy against them; Allah loves those who are mindful of Him.",
+          "note": "من اتقاه = those mindful of Him."
+        }
+      ]
+    },
+    {
+      "claimId": "009-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Masaajidda Alle waxaa mudan inay cammiraan oo keliya kuwa rumeeya Alle iyo Maalinta Qiyaame, tukada salaadda, bixiya sakada, oo aan Alle mooyee cid kale ka cabsan.",
+          "after": "Masaajidda Alle waxaa mudan inay cammiraan oo keliya kuwa rumeeya Alle iyo Maalinta Qiyaamaha, tukada salaadda, bixiya sakada, oo aan Alle mooyee cid kale ka cabsan.",
+          "note": "Glossary G31."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Only those are worthy of tending Allah's mosques who have faith in Allah and the Day of Judgement, perform the prayer, pay zakah and fear no one besides Allah.",
+          "after": "Only those are worthy of tending Allah's mosques who have faith in Allah and the Day of Resurrection, perform the prayer, pay zakah and fear no one besides Allah.",
+          "note": "Arabic has يوم القيامة → Day of Resurrection (G31)."
+        }
+      ]
+    },
+    {
+      "claimId": "009-c03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "009-c04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Isku hallaynta Alle iyo qadarka",
+          "after": "Isku hallaynta Alle iyo raalli ka ahaanshaha qadarkiisa",
+          "note": "Title dropped 'accepting' (الرضا) His decree."
+        }
+      ]
+    },
+    {
+      "claimId": "009-c05",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "009-c06",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "009-c07",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "009-c08",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "009-c09",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Koox barata diinta oo dadkeeda u gudbisa",
+          "after": "Koox barata diinta oo dadkeeda u digta",
+          "note": "إنذار = warning, not 'passing on'."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "A group learning the religion and teaching their people",
+          "after": "A group learning the religion and warning their people",
+          "note": "إنذار = warning, not teaching."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniintu dhammaan ma wada bixi karaan; koox ayaa haray si ay diinta u bartaan oo dadkooda u digaan marka ay soo noqdaan.",
+          "after": "Ma habboona in mu'miniintu dhammaan wada baxaan; koox ha baxdo, koox kalena ha harto si ay diinta u fahanto oo ay dadkeeda ugu digto marka ay soo noqdaan.",
+          "note": "لا ينبغي = should not (Somali said 'cannot'); restored 'one group goes out'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Believers should not all go out at once; a group should remain to gain understanding of the religion and warn their people when they return.",
+          "after": "Believers should not all go out at once; rather, one group should go out and another remain to gain understanding of the religion and warn their people when they return.",
+          "note": "Restored 'one group goes out' (تنفر طائفة)."
+        }
+      ]
+    },
+    {
+      "claimId": "009-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Ha ka dhigina qaraabada gaalnimada doorbiday sir-hayaal",
+          "after": "Ha ka dhigina xulafo qaraabada gaalnimada doorbidday",
+          "note": "موالاة = taking as allies; 'sir-hayaal' (confidants) was narrower."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Do not take relatives who prefer disbelief as confidants",
+          "after": "Do not take relatives who prefer disbelief as allies",
+          "note": "موالاة = alliance; 'confidants' narrower than the Arabic."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "misleading"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Mu'miniinta waxaa loo diiday inay aabbayaashood iyo walaalahood — haddii ay gaalnimada iimaanka ka doorbideen — ka dhigaan awliyo ay sirta muslimiinta u sheegaan oo la tashadaan.",
+          "after": "Mu'miniinta waxaa loo diiday inay aabbayaashood iyo walaalahood — haddii ay gaalnimada iimaanka ka doorbideen — ka dhigaan xulafo ay sirta muslimiinta u sheegaan oo la tashadaan.",
+          "note": "Somali 'awliyo' is commonly read as 'saints'; أولياء here = allies."
+        }
+      ]
+    },
+    {
+      "claimId": "009-p02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "corrected",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Digniin: kaydinta dahabka iyo lacagta oo aan xaqa laga bixin",
+          "after": "Digniin: kaydinta dahabka iyo qalinka oo aan xaqooda laga bixin",
+          "note": "الفضة = silver (qalin), not 'money'."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "mistranslation"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Warning against hoarding wealth without paying its due",
+          "after": "Warning against hoarding gold and silver and withholding their due",
+          "note": "Arabic names gold and silver and withholding their due."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "mistranslation",
+            "grammar"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Kuwa kaydiya dahab iyo lacag oo aan ku bixin jidka Alle waxaa loogu goodiyey cadaab xanuun badan; sidoo kale culimada iyo caabidiinta xoolaha dadka si baadil ah u cuna.",
+          "after": "Alle wuxuu cadaab xanuun badan ugu goodiyey kuwa kaydiya dahabka iyo qalinka oo aan ku bixin jidkiisa, wuxuuna ka digay culimada iyo caabidiinta xoolaha dadka si baadil ah u cuna.",
+          "note": "Silver, not money; second clause lacked its verb (حذّر = warned)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 6 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "009-p03",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "009-p04",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "open"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar",
+            "style"
+          ],
+          "severity": "minor",
+          "status": "fixed",
+          "before": "Dambi-dhaaf weyddiisi maayo mushrik shirki ku dhintay",
+          "after": "Mushrikiinta dambi-dhaaf looma weyddiisto",
+          "note": "Old title read 'I will not ask forgiveness'; now an impersonal prohibition."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "status": "open",
+          "note": "Coordinator pass (wider verse_overlap scan, Phase 12): the Arabic explanation shares a run of 5 consecutive words with verse wording quoted in the cached Tafsir. Editor/scholar to rephrase, or confirm it is a fixed term or list (e.g. names of things) that cannot be paraphrased. Arabic not changed in Phase 12."
+        }
+      ]
+    }
+  ],
+  "surahNotes": []
+}

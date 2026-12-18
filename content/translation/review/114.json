@@ -1,0 +1,79 @@
+{
+  "surah": 114,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted translation review (Claude); not a human language or meaning review",
+  "sourceLanguage": "ar",
+  "items": [
+    {
+      "claimId": "114-overview",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "omitted_qualification",
+            "style"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Suuradda An-Naas waa suurad Makki ah. Waxay faraysaa in laga magan galo Rabbiga dadka, Boqorka dadka iyo Ilaaha dadka sharka waswaasiyaha dhuunta, kan qalbiyada dadka ku waswaasa, oo ka mid ah jinniga iyo dadka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda An-Naas waa suurad Makki ah. Waxay faraysaa in laga magan galo Rabbiga dadka, Boqorka dadka iyo Ilaaha dadka sharka waswaasiyaha isqarisa marka Alle la xuso, kan laabaha dadka ku waswaasa, oo ka mid ah jinniga iyo dadka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "\"Who hides when Allah is remembered\" was missing; صدور → laabaha as in 114-p01."
+        }
+      ]
+    },
+    {
+      "claimId": "114-c01",
+      "unresolvedReligious": true,
+      "result": {
+        "so": "corrected",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "intensity_change",
+            "omitted_qualification"
+          ],
+          "severity": "major",
+          "status": "fixed",
+          "before": "Aayadda kowaad waxay ku bilaabanaysaa amar ah in la yidhaahdo: waxaan magan galayaa Rabbiga dadka, Boqorka ku tasarrufa arrimahooda, iyo Ilaaha keliya ee xaqa loo caabudo. al-Mukhtasar iyo al-Muyassar: khitaabku waa Rasuulka; al-Sacdi: waa in addoonku ka kaalmaysto oo ka magan galo rabbinimada Alle ee dadka oo dhan.",
+          "after": "Aayadda kowaad waxay ku bilaabanaysaa amar ah in la yidhaahdo: waxaan magan galayaa Rabbiga dadka, Boqorka ku tasarrufa arrimahooda, iyo Ilaaha keliya ee xaqa loo caabudo. al-Mukhtasar iyo al-Muyassar: khitaabku waa Rasuulka; al-Sacdi: waxaa habboon in addoonku kaalmo iyo magangelyo ka raadsado rabbinimada Alle ee dadka oo dhan, isna ku xidho.",
+          "note": "ينبغي = should; Somali \"waa in\" = must. يعتصم was missing."
+        }
+      ]
+    },
+    {
+      "claimId": "114-c02",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    },
+    {
+      "claimId": "114-p01",
+      "unresolvedReligious": false,
+      "result": {
+        "so": "equivalent",
+        "en": "equivalent",
+        "ar": "ok"
+      },
+      "issues": []
+    }
+  ],
+  "surahNotes": [
+    "114-c01 is unresolved (explicit_command addressed to the Messenger). English keeps \"God of mankind\" for إله الناس; this is إله, not الله, so the glossary's \"never God for Allah\" rule does not apply, but a reviewer may prefer \"the deity/God of mankind\"."
+  ]
+}

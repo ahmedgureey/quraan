@@ -3,7 +3,7 @@ import 'json_reader.dart';
 import 'localized_text.dart';
 
 /// The only content schema version this build understands.
-const int kContentSchemaVersion = 1;
+const int kContentSchemaVersion = 2;
 
 /// Throws [UnsupportedSchemaException] unless the file declares
 /// [kContentSchemaVersion].

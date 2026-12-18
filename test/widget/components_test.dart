@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
@@ -57,6 +58,36 @@ void main() {
         language: AppLanguage.ar,
       );
       expect(find.text('سورة تجريبية'), findsOneWidget);
+    });
+
+    testWidgets('a one-word Arabic name is never split across lines', (
+      tester,
+    ) async {
+      // Phase 12 finding: at 320dp and large text the Arabic name shared the
+      // title line and broke mid-word. It now moves to its own line. (Test
+      // glyphs are 1em wide, so 1.3x here is like the app's 160% on a phone.)
+      await pumpComponent(
+        tester,
+        SurahListItem(
+          number: 112,
+          name: 'Sample-Surahname',
+          arabicName: 'الإخلاص',
+          metadata: 'Makki · 4 āyāt',
+          onTap: () {},
+        ),
+        textScale: 1.3,
+      );
+      final paragraph = tester.renderObject<RenderParagraph>(
+        find.text('الإخلاص'),
+      );
+      final lines = paragraph
+          .getBoxesForSelection(
+            const TextSelection(baseOffset: 0, extentOffset: 'الإخلاص'.length),
+          )
+          .map((b) => b.top)
+          .toSet();
+      expect(lines, hasLength(1), reason: 'the Arabic word was split');
+      expect(tester.takeException(), isNull);
     });
 
     testWidgets('never overflows (all languages, themes, 2.0x, 320dp)', (

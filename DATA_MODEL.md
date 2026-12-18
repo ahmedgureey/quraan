@@ -23,9 +23,9 @@
 - UTF-8 without BOM, LF, 2-space indent, `camelCase` keys. Arabic is stored as real characters (not `\u` escapes).
 - **Surah ID** = zero-padded number: `"001"` … `"114"`.
 - **Teaching ID** = `NNN-cNN` (commands) or `NNN-pNN` (prohibitions), e.g. `002-c03`. IDs are stable and never reused.
-- **LocalizedText** = `{"so": …, "ar": …, "en": …}`. All three keys are **required** (structure stays aligned); a value may be `null` or `""` = *not translated yet*. The app never falls back to another language for content; it shows "not yet available in this language". Surah names fall back to the canonical Arabic name.
+- **LocalizedText** = `{"so": …, "ar": …, "en": …}`. All three keys are **required** and no other key is allowed (`INVALID_LOCALIZATION_KEY`). Arabic is the canonical (master) language; Somali and English are translations of it (structure stays aligned); a value may be `null` or `""` = *not translated yet*. The app never falls back to another language for content; it shows "not yet available in this language". Surah names fall back to the canonical Arabic name.
 - **Verse references are numbers only.** No Quranic verse text is stored for display. The validator warns on heavily vocalised Arabic (`POSSIBLE_VERSE_TEXT`).
-- Every file carries `"schemaVersion": 1`. Any other value is rejected (`UnsupportedSchemaException` in the app, `UNSUPPORTED_SCHEMA` in the validator).
+- Every file carries `"schemaVersion": 2` (v1 → v2 in Phase 12: `verification.translations` became per-language records, §5.3). Any other value is rejected (`UnsupportedSchemaException` in the app, `UNSUPPORTED_SCHEMA` in the validator).
 
 ## 3. `metadata.json`
 
@@ -112,7 +112,11 @@ Lightweight list used by the Surah list, search and availability checks, **witho
     "reviewedAt": null,
     "approvedContentVersion": null,
     "approvedContentHash": null,
-    "translations": {"so": "placeholder", "ar": "placeholder", "en": "placeholder"},
+    "translations": { /* TranslationRecord per language (§5.3) */
+      "so": {"status": "translated", "aiAssisted": true,
+             "sourceContentVersion": 2, "sourceHash": "fnv1a64:…"},
+      "ar": { … }, "en": { … }
+    },
     "history": [ /* ReviewEvent, append-only (§6.1) */ ]
   }
 }
@@ -182,6 +186,26 @@ Lightweight list used by the Surah list, search and availability checks, **witho
 
 Several references may support one item. No verbatim Tafsir quotations are stored.
 
+### 5.3 Translation records (`verification.translations`, schema v2)
+
+Each language has its own record, separate from the Surah's religious status (§6):
+
+| Field | Meaning |
+|-------|---------|
+| `status` | `not_translated` (some text missing) · `translated` (complete; written by a translator or AI-assisted, not reviewed by a person) · `language_reviewed` (a qualified language reviewer checked grammar, spelling, terminology) · `meaning_reviewed` (a qualified reviewer confirmed the religious meaning matches the Arabic) · `approved` (released for this content version) |
+| `aiAssisted` | the text was produced or edited with AI help (permanent audit flag) |
+| `sourceContentVersion` | the `contentVersion` when the text was last translated or checked against the Arabic |
+| `sourceHash` | the **canonical hash** of the Arabic at that time (`canonicalHash` in `content_hash.dart`: the content fingerprint computed with every LocalizedText reduced to its `ar` value, without `schemaVersion`) |
+
+- Arabic is the master text; its record tracks the language and meaning review of the Arabic itself.
+- `translated` and `not_translated` may be set by a translator's tool (`scripts/translation_link.dart`). That tool links the language to the current Arabic, and the translator runs it only after actually translating or re-checking.
+- Everything above `translated` needs a history entry by a person, for that language (§6.1). AI never sets it.
+- **Version protection:**
+  - When the Arabic, verses, references, classification or item list change, `canonicalHash` changes and the language's `sourceHash` no longer matches: `TRANSLATION_SOURCE_CHANGED`. This is a warning for `translated` (retranslate or re-check), and an error once a person has reviewed the translation, and in production.
+  - A Somali or English edit does not touch the canonical hash, but it changes the content fingerprint and `contentVersion`, so an approval of that language for the old version becomes `APPROVAL_OUTDATED`.
+  - `dart run scripts/translation_link.dart --list` lists stale links.
+- The cross-language review of Phase 12 is recorded outside the app data (§7.2).
+
 ## 6. Verification lifecycle
 
 Full procedure, roles and approval rules: **CONTENT_VERIFICATION_WORKFLOW.md**.
@@ -202,7 +226,7 @@ placeholder ─► draft ──► under_review ──► verified
 | `verified` | Source-checked and approved by a qualified scholar for the exact `contentVersion` and content fingerprint recorded | development and production |
 
 Rules (enforced by the validator):
-- A `verified` Surah needs `reviewedBy` and `reviewedAt`, `approvedContentVersion` = `contentVersion`, `approvedContentHash` = the current content fingerprint, a matching scholar entry and a source-check entry in the history, all three translations `verified` with language-review entries for the current version, an overview reference, every teaching and reference `verified`, and every empty section declared. No placeholder text and no `sample` source anywhere.
+- A `verified` Surah needs `reviewedBy` and `reviewedAt`, `approvedContentVersion` = `contentVersion`, `approvedContentHash` = the current content fingerprint, a matching scholar entry and a source-check entry in the history, all three translation records `approved` (with language-review, meaning-review and approval entries for the current version, and `sourceHash` = the current canonical hash), an overview reference, every teaching and reference `verified`, and every empty section declared. No placeholder text and no `sample` source anywhere.
 - AI involvement never verifies anything. `aiAssisted` is an audit flag; verification always needs a human reviewer.
 - Any change to approved content increments `contentVersion`, returns the Surah to `draft`/`under_review` and clears the approval fields. Edits that skip this are caught by the fingerprint (`APPROVAL_INVALIDATED`).
 
@@ -214,7 +238,7 @@ Rules (enforced by the validator):
  "notes": "…", "corrections": ["…"]}
 ```
 
-`role`: `author`, `source_checker`, `scholar`, `translator`, `language_reviewer`. `language` is set exactly for translator and language-reviewer steps. `corrections` is required for `revision_required`. Entries are appended in date order and describe real reviews only. Reviewer IDs are pseudonymous (`R-` + digits). The ID→person register is kept outside the repository.
+`role`: `author`, `source_checker`, `scholar`, `translator`, `language_reviewer`. A step with `language` is a translation step: its `status` is a translation status (§5.3), and its role must fit it. Only a translator records `translated`, and only a language reviewer records `language_reviewed`. A language reviewer or a scholar records `meaning_reviewed` and `approved` (`TRANSLATION_ROLE`). Translator and language-reviewer steps must name a language. `corrections` is required for `revision_required`. Entries are appended in date order and describe real reviews only. Reviewer IDs are pseudonymous (`R-` + digits). The ID→person register is kept outside the repository.
 
 ### 6.2 Content fingerprint
 
@@ -236,7 +260,7 @@ The validator (`lib/data/validators/surah_validator.dart`) is pure Dart: the CLI
 | `MISSING_FILE` | error | metadata, index or an indexed Surah file is missing |
 | `INVALID_JSON` | error | JSON syntax error |
 | `MISSING_FIELD` / `INVALID_FIELD` | error | required field missing / wrong type or value |
-| `UNSUPPORTED_SCHEMA` | error | `schemaVersion` ≠ 1 |
+| `UNSUPPORTED_SCHEMA` | error | `schemaVersion` ≠ 2 |
 | `LANGUAGES` | error | metadata languages ≠ so, ar, en |
 | `UNKNOWN_SOURCE` / `MISSING_SOURCE` / `DUPLICATE_SOURCE_ID` | error | source register problems; reference to an unknown source |
 | `DUPLICATE_SURAH_ID` / `DUPLICATE_SURAH_NUMBER` | error | repeated in the index |
@@ -249,11 +273,11 @@ The validator (`lib/data/validators/surah_validator.dart`) is pure Dart: the CLI
 | `TOO_MANY_ITEMS` | error | more than 10 commands or prohibitions |
 | `TEACHING_ORDER` | error | `order` not contiguous 1..n |
 | `MISSING_VERSES` / `INVALID_VERSE_REF` | error | no verse reference; range outside the Surah |
-| `INVALID_VERIFICATION_STATE` | error | status not one of the five states; a history step resulting in `placeholder`; review records on a pending file |
+| `INVALID_VERIFICATION_STATE` | error | status not one of the five states (translation records: one of the five translation states, §5.3); a history step resulting in `placeholder`; review records on a pending file |
 | `INCONSISTENT_VERSION` | error | `contentVersion` < 1; a history entry for a version that does not exist yet, or versions going backwards |
 | `APPROVAL_OUTDATED` | error | approval (Surah or translation) names an older `contentVersion` |
 | `APPROVAL_INVALIDATED` | error | content changed after approval (fingerprint ≠ `approvedContentHash`) |
-| `MISSING_APPROVAL_RECORD` | error | verified without approved version/hash, without a matching scholar `verified` entry, or a verified translation without a language-review entry |
+| `MISSING_APPROVAL_RECORD` | error | verified without approved version/hash or without a matching scholar `verified` entry; a reviewed translation status without a history entry for that language; an approved translation without language-review and meaning-review entries for the current version |
 | `MISSING_SOURCE_CHECK` | error | verified without a source-check entry for the current version |
 | `SELF_APPROVAL` | error | the approving scholar authored that version |
 | `STALE_APPROVAL` | error | approval fields set while the status is not `verified` |
@@ -264,7 +288,7 @@ The validator (`lib/data/validators/surah_validator.dart`) is pure Dart: the CLI
 | `EMPTY_SECTION_CONFLICT` | error | section declared empty but has items |
 | `INVALID_NATURE` | error | `nature` belongs to the other section |
 | `CROSS_CHECK_REQUIRED` | error (verified/production) · warning (dev) | `disputed`/`legal_ruling` item with references from fewer than 2 sources |
-| `REVIEW_RECORD` / `TRANSLATION_NOT_VERIFIED` / `UNVERIFIED_ITEM` / `UNVERIFIED_REFERENCE` | error | incomplete verification of `verified` content |
+| `REVIEW_RECORD` / `UNVERIFIED_ITEM` / `UNVERIFIED_REFERENCE` | error | incomplete verification of `verified` content |
 | `MISSING_REFERENCES` | error (verified/production) · warning (any drafted item or overview; placeholder derived items) | no Tafsir reference |
 | `UNTRACEABLE_REFERENCE` | error (verified/production) · warning (drafts) | a real reference with neither a printed `location` nor a `digitalReference` (Phase 9) |
 | `MISSING_TRANSLATION` | error (verified/production, names, source titles) · warning (unverified dev content) | `null`/empty translation |
@@ -280,11 +304,55 @@ The validator (`lib/data/validators/surah_validator.dart`) is pure Dart: the CLI
 | `CONTENT_PENDING` | error (production) | a Surah's teachings are not written yet |
 | `INCOMPLETE_COLLECTION` / `AYAH_TOTAL` | error (production) | not exactly Surahs 1–114; ayah total ≠ 6,236 |
 | `NOT_VERIFIED` | error (production) | any Surah, teaching or reference not `verified` |
+| `TRANSLATION_NOT_APPROVED` | error (verified Surah, production) | a language record is not `approved` (Phase 12) |
+| `TRANSLATION_STATUS` | error · warning | status above `not_translated` while text is missing in that language (error); `not_translated` although every text is present (warning) |
+| `TRANSLATION_SOURCE_CHANGED` | warning (`translated`, dev) · error (reviewed, production) | the language's `sourceHash` ≠ the current canonical hash: the Arabic changed after translation or review |
+| `TRANSLATION_ROLE` | error | a language history step recorded by a role that may not set that status, or resulting in `not_translated` |
+| `TEXT_INTEGRITY` | error | Arabic text without Arabic letters or with Latin words; Arabic-script words (other than ﷺ) in Somali or English; replacement or bidi control characters (direction comes from the locale, never from hand-reversed text) |
+| `UNTRANSLATED_TEXT` | error (copied from the Arabic) · warning (Somali identical to English) | a value copied from another language |
+| `INVALID_LOCALIZATION_KEY` | error | a LocalizedText key other than `so`, `ar`, `en` |
 | `DUPLICATE_CONTENT` | warning | identical explanation (per language, normalised) used twice anywhere, or the same title twice in one Surah (Phase 11). Differently worded repetition is a reviewer judgement |
 
 ### 7.1 Audit records (Phase 11, not app data)
 
-`content/audit/claims/NNN.json`, one per Surah, outside `assets/` (never bundled): `surah`, `auditDate`, `auditor` (must state AI and "not a human" review), `contentVersionAudited`, `contentVersionAfter` (must equal the file's `contentVersion`), `claims[]` and `surahFindings`. Each claim: `claimId` (`NNN-overview` or a teaching ID), `section`, `original` (the pre-audit wording), `references[]` (one per original reference: `sourceId`, `cited`, `location` read, `result` ∈ verified / partially_verified / unsupported / source_unavailable / incorrect_reference, `evidence` paraphrase), `additionalSourcesChecked`, `classification`, `context`, `repetition`, `result` (verified / partially_verified / unsupported / incorrect_reference, before correction), `correction` (`action`, `problem`, `evidence`, `changedFields`, `after`), `scholarQuestion`, `notes`. `scripts/content_audit.dart` (`lib/data/validators/content_audit.dart`) checks them against the Surah files and generates CONTENT_VERIFICATION_MATRIX.md, CONTENT_CLAIM_AUDIT.md, CONTENT_CORRECTIONS_LOG.md and `reports/audit/`. These records never change a verification status.
+`content/audit/claims/NNN.json`, one per Surah, outside `assets/` (never bundled): `surah`, `auditDate`, `auditor` (must state AI and "not a human" review), `contentVersionAudited`, `contentVersionAfter`, `canonicalHashAfter` (the file's `contentVersion` must equal `contentVersionAfter`, or be higher with the Arabic unchanged, i.e. the same canonical hash: only translations changed since the audit), `claims[]` and `surahFindings`. Each claim: `claimId` (`NNN-overview` or a teaching ID), `section`, `original` (the pre-audit wording), `references[]` (one per original reference: `sourceId`, `cited`, `location` read, `result` ∈ verified / partially_verified / unsupported / source_unavailable / incorrect_reference, `evidence` paraphrase), `additionalSourcesChecked`, `classification`, `context`, `repetition`, `result` (verified / partially_verified / unsupported / incorrect_reference, before correction), `correction` (`action`, `problem`, `evidence`, `changedFields`, `after`), `scholarQuestion`, `notes`. `scripts/content_audit.dart` (`lib/data/validators/content_audit.dart`) checks them against the Surah files and generates CONTENT_VERIFICATION_MATRIX.md, CONTENT_CLAIM_AUDIT.md, CONTENT_CORRECTIONS_LOG.md and `reports/audit/`. These records never change a verification status.
+
+### 7.2 Translation review records (Phase 12, not app data)
+
+`content/translation/review/NNN.json`, one per Surah, outside `assets/`.
+
+**Top-level fields:**
+- `surah`, `reviewDate`;
+- `reviewer`: must state AI and "not a human" review;
+- `sourceLanguage`: `ar`;
+- `items[]`: one per claim;
+- `surahNotes`.
+
+**Each item:**
+- `claimId`;
+- `unresolvedReligious`: the claim has an open scholar question or the `disputed` flag;
+- `result`: so / en: `equivalent` · `corrected` · `open`; ar: `ok` · `corrected` · `open`;
+- `issues[]`.
+
+**Each issue:**
+- `language`, `field` (`text` / `title` / `explanation`);
+- `types`:
+  - meaning-related: `omitted_qualification`, `added_interpretation`, `intensity_change`, `classification_mismatch`, `mistranslation`, `misleading`, `verse_wording`, `unresolved_religious`;
+  - language: `terminology`, `grammar`, `spelling`, `punctuation`, `style`, `untranslated`, `diacritics`;
+- `severity`: `major` for any meaning-related type;
+- `status`: `fixed` with the exact `before`/`after`, or `open`;
+- `note`.
+
+Arabic meaning problems may only be `open`: the Arabic is canonical and changes only through the content workflow.
+
+`scripts/translation_review.dart` (`lib/data/validators/translation_review.dart`):
+- checks that every claim has an item;
+- checks that each `result` agrees with its issues;
+- checks that the last `after` of each field is still the text in the file;
+- generates TRANSLATION_VERIFICATION_MATRIX.md, TRANSLATION_ISSUES_LOG.md and `reports/translation/`;
+- lists glossary forms to avoid (`content/translation/glossary.json`).
+
+These records never change a translation status.
 
 > Automated validation checks structural integrity only. It **does not replace** human verification against the Tafsir sources by a qualified reviewer.
 
@@ -293,7 +361,7 @@ The validator (`lib/data/validators/surah_validator.dart`) is pure Dart: the CLI
 | File | Types |
 |------|-------|
 | `localized_text.dart` | `LocalizedText` (`of(language)` → `String?`, `missing`, `isComplete`) |
-| `verification.dart` | `VerificationStatus` (placeholder, draft, underReview, revisionRequired, verified), `ReviewerRole`, `ReviewEvent`, `Verification` |
+| `verification.dart` | `VerificationStatus` (placeholder, draft, underReview, revisionRequired, verified), `TranslationStatus` (notTranslated, translated, languageReviewed, meaningReviewed, approved), `TranslationRecord`, `ReviewerRole`, `ReviewEvent` (`status` for Surah steps, `translationStatus` for language steps), `Verification` |
 | `reference.dart` | `VerseRange`, `SourceLocation`, `TafsirReference` (incl. `digitalReference`) |
 | `teaching.dart` | `TeachingType` (4 classifications with `isCommand`/`isExplicit`), `TeachingNature`, `ReviewFlag`, `Teaching` |
 | `surah_summary.dart` | `ContentStatus`, `RevelationType`, `SurahSummary`, `SurahIndex` |

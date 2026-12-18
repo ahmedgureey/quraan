@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "024",
   "number": 24,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "madani",
   "ayahCount": 64,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda An-Nuur waa suurad Madani ah oo Alle waajibiyey ku dhaqanka axkaamteeda. Waxay ka hadlaysaa ciqaabta sinada iyo qadhafka, li'aanka, sheekadii beenta ahayd ee Caa'isha lagu sheegay iyo casharradeeda, fasax-weydiisiga guryaha, indho-dhawrka iyo cismada, guurka, tusaalaha nuurka Alle, iyo adeecidda Alle iyo Rasuulka. Casharrada la doortay ma aha liis dhammaystiran.",
+      "so": "Suuradda An-Nuur waa suurad Madani ah oo Alle waajibiyey ku dhaqanka axkaamteeda. Waxay ka hadlaysaa ciqaabta sinada iyo qadhafka, li'aanka, dhacdadii beenta (al-ifk) iyo casharradeeda, fasax-weydiisiga guryaha, indho-dhawrka iyo cismada, guurka, tusaalaha nuurka Alle, iyo adeecidda Alle iyo Rasuulka. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة النور سورة مدنية أوجب الله العمل بأحكامها. تتناول حد الزنا والقذف، واللعان، وحادثة الإفك وما فيها من عبر، والاستئذان، وغض البصر وحفظ الفروج، والنكاح، ومثل نور الله، وطاعة الله ورسوله. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "An-Nur is a Madinan Surah whose rulings Allah made binding. It deals with the penalties for zina and false accusation, li'an, the slander against 'A'isha and its lessons, asking permission to enter homes, lowering the gaze and guarding chastity, marriage, the parable of Allah's light, and obedience to Allah and the Messenger. The selected teachings are not a complete list."
+      "en": "An-Nur is a Madinan Surah whose rulings Allah made binding. It deals with the penalties for zina and false accusation, li'an, the incident of the slander (al-ifk) and its lessons, asking permission to enter homes, lowering the gaze and guarding chastity, marriage, the parable of Allah's light, and obedience to Allah and the Messenger. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -171,9 +171,9 @@
       "type": "derived_guidance",
       "nature": null,
       "title": {
-        "so": "U malee mu'miniinta wanaag, caddaynna dalbo",
+        "so": "Wanaag u maleynta mu'miniinta iyo dalbashada caddaynta",
         "ar": "حسن الظن بالمؤمنين وطلب البينة",
-        "en": "Think well of believers and demand proof"
+        "en": "Thinking well of believers and asking for proof"
       },
       "explanation": {
         "so": "Markii mu'miniintu maqleen beentii, waxay ahayd inay walaalahood u maleeyaan wanaag oo ay yidhaahdaan: tani waa been cad. al-Sacdi: Alle wuxuu addoomihiisa ku hanuuniyey sidan markii ay maqlaan hadal noocan ah.",
@@ -269,9 +269,9 @@
         "en": "Pardoning and overlooking"
       },
       "explanation": {
-        "so": "Ahlu-fadliga iyo kuwa hantida haystaa yaanay ku dhaaran inay joojiyaan kaalmada qaraabadooda baahan sabab dembi; ha cafiyeen oo ha dhaafeen. al-Mukhtasar wuxuu sheegay sababta: Abu Bakar iyo Misdax.",
+        "so": "Ahlu-fadliga iyo kuwa hantida haysta waxaa laga reebay inay ku dhaartaan inay joojiyaan kaalmada qaraabadooda baahan dambi dartiis, waxaana la faray inay cafiyaan oo dhaafaan. al-Mukhtasar wuxuu sheegay sababta: Abu Bakar iyo Misdax.",
         "ar": "نُهي أهل الفضل والمال عن الحلف على قطع العطاء عن أقاربهم المحتاجين بسبب ذنب، وأُمروا بالعفو والتجاوز، وذكر المختصر سببها في أبي بكر ومسطح.",
-        "en": "People of virtue and means should not swear to stop supporting needy relatives because of a sin; let them pardon and overlook. al-Mukhtasar names the occasion: Abu Bakr and Mistah."
+        "en": "People of virtue and means were forbidden to swear to cut off their giving to needy relatives because of a sin, and were commanded to pardon and overlook. al-Mukhtasar names the occasion: Abu Bakr and Mistah."
       },
       "verses": [
         {
@@ -627,12 +627,12 @@
       "type": "explicit_command",
       "nature": "obligation",
       "title": {
-        "so": "Dhammaantiin Alle u toobad keena",
+        "so": "Toobadda Alle loo keeno, dhammaan mu'miniinta",
         "ar": "التوبة إلى الله جميعًا",
-        "en": "Turn to Allah in repentance, all of you"
+        "en": "Repentance to Allah by all the believers"
       },
       "explanation": {
-        "so": "Mu'miniinta oo dhan waxaa la faray inay Alle u toobad keenaan si ay u liibaanaan.",
+        "so": "Mu'miniinta oo dhan waxaa la faray inay Alle u toobad keenaan iyagoo rajaynaya inay liibaanaan.",
         "ar": "أُمر المؤمنون جميعًا بالتوبة إلى الله رجاء الفلاح.",
         "en": "All the believers are commanded to turn to Allah in repentance, hoping for success."
       },
@@ -834,12 +834,12 @@
       "title": {
         "so": "Adeecidda Alle iyo Rasuulka, salaadda iyo sakada",
         "ar": "طاعة الله والرسول وإقامة الصلاة وإيتاء الزكاة",
-        "en": "Obeying Allah and the Messenger, prayer and zakat"
+        "en": "Obeying Allah and the Messenger, prayer and zakah"
       },
       "explanation": {
         "so": "Rasuulka ﷺ waxaa la faray inuu ku amro adeecidda Alle iyo Rasuulka si muuqata iyo si qarsoonba; waxaa kale oo la faray oogidda salaadda si dhammaystiran iyo bixinta sakada, iyadoo naxariis la rajaynayo.",
         "ar": "أُمر الرسول ﷺ أن يأمرهم بطاعة الله وطاعة الرسول ظاهرًا وباطنًا، وأُمروا بأداء الصلاة على أكمل وجه وإعطاء الزكاة، رجاء الرحمة.",
-        "en": "The Messenger ﷺ is told to command them to obey Allah and the Messenger outwardly and inwardly; they are also commanded to perform prayer properly and give zakat, hoping for mercy."
+        "en": "The Messenger ﷺ is told to command them to obey Allah and the Messenger outwardly and inwardly; they are also commanded to perform prayer properly and give zakah, hoping for mercy."
       },
       "verses": [
         {
@@ -1048,9 +1048,9 @@
         "en": "Falsely accusing chaste people"
       },
       "explanation": {
-        "so": "Kuwa ku eedeeya dad cafiif ah sino, oo aan keenin afar markhaati, waxaa lagu xukumay ciqaab, markhaatigoodana lama aqbalo; kuwa toobad keena oo wanaajiya Alle waa u dambi dhaafaa, al-Mukhtasar iyo al-Sacdi waxay sheegeen in markaas markhaatigooda la aqbalo. Kuwa ku eedeeya haweenka mu'miniinta ah ee cafiifka ah ee aan waxba ka ogayn waa la lacnaday adduunka iyo aakhiraba.",
+        "so": "Kuwa ku eedeeya dad cafiif ah sino, oo aan keenin afar markhaati, waxaa lagu xukumay ciqaab, markhaatigoodana lama aqbalo; kuwa toobad keena oo wanaajiya Alle waa u dambi dhaafaa, al-Mukhtasar iyo al-Sacdi waxay sheegeen in markaas markhaatigooda la aqbalo. Kuwa ku eedeeya haweenka mu'miniinta ah ee cafiifka ah ee aan waxba ka ogayn waxaa laga fogeeyey naxariista Alle adduunka iyo aakhiraba.",
         "ar": "من اتهم العفيفين بالفاحشة دون أربعة شهود عُوقب ورُدّت شهادته، ومن تاب منهم وأصلح غفر الله له، وذكر المختصر والسعدي أن شهادته تُقبل حينئذ، ومن قذف المؤمنات العفيفات الغافلات طُرد من رحمة الله في الدنيا والآخرة.",
-        "en": "Those who accuse chaste people without bringing four witnesses are penalised and their testimony rejected; Allah forgives those who repent and reform, and al-Mukhtasar and al-Sa'di say their testimony is then accepted. Those who accuse chaste, unaware believing women are cursed in this world and the next."
+        "en": "Those who accuse chaste people without bringing four witnesses are penalised and their testimony rejected; Allah forgives those who repent and reform, and al-Mukhtasar and al-Sa'di say their testimony is then accepted. Those who accuse chaste, unaware believing women are cast out of Allah's mercy in this world and the Hereafter."
       },
       "verses": [
         {
@@ -1227,9 +1227,9 @@
         "en": "Warning against spreading what you do not know"
       },
       "explanation": {
-        "so": "Waxay beentii carrabkooda ku kala qaadeen iyagoo aan aqoon u lahayn, waxayna u maleeyeen wax fudud, iyadoo Alle agtiisa ay weyn tahay.",
+        "so": "Alle wuxuu ku canaantay kuwii beentii kala gudbiyey oo ka hadlay wax aanay aqoon u lahayn, iyagoo u maleynaya wax fudud, iyadoo ay Alle agtiisa ku weyn tahay.",
         "ar": "عاب الله على من تناقلوا الإفك وتكلموا بما لا علم لهم به، ظانين أنه أمر يسير وهو عند الله كبير.",
-        "en": "They passed the slander from tongue to tongue and said what they had no knowledge of, thinking it trivial while it is grave with Allah."
+        "en": "Allah faulted those who passed on the slander and spoke of what they had no knowledge of, thinking it a small matter while it is grave with Allah."
       },
       "verses": [
         {
@@ -1304,9 +1304,9 @@
         "en": "Warning against loving that indecency spread"
       },
       "explanation": {
-        "so": "Kuwa jecel in foolxumadu ku faafto mu'miniinta dhexdooda waxaa u sugnaaday cadaab xanuun badan adduunka iyo aakhirada.",
+        "so": "Alle wuxuu cadaab xanuun badan oo adduunka iyo aakhiraba ah ugu goodiyey kuwa jecel in xumaanuhu, oo uu qadhafku ka mid yahay, ku faafaan mu'miniinta dhexdooda.",
         "ar": "توعّد الله من يحبون انتشار المنكرات، ومنها القذف، بين المؤمنين بعذاب موجع في الدنيا والآخرة.",
-        "en": "Those who love that indecency should spread among the believers will have a painful punishment in this world and the next."
+        "en": "Allah threatens those who love that evils, including false accusation, should spread among the believers with a painful punishment in this world and the next."
       },
       "verses": [
         {
@@ -1376,14 +1376,14 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Ha raacina tallaabooyinka shaydaanka",
+        "so": "Reebitaanka raacidda tallaabooyinka Shaydaanka",
         "ar": "النهي عن اتباع خطوات الشيطان",
-        "en": "Do not follow the footsteps of Satan"
+        "en": "Prohibition of following Satan's footsteps"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa laga reebay inay raacaan jidadka shaydaanka, maadaama uu faro foolxumada iyo xumaanta.",
+        "so": "Mu'miniinta waxaa laga reebay inay raacaan jidadka Shaydaanka ee uu baadilka ku qurxiyo, maadaama uu ugu yeero foolxumada iyo xumaanta.",
         "ar": "نُهي المؤمنون عن سلوك طرق الشيطان في تزيين الباطل، لأنه يدعو إلى القبائح والمنكرات.",
-        "en": "Believers are forbidden to follow Satan's ways, since he calls to indecency and wrong."
+        "en": "Believers are forbidden to follow Satan's ways of making falsehood look attractive, since he calls to shameful deeds and wrong."
       },
       "verses": [
         {
@@ -1533,9 +1533,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:7393de7f9b7b9edd"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:7393de7f9b7b9edd"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:7393de7f9b7b9edd"
+      }
     },
     "history": []
   }

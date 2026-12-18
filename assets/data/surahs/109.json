@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "109",
   "number": 109,
   "names": {
@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 6,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "contentStatus": "available",
   "overview": {
     "text": {
       "so": "Suuradda Al-Kaafiruun waa suurad Makki ah. Nebiga ﷺ waxaa la faray inuu gaalada si cad ugu sheego inaanu caabudin waxay caabudaan, iyaguna aanay caabudin Alle keligiis ee uu caabudo, iyo in diintooda iyo diintiisu kala gooni yihiin. Waa caddayn tawxiid iyo ka bari noqoshada shirkiga. Casharrada la doortay ma aha liis dhammaystiran.",
       "ar": "سورة الكافرون سورة مكية. يُؤمر النبي ﷺ أن يعلن للكافرين أنه لا يعبد ما يعبدون، ولا هم عابدون ما يعبد وهو الله وحده، وأن لهم دينهم وله دينه؛ فهي إعلان للتوحيد وبراءة من الشرك. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Al-Kafirun is a Makkan Surah. The Prophet ﷺ is told to declare openly to the disbelievers that he does not worship what they worship, nor do they worship the One he worships, Allah alone, and that their religion and his are distinct. It is a declaration of tawhid and of disassociation from shirk. The selected teachings are not a complete list."
+      "en": "Al-Kafirun is a Makkan Surah. The Prophet ﷺ is commanded to declare openly to the disbelievers that he does not worship what they worship, nor do they worship the One he worships, Allah alone, and that their religion and his are distinct. It is a declaration of the oneness of Allah (tawheed) and of disowning the association of partners with Allah (shirk). The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -192,9 +192,9 @@
         "en": "Disowning the worship of anything besides Allah"
       },
       "explanation": {
-        "so": "Nebiga ﷺ waxaa la faray inuu gaalada si cad ugu sheego inaanu caabudin, hadda iyo mustaqbalka, sanamyada ay caabudaan, oo uu caabudo Alle keligiis. al-Sacdi: waa ka bari noqosho, dibadda iyo gudahaba, waxa laga caabudo Alle sokadiis. Ugu dambayn wuxuu kala saaray labada kooxood: diintooda iyo diintiisa.",
+        "so": "Nebiga ﷺ waxaa la faray inuu gaalada si cad ugu sheego inaanu caabudin, hadda iyo mustaqbalka, sanamyada ay caabudaan, oo uu caabudo Alle keligiis. al-Sacdi: waa ka bari noqosho, dibadda iyo gudahaba, waxa laga caabudo Alle sokadiis. Kadibna wuu kala soocay labada kooxood oo kala gooyey.",
         "ar": "أُمر النبي ﷺ أن يعلن للكافرين أنه لا يعبد في الحال ولا في المستقبل ما يعبدون من الأصنام، وأنه يعبد الله وحده، وقال السعدي: تبرأ مما يعبدون من دون الله ظاهرًا وباطنًا، ثم ميز بين الفريقين وفصل بين الطائفتين.",
-        "en": "The Prophet ﷺ is told to declare openly to the disbelievers that he does not, now or in the future, worship the idols they worship, and that he worships Allah alone. al-Sa'di: a disowning, outward and inward, of what is worshipped besides Allah; then the two groups and their religions are set apart."
+        "en": "The Prophet ﷺ was commanded to declare openly to the disbelievers that he does not, now or in the future, worship the idols they worship, and that he worships Allah alone. al-Sa'di: a disowning, outward and inward, of what is worshipped besides Allah; then he distinguished and separated the two groups."
       },
       "verses": [
         {
@@ -338,9 +338,24 @@
     "approvedContentVersion": null,
     "approvedContentHash": null,
     "translations": {
-      "so": "draft",
-      "ar": "draft",
-      "en": "draft"
+      "so": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:7ddc547ee1495410"
+      },
+      "ar": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:7ddc547ee1495410"
+      },
+      "en": {
+        "status": "translated",
+        "aiAssisted": true,
+        "sourceContentVersion": 3,
+        "sourceHash": "fnv1a64:7ddc547ee1495410"
+      }
     },
     "history": []
   }
