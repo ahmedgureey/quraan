@@ -23,7 +23,7 @@ void main() {
 
   Surah parse(int n) => Surah.fromJson(raw(n), '$n');
 
-  // Phase 9 pilot (1, 2, 103, 112) and Batch 10.1–10.4 drafts (3–40).
+  // Phase 9 pilot (1, 2, 103, 112) and Batch 10.1–10.5 drafts (3–50).
   const counts = {
     1: (6, 3),
     2: (10, 10),
@@ -65,6 +65,16 @@ void main() {
     38: (4, 5),
     39: (6, 6),
     40: (6, 5),
+    41: (6, 6),
+    42: (6, 4),
+    43: (5, 6),
+    44: (3, 3),
+    45: (4, 4),
+    46: (5, 4),
+    47: (6, 5),
+    48: (4, 3),
+    49: (8, 9),
+    50: (6, 3),
     103: (4, 1),
     112: (2, 2),
   };
@@ -116,8 +126,8 @@ void main() {
         for (final r in refs) {
           expect(approved, contains(r.sourceId));
           expect(r.surah, n);
-          // Tafsir copies were downloaded per batch: 10.2–10.4 (11–40) on 12-18.
-          final accessed = n >= 11 && n <= 40 ? '2026-12-18' : '2026-12-02';
+          // Tafsir copies were downloaded per batch: 10.2–10.5 (11–50) on 12-18.
+          final accessed = n >= 11 && n <= 50 ? '2026-12-18' : '2026-12-02';
           expect(r.digitalReference, contains('accessed $accessed'));
           // Never a guessed printed location.
           expect(r.location?.isEmpty ?? true, isTrue);

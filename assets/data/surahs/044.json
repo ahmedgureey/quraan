@@ -10,26 +10,670 @@
   "revelation": "makki",
   "ayahCount": 59,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Ad-Dukhaan waa suurad Makki ah. Waxay ku bilaabanaysaa soo dejinta Qur'aanka habeen barakaysan, waxayna sheegaysaa kuwa shaki ku ciyaaraya, qiiqa iyo cadaabka, qisada Muuse iyo qowmka Fircoon, beeninta soo bixidda, in abuurku ujeeddo leeyahay, geedka Zaqquum iyo nimcada kuwa Alle ka cabsada. Suuradu waa gaaban tahay; casharro yar ayaa laga doortay.",
+      "ar": "سورة الدخان سورة مكية. تبدأ بإنزال القرآن في ليلة مباركة، وتذكر الشاكّين اللاعبين، والدخان والعذاب، وقصة موسى وقوم فرعون، وإنكار البعث، وأن الخلق لحكمة، وشجرة الزقوم، ونعيم المتقين. والسورة قصيرة، فاختيرت منها تعاليم قليلة.",
+      "en": "Ad-Dukhan is a Makkan Surah. It opens with the Qur'an sent down on a blessed night and speaks of those who play in doubt, the smoke and the punishment, Musa and Pharaoh's people, the denial of resurrection, the purpose of creation, the tree of Zaqqum and the bliss of the God-fearing. The Surah is short, so only a few teachings are selected."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 44,
+        "verses": {
+          "from": 2,
+          "to": 2
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/44 (verse 44:2; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 44,
+        "verses": {
+          "from": 2,
+          "to": 2
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/44:2/tafsirs/ar-tafsir-muyassar (verse 44:2; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 44,
+        "verses": {
+          "from": 2,
+          "to": 2
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/44:2/tafsirs/ar-tafseer-al-saddi (verse 44:2; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 44,
+        "verses": {
+          "from": 3,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/44 (verse 44:3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 44,
+        "verses": {
+          "from": 3,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/44:3/tafsirs/ar-tafseer-al-saddi (verse 44:3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 44,
+        "verses": {
+          "from": 51,
+          "to": 51
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/44 (verse 44:51; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 44,
+        "verses": {
+          "from": 51,
+          "to": 51
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/44:51/tafsirs/ar-tafsir-muyassar (verse 44:51; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 44,
+        "verses": {
+          "from": 51,
+          "to": 51
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/44:51/tafsirs/ar-tafseer-al-saddi (verse 44:51; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "044-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Qur'aanka waxaa lagu soo dejiyey habeen barakaysan",
+        "ar": "نزول القرآن في ليلة مباركة",
+        "en": "The Qur'an was sent down on a blessed night"
+      },
+      "explanation": {
+        "so": "Qur'aanka waxaa lagu soo dejiyey Laylatul-Qadar, habeen khayr badan, si dadka loogu digo. al-Muyassar: habeenkaasi wuxuu ku jiraa Ramadaan.",
+        "ar": "أُنزل القرآن في ليلة القدر، وهي ليلة كثيرة الخيرات، إنذارًا للناس، وقال الميسر: وهي في رمضان.",
+        "en": "The Qur'an was sent down on the Night of Decree, a night of abundant good, to warn people. al-Muyassar: that night is in Ramadan."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 44,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/44 (verse 44:3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 44,
+          "verses": {
+            "from": 2,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/44:2/tafsirs/ar-tafsir-muyassar (verses 44:2-8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 44,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/44:3/tafsirs/ar-tafseer-al-saddi (verse 44:3; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement. al-Muyassar has no 44:3 header; its 44:2 block covers 2–8. No ritual instruction is drafted."
+      }
+    },
+    {
+      "id": "044-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Abuurku ujeeddo ayuu leeyahay",
+        "ar": "الخلق لحكمة",
+        "en": "Creation has a purpose"
+      },
+      "explanation": {
+        "so": "Alle samooyinka iyo dhulka uma abuurin ciyaar, ee wuxuu u abuuray xigmad; mushrikiinta badankoodu taas ma oga, sidaas darteed kama fikiraan. al-Sacdi: si isaga keligiis loo caabudo.",
+        "ar": "لم يخلق الله السماوات والأرض لعبًا بل لحكمة بالغة، وأكثر المشركين لا يعلمون فلم يتفكروا، وقال السعدي: ليعبدوه وحده.",
+        "en": "Allah did not create the heavens and the earth in play but for a profound purpose; most polytheists do not know it and so do not reflect. al-Sa'di: so that He alone is worshipped."
+      },
+      "verses": [
+        {
+          "from": 38,
+          "to": 39
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 44,
+          "verses": {
+            "from": 38,
+            "to": 38
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/44 (verse 44:38; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 44,
+          "verses": {
+            "from": 38,
+            "to": 38
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/44:38/tafsirs/ar-tafsir-muyassar (verse 44:38; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 44,
+          "verses": {
+            "from": 38,
+            "to": 38
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/44:38/tafsirs/ar-tafseer-al-saddi (verse 44:38; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 44,
+          "verses": {
+            "from": 39,
+            "to": 39
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/44 (verse 44:39; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 44,
+          "verses": {
+            "from": 39,
+            "to": 39
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/44:39/tafsirs/ar-tafsir-muyassar (verse 44:39; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 44,
+          "verses": {
+            "from": 39,
+            "to": 39
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/44:39/tafsirs/ar-tafseer-al-saddi (verse 44:39; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement. al-Muyassar's 44:38 and 44:39 blocks are identical."
+      }
+    },
+    {
+      "id": "044-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Taqwada waxay keentaa amni",
+        "ar": "التقوى سبب الأمن",
+        "en": "Piety brings security"
+      },
+      "explanation": {
+        "so": "Kuwa Alle ka cabsada iyagoo amarradiisa fulinaya oo reebabkiisa ka fogaanaya waxay ku jiri doonaan meel ammaan ah oo ka nabad ah wax kasta oo la neceb yahay.",
+        "ar": "المتقون بامتثال أوامر الله واجتناب نواهيه في مقام آمن من كل مكروه.",
+        "en": "Those who fear Allah by obeying His commands and avoiding His prohibitions will be in a secure place, safe from every harm."
+      },
+      "verses": [
+        {
+          "from": 51,
+          "to": 51
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 44,
+          "verses": {
+            "from": 51,
+            "to": 51
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/44 (verse 44:51; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 44,
+          "verses": {
+            "from": 51,
+            "to": 51
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/44:51/tafsirs/ar-tafsir-muyassar (verse 44:51; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 44,
+          "verses": {
+            "from": 51,
+            "to": 51
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/44:51/tafsirs/ar-tafseer-al-saddi (verse 44:51; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — promise."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "044-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: iska weynaynta Alle",
+        "ar": "التحذير من التكبر على الله",
+        "en": "Warning against arrogance towards Allah"
+      },
+      "explanation": {
+        "so": "Muuse wuxuu qowmka Fircoon uga digay inay Alle iska weyneeyaan iyagoo cibaadadiisa ka taga oo addoomadiisa ku kibra. al-Muyassar: iyagoo rasuulladiisa beeniya.",
+        "ar": "حذّر موسى قوم فرعون من التكبر على الله بترك عبادته والاستعلاء على عباده، وقال الميسر: بتكذيب رسله.",
+        "en": "Musa warned Pharaoh's people against exalting themselves over Allah by abandoning His worship and lording it over His servants. al-Muyassar: by denying His messengers."
+      },
+      "verses": [
+        {
+          "from": 19,
+          "to": 19
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 44,
+          "verses": {
+            "from": 19,
+            "to": 19
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/44 (verse 44:19; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 44,
+          "verses": {
+            "from": 19,
+            "to": 19
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/44:19/tafsirs/ar-tafsir-muyassar (verse 44:19; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 44,
+          "verses": {
+            "from": 19,
+            "to": 19
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/44:19/tafsirs/ar-tafseer-al-saddi (verse 44:19; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning — the words of Musa to Pharaoh's people."
+      }
+    },
+    {
+      "id": "044-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: ku noqoshada xumaanta kadib nabadda",
+        "ar": "التحذير من العودة إلى الكفر بعد كشف العذاب",
+        "en": "Warning against relapsing once hardship is lifted"
+      },
+      "explanation": {
+        "so": "Alle wuxuu sheegay in markuu cadaabka wax yar ka qaado ay ku noqonayaan gaalnimadoodii iyo beenintoodii.",
+        "ar": "أخبر الله أنه إذا كشف العذاب عنهم قليلًا عادوا إلى كفرهم وتكذيبهم.",
+        "en": "Allah states that when He lifts the punishment from them for a little while, they return to their disbelief and denial."
+      },
+      "verses": [
+        {
+          "from": 15,
+          "to": 15
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 44,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/44 (verse 44:15; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 44,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/44:15/tafsirs/ar-tafsir-muyassar (verse 44:15; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 44,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/44:15/tafsirs/ar-tafseer-al-saddi (verse 44:15; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. The timing of the smoke and the \"great seizure\" is read differently (al-Mukhtasar: Badr; al-Muyassar: the Day of Resurrection; al-Sa'di gives both); not drafted."
+      }
+    },
+    {
+      "id": "044-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: raaxada adduunku ma waarto",
+        "ar": "نعيم الدنيا لا يدوم",
+        "en": "Warning: worldly comfort does not last"
+      },
+      "explanation": {
+        "so": "Fircoon iyo qowmkiisa waxay ka tageen beero, ilo, dalag iyo hoyo qurux badan iyo nolol ay ku raaxaysan jireen, markii la halaagay.",
+        "ar": "ترك فرعون وقومه بعد هلاكهم بساتين وعيونًا وزروعًا ومنازل ونعمة كانوا فيها متنعمين.",
+        "en": "Pharaoh and his people left behind gardens, springs, crops, fine dwellings and the comfort they enjoyed when they were destroyed."
+      },
+      "verses": [
+        {
+          "from": 25,
+          "to": 25
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 44,
+          "verses": {
+            "from": 25,
+            "to": 25
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/44 (verse 44:25; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 44,
+          "verses": {
+            "from": 25,
+            "to": 25
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/44:25/tafsirs/ar-tafsir-muyassar (verse 44:25; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 44,
+          "verses": {
+            "from": 25,
+            "to": 25
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/44:25/tafsirs/ar-tafseer-al-saddi (verse 44:25; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a narrative."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }
