@@ -10,26 +10,314 @@
   "revelation": "makki",
   "ayahCount": 11,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Caadiyaat waa suurad Makki ah. Waxay ku dhaartaa fardaha orda ee subaxdii cadowga weerara, in bini-aadamku Rabbigiis u yahay mid khayrka diida, uu taas ka marag yahay, hantidana aad u jecel yahay. Waxay xusuusinaysaa maalinta qabuuraha laga soo bixiyo oo waxa laabaha ku jira la muujiyo, Alle oo dhammaan ka war haya. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة العاديات سورة مكية. تقسم بالخيل العادية المغيرة صبحًا على أن الإنسان لربه منوع للخير، وأنه على ذلك شاهد، وأنه شديد الحب للمال، وتذكّره بيوم يُبعثر ما في القبور ويُبرز ما في الصدور، والله خبير بهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-'Adiyat is a Makkan Surah. It swears by the charging horses that raid at dawn that man withholds the good he owes his Lord, bears witness to this himself, and loves wealth intensely. It reminds him of the Day the graves are emptied and what is in hearts is laid bare, with Allah fully aware of them. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 100,
+        "verses": {
+          "from": 6,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/100 (verses 100:6-8; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 100,
+        "verses": {
+          "from": 6,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/100:6/tafsirs/ar-tafsir-muyassar (verse 100:6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 100,
+        "verses": {
+          "from": 6,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/100:6/tafsirs/ar-tafseer-al-saddi (verses 100:6-8; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 100,
+        "verses": {
+          "from": 10,
+          "to": 11
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/100 (verses 100:10-11; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 100,
+        "verses": {
+          "from": 10,
+          "to": 10
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/100:10/tafsirs/ar-tafsir-muyassar (verse 100:10; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 100,
+        "verses": {
+          "from": 10,
+          "to": 11
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/100:10/tafsirs/ar-tafseer-al-saddi (verses 100:10-11; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "100-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Waxa laabaha ku qarsoon waa la muujin doonaa",
+        "ar": "ما في الصدور يُبرز يوم القيامة",
+        "en": "What hearts conceal will be brought out"
+      },
+      "explanation": {
+        "so": "Marka Alle meyyidka qabuuraha ka soo saaro xisaab dartiis, waxaa la muujin doonaa waxa laabaha ku jira ee niyado iyo caqiido ah, khayr ama shar. Rabbigood maalintaas aad buu uga war hayaa, wuuna ku abaal marin doonaa. al-Sacdi: sirtu waxay noqotaa mid muuqata.",
+        "ar": "إذا أخرج الله الأموات من القبور للحساب أُبرز ما في الصدور من النيات والاعتقادات من خير أو شر، وربهم بهم يومئذ خبير يجازيهم، وقال السعدي: فصار السر علانية والباطن ظاهرًا.",
+        "en": "When Allah brings the dead out of their graves for the reckoning, the intentions and beliefs in hearts, good or evil, will be brought out. Their Lord is fully aware of them that Day and will repay them. al-Sa'di: the secret becomes open and the hidden apparent."
+      },
+      "verses": [
+        {
+          "from": 9,
+          "to": 11
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 100,
+          "verses": {
+            "from": 9,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/100 (verses 100:9-11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 100,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/100:9/tafsirs/ar-tafsir-muyassar (verse 100:9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 100,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/100:10/tafsirs/ar-tafsir-muyassar (verse 100:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 100,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/100:11/tafsirs/ar-tafsir-muyassar (verse 100:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 100,
+          "verses": {
+            "from": 9,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/100:9/tafsirs/ar-tafseer-al-saddi (verses 100:9-11; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement of belief and a call to fear the Day (al-Saʿdi 100:8)."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "100-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: diidmada xuquuqda Alle iyo jacaylka hantida",
+        "ar": "التحذير من منع حقوق الله وشدة حب المال",
+        "en": "Warning against withholding Allah's rights and loving wealth intensely"
+      },
+      "explanation": {
+        "so": "Bini-aadamku wuxuu diidaa khayrka Rabbigiis ka rabo, wuuna ka marag yahay taas, jacaylka badan ee hantidana wuu ku bakhaylaa. al-Sacdi: jacaylka hantida ayaa keenay inuu ka tago xuquuqda waajibka ah, oo uu shahwadiisa ka hormariyo xaqa Rabbigiis, maxaa yeelay wuxuu eegay adduunka oo keliya.",
+        "ar": "الإنسان منوع للخير الذي يريده منه ربه، وهو على ذلك شاهد، ولفرط حبه للمال يبخل به، وقال السعدي: حبه للمال أوجب له ترك الحقوق الواجبة، فقدّم شهوة نفسه على حق ربه لأنه قصر نظره على هذه الدار.",
+        "en": "Man withholds the good his Lord wants from him, is himself witness to it, and out of excessive love of wealth is stingy with it. al-Sa'di: love of wealth led him to abandon obligatory rights and put his desire before his Lord's right, because he looked only at this world."
+      },
+      "verses": [
+        {
+          "from": 6,
+          "to": 8
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 100,
+          "verses": {
+            "from": 6,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/100 (verses 100:6-8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 100,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/100:6/tafsirs/ar-tafsir-muyassar (verse 100:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 100,
+          "verses": {
+            "from": 6,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/100:6/tafsirs/ar-tafseer-al-saddi (verses 100:6-8; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. al-Muyassar reads 100:6 as ingratitude for favours; al-Mukhtasar and al-Saʿdi as withholding good. al-Muyassar's ruling on swearing by other than Allah (100:1 block) is not drafted. al-Muyassar's 100:6 block covers 6–8."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

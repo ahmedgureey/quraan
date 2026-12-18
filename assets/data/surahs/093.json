@@ -10,26 +10,311 @@
   "revelation": "makki",
   "ayahCount": 11,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Ad-Duxaa waa suurad Makki ah. Waxay u degsiinaysaa Nebiga ﷺ in Rabbigiis aanu ka tegin oo aanu nicin markii waxyigu daahay, in aakhiro ay uga khayr badan tahay adduunka, iyo in uu siin doono wax uu raalli ku noqdo. Waxay xusuusinaysaa nimcooyinkii Alle ee agoonnimada, hanuunka iyo hodantinimada, kadibna waxay faraysaa sharfidda agoonta, aan la canaanan kan wax weyddiista, iyo ka sheekaynta nimcada Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الضحى سورة مكية. تطمئن النبي ﷺ أن ربه ما تركه ولا أبغضه حين فتر الوحي، وأن الآخرة خير له، وأنه سيعطيه حتى يرضى، وتذكّره بنعم الله عليه في يتمه وهدايته وغناه، ثم تأمره بإكرام اليتيم، وعدم زجر السائل، والتحدث بنعمة الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Ad-Duha is a Makkan Surah. It reassures the Prophet ﷺ that his Lord had neither left nor disliked him when revelation paused, that the Hereafter is better for him, and that he will be given until he is pleased. It recalls Allah's favours to him as an orphan, in guidance and in provision, then tells him to treat the orphan well, not to rebuff the one who asks, and to speak of Allah's favour. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 93,
+        "verses": {
+          "from": 9,
+          "to": 11
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/93 (verses 93:9-11; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 93,
+        "verses": {
+          "from": 9,
+          "to": 9
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/93:9/tafsirs/ar-tafsir-muyassar (verse 93:9; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 93,
+        "verses": {
+          "from": 9,
+          "to": 11
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/93:9/tafsirs/ar-tafseer-al-saddi (verses 93:9-11; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "093-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ka sheekaynta iyo ku mahadnaqidda nimcada Alle",
+        "ar": "التحدث بنعمة الله وشكرها",
+        "en": "Speaking of Allah's favour and giving thanks for it"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu ku mahadnaqo nimcooyinka Alle oo ka sheekeeyo. al-Sacdi: waxay ka kooban tahay nimcooyinka diinta iyo adduunka; ka sheekaynta nimcada Alle waxay ku baaqdaa shukrigeeda, qalbiyadana waxay u jeclaysiisaa kan nimcada bixiyey.",
+        "ar": "أُمر النبي ﷺ بشكر نعم الله عليه والتحدث بها، وقال السعدي: يشمل النعم الدينية والدنيوية، والتحدث بنعمة الله داعٍ لشكرها، وموجب لتحبيب القلوب إلى من أنعم بها.",
+        "en": "The Prophet ﷺ is told to thank Allah for His favours and speak of them. al-Sa'di: this covers favours of religion and of this world; speaking of Allah's favour leads to gratitude and makes hearts love the One who gave it."
+      },
+      "verses": [
+        {
+          "from": 11,
+          "to": 11
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 93,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/93 (verse 93:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 93,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/93:9/tafsirs/ar-tafsir-muyassar (verse 93:9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 93,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/93:11/tafsirs/ar-tafseer-al-saddi (verse 93:11; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ. al-Muyassar's 93:9 block covers 9–11."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "093-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: si xun ula dhaqmidda agoonta",
+        "ar": "التحذير من الإساءة إلى اليتيم",
+        "en": "Warning against mistreating the orphan"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inaanu si xun ula dhaqmin agoonta oo aanu dulayn. al-Sacdi: ha cidhiidhiyin oo ha canaanan, ee sharaf, wax u fududaada sii, una samee sida aad jeceshahay in loogu sameeyo ilmahaaga adiga kadib.",
+        "ar": "نُهي النبي ﷺ عن إساءة معاملة اليتيم وإذلاله، وقال السعدي: لا يضق صدرك عليه ولا تنهره، بل أكرمه وأعطه ما تيسر، واصنع به ما تحب أن يُصنع بولدك من بعدك.",
+        "en": "The Prophet ﷺ is told not to mistreat or humiliate the orphan. al-Sa'di: do not be impatient with him or scold him; honour him, give what you can, and treat him as you would want your own child treated after you."
+      },
+      "verses": [
+        {
+          "from": 9,
+          "to": 9
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 93,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/93 (verse 93:9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 93,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/93:9/tafsirs/ar-tafsir-muyassar (verse 93:9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 93,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/93:9/tafsirs/ar-tafseer-al-saddi (verse 93:9; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — the prohibition is addressed to the Prophet ﷺ; al-Saʿdi explains it in general terms. Kept derived as in earlier batches."
+      }
+    },
+    {
+      "id": "093-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: canaanashada kan wax weyddiista",
+        "ar": "التحذير من زجر السائل",
+        "en": "Warning against rebuffing the one who asks"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inaanu canaanan kan baahan ee wax weyddiista. al-Muyassar: quudi oo baahidiisa u gud; al-Sacdi: sii wax kuu fudud ama si wanaagsan u celi. Waxaa ku jira kan hanti weyddiista iyo kan cilmi weyddiista.",
+        "ar": "نُهي النبي ﷺ عن زجر السائل المحتاج، وقال الميسر: أطعمه واقض حاجته، وقال السعدي: أعطه ما تيسر أو ردّه بمعروف، ويدخل فيه السائل للمال والسائل للعلم.",
+        "en": "The Prophet ﷺ is told not to rebuff the needy person who asks. al-Muyassar: feed him and meet his need; al-Sa'di: give what you can or turn him away kindly. This includes one asking for wealth and one asking for knowledge."
+      },
+      "verses": [
+        {
+          "from": 10,
+          "to": 10
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 93,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/93 (verse 93:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 93,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/93:9/tafsirs/ar-tafsir-muyassar (verse 93:9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 93,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/93:10/tafsirs/ar-tafseer-al-saddi (verse 93:10; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ. al-Muyassar's 93:9 block covers 9–11."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

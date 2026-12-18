@@ -10,26 +10,661 @@
   "revelation": "makki",
   "ayahCount": 19,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Calaq waa suurad Makki ah; al-Sacdi wuxuu sheegay inay tahay suuradda ugu horraysay ee soo degtay. Waxay Nebiga ﷺ faraysaa inuu akhriyo isagoo ku bilaabaya magaca Rabbigiis ee abuuray, waxayna xusaysaa deeqsinimada Alle ee bini-aadamka wax ku baray qalinka. Waxay ka digaysaa xad gudubka bini-aadamka marka uu isu arko inuu hodan yahay, iyo kan addoonka ka reeba salaadda, waxayna ku dhammaanaysaa amar ah in la sujuudo oo Alle loo dhawaado. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة العلق سورة مكية، قال السعدي: هي أول السور نزولًا. تأمر النبي ﷺ بالقراءة مفتتحًا باسم ربه الذي خلق، وتذكر كرم الله الذي علّم بالقلم، وتحذر من طغيان الإنسان إذا رأى نفسه غنيًّا، ومن نهي العبد عن الصلاة، وتختم بالأمر بالسجود والتقرب إلى الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-'Alaq is a Makkan Surah; al-Sa'di says it was the first to be revealed. It tells the Prophet ﷺ to recite, beginning in the name of his Lord who created, and mentions the generosity of Allah who taught by the pen. It warns against man's transgression when he sees himself as rich, and against the one who forbids a servant to pray, and ends with the command to prostrate and draw near to Allah. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 96,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/96 (verse 96:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 96,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/96:1/tafsirs/ar-tafsir-muyassar (verse 96:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 96,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/96:1/tafsirs/ar-tafseer-al-saddi (verse 96:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 96,
+        "verses": {
+          "from": 6,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/96 (verses 96:6-7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 96,
+        "verses": {
+          "from": 6,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/96:6/tafsirs/ar-tafsir-muyassar (verse 96:6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 96,
+        "verses": {
+          "from": 6,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/96:6/tafsirs/ar-tafseer-al-saddi (verses 96:6-7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 96,
+        "verses": {
+          "from": 19,
+          "to": 19
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/96 (verse 96:19; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 96,
+        "verses": {
+          "from": 13,
+          "to": 13
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/96:13/tafsirs/ar-tafsir-muyassar (verse 96:13; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 96,
+        "verses": {
+          "from": 19,
+          "to": 19
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/96:19/tafsirs/ar-tafseer-al-saddi (verse 96:19; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "096-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Akhriska iyo cilmiga oo lagu bilaabo magaca Alle",
+        "ar": "القراءة والعلم باسم الله",
+        "en": "Reading and knowledge begun in Allah's name"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu akhriyo waxa loo waxyoodo, isagoo ku bilaabaya magaca Rabbigiis ee abuuray. Alle waa deeqsiga ugu weyn ee wax ku baray qalinka, bini-aadamkana baray wixii uusan ogeyn. al-Sacdi: qalinka ayaa lagu ilaaliyaa cilmiga, waxaana lagu xaqiijiyaa xuquuqda; waa nimco aan la abaal marin karin.",
+        "ar": "أُمر النبي ﷺ أن يقرأ ما يوحى إليه مفتتحًا باسم ربه الخالق، والله الأكرم علّم بالقلم وعلّم الإنسان ما لم يكن يعلمه، وقال السعدي: بالقلم تُحفظ العلوم وتُضبط الحقوق، وهي نعم لا يقدر العباد على جزائها.",
+        "en": "The Prophet ﷺ is told to recite what is revealed to him, beginning in the name of his Lord the Creator. Allah, the Most Generous, taught by the pen and taught man what he did not know. al-Sa'di: by the pen knowledge is preserved and rights are recorded; these are favours no one can repay."
+      },
+      "verses": [
+        {
+          "from": 1,
+          "to": 5
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 96,
+          "verses": {
+            "from": 1,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/96 (verses 96:1-5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 96,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/96:1/tafsirs/ar-tafsir-muyassar (verse 96:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 96,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/96:1/tafsirs/ar-tafseer-al-saddi (verse 96:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 96,
+          "verses": {
+            "from": 3,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/96:3/tafsirs/ar-tafseer-al-saddi (verses 96:3-5; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ; the guidance on knowledge is drawn from the description of Allah's favour. al-Saʿdi 96:2 was not read. al-Muyassar's 96:1 block covers 1–5."
+      }
+    },
+    {
+      "id": "096-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Sujuudda iyo u dhawaanshaha Alle adeecid",
+        "ar": "السجود والتقرب إلى الله بالطاعات",
+        "en": "Prostrating and drawing near to Allah through obedience"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inaanu adeecin kan ka reebaya salaadda, ee uu Alle u sujuudo oo u dhawaado adeecid. al-Sacdi: tani waa guud u ah qof kasta oo khayr laga reebo, in kasta oo ay ku soo degtay Abuu Jahl markii uu Nebiga ﷺ ka reebay salaadda.",
+        "ar": "أُمر النبي ﷺ ألا يطيع من ينهاه عن الصلاة، وأن يسجد لله ويتقرب إليه بالطاعات، وقال السعدي: وهذا عام لكل ناهٍ عن الخير ومنهيّ عنه، وإن كانت نازلة في شأن أبي جهل.",
+        "en": "The Prophet ﷺ is told not to obey the one who forbids him to pray, but to prostrate to Allah and draw near Him through obedience. al-Sa'di: this applies to everyone forbidden from good, though it was revealed about Abu Jahl."
+      },
+      "verses": [
+        {
+          "from": 19,
+          "to": 19
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 96,
+          "verses": {
+            "from": 19,
+            "to": 19
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/96 (verse 96:19; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 96,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/96:13/tafsirs/ar-tafsir-muyassar (verse 96:13; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 96,
+          "verses": {
+            "from": 19,
+            "to": 19
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/96:19/tafsirs/ar-tafseer-al-saddi (verse 96:19; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ; al-Saʿdi generalises it. Whether 96:19 is a verse of prostration is not stated in the sources read and is not drafted. al-Muyassar's 96:13 block covers 13–19."
+      }
+    },
+    {
+      "id": "096-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Alle wax walba wuu arkaa; dib u noqoshaduna waa xaggiisa",
+        "ar": "الله يرى، والمرجع إليه",
+        "en": "Allah sees, and the return is to Him"
+      },
+      "explanation": {
+        "so": "Bini-aadamku Maalinta Qiyaamaha Rabbigiis ayuu u noqon doonaa, oo qof walba wuxuu ku abaal marin doonaa waxa uu mudan yahay. Kan salaadda ka reeba ma ogyahay in Alle arko wuxuu samaynayo? al-Sacdi: hodankii xad gudbay wuxuu illaaway inuu Rabbigiis u noqonayo.",
+        "ar": "إلى الله رجوع الإنسان يوم القيامة فيجازي كلًّا بما يستحق، أولم يعلم الناهي عن الصلاة أن الله يرى ما يصنع؟ وقال السعدي: نسي الطاغي أن إلى ربه الرجعى ولم يخف الجزاء.",
+        "en": "Man returns to his Lord on the Day of Resurrection, who repays each as he deserves. Does the one who forbids prayer not know that Allah sees what he does? al-Sa'di: the arrogant man forgot that his return is to his Lord and did not fear the recompense."
+      },
+      "verses": [
+        {
+          "from": 8,
+          "to": 8
+        },
+        {
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 96,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/96 (verse 96:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 96,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/96 (verse 96:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 96,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/96:6/tafsirs/ar-tafsir-muyassar (verse 96:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 96,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/96:13/tafsirs/ar-tafsir-muyassar (verse 96:13; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 96,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/96:8/tafsirs/ar-tafseer-al-saddi (verse 96:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 96,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/96:14/tafsirs/ar-tafseer-al-saddi (verse 96:14; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement of belief."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "096-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: xad gudubka marka la isu arko hodan",
+        "ar": "التحذير من الطغيان عند الغنى",
+        "en": "Warning against transgressing when one feels rich"
+      },
+      "explanation": {
+        "so": "Bini-aadamku wuxuu ka gudbaa xuduudda Alle marka uu isu arko inuu ku filan yahay sharafta iyo hantida uu haysto. al-Muyassar: kibir kasta ha ogaado in loo noqonayo Alle; al-Sacdi: jahligiisa iyo dulmigiisa dartiis ayuu u kibraa uguna kaco hanuunka.",
+        "ar": "يتجاوز الإنسان حدود الله إذا رأى نفسه مستغنيًا بما لديه من جاه ومال، وقال الميسر: فليعلم كل طاغية أن المصير إلى الله، وقال السعدي: لجهله وظلمه يطغى ويتجبر عن الهدى.",
+        "en": "Man oversteps Allah's limits when he sees himself as self-sufficient through his status and wealth. al-Muyassar: let every tyrant know that the return is to Allah; al-Sa'di: out of ignorance and injustice he grows arrogant and rejects guidance."
+      },
+      "verses": [
+        {
+          "from": 6,
+          "to": 7
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 96,
+          "verses": {
+            "from": 6,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/96 (verses 96:6-7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 96,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/96:6/tafsirs/ar-tafsir-muyassar (verse 96:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 96,
+          "verses": {
+            "from": 6,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/96:6/tafsirs/ar-tafseer-al-saddi (verses 96:6-7; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. al-Mukhtasar gives Abu Jahl as the example; it is not drafted as the whole meaning. al-Muyassar's 96:6 and 96:7 entries are the same block; al-Saʿdi 6 and 7 are one entry."
+      }
+    },
+    {
+      "id": "096-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: in laga reebo cibaadada iyo salaadda",
+        "ar": "التحذير من الصد عن الصلاة والعبادة",
+        "en": "Warning against obstructing prayer and worship"
+      },
+      "explanation": {
+        "so": "Waxaa la canaanay kan addoonka Alle ka reeba salaadda, isagoo ah mid hanuun ku jira oo dadka faraya cabsida Alle. Haddii uusan joojin dhibkiisa, waxaa lagu qaban doonaa foodda oo Naarta lagu tuuri doonaa. al-Sacdi: wuxuu ka reebay salaadda oo ah camalka ugu fiican ee iimaanka.",
+        "ar": "ذُمّ من ينهى عبد الله عن الصلاة وهو على هدى يأمر بالتقوى، ولئن لم يكفّ عن أذاه ليؤخذنّ بمقدم رأسه إلى النار، وقال السعدي: ينهى عن الصلاة التي هي أفضل أعمال الإيمان.",
+        "en": "The one who forbids Allah's servant to pray, while that servant is rightly guided and calls to piety, is censured; if he does not stop his harm he will be seized by the forelock into the Fire. al-Sa'di: he forbids prayer, the best of the deeds of faith."
+      },
+      "verses": [
+        {
+          "from": 9,
+          "to": 15
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 96,
+          "verses": {
+            "from": 9,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/96 (verses 96:9-15; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 96,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/96:9/tafsirs/ar-tafsir-muyassar (verse 96:9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 96,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/96:13/tafsirs/ar-tafsir-muyassar (verse 96:13; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 96,
+          "verses": {
+            "from": 8,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/96:8/tafsirs/ar-tafseer-al-saddi (verses 96:8-9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 96,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/96:14/tafsirs/ar-tafseer-al-saddi (verse 96:14; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a historical event (Abu Jahl and the Prophet ﷺ, per al-Mukhtasar and al-Muyassar). al-Saʿdi 96:10–13 and 96:15 were not read (96:10 has no entry)."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

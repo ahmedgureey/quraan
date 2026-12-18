@@ -10,26 +10,411 @@
   "revelation": "madani",
   "ayahCount": 8,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Az-Zalzalah waa suurad Madani ah. Waxay sharraxaysaa dhulka oo Maalinta Qiyaamaha si xooggan loo gariiriyo, kana soo saara waxa ku jira, kana warrama waxa dushiisa lagu sameeyey, maxaa yeelay Alle ayaa amray. Dadku waxay u soo baxaan kooxo si loo tuso camalladoodii, qof kastaana wuxuu arki doonaa khayrka iyo sharka uu falay, xataa mid aad u yar. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الزلزلة سورة مدنية. تصف زلزلة الأرض يوم القيامة وإخراجها ما في بطنها، وإخبارها بما عُمل عليها بأمر الله، وصدور الناس فرقًا ليروا أعمالهم، وأن كل عامل يرى ما عمل من خير أو شر وإن كان أصغر شيء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Az-Zalzalah is a Madinan Surah. It describes the earth shaken violently on the Day of Resurrection, bringing out what it holds and reporting what was done on it, by Allah's command. People emerge in groups to be shown their deeds, and each will see the good and evil he did, even the smallest. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 99,
+        "verses": {
+          "from": 4,
+          "to": 5
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/99 (verses 99:4-5; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 99,
+        "verses": {
+          "from": 4,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/99:4/tafsirs/ar-tafsir-muyassar (verse 99:4; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 99,
+        "verses": {
+          "from": 4,
+          "to": 5
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/99:4/tafsirs/ar-tafseer-al-saddi (verses 99:4-5; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 99,
+        "verses": {
+          "from": 7,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/99 (verses 99:7-8; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 99,
+        "verses": {
+          "from": 7,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/99:7/tafsirs/ar-tafsir-muyassar (verse 99:7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 99,
+        "verses": {
+          "from": 7,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/99:7/tafsirs/ar-tafseer-al-saddi (verses 99:7-8; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "099-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Khayr kasta, xataa mid yar, waa la arki doonaa",
+        "ar": "كل خير وإن صغر يُرى جزاؤه",
+        "en": "Every good deed, however small, will be seen"
+      },
+      "explanation": {
+        "so": "Qofkii sameeya khayr le'eg miisaanka qudhaanjo yar, wuxuu arki doonaa abaalgudkiisa aakhiro. al-Sacdi: haddii waxa ugu yar la arko oo lagu abaal mariyo, waxa ka weynna sidaas oo kale ayay ka mudan tahay; aayaddu waxay ka kooban tahay khayrka oo dhan.",
+        "ar": "من يعمل من الخير وزن نملة صغيرة يرى ثوابه في الآخرة، وقال السعدي: إذا رأى أحقر الأشياء وجوزي عليها فما فوقها من باب أولى، وهي شاملة للخير كله.",
+        "en": "Whoever does good the weight of a tiny ant will see its reward in the Hereafter. al-Sa'di: if the smallest thing is seen and repaid, anything greater is even more so; this covers all good."
+      },
+      "verses": [
+        {
+          "from": 7,
+          "to": 7
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 99,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/99 (verse 99:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 99,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/99:7/tafsirs/ar-tafsir-muyassar (verse 99:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 99,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/99:7/tafsirs/ar-tafseer-al-saddi (verse 99:7; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived. al-Saʿdi 7 and 8 are one entry; al-Muyassar's 99:7 block covers 7–8."
+      }
+    },
+    {
+      "id": "099-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Dhulka ayaa ka marag kici doona camallada",
+        "ar": "الأرض تشهد بما عُمل عليها",
+        "en": "The earth will bear witness to what was done on it"
+      },
+      "explanation": {
+        "so": "Maalinta Qiyaamaha dhulku wuxuu ka warrami doonaa khayrka iyo sharka dushiisa lagu sameeyey, maxaa yeelay Alle ayaa amray. al-Sacdi: dhulku wuxuu ka mid yahay markhaatiyaasha addoomaha ka marag kaca.",
+        "ar": "يوم القيامة تخبر الأرض بما عُمل عليها من خير وشر لأن الله أمرها بذلك، وقال السعدي: الأرض من جملة الشهود الذين يشهدون على العباد بأعمالهم.",
+        "en": "On the Day of Resurrection the earth will report the good and evil done on it, because Allah commanded it. al-Sa'di: the earth is among the witnesses that testify about people's deeds."
+      },
+      "verses": [
+        {
+          "from": 4,
+          "to": 5
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 99,
+          "verses": {
+            "from": 4,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/99 (verses 99:4-5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 99,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/99:4/tafsirs/ar-tafsir-muyassar (verse 99:4; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 99,
+          "verses": {
+            "from": 4,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/99:4/tafsirs/ar-tafseer-al-saddi (verses 99:4-5; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement of belief. al-Muyassar's 99:4 block covers 4–5."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "099-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: shar kasta, xataa mid yar, waa la arki doonaa",
+        "ar": "التحذير: كل شر وإن صغر يُرى جزاؤه",
+        "en": "Warning: every evil deed, however small, will be seen"
+      },
+      "explanation": {
+        "so": "Qofkii sameeya shar le'eg miisaanka qudhaanjo yar, wuxuu arki doonaa ciqaabkiisa aakhiro. Dadku waxay ka soo baxaan goobta xisaabta kooxo kala duwan si Alle u tuso camalladoodii wanaagsanaa iyo kuwii xumaa.",
+        "ar": "من يعمل من الشر وزن نملة صغيرة يرى عقابه في الآخرة، ويصدر الناس من موقف الحساب فرقًا ليريهم الله ما عملوا من الحسنات والسيئات.",
+        "en": "Whoever does evil the weight of a tiny ant will see its punishment in the Hereafter. People leave the place of reckoning in separate groups, so that Allah shows them the good and bad deeds they did."
+      },
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        },
+        {
+          "from": 8,
+          "to": 8
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 99,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/99 (verse 99:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 99,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/99:6/tafsirs/ar-tafsir-muyassar (verse 99:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 99,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/99:6/tafsirs/ar-tafseer-al-saddi (verse 99:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 99,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/99 (verse 99:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 99,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/99:7/tafsirs/ar-tafsir-muyassar (verse 99:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 99,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/99:8/tafsirs/ar-tafseer-al-saddi (verse 99:8; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. al-Muyassar's 99:7 block covers 7–8."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

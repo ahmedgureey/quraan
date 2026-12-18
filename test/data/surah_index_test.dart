@@ -147,7 +147,10 @@ void main() {
             expect(surah.prohibitions, isEmpty);
           }
         }
-        expect(pending, 22); // 114 minus 92 drafted (pilot + batches 10.1–10.9)
+        expect(
+          pending,
+          12,
+        ); // 114 minus 102 drafted (pilot + batches 10.1–10.10)
       },
     );
 
@@ -158,7 +161,7 @@ void main() {
           for (final s in index)
             if (!s.isPending) s.number,
         ];
-        expect(available, [for (var n = 1; n <= 90; n++) n, 103, 112]);
+        expect(available, [for (var n = 1; n <= 100; n++) n, 103, 112]);
       },
     );
 

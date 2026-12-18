@@ -10,26 +10,395 @@
   "revelation": "makki",
   "ayahCount": 15,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Ash-Shams waa suurad Makki ah. Waxay ku dhaartaa qorraxda, dayaxa, maalinta, habeenka, samada, dhulka iyo nafta, in Alle nafta u caddeeyey jidka khayrka iyo jidka sharka, in uu guulaystay kan naftiisa daahiriya, uuna khasaaray kan ku qariya dembiyada. Waxay xusaysaa Thamuud oo beeniyey nebigooda Saalix oo halaagsantay. Sheekada looma beddelin amar toos ah. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الشمس سورة مكية. تقسم بالشمس والقمر والنهار والليل والسماء والأرض والنفس، على أن الله عرّف النفس طريق الخير والشر، وأن الفائز من طهّر نفسه، والخاسر من أخفاها في المعاصي، وتذكر تكذيب ثمود لنبيها صالح وهلاكها. ولم تُحوَّل القصة إلى أمر مباشر. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Ash-Shams is a Makkan Surah. It swears by the sun, moon, day, night, sky, earth and the soul that Allah made the soul know the paths of good and evil, that whoever purifies his soul succeeds, and whoever buries it in sin fails. It recalls how Thamud denied their prophet Salih and were destroyed. The narrative is not turned into a direct command. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 91,
+        "verses": {
+          "from": 9,
+          "to": 10
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/91 (verses 91:9-10; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 91,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/91:1/tafsirs/ar-tafsir-muyassar (verse 91:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 91,
+        "verses": {
+          "from": 9,
+          "to": 10
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/91:9/tafsirs/ar-tafseer-al-saddi (verses 91:9-10; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 91,
+        "verses": {
+          "from": 14,
+          "to": 14
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/91 (verse 91:14; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 91,
+        "verses": {
+          "from": 11,
+          "to": 11
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/91:11/tafsirs/ar-tafsir-muyassar (verse 91:11; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 91,
+        "verses": {
+          "from": 14,
+          "to": 14
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/91:14/tafsirs/ar-tafseer-al-saddi (verse 91:14; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "091-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Daahirinta iyo kor u qaadidda nafta",
+        "ar": "تزكية النفس",
+        "en": "Purifying the soul"
+      },
+      "explanation": {
+        "so": "Alle nafta wuxuu u fahamsiiyey waxa xun si ay uga fogaato iyo waxa wanaagsan si ay u samayso. Waxaa guulaystay kan naftiisa ku qurxiya akhlaaqda wanaagsan oo ka nadiifiya xumaha. al-Sacdi: waa inuu ka daahiriyo dembiyada, ku kor qaado adeecidda Alle, cilmi waxtar leh iyo camal wanaagsan.",
+        "ar": "عرّف الله النفس ما هو شر لتجتنبه وما هو خير لتأتيه، وفاز من طهّر نفسه بتحليتها بالفضائل وتخليتها عن الرذائل، وقال السعدي: طهّرها من الذنوب ورقّاها بطاعة الله وعلّاها بالعلم النافع والعمل الصالح.",
+        "en": "Allah made the soul understand what is evil, to avoid it, and what is good, to do it. Whoever purifies his soul, adorning it with virtues and clearing it of vices, succeeds. al-Sa'di: he cleanses it of sins and raises it through obedience to Allah, beneficial knowledge and good deeds."
+      },
+      "verses": [
+        {
+          "from": 8,
+          "to": 9
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 91,
+          "verses": {
+            "from": 8,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/91 (verses 91:8-9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 91,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/91:1/tafsirs/ar-tafsir-muyassar (verse 91:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 91,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/91:9/tafsirs/ar-tafseer-al-saddi (verse 91:9; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement of success after an oath. al-Saʿdi has no 91:8 entry. al-Muyassar's 91:1 block covers 1–10."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "091-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: in nafta lagu qariyo dembiyada",
+        "ar": "التحذير من إخفاء النفس بالمعاصي",
+        "en": "Warning against burying the soul in sin"
+      },
+      "explanation": {
+        "so": "Waa khasaaray kan naftiisa ku qariya dembiyada iyo xumaha. al-Sacdi: kan ku wasakheeya akhlaaq xun, ka taga waxa kamilaya, oo adeegsada waxa fool xumeeya.",
+        "ar": "خسر من أخفى نفسه في المعاصي والآثام، وقال السعدي: دنّسها بالرذائل واقترف الذنوب، وترك ما يكمّلها ويُنمّيها، واستعمل ما يشينها.",
+        "en": "Whoever hides his soul away in sins and wrongdoing fails. al-Sa'di: he stains it with vices, leaves what perfects it, and uses what disgraces it."
+      },
+      "verses": [
+        {
+          "from": 10,
+          "to": 10
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 91,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/91 (verse 91:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 91,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/91:1/tafsirs/ar-tafsir-muyassar (verse 91:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 91,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/91:10/tafsirs/ar-tafseer-al-saddi (verse 91:10; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning."
+      }
+    },
+    {
+      "id": "091-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: xad gudub iyo ku raacidda xumaanta",
+        "ar": "التحذير من الطغيان والرضا بالمنكر",
+        "en": "Warning against transgression and approving of wrongdoing"
+      },
+      "explanation": {
+        "so": "Thamuud waxay nebigooda u beeniyeen xad gudubkooda dembiyada. Kan ugu xun ayaa dilay hasha, kuwa kalena way ku raalli ahaayeen, sidaas darteed dembiga way la wadaageen, cadaabkuna wuu wada gaadhay. al-Sacdi: kibirkooda iyo ka sarraysiinta xaqa.",
+        "ar": "كذبت ثمود نبيها بسبب تجاوزها الحد في المعاصي، فقتل أشقاهم الناقة مع رضاهم بفعله، فكانوا شركاء في الإثم، فعمّهم الله بالعقوبة، وقال السعدي: بسبب طغيانها وترفعها عن الحق.",
+        "en": "Thamud denied their prophet because of their excess in sin. The most wretched of them killed the she-camel with the others' approval, so they shared the sin and the punishment covered them all. al-Sa'di: because of their arrogance and rising above the truth."
+      },
+      "verses": [
+        {
+          "from": 11,
+          "to": 11
+        },
+        {
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 91,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/91 (verse 91:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 91,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/91 (verse 91:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 91,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/91:11/tafsirs/ar-tafsir-muyassar (verse 91:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 91,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/91:11/tafsirs/ar-tafseer-al-saddi (verse 91:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 91,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/91:14/tafsirs/ar-tafseer-al-saddi (verse 91:14; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a narrative. \"Approval makes one a partner in the sin\" is al-Mukhtasar's wording on 91:14; al-Muyassar and al-Saʿdi say the punishment covered them all. No general ruling is drafted. al-Muyassar's 91:11 block covers 11–15."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

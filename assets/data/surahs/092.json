@@ -10,26 +10,423 @@
   "revelation": "makki",
   "ayahCount": 21,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Layl waa suurad Makki ah. Waxay ku dhaartaa habeenka, maalinta iyo abuurka lab iyo dhaddig, in camalka dadku kala duwan yahay. Kan wax bixiya, Alle ka cabsada, rumeeyana abaalgudka, khayrka ayaa loo fududeeyaa; kan bakhaylo, iska kaafiyo, beeniyana, sharka ayaa loo fududeeyaa. Waxay ka digaysaa Naarta, waxayna ammaanaysaa kan hantidiisa u bixiya wejiga Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الليل سورة مكية. تقسم بالليل والنهار وخلق الذكر والأنثى على أن سعي الناس مختلف؛ فمن أعطى واتقى وصدّق بالجزاء يُسّر للخير، ومن بخل واستغنى وكذّب يُسّر للشر، وتنذر من النار، وتثني على من ينفق ماله ابتغاء وجه الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Layl is a Makkan Surah. It swears by the night, the day and the creation of male and female that people's efforts differ. Whoever gives, fears Allah and affirms the reward is eased towards good; whoever is stingy, thinks himself self-sufficient and denies is eased towards evil. It warns of the Fire and praises the one who spends his wealth seeking Allah's face. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 92,
+        "verses": {
+          "from": 5,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/92 (verses 92:5-7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 92,
+        "verses": {
+          "from": 5,
+          "to": 5
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/92:5/tafsirs/ar-tafsir-muyassar (verse 92:5; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 92,
+        "verses": {
+          "from": 5,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/92:5/tafsirs/ar-tafseer-al-saddi (verses 92:5-7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 92,
+        "verses": {
+          "from": 8,
+          "to": 10
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/92 (verses 92:8-10; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 92,
+        "verses": {
+          "from": 8,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/92:8/tafsirs/ar-tafsir-muyassar (verse 92:8; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 92,
+        "verses": {
+          "from": 8,
+          "to": 10
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/92:8/tafsirs/ar-tafseer-al-saddi (verses 92:8-10; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 92,
+        "verses": {
+          "from": 14,
+          "to": 14
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/92 (verse 92:14; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 92,
+        "verses": {
+          "from": 14,
+          "to": 14
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/92:14/tafsirs/ar-tafsir-muyassar (verse 92:14; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 92,
+        "verses": {
+          "from": 14,
+          "to": 14
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/92:14/tafsirs/ar-tafseer-al-saddi (verse 92:14; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "092-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Bixinta, ka cabsiga Alle iyo rumaynta abaalgudka",
+        "ar": "العطاء والتقوى والتصديق بالجزاء",
+        "en": "Giving, fearing Allah and affirming the reward"
+      },
+      "explanation": {
+        "so": "Kan bixiya waxa ku waajibka ah sida sakada iyo nafaqada, ka dhawrsada waxa Alle reebay, rumeeyana ballanka Alle, Alle wuxuu u fududeeyaa camalka wanaagsan. al-Sacdi: bixintu waxay ka kooban tahay cibaadooyinka maalka iyo jidhka.",
+        "ar": "من بذل ما يلزمه من زكاة ونفقة وكفارة، واتقى ما نهى الله عنه، وصدّق بما وعد الله، يسّر الله له العمل الصالح، وقال السعدي: يدخل في العطاء العبادات المالية والبدنية.",
+        "en": "Whoever gives what is due, such as zakat, maintenance and expiation, guards against what Allah forbade, and affirms Allah's promise, Allah makes good deeds easy for him. al-Sa'di: giving includes acts of worship of wealth and of the body."
+      },
+      "verses": [
+        {
+          "from": 5,
+          "to": 7
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 92,
+          "verses": {
+            "from": 5,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/92 (verses 92:5-7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 92,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/92:5/tafsirs/ar-tafsir-muyassar (verse 92:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 92,
+          "verses": {
+            "from": 5,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/92:5/tafsirs/ar-tafseer-al-saddi (verses 92:5-7; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement of reward. al-Muyassar and al-Saʿdi explain the affirmation as affirming \"there is no god but Allah\" and its reward."
+      }
+    },
+    {
+      "id": "092-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "In hantida loo bixiyo wejiga Alle oo keliya",
+        "ar": "الإنفاق ابتغاء وجه الله وحده",
+        "en": "Spending for Allah's sake alone"
+      },
+      "explanation": {
+        "so": "Kan Alle ka cabsada wuxuu hantidiisa u bixiyaa si uu naftiisa u daahiriyo, isagoon u bixin si uu ugu abaal gudo nimco qof kale u galay, wejiga Rabbigiis ee sare oo keliya ayuu doonayaa. al-Sacdi: haddii bixinta mustaxabka ahi keento ka tagidda waajib sida deyn ama nafaqo, lama sharciyeeyo.",
+        "ar": "الأتقى ينفق ماله ليتطهر من الذنوب، لا ليكافئ نعمة أسداها إليه أحد، وإنما يريد وجه ربه الأعلى، وقال السعدي: إذا تضمن الإنفاق المستحب ترك واجب كدين أو نفقة فإنه غير مشروع.",
+        "en": "The God-fearing person spends his wealth to purify himself, not to repay a favour someone did him; he seeks only the face of his Most High Lord. al-Sa'di: if voluntary spending means leaving a duty such as a debt or maintenance, it is not legislated."
+      },
+      "verses": [
+        {
+          "from": 18,
+          "to": 20
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 92,
+          "verses": {
+            "from": 18,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/92 (verses 92:18-20; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 92,
+          "verses": {
+            "from": 17,
+            "to": 17
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/92:17/tafsirs/ar-tafsir-muyassar (verse 92:17; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 92,
+          "verses": {
+            "from": 18,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/92:18/tafsirs/ar-tafseer-al-saddi (verses 92:18-20; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — description of the God-fearing. al-Mukhtasar (92:17) and al-Saʿdi name Abu Bakr; this is not drafted. al-Muyassar's 92:17 block covers 17–21."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "092-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: bakhaylnimada iyo iska kaafinta Alle",
+        "ar": "التحذير من البخل والاستغناء عن الله",
+        "en": "Warning against stinginess and acting self-sufficient before Allah"
+      },
+      "explanation": {
+        "so": "Kan ku bakhaylo waxa ku waajibka ah, isku kaafiya hantidiisa oo aan Alle fadligiisa weydiisan, beeniyana ballanka Alle, sharka ayaa loo fududeeyaa, hantidiisuna waxba uma taro marka uu halaagsamo. al-Sacdi: wuxuu ka tagay cibaadada Alle, ma uusan arag baahida uu u qabo Rabbigiis.",
+        "ar": "من بخل بماله فلم يبذله فيما يجب، واستغنى بماله عن الله فلم يسأله من فضله، وكذّب بما وعد الله، يُيسّر له الشر ولا يغني عنه ماله إذا هلك، وقال السعدي: ترك عبوديته ولم ير نفسه مفتقرة إلى ربها.",
+        "en": "Whoever withholds his wealth from what is due, thinks his wealth makes him independent of Allah so he asks nothing of His bounty, and denies Allah's promise, is eased towards evil, and his wealth will not help him when he perishes. al-Sa'di: he abandons worship and does not see his own need for his Lord."
+      },
+      "verses": [
+        {
+          "from": 8,
+          "to": 11
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 92,
+          "verses": {
+            "from": 8,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/92 (verses 92:8-11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 92,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/92:8/tafsirs/ar-tafsir-muyassar (verse 92:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 92,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/92:9/tafsirs/ar-tafsir-muyassar (verse 92:9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 92,
+          "verses": {
+            "from": 8,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/92:8/tafsirs/ar-tafseer-al-saddi (verses 92:8-10; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. al-Saʿdi 92:11 was not read. al-Muyassar's 92:8–11 entries repeat one block."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

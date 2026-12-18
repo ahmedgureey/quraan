@@ -10,26 +10,334 @@
   "revelation": "makki",
   "ayahCount": 8,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda At-Tiin waa suurad Makki ah. Waxay ku dhaartaa tiinka iyo saytuunka, Buur Siinaa iyo magaalada aaminka ah ee Makka, in Alle bini-aadamka ku abuuray qaab ugu wanaagsan, kadibna loo celiyo meesha ugu hoosaysa, marka laga reebo kuwa rumeeyey oo camal wanaagsan falay. Waxay bini-aadamka weydiinaysaa waxa ku kalifaya beeninta Maalinta Abaalgudka. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة التين سورة مكية. تقسم بالتين والزيتون وطور سيناء والبلد الأمين مكة، على أن الله خلق الإنسان في أحسن صورة، ثم يُردّ إلى الأسفل إلا الذين آمنوا وعملوا الصالحات، وتسأل الإنسان عما يحمله على التكذيب بيوم الجزاء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "At-Tin is a Makkan Surah. It swears by the fig and the olive, Mount Sinai and the secure city of Makkah that Allah created man in the finest form, and then he is returned to the lowest, except those who believe and do good deeds. It asks man what makes him deny the Day of Recompense. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 95,
+        "verses": {
+          "from": 4,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/95 (verses 95:4-6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 95,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/95:1/tafsirs/ar-tafsir-muyassar (verse 95:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 95,
+        "verses": {
+          "from": 4,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/95:4/tafsirs/ar-tafseer-al-saddi (verses 95:4-6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 95,
+        "verses": {
+          "from": 7,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/95 (verse 95:7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 95,
+        "verses": {
+          "from": 7,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/95:7/tafsirs/ar-tafsir-muyassar (verse 95:7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 95,
+        "verses": {
+          "from": 7,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/95:7/tafsirs/ar-tafseer-al-saddi (verse 95:7; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "095-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Iimaanka iyo camalka wanaagsan waxay keenaan abaalgud aan go'ayn",
+        "ar": "الإيمان والعمل الصالح سبب الأجر الدائم",
+        "en": "Faith and good deeds bring a reward without end"
+      },
+      "explanation": {
+        "so": "Alle bini-aadamka wuxuu ku abuuray qaab ugu wanaagsan, kuwa rumeeya Alle oo camallo wanaagsan fala waxaa u sugan abaalgud joogto ah oo aan go'ayn, xataa haddii ay gaboobaan. al-Sacdi: nimcadan weyn waxay u baahan tahay shukri; inta badan abuurku way ka leexdeen.",
+        "ar": "خلق الله الإنسان في أعدل خلق، والذين آمنوا بالله وعملوا الصالحات لهم ثواب دائم غير مقطوع وإن هرموا، وقال السعدي: هذه النعمة العظيمة ينبغي القيام بشكرها، وأكثر الخلق منحرفون عن شكر المنعم.",
+        "en": "Allah created man in the most balanced form; those who believe in Allah and do good deeds have a lasting reward that is never cut off, even if they grow old. al-Sa'di: this great favour calls for gratitude, yet most people turn away from thanking the Giver."
+      },
+      "verses": [
+        {
+          "from": 4,
+          "to": 4
+        },
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 95,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/95 (verse 95:4; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 95,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/95 (verse 95:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 95,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/95:1/tafsirs/ar-tafsir-muyassar (verse 95:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 95,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/95:4/tafsirs/ar-tafseer-al-saddi (verse 95:4; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 95,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/95:6/tafsirs/ar-tafseer-al-saddi (verse 95:6; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived. 95:5 is read differently (al-Mukhtasar: old age and, for the one who corrupts his nature, the Fire; al-Muyassar and al-Saʿdi: the Fire); it is not drafted. al-Muyassar's 95:1 block covers 1–6."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "095-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: beeninta Maalinta Abaalgudka",
+        "ar": "التحذير من التكذيب بيوم الجزاء",
+        "en": "Warning against denying the Day of Recompense"
+      },
+      "explanation": {
+        "so": "Bini-aadamka waxaa la weydiinayaa waxa ku kalifaya beeninta abaalgudka kadib markuu arkay calaamadaha awoodda Alle. Alle waa kan ugu xikmadda badan xaakimiinta; abuurka sidaas looma dayn karo iyagoon la amrin, la reebin, la abaal marin, lana ciqaabin.",
+        "ar": "يُسأل الإنسان: أي شيء يحمله على التكذيب بيوم الجزاء بعدما عاين علامات قدرة الله؟ والله أحكم الحاكمين، فلا يُترك الخلق سدى لا يؤمرون ولا يُنهون ولا يثابون ولا يعاقبون.",
+        "en": "Man is asked what makes him deny the Day of Recompense after seeing the signs of Allah's power. Allah is the wisest of judges; creation is not left without purpose, without commands, prohibitions, reward or punishment."
+      },
+      "verses": [
+        {
+          "from": 7,
+          "to": 8
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 95,
+          "verses": {
+            "from": 7,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/95 (verses 95:7-8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 95,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/95:7/tafsirs/ar-tafsir-muyassar (verse 95:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 95,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/95:8/tafsirs/ar-tafsir-muyassar (verse 95:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 95,
+          "verses": {
+            "from": 7,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/95:7/tafsirs/ar-tafseer-al-saddi (verses 95:7-8; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

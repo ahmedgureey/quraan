@@ -8,11 +8,11 @@
 
 | Measure | Value |
 |---------|-------|
-| Surahs with drafted content | 92 / 114 |
+| Surahs with drafted content | 102 / 114 |
 | Surahs religiously verified | 0 / 114 |
-| Drafted Surahs with a research document | 92 / 92 |
-| Commands and guidance (drafted) | 455 |
-| Prohibitions and warnings (drafted) | 364 |
+| Drafted Surahs with a research document | 102 / 102 |
+| Commands and guidance (drafted) | 472 |
+| Prohibitions and warnings (drafted) | 375 |
 | Files failing development validation | 0 |
 
 ## Batches (Phase 10)
@@ -28,7 +28,7 @@
 | 10.7 | 061–070 | 10/10 | drafted, not reviewed |
 | 10.8 | 071–080 | 10/10 | drafted, not reviewed |
 | 10.9 | 081–090 | 10/10 | drafted, not reviewed |
-| 10.10 | 091–100 | 0/10 | not started (awaiting authorization) |
+| 10.10 | 091–100 | 10/10 | drafted, not reviewed |
 | 10.11 | 101–114 | 2/14 | pilot Surahs only / partial |
 
 Batches are processed only when the owner authorizes them, one Surah at a time.
@@ -129,16 +129,16 @@ Columns: Research · Overview (status, languages) · Cmd = commands and guidance
 | 88 | Al-Ghaashiyah / Al-Ghashiyah | 10.9 | Draft research | draft (3 lang.) | 2 | 1 | 19 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 17 headers missing; al-Saʿdi 18 missing, joins 6–7; c02 addressed to the Prophet ﷺ; 1 open scholar question (content/research/088-al-ghashiyah.md §6) | 1 |
 | 89 | Al-Fajr / Al-Fajr | 10.9 | Draft research | draft (3 lang.) | 2 | 3 | 25 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 15 headers missing, shifted 21–26; al-Saʿdi 3 missing, joins 29–30; p02 inheritance scope differs; no ruling drafted; 1 open scholar question (content/research/089-al-fajr.md §6) | 1 |
 | 90 | Al-Balad / Al-Balad | 10.9 | Draft research | draft (3 lang.) | 4 | 1 | 27 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 5 headers missing; al-Saʿdi joins 8–9; c01 context_sensitive (slavery, historical/legal); 2 open scholar questions (content/research/090-al-balad.md §6); 1 flagged item(s) | 1 |
-| 91 | Ash-Shams / Ash-Shams | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 92 | Al-Layl / Al-Layl | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 93 | Ad-Duxaa / Ad-Duhaa | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 94 | Ash-Sharx / Ash-Sharh | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 95 | At-Tiin / At-Tin | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 96 | Al-Calaq / Al-'Alaq | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 97 | Al-Qadr / Al-Qadr | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 98 | Al-Bayyinah / Al-Bayyinah | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 99 | Az-Zalzalah / Az-Zalzalah | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 100 | Al-Caadiyaat / Al-'Adiyat | 10.10 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 91 | Ash-Shams / Ash-Shams | 10.10 | Draft research | draft (3 lang.) | 1 | 2 | 17 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 12 headers missing (2 blocks); al-Saʿdi 8 missing; 1 open scholar question (content/research/091-ash-shams.md §6) | 1 |
+| 92 | Al-Layl / Al-Layl | 10.10 | Draft research | draft (3 lang.) | 2 | 1 | 19 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 10 headers missing; al-Saʿdi 17–18 same text; 1 open scholar question (content/research/092-al-layl.md §6) | 1 |
+| 93 | Ad-Duxaa / Ad-Duhaa | 10.10 | Draft research | draft (3 lang.) | 1 | 2 | 12 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 6 headers missing; c01, p01, p02 addressed to the Prophet ﷺ; 1 open scholar question (content/research/093-ad-duha.md §6) | 1 |
+| 94 | Ash-Sharx / Ash-Sharh | 10.10 | Draft research | draft (3 lang.) | 2 | 0 | 12 traceable, not source-checked | ✅ (1 warn.) | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 1 header missing; al-Saʿdi 5–6 same text; prohibitions empty, not declared (EMPTY_SECTION_UNDECLARED); 2 open scholar questions (content/research/094-ash-sharh.md §6) | 1 |
+| 95 | At-Tiin / At-Tin | 10.10 | Draft research | draft (3 lang.) | 1 | 1 | 15 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 4 headers missing; 1 open scholar question (content/research/095-at-tin.md §6) | 1 |
+| 96 | Al-Calaq / Al-'Alaq | 10.10 | Draft research | draft (3 lang.) | 3 | 2 | 30 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 12 headers missing, overlapping blocks; al-Saʿdi 10 missing, joins 6–7; 2 open scholar questions (content/research/096-al-alaq.md §6) | 1 |
+| 97 | Al-Qadr / Al-Qadr | 10.10 | Draft research | draft (3 lang.) | 2 | 0 | 15 traceable, not source-checked | ✅ (1 warn.) | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; prohibitions empty, not declared (EMPTY_SECTION_UNDECLARED); 2 open scholar questions (content/research/097-al-qadr.md §6) | 1 |
+| 98 | Al-Bayyinah / Al-Bayyinah | 10.10 | Draft research | draft (3 lang.) | 2 | 1 | 18 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; 1 open scholar question (content/research/098-al-bayyinah.md §6) | 1 |
+| 99 | Az-Zalzalah / Az-Zalzalah | 10.10 | Draft research | draft (3 lang.) | 2 | 1 | 18 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 4 headers missing; al-Saʿdi 7–8 same text | 1 |
+| 100 | Al-Caadiyaat / Al-'Adiyat | 10.10 | Draft research | draft (3 lang.) | 1 | 1 | 14 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 2 headers missing | 1 |
 | 101 | Al-Qaaricah / Al-Qari'ah | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
 | 102 | At-Takaathur / At-Takathur | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
 | 103 | Al-Casr / Al-'Asr | 10.11 | Draft research | draft (3 lang.) | 4 | 1 | 19 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Phase 9 pilot: 4 open scholar questions (content/pilot/103-al-asr.md §5) | 1 |

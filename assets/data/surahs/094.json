@@ -10,26 +10,281 @@
   "revelation": "makki",
   "ayahCount": 8,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Ash-Sharx waa suurad Makki ah. Waxay xusuusinaysaa nimcooyinkii Alle ee Nebiga ﷺ: laabtiisa oo la ballaadhiyey, culayskii oo laga qaaday, iyo magaciisa oo kor loo qaaday. Waxay u ballanqaadaysaa in dhibka uu la socdo faraj, waxayna faraysaa in marka shaqada laga dhammeeyo cibaadada lagu dadaalo, Alle keligiisna loo jeesto. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الشرح سورة مكية. تذكّر النبي ﷺ بنعم الله عليه من شرح صدره ووضع الحمل عنه ورفع ذكره، وتبشره بأن الفرج يصحب الضيق، وتأمره إذا فرغ من أعماله أن يجتهد في العبادة، ويجعل رغبته إلى الله وحده. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Ash-Sharh is a Makkan Surah. It reminds the Prophet ﷺ of Allah's favours: his breast opened, his burden removed and his mention raised. It promises that relief comes with hardship, and tells him that when he is free of his work he should strive in worship and turn to Allah alone. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 94,
+        "verses": {
+          "from": 5,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/94 (verses 94:5-6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 94,
+        "verses": {
+          "from": 5,
+          "to": 5
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/94:5/tafsirs/ar-tafsir-muyassar (verse 94:5; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 94,
+        "verses": {
+          "from": 5,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/94:5/tafsirs/ar-tafseer-al-saddi (verses 94:5-6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 94,
+        "verses": {
+          "from": 7,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/94 (verses 94:7-8; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 94,
+        "verses": {
+          "from": 7,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/94:7/tafsirs/ar-tafsir-muyassar (verse 94:7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 94,
+        "verses": {
+          "from": 7,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/94:7/tafsirs/ar-tafseer-al-saddi (verses 94:7-8; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
+  "commands": [
+    {
+      "id": "094-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Faraj ayaa la socda dhibka",
+        "ar": "الفرج يصحب الضيق",
+        "en": "Relief accompanies hardship"
+      },
+      "explanation": {
+        "so": "Dhibka iyo cidhiidhiga waxaa la socda fudayd iyo faraj. al-Mukhtasar: markaad taas ogaato, dhibka qolkaagu yuusan ku cabsi gelin oo yuusan kaa celin dacwada; al-Sacdi: waa bishaaro weyn: mar kasta oo dhib jiro, fududaan ayaa la socota.",
+        "ar": "مع الشدة والضيق سهولة وفرج، وقال المختصر: إذا علمت ذلك فلا يهولنك أذى قومك ولا يصدنك عن الدعوة، وقال السعدي: بشارة عظيمة أنه كلما وجد عسر فإن اليسر يقارنه ويصاحبه.",
+        "en": "With difficulty and distress come ease and relief. al-Mukhtasar: once you know this, do not let your people's harm frighten you or turn you from calling to Allah; al-Sa'di: great good news, for whenever there is hardship, ease accompanies it."
+      },
+      "verses": [
+        {
+          "from": 5,
+          "to": 6
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 94,
+          "verses": {
+            "from": 5,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/94 (verses 94:5-6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 94,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/94:5/tafsirs/ar-tafsir-muyassar (verse 94:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 94,
+          "verses": {
+            "from": 5,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/94:5/tafsirs/ar-tafseer-al-saddi (verses 94:5-6; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a promise addressed first to the Prophet ﷺ. al-Muyassar's 94:5 and 94:6 entries are the same block."
+      }
+    },
+    {
+      "id": "094-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ku dadaalidda cibaadada iyo u jeedsashada Alle keligiis",
+        "ar": "الاجتهاد في العبادة والرغبة إلى الله وحده",
+        "en": "Striving in worship and turning to Allah alone"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray in marka uu shaqadiisa ka dhammeeyo uu cibaadada ku dadaalo, Alle keligiisna u jeedsado. al-Sacdi: Alle wuxuu tan ku amray Rasuulkiisa asal ahaan, mu'miniintana raac ahaan; ha noqon kuwa marka ay firaaqo helaan ciyaar u jeedsada oo ka jeedsada xuska Rabbigood.",
+        "ar": "أُمر النبي ﷺ إذا فرغ من أعماله أن يجتهد في عبادة ربه، ويجعل رغبته إلى الله وحده، وقال السعدي: أمر الله رسوله أصلًا والمؤمنين تبعًا، ولا تكن ممن إذا تفرغوا لعبوا وأعرضوا عن ذكر ربهم.",
+        "en": "The Prophet ﷺ is told that when he is free of his work he should strive in worshipping his Lord and turn his hopes to Allah alone. al-Sa'di: Allah commanded His Messenger first and the believers after him; do not be like those who, when free, turn to play and away from remembering their Lord."
+      },
+      "verses": [
+        {
+          "from": 7,
+          "to": 8
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 94,
+          "verses": {
+            "from": 7,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/94 (verses 94:7-8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 94,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/94:7/tafsirs/ar-tafsir-muyassar (verse 94:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 94,
+          "verses": {
+            "from": 7,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/94:7/tafsirs/ar-tafseer-al-saddi (verses 94:7-8; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ; al-Saʿdi extends it to the believers. al-Saʿdi records a second view (after the prayer, strive in supplication); not drafted. al-Muyassar's 94:7 block covers 7–8."
+      }
+    }
+  ],
   "prohibitions": [],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }
