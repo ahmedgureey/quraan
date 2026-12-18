@@ -10,26 +10,731 @@
   "revelation": "makki",
   "ayahCount": 28,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Nuux waa suurad Makki ah. Waxay ka sheekaynaysaa dacwadii Nebi Nuux ee qowmkiisa: inay Alle keligiis caabudaan, ka cabsadaan, isagana adeecaan, iyo inuu habeen iyo maalin, si cad iyo si qarsoodi ah ugu yeedhay. Waxay xusaysaa dambi dhaaf weydiisiga iyo nimcooyinka lagu ballanqaaday, calaamadaha abuurka, madax-dhaqameedyadii qowmka ku dhaqaajiyey sanamyada, daadkii, iyo ducadii Nuux. Suuradu waa sheeko; casharradu waa kuwo laga soo saaray. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة نوح سورة مكية. تقص دعوة نوح لقومه أن يعبدوا الله وحده ويتقوه ويطيعوه، ودعوته لهم ليلًا ونهارًا جهارًا وإسرارًا، وتذكر الاستغفار وما وُعد به من النعم، وآيات الخلق، والرؤساء الذين أغروا قومهم بالأصنام، والطوفان، ودعاء نوح. والسورة قصة، فالتعاليم مستنبطة منها. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Nuh is a Makkan Surah. It tells of the prophet Nuh's call to his people to worship Allah alone, fear Him and obey him, calling them night and day, openly and privately. It mentions seeking forgiveness and the favours promised for it, signs in creation, the leaders who held their people to idols, the Flood, and Nuh's supplication. The Surah is a narrative, so its teachings are derived. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 71,
+        "verses": {
+          "from": 3,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/71 (verse 71:3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 71,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/71:1/tafsirs/ar-tafsir-muyassar (verse 71:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 71,
+        "verses": {
+          "from": 3,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/71:3/tafsirs/ar-tafseer-al-saddi (verse 71:3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 71,
+        "verses": {
+          "from": 10,
+          "to": 12
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/71 (verses 71:10-12; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 71,
+        "verses": {
+          "from": 5,
+          "to": 5
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/71:5/tafsirs/ar-tafsir-muyassar (verse 71:5; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 71,
+        "verses": {
+          "from": 10,
+          "to": 12
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/71:10/tafsirs/ar-tafseer-al-saddi (verses 71:10-12; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 71,
+        "verses": {
+          "from": 21,
+          "to": 23
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/71 (verses 71:21-23; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 71,
+        "verses": {
+          "from": 21,
+          "to": 21
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/71:21/tafsirs/ar-tafsir-muyassar (verse 71:21; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 71,
+        "verses": {
+          "from": 21,
+          "to": 23
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/71:21/tafsirs/ar-tafseer-al-saddi (verses 71:21-23; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "071-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Dacwada rasuullada: Alle keligiis caabuda, ka cabsada, adeeca rasuulka",
+        "ar": "دعوة الرسل: عبادة الله وحده وتقواه وطاعة الرسول",
+        "en": "The messengers' call: worship Allah alone, fear Him, obey the messenger"
+      },
+      "explanation": {
+        "so": "Nuux wuxuu qowmkiisa ugu yeedhay inay Alle keligiis caabudaan, shirki ka fogaadaan, Alle ka cabsadaan, isagana adeecaan. al-Sacdi: in Alle keligiis tawxiid iyo cibaado loogu kaliyeeyo, shirkiga iyo jidadkiisana laga fogaado.",
+        "ar": "دعا نوح قومه إلى عبادة الله وحده وترك الشرك وتقوى الله وطاعته، وقال السعدي: بإفراده تعالى بالتوحيد والعبادة والبعد عن الشرك وطرقه.",
+        "en": "Nuh called his people to worship Allah alone, avoid associating partners, fear Allah and obey him. al-Sa'di: devoting worship to Allah alone and keeping away from shirk and the paths to it."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 71,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/71 (verse 71:3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 71,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/71:1/tafsirs/ar-tafsir-muyassar (verse 71:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 71,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/71:3/tafsirs/ar-tafseer-al-saddi (verse 71:3; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — the imperatives are Nuh's words to his people (narrative). al-Muyassar's 71:1 block covers 1–4."
+      }
+    },
+    {
+      "id": "071-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Dambi dhaaf weydiisiga iyo toobadda",
+        "ar": "الاستغفار والتوبة",
+        "en": "Seeking forgiveness and repenting"
+      },
+      "explanation": {
+        "so": "Nuux wuxuu qowmkiisa ku yidhi: Rabbigiin dambi dhaaf weydiista oo u toobad keena, isagu waa dambi dhaaf badan yahay; haddaad sidaas yeeshaan wuxuu idiin soo dejin roob joogto ah, idinkuna kordhin hanti iyo carruur, beero iyo webiyo. al-Sacdi: wuxuu ku dhiirri geliyey dambi dhaaf iyo khayrka adduunka ee degdegga ah.",
+        "ar": "أمر نوح قومه بطلب المغفرة من ربهم والتوبة إليه، فهو كثير المغفرة، وإن فعلوا أنزل عليهم المطر متتابعًا وكثّر أموالهم وأولادهم وجعل لهم بساتين وأنهارًا، وقال السعدي: رغبهم بمغفرة الذنوب وبخير الدنيا العاجل.",
+        "en": "Nuh told his people: seek your Lord's forgiveness and repent, He is ever forgiving; if you do, He will send abundant rain and give you wealth, children, gardens and rivers. al-Sa'di: he encouraged them with forgiveness and with immediate worldly good."
+      },
+      "verses": [
+        {
+          "from": 10,
+          "to": 12
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 71,
+          "verses": {
+            "from": 10,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/71 (verses 71:10-12; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 71,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/71:5/tafsirs/ar-tafsir-muyassar (verse 71:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 71,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/71:11/tafsirs/ar-tafsir-muyassar (verse 71:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 71,
+          "verses": {
+            "from": 10,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/71:10/tafsirs/ar-tafseer-al-saddi (verses 71:10-12; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — Nuh's call to his people. The worldly rewards are stated as conditional for them (al-Mukhtasar: \"if you do that\"); not drafted as a guaranteed outcome for every person. al-Muyassar's 71:5 and 71:11 blocks cover 10–12."
+      }
+    },
+    {
+      "id": "071-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ku adkaysiga dacwada iyo kala duwidda hababkeeda",
+        "ar": "المثابرة في الدعوة وتنويع أساليبها",
+        "en": "Persistence in calling to Allah, varying the means"
+      },
+      "explanation": {
+        "so": "Nuux wuxuu qowmkiisa ugu yeedhay si cad, kadibna cod dheer iyo si qarsoodi ah. al-Mukhtasar: isagoo kala duwaya hababka dacwadiisa; al-Sacdi: kaas oo dhan waa dadaal iyo naseexo.",
+        "ar": "دعا نوح قومه جهارًا، ثم أعلن لهم وأسرّ إسرارًا، قال المختصر: منوّعًا أسلوب دعوته، وقال السعدي: كل هذا حرص ونصح.",
+        "en": "Nuh called his people openly, then publicly and privately. al-Mukhtasar: varying the manner of his call; al-Sa'di: all of it out of eagerness and sincere counsel."
+      },
+      "verses": [
+        {
+          "from": 8,
+          "to": 9
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 71,
+          "verses": {
+            "from": 8,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/71 (verses 71:8-9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 71,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/71:5/tafsirs/ar-tafsir-muyassar (verse 71:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 71,
+          "verses": {
+            "from": 8,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/71:8/tafsirs/ar-tafseer-al-saddi (verses 71:8-9; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — from a prophet's narrative."
+      }
+    },
+    {
+      "id": "071-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Weynaynta Alle iyo ka fiirsashada abuurka",
+        "ar": "توقير الله والتفكر في الخلق",
+        "en": "Revering Allah and reflecting on creation"
+      },
+      "explanation": {
+        "so": "Nuux wuxuu qowmkiisa weydiiyey sababta aanay uga cabsanayn weynida Alle, isagoo heer heer u abuuray. al-Sacdi: kan keligiis abuurka iyo maaraynta leh ayaa mudan in keligiis la caabudo.",
+        "ar": "سأل نوح قومه: ما شأنكم لا تخافون عظمة الله وهو الذي خلقكم طورًا بعد طور؟ وقال السعدي: الذي انفرد بالخلق والتدبير متعين أن يُفرد بالعبادة.",
+        "en": "Nuh asked his people why they did not revere Allah's greatness when He created them in stages. al-Sa'di: the One alone in creating and governing deserves to be worshipped alone."
+      },
+      "verses": [
+        {
+          "from": 13,
+          "to": 14
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 71,
+          "verses": {
+            "from": 13,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/71 (verses 71:13-14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 71,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/71:11/tafsirs/ar-tafsir-muyassar (verse 71:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 71,
+          "verses": {
+            "from": 13,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/71:13/tafsirs/ar-tafseer-al-saddi (verses 71:13-14; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — rhetorical question. al-Muyassar's 71:11 block covers 11–16."
+      }
+    },
+    {
+      "id": "071-c05",
+      "order": 5,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "U ducaynta waalidka iyo mu'miniinta",
+        "ar": "الدعاء للوالدين والمؤمنين",
+        "en": "Praying for one's parents and the believers"
+      },
+      "explanation": {
+        "so": "Nuux wuxuu Alle weydiistay inuu u dambi dhaafo isaga, waalidkiis, cidda gurigiisa ku soo gasha iyagoo mu'min ah, iyo mu'miniinta iyo mu'minaadka. al-Sacdi: kuwaas ayuu gaar u xusay xaqooda oo adag dartiis, kadibna ducada ayuu guud ka dhigay.",
+        "ar": "سأل نوح ربه المغفرة لنفسه ولوالديه ولكل مؤمن دخل بيته ولعموم المؤمنين والمؤمنات، وقال السعدي: خص المذكورين لتأكد حقهم ثم عمم الدعاء.",
+        "en": "Nuh prayed: my Lord, forgive me, my parents, whoever enters my house as a believer, and the believing men and women. al-Sa'di: he named those first because of their stronger right, then made the prayer general."
+      },
+      "verses": [
+        {
+          "from": 28,
+          "to": 28
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 71,
+          "verses": {
+            "from": 28,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/71 (verse 71:28; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 71,
+          "verses": {
+            "from": 26,
+            "to": 26
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/71:26/tafsirs/ar-tafsir-muyassar (verse 71:26; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 71,
+          "verses": {
+            "from": 28,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/71:28/tafsirs/ar-tafseer-al-saddi (verse 71:28; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a prophet's supplication. His prayer against the disbelievers (71:26–27) is not drafted. al-Muyassar's 71:26 block covers 26–28."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "071-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: raacidda madax lumisa iyo ku adkaysiga sanamyada",
+        "ar": "التحذير من اتباع رؤساء الضلال والتمسك بالأصنام",
+        "en": "Warning against following misguiding leaders and clinging to idols"
+      },
+      "explanation": {
+        "so": "Qowmkii Nuux way caasiyeen, waxayna raaceen madaxdoodii ay hantidooda iyo carruurtoodu lumis mooyee waxba u kordhin; madaxdaasi waxay dabin weyn u dhigeen, waxayna yidhaahdeen: ilaahyadiinna ha ka tagina. al-Sacdi: waxay ugu yeedheen inay ku adkaystaan shirkiga awowayaashood.",
+        "ar": "عصى قوم نوح نبيهم واتبعوا رؤساء لم تزدهم أموالهم وأولادهم إلا ضلالًا، فمكر الأكابر مكرًا عظيمًا وأمروا أتباعهم بالتمسك بعبادة أصنامهم، وقال السعدي: دعوهم إلى التعصب لما عليه آباؤهم من الشرك.",
+        "en": "Nuh's people disobeyed him and followed leaders whose wealth and children only increased them in loss; those leaders plotted greatly and said: do not abandon your gods. al-Sa'di: they called them to cling to their forefathers' shirk."
+      },
+      "verses": [
+        {
+          "from": 21,
+          "to": 23
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 71,
+          "verses": {
+            "from": 21,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/71 (verses 71:21-23; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 71,
+          "verses": {
+            "from": 21,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/71:21/tafsirs/ar-tafsir-muyassar (verse 71:21; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 71,
+          "verses": {
+            "from": 21,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/71:21/tafsirs/ar-tafseer-al-saddi (verses 71:21-23; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a narrative. al-Muyassar adds a remark on statues and domes over graves; it is not drafted (a ruling beyond the verse)."
+      }
+    },
+    {
+      "id": "071-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: isla weynida iyo diidmada maqalka xaqa",
+        "ar": "التحذير من الاستكبار والإعراض عن سماع الحق",
+        "en": "Warning against arrogance and refusing to hear the truth"
+      },
+      "explanation": {
+        "so": "Mar kasta oo Nuux u yeedho, qowmkiisu farahooda ayay dhegaha ku ridayeen, dharkoodana isku dabooleen, way ku adkaysteen oo aad u isla weynaadeen. al-Sacdi: waxay diideen inay xaqa yeelaan, inkastoo ay ahayd danahooda.",
+        "ar": "كلما دعاهم نوح سدّوا آذانهم بأصابعهم وغطّوا وجوههم بثيابهم، وأقاموا على كفرهم واستكبروا استكبارًا شديدًا، وقال السعدي: أبوا إلا تماديًا على باطلهم ونفورًا عن الحق.",
+        "en": "Whenever Nuh called them, his people put their fingers in their ears, covered themselves with their garments, persisted and grew very arrogant. al-Sa'di: they insisted on their falsehood and fled from the truth."
+      },
+      "verses": [
+        {
+          "from": 7,
+          "to": 7
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 71,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/71 (verse 71:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 71,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/71:5/tafsirs/ar-tafsir-muyassar (verse 71:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 71,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/71:7/tafsirs/ar-tafseer-al-saddi (verse 71:7; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a narrative. al-Muyassar's 71:5 block covers 5–10."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

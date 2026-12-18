@@ -8,11 +8,11 @@
 
 | Measure | Value |
 |---------|-------|
-| Surahs with drafted content | 72 / 114 |
+| Surahs with drafted content | 82 / 114 |
 | Surahs religiously verified | 0 / 114 |
-| Drafted Surahs with a research document | 72 / 72 |
-| Commands and guidance (drafted) | 398 |
-| Prohibitions and warnings (drafted) | 329 |
+| Drafted Surahs with a research document | 82 / 82 |
+| Commands and guidance (drafted) | 432 |
+| Prohibitions and warnings (drafted) | 348 |
 | Files failing development validation | 0 |
 
 ## Batches (Phase 10)
@@ -26,7 +26,7 @@
 | 10.5 | 041–050 | 10/10 | drafted, not reviewed |
 | 10.6 | 051–060 | 10/10 | drafted, not reviewed |
 | 10.7 | 061–070 | 10/10 | drafted, not reviewed |
-| 10.8 | 071–080 | 0/10 | not started (awaiting authorization) |
+| 10.8 | 071–080 | 10/10 | drafted, not reviewed |
 | 10.9 | 081–090 | 0/10 | not started (awaiting authorization) |
 | 10.10 | 091–100 | 0/10 | not started (awaiting authorization) |
 | 10.11 | 101–114 | 2/14 | pilot Surahs only / partial |
@@ -109,16 +109,16 @@ Columns: Research · Overview (status, languages) · Cmd = commands and guidance
 | 68 | Al-Qalam / Al-Qalam | 10.7 | Draft research | draft (3 lang.) | 3 | 3 | 31 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 20 headers missing; al-Saʿdi 4 joins; 2 open scholar questions (content/research/068-al-qalam.md §6) | 1 |
 | 69 | Al-Xaaqqah / Al-Haqqah | 10.7 | Draft research | draft (3 lang.) | 3 | 3 | 27 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 36 headers missing; al-Saʿdi 15 missing, 6 joins; 1 open scholar question (content/research/069-al-haqqah.md §6) | 1 |
 | 70 | Al-Macaarij / Al-Ma'arij | 10.7 | Draft research | draft (3 lang.) | 7 | 2 | 39 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 29 headers missing; al-Saʿdi 2 joins; c04 context_sensitive; 70:30–31 held back; 2 open scholar questions (content/research/070-al-maarij.md §6); 1 flagged item(s) | 1 |
-| 71 | Nuux / Nuh | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 72 | Al-Jinn / Al-Jinn | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 73 | Al-Muzzammil / Al-Muzzammil | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 74 | Al-Muddaththir / Al-Muddaththir | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 75 | Al-Qiyaamah / Al-Qiyamah | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 76 | Al-Insaan / Al-Insan | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 77 | Al-Mursalaat / Al-Mursalat | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 78 | An-Naba / An-Naba | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 79 | An-Naazicaat / An-Nazi'at | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 80 | Cabasa / 'Abasa | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 71 | Nuux / Nuh | 10.8 | Draft research | draft (3 lang.) | 5 | 2 | 31 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 18 headers missing (5 blocks); Narrative Surah: all items derived; 71:26–27 held back; 3 open scholar questions (content/research/071-nuh.md §6) | 1 |
+| 72 | Al-Jinn / Al-Jinn | 10.8 | Draft research | draft (3 lang.) | 3 | 4 | 30 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 6 headers missing; p01 only explicit prohibition; 'major shirk' (72:6) attributed to al-Muyassar; 2 open scholar questions (content/research/072-al-jinn.md §6) | 1 |
+| 73 | Al-Muzzammil / Al-Muzzammil | 10.8 | Draft research | draft (3 lang.) | 6 | 1 | 30 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 5 headers missing; c01 legal_ruling: status of night prayer after 73:20 unresolved, no nature; 2 open scholar questions (content/research/073-al-muzzammil.md §6); 1 flagged item(s) | 1 |
+| 74 | Al-Muddaththir / Al-Muddaththir | 10.8 | Draft research | draft (3 lang.) | 5 | 3 | 33 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 39 headers missing; al-Saʿdi 2 missing, 5 joins; 74:6 held back (three different readings); 2 open scholar questions (content/research/074-al-muddaththir.md §6) | 1 |
+| 75 | Al-Qiyaamah / Al-Qiyamah | 10.8 | Draft research | draft (3 lang.) | 2 | 3 | 24 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 23 headers missing; al-Saʿdi 2 joins; 75:16–19 and 75:22–23 held back; 1 open scholar question (content/research/075-al-qiyamah.md §6) | 1 |
+| 76 | Al-Insaan / Al-Insan | 10.8 | Draft research | draft (3 lang.) | 5 | 2 | 31 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 12 headers missing; No ruling on vows drafted; prayer names in c05 from al-Mukhtasar only; 2 open scholar questions (content/research/076-al-insan.md §6) | 1 |
+| 77 | Al-Mursalaat / Al-Mursalat | 10.8 | Draft research | draft (3 lang.) | 2 | 1 | 20 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 27 headers missing; al-Saʿdi 5 missing, 1 join; Refrain not drafted as an item; 1 open scholar question (content/research/077-al-mursalat.md §6) | 1 |
+| 78 | An-Naba / An-Naba | 10.8 | Draft research | draft (3 lang.) | 1 | 1 | 12 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 18 headers missing; al-Saʿdi 1 missing, 1 join; Short selection (1 + 1); 78:6–16 not re-read in all three; 1 open scholar question (content/research/078-an-naba.md §6) | 1 |
+| 79 | An-Naazicaat / An-Nazi'at | 10.8 | Draft research | draft (3 lang.) | 2 | 1 | 18 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 30 headers missing; al-Saʿdi 3 missing; Musa narrative not drafted as instruction; 1 open scholar question (content/research/079-an-naziat.md §6) | 1 |
+| 80 | Cabasa / 'Abasa | 10.8 | Draft research | draft (3 lang.) | 3 | 1 | 22 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 27 headers missing; al-Saʿdi joins 5–10, 34–36; c01 context_sensitive (rebuke to the Prophet ﷺ); 2 open scholar questions (content/research/080-abasa.md §6); 1 flagged item(s) | 1 |
 | 81 | At-Takwiir / At-Takwir | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
 | 82 | Al-Infitaar / Al-Infitar | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
 | 83 | Al-Mutaffifiin / Al-Mutaffifin | 10.9 | Not started | — | — | — | — | ✅ | — | — |  | 1 |

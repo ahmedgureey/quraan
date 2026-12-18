@@ -10,26 +10,717 @@
   "revelation": "makki",
   "ayahCount": 20,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Muzzammil waa suurad Makki ah. Waxay ku bilaabanaysaa amar Nebiga ﷺ loogu jeediyey inuu habeenka salaad u istaago, Qur'aankana si tartiib ah u akhriyo, iyadoo loo diyaarinayo hadal culus. Waxay faraysaa xusidda Alle, isku-dhiibidda iyo samirka, waxayna ka digaysaa caasinimada Rasuulka sidii Fircoon. Aayadda ugu dambaysa ayaa fududaysay qiyaamka habeenka, waxayna mu'miniinta faraysaa salaadda, sakada, bixinta iyo dambi dhaaf weydiisiga. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة المزمل سورة مكية. تبدأ بأمر النبي ﷺ بقيام الليل وترتيل القرآن تهيئة للقول الثقيل، وتأمر بالذكر والتبتل والصبر، وتحذر من معصية الرسول كما عصى فرعون، وتخفف في آخرها قيام الليل، وتأمر المؤمنين بالصلاة والزكاة والإنفاق والاستغفار. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Muzzammil is a Makkan Surah. It opens by commanding the Prophet ﷺ to stand in prayer at night and recite the Qur'an in measured tones, in preparation for a weighty word. It commands remembrance, devotion and patience, and warns against disobeying the Messenger as Pharaoh did. Its last verse lightens the night prayer and commands believers to pray, give zakat, spend and seek forgiveness. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 73,
+        "verses": {
+          "from": 4,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/73 (verse 73:4; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 73,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/73:1/tafsirs/ar-tafsir-muyassar (verse 73:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 73,
+        "verses": {
+          "from": 4,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/73:4/tafsirs/ar-tafseer-al-saddi (verse 73:4; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 73,
+        "verses": {
+          "from": 15,
+          "to": 16
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/73 (verses 73:15-16; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 73,
+        "verses": {
+          "from": 15,
+          "to": 15
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/73:15/tafsirs/ar-tafsir-muyassar (verse 73:15; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 73,
+        "verses": {
+          "from": 15,
+          "to": 16
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/73:15/tafsirs/ar-tafseer-al-saddi (verses 73:15-16; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 73,
+        "verses": {
+          "from": 20,
+          "to": 20
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/73 (verse 73:20; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 73,
+        "verses": {
+          "from": 20,
+          "to": 20
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/73:20/tafsirs/ar-tafsir-muyassar (verse 73:20; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 73,
+        "verses": {
+          "from": 20,
+          "to": 20
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/73:20/tafsirs/ar-tafseer-al-saddi (verse 73:20; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "073-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Salaadda habeenka intii fudud",
+        "ar": "قيام ما تيسر من الليل",
+        "en": "Praying at night what is easy"
+      },
+      "explanation": {
+        "so": "Alle wuxuu ogaa in dadku aanay xisaabin karin saacadaha habeenka, sidaas darteed wuu u fududeeyey: waxaa la faray inay habeenka ka tukadaan ama akhriyaan intii u fudud. al-Sacdi: asalku waa in ummaddu Nebiga ku dayato xukunnada; Alle wuxuu u fududeeyey si aad ah.",
+        "ar": "علم الله أن الناس لن يحصوا ساعات الليل فخفف عنهم، فأُمروا أن يصلوا أو يقرؤوا ما تيسر، وقال السعدي: الأصل أن أمته أسوة له في الأحكام، وقد سهل عليهم غاية التسهيل.",
+        "en": "Allah knew people could not keep count of the night hours, so He lightened it for them: they are told to pray or recite at night what is easy. al-Sa'di: the principle is that his community follows him in rulings; Allah made it very easy for them."
+      },
+      "verses": [
+        {
+          "from": 20,
+          "to": 20
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 73,
+          "verses": {
+            "from": 20,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/73 (verse 73:20; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 73,
+          "verses": {
+            "from": 20,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/73:20/tafsirs/ar-tafsir-muyassar (verse 73:20; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 73,
+          "verses": {
+            "from": 20,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/73:20/tafsirs/ar-tafseer-al-saddi (verse 73:20; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "legal_ruling"
+        ],
+        "notes": "AI research note (unreviewed): explicit imperative; legal ruling. al-Mukhtasar reads it as praying what is easy, al-Muyassar as reciting what is easy in the night prayer. Whether night prayer remains obligatory or became recommended is not stated in the passages read — no nature given; refer to scholars."
+      }
+    },
+    {
+      "id": "073-c02",
+      "order": 2,
+      "type": "explicit_command",
+      "nature": "obligation",
+      "title": {
+        "so": "Salaadda oo la ooga, sakadana la bixiyo",
+        "ar": "إقامة الصلاة وإيتاء الزكاة",
+        "en": "Establishing prayer and giving zakat"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa la faray inay salaadda waajibka ah si dhammaystiran u oogaan, sakada hantidoodana bixiyaan.",
+        "ar": "أُمر المؤمنون بإقامة الصلاة المفروضة على أكمل وجه وإيتاء زكاة أموالهم.",
+        "en": "Believers are commanded to establish the obligatory prayer in its best form and to give the zakat of their wealth."
+      },
+      "verses": [
+        {
+          "from": 20,
+          "to": 20
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 73,
+          "verses": {
+            "from": 20,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/73 (verse 73:20; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 73,
+          "verses": {
+            "from": 20,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/73:20/tafsirs/ar-tafsir-muyassar (verse 73:20; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 73,
+          "verses": {
+            "from": 20,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/73:20/tafsirs/ar-tafseer-al-saddi (verse 73:20; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperatives (al-Mukhtasar: the prescribed prayer; al-Muyassar: the obligatory prayers and due zakat)."
+      }
+    },
+    {
+      "id": "073-c03",
+      "order": 3,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Bixinta, dambi dhaaf weydiisiga iyo khayrka hore loo diro",
+        "ar": "الإنفاق والاستغفار وتقديم الخير",
+        "en": "Spending, seeking forgiveness and sending good ahead"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa la faray inay Alle amaah wanaagsan siiyaan, dambi dhaafna weydiistaan; khayr kasta oo ay naftooda u hormariyaan Alle agtiisa ayay ka helayaan isagoo ka khayr badan oo ajar weyn.",
+        "ar": "أُمر المؤمنون بالإنفاق في سبيل الله والاستغفار، وما يقدموا لأنفسهم من خير يجدوه عند الله خيرًا وأعظم أجرًا.",
+        "en": "Believers are commanded to spend for Allah's sake and to seek His forgiveness; whatever good they send ahead they will find with Allah, better and greater in reward."
+      },
+      "verses": [
+        {
+          "from": 20,
+          "to": 20
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 73,
+          "verses": {
+            "from": 20,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/73 (verse 73:20; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 73,
+          "verses": {
+            "from": 20,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/73:20/tafsirs/ar-tafsir-muyassar (verse 73:20; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 73,
+          "verses": {
+            "from": 20,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/73:20/tafsirs/ar-tafseer-al-saddi (verse 73:20; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperatives. No nature: spending here covers voluntary charity (al-Muyassar: in ways of goodness)."
+      }
+    },
+    {
+      "id": "073-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Akhriska Qur'aanka oo tartiib ah",
+        "ar": "ترتيل القرآن",
+        "en": "Reciting the Qur'an in measured tones"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu Qur'aanka u akhriyo si tartiib ah oo cad. al-Sacdi: akhriska tartiibka ah ayaa keena fiirsasho, ka fikir iyo dhaqdhaqaaqa qalbiyada.",
+        "ar": "أُمر النبي ﷺ بترتيل القرآن وتبيينه والتمهل في قراءته، وقال السعدي: بترتيله يحصل التدبر والتفكر وتحريك القلوب.",
+        "en": "The Prophet ﷺ is told to recite the Qur'an clearly and unhurriedly. al-Sa'di: measured recitation brings reflection, thought and the stirring of hearts."
+      },
+      "verses": [
+        {
+          "from": 4,
+          "to": 4
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 73,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/73 (verse 73:4; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 73,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/73:1/tafsirs/ar-tafsir-muyassar (verse 73:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 73,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/73:4/tafsirs/ar-tafseer-al-saddi (verse 73:4; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ. al-Muyassar's 73:1 block covers 1–4."
+      }
+    },
+    {
+      "id": "073-c05",
+      "order": 5,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Xuska Alle, isku-dhiibiddiisa iyo talo saarashadiisa",
+        "ar": "الذكر والتبتل والتوكل",
+        "en": "Remembering Allah, devoting oneself to Him, relying on Him"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu xuso magaca Rabbigiis, si buuxda isugu dhiibo, oo isaga talo saarto, maxaa yeelay isagu waa Rabbiga bari iyo galbeed. al-Sacdi: waa ka go'idda qalbiga abuurka iyo jacaylka Alle.",
+        "ar": "أُمر النبي ﷺ أن يذكر ربه بأنواع الذكر وينقطع إليه بإخلاص العبادة ويعتمد عليه في أموره كلها، فهو مالك المشرق والمغرب، وقال السعدي: الانقطاع إلى الله انفصال القلب عن الخلائق والاتصاف بمحبته.",
+        "en": "The Prophet ﷺ is told to remember his Lord's name, devote himself to Him completely and take Him as guardian, Lord of the east and the west. al-Sa'di: devotion means detaching the heart from creation and being filled with love of Allah."
+      },
+      "verses": [
+        {
+          "from": 8,
+          "to": 9
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 73,
+          "verses": {
+            "from": 8,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/73 (verses 73:8-9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 73,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/73:8/tafsirs/ar-tafsir-muyassar (verse 73:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 73,
+          "verses": {
+            "from": 8,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/73:8/tafsirs/ar-tafseer-al-saddi (verses 73:8-9; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ. al-Muyassar's 73:8 block covers 8–9."
+      }
+    },
+    {
+      "id": "073-c06",
+      "order": 6,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Samirka iyo ka fogaanshaha wanaagsan",
+        "ar": "الصبر والهجر الجميل",
+        "en": "Patience and a gracious withdrawal"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu ku samro waxa beeniyeyaashu yidhaahdaan, oo uu si wanaagsan uga fogaado. al-Mukhtasar: ka fogaansho aan dhib lahayn; al-Muyassar: ka jeedsasho iyo aargoosi la'aan.",
+        "ar": "أُمر النبي ﷺ بالصبر على أذى المكذبين ومفارقتهم مفارقة حسنة، قال المختصر: هجرًا لا أذية فيه، وقال الميسر: مع الإعراض عنهم وترك الانتقام منهم.",
+        "en": "The Prophet ﷺ is told to bear patiently what the deniers say and to withdraw from them graciously. al-Mukhtasar: without harming them; al-Muyassar: turning away and not taking revenge."
+      },
+      "verses": [
+        {
+          "from": 10,
+          "to": 10
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 73,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/73 (verse 73:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 73,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/73:10/tafsirs/ar-tafsir-muyassar (verse 73:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 73,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/73:10/tafsirs/ar-tafseer-al-saddi (verse 73:10; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "073-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: caasinimada Rasuulka sidii Fircoon",
+        "ar": "التحذير من معصية الرسول كما عصى فرعون",
+        "en": "Warning against disobeying the Messenger as Pharaoh did"
+      },
+      "explanation": {
+        "so": "Alle wuxuu u diray Rasuul markhaati ka ah, sidii uu Muuse ugu diray Fircoon; Fircoon wuu caasiyey, waana la qabtay qabasho adag. al-Mukhtasar: ha caasiyina Rasuulkiinna si aanay idiinku dhicin wixii ku dhacay; al-Muyassar: tani waa digniin ka dhan ah caasinimada Rasuulka.",
+        "ar": "أرسل الله رسولًا شاهدًا كما أرسل موسى إلى فرعون، فعصى فرعون الرسول فعاقبه الله عقابًا شديدًا، قال المختصر: فلا تعصوا رسولكم فيصيبكم ما أصابه، وقال الميسر: في هذا تحذير من معصية الرسول.",
+        "en": "Allah sent a messenger as a witness, as He sent Musa to Pharaoh; Pharaoh disobeyed and was seized severely. al-Mukhtasar: so do not disobey your Messenger lest the same befall you; al-Muyassar: this warns against disobeying the Messenger."
+      },
+      "verses": [
+        {
+          "from": 15,
+          "to": 16
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 73,
+          "verses": {
+            "from": 15,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/73 (verses 73:15-16; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 73,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/73:15/tafsirs/ar-tafsir-muyassar (verse 73:15; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 73,
+          "verses": {
+            "from": 15,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/73:15/tafsirs/ar-tafseer-al-saddi (verses 73:15-16; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a comparison. al-Muyassar's 73:15 and 73:16 blocks are one text."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

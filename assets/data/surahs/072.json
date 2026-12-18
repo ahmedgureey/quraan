@@ -10,26 +10,715 @@
   "revelation": "makki",
   "ayahCount": 28,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Jinn waa suurad Makki ah. Waxay ka warramaysaa koox jinni ah oo Qur'aanka dhegaysatay oo rumaysay, iyo waxay ka sheegeen tawxiidka iyo xaaladdooda. Waxay xusaysaa in masaajiddu Alle u gaar yihiin, in Nebigu ﷺ aanu cidna dhib iyo dan midna u hayn oo uu gaadhsiiye keliya yahay, iyo in Alle keligiis og yahay waxa maqan, marka laga reebo waxa uu u muujiyo rasuul uu doortay. Hadalka jinniga looma beddelin amarro. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الجن سورة مكية. تخبر عن نفر من الجن استمعوا القرآن فآمنوا، وما قالوه في التوحيد وأحوالهم، وتقرر أن المساجد لله، وأن النبي ﷺ لا يملك لأحد ضرًّا ولا رشدًا وإنما هو مبلّغ، وأن الله وحده عالم الغيب إلا ما يطلع عليه من ارتضى من رسول. ولم يُحوَّل كلام الجن إلى أوامر. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Jinn is a Makkan Surah. It tells of a group of jinn who listened to the Qur'an and believed, and what they said about Allah's oneness and their own condition. It states that places of worship belong to Allah, that the Prophet ﷺ controls neither harm nor guidance for anyone and only conveys, and that Allah alone knows the unseen except what He discloses to a messenger He chooses. The jinn's words are not turned into commands. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 72,
+        "verses": {
+          "from": 18,
+          "to": 18
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/72 (verse 72:18; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 72,
+        "verses": {
+          "from": 18,
+          "to": 18
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/72:18/tafsirs/ar-tafsir-muyassar (verse 72:18; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 72,
+        "verses": {
+          "from": 18,
+          "to": 18
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/72:18/tafsirs/ar-tafseer-al-saddi (verse 72:18; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 72,
+        "verses": {
+          "from": 21,
+          "to": 22
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/72 (verses 72:21-22; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 72,
+        "verses": {
+          "from": 21,
+          "to": 21
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/72:21/tafsirs/ar-tafsir-muyassar (verse 72:21; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 72,
+        "verses": {
+          "from": 21,
+          "to": 22
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/72:21/tafsirs/ar-tafseer-al-saddi (verses 72:21-22; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 72,
+        "verses": {
+          "from": 26,
+          "to": 27
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/72 (verses 72:26-27; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 72,
+        "verses": {
+          "from": 25,
+          "to": 25
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/72:25/tafsirs/ar-tafsir-muyassar (verse 72:25; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 72,
+        "verses": {
+          "from": 26,
+          "to": 27
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/72:26/tafsirs/ar-tafseer-al-saddi (verses 72:26-27; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "072-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ku toosnaanta jidka Islaamka",
+        "ar": "الاستقامة على طريق الإسلام",
+        "en": "Steadfastness on the way of Islam"
+      },
+      "explanation": {
+        "so": "Haddii jinniga iyo insiguba ku toosnaadaan jidka Islaamka, Alle wuxuu siin lahaa biyo badan iyo nimcooyin, si uu u imtixaamo inay ku shukrinayaan. al-Sacdi: waxa ka hor istaagay waa dulmigooda iyo xadgudubkooda.",
+        "ar": "لو استقام الجن والإنس على طريق الإسلام لسقاهم الله ماءً كثيرًا وأمدهم بالنعم ليختبرهم أيشكرون، وقال السعدي: لم يمنعهم ذلك إلا ظلمهم وعدوانهم.",
+        "en": "Had jinn and humans kept to the way of Islam, Allah would have given them abundant water and favours, to test whether they would be grateful. al-Sa'di: only their wrongdoing and transgression kept it from them."
+      },
+      "verses": [
+        {
+          "from": 16,
+          "to": 16
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 72,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/72 (verse 72:16; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 72,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/72:16/tafsirs/ar-tafsir-muyassar (verse 72:16; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 72,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/72:16/tafsirs/ar-tafseer-al-saddi (verse 72:16; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — conditional statement revealed to the Prophet ﷺ."
+      }
+    },
+    {
+      "id": "072-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Alle keligiis ayaa og waxa maqan",
+        "ar": "الله وحده عالم الغيب",
+        "en": "Allah alone knows the unseen"
+      },
+      "explanation": {
+        "so": "Alle waa ogaha waxa maqan, cidna kuma muujiyo waxa maqan, marka laga reebo rasuul uu raalli ka yahay, oo uu tuso waxa uu doono, malaa'igana ilaalo uga dhigo. al-Sacdi: wuxuu keligiis og yahay qalbiyada, siraha iyo waxa maqan.",
+        "ar": "الله وحده يعلم ما غاب، ولا يُطلع عليه أحدًا إلا من اختاره من الرسل، فيطلعه على ما شاء ويحفظه بالملائكة، وقال السعدي: انفرد بعلم الضمائر والأسرار والغيب.",
+        "en": "Allah is the Knower of the unseen and discloses it to no one except a messenger He approves, to whom He shows what He wills, guarded by angels. al-Sa'di: He alone knows what is in hearts, secrets and the unseen."
+      },
+      "verses": [
+        {
+          "from": 26,
+          "to": 27
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 72,
+          "verses": {
+            "from": 26,
+            "to": 27
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/72 (verses 72:26-27; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 72,
+          "verses": {
+            "from": 25,
+            "to": 25
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/72:25/tafsirs/ar-tafsir-muyassar (verse 72:25; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 72,
+          "verses": {
+            "from": 26,
+            "to": 27
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/72:26/tafsirs/ar-tafseer-al-saddi (verses 72:26-27; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement of belief. al-Muyassar's 72:25 block covers 25–28. Which parts of the unseen are disclosed is not specified."
+      }
+    },
+    {
+      "id": "072-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Cidna, xataa Nebiga, ma hayso dhib iyo dan",
+        "ar": "لا يملك أحد ضرًّا ولا نفعًا لغيره من دون الله",
+        "en": "No one, not even the Prophet, controls harm or benefit"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu yidhaahdo: dhib idinkama celin karo, dan idiinma keeni karo, haddaan Alle caasiyana cidna iga ma badbaadin karto. al-Sacdi: haddii Rasuulka, oo ah kan ugu dhammaystiran abuurka, aanu waxba hayn, dadka kale ayaa ka sii mudan.",
+        "ar": "أُمر النبي ﷺ أن يخبرهم أنه لا يقدر على دفع ضر عنهم ولا جلب نفع لهم، وأنه لا ينقذه من الله أحد إن عصاه، وقال السعدي: إذا كان الرسول وهو أكمل الخلق لا يملك ذلك فغيره من باب أولى.",
+        "en": "The Prophet ﷺ is told to say: I have no power to harm you or guide you, and no one can protect me from Allah. al-Sa'di: if the Messenger, the most perfect of creation, has no such power, others have it even less."
+      },
+      "verses": [
+        {
+          "from": 21,
+          "to": 22
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 72,
+          "verses": {
+            "from": 21,
+            "to": 22
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/72 (verses 72:21-22; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 72,
+          "verses": {
+            "from": 21,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/72:21/tafsirs/ar-tafsir-muyassar (verse 72:21; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 72,
+          "verses": {
+            "from": 21,
+            "to": 22
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/72:21/tafsirs/ar-tafseer-al-saddi (verses 72:21-22; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — the Prophet ﷺ is told to say it. al-Muyassar's 72:21 block covers 21–23."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "072-p01",
+      "order": 1,
+      "type": "explicit_prohibition",
+      "nature": "prohibition",
+      "title": {
+        "so": "Masaajidda Alle la kala ha baryina cid kale",
+        "ar": "لا تدعوا مع الله أحدًا في المساجد",
+        "en": "Do not call upon anyone besides Allah in places of worship"
+      },
+      "explanation": {
+        "so": "Masaajiddu waa Alle, sidaas darteed Alle la kala ha baryina cid kale. al-Sacdi: midna, ducada cibaadada iyo ducada weydiisashada; al-Muyassar: daacadnimada ducada iyo cibaadada Alle u yeela.",
+        "ar": "المساجد لعبادة الله وحده فلا يُعبد فيها غيره ولا يُدعى معه أحد، قال السعدي: لا دعاء عبادة ولا دعاء مسألة، وقال الميسر: وأخلصوا له الدعاء والعبادة فيها.",
+        "en": "Places of worship belong to Allah, so call upon no one besides Allah. al-Sa'di: neither in the prayer of worship nor in asking; al-Muyassar: devote supplication and worship in them to Him alone."
+      },
+      "verses": [
+        {
+          "from": 18,
+          "to": 18
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 72,
+          "verses": {
+            "from": 18,
+            "to": 18
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/72 (verse 72:18; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 72,
+          "verses": {
+            "from": 18,
+            "to": 18
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/72:18/tafsirs/ar-tafsir-muyassar (verse 72:18; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 72,
+          "verses": {
+            "from": 18,
+            "to": 18
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/72:18/tafsirs/ar-tafseer-al-saddi (verse 72:18; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit prohibition. al-Mukhtasar compares it to the practice of earlier communities; that comparison is not drafted."
+      }
+    },
+    {
+      "id": "072-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: ka magan galidda jinniga",
+        "ar": "التحذير من الاستعاذة بالجن",
+        "en": "Warning against seeking refuge with the jinn"
+      },
+      "explanation": {
+        "so": "Rag bini-aadam ah ayaa jaahiliyadda ka magan geli jiray rag jinni ah, taasina cabsi iyo kibir ayay u kordhisay. al-Muyassar: magan galidda cid aan Alle ahayn waa shirkiga weyn, aayadduna waxay si adag uga digaysaa u cararidda saaxiriinta iyo kuwa la midka ah.",
+        "ar": "كان رجال من الإنس في الجاهلية يستجيرون برجال من الجن فازدادوا خوفًا وطغيانًا، وقال الميسر: هذه الاستعاذة بغير الله من الشرك الأكبر، وفي الآية تحذير شديد من اللجوء إلى السحرة والمشعوذين.",
+        "en": "Men among humans used to seek refuge with men among the jinn, which only increased them in fear and transgression. al-Muyassar: seeking refuge in other than Allah is major shirk, and the verse strongly warns against resorting to sorcerers and charlatans."
+      },
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 72,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/72 (verse 72:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 72,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/72:6/tafsirs/ar-tafsir-muyassar (verse 72:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 72,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/72:6/tafsirs/ar-tafseer-al-saddi (verse 72:6; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from the jinn's account of the time before Islam; the ruling \"major shirk\" is attributed to al-Muyassar."
+      }
+    },
+    {
+      "id": "072-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: ka jeedsashada xuska Rabbiga",
+        "ar": "التحذير من الإعراض عن ذكر الله",
+        "en": "Warning against turning away from the Lord's remembrance"
+      },
+      "explanation": {
+        "so": "Qofkii ka jeedsada xuska Rabbigiis, wuxuu gelinayaa cadaab adag. al-Sacdi: xuska Alle waa kitaabkiisa, qofkii aan raacin oo ka halmaamay.",
+        "ar": "من أعرض عن القرآن ومواعظه أدخله ربه عذابًا شاقًّا، وقال السعدي: من أعرض عن ذكر الله الذي هو كتابه فلم يتبعه.",
+        "en": "Whoever turns away from his Lord's remembrance, He will make him enter a severe punishment. al-Sa'di: remembrance here is His Book; this is whoever does not follow it."
+      },
+      "verses": [
+        {
+          "from": 17,
+          "to": 17
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 72,
+          "verses": {
+            "from": 17,
+            "to": 17
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/72 (verse 72:17; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 72,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/72:16/tafsirs/ar-tafsir-muyassar (verse 72:16; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 72,
+          "verses": {
+            "from": 17,
+            "to": 17
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/72:17/tafsirs/ar-tafseer-al-saddi (verse 72:17; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. al-Muyassar's 72:16 block covers 15–17."
+      }
+    },
+    {
+      "id": "072-p04",
+      "order": 4,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: caasinimada Alle iyo Rasuulkiisa",
+        "ar": "التحذير من معصية الله ورسوله",
+        "en": "Warning against disobeying Allah and His Messenger"
+      },
+      "explanation": {
+        "so": "Nebigu ﷺ wuxuu leeyahay gaadhsiinta farriinta Alle; qofkii caasiya Alle iyo Rasuulkiisa wuxuu mudan yahay Naarta Jahannamo.",
+        "ar": "ليس للنبي ﷺ إلا تبليغ رسالة الله، ومن عصى الله ورسوله فمصيره النار.",
+        "en": "The Prophet ﷺ has only to convey Allah's message; whoever disobeys Allah and His Messenger has the fire of Hell."
+      },
+      "verses": [
+        {
+          "from": 23,
+          "to": 23
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 72,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/72 (verse 72:23; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 72,
+          "verses": {
+            "from": 21,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/72:21/tafsirs/ar-tafsir-muyassar (verse 72:21; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 72,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/72:23/tafsirs/ar-tafseer-al-saddi (verse 72:23; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. The context is disbelief (al-Muyassar: turning from Allah's religion); the eternity stated in the summaries is not generalised to every sin."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

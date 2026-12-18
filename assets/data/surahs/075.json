@@ -10,26 +10,561 @@
   "revelation": "makki",
   "ayahCount": 40,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Qiyaamah waa suurad Makki ah. Waxay ku dhaartaa Maalinta Qiyaamaha iyo nafta canaanata, waxayna ku raddisaa kuwa beeniya soo noolaynta. Waxay sharraxaysaa calaamadaha Maalintaas, in bini-aadamku markhaati ka yahay naftiisa, jacaylka adduunka iyo ka tagidda aakhiro, xaaladda geerida, iyo in aan bini-aadamka la dayacayn. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة القيامة سورة مكية. تقسم بيوم القيامة وبالنفس اللوامة، وترد على منكري البعث، وتصف أهوال ذلك اليوم، وأن الإنسان شاهد على نفسه، وحب العاجلة وترك الآخرة، وحال الاحتضار، وأن الإنسان لا يُترك مهملًا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Qiyamah is a Makkan Surah. It swears by the Day of Resurrection and by the self-reproaching soul and answers those who deny resurrection. It describes that Day, that man is a witness against himself, the love of this fleeting life and neglect of the Hereafter, the moment of death, and that man is not left without purpose. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 75,
+        "verses": {
+          "from": 5,
+          "to": 5
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/75 (verse 75:5; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 75,
+        "verses": {
+          "from": 5,
+          "to": 5
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/75:5/tafsirs/ar-tafsir-muyassar (verse 75:5; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 75,
+        "verses": {
+          "from": 5,
+          "to": 5
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/75:5/tafsirs/ar-tafseer-al-saddi (verse 75:5; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 75,
+        "verses": {
+          "from": 20,
+          "to": 21
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/75 (verses 75:20-21; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 75,
+        "verses": {
+          "from": 20,
+          "to": 20
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/75:20/tafsirs/ar-tafsir-muyassar (verse 75:20; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 75,
+        "verses": {
+          "from": 20,
+          "to": 21
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/75:20/tafsirs/ar-tafseer-al-saddi (verses 75:20-21; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 75,
+        "verses": {
+          "from": 36,
+          "to": 36
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/75 (verse 75:36; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 75,
+        "verses": {
+          "from": 36,
+          "to": 36
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/75:36/tafsirs/ar-tafsir-muyassar (verse 75:36; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 75,
+        "verses": {
+          "from": 36,
+          "to": 36
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/75:36/tafsirs/ar-tafseer-al-saddi (verse 75:36; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "075-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Bini-aadamku waa markhaati ka dhan ah naftiisa",
+        "ar": "الإنسان شاهد على نفسه",
+        "en": "Man is a witness against himself"
+      },
+      "explanation": {
+        "so": "Bini-aadamku wuu og yahay wixii uu sameeyey; xubnihiisa ayaa ka markhaati furaya, cudurdaar kasta oo uu keenana ma anfacayo. al-Sacdi: waa markhaati iyo xisaabiye naftiisa.",
+        "ar": "الإنسان شاهد على نفسه تشهد عليه جوارحه بما اكتسب، ولو جاء بالأعذار لم تنفعه، وقال السعدي: شاهد ومحاسب.",
+        "en": "Man knows what he did; his limbs testify against him, and no excuse he brings will help him. al-Sa'di: he is his own witness and reckoner."
+      },
+      "verses": [
+        {
+          "from": 14,
+          "to": 15
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 75,
+          "verses": {
+            "from": 14,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/75 (verses 75:14-15; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 75,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/75:14/tafsirs/ar-tafsir-muyassar (verse 75:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 75,
+          "verses": {
+            "from": 14,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/75:14/tafsirs/ar-tafseer-al-saddi (verses 75:14-15; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement about the Hereafter. al-Muyassar's 75:14 block covers 14–15."
+      }
+    },
+    {
+      "id": "075-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Bini-aadamka lama dayacayo",
+        "ar": "الإنسان لا يُترك سدى",
+        "en": "Man is not left without purpose"
+      },
+      "explanation": {
+        "so": "Bini-aadamka lama dayacayo isagoo aan la amrin, aan la reebin, aan la xisaabin. al-Sacdi: taas oo kale waa male baadil ah oo aan ku habboonayn xikmadda Alle.",
+        "ar": "لا يُترك الإنسان مهملًا لا يؤمر ولا ينهى ولا يحاسب، وقال السعدي: هذا حسبان باطل لا يليق بحكمة الله.",
+        "en": "Man is not left neglected, without command, prohibition or reckoning. al-Sa'di: such a thought is false and unworthy of Allah's wisdom."
+      },
+      "verses": [
+        {
+          "from": 36,
+          "to": 36
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 75,
+          "verses": {
+            "from": 36,
+            "to": 36
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/75 (verse 75:36; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 75,
+          "verses": {
+            "from": 36,
+            "to": 36
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/75:36/tafsirs/ar-tafsir-muyassar (verse 75:36; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 75,
+          "verses": {
+            "from": 36,
+            "to": 36
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/75:36/tafsirs/ar-tafseer-al-saddi (verse 75:36; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — rhetorical question. al-Muyassar's 75:36 block covers 36–40."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "075-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: jacaylka adduunka iyo ka tagidda aakhiro",
+        "ar": "التحذير من حب العاجلة وترك الآخرة",
+        "en": "Warning against loving this fleeting life and abandoning the Hereafter"
+      },
+      "explanation": {
+        "so": "Sababta ay beeniyeyaashu u diideen soo noolaynta waa jacaylka adduunka degdegga ah iyo ka tagidda aakhiro, oo jidkeedu yahay adeecidda Alle. al-Sacdi: tani waa waxa keenay halmaanka iyo ka jeedsashada waanada Alle.",
+        "ar": "سبب تكذيب المكذبين بالبعث حبهم للدنيا العاجلة وتركهم الآخرة التي طريقها طاعة الله، وقال السعدي: هذا الذي أوجب لكم الغفلة والإعراض عن وعظ الله.",
+        "en": "The deniers rejected resurrection because they love this hasty life and abandon the Hereafter, whose path is obeying Allah. al-Sa'di: this is what caused heedlessness and turning away from Allah's admonition."
+      },
+      "verses": [
+        {
+          "from": 20,
+          "to": 21
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 75,
+          "verses": {
+            "from": 20,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/75 (verses 75:20-21; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 75,
+          "verses": {
+            "from": 20,
+            "to": 20
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/75:20/tafsirs/ar-tafsir-muyassar (verse 75:20; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 75,
+          "verses": {
+            "from": 20,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/75:20/tafsirs/ar-tafseer-al-saddi (verses 75:20-21; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning; addressed to the idolaters (al-Muyassar). al-Sa'di 20 and 21 are one block."
+      }
+    },
+    {
+      "id": "075-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: rumaysad la'aan, salaad la'aan iyo isla weyni",
+        "ar": "التحذير من التكذيب وترك الصلاة والكبر",
+        "en": "Warning against denial, abandoning prayer and arrogance"
+      },
+      "explanation": {
+        "so": "Gaalku ma rumaysan, ma tukan, wuu beeniyey oo ka jeestay, kadibna qoyskiisa ayuu u tagay isagoo isla weyn. al-Muyassar: ma gudan waajibaadka salaadda; al-Sacdi: wuxuu ka jeestay amarka iyo reebista isagoo aan Rabbigiis ka cabsan.",
+        "ar": "لم يصدّق الكافر ولم يصلّ، بل كذّب وأعرض، ثم ذهب إلى أهله يختال متكبرًا، وقال الميسر: لم يؤدّ فرائض الصلاة، وقال السعدي: تولّى عن الأمر والنهي غير خائف من ربه.",
+        "en": "The disbeliever neither believed nor prayed, but denied and turned away, then went to his family strutting in arrogance. al-Muyassar: he did not perform the obligatory prayers; al-Sa'di: he turned from command and prohibition without fearing his Lord."
+      },
+      "verses": [
+        {
+          "from": 31,
+          "to": 33
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 75,
+          "verses": {
+            "from": 31,
+            "to": 33
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/75 (verses 75:31-33; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 75,
+          "verses": {
+            "from": 31,
+            "to": 31
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/75:31/tafsirs/ar-tafsir-muyassar (verse 75:31; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 75,
+          "verses": {
+            "from": 31,
+            "to": 33
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/75:31/tafsirs/ar-tafseer-al-saddi (verses 75:31-33; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. al-Muyassar's 75:31 block covers 31–35."
+      }
+    },
+    {
+      "id": "075-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: diidmada soo noolaynta si dembiga loogu sii jiro",
+        "ar": "التحذير من إنكار البعث للاستمرار في الفجور",
+        "en": "Warning against denying resurrection so as to keep on sinning"
+      },
+      "explanation": {
+        "so": "Bini-aadamku wuxuu diidaa soo noolaynta si uu ugu sii jiro dembiga isagoo aan wax ka celinayn. al-Sacdi: diidmadiisu kama timaado caddayn la'aan, ee waa rabitaankiisa inuu beeniyo.",
+        "ar": "يريد الإنسان بإنكار البعث أن يستمر على فجوره دون رادع، وقال السعدي: ليس إنكاره قصورًا في الدليل وإنما قصده أن يكذب بما أمامه.",
+        "en": "Man denies resurrection to keep on sinning without restraint. al-Sa'di: his denial is not for lack of evidence but because he wants to deny what lies ahead."
+      },
+      "verses": [
+        {
+          "from": 5,
+          "to": 5
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 75,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/75 (verse 75:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 75,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/75:5/tafsirs/ar-tafsir-muyassar (verse 75:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 75,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/75:5/tafsirs/ar-tafseer-al-saddi (verse 75:5; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

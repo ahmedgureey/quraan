@@ -10,26 +10,282 @@
   "revelation": "makki",
   "ayahCount": 40,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda An-Naba waa suurad Makki ah. Waxay ka warramaysaa warka weyn ee ay beeniyeyaashu isweydiinayaan, waxayna xusaysaa nimcooyinka Alle ee dhulka, buuraha, hurdada, habeenka, maalinta iyo roobka. Waxay sharraxaysaa Maalinta Kala Saarka, Naarta xadgudbayaasha iyo Jannada kuwa Alle ka cabsada, waxayna ku dhammaanaysaa martiqaad: qofkii doona ha qaato jid Rabbigii u celiya. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة النبأ سورة مكية. تذكر النبأ العظيم الذي يتساءل عنه المكذبون، ونعم الله في الأرض والجبال والنوم والليل والنهار والمطر، وتصف يوم الفصل، ونار الطاغين وجنة المتقين، وتختم بالدعوة إلى اتخاذ طريق إلى الله بالعمل الصالح لمن شاء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "An-Naba is a Makkan Surah. It speaks of the great news the deniers question each other about and recalls Allah's favours in the earth, mountains, sleep, night, day and rain. It describes the Day of Decision, the Fire of the transgressors and the Paradise of the God-fearing, and closes with an invitation: whoever wills, let him take a way back to his Lord. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 78,
+        "verses": {
+          "from": 27,
+          "to": 28
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/78 (verses 78:27-28; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 78,
+        "verses": {
+          "from": 27,
+          "to": 27
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/78:27/tafsirs/ar-tafsir-muyassar (verse 78:27; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 78,
+        "verses": {
+          "from": 27,
+          "to": 28
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/78:27/tafsirs/ar-tafseer-al-saddi (verses 78:27-28; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 78,
+        "verses": {
+          "from": 39,
+          "to": 39
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/78 (verse 78:39; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 78,
+        "verses": {
+          "from": 36,
+          "to": 36
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/78:36/tafsirs/ar-tafsir-muyassar (verse 78:36; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 78,
+        "verses": {
+          "from": 39,
+          "to": 39
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/78:39/tafsirs/ar-tafseer-al-saddi (verse 78:39; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "078-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Camal wanaagsan oo jid Rabbiga loogu noqdo",
+        "ar": "اتخاذ طريق إلى الله بالعمل الصالح",
+        "en": "Taking a way back to the Lord through good deeds"
+      },
+      "explanation": {
+        "so": "Maalintaas waa xaq aan shaki ku jirin; qofkii doona inuu ka badbaado cadaabka Alle, ha qaato jid camallo wanaagsan oo Rabbigiis raalli geliya ah. al-Sacdi: waa camal iyo hormaris run ah oo uu Maalinta Qiyaamaha ku noqdo.",
+        "ar": "ذلك اليوم واقع لا ريب فيه، فمن شاء النجاة من عذاب الله فليتخذ إليه سبيلًا من الأعمال الصالحة التي ترضي ربه، وقال السعدي: عملًا وقدم صدق يرجع إليه يوم القيامة.",
+        "en": "That Day is certain; whoever wishes to be saved from Allah's punishment, let him take a way to it through good deeds that please his Lord. al-Sa'di: deeds and a sincere footing to return to on the Day of Resurrection."
+      },
+      "verses": [
+        {
+          "from": 39,
+          "to": 39
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 78,
+          "verses": {
+            "from": 39,
+            "to": 39
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/78 (verse 78:39; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 78,
+          "verses": {
+            "from": 36,
+            "to": 36
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/78:36/tafsirs/ar-tafsir-muyassar (verse 78:36; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 78,
+          "verses": {
+            "from": 39,
+            "to": 39
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/78:39/tafsirs/ar-tafseer-al-saddi (verse 78:39; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a conditional invitation (\"whoever wills\"), not a direct command. al-Muyassar's 78:36 block covers 36–39."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "078-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: xisaabta oo aan laga cabsan iyo aayadaha oo la beeniyo",
+        "ar": "التحذير من عدم خوف الحساب وتكذيب الآيات",
+        "en": "Warning against not fearing the reckoning and denying the signs"
+      },
+      "explanation": {
+        "so": "Ehelka Naarta adduunka kama cabsan jirin xisaabta Alle, maxaa yeelay ma rumaysnayn soo noolaynta, aayadahana si cad ayay u beeniyeen. al-Mukhtasar: hadday ka cabsan lahaayeen soo noolaynta, way rumayn lahaayeen oo camal wanaagsan qaban lahaayeen; al-Sacdi: sidaas darteed ayay camalka aakhiro u dayaceen.",
+        "ar": "كان أهل النار لا يخافون محاسبة الله لأنهم لا يؤمنون بالبعث، وكذبوا بالآيات، قال المختصر: لو كانوا يخافون البعث لآمنوا وعملوا صالحًا، وقال السعدي: فلذلك أهملوا العمل للآخرة.",
+        "en": "The people of the Fire did not fear Allah's reckoning because they did not believe in resurrection, and they denied the signs outright. al-Mukhtasar: had they feared resurrection they would have believed and done good; al-Sa'di: so they neglected working for the Hereafter."
+      },
+      "verses": [
+        {
+          "from": 27,
+          "to": 28
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 78,
+          "verses": {
+            "from": 27,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/78 (verses 78:27-28; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 78,
+          "verses": {
+            "from": 27,
+            "to": 27
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/78:27/tafsirs/ar-tafsir-muyassar (verse 78:27; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 78,
+          "verses": {
+            "from": 27,
+            "to": 28
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/78:27/tafsirs/ar-tafseer-al-saddi (verses 78:27-28; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. al-Muyassar's 78:27 block covers 27–30."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }
