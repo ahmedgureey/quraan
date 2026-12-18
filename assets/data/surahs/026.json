@@ -10,26 +10,1212 @@
   "revelation": "makki",
   "ayahCount": 227,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Ash-Shucaraa' waa suurad Makki ah. Waxay ku bilaabanaysaa murugada Nebiga ﷺ ee ka timid diidmada qowmkiisa. Waxay sheegaysaa qisooyinka Muuse iyo Fircoon, Ibraahim, Nuux, Huud, Saalix, Luud iyo Shucayb; mid kasta waxay ku dhammaataa \"taas waxaa ku jira calaamad\". Waxay xaqiijinaysaa in Qur'aanku ka yimid Rabbiga caalamka, waxayna ku dhammaanaysaa amarro Nebiga loo jeediyey iyo sharraxaadda gabayaaga. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الشعراء سورة مكية. تبدأ بحزن النبي ﷺ على إعراض قومه، وتعرض قصص موسى وفرعون وإبراهيم ونوح وهود وصالح ولوط وشعيب، ويُختم كل منها بأن في ذلك لآية، وتقرر أن القرآن تنزيل رب العالمين، وتختم بأوامر للنبي ووصف الشعراء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Ash-Shu'ara' is a Makkan Surah. It opens with the Prophet's ﷺ grief at his people's refusal and recounts Musa and Pharaoh, Ibrahim, Nuh, Hud, Salih, Lut and Shu'ayb, each closing with \"in that is a sign\". It affirms that the Qur'an is sent down by the Lord of the worlds and ends with commands to the Prophet ﷺ and a description of the poets. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 26,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 26,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:1/tafsirs/ar-tafsir-muyassar (verse 26:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 26,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:1/tafsirs/ar-tafseer-al-saddi (verse 26:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 26,
+        "verses": {
+          "from": 192,
+          "to": 192
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:192; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 26,
+        "verses": {
+          "from": 192,
+          "to": 192
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:192/tafsirs/ar-tafsir-muyassar (verse 26:192; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 26,
+        "verses": {
+          "from": 192,
+          "to": 192
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:192/tafsirs/ar-tafseer-al-saddi (verse 26:192; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "026-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Qalbi nabadqaba",
+        "ar": "القلب السليم",
+        "en": "A sound heart"
+      },
+      "explanation": {
+        "so": "Maalinta Qiyaamaha hanti iyo carruur waxba ma tarayaan, qofka Alle ugu yimaada qalbi nabadqaba mooyee: al-Mukhtasar: qalbi ka nabadqaba shirki, nifaaq, riyo iyo isla-weyni.",
+        "ar": "لا ينفع يوم القيامة مال ولا ولد إلا من جاء ربه بقلب سالم، قال المختصر: سالم من الشرك والنفاق والرياء والعجب.",
+        "en": "On the Day of Resurrection neither wealth nor children will help, except whoever comes to Allah with a sound heart; al-Mukhtasar: free of shirk, hypocrisy, showing off and conceit."
+      },
+      "verses": [
+        {
+          "from": 88,
+          "to": 89
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 88,
+            "to": 89
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verses 26:88-89; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 88,
+            "to": 89
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:88/tafsirs/ar-tafseer-al-saddi (verses 26:88-89; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — from Ibrahim's supplication. al-Muyassar has no 26:88–89 headers (its 26:87 block covers them)."
+      }
+    },
+    {
+      "id": "026-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ka cabsashada Alle iyo adeecidda rasuulka",
+        "ar": "تقوى الله وطاعة الرسول",
+        "en": "Fearing Allah and obeying the messenger"
+      },
+      "explanation": {
+        "so": "Rasuul kasta wuxuu qowmkiisa ku yidhi: Alle ka cabsada, i adeeca; al-Mukhtasar: adinkoo fulinaya amarradiisa, kana fogaanaya reebabkiisa.",
+        "ar": "دعا كل رسول قومه إلى تقوى الله وطاعته فيما يبلغه عنه، قال المختصر: بامتثال أوامره واجتناب نواهيه.",
+        "en": "Each messenger told his people: fear Allah and obey me; al-Mukhtasar: by doing what He commands and avoiding what He forbids."
+      },
+      "verses": [
+        {
+          "from": 150,
+          "to": 150
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 150,
+            "to": 150
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:150; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 150,
+            "to": 150
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:150/tafsirs/ar-tafsir-muyassar (verse 26:150; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 150,
+            "to": 150
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:150/tafsirs/ar-tafseer-al-saddi (verse 26:150; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived for us — the words of Salih (repeated by Nuh, Hud, Lut and Shu'ayb) to their peoples."
+      }
+    },
+    {
+      "id": "026-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": "obligation",
+      "title": {
+        "so": "Dhammaystirka kayl-ka iyo miisaanka",
+        "ar": "إيفاء الكيل والوزن",
+        "en": "Giving full measure and weight"
+      },
+      "explanation": {
+        "so": "Shucayb wuxuu qowmkiisa faray inay kayl-ka dhammaystiraan, aanay noqon kuwa wax ka dhimma, kuna miisaamaan miisaanka toosan.",
+        "ar": "أمر شعيب قومه أن يوفوا الكيل ولا يكونوا من المخسرين، وأن يزنوا بالقسطاس المستقيم.",
+        "en": "Shu'ayb commanded his people to give full measure, not to be among those who cause loss, and to weigh with the straight balance."
+      },
+      "verses": [
+        {
+          "from": 181,
+          "to": 182
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 181,
+            "to": 181
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:181; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 181,
+            "to": 181
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:181/tafsirs/ar-tafsir-muyassar (verse 26:181; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 181,
+            "to": 181
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:181/tafsirs/ar-tafseer-al-saddi (verse 26:181; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 182,
+            "to": 182
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:182; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 182,
+            "to": 182
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:182/tafsirs/ar-tafsir-muyassar (verse 26:182; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 182,
+            "to": 182
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:182/tafsirs/ar-tafseer-al-saddi (verse 26:182; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived for us — a prophet's command to his people; neither tafsir states a ruling for the community."
+      }
+    },
+    {
+      "id": "026-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ka digidda qaraabada ugu dhow",
+        "ar": "إنذار العشيرة الأقربين",
+        "en": "Warning one's nearest kin"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu ka digo qaraabadiisa ugu dhow, kuwa ugu dhowba kuwa ugu dhow.",
+        "ar": "أُمر النبي ﷺ أن ينذر عشيرته الأقربين، الأقرب فالأقرب.",
+        "en": "The Prophet ﷺ is commanded to warn his nearest kin, the closest first."
+      },
+      "verses": [
+        {
+          "from": 214,
+          "to": 214
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 214,
+            "to": 214
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:214; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 214,
+            "to": 214
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:214/tafsirs/ar-tafsir-muyassar (verse 26:214; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 214,
+            "to": 214
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:214/tafsirs/ar-tafseer-al-saddi (verse 26:214; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived for us — the imperative is to the Prophet ﷺ; al-Sa'di: after perfecting himself he was told to perfect others."
+      }
+    },
+    {
+      "id": "026-c05",
+      "order": 5,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "U debecsanaanta mu'miniinta",
+        "ar": "خفض الجناح للمؤمنين",
+        "en": "Gentleness towards the believers"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu u debecsanaado ficil iyo hadalba kuwa raaca ee mu'miniinta ah, naxariis darteed.",
+        "ar": "أُمر النبي ﷺ أن يلين جانبه فعلًا وقولًا لمن اتبعه من المؤمنين رحمة بهم.",
+        "en": "The Prophet ﷺ is commanded to be gentle in deed and word to the believers who follow him, out of mercy."
+      },
+      "verses": [
+        {
+          "from": 215,
+          "to": 215
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 215,
+            "to": 215
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:215; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 215,
+            "to": 215
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:215/tafsirs/ar-tafsir-muyassar (verse 26:215; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 215,
+            "to": 215
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:215/tafsirs/ar-tafseer-al-saddi (verse 26:215; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived for us — to the Prophet ﷺ; al-Muyassar: to those who show a response."
+      }
+    },
+    {
+      "id": "026-c06",
+      "order": 6,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ku tala-saarashada Alle",
+        "ar": "التوكل على العزيز الرحيم",
+        "en": "Relying on the Mighty, the Merciful"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu arrimihiisa oo dhan ku tala-saarto Alle ee adkaada ee naxariista. al-Sacdi: taasi waa kaalmada ugu weyn ee addoonka ku caawisa fulinta waxa la faray.",
+        "ar": "أُمر النبي ﷺ بالاعتماد في أموره كلها على الله العزيز الرحيم، قال السعدي: أعظم مساعد للعبد على القيام بما أُمر به الاعتماد على ربه.",
+        "en": "The Prophet ﷺ is commanded to rely in all his affairs on the Mighty, the Merciful. al-Sa'di: the greatest help for a servant in doing what he is commanded is relying on his Lord."
+      },
+      "verses": [
+        {
+          "from": 217,
+          "to": 217
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 217,
+            "to": 217
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:217; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 217,
+            "to": 217
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:217/tafsirs/ar-tafsir-muyassar (verse 26:217; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 217,
+            "to": 217
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:217/tafsirs/ar-tafseer-al-saddi (verse 26:217; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — imperative to the Prophet ﷺ; al-Sa'di states the general principle."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "026-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: baryidda ilaah kale",
+        "ar": "التحذير من دعاء غير الله",
+        "en": "Warning against calling on another god"
+      },
+      "explanation": {
+        "so": "Waxaa laga reebay in Alle lala caabudo ilaah kale, si aan loogu noqon kuwa la cadaabo. al-Sacdi: reebabku asal ahaan waa Rasuulka, ummaddiisuna waxay ku raacaysaa.",
+        "ar": "نُهي عن عبادة معبود آخر مع الله لئلا يكون من المعذبين، قال السعدي: ينهى رسوله أصلًا وأمته أسوة له.",
+        "en": "Worshipping another god alongside Allah is forbidden, lest one be among the punished. al-Sa'di: the prohibition is to the Messenger first, and to his community following him."
+      },
+      "verses": [
+        {
+          "from": 213,
+          "to": 213
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 213,
+            "to": 213
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:213; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 213,
+            "to": 213
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:213/tafsirs/ar-tafsir-muyassar (verse 26:213; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 213,
+            "to": 213
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:213/tafsirs/ar-tafseer-al-saddi (verse 26:213; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning; extension to the community is stated by al-Sa'di."
+      }
+    },
+    {
+      "id": "026-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: adeecidda kuwa xad-gudba",
+        "ar": "التحذير من طاعة المسرفين",
+        "en": "Warning against obeying the transgressors"
+      },
+      "explanation": {
+        "so": "Saalix wuxuu qowmkiisa ka reebay inay adeecaan xad-gudbayaasha, kuwa dhulka fasaadiya oo aan naftooda hagaajin.",
+        "ar": "نهى صالح قومه عن الانقياد لأمر المتجاوزين للحد، الذين ينشرون المعاصي ولا يصلحون أنفسهم.",
+        "en": "Salih forbade his people to follow the transgressors, who spread sin in the land and do not reform themselves."
+      },
+      "verses": [
+        {
+          "from": 151,
+          "to": 152
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 151,
+            "to": 151
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:151; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 151,
+            "to": 151
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:151/tafsirs/ar-tafseer-al-saddi (verse 26:151; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 152,
+            "to": 152
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:152; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 150,
+            "to": 150
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:150/tafsirs/ar-tafsir-muyassar (verse 26:150; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a prophet's words; al-Muyassar has no 151–152 headers (its 26:150 block contains them)."
+      }
+    },
+    {
+      "id": "026-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: kibirka iyo xoog-sheegashada",
+        "ar": "التحذير من العبث والتجبر",
+        "en": "Warning against vain building and tyranny"
+      },
+      "explanation": {
+        "so": "Huud wuxuu qowmkiisa ku canaantay dhismayaal aan faa'iido lahayn iyo inay markay qof qabtaan u qabtaan si xoog-sheegasho ah oo naxariis la'aan ah.",
+        "ar": "أنكر هود على قومه بناءهم العبث، وبطشهم بالخلق جبارين بلا رأفة.",
+        "en": "Hud rebuked his people for pointless building and for striking at people as tyrants, without mercy."
+      },
+      "verses": [
+        {
+          "from": 128,
+          "to": 130
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 128,
+            "to": 128
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:128; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 128,
+            "to": 128
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:128/tafsirs/ar-tafsir-muyassar (verse 26:128; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 128,
+            "to": 128
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:128/tafsirs/ar-tafseer-al-saddi (verse 26:128; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 130,
+            "to": 130
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:130; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 130,
+            "to": 130
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:130/tafsirs/ar-tafseer-al-saddi (verse 26:130; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a prophet's rebuke; al-Muyassar has no 129–130 headers."
+      }
+    },
+    {
+      "id": "026-p04",
+      "order": 4,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: foolxumadii qowmkii Luud",
+        "ar": "التحذير من فاحشة قوم لوط",
+        "en": "Warning against the indecency of Lut's people"
+      },
+      "explanation": {
+        "so": "Luud wuxuu qowmkiisa ku canaantay inay ragga u tagaan oo ay ka tagaan waxa Alle u abuuray xaasaskooda; waa xad-gudub.",
+        "ar": "أنكر لوط على قومه إتيان الذكران وترك ما خلق الله لهم من أزواجهم، وذلك عدوان.",
+        "en": "Lut rebuked his people for approaching men and leaving the spouses Allah created for them; this is transgression."
+      },
+      "verses": [
+        {
+          "from": 165,
+          "to": 166
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 165,
+            "to": 165
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:165; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 165,
+            "to": 165
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:165/tafsirs/ar-tafsir-muyassar (verse 26:165; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 165,
+            "to": 165
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:165/tafsirs/ar-tafseer-al-saddi (verse 26:165; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 166,
+            "to": 166
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:166; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 166,
+            "to": 166
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:166/tafsirs/ar-tafsir-muyassar (verse 26:166; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 166,
+            "to": 166
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:166/tafsirs/ar-tafseer-al-saddi (verse 26:166; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a prophet's rebuke; whether a ruling for the community is drawn here is left to the scholar."
+      }
+    },
+    {
+      "id": "026-p05",
+      "order": 5,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: khiyaanada kayl-ka iyo fasaadka",
+        "ar": "التحذير من البخس والإفساد",
+        "en": "Warning against cheating and corruption"
+      },
+      "explanation": {
+        "so": "Shucayb wuxuu qowmkiisa ka reebay inay dadka xuquuqdooda ka dhimaan iyo inay dhulka fasaadka ku badiyaan.",
+        "ar": "نهى شعيب قومه عن إنقاص حقوق الناس وعن الإكثار من الفساد في الأرض.",
+        "en": "Shu'ayb forbade his people to cut short people's rights or to spread corruption in the land."
+      },
+      "verses": [
+        {
+          "from": 183,
+          "to": 183
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 183,
+            "to": 183
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:183; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 181,
+            "to": 181
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:181/tafsirs/ar-tafsir-muyassar (verse 26:181; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a prophet's words; al-Muyassar 26:183 and al-Sa'di 26:183 are not separate entries (covered with 181)."
+      }
+    },
+    {
+      "id": "026-p06",
+      "order": 6,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: gabayaaga beenta ah",
+        "ar": "التحذير من شعر الباطل",
+        "en": "Warning against poetry built on falsehood"
+      },
+      "explanation": {
+        "so": "Gabayaaga waxaa raaca kuwa baadiyey; waxay yidhaahdaan waxa aanay samayn. Waxaa laga reebay kuwa rumeeyey, camal wanaagsan sameeyey, Allena aad u xusay.",
+        "ar": "وصف الله الشعراء بأن الضالين يتبعونهم وأنهم يقولون ما لا يعملون، واستثنى المؤمنين منهم العاملين الصالحات الذاكرين الله كثيرًا.",
+        "en": "Poets are followed by those astray and say what they do not do, except those who believe, do good and remember Allah much."
+      },
+      "verses": [
+        {
+          "from": 224,
+          "to": 227
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 224,
+            "to": 224
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:224; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 224,
+            "to": 224
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:224/tafsirs/ar-tafsir-muyassar (verse 26:224; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 224,
+            "to": 224
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:224/tafsirs/ar-tafseer-al-saddi (verse 26:224; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 26,
+          "verses": {
+            "from": 227,
+            "to": 227
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/26 (verse 26:227; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 26,
+          "verses": {
+            "from": 227,
+            "to": 227
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/26:227/tafsirs/ar-tafsir-muyassar (verse 26:227; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 26,
+          "verses": {
+            "from": 227,
+            "to": 227
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/26:227/tafsirs/ar-tafseer-al-saddi (verse 26:227; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning with the stated exception (26:227)."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

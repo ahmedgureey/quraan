@@ -10,26 +10,1384 @@
   "revelation": "makki",
   "ayahCount": 118,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Mu'minuun waa suurad Makki ah. Waxay ku bilaabanaysaa sifooyinka mu'miniinta liibaanay: khushuuca salaadda, ka jeesashada hadalka aan faa'iidada lahayn, sakada, ilaalinta cismada, amaanada iyo salaadaha. Waxay sheegaysaa heerarka abuurista insaanka, qisooyinka Nuux iyo rasuullada kale, kala qaybsanaanta kuwa raacay, iyo sifooyinka kuwa u degdega khayrka. Waxay ku dhammaanaysaa in aan insaanka loo abuurin ciyaar. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة المؤمنون سورة مكية. تبدأ بصفات المؤمنين المفلحين: الخشوع في الصلاة، والإعراض عن اللغو، والزكاة، وحفظ الفروج، ورعاية الأمانات، والمحافظة على الصلوات، وتذكر أطوار خلق الإنسان، وقصص نوح والرسل، وتفرّق الأتباع، وصفات المسارعين في الخيرات، وتُختم بأن الإنسان لم يُخلق عبثًا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Mu'minun is a Makkan Surah. It opens with the qualities of the successful believers: humility in prayer, turning from idle talk, zakat, guarding chastity, keeping trusts and guarding the prayers. It describes the stages of human creation, the stories of Nuh and other messengers, the splitting of their followers, and those who hasten to good deeds, and closes by stating that people were not created in vain. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 23,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 23,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:1/tafsirs/ar-tafsir-muyassar (verse 23:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 23,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:1/tafsirs/ar-tafseer-al-saddi (verse 23:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 23,
+        "verses": {
+          "from": 12,
+          "to": 14
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verses 23:12-14; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 23,
+        "verses": {
+          "from": 115,
+          "to": 115
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:115; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 23,
+        "verses": {
+          "from": 115,
+          "to": 115
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:115/tafsirs/ar-tafsir-muyassar (verse 23:115; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 23,
+        "verses": {
+          "from": 115,
+          "to": 115
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:115/tafsirs/ar-tafseer-al-saddi (verse 23:115; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "023-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Khushuuca salaadda",
+        "ar": "الخشوع في الصلاة",
+        "en": "Humility in prayer"
+      },
+      "explanation": {
+        "so": "Mu'miniinta liibaanay waxaa ka mid ah kuwa salaaddooda ku khushuuca: qalbigu wuu u bannaanaadaa, xubnahuna way degaan. al-Sacdi: tilmaantan waxaa ku jira dhiirrigelin in sifooyinkaas la yeesho.",
+        "ar": "من صفات المؤمنين المفلحين أنهم في صلاتهم خاشعون، تفرغ لها قلوبهم وتسكن جوارحهم؛ وقال السعدي: في ذلك الحث على الاتصاف بصفاتهم.",
+        "en": "Among the successful believers are those humble in their prayer, hearts freed for it and limbs still. al-Sa'di: describing them urges others to take on these qualities."
+      },
+      "verses": [
+        {
+          "from": 1,
+          "to": 2
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:1/tafsirs/ar-tafsir-muyassar (verse 23:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:1/tafsirs/ar-tafseer-al-saddi (verse 23:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:2; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:2/tafsirs/ar-tafsir-muyassar (verse 23:2; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:2/tafsirs/ar-tafseer-al-saddi (verse 23:2; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — description of praised people (al-Sa'di 23:1 states the encouragement)."
+      }
+    },
+    {
+      "id": "023-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Bixinta sakada iyo daahirinta nafta",
+        "ar": "أداء الزكاة وتزكية النفس",
+        "en": "Paying zakat and purifying the soul"
+      },
+      "explanation": {
+        "so": "Mu'miniintu waxay bixiyaan sakada hantidooda noocyadeeda kala duwan, naftoodana waxay ka daahiriyaan akhlaaqda xun.",
+        "ar": "المؤمنون يؤدون زكاة أموالهم على اختلاف أجناسها، ويطهرون أنفسهم من الرذائل.",
+        "en": "Believers pay the zakat of their wealth of every kind and purify their souls of vices."
+      },
+      "verses": [
+        {
+          "from": 4,
+          "to": 4
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:4; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:4/tafsirs/ar-tafsir-muyassar (verse 23:4; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:4/tafsirs/ar-tafseer-al-saddi (verse 23:4; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — description; purifying the soul is in al-Mukhtasar and al-Sa'di."
+      }
+    },
+    {
+      "id": "023-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ilaalinta amaanada iyo oofinta ballanka",
+        "ar": "رعاية الأمانات والعهود",
+        "en": "Keeping trusts and covenants"
+      },
+      "explanation": {
+        "so": "Mu'miniintu way ilaaliyaan waxa Alle ama dadku u aamineen, wayna oofiyaan ballamadooda.",
+        "ar": "المؤمنون يحفظون ما ائتمنهم الله أو عباده عليه، ويوفون بعهودهم.",
+        "en": "Believers guard what Allah or people have entrusted to them and fulfil their covenants."
+      },
+      "verses": [
+        {
+          "from": 8,
+          "to": 8
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:8/tafsirs/ar-tafsir-muyassar (verse 23:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:8/tafsirs/ar-tafseer-al-saddi (verse 23:8; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — description of praised people."
+      }
+    },
+    {
+      "id": "023-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ilaalinta salaadaha",
+        "ar": "المحافظة على الصلوات",
+        "en": "Guarding the prayers"
+      },
+      "explanation": {
+        "so": "Mu'miniintu way joogteeyaan salaadaha, waxayna ku tukadaan waqtigooda iyo qaabka Nebiga ﷺ laga soo weriyey.",
+        "ar": "المؤمنون يداومون على صلواتهم في أوقاتها، على هيئتها المشروعة الواردة عن النبي ﷺ.",
+        "en": "Believers keep up their prayers regularly, at their times and in the form transmitted from the Prophet ﷺ."
+      },
+      "verses": [
+        {
+          "from": 9,
+          "to": 9
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:9/tafsirs/ar-tafsir-muyassar (verse 23:9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:9/tafsirs/ar-tafseer-al-saddi (verse 23:9; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — description; al-Mukhtasar adds pillars, obligations and recommended parts."
+      }
+    },
+    {
+      "id": "023-c05",
+      "order": 5,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Cun xalaasha wanaagsan oo samee camal wanaagsan",
+        "ar": "أكل الطيبات والعمل الصالح",
+        "en": "Eat good lawful food and do good deeds"
+      },
+      "explanation": {
+        "so": "Alle wuxuu rasuullada faray inay cunaan risiqa xalaasha ah ee wanaagsan, samaynayna camal wanaagsan; al-Muyassar wuxuu sheegay in khitaabku rasuullada iyo kuwa raacaba guud u yahay.",
+        "ar": "أمر الله الرسل بأكل الطيب من الرزق الحلال وعمل الصالحات، وذكر الميسر أن الخطاب عام للرسل وأتباعهم.",
+        "en": "Allah commanded the messengers to eat good, lawful provision and do good deeds; al-Muyassar says the address covers the messengers and their followers."
+      },
+      "verses": [
+        {
+          "from": 51,
+          "to": 51
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 51,
+            "to": 51
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:51; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 51,
+            "to": 51
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:51/tafsirs/ar-tafsir-muyassar (verse 23:51; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 51,
+            "to": 51
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:51/tafsirs/ar-tafseer-al-saddi (verse 23:51; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived for us — the imperative is to the messengers; extension to followers is al-Muyassar's."
+      }
+    },
+    {
+      "id": "023-c06",
+      "order": 6,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "U degdegidda khayrka iyadoo laga cabsanayo in aan la aqbalin",
+        "ar": "المسارعة في الخيرات مع خشية عدم القبول",
+        "en": "Hastening to good while fearing it may not be accepted"
+      },
+      "explanation": {
+        "so": "Kuwa Rabbigood ka cabsada, aayadihiisa rumeeya, shirkina ka fogaada, wanaag bay sameeyaan iyagoo ka cabsanaya in aan laga aqbalin, waxayna u degdegaan khayrka.",
+        "ar": "الذين هم من خشية ربهم مشفقون، ويؤمنون بآياته، ولا يشركون، يعملون الخير وهم خائفون ألا يُقبل منهم، ويسارعون في الخيرات.",
+        "en": "Those in awe of their Lord, who believe in His signs and associate no one with Him, do good while fearing it may not be accepted, and they hasten to good deeds."
+      },
+      "verses": [
+        {
+          "from": 57,
+          "to": 61
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 57,
+            "to": 57
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:57; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 57,
+            "to": 57
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:57/tafsirs/ar-tafsir-muyassar (verse 23:57; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 57,
+            "to": 57
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:57/tafsirs/ar-tafseer-al-saddi (verse 23:57; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 60,
+            "to": 60
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:60; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 60,
+            "to": 60
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:60/tafsirs/ar-tafsir-muyassar (verse 23:60; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 60,
+            "to": 60
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:60/tafsirs/ar-tafseer-al-saddi (verse 23:60; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 61,
+            "to": 61
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:61; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — description of praised people."
+      }
+    },
+    {
+      "id": "023-c07",
+      "order": 7,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Alle naf kuma culaysiiyo wax ka badan awooddeeda",
+        "ar": "لا تكليف إلا بقدر الوسع",
+        "en": "Allah burdens no soul beyond its capacity"
+      },
+      "explanation": {
+        "so": "Alle naf kuma waajibiyo wax aanay awoodin, camalladooduna waxay ku qoran yihiin kitaab xaqa sheegaya; cidna lama dulmiyo.",
+        "ar": "بيّن الله أنه لا يكلف أحدًا ما لا يطيقه، وأن الأعمال مكتوبة في كتاب يشهد بالحق، فلا يُظلم أحد.",
+        "en": "Allah does not burden any soul beyond what it can do; deeds are recorded in a book that speaks the truth, and no one is wronged."
+      },
+      "verses": [
+        {
+          "from": 62,
+          "to": 62
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 62,
+            "to": 62
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:62; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 62,
+            "to": 62
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:62/tafsirs/ar-tafsir-muyassar (verse 23:62; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 62,
+            "to": 62
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:62/tafsirs/ar-tafseer-al-saddi (verse 23:62; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — a stated principle."
+      }
+    },
+    {
+      "id": "023-c08",
+      "order": 8,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Xumaanta ku celi wanaag",
+        "ar": "دفع السيئة بالتي هي أحسن",
+        "en": "Repel evil with what is better"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray in kuwa xumaanta u gaysta aanu xumaan ugu celin, balse uu ku celiyo cafis, samir iyo wanaag; al-Sacdi wuxuu ku tilmaamay akhlaaqda sharafta leh.",
+        "ar": "أُمر النبي ﷺ ألا يقابل الإساءة بالإساءة، بل يدفعها بالصفح والصبر والإحسان، وعدّه السعدي من مكارم الأخلاق.",
+        "en": "The Prophet ﷺ is commanded not to repay harm with harm but to repel it with pardon, patience and kindness; al-Sa'di counts this among noble manners."
+      },
+      "verses": [
+        {
+          "from": 96,
+          "to": 96
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 96,
+            "to": 96
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:96; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 96,
+            "to": 96
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:96/tafsirs/ar-tafsir-muyassar (verse 23:96; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 96,
+            "to": 96
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:96/tafsirs/ar-tafseer-al-saddi (verse 23:96; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived for us — the imperative is to the Prophet ﷺ."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "023-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: hadalka iyo falka aan khayrka lahayn",
+        "ar": "التحذير من اللغو",
+        "en": "Warning against idle and sinful talk"
+      },
+      "explanation": {
+        "so": "Mu'miniintu way ka jeestaan baadilka, ciyaarta iyo hadal kasta ama fal kasta oo macsiyad ah ama aan khayr lahayn.",
+        "ar": "المؤمنون معرضون عن الباطل واللهو وكل قول أو فعل فيه معصية أو لا خير فيه.",
+        "en": "Believers turn away from falsehood, idle amusement and every word or deed that is sinful or has no good in it."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:3/tafsirs/ar-tafsir-muyassar (verse 23:3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:3/tafsirs/ar-tafseer-al-saddi (verse 23:3; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a description of praised people."
+      }
+    },
+    {
+      "id": "023-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: ka gudbidda xalaasha ilaa xaaraanta xagga cismada",
+        "ar": "التحذير من تعدي حدود الله في الفروج",
+        "en": "Warning against crossing Allah's limits in chastity"
+      },
+      "explanation": {
+        "so": "Mu'miniintu cismadooda way ka ilaaliyaan sinada iyo foolxumada; qofkii raadiya wax ka baxsan waxa Alle u banneeyey wuxuu ka gudbay xalaasha ilaa xaaraanta.",
+        "ar": "المؤمنون حافظون لفروجهم عن الزنا والفواحش، ومن ابتغى وراء ما أحلّه الله فقد تجاوز الحلال إلى الحرام.",
+        "en": "Believers guard their chastity from adultery and indecency; whoever seeks beyond what Allah has made lawful has crossed from the lawful to the forbidden."
+      },
+      "verses": [
+        {
+          "from": 5,
+          "to": 7
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:5/tafsirs/ar-tafsir-muyassar (verse 23:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:5/tafsirs/ar-tafseer-al-saddi (verse 23:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:7/tafsirs/ar-tafsir-muyassar (verse 23:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:7/tafsirs/ar-tafseer-al-saddi (verse 23:7; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): derived warning. 23:6 also names those \"whom their right hands possess\" (all three explain this as owned bondwomen) — a historical legal context left to the scholar."
+      }
+    },
+    {
+      "id": "023-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: kala qaybsanaanta diinta",
+        "ar": "التحذير من التفرق في الدين",
+        "en": "Warning against splitting the religion"
+      },
+      "explanation": {
+        "so": "Kuwii raacay rasuullada waxay diintooda u kala qaybiyeen kooxo, koox walbana waxay ku faraxsan tahay waxa ay haysato; al-Muyassar: iyagoo la faray inay midoobaan.",
+        "ar": "تفرّق الأتباع في الدين أحزابًا، كل حزب بما لديهم فرحون، وذكر الميسر أنهم فعلوا ذلك بعدما أُمروا بالاجتماع.",
+        "en": "Followers split their religion into factions, each pleased with what it has; al-Muyassar: after they had been commanded to unite."
+      },
+      "verses": [
+        {
+          "from": 53,
+          "to": 53
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 53,
+            "to": 53
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:53; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 53,
+            "to": 53
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:53/tafsirs/ar-tafsir-muyassar (verse 23:53; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 53,
+            "to": 53
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:53/tafsirs/ar-tafseer-al-saddi (verse 23:53; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a description of past followers."
+      }
+    },
+    {
+      "id": "023-p04",
+      "order": 4,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: hanti iyo carruur maaha calaamad khayr",
+        "ar": "التحذير من الاغترار بالمال والبنين",
+        "en": "Warning: wealth and children are not proof of favour"
+      },
+      "explanation": {
+        "so": "Gaaladu waxay moodaan in hantida iyo carruurta la siiyey ay tahay khayr loo degdegay, balse waa imtixaan iyo sii-daynta; ma dareemaan.",
+        "ar": "يظن الكفار أن ما يُمدّون به من مال وبنين تعجيل خير لهم، وإنما هو فتنة واستدراج، بل لا يشعرون.",
+        "en": "Disbelievers think the wealth and children given to them are good hastened to them, but they are a trial and a gradual drawing-on; they do not perceive it."
+      },
+      "verses": [
+        {
+          "from": 55,
+          "to": 56
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 55,
+            "to": 55
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:55; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 55,
+            "to": 55
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:55/tafsirs/ar-tafsir-muyassar (verse 23:55; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 55,
+            "to": 55
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:55/tafsirs/ar-tafseer-al-saddi (verse 23:55; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning; al-Mukhtasar and al-Sa'di treat 55–56 together."
+      }
+    },
+    {
+      "id": "023-p05",
+      "order": 5,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: insaanka looma abuurin ciyaar",
+        "ar": "التحذير من ظن العبث في الخلق",
+        "en": "Warning: people were not created in vain"
+      },
+      "explanation": {
+        "so": "Alle wuxuu canaantay kuwa u malaynaya in dadka loo abuuray ciyaar — amar, reebban, abaal iyo ciqaab la'aan — oo aan isaga loo soo celinayn.",
+        "ar": "وبّخ الله من ظن أن الخلق كان عبثًا بلا أمر ولا نهي ولا ثواب ولا عقاب، وأنه لا رجوع إليه.",
+        "en": "Allah rebukes those who think people were created in vain — with no command, prohibition, reward or punishment — and will not return to Him."
+      },
+      "verses": [
+        {
+          "from": 115,
+          "to": 115
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 115,
+            "to": 115
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:115; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 115,
+            "to": 115
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:115/tafsirs/ar-tafsir-muyassar (verse 23:115; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 115,
+            "to": 115
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:115/tafsirs/ar-tafseer-al-saddi (verse 23:115; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a rhetorical rebuke (\"O people\")."
+      }
+    },
+    {
+      "id": "023-p06",
+      "order": 6,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: baryidda ilaah kale",
+        "ar": "التحذير من دعاء إله مع الله",
+        "en": "Warning against calling on another god"
+      },
+      "explanation": {
+        "so": "Qofkii Alle la barya ilaah kale xujo uma hayo; xisaabtiisu Rabbigiis ayay u taal, gaaladuna ma liibaanaan.",
+        "ar": "بيّن الله أن من عبد معه غيره فلا حجة له، وأن حسابه عند ربه، وأن الكافرين لا يفلحون.",
+        "en": "Whoever calls on another god with Allah has no proof for it; their reckoning is with their Lord, and the disbelievers will not succeed."
+      },
+      "verses": [
+        {
+          "from": 117,
+          "to": 117
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 23,
+          "verses": {
+            "from": 117,
+            "to": 117
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/23 (verse 23:117; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 23,
+          "verses": {
+            "from": 117,
+            "to": 117
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/23:117/tafsirs/ar-tafsir-muyassar (verse 23:117; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 23,
+          "verses": {
+            "from": 117,
+            "to": 117
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/23:117/tafsirs/ar-tafseer-al-saddi (verse 23:117; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning (statement)."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }
