@@ -1,0 +1,300 @@
+{
+  "surah": 69,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "069-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Xaaqqah waa suurad Makki ah. Waxay sharraxaysaa Qiyaamaha xaqa ah iyo ummadihii beeniyey ee la halaagay: Thamuud, Caad, Fircoon iyo magaalooyinkii la rogay, iyo daadkii. Waxay sharraxaysaa afuufidda suurka, qofka buuggiisa midigta lagu siiyo iyo kan bidixda lagu siiyo, iyo sababta ciqaabta. Waxay ku dhammaanaysaa in Qur'aanku yahay hadalka Alle, waano u ah kuwa taqwada leh, iyo amar tasbiix. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Xaaqqah waa suurad Makki ah. Waxay sharraxaysaa Qiyaamaha xaqa ah iyo ummadihii beeniyey ee la halaagay: Thamuud, Caad, Fircoon iyo magaalooyinkii la rogay, iyo daadkii. Waxay sharraxaysaa afuufidda suurka, qofka buuggiisa midigta lagu siiyo iyo kan bidixda lagu siiyo, iyo sababta ciqaabta. Waxay ku dhammaanaysaa in Qur'aanku yahay hadalka Alle, waano u ah kuwa taqwada leh, iyo amarka tasbiixda. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Definite/genitive form (amarka tasbiixda), as الأمر بالتسبيح."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "سورة الحاقة سورة مكية. تصف القيامة الحقة والأمم المكذبة المهلكة: ثمود وعاد وفرعون والمؤتفكات، والطوفان، والنفخ في الصور، ومن أوتي كتابه بيمينه ومن أوتيه بشماله، وسبب العذاب، وتختم بأن القرآن كلام الله وتذكرة للمتقين، والأمر بالتسبيح. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة الحاقة سورة مكية. تصف القيامة الحقة والأمم المكذبة المهلكة: ثمود وعاد وفرعون والمؤتفكات، والطوفان، والنفخ في الصور، ومن أُعطي كتابه بيمينه ومن أُعطيه بشماله، وسبب العذاب، وتختم بأن القرآن كلام الله وتذكرة للمتقين، والأمر بالتسبيح. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "«من أوتي كتابه بيمينه» repeated four words of 69:19; verb changed to أُعطي (same meaning) so the run disappears."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "ar",
+          "field": "text",
+          "note": "verse_overlap.dart did not flag «من أوتي كتابه بيمينه/بشماله» (69:19, 69:25) although it is a 4-word run; changed proactively in the overview, 069-c01, 069-p01 and 069-p02. The tool's verse list may not include these verses."
+        }
+      ]
+    },
+    {
+      "claimId": "069-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofka buuggiisa midigta lagu siiyo wuxuu leeyahay: adduunka ayaan ku hubay inaan la kulmi doono abaalkayga. al-Muyassar: sidaas darteed ayuu iimaan iyo camal wanaagsan ugu diyaargaroobay; al-Sacdi: rumaynta soo bixidda iyo u diyaargarowga.",
+          "after": "Qofka buuggiisa midigta lagu siiyo wuxuu leeyahay: adduunka ayaan ku hubay inaan la kulmi doono abaalkayga. Al-Muyassar: sidaas darteed ayuu iimaan iyo camal wanaagsan ugu diyaargaroobay; al-Sacdi: rumaynta soo bixidda iyo u diyaargarowga.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "grammar"
+          ],
+          "severity": "major",
+          "before": "يقول من أوتي كتابه بيمينه: إني أيقنت في الدنيا أني سألقى جزائي، قال الميسر: فأعددت له العدة من الإيمان والعمل الصالح، وقال السعدي: الإيمان بالبعث والاستعداد له.",
+          "after": "يقول من أُعطي كتابه بيمينه: إني أيقنت في الدنيا أني سألقى جزائي، وقال الميسر: فأعددت له العدة من الإيمان والعمل الصالح، وقال السعدي: الإيمان بالبعث والاستعداد له.",
+          "note": "Four-word run of 69:19 (من أوتي كتابه بيمينه) broken with the synonym أُعطي; و added before the attribution."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The one given his record in his right hand says that in the world he was certain he would meet his recompense. al-Muyassar: so he prepared for it with faith and good deeds; al-Sa'di: belief in the resurrection and preparing for it.",
+          "after": "The one given his record in his right hand says that in the world he was certain he would meet his recompense. Al-Muyassar: so he prepared for it with faith and good deeds; al-Sa'di: belief in the resurrection and preparing for it.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "069-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu Rabbigiis ka nazaaheeyo waxa aan ku habboonayn oo uu xuso magaciisa weyn; al-Muyassar si guud ayuu u sheegay. al-Sacdi: waxaa lagu quduusiyaa xusidda sifooyinkiisa haybadda, quruxda iyo kamaalka.",
+          "after": "Nebiga ﷺ waxaa la faray inuu Rabbigiis ka nazaaheeyo waxa aan ku habboonayn oo uu xuso magaciisa weyn; al-Muyassar si guud ayuu u sheegay. Al-Sacdi: waxaa lagu quduusiyaa xusidda sifooyinkiisa haybadda, quruxda iyo kamaalka.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن ينزّه ربه عما لا يليق به ويذكر اسمه العظيم، وعبّر الميسر عنه بصيغة عامة، وقال السعدي: وقدسه بذكر أوصاف جلاله وجماله وكماله.",
+          "after": "أُمر النبي ﷺ أن ينزّه ربه عما لا يليق به ويذكر اسمه العظيم، وعبّر الميسر عنه بصيغة عامة، وقال السعدي: أي قدّسه بذكر أوصاف جلاله وجماله وكماله.",
+          "note": "The attribution was followed by a bare و + imperative; explanatory أي added."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to declare his Lord above all that is unfitting and to remember His great name; al-Muyassar words it generally. al-Sa'di: by praising the attributes of His majesty, beauty and perfection.",
+          "after": "The Prophet ﷺ is commanded to declare his Lord above all that is unfitting and to remember His great name; al-Muyassar words it generally. Al-Sa'di: by praising the attributes of His majesty, beauty and perfection.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "069-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qur'aanku waa waano u ah kuwa Alle ka cabsada oo amarkiisa fuliya, reebabkiisana ka dhowra. al-Sacdi: wuxuu xusuusiyaa caqiidada, akhlaaqda iyo xukunnada sharciga.",
+          "after": "Qur'aanku waa waano u ah kuwa Alle ka cabsada oo amarkiisa fuliya, reebabkiisana ka dhowra. Al-Sacdi: wuxuu xusuusiyaa caqiidada, akhlaaqda iyo xukunnada sharciga.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Quran is a reminder for those mindful of Allah, obeying His commands and avoiding His prohibitions. al-Sa'di: it reminds them of beliefs, good character and the Law.",
+          "after": "The Quran is a reminder for those mindful of Allah, obeying His commands and avoiding His prohibitions. Al-Sa'di: it reminds them of beliefs, good character and the Law.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "069-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Sababta ciqaabta qofka buuggiisa bidixda lagu siiyey: ma rumayn jirin Alle weyn, mana ku boorrin jirin quudinta miskiinka. al-Sacdi: qalbigiisa kuma jirin naxariis uu ugu naxariisto faqiirada.",
+          "after": "Sababta ciqaabta qofka buuggiisa bidixda lagu siiyey: ma rumayn jirin Alle weyn, mana ku boorrin jirin quudinta miskiinka. Al-Sacdi: qalbigiisa kuma jirin naxariis uu ugu naxariisto faqiirada.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "سبب عذاب من أوتي كتابه بشماله أنه كان لا يصدّق بالله العظيم، ولا يحث غيره على إطعام المساكين، وقال السعدي: ليس في قلبه رحمة يرحم بها الفقراء.",
+          "after": "سبب عذاب من أُعطي كتابه بشماله أنه كان لا يصدّق بالله العظيم، ولا يحث غيره على إطعام المساكين، وقال السعدي: ليس في قلبه رحمة يرحم بها الفقراء.",
+          "note": "Four-word run of 69:25 (من أوتي كتابه بشماله) broken with the synonym أُعطي; meaning unchanged."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The cause of punishment of the one given his record in his left hand: he did not believe in Allah the Most Great and did not urge the feeding of the poor. al-Sa'di: there was no mercy in his heart for them.",
+          "after": "The cause of punishment of the one given his record in his left hand: he did not believe in Allah the Most Great and did not urge the feeding of the poor. Al-Sa'di: there was no mercy in his heart for them.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "069-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofka buuggiisa bidixda lagu siiyo wuxuu sheegayaa in hantidiisu waxba ka celin cadaabka Alle, oo ay ka lumeen awooddii iyo sharaftii uu isku hallayn jiray. al-Sacdi: aakhiradiisa waxba uma hormarin.",
+          "after": "Qofka buuggiisa bidixda lagu siiyo wuxuu sheegayaa in hantidiisu waxba ka celin cadaabka Alle, oo ay ka lumeen awooddii iyo sharaftii uu isku hallayn jiray. Al-Sacdi: aakhiradiisa waxba uma hormarin.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "يقول من أوتي كتابه بشماله: لم يدفع عني مالي من عذاب الله شيئًا، وذهب عني ما كنت أعتمد عليه من قوة وجاه، وقال السعدي: لم يقدم منه لآخرته.",
+          "after": "يقول من أُعطي كتابه بشماله: لم يدفع عني مالي من عذاب الله شيئًا، وذهب عني ما كنت أعتمد عليه من قوة وجاه، وقال السعدي: لم يقدم منه لآخرته.",
+          "note": "Four-word run of 69:25 broken with the synonym أُعطي; meaning unchanged."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The one given his record in his left hand says that his wealth did not shield him at all from Allah's punishment, and the power and standing he relied on are gone. al-Sa'di: he sent nothing of it ahead for his Hereafter.",
+          "after": "The one given his record in his left hand says that his wealth did not shield him at all from Allah's punishment, and the power and standing he relied on are gone. Al-Sa'di: he sent nothing of it ahead for his Hereafter.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "069-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Beeninta Qur'aanka waxay noqonaysaa qoomamo weyn Maalinta Qiyaamaha. al-Sacdi: waxay ka qoomamoon doonaan inaanay ku hanuunin.",
+          "after": "Beeninta Qur'aanka waxay noqonaysaa qoomamo weyn Maalinta Qiyaamaha. Al-Sacdi: waxay ka qoomamoon doonaan inaanay ku hanuunin.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Denying the Quran will be a great regret on the Day of Resurrection. al-Sa'di: they will regret that they were not guided by it.",
+          "after": "Denying the Quran will be a great regret on the Day of Resurrection. Al-Sa'di: they will regret that they were not guided by it.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    }
+  ]
+}

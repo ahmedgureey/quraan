@@ -1,0 +1,310 @@
+{
+  "surah": 30,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "030-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Ar-Ruum waa suurad Makki ah. Waxay ku bilaabanaysaa jabkii Ruum iyo ballanka guushooda. Waxay ku baaqaysaa ka fiirsashada abuurka iyo ummadihii hore, waxay soo bandhigaysaa calaamooyinka Alle (abuurka insaanka, xaasaska, luqadaha, hurdada, roobka), waxayna amraysaa in loo toosnaado diinta fidrada, qaraabada xaqooda la siiyo, lagana digtoonaado kala qaybsanaanta. Waxay ku dhammaanaysaa amarka samirka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ar-Ruum waa suurad Makki ah. Waxay ku bilaabanaysaa jabkii Ruum iyo ballanka guushooda. Waxay ku baaqaysaa ka fiirsashada abuurka iyo ummadihii hore, waxay soo bandhigaysaa calaamooyinka Alle (abuurka insaanka, xaasaska, luqadaha, hurdada, roobka). Waxay amraysaa in loo toosnaado diinta fidrada, qaraabada xaqooda la siiyo, lagana digtoonaado kala qaybsanaanta. Waxay ku dhammaanaysaa amarka samirka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Split a 35-word sentence."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Ar-Rum is a Makkan Surah. It opens with the defeat of the Romans and the promise of their victory, calls for reflection on creation and on earlier nations, presents Allah's signs (human creation, spouses, languages, sleep, rain), commands steadfastness in the religion of the natural disposition (fitrah) and giving relatives their due, warns against division, and closes with the command to be patient. The selected teachings are not a complete list.",
+          "after": "Ar-Rum is a Makkan Surah. It opens with the defeat of the Romans and the promise of their victory, and calls for reflection on creation and on earlier nations. It presents Allah's signs (human creation, spouses, languages, sleep, rain), commands steadfastness in the religion of the natural disposition (fitrah) and giving relatives their due, warns against division, and closes with the command to be patient. The selected teachings are not a complete list.",
+          "note": "Split a 58-word sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "030-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la faray in Alle la tasbiixsado oo la ammaano fiidka, subaxa, galabta iyo duhurka. al-Mukhtasar wuxuu waqtiyadan ku xidhay shanta salaadood.",
+          "after": "Waxaa la faray in Alle la tasbiixsado oo la ammaano fiidka, subaxa, galabta iyo duhurka. Al-Mukhtasar wuxuu waqtiyadan ku xidhay shanta salaadood.",
+          "note": "Sentence-initial name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The command is to glorify and praise Allah in the evening, the morning, the late afternoon and at midday. al-Mukhtasar links these times to the five prayers.",
+          "after": "The command is to glorify and praise Allah in the evening, the morning, the late afternoon and at midday. Al-Mukhtasar links these times to the five prayers.",
+          "note": "Sentence-initial name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "030-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "030-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la faray in loo toosnaado diinta Alle, laga leexdo wax kasta oo kale, maadaama ay tahay fidrada dadka lagu abuuray. al-Mukhtasar: Rasuulka iyo kuwa la jira; al-Muyassar: Rasuulka iyo kuwa raaca.",
+          "after": "Waxaa la faray in loo toosnaado diinta Alle, laga leexdo wax kasta oo kale, maadaama ay tahay fidrada dadka lagu abuuray. Al-Mukhtasar wuxuu yiri: waa Rasuulka iyo kuwa la jira; al-Muyassar wuxuu yiri: waa Rasuulka iyo kuwa raaca.",
+          "note": "Sentence-initial name capitalised. Telegraphic attributions given a verb."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "major",
+          "before": "The command is to turn wholly to the religion Allah ordained, away from all else, as it is the nature people were created upon. al-Mukhtasar: the Messenger and those with him; al-Muyassar: the Messenger and those who follow him.",
+          "after": "The command is to turn to the religion Allah ordained, inclining away from all else, as it is the nature people were created upon. Al-Mukhtasar says this is addressed to the Messenger and those with him; al-Muyassar, to the Messenger and those who follow him.",
+          "note": "\"Turn wholly\" echoed the verse (already removed from the title in Phase 12); now follows the Arabic التوجه … مائلًا عن غيره. Sentence-initial name capitalised. Telegraphic attributions given a verb."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open question (still open): is this singular imperative to the Messenger, extended by the sources to his followers, correctly an explicit command? Attributions kept."
+        }
+      ]
+    },
+    {
+      "claimId": "030-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "The believers are commanded to return to Allah in repentance, to be mindful of Him by obeying His commands and avoiding His prohibitions, and to perform prayer fully.",
+          "after": "The believers are commanded to return to Allah in repentance, to be mindful of Him by obeying His commands and avoiding His prohibitions, and to establish the prayer in the most complete way.",
+          "note": "أداء الصلاة على أكمل وجه; glossary G51."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "030-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "030-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku samro beeninta qowmkiisa, maadaama ballanka Alle xaq yahay, iyo inaanay kuwa aan yaqiinta lahayn ku kicin samir-darro.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ku samro beeninta qowmkiisa, maadaama ballanka Alle xaq yahay, iyo inuusan u oggolaan in kuwa aan yaqiinta lahayn ku kiciyaan samir-darro.",
+          "note": "Arabic commands the Prophet ﷺ not to let them drive him to impatience; Somali made it a statement about the others."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "030-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa laga reebay inay ka mid noqdaan mushrikiinta diintooda beddelay oo kooxo noqday, koox walbana ku faraxsan tahay waxa ay haysato. al-Muyassar wuxuu ku daray dadka hawada raaca iyo kuwa bidcada leh.",
+          "after": "Mu'miniinta waxaa laga reebay inay ka mid noqdaan mushrikiinta diintooda beddelay oo kooxo noqday, koox walbana ku faraxsan tahay waxa ay haysato. Al-Muyassar wuxuu ku daray dadka hawada raaca iyo kuwa bidcada leh.",
+          "note": "Sentence-initial name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The believers are forbidden to be among the polytheists who changed their religion and became factions, each pleased with what it has. al-Muyassar adds the people of desires and innovation.",
+          "after": "The believers are prohibited from being among the polytheists who changed their religion and became factions, each pleased with what it has. Al-Muyassar adds the people of desires and innovation.",
+          "note": "نُهي → prohibited (glossary §5). Sentence-initial name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "030-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Waxa la bixiyo iyadoo laga doonayo in lagu soo celiyo korodh, Alle agtiisa ajarkiisu ma koro; waxa loo bixiyo sakada iyo sadaqada wejiga Alle dartiis waa la laban-laabaa. al-Muyassar ayaa si cad u xusay amaahda ribada.",
+          "after": "Waxa la bixiyo iyadoo laga doonayo in lagu soo celiyo korodh, Alle agtiisa ajarkiisu ma koro; waxa loo bixiyo sakada iyo sadaqada wejiga Alle dartiis waa la laban-laabaa. Al-Muyassar ayaa si cad u xusay amaahda ribada.",
+          "note": "Sentence-initial name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah makes clear that the reward of what is given to people in order to be repaid with increase does not grow with Him, while what is given as zakah and charity for His sake is multiplied. al-Muyassar explicitly mentions the usurious loan.",
+          "after": "Allah makes clear that the reward of what is given to people in order to be repaid with increase does not grow with Him. What is given as zakah and charity for His sake, however, is multiplied. Al-Muyassar explicitly mentions the usurious loan.",
+          "note": "Split a 37-word sentence. Sentence-initial name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "030-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Allah states that corruption (drought, little rain, disease) has appeared on land and sea because of people's sins, so that He may make them taste the recompense of some of their deeds, in the hope that they repent.",
+          "after": "Allah states that corruption (drought, little rain, disease) has appeared on land and sea because of people's sins. He does this to make them taste the recompense of some of their deeds, in the hope that they repent.",
+          "note": "Split a 38-word sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "030-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "030-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

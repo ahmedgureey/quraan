@@ -1,0 +1,363 @@
+{
+  "surah": 6,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "006-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Ancaam waa suurad Makki ah oo ku saabsan tawxiidka. Waxay muujinaysaa calaamadaha Alle ee abuurta, waxayna buriyaysaa shirkiga iyo caqiidooyinka mushrikiinta — xarrimidda xoolaha iyo beeraha iyo dilka carruurta. Waxay ka sheekaynaysaa doodii Ibraahiim iyo silsiladda nebiyada, waxayna ku dhammaanaysaa tobanka dardaaran ee aayadaha 151–153, iyo daacadnimada cibaadada Alle keligiis. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Ancaam waa suurad Makki ah oo ku saabsan tawxiidka. Waxay muujinaysaa calaamadaha Alle ee abuurta, waxayna buriyaysaa shirkiga iyo caqiidooyinka mushrikiinta — xarrimidda xoolaha iyo beeraha iyo dilka carruurta. Waxay ka sheekaynaysaa doodii Ibraahiim iyo silsiladda nebiyada, waxayna ku dhammaanaysaa tobanka dardaaran ee aayadaha 151–153, iyo in cibaadada si daacad ah loogu jeediyo Alle keligiis. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "\"daacadnimada cibaadada Alle keligiis\" was hard to parse."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "digits",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "سورة الأنعام سورة مكية في تقرير التوحيد. تعرض آيات الله في الخلق، وتبطل الشرك وعقائد المشركين في تحريم الأنعام والحروث وقتل الأولاد، وتذكر حجاج إبراهيم وسلسلة الأنبياء، وتُختم بالوصايا العشر (151–153) وإخلاص العبادة لله وحده. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة الأنعام سورة مكية في تقرير التوحيد. تعرض آيات الله في الخلق، وتبطل الشرك وعقائد المشركين في تحريم الأنعام والحروث وقتل الأولاد، وتذكر حجاج إبراهيم وسلسلة الأنبياء، وتُختم بالوصايا العشر (في الآيات من 151 إلى 153) وإخلاص العبادة لله وحده. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "Coordinator, after the app RTL test: a numeric range with a dash (22–39) broke across lines in RTL after the dash; written as \"الآيات من … إلى …\" instead. Same verses."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "006-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "006-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "006-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "خلق الله الجنات والزروع، وأمر بالأكل منها وإيتاء حقها يوم حصاده، ونهى عن الإسراف.",
+          "after": "خلق الله الجنات والزروع، وأمر بالأكل منها وإيتاء حقها يوم حصادها، ونهى عن الإسراف.",
+          "note": "Pronoun agreement: حقها … حصاده → حصادها (both refer to الجنات والزروع)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Alle ayaa abuuray beeraha iyo dhirta; waxaa la faray in laga cuno, xaqooda la bixiyo maalinta la goosto, xad-dhaafkana wuu reebay.",
+          "after": "Alle ayaa abuuray beeraha iyo dalagga; wuxuu faray in laga cuno, xaqooda la bixiyo maalinta la goosto, xad-dhaafkana wuu reebay.",
+          "note": "Arabic وأمر has Allah as the subject; الزروع = crops (dalag), not trees."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "006-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "006-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la faray in cabbirka iyo miisaanka si caddaalad ah loo buuxiyo, in hadalka la caddaaleeyo xataa haddii uu qaraabo yahay, iyo in ballanka Alle la oofiyo; naf lama saaro wax ka badan awooddeeda.",
+          "after": "Waxaa la faray in cabbirka iyo miisaanka si caddaalad ah loo buuxiyo, in hadalka la caddaaleeyo xataa haddii ay khusayso qaraabo, iyo in ballanka Alle la oofiyo; naf lama saaro wax ka badan awooddeeda.",
+          "note": "\"uu\" referred grammatically to the speech, not to the relative."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "006-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Jidka Alle ee toosan waa in la raaco; Qur'aankan barakaysan waa in la raaco oo laga digtoonaado ka-hor-imaadkiisa si naxariis loo helo.",
+          "after": "Dadka waxaa la faray inay raacaan jidka Alle ee toosan iyo Qur'aankan barakaysan, kana digtoonaadaan ka-hor-imaadkiisa si ay naxariis u helaan.",
+          "note": "Arabic أُمر الناس names the addressees; the repeated \"waa in la raaco\" sentences were merged."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "006-c07",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أُمر الرسول ﷺ أن يعلن أن صلاته ونسكه ومحياه ومماته لله رب العالمين لا شريك له.",
+          "after": "أُمر الرسول ﷺ أن يعلن أن صلاته وذبحه وحياته وموته كلها لله ربِّ الخلق أجمعين، لا شريك له.",
+          "note": "Six-word run of verse wording (لله رب العالمين لا شريك له) rephrased; same declaration."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "006-c08",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "006-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "006-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "006-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "006-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "006-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "006-p06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "006-p07",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "نُهي المؤمنون عن سب آلهة المشركين لئلا يسبوا الله عدوًا بغير علم.",
+          "after": "نُهي المؤمنون عن سب آلهة المشركين لئلا يسبوا الله اعتداءً وجهلًا.",
+          "note": "Four-word run of verse wording (الله عدوا بغير علم) rephrased; same meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "006-p08",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "006-p09",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "النهي عن أكل ما لم يُذكر اسم الله عليه",
+          "after": "النهي عن أكل ما لم يُسمَّ الله عليه",
+          "note": "Five-word run of verse wording (لم يذكر اسم الله عليه) rephrased with the same scope (no wording about forgetting or intent added)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "نُهي المسلمون عن أكل ما لم يُذكر اسم الله عليه عند ذبحه.",
+          "after": "نُهي المسلمون عن أكل ما لم يُسمَّ الله عليه عند ذبحه.",
+          "note": "Five-word run of verse wording (لم يذكر اسم الله عليه) rephrased with the same scope."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Phase 12 unresolved religious item (disputed flag; OPEN_QUESTIONS 006-p09): should the explanation mention the difference on forgotten or deliberately omitted tasmiyah? Wording kept at the general level."
+        }
+      ]
+    },
+    {
+      "claimId": "006-p10",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "الذين فرّقوا دينهم وكانوا شيعًا ليس الرسول ﷺ منهم في شيء، وأمرهم إلى الله.",
+          "after": "من فرّقوا دينهم وصاروا فرقًا لا صلة للرسول ﷺ بهم، وأمرهم موكول إلى الله.",
+          "note": "Reproduced verse wording (الذين فرقوا دينهم وكانوا شيعا … وأمرهم إلى الله); rephrased with the same meaning."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

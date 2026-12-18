@@ -1,0 +1,212 @@
+{
+  "surah": 90,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "090-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "090-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Jidka adag ee qofka iyo Jannada u dhexeeya waxaa ka mid ah xorraynta qof addoon ah. al-Mukhtasar: lab iyo dhaddig; al-Muyassar: qof mu'min ah; al-Sacdi: xorrayn ama ka caawin bixinta heshiiska xorriyadda, si ka sii mudanna, furashada maxbuuska Muslimka ah.",
+          "after": "Jidka adag ee qofka iyo Jannada u dhexeeya waxaa ka mid ah xorraynta qof addoon ah. Al-Mukhtasar: lab iyo dhaddig; al-Muyassar: qof mu'min ah; al-Sacdi: xorrayn ama ka caawin bixinta heshiiska xorriyadda, si ka sii mudanna, furashada maxbuuska Muslimka ah.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Part of the steep path that separates a person from Paradise is freeing a slave. al-Mukhtasar: male or female; al-Muyassar: a believer; al-Sa'di: by freeing them or helping them pay their freedom contract, and all the more by ransoming a Muslim captive.",
+          "after": "Part of the steep path that separates a person from Paradise is freeing a slave. Al-Mukhtasar: male or female; al-Muyassar: a believer; al-Sa'di: by freeing them or helping them pay their freedom contract, and all the more by ransoming a Muslim captive.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "090-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Jidka adag waxaa ka mid ah in maalin gaajo ah la quudiyo agoon qaraabo ah ama miskiin aan waxba haysan. al-Muyassar: waxaa ku kulma fadliga sadaqada iyo xidhiidhka qaraabada; al-Sacdi: in wakhtiga baahida la quudiyo kuwa ugu baahida badan.",
+          "after": "Jidka adag waxaa ka mid ah in maalin gaajo ah la quudiyo agoon qaraabo ah ama miskiin aan waxba haysan. Al-Muyassar: waxaa ku kulma fadliga sadaqada iyo xidhiidhka qaraabada; al-Sacdi: in wakhtiga baahida la quudiyo kuwa ugu baahida badan.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Feeding an orphaned relative or a destitute person in hunger",
+          "after": "Feeding an orphaned relative or a destitute person in a time of hunger",
+          "note": "Arabic في المجاعة: \"in hunger\" was too loose; matched the overview wording."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Part of the steep path is feeding, on a day of hunger, an orphan who is a relative or a destitute person who owns nothing. al-Muyassar: it joins the merit of charity and of keeping family ties; al-Sa'di: feeding the neediest at the time of need.",
+          "after": "Part of the steep path is feeding, on a day of hunger, an orphan who is a relative or a destitute person who owns nothing. Al-Muyassar: it joins the merit of charity and of keeping family ties; al-Sa'di: feeding the neediest at the time of need.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "090-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Intaas waxaa la socda in qofku ka mid noqdo kuwa rumeeyey oo isu dardaarmay samirka adeecidda, ka fogaanshaha dembiyada iyo dhibaatooyinka, isuna dardaarmay u naxariisashada addoomaha Alle.",
+          "after": "Intaas waxaa la socda in qofku ka mid noqdo kuwa rumeeyey oo isu dardaarmay samirka adeecidda, ka fogaanshaha dambiyada iyo dhibaatooyinka, isuna dardaarmay u naxariisashada addoomaha Alle.",
+          "note": "Glossary spelling dambi (not dembi)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "090-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "spelling",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu bini-aadamka siiyey indho uu wax ku arko, wuxuuna baray jidka khayrka iyo jidka baadilka. al-Sacdi: nimcooyinkani waxay addoonka ku waajibiyaan inuu guto xuquuqda Alle, ku shukriyo, oo aanu ugu adeegsan dembiyadiisa.",
+          "after": "Alle wuxuu bini-aadamka siiyey indho uu wax ku arko, wuxuuna baray jidka khayrka iyo jidka baadilka. Al-Sacdi: nimcooyinkani waxay addoonka ku waajibiyaan inuu guto xuquuqda Alle, ku shukriyo, oo aanu ugu adeegsan dambiyadiisa.",
+          "note": "Sentence-initial scholar name capitalised. Glossary spelling dambi (not dembi)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah gave man eyes to see with and showed him the path of good and the path of falsehood. al-Sa'di: these gifts require the servant to fulfil Allah's rights, thank Him, and not use them in disobeying Him.",
+          "after": "Allah gave man eyes to see with and showed him the path of good and the path of falsehood. Al-Sa'di: these gifts require the servant to fulfil Allah's rights, thank Him, and not use them in disobeying Him.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "090-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Digniin: ku faanka hanti shahwooyin lagu bixiyey iyo malaynta inaanu Alle arkayn",
+          "after": "Digniin: ku faanka hanti lagu bixiyey shahwooyinka iyo malaynta inaanu Alle arkayn",
+          "note": "Word order of the noun phrase was unnatural."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "spelling",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Bini-aadamku wuxuu ku faanaa hanti badan oo uu bixiyey, isagoo u malaynaya inaanay cidna awood u lahayn isaga, iyo inaanu Alle arkayn oo aanu ku xisaabinayn meesha uu ka helay iyo waxa uu ku bixiyey. al-Sacdi: Alle wuxuu bixinta shahwooyinka iyo dembiyada ugu yeedhay halaagid hanti, maxaa yeelay ma anfacdo bixiyaha.",
+          "after": "Bini-aadamku wuxuu ku faanaa hanti badan oo uu bixiyey, isagoo u malaynaya inaanay cidna awood u lahayn isaga, iyo inaanu Alle arkayn oo aanu ku xisaabinayn meesha uu ka helay iyo waxa uu ku bixiyey. Al-Sacdi: Alle wuxuu bixinta shahwooyinka iyo dambiyada ugu yeedhay halaagid hanti, maxaa yeelay ma anfacdo bixiyaha.",
+          "note": "Sentence-initial scholar name capitalised. Glossary spelling dambi (not dembi)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Man boasts of the great wealth he has spent, thinking no one has power over him and that Allah does not see him or ask where he earned it and on what he spent it. al-Sa'di: Allah calls spending on desires and sins \"destroying\" wealth, because the spender gains nothing from it.",
+          "after": "Man boasts of the great wealth he has spent, thinking no one has power over him and that Allah does not see him or ask where he earned it and on what he spent it. Al-Sa'di: Allah calls spending on desires and sins \"destroying\" wealth, because the spender gains nothing from it.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

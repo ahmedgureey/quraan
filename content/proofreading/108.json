@@ -1,0 +1,117 @@
+{
+  "surah": 108,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "108-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Kawthar waa suurad Makki ah. Alle wuxuu Nebiga ﷺ u sheegayaa inuu siiyey khayr badan, oo uu ka mid yahay webiga Kawthar ee Jannada, wuxuuna faraya inuu nimcadaas ugu mahadnaqo inuu Alle keligiis u tukado oo u gowraco. Waxay sheegaysaa in kan neceb Nebiga ﷺ uu yahay kan khayr kasta ka go'ay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Kawthar waa suurad Makki ah. Alle wuxuu Nebiga ﷺ u sheegayaa inuu siiyey khayr badan, oo uu ka mid yahay webiga Kawthar ee Jannada, wuxuuna faraya inuu nimcadaas ugu mahadnaqo inuu Alle keligiis u tukado oo u gawraco. Waxay sheegaysaa in kan neceb Nebiga ﷺ uu yahay kan khayr kasta ka go'ay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling gawrac, as in 108-c01."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "108-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Salaadda iyo gawracidda Alle keligiis u ahaada",
+          "after": "Salaadda iyo gawracidda oo Alle keligiis loo yeelo",
+          "note": "The verb \"u ahaada\" was ungrammatical here."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu nimcada Alle ugu mahadnaqo inuu Alle keligiis u tukado oo magaciisa ku gawraco, si ka duwan mushrikiinta u gawraca sanamyadooda. al-Sacdi: labadan cibaadood waa la gooni yeelay maxaa yeelay waxay ka mid yihiin cibaadooyinka ugu fiican; salaaddu waa khushuuc qalbi iyo jidh, gawracidduna waa bixinta hanti nafta jeceshahay.",
+          "after": "Nebiga ﷺ waxaa la faray inuu nimcada Alle ugu mahadnaqo inuu Alle keligiis u tukado oo magaciisa ku gawraco, si ka duwan mushrikiinta u gawraca sanamyadooda. Al-Sacdi: labadan cibaadood waa la gooni yeelay maxaa yeelay waxay ka mid yihiin cibaadooyinka ugu fiican; salaaddu waa khushuuc qalbi iyo jidh, gawracidduna waa bixinta hanti nafta jeceshahay.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was commanded to give thanks for Allah's favour by praying to Him alone and sacrificing in His name, unlike the polytheists who sacrificed to their idols. al-Sa'di: these two acts are named because they are among the best: prayer is the submission of heart and body, and sacrifice gives up wealth the soul loves.",
+          "after": "The Prophet ﷺ was commanded to give thanks for Allah's favour by praying to Him alone and sacrificing in His name, unlike the polytheists who sacrificed to their idols. Al-Sa'di: these two acts are named because they are among the best: prayer is the submission of heart and body, and sacrifice gives up wealth the soul loves.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "108-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kan neceb Nebiga ﷺ waa kan khayr kasta ka go'ay oo la illaabo. al-Muyassar: kan neceb isaga iyo hanuunka iyo nuurka uu keenay; al-Sacdi: kan nacaya, cambaareeya ama yareeya.",
+          "after": "Kan neceb Nebiga ﷺ waa kan khayr kasta ka go'ay oo la illaabo. Al-Muyassar: kan neceb isaga iyo hanuunka iyo nuurka uu keenay; al-Sacdi: kan nacaya, cambaareeya ama yareeya.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever hates the Prophet ﷺ is the one cut off from all good and forgotten. al-Muyassar: whoever hates him and the guidance and light he brought; al-Sa'di: whoever hates, blames or belittles him.",
+          "after": "Whoever hates the Prophet ﷺ is the one cut off from all good and forgotten. Al-Muyassar: whoever hates him and the guidance and light he brought; al-Sa'di: whoever hates, blames or belittles him.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

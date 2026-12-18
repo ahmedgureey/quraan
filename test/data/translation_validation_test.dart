@@ -227,6 +227,35 @@ void main() {
       expect(check([s]).has('TEXT_INTEGRITY'), isTrue);
     });
 
+    test('control and zero-width characters (Phase 13)', () {
+      final s = surah(status: 'draft');
+      overviewText(s)['en'] = 'PLACEHOLDER\u200Btext';
+      expect(check([s]).has('TEXT_INTEGRITY'), isTrue);
+      overviewText(s)['en'] = 'PLACEHOLDER\u0007text';
+      expect(check([s]).has('TEXT_INTEGRITY'), isTrue);
+    });
+
+    test('typography problems are warnings (Phase 13)', () {
+      for (final (lang, value) in [
+        ('en', 'PLACEHOLDER  text'),
+        ('en', ' PLACEHOLDER text'),
+        ('en', 'PLACEHOLDER text , more'),
+        ('en', 'PLACEHOLDER (text'),
+        ('en', 'placeholder text'),
+        ('ar', 'مؤقت, نص'),
+        ('ar', 'مؤقت ١٢'),
+      ]) {
+        final s = surah(status: 'draft');
+        overviewText(s)[lang] = value;
+        final found = issues(check([s]), 'TEXT_TYPOGRAPHY');
+        expect(found, isNotEmpty, reason: '$lang "$value"');
+        expect(found.every((i) => !i.isError), isTrue);
+      }
+      final ok = surah(status: 'draft');
+      overviewText(ok)['ar'] = 'مؤقت، نص (1–7)؟';
+      expect(check([ok]).has('TEXT_TYPOGRAPHY'), isFalse);
+    });
+
     test('text copied from another language is untranslated', () {
       final s = surah(status: 'draft');
       overviewText(s)['so'] = overviewText(s)['en'];

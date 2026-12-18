@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 12 (AI-assisted translation review) complete; awaiting owner approval. Phase 13 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited claim by claim by AI (Phase 11), and their Somali and English were reviewed against the Arabic master by AI (Phase 12, TRANSLATION_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft` and every language `translated`. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 13 (AI-assisted multilingual proofreading) complete; awaiting owner approval. Phase 14 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited claim by claim by AI (Phase 11), translation-reviewed against the Arabic master by AI (Phase 12, TRANSLATION_REPORT.md) and proofread in so/ar/en by AI (Phase 13, LANGUAGE_QUALITY_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, and every proofreading track at most `corrected`. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -229,4 +229,12 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - `sourceHash` links a translation to the Arabic it was checked against. Run `dart run scripts/translation_link.dart --languages <langs> <from>-<to>` only after the so/en text was actually re-checked against the current Arabic; never to silence `TRANSLATION_SOURCE_CHANGED`. `--list` shows stale links.
 - Any change to so/en text: add the issue (with `before`/`after`) to `content/translation/review/NNN.json`, raise `contentVersion` once, then run `dart run scripts/translation_review.dart` (and `--check`, also a test). Generated: TRANSLATION_VERIFICATION_MATRIX.md, TRANSLATION_ISSUES_LOG.md, `reports/translation/`.
 - Never change the Arabic to fit a translation. Arabic meaning problems stay `open` for the scholar. Terms follow MULTILINGUAL_GLOSSARY.md and `content/translation/glossary.json`.
-- Do not start Phase 13 before the owner approves it.
+
+## 19. Proofreading rules (Phase 13)
+
+- Proofreading records live in `content/proofreading/NNN.json` (DATA_MODEL.md §7.3), one item per claim. Every edit to so/ar/en text gets an entry with the exact `before` and `after`. Several edits to one field form a chain: the first `before` is the pre-Phase-13 text (the baseline the audit and translation checks undo to), and the last `after` must equal the current text.
+- The AI tracks (`so`, `ar`, `en`, `crossLanguage`) may be at most `corrected`. `languageReview` and `meaningReview` stay `pending` until a real reviewer exists. Never write `humanReview`, a reviewer ID or a date. The `reviewer` field must say it is AI and not a human.
+- Religious doubts are findings (`kind: religious`), never edits. Never change classification, references or the strength of a ruling while proofreading.
+- After any text change: raise `contentVersion` once, re-link translations only after so/en were re-checked against the Arabic, then run `dart run scripts/proofreading.dart` (and `--check`, also a test), `translation_review.dart`, `content_audit.dart` and `content_tracker.dart`.
+- Arabic: verse references in 0–9; Arabic punctuation (، ؛ ؟); diacritics only where needed. Write a verse range as «الآيات من 22 إلى 39», not «22–39»: in RTL the dash range can break badly. Run `verse_overlap.dart 4`, and remember it cannot see verses the cached Tafsir does not quote.
+- Do not start Phase 14 before the owner approves it.

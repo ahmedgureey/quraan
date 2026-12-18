@@ -1,0 +1,383 @@
+{
+  "surah": 17,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "017-overview",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording",
+            "digits"
+          ],
+          "severity": "major",
+          "before": "سورة الإسراء سورة مكية. تبدأ بالإسراء بالنبي ﷺ من المسجد الحرام إلى المسجد الأقصى، وتذكر خبر بني إسرائيل، وأن القرآن يرشد إلى أقوم الطرق، وفيها مقطع جامع للأوامر والنواهي (١٧: ٢٢–٣٩): التوحيد، وبر الوالدين، وحق القرابة، واجتناب الفواحش، والاعتدال في الإنفاق. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة الإسراء سورة مكية. تبدأ بذكر الإسراء بالنبي ﷺ من المسجد الحرام حتى بلغ المسجد الأقصى، وتذكر خبر بني إسرائيل، وأن القرآن يرشد إلى أقوم الطرق، وفيها مقطع جامع للأوامر والنواهي (17: 22–39): التوحيد، وبر الوالدين، وحق القرابة، واجتناب الفواحش، والاعتدال في الإنفاق. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "Removed the 6-word run of 17:1 (من المسجد الحرام إلى المسجد الأقصى) by rephrasing (… حتى بلغ …), keeping both mosque names; verse reference digits ١٧: ٢٢–٣٩ → 17: 22–39."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "digits",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "سورة الإسراء سورة مكية. تبدأ بذكر الإسراء بالنبي ﷺ من المسجد الحرام حتى بلغ المسجد الأقصى، وتذكر خبر بني إسرائيل، وأن القرآن يرشد إلى أقوم الطرق، وفيها مقطع جامع للأوامر والنواهي (17: 22–39): التوحيد، وبر الوالدين، وحق القرابة، واجتناب الفواحش، والاعتدال في الإنفاق. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة الإسراء سورة مكية. تبدأ بذكر الإسراء بالنبي ﷺ من المسجد الحرام حتى بلغ المسجد الأقصى، وتذكر خبر بني إسرائيل، وأن القرآن يرشد إلى أقوم الطرق، وفيها مقطع جامع للأوامر والنواهي (في الآيات من 22 إلى 39): التوحيد، وبر الوالدين، وحق القرابة، واجتناب الفواحش، والاعتدال في الإنفاق. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "Coordinator, after the app RTL test: a numeric range with a dash (22–39) broke across lines in RTL after the dash; written as \"الآيات من … إلى …\" instead. Same verses."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "017-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "017-c02",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أُمر بالتواضع للوالدين رحمة بهما، والدعاء لهما: رب ارحمهما كما ربياني صغيرًا، أحياءً وأمواتًا (الميسر).",
+          "after": "أُمر بالتواضع للوالدين رحمة بهما، والدعاء لهما بأن يرحمهما الله كما قاما بتربيته في صغره، أحياءً وأمواتًا (الميسر).",
+          "note": "The Arabic quoted the verse's supplication verbatim (رب ارحمهما كما ربياني صغيرًا); turned into reported speech in own words, same content."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "017-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "017-c04",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أُمر بالوفاء بالعهد، إن العهد كان مسؤولًا عنه يوم القيامة.",
+          "after": "أُمر بالوفاء بالعهد، لأن العهد سيُسأل عنه يوم القيامة.",
+          "note": "Removed the verse wording إن العهد كان مسؤولًا; same meaning in own words."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "017-c05",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "قول التي هي أحسن",
+          "after": "قول أحسن الكلام",
+          "note": "Title repeated verse wording (قول التي هي أحسن); same meaning in plain MSA."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "أُمر الرسول ﷺ أن يقول للمؤمنين: قولوا التي هي أحسن، فإن الشيطان ينزغ بينهم.",
+          "after": "أُمر الرسول ﷺ أن يأمر المؤمنين بأن يقولوا في حديثهم أحسن الكلام، لأن الشيطان يسعى إلى إفساد ما بينهم.",
+          "note": "Quoted command قولوا التي هي أحسن and الشيطان ينزغ بينهم (verse wording) turned into reported speech; same content."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "017-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "017-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "When one or both parents reach old age, it is forbidden to say \"uff\" to them or to scold them.",
+          "after": "When one or both parents reach old age, it is prohibited to say \"uff\" to them or to scold them.",
+          "note": "نُهي → 'prohibited' (glossary §5); 'forbidden' is reserved for حرّم."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "017-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Spending wealth on sin or wastefully is forbidden; those who spend on sin and squander are brothers of the devils, obeying them.",
+          "after": "Spending wealth on sin or wastefully is prohibited; those who spend on sin and squander are brothers of the devils, obeying them.",
+          "note": "نُهي → 'prohibited' (glossary §5); 'forbidden' is reserved for حرّم."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "017-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "It is forbidden to hold back from spending and to overspend, lest one be blamed and left destitute.",
+          "after": "It is prohibited to hold back from spending and to overspend, lest one be blamed and left destitute.",
+          "note": "نُهي → 'prohibited' (glossary §5); 'forbidden' is reserved for حرّم."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "017-p04",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "نُهي عن قتل الأولاد خشية الفقر، فالله يرزقهم وإياكم، إن قتلهم كان خطأً كبيرًا.",
+          "after": "نُهي عن قتل الأولاد خشية الفقر، فالله يرزقهم وإياكم، وقتلهم إثم عظيم.",
+          "note": "Removed the verse wording إن قتلهم كان خطأً كبيرًا; same meaning (a great sin) in own words."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Killing children for fear of poverty is forbidden; Allah provides for them and for you, and killing them is a great sin.",
+          "after": "Killing children for fear of poverty is prohibited; Allah provides for them and for you, and killing them is a great sin.",
+          "note": "نُهي → 'prohibited' (glossary §5); 'forbidden' is reserved for حرّم."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "017-p05",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "نُهي عن قربان الزنا ودواعيه، إنه كان فاحشة وساء سبيلًا.",
+          "after": "نُهي عن قربان الزنا ودواعيه، لأنه فعل قبيح وطريق سيئ.",
+          "note": "Removed the verse wording إنه كان فاحشة وساء سبيلًا; same meaning in own words, matching so/en (a shameful deed and an evil course)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Coming near adultery and what leads to it is forbidden, because it is a shameful deed and a wicked course to take.",
+          "after": "Coming near adultery and what leads to it is prohibited, because it is a shameful deed and a wicked course to take.",
+          "note": "نُهي → 'prohibited' (glossary §5); 'forbidden' is reserved for حرّم."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "017-p06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "It is forbidden to deal with an orphan's wealth except in the way that is best for them — growing and protecting it — until they reach maturity.",
+          "after": "It is prohibited to deal with an orphan's wealth except in the way that is best for them, by growing and protecting it, until they reach maturity.",
+          "note": "نُهي → 'prohibited' (glossary §5); 'forbidden' is reserved for حرّم. Dashes replaced."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "017-p07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Following conjecture without knowledge is forbidden — verify instead. Hearing, sight and the heart will all be questioned.",
+          "after": "Following conjecture without knowledge is prohibited; one should verify instead. Hearing, sight and the heart will all be questioned.",
+          "note": "نُهي → 'prohibited' (glossary §5); 'forbidden' is reserved for حرّم. The bare imperative after a dash ('— verify instead') is made a clause (بل يتثبت)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "017-p08",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "نُهي عن المشي في الأرض تكبرًا واختيالًا، فلن يخرق الأرض ولن يبلغ الجبال طولًا.",
+          "after": "نُهي عن المشي في الأرض تكبرًا واختيالًا، فالمتكبر لا يقدر على شقّ الأرض بمشيه، ولا يصل إلى ارتفاع الجبال.",
+          "note": "فلن يخرق الأرض ولن يبلغ الجبال طولًا repeated 17:37 with only the pronoun changed; rephrased with the same meaning."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Walking the earth in arrogance and conceit is forbidden; one can neither tear the earth apart nor match the mountains in height.",
+          "after": "Walking the earth in arrogance and conceit is prohibited; one can neither tear the earth apart nor match the mountains in height.",
+          "note": "نُهي → 'prohibited' (glossary §5); 'forbidden' is reserved for حرّم."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

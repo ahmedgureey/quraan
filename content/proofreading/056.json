@@ -1,0 +1,232 @@
+{
+  "surah": 56,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "056-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "056-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu Rabbigiisa weyn ka nasahnaysiiyo wax aan ku habboonayn. al-Sacdi: oo ku ammaan qalbigaaga, carrabkaaga iyo xubnahaaga.",
+          "after": "Nebiga ﷺ waxaa la faray inuu Rabbigiisa weyn ka nasahnaysiiyo wax aan ku habboonayn. Al-Sacdi: oo ku ammaan qalbigaaga, carrabkaaga iyo xubnahaaga.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to declare his Lord, the Most Great, above all that is unfitting. al-Sa'di: and to praise Him with heart, tongue and limbs.",
+          "after": "The Prophet ﷺ is commanded to declare his Lord, the Most Great, above all that is unfitting. Al-Sa'di: and to praise Him with heart, tongue and limbs.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "056-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Haddii Alle doono wuxuu biyaha ka dhigi lahaa milix aan waxba laga faa'iidin; dadka waxaa lagu canaantay inaanay ugu shukrin inuu u soo dejiyey biyo macaan.",
+          "after": "Haddii Alle doonay, wuxuu biyaha ka dhigi lahaa biyo milix ah oo aan laga faa'iidaysan karin; dadka waxaa lagu canaantay inaanay ugu shukrin inuu u soo dejiyey biyo macaan.",
+          "note": "Counterfactual needs \"doonay\" (had willed), not \"doono\"; \"milix\" alone named the salt, not salty water."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "056-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "056-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "056-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "عوتب الناس على جعل شكرهم للنعمة تكذيبًا، قال المختصر والسعدي: ينسبون المطر إلى الأنواء، وقال الميسر: فيه إنكار على من يتهاون بأمر القرآن.",
+          "after": "عوتب الناس على جعل شكرهم للنعمة تكذيبًا. قال المختصر والسعدي: ينسبون المطر إلى الأنواء، وقال الميسر: فيه إنكار على من يتهاون بأمر القرآن.",
+          "note": "Comma before the first attribution replaced by a full stop."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "People are rebuked for making denial their thanks for His provision. al-Mukhtasar and al-Sa'di: they attribute rain to the stars; al-Muyassar: it rebukes those who take the Quran lightly.",
+          "after": "People are rebuked for making denial their way of thanking Allah for His favour. al-Mukhtasar and al-Sa'di: they attribute rain to the stars; al-Muyassar: it rebukes those who take the Quran lightly.",
+          "note": "Arabic النعمة = the favour (as in the title), not \"provision\"; sentence made clearer."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa lagu canaantay inay shukrigooda nimcada ka dhigaan beenin. al-Mukhtasar iyo al-Sacdi: roobka ayay xiddigaha u nisbeeyaan; al-Muyassar: waa canaanta kuwa Qur'aanka fudaydsada.",
+          "after": "Dadka waxaa lagu canaantay inay shukrigooda nimcada ka dhigaan beenin. Al-Mukhtasar iyo al-Sacdi: roobka ayay xiddigaha u nisbeeyaan; al-Muyassar: waa canaanta kuwa Qur'aanka fudaydsada.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "People are rebuked for making denial their way of thanking Allah for His favour. al-Mukhtasar and al-Sa'di: they attribute rain to the stars; al-Muyassar: it rebukes those who take the Quran lightly.",
+          "after": "People are rebuked for making denial their way of thanking Allah for His favour. Al-Mukhtasar and al-Sa'di: they attribute rain to the stars; al-Muyassar: it rebukes those who take the Quran lightly.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "056-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Dadka bidixda waxaa lagu tilmaamay inay ku adkaysan jireen gaalnimo iyo dembi weyn. al-Muyassar: kamana fikirin toobad; al-Sacdi: toobad ma keenin, ka shallaayeenna ma aanay.",
+          "after": "Dadka bidixda waxaa lagu tilmaamay inay ku adkaysan jireen gaalnimo iyo dembi weyn. al-Muyassar: mana niyaysan jirin toobad; al-Sacdi: toobad ma keeni jirin, mana ka shallaayi jirin.",
+          "note": "\"ka shallaayeenna ma aanay\" was broken; tenses aligned with the description of their past state."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka bidixda waxaa lagu tilmaamay inay ku adkaysan jireen gaalnimo iyo dembi weyn. al-Muyassar: mana niyaysan jirin toobad; al-Sacdi: toobad ma keeni jirin, mana ka shallaayi jirin.",
+          "after": "Dadka bidixda waxaa lagu tilmaamay inay ku adkaysan jireen gaalnimo iyo dembi weyn. Al-Muyassar: mana niyaysan jirin toobad; al-Sacdi: toobad ma keeni jirin, mana ka shallaayi jirin.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The companions of the left are described as persisting in disbelief and grave sin. al-Muyassar: with no intention of repenting; al-Sa'di: without repenting or feeling remorse.",
+          "after": "The companions of the left are described as persisting in disbelief and grave sin. Al-Muyassar: with no intention of repenting; al-Sa'di: without repenting or feeling remorse.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Digniin: ku adkaysiga dembiyada waaweyn",
+          "after": "Digniin: ku adkaysiga dambiyada waaweyn",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Dadka bidixda waxaa lagu tilmaamay inay ku adkaysan jireen gaalnimo iyo dembi weyn. Al-Muyassar: mana niyaysan jirin toobad; al-Sacdi: toobad ma keeni jirin, mana ka shallaayi jirin.",
+          "after": "Dadka bidixda waxaa lagu tilmaamay inay ku adkaysan jireen gaalnimo iyo dambi weyn. Al-Muyassar: mana niyaysan jirin toobad; al-Sacdi: toobad ma keeni jirin, mana ka shallaayi jirin.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

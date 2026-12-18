@@ -1,0 +1,203 @@
+{
+  "surah": 48,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "048-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "048-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "أُرسل النبي ﷺ ليؤمن الناس بالله ورسوله ويعظِّموا ويوقِّروا ويسبحوا الله أول النهار وآخره، قال المختصر والسعدي: تعظيم الرسول وتوقيره، وقال الميسر: تعظيم الله.",
+          "after": "أُرسل النبي ﷺ ليؤمن الناس بالله ورسوله ويعظِّموا ويوقِّروا ويسبحوا الله أول النهار وآخره. قال المختصر والسعدي: تعظيم الرسول وتوقيره، وقال الميسر: تعظيم الله.",
+          "note": "Comma before the attributions replaced by a full stop."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa loo soo diray si dadku u rumeeyaan Alle iyo Rasuulkiisa, una weyneeyaan oo u maamuusaan, una tasbiixsadaan Alle subax iyo galab. al-Mukhtasar iyo al-Sacdi: maamuuska iyo weyneyntu waa Rasuulka; al-Muyassar: waa Alle.",
+          "after": "Nebiga ﷺ waxaa loo soo diray si dadku u rumeeyaan Alle iyo Rasuulkiisa, una weyneeyaan oo u maamuusaan, una tasbiixsadaan Alle subax iyo galab. Al-Mukhtasar iyo al-Sacdi: maamuuska iyo weyneyntu waa Rasuulka; al-Muyassar: waa Alle.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was sent so that people believe in Allah and His Messenger, honour and revere, and glorify Allah morning and evening. al-Mukhtasar and al-Sa'di: honouring and revering the Messenger; al-Muyassar: honouring Allah.",
+          "after": "The Prophet ﷺ was sent so that people believe in Allah and His Messenger, honour and revere, and glorify Allah morning and evening. Al-Mukhtasar and al-Sa'di: honouring and revering the Messenger; al-Muyassar: honouring Allah.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "048-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Open scholar question (OPEN_QUESTIONS 048-c02): is nature \"obligation\" appropriate for a teaching drawn from the specific Hudaybiyah pledge, or should it be left null? Text not changed."
+        }
+      ]
+    },
+    {
+      "claimId": "048-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Xudaybiyah, Alle wuxuu qalbiyada mu'miniinta ku dejiyey xasillooni iyo sugnaan, rumayntooda iyo iimaankooduna way kordheen. al-Sacdi: tani waa nimco Alle siiyo addoonkiisa xilliyada imtixaanka adag.",
+          "after": "Xudaybiyah, Alle wuxuu qalbiyada mu'miniinta ku dejiyey xasillooni iyo sugnaan, rumayntooda iyo iimaankooduna way kordheen. Al-Sacdi: tani waa nimco Alle siiyo addoonkiisa xilliyada imtixaanka adag.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "At al-Hudaybiyah Allah sent calm and steadiness down into the believers' hearts, and their conviction and faith increased. al-Sa'di: this is one of Allah's favours to His servant in times of trial.",
+          "after": "At al-Hudaybiyah Allah sent calm and steadiness down into the believers' hearts, and their conviction and faith increased. Al-Sa'di: this is one of Allah's favours to His servant in times of trial.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "048-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "048-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "The hypocrites and polytheists assumed that Allah would not support His religion; they are threatened with punishment and His anger.",
+          "after": "The hypocrites and polytheists assumed that Allah would not support His religion, so Allah threatened them with punishment and His anger.",
+          "note": "Arabic فتوعدهم الله names Allah as the one who threatens; the passive dropped the agent."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "048-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Carabtii reer guuraaga ahayd ee ka hartay inay Nebiga ﷺ la baxaan waxay ku marmarsiyoodeen inay hantidooda iyo ehelkooda ku mashquuleen, waxayna ka codsadeen inuu dambi-dhaaf u weydiiyo; hadalkoodaas se xaqiiqo kuma lahayn qalbiyadooda.",
+          "after": "Carabtii reer guuraaga ahayd ee ka hartay inay Nebiga ﷺ la baxaan waxay marmarsiiyo ka dhigteen inay hantidooda iyo ehelkooda ku mashquuleen, waxayna ka codsadeen inuu dambi-dhaaf u weydiiyo; hadalkoodaas se xaqiiqo kuma lahayn qalbiyadooda.",
+          "note": "\"ku marmarsiyoodeen\" is an unnatural verb form; rephrased."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "The desert Arabs who stayed behind from going out with the Prophet ﷺ excused themselves by being busy with their wealth and families and asked him to seek forgiveness for them, but their words had no reality in their hearts.",
+          "after": "The desert Arabs who stayed behind from going out with the Prophet ﷺ excused themselves on the grounds that they were busy with their wealth and families, and asked him to seek forgiveness for them, but their words had no reality in their hearts.",
+          "note": "\"excused themselves by being busy\" said the excuse was the busyness itself; rephrased."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "048-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

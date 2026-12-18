@@ -1,0 +1,223 @@
+{
+  "surah": 87,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "087-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Aclaa waa suurad Makki ah. Waxay ku bilaabanaysaa amar ah in la nasahiyo magaca Rabbiga Sare ee abuuray, qaddaray oo hanuuniyey. Waxay Nebiga ﷺ u ballanqaadaysaa in Qur'aanka la akhrisiin doono, waxayna faraysaa waanada; qofka Alle ka cabsada ayaa ka faa'iidaysta. Waxay sheegaysaa in uu guulaystay kan naftiisa daahiriya, Rabbigiis xusa oo tukada, waxayna ka digaysaa doorbidka adduunka, iyadoo aakhirada ka khayr badan tahay oo ka waarid badan tahay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Aclaa waa suurad Makki ah. Waxay ku bilaabanaysaa amar ah in la nasahiyo magaca Rabbiga Sare ee abuuray, qaddaray oo hanuuniyey. Waxay Nebiga ﷺ u ballanqaadaysaa in Qur'aanka la akhrisiin doono, waxayna faraysaa inuu dadka waaniyo; qofka Alle ka cabsada ayaa ka faa'iidaysta. Waxay sheegaysaa in uu guulaystay kan naftiisa daahiriya, Rabbigiis xusa oo tukada, waxayna ka digaysaa doorbidka adduunka, iyadoo aakhirada ka khayr badan tahay oo ka waarid badan tahay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "The command is addressed to the Prophet ﷺ (\"تأمره بالتذكير\"); verb clause made explicit."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "سورة الأعلى سورة مكية. تبدأ بالأمر بتنزيه اسم الرب الأعلى الذي خلق وقدّر وهدى، وتعد النبي ﷺ بإقرائه القرآن، وتأمره بالتذكير، وأن من يخشى الله يتعظ، وتخبر بفلاح من تطهّر وذكر ربه وصلّى، وتحذر من إيثار الدنيا والآخرة خير وأبقى. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة الأعلى سورة مكية. تبدأ بالأمر بتنزيه اسم الرب الأعلى الذي خلق وقدّر وهدى، وتعد النبي ﷺ بإقرائه القرآن، وتأمره بالتذكير، وأن من يخشى الله يتعظ، وتخبر بفلاح من تطهّر وذكر ربه وصلّى، وتحذر من إيثار الدنيا مع أن الآخرة أفضل وأدوم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "\"الدنيا والآخرة خير وأبقى\" repeated the verse wording (verse_overlap; open in Phase 12); rephrased with the same meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "087-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu nasahiyo Rabbigiisa sare, isagoo magaciisa ku dhawaaqaya marka uu xusayo. al-Muyassar: in laga nasahiyo shariig iyo nuqsaan; al-Sacdi: Alle wuxuu amrayaa tasbiixdiisa oo ka kooban xuskiisa, cibaadadiisa iyo u khushuucidda weynidiisa.",
+          "after": "Nebiga ﷺ waxaa la faray inuu nasahiyo Rabbigiisa Sare, isagoo magaciisa ku dhawaaqaya marka uu xusayo. Al-Muyassar: in laga nasahiyo shariig iyo nuqsaan; al-Sacdi: Alle wuxuu amrayaa tasbiixdiisa oo ka kooban xuskiisa, cibaadadiisa iyo u khushuucidda weynidiisa.",
+          "note": "Capitalised as in the title (Rabbiga Sare). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to glorify his Most High Lord, uttering His name when remembering Him. al-Muyassar: above any partner or flaw; al-Sa'di: Allah commands His glorification, which includes remembering and worshipping Him and humbling oneself before His majesty.",
+          "after": "The Prophet ﷺ is commanded to glorify his Most High Lord, uttering His name when remembering Him. Al-Muyassar: above any partner or flaw; al-Sa'di: Allah commands His glorification, which includes remembering and worshipping Him and humbling oneself before His majesty.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "087-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Waa guulaystay kan naftiisa ka daahiriya shirkiga iyo dambiyada, Rabbigiisna ku xusa xusyada la sharciyeeyey, salaaddana u tukada sida loo baahan yahay. al-Muyassar: kan naftiisa ka daahiriya akhlaaqda xun, oo salaadda waqtigeeda ku ooga; al-Sacdi: salaaddu waa miisaanka iimaanka.",
+          "after": "Waa guulaystay kan naftiisa ka daahiriya shirkiga iyo dambiyada, Rabbigiisna ku xusa xusyada la sharciyeeyey, salaaddana u ooga sida laga doonayo. Al-Muyassar: kan naftiisa ka daahiriya akhlaaqda xun, oo salaadda waqtigeeda ku ooga; al-Sacdi: salaaddu waa miisaanka iimaanka.",
+          "note": "\"salaadda u tukada\" is unidiomatic; أدى الصلاة بصفتها المطلوبة = performs it in the required manner. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Successful is the one who purifies himself from shirk and sins, remembers his Lord in the ways prescribed, and performs the prayer as required. al-Muyassar: purifies himself of bad character and establishes prayer at its times; al-Sa'di: prayer is the measure of faith.",
+          "after": "Successful is the one who purifies himself from shirk and sins, remembers his Lord in the ways prescribed, and performs the prayer as required. Al-Muyassar: purifies himself of bad character and establishes prayer at its times; al-Sa'di: prayer is the measure of faith.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "087-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu dadka ku waaniyo Qur'aanka, inta waanadu la maqlayo. al-Muyassar: u gaar yeel xusuusinta kan laga rajaynayo; al-Sacdi: mafhuumkeedu waa haddii xusuusintu xumaan kordhinayso ama khayr dhimayso, lama amro.",
+          "after": "Nebiga ﷺ waxaa la faray inuu dadka ku waaniyo Qur'aanka, inta waanadu la maqlayo. Al-Muyassar: xusuusinta waxaa loo gaar yeelay kan laga rajaynayo inuu waantoobo; al-Sacdi: mafhuumkeedu waa haddii xusuusintu xumaan kordhinayso ama khayr dhimayso, lama amro.",
+          "note": "Arabic is passive and descriptive (خُصّ بالتذكير من يرجى منه التذكر), not an imperative; \"taking heed\" was missing. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to admonish people with the Quran as long as the reminder is heard. al-Muyassar: direct reminders to those expected to take heed; al-Sa'di: by implication, if reminding increases evil or reduces good, it is not commanded.",
+          "after": "The Prophet ﷺ is commanded to admonish people with the Quran as long as the reminder is heard. Al-Muyassar: the reminder is directed especially at those expected to take heed; al-Sa'di: by implication, if reminding increases evil or reduces good, it is not commanded.",
+          "note": "Arabic is passive and descriptive (خُصّ), not an imperative. Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "087-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofka Alle ka cabsada ayaa waanada ka faa'iidaysta. al-Sacdi: ka cabsiga Alle iyo ogaanshaha inuu ku abaal marin doono camalkiisa ayaa addoonka ka celiya dambiyada oo ku dadaaliya khayrka.",
+          "after": "Qofka Alle ka cabsada ayaa waanada ka faa'iidaysta. Al-Sacdi: ka cabsiga Alle iyo ogaanshaha inuu ku abaal marin doono camalkiisa ayaa addoonka ka celiya dambiyada oo ku dadaaliya khayrka.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The one who fears Allah takes heed of the reminder, for he is the one who benefits. al-Sa'di: fearing Allah and knowing He will recompense one's deeds keeps the servant from sin and drives him to good.",
+          "after": "The one who fears Allah takes heed of the reminder, for he is the one who benefits. Al-Sa'di: fearing Allah and knowing He will recompense one's deeds keeps the servant from sin and drives him to good.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "087-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadku waxay ka hormariyaan nolosha adduunka aakhirada, iyadoo aakhirada ka khayr badan oo ka waarid badan tahay. al-Sacdi: mu'minka caqliga lihi ma doorto wax liita oo ka dhaafo wax wanaagsan, kumana iibsado raaxo saacad ah murug weligeed ah.",
+          "after": "Dadku waxay ka hormariyaan nolosha adduunka aakhirada, iyadoo aakhirada ka khayr badan oo ka waarid badan tahay. Al-Sacdi: mu'minka caqliga lihi ma doorto wax liita oo ka dhaafo wax wanaagsan, kumana iibsado raaxo saacad ah murug weligeed ah.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "People put the life of this world before the Hereafter, though the Hereafter is better and more lasting. al-Sa'di: the sensible believer does not choose the worse over the better, nor sell an hour's pleasure for lasting grief.",
+          "after": "People put the life of this world before the Hereafter, though the Hereafter is better and more lasting. Al-Sa'di: the sensible believer does not choose the worse over the better, nor sell an hour's pleasure for lasting grief.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

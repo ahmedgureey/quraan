@@ -1,0 +1,221 @@
+{
+  "surah": 20,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "020-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "020-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "020-c02",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "إن الله لغفار لمن تاب وآمن وعمل صالحًا ثم استقام على الحق.",
+          "after": "الله كثير المغفرة لكل من رجع إليه تائبًا، وصدّق به، وأتى بالعمل الصالح، ثم ثبت على الحق.",
+          "note": "Removed the 6-word run of 20:82 (لغفار لمن تاب وآمن وعمل صالحًا ثم); same four conditions and the same promise."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "020-c03",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "نُهي النبي ﷺ عن العجلة بالقرآن قبل أن يُقضى إليه وحيه، وأُمر أن يقول: رب زدني علمًا.",
+          "after": "نُهي النبي ﷺ عن العجلة بالقرآن قبل أن يكتمل نزول الوحي عليه، وأُمر أن يسأل ربه أن يزيده علمًا.",
+          "note": "Quoted supplication رب زدني علمًا and قبل أن يُقضى إليه وحيه (verse wording) turned into reported speech; same meaning, matching so/en."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "020-c04",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أُمر النبي ﷺ بالصبر على ما يقوله المكذبون، والتسبيح بحمد ربه قبل طلوع الشمس وقبل غروبها ومن آناء الليل، وفسّره المختصر والميسر بالصلوات.",
+          "after": "أُمر النبي ﷺ بالصبر على ما يقوله المكذبون، وأن يسبّح ربه حامدًا له قبل شروق الشمس وقبل مغيبها وفي ساعات الليل، وفسّره المختصر والميسر بالصلوات.",
+          "note": "The Arabic repeated a 7-word run of 20:130 (قبل طلوع الشمس وقبل غروبها ومن آناء الليل) and بحمد ربه; rephrased with the same times."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "020-c05",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يأمر أهله بالصلاة ويصطبر عليها، والعاقبة للتقوى.",
+          "after": "أُمر النبي ﷺ أن يأمر أهله بأداء الصلاة وأن يصبر على المداومة عليها، والعاقبة الحسنة لأهل التقوى.",
+          "note": "Followed 20:132 word by word with pronouns changed (يأمر أهله بالصلاة ويصطبر عليها، والعاقبة للتقوى); rephrased, same content."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "020-p01",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "قيل لبني إسرائيل أن يأكلوا من الطيب الذي رزقهم الله ولا يتجاوزوا فيه الحد، وإلا نزل بهم غضب الله، ومن نزل به غضبه فقد هلك.",
+          "after": "طُلب من بني إسرائيل أن يأكلوا من الطيب الذي رزقهم الله ولا يتجاوزوا فيه الحد، وإلا نزل بهم غضب الله، ومن نزل به غضبه فقد هلك.",
+          "note": "قيل لبني إسرائيل أن يأكلوا is not idiomatic (قيل takes direct speech); طُلب من ... أن keeps 'were told'."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "The Children of Israel were told to eat of the good things provided and not transgress in them, or Allah's anger would fall on them — and whoever it falls on is ruined.",
+          "after": "The Children of Israel were told to eat of the good things provided for them and not to transgress in them, or Allah's anger would fall on them; and whoever it falls on is ruined.",
+          "note": "'provided' lacked 'for them'; parallel 'not to'; dash replaced by a semicolon."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "020-p02",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "من أعرض عن ذكر الله — كتابه — عاش عيشة ضيقة، ويُبعث يوم القيامة فاقدًا بصره.",
+          "after": "من أعرض عن ذكر الله (أي كتابه) عاش عيشة ضيقة، ويُبعث يوم القيامة فاقدًا بصره.",
+          "note": "Dashes are not Arabic punctuation; explanatory gloss put in parentheses (أي كتابه)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "020-p03",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "نُهي النبي ﷺ أن يمد عينيه إلى ما متّع الله به أزواجًا منهم زهرة الحياة الدنيا ليفتنهم فيه، ورزق ربه خير وأبقى.",
+          "after": "نُهي النبي ﷺ أن يتطلع بعينيه إلى ما أُعطيه بعض المكذبين من بهجة الحياة الدنيا وزينتها اختبارًا لهم، فما عند ربه من رزق أفضل وأدوم.",
+          "note": "The Arabic reproduced 20:131 almost verbatim (ما متّع الله به أزواجًا منهم زهرة الحياة الدنيا ليفتنهم فيه، ورزق ربه خير وأبقى); rewritten in own words with the same prohibition, the test and the comparison."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is forbidden to look longingly at the worldly splendour given to some deniers as a test; his Lord's provision is better and more lasting.",
+          "after": "The Prophet ﷺ is prohibited from looking longingly at the worldly splendour given to some deniers as a test; his Lord's provision is better and more lasting.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

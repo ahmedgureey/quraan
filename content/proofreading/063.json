@@ -1,0 +1,248 @@
+{
+  "surah": 63,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "063-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Munaafiquun waa suurad Madani ah. Waxay tilmaamaysaa munaafiqiintii Madiina ee iimaanka muujiyey oo gaalnimo qariyey: dhaarahooda beenta ah, muuqaalkooda iyo hadalkooda soo jiidashada leh, iyo erayadoodii ka dhanka ahaa Muslimiinta. Waxay caddaynaysaa in khasnadaha rizqiga iyo sharaftu Alle iska leeyihiin. Waxay ku dhammaanaysaa reebid ah in hantida iyo carruurtu aanay ka mashquulin xuska Alle, iyo amar ah in la bixiyo geerida ka hor. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Munaafiquun waa suurad Madani ah. Waxay tilmaamaysaa munaafiqiintii Madiina ee iimaanka muujiyey oo gaalnimo qariyey: dhaarahooda beenta ah, muuqaalkooda iyo hadalkooda soo jiidashada leh, iyo erayadoodii ka dhanka ahaa muslimiinta. Waxay caddaynaysaa in khasnadaha rizqiga iyo sharafta uu Alle iska leeyahay. Waxay ku dhammaanaysaa reebid ah in hantida iyo carruurtu aanay ka mashquulin xuska Alle, iyo amar ah in la bixiyo geerida ka hor. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Subject–verb agreement (Alle … leeyahay); 'muslimiinta' in lower case (glossary G09)."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "repetition",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "سورة المنافقون سورة مدنية. تصف منافقي المدينة الذين أظهروا الإيمان وأبطنوا الكفر: أيمانهم الكاذبة، وأجسامهم وأقوالهم المعجبة، وأقوالهم ضد المسلمين، وتقرر أن خزائن الرزق والعزة لله، وتختم بالنهي عن الانشغال بالأموال والأولاد عن ذكر الله والأمر بالإنفاق قبل الموت. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة المنافقون سورة مدنية. تصف منافقي المدينة الذين أظهروا الإيمان وأبطنوا الكفر: أيمانهم الكاذبة، وأجسامهم وكلامهم المعجب، وأقوالهم ضد المسلمين. وتقرر أن خزائن الرزق والعزة لله، وتختم بالنهي عن الانشغال بالأموال والأولاد عن ذكر الله والأمر بالإنفاق قبل الموت. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "أقوالهم repeated twice in one list; first replaced by كلامهم; long sentence split."
+        }
+      ]
+    },
+    {
+      "claimId": "063-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay wax ka bixiyaan waxa Alle siiyey inta aan geeridu u imaan, oo uu qofku ka shallayo una rajeeyo in muddo yar dib loogu dhigo si uu sadaqo u bixiyo. al-Sacdi: waxaa ku jira bixinta waajibka ah iyo tan la jeclaysto.",
+          "after": "Mu'miniinta waxaa la faray inay wax ka bixiyaan waxa Alle siiyey inta aan geeridu u imaan, oo uu qofku ka shallayo una rajeeyo in muddo yar dib loogu dhigo si uu sadaqo u bixiyo. Al-Sacdi: waxaa ku jira bixinta waajibka ah iyo tan la jeclaysto.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to spend from what Allah provided before death comes and a person wishes, in regret, for a short respite in order to give charity. al-Sa'di: this includes obligatory and recommended spending.",
+          "after": "Believers are commanded to spend from what Allah provided before death comes and a person wishes, in regret, for a short respite in order to give charity. Al-Sa'di: this includes obligatory and recommended spending.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "063-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": []
+    },
+    {
+      "claimId": "063-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa laga reebay in hantidooda iyo carruurtoodu ka mashquuliyaan xuska Alle; kuwa sidaas yeela ayaa khasaaray. al-Mukhtasar: salaadda iyo waajibaadka kale; al-Muyassar: cibaadada iyo adeecidda Alle.",
+          "after": "Mu'miniinta waxaa laga reebay in hantidooda iyo carruurtoodu ka mashquuliyaan xuska Alle; kuwa sidaas yeela ayaa khasaaray. Al-Mukhtasar: salaadda iyo waajibaadka kale; al-Muyassar: cibaadada iyo adeecidda Alle.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "لا تلهكم أموالكم ولا أولادكم عن ذكر الله",
+          "after": "النهي عن الانشغال بالمال والولد عن ذكر الله",
+          "note": "The title was an eight-word quotation of 63:9; rewritten as a statement of the prohibition, as the Somali and English titles already are."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "grammar"
+          ],
+          "severity": "major",
+          "before": "نُهي المؤمنون أن تشغلهم أموالهم وأولادهم عن ذكر الله، ومن فعل فأولئك هم الخاسرون، قال المختصر: عن الصلاة وغيرها من الفرائض، وقال الميسر: عن عبادة الله وطاعته.",
+          "after": "نُهي المؤمنون أن تشغلهم أموالهم وأولادهم عن ذكر الله، والذين يفعلون ذلك هم الخاسرون، وقال المختصر: عن الصلاة وغيرها من الفرائض، وقال الميسر: عن عبادة الله وطاعته.",
+          "note": "Four-word run of 63:9 rephrased (same meaning and emphasis: those who do so are the losers); و added before the attribution."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are prohibited from letting their wealth and children distract them from remembering Allah; those who do are the losers. al-Mukhtasar: from prayer and other obligations; al-Muyassar: from worshipping and obeying Allah.",
+          "after": "Believers are prohibited from letting their wealth and children distract them from remembering Allah; those who do are the losers. Al-Mukhtasar: from prayer and other obligations; al-Muyassar: from worshipping and obeying Allah.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "ar",
+          "field": "title",
+          "note": "Phase 12 open verse_wording issues (title 63:9 quotation; explanation 4-word run) resolved by rephrasing; reviewer to confirm."
+        }
+      ]
+    },
+    {
+      "claimId": "063-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Munaafiqiintu waxay ku markhaati furi jireen afkooda inuu Nebigu ﷺ Rasuul yahay, Allena wuxuu markhaati ka yahay inay been sheegayaan sheegashadooda; dhaarahooda waxay ka dhigteen gaashaan, dadkana jidka Alle ayay ka celiyeen.",
+          "after": "Munaafiqiintu waxay ku markhaati furi jireen afkooda inuu Nebigu ﷺ yahay Rasuulka Alle, Allena wuxuu markhaati ka yahay inay been sheegayaan sheegashadooda; dhaarahooda waxay ka dhigteen gaashaan, dadkana jidka Alle ayay ka celiyeen.",
+          "note": "Arabic رسول الله = the Messenger of Allah ('Alle' was missing)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "كان المنافقون يشهدون بألسنتهم أن النبي ﷺ رسول الله، والله يشهد إنهم لكاذبون في دعواهم، واتخذوا أيمانهم جنة وصدوا عن سبيل الله.",
+          "after": "كان المنافقون يشهدون بألسنتهم أن النبي ﷺ رسول الله، والله يشهد إنهم لكاذبون في دعواهم، واتخذوا أيمانهم وقاية يصرفون بها الناس عن طريق الله.",
+          "note": "Wording stayed very close to 63:2 (oaths as a shield, turned from Allah's path); rephrased in reported wording with the same meaning, matching so/en ('turned people')."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "terminology",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "The hypocrites testified with their tongues that the Prophet ﷺ is Allah's messenger, and Allah testifies that they lie in their claim; they used their oaths as a shield and turned people from Allah's way.",
+          "after": "The hypocrites testified with their tongues that the Prophet ﷺ is the Messenger of Allah, and Allah testifies that they lie in their claim. They used their oaths as a shield and turned people from Allah's way.",
+          "note": "Refers to Muhammad ﷺ: 'the Messenger of Allah' with capital M; 37-word sentence split."
+        }
+      ]
+    },
+    {
+      "claimId": "063-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Munaafiqiinta jidhkoodu wuu soo jiidan jiray, hadalkoodana waa la dhegaysan jiray, laakiin waxay ahaayeen sida qoryo darbi ku tiirsan. al-Sacdi: wax akhlaaq fiican iyo hanuun ah gadaashooda ma jirin.",
+          "after": "Munaafiqiinta jidhkoodu wuu soo jiidan jiray, hadalkoodana waa la dhegaysan jiray, laakiin waxay ahaayeen sida qoryo darbi ku tiirsan. Al-Sacdi: wax akhlaaq fiican iyo hanuun ah gadaashooda ma jirin.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "كانت أجسام المنافقين تعجب وأقوالهم تُسمع، وهم كأنهم خشب مسندة، وقال السعدي: ليس وراء ذلك من الأخلاق الفاضلة والهدى الصالح شيء.",
+          "after": "كانت أجسام المنافقين تُعجب الناظر وأقوالهم تُسمع، وهم كأنهم خشب مسندة، وقال السعدي: ليس وراء ذلك من الأخلاق الفاضلة والهدى الصالح شيء.",
+          "note": "تعجب without an object could be misread as تَعجَب (they wonder); object and damma added."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The hypocrites' bodies impressed and their words were listened to, yet they were like propped-up timber. al-Sa'di: behind it there was no virtuous character or right guidance.",
+          "after": "The hypocrites' bodies impressed and their words were listened to, yet they were like propped-up timber. Al-Sa'di: behind it there was no virtuous character or right guidance.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    }
+  ]
+}

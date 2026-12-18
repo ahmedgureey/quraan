@@ -1,0 +1,286 @@
+{
+  "surah": 21,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "021-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Anbiyaa' waa suurad Makki ah. Waxay ku bilaabanaysaa in xisaabtii dadka soo dhowaatay iyagoo ka mashquulsan. Waxay sheegaysaa in rasuul kasta loo waxyooday in aan Alle mooyee ilaah kale jirin, waxayna soo koobaysaa qisooyinka nebiyo badan: Muuse, Ibraahiim, Luud, Nuux, Daa'uud, Sulaymaan, Ayuub, Yuunus, Zakariyaa iyo Maryam. Waxay ku dhammaanaysaa in Nebiga ﷺ loo soo diray naxariis. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Anbiyaa' waa suurad Makki ah. Waxay ku bilaabanaysaa in xisaabtii dadka soo dhowaatay iyagoo ka gaflan. Waxay sheegaysaa in rasuul kasta loo waxyooday in aan Alle mooyee ilaah kale jirin, waxayna soo koobaysaa qisooyinka nebiyo badan: Muuse, Ibraahiim, Luud, Nuux, Daa'uud, Sulaymaan, Ayuub, Yuunus, Zakariyaa iyo Maryam. Waxay ku dhammaanaysaa in Nebiga ﷺ loo soo diray naxariis. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "غفلة = heedlessness ('ka gaflan'), not 'busy' (mashquulsan)."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الأنبياء سورة مكية. تبدأ باقتراب حساب الناس وهم في غفلة، وتبيّن أن كل رسول أوحي إليه أن لا معبود بحق إلا الله، وتعرض قصص أنبياء كثيرين: موسى وإبراهيم ولوط ونوح وداود وسليمان وأيوب ويونس وزكريا ومريم، وتختم بأن النبي ﷺ أُرسل رحمة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة الأنبياء سورة مكية. تبدأ باقتراب حساب الناس وهم في غفلة، وتبيّن أن كل رسول أُوحي إليه أن لا معبود بحق إلا الله، وتعرض قصص أنبياء كثيرين: موسى وإبراهيم ولوط ونوح وداود وسليمان وأيوب ويونس وزكريا ومريم، وتختم بأن النبي ﷺ أُرسل رحمة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "Passive أوحي marked أُوحي (otherwise readable as active أَوحى)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Al-Anbiya' is a Makkan Surah. It opens with the nearness of people's reckoning while they are heedless, states that every messenger was inspired that there is no god but Allah, and recounts many prophets: Moses, Abraham, Lot, Noah, David, Solomon, Job, Jonah, Zechariah and Mary. It closes by stating that the Prophet ﷺ was sent as a mercy. The selected teachings are not a complete list.",
+          "after": "Al-Anbiya' is a Makkan Surah. It opens with the nearness of people's reckoning while they are heedless, states that it was revealed to every messenger that there is no god but Allah, and recounts many prophets: Moses, Abraham, Lot, Noah, David, Solomon, Job, Jonah, Zechariah and Mary. It closes by stating that the Prophet ﷺ was sent as a mercy. The selected teachings are not a complete list.",
+          "note": "أُوحي = revealed (G15 revelation); 'inspired' is weaker."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "text",
+          "note": "The list introduced as 'many prophets' (أنبياء كثيرين) ends with Mary (مريم), which can be read as counting her among the prophets, a disputed point. Not changed; scholar to decide whether to word it as 'the stories of many prophets and of Mary'."
+        }
+      ]
+    },
+    {
+      "claimId": "021-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Diinta nebiyada oo dhan waa mid: tawxiid. Alle wuxuu dadka u sheegay inuu yahay Rabbigood, oo ay keligiis caabudaan; rasuul kasta waxaa loo waxyooday isla farriintaas.",
+          "after": "Diinta nebiyada oo dhan waa mid: tawxiid. Alle waa Rabbiga dadka, waana inay Isaga keligiis caabudaan; rasuul kasta waxaa loo waxyooday inaanu jirin ilaah xaq lagu caabudo oo aan Alle ahayn.",
+          "note": "فاعبدوه is a command (item: obligation); 'oo ay keligiis caabudaan' read as a description. 'isla farriintaas' replaced by the content the Arabic states (لا معبود بحق إلا الله)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "The religion of all the prophets is one: the oneness of Allah (tawheed). Allah is your Lord, so worship Him alone; every messenger was inspired with this same message.",
+          "after": "The religion of all the prophets is one: the oneness of Allah (tawheed). Allah is your Lord, so worship Him alone; it was revealed to every messenger that there is no god worthy of worship but Allah.",
+          "note": "'inspired with this same message' replaced by the content the Arabic states (لا معبود بحق إلا الله); أُوحي = revealed."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "021-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Nolosha waa imtixaan",
+          "after": "Noloshu waa imtixaan",
+          "note": "Subject form 'Noloshu' (subject marker) before 'waa'."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "021-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Ayuub wuxuu Rabbigiis baryay markii dhibi ku dhacday, Alle wuu ka aqbalay oo dhibkii ka qaaday. al-Mukhtasar wuxuu sheegay in taasi xusuusin u tahay caabid kasta si uu u samro sida Ayuub u samray.",
+          "after": "Ayuub wuxuu Rabbigiis baryay markii dhib ku dhacay, Alle ducadiisa wuu aqbalay oo dhibkii ka qaaday. Al-Mukhtasar wuxuu sheegay in taasi xusuusin u tahay caabid kasta si uu u samro sida Ayuub u samray.",
+          "note": "'dhibi ku dhacday' → 'dhib ku dhacay' (masculine); 'wuu ka aqbalay' → 'ducadiisa wuu aqbalay' (استجاب له); sentence-initial 'Al-Mukhtasar' capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "021-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Yuunus wuxuu Alle ku baryay mugdiyada dhexdooda isagoo qiranaya gefkiisa; Alle wuu ka aqbalay oo ka badbaadiyey murugadii. Sidaas oo kale ayuu Alle u badbaadiyaa mu'miniinta.",
+          "after": "Yuunus wuxuu Alle ku baryay mugdiyada dhexdooda isagoo qiranaya gefkiisa; Alle ducadiisa wuu aqbalay oo ka badbaadiyey murugadii. Sidaas oo kale ayuu Alle u badbaadiyaa mu'miniinta.",
+          "note": "'wuu ka aqbalay' → 'ducadiisa wuu aqbalay' (استجاب له)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "021-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "021-c06",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يقول للناس إن إلههم إله واحد، فأسلموا له.",
+          "after": "أُمر النبي ﷺ أن يقول للناس إن إلههم إله واحد، فليُسلموا له.",
+          "note": "فأسلموا له switched to a direct second-person imperative inside reported speech (and echoed the verse); فليُسلموا له keeps the same command in third person, matching so/en."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "021-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Xisaabtii dadka way soo dhowaatay, iyaguna way mashquulsan yihiin oo aakhirada ka jeedsan yihiin.",
+          "after": "Alle wuxuu sheegay in waqtiga xisaabta dadku soo dhowaaday, iyagoo adduunka ku mashquulsan oo aakhirada ka jeedsan.",
+          "note": "Somali dropped the attribution (أخبر الله) and 'busy with this world' (انشغالهم بالدنيا)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "People's reckoning has drawn near while they are heedless, turning away from the Hereafter.",
+          "after": "Allah has told that the time of people's reckoning has drawn near while they are busy with this world and turning away from the Hereafter.",
+          "note": "English dropped the attribution (أخبر الله) and rendered انشغالهم بالدنيا as 'heedless'."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "021-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Insaanka waxaa lagu abuuray degdeg; mushrikiintu waxay degdegsiin jireen cadaabka. Alle wuxuu sheegay inuu tusi doono, hana degdegsiinin.",
+          "after": "Insaanka waxaa lagu abuuray degdeg; mushrikiintu waxay degdegsiin jireen cadaabka. Alle wuxuu sheegay inuu tusi doono, sidaas darteed yeyan degdegsiinin.",
+          "note": "'hana degdegsiinin' is a second-person imperative; the Arabic (فلا يستعجلوه) is third person: 'yeyan degdegsiinin'."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "021-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "021-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

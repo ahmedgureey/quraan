@@ -1,0 +1,221 @@
+{
+  "surah": 66,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "066-overview",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "سورة التحريم سورة مدنية. تبدأ بحادثة في بيت النبي ﷺ تختلف التفاسير في تفصيلها، وأن الله شرع تحلة الأيمان، وتأمر المؤمنين بوقاية أنفسهم وأهليهم من النار وبالتوبة النصوح، وتختم بأمثلة: امرأتي نوح ولوط، وامرأة فرعون، ومريم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة التحريم سورة مدنية. تبدأ بحادثة في بيت النبي ﷺ تختلف التفاسير في تفصيلها، وتبين أن الله شرع تحلة الأيمان، وتأمر المؤمنين بوقاية أنفسهم وأهليهم من النار وبالتوبة النصوح، وتختم بأمثلة: امرأتي نوح ولوط، وامرأة فرعون، ومريم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "«تبدأ بحادثة… وأن الله شرع» lacked a governing verb for the أنّ clause; تبين added (as 'states that' in the English)."
+        }
+      ]
+    },
+    {
+      "claimId": "066-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay naftooda iyo qoysaskooda ka ilaaliyaan Naar dadka iyo dhagxaanta lagu shido. al-Muyassar iyo al-Sacdi: in la fuliyo amarka Alle laguna dhowro reebabkiisa, qoyskana lagu ilaaliyo waxa naftu lagu ilaaliyo.",
+          "after": "Mu'miniinta waxaa la faray inay naftooda iyo qoysaskooda ka ilaaliyaan Naar dadka iyo dhagxaanta lagu shido. Al-Muyassar iyo al-Sacdi: in la fuliyo amarka Alle laguna dhowro reebabkiisa, qoyskana lagu ilaaliyo waxa naftu lagu ilaaliyo.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "grammar"
+          ],
+          "severity": "major",
+          "before": "أُمر المؤمنون أن يقوا أنفسهم وأهليهم نارًا وقودها الناس والحجارة، قال الميسر والسعدي: بامتثال أمر الله واجتناب نهيه، وحفظ الأهل بما تُحفظ به النفس.",
+          "after": "أُمر المؤمنون أن يقوا أنفسهم وأهليهم من نار تشتعل بالناس والحجارة، وقال الميسر والسعدي: بامتثال أمر الله واجتناب نهيه، وحفظ الأهل بما تُحفظ به النفس.",
+          "note": "Four-word run of 66:6 rephrased (a Fire kindled with people and stones); meaning unchanged; و added before the attribution."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to protect themselves and their families from a Fire fuelled by people and stones. al-Muyassar and al-Sa'di: by obeying Allah's commands and avoiding what He forbids, and guarding the family the same way.",
+          "after": "Believers are commanded to protect themselves and their families from a Fire fuelled by people and stones. Al-Muyassar and al-Sa'di: by obeying Allah's commands and avoiding what He forbids, and guarding the family the same way.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open verse_wording issue (66:6) resolved by rephrasing; reviewer to confirm."
+        }
+      ]
+    },
+    {
+      "claimId": "066-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay Alle ugu toobad keenaan toobad daacad ah, iyadoo la rajaynayo in xumaatooda la tirtiro oo Jannada la geliyo. al-Muyassar: noqosho aan caasinimo ka dambayn.",
+          "after": "Mu'miniinta waxaa la faray inay Alle ugu toobad keenaan toobad daacad ah, iyadoo la rajaynayo in xumaatooda la tirtiro oo Jannada la geliyo. Al-Muyassar: noqosho aan caasinimo ka dambayn.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "diacritics"
+          ],
+          "severity": "major",
+          "before": "أُمر المؤمنون بالتوبة إلى الله توبة نصوحًا، عسى أن تُكفّر سيئاتهم ويدخلوا الجنة، وقال الميسر: رجوعًا لا معصية بعده.",
+          "after": "أُمر المؤمنون بأن يرجعوا إلى الله بتوبة صادقة، عسى أن تُكفّر سيئاتهم ويدخلوا الجنة، وقال الميسر: رجوعا لا معصية بعده.",
+          "note": "Four-word run of 66:8 rephrased (return to Allah with sincere repentance); decorative tanwin removed."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to turn to Allah in sincere repentance, in hope that their misdeeds are removed and they enter Paradise. al-Muyassar: a return after which there is no disobedience.",
+          "after": "Believers are commanded to turn to Allah in sincere repentance, in hope that their misdeeds are removed and they enter Paradise. Al-Muyassar: a return after which there is no disobedience.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open verse_wording issue (66:8) resolved by rephrasing; reviewer to confirm."
+        }
+      ]
+    },
+    {
+      "claimId": "066-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu mu'miniinta tusaale ugu soo qaatay haweeneydii Fircoon, oo weydiisatay guri Jannada ah iyo inay ka badbaado Fircoon iyo camalkiisa, iyo Maryan oo xifdisay sharafteeda, rumaysay ereyada Rabbigeed, adeecdayna. al-Mukhtasar iyo al-Muyassar: xidhiidhka ay gaalada la lahaayeen waxba uma dhimin inta ay toosnaayeen.",
+          "after": "Alle wuxuu mu'miniinta tusaale ugu soo qaatay haweeneydii Fircoon, oo weydiisatay guri Jannada ah iyo inay ka badbaado Fircoon iyo camalkiisa, iyo Maryan oo xifdisay sharafteeda, rumaysay ereyada Rabbigeed, adeecdayna. Al-Mukhtasar iyo al-Muyassar: xidhiidhka ay gaalada la lahaayeen waxba uma dhimin inta ay toosnaayeen.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "ضرب الله مثلًا للمؤمنين امرأة فرعون التي سألت بيتًا في الجنة والنجاة من فرعون وعمله، ومريم التي أحصنت فرجها وصدقت بكلمات ربها وكانت من القانتين، قال المختصر والميسر: صلتهم بالكافرين لا تضرهم ما داموا مستقيمين.",
+          "after": "ضرب الله مثلًا للمؤمنين امرأة فرعون التي سألت بيتًا في الجنة والنجاة من فرعون وعمله، ومريم التي حفظت عفتها وآمنت بكلمات ربها وكانت مطيعة لربها. وقال المختصر والميسر: صلتهم بالكافرين لا تضرهم ما داموا مستقيمين.",
+          "note": "The description of Maryam repeated three-word runs of 66:12 back to back; rephrased with the same meaning (guarded her chastity, believed her Lord's words, was devoutly obedient); long sentence split."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah gives believers the example of Pharaoh's wife, who asked for a house in Paradise and rescue from Pharaoh and his deeds, and of Mary, who guarded her chastity, believed her Lord's words and was devout. al-Mukhtasar and al-Muyassar: their ties to disbelievers did not harm them as long as they stayed upright.",
+          "after": "Allah gives believers the example of Pharaoh's wife, who asked for a house in Paradise and rescue from Pharaoh and his deeds, and of Mary, who guarded her chastity, believed her Lord's words and was devout. Al-Mukhtasar and al-Muyassar: their ties to disbelievers did not harm them as long as they stayed upright.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "066-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Haweenkii Nuux iyo Luud waxay ahaayeen xaasaska laba addoon oo wanaagsan, laakiin diinta ayay ku khiyaameen, xidhiidhkaasina waxba uma tarin. al-Sacdi: xidhiidhka gaalka iyo mu'minku gaalka waxba uma taro.",
+          "after": "Haweenkii Nuux iyo Luud waxay ahaayeen xaasaska laba addoon oo wanaagsan, laakiin diinta ayay ku khiyaameen, xidhiidhkaasina waxba uma tarin. Al-Sacdi: xidhiidhka gaalka iyo mu'minku gaalka waxba uma taro.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The wives of Noah and Lot were married to two righteous servants but betrayed them in religion, and that bond did not help them. al-Sa'di: a disbeliever's tie to a believer brings him no benefit.",
+          "after": "The wives of Noah and Lot were married to two righteous servants but betrayed them in religion, and that bond did not help them. Al-Sa'di: a disbeliever's tie to a believer brings him no benefit.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    }
+  ]
+}

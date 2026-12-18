@@ -308,14 +308,15 @@ The validator (`lib/data/validators/surah_validator.dart`) is pure Dart: the CLI
 | `TRANSLATION_STATUS` | error · warning | status above `not_translated` while text is missing in that language (error); `not_translated` although every text is present (warning) |
 | `TRANSLATION_SOURCE_CHANGED` | warning (`translated`, dev) · error (reviewed, production) | the language's `sourceHash` ≠ the current canonical hash: the Arabic changed after translation or review |
 | `TRANSLATION_ROLE` | error | a language history step recorded by a role that may not set that status, or resulting in `not_translated` |
-| `TEXT_INTEGRITY` | error | Arabic text without Arabic letters or with Latin words; Arabic-script words (other than ﷺ) in Somali or English; replacement or bidi control characters (direction comes from the locale, never from hand-reversed text) |
+| `TEXT_INTEGRITY` | error | Arabic text without Arabic letters or with Latin words; Arabic-script words (other than ﷺ) in Somali or English; replacement, bidi control, other control (C0/C1) or zero-width characters (direction comes from the locale, never from hand-reversed text; control and zero-width characters added in Phase 13) |
 | `UNTRANSLATED_TEXT` | error (copied from the Arabic) · warning (Somali identical to English) | a value copied from another language |
+| `TEXT_TYPOGRAPHY` | warning | Phase 13: leading/trailing or double spaces, a space before punctuation, unbalanced parentheses, Latin `,` `;` `?` in Arabic (use ، ؛ ؟), Arabic-Indic digits in Arabic text (references use 0–9), Somali or English text starting with a lower-case letter |
 | `INVALID_LOCALIZATION_KEY` | error | a LocalizedText key other than `so`, `ar`, `en` |
 | `DUPLICATE_CONTENT` | warning | identical explanation (per language, normalised) used twice anywhere, or the same title twice in one Surah (Phase 11). Differently worded repetition is a reviewer judgement |
 
 ### 7.1 Audit records (Phase 11, not app data)
 
-`content/audit/claims/NNN.json`, one per Surah, outside `assets/` (never bundled): `surah`, `auditDate`, `auditor` (must state AI and "not a human" review), `contentVersionAudited`, `contentVersionAfter`, `canonicalHashAfter` (the file's `contentVersion` must equal `contentVersionAfter`, or be higher with the Arabic unchanged, i.e. the same canonical hash: only translations changed since the audit), `claims[]` and `surahFindings`. Each claim: `claimId` (`NNN-overview` or a teaching ID), `section`, `original` (the pre-audit wording), `references[]` (one per original reference: `sourceId`, `cited`, `location` read, `result` ∈ verified / partially_verified / unsupported / source_unavailable / incorrect_reference, `evidence` paraphrase), `additionalSourcesChecked`, `classification`, `context`, `repetition`, `result` (verified / partially_verified / unsupported / incorrect_reference, before correction), `correction` (`action`, `problem`, `evidence`, `changedFields`, `after`), `scholarQuestion`, `notes`. `scripts/content_audit.dart` (`lib/data/validators/content_audit.dart`) checks them against the Surah files and generates CONTENT_VERIFICATION_MATRIX.md, CONTENT_CLAIM_AUDIT.md, CONTENT_CORRECTIONS_LOG.md and `reports/audit/`. These records never change a verification status.
+`content/audit/claims/NNN.json`, one per Surah, outside `assets/` (never bundled): `surah`, `auditDate`, `auditor` (must state AI and "not a human" review), `contentVersionAudited`, `contentVersionAfter`, `canonicalHashAfter` (the file's `contentVersion` must equal `contentVersionAfter`, or be higher with the Arabic unchanged, i.e. the same canonical hash: only translations changed since the audit; or with Arabic edits recorded in a Phase 13 proofreading record, §7.3, whose reversal gives the audited hash), `claims[]` and `surahFindings`. Each claim: `claimId` (`NNN-overview` or a teaching ID), `section`, `original` (the pre-audit wording), `references[]` (one per original reference: `sourceId`, `cited`, `location` read, `result` ∈ verified / partially_verified / unsupported / source_unavailable / incorrect_reference, `evidence` paraphrase), `additionalSourcesChecked`, `classification`, `context`, `repetition`, `result` (verified / partially_verified / unsupported / incorrect_reference, before correction), `correction` (`action`, `problem`, `evidence`, `changedFields`, `after`), `scholarQuestion`, `notes`. `scripts/content_audit.dart` (`lib/data/validators/content_audit.dart`) checks them against the Surah files and generates CONTENT_VERIFICATION_MATRIX.md, CONTENT_CLAIM_AUDIT.md, CONTENT_CORRECTIONS_LOG.md and `reports/audit/`. These records never change a verification status.
 
 ### 7.2 Translation review records (Phase 12, not app data)
 
@@ -348,11 +349,34 @@ Arabic meaning problems may only be `open`: the Arabic is canonical and changes 
 `scripts/translation_review.dart` (`lib/data/validators/translation_review.dart`):
 - checks that every claim has an item;
 - checks that each `result` agrees with its issues;
-- checks that the last `after` of each field is still the text in the file;
+- checks that the last `after` of each field is still the text in the file, or the text before Phase 13 proofreading edited that field (§7.3);
 - generates TRANSLATION_VERIFICATION_MATRIX.md, TRANSLATION_ISSUES_LOG.md and `reports/translation/`;
 - lists glossary forms to avoid (`content/translation/glossary.json`).
 
 These records never change a translation status.
+
+### 7.3 Proofreading records (Phase 13, not app data)
+
+`content/proofreading/NNN.json`, one per Surah, outside `assets/`.
+
+**Top-level fields:**
+- `surah`, `reviewDate`;
+- `reviewer`: must state AI and "not a human" review;
+- `status`: one value per track, from `pending`, `in_progress`, `corrected`, `language_reviewed`, `meaning_reviewed`, `approved`:
+  - `so`, `ar`, `en`: proofreading of each language;
+  - `crossLanguage`: the semantic comparison of the three languages;
+  - `languageReview`: qualified (human) language review;
+  - `meaningReview`: religious meaning review (human).
+  An AI pass may set the first four tracks to at most `corrected` (pass finished, its corrections applied) and must leave the two human tracks `pending`. Any higher value needs a `humanReview.<track>` entry with a real reviewer ID (`R-NN`) and date; Phase 13 never writes one. This status is separate from, and never changes, `verification.status` or `verification.translations`;
+- `items[]`: one per claim.
+
+**Each item:**
+- `claimId`;
+- `result`: `so` / `ar` / `en`: `ok` or `corrected`; `crossLanguage`: `consistent` or `open`;
+- `edits[]`: `language`, `field` (`text` / `title` / `explanation`), `types` (grammar, spelling, punctuation, capitalization, word_choice, sentence_structure, readability, repetition, terminology, consistency, diacritics, hamza, digits, verse_wording), `severity` (`major` / `minor`), the complete field text `before` and `after`, and a `note`. Several edits of one field must form a chain; the first `before` is the text before Phase 13 and the last `after` is the text in the file;
+- `findings[]`: problems left for a person: `kind` (`linguistic`, `semantic`, `religious`), `language` (so / ar / en / all), optional `field`, `note`.
+
+`scripts/proofreading.dart` (`lib/data/validators/proofreading.dart`) checks the records against the Surah files and generates LANGUAGE_CORRECTIONS_LOG.md and `reports/proofreading/`. The first `before` of each edited field is the baseline that the Phase 11 audit check (Arabic hash) and the Phase 12 translation check use, so edits made in Phase 13 do not break those earlier records.
 
 > Automated validation checks structural integrity only. It **does not replace** human verification against the Tafsir sources by a qualified reviewer.
 

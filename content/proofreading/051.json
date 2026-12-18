@@ -1,0 +1,281 @@
+{
+  "surah": 51,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "051-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "051-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa la faray inay ka cararaan ciqaabta Alle una cararaan abaalkiisa, iyagoo adeeca oo aan caasiyin. al-Sacdi: waa ka cararidda waxa Alle neceb yahay una cararidda waxa uu jecel yahay, jahli ilaa cilmi, caasinimo ilaa adeec.",
+          "after": "Dadka waxaa la faray inay ka cararaan ciqaabta Alle una cararaan abaalkiisa, iyagoo adeeca oo aan caasiyin. Al-Sacdi: waa ka cararidda waxa Alle neceb yahay una cararidda waxa uu jecel yahay, jahli ilaa cilmi, caasinimo ilaa adeec.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "People are commanded to flee from Allah's punishment to His reward by obeying Him and not disobeying Him. al-Sa'di: fleeing from what Allah dislikes to what He loves — from ignorance to knowledge, from sin to obedience.",
+          "after": "People are commanded to flee from Allah's punishment to His reward by obeying Him and not disobeying Him. Al-Sa'di: fleeing from what Allah dislikes to what He loves — from ignorance to knowledge, from sin to obedience.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "051-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle jinniga iyo insiga wuxuu u abuuray inay isaga keligiis caabudaan. al-Sacdi: cibaadadu waxay ka kooban tahay aqoonta Alle, jacaylkiisa iyo u noqoshadiisa.",
+          "after": "Alle jinniga iyo insiga wuxuu u abuuray inay isaga keligiis caabudaan. Al-Sacdi: cibaadadu waxay ka kooban tahay aqoonta Alle, jacaylkiisa iyo u noqoshadiisa.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah created jinn and humans to worship Him alone. al-Sa'di: worship includes knowing Him, loving Him and turning to Him.",
+          "after": "Allah created jinn and humans to worship Him alone. Al-Sa'di: worship includes knowing Him, loving Him and turning to Him.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "051-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa wanaagga fala waxaa lagu ammaanay inay habeenkii wax yar seexdaan oo tukadaan, waaberiga ka horna Alle dambi-dhaaf weydiistaan. al-Sacdi: dambi-dhaaf weydiisiga waaberiga ka hor wuxuu leeyahay fadli gaar ah.",
+          "after": "Kuwa wanaagga fala waxaa lagu ammaanay inay habeenkii wax yar seexdaan oo tukadaan, waaberiga ka horna Alle dambi-dhaaf weydiistaan. Al-Sacdi: dambi-dhaaf weydiisiga waaberiga ka hor wuxuu leeyahay fadli gaar ah.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The doers of good are praised for sleeping little at night and praying, and for seeking forgiveness before dawn. al-Sa'di: seeking forgiveness before dawn has a special merit.",
+          "after": "The doers of good are praised for sleeping little at night and praying, and for seeking forgiveness before dawn. Al-Sa'di: seeking forgiveness before dawn has a special merit.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "051-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "جعل المحسنون في أموالهم نصيبًا للمحتاج الذي يسأل وللمحتاج الذي لا يسأل، قال المختصر: يتطوعون به، وقال الميسر والسعدي: منه واجب ومنه مستحب.",
+          "after": "جعل المحسنون في أموالهم نصيبًا للمحتاج الذي يسأل وللمحتاج الذي لا يسأل. قال المختصر: يتطوعون به، وقال الميسر والسعدي: منه واجب ومنه مستحب.",
+          "note": "Comma before the attributions replaced by a full stop."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa wanaagga fala hantidooda waxay qayb u yeelaan baahane weydiista iyo baahane aan weydiisan. al-Mukhtasar: waa wax ay iskood u bixiyaan; al-Muyassar iyo al-Sacdi: qaar waa waajib, qaarna waa la jecel yahay.",
+          "after": "Kuwa wanaagga fala hantidooda waxay qayb u yeelaan baahane weydiista iyo baahane aan weydiisan. Al-Mukhtasar: waa wax ay iskood u bixiyaan; al-Muyassar iyo al-Sacdi: qaar waa waajib, qaarna waa la jecel yahay.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The doers of good set aside in their wealth a share for the needy who ask and the needy who do not. al-Mukhtasar: they give it voluntarily; al-Muyassar and al-Sa'di: some of it is obligatory and some recommended.",
+          "after": "The doers of good set aside in their wealth a share for the needy who ask and the needy who do not. Al-Mukhtasar: they give it voluntarily; al-Muyassar and al-Sa'di: some of it is obligatory and some recommended.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Open scholar question (OPEN_QUESTIONS 051-c04): the sources differ on whether this right is voluntary or partly obligatory; scholar to confirm that the neutral wording is acceptable. The difference is kept as stated in all three languages."
+        }
+      ]
+    },
+    {
+      "claimId": "051-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "051-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "051-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa laga reebay inay Alle la yeelaan ilaah kale oo ay caabudaan. al-Sacdi: tani waa asalka u cararidda Alle.",
+          "after": "Dadka waxaa laga reebay inay Alle la yeelaan ilaah kale oo ay caabudaan. Al-Sacdi: tani waa asalka u cararidda Alle.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "People are forbidden to set up another object of worship with Allah. al-Sa'di: this is the root of fleeing to Allah.",
+          "after": "People are forbidden to set up another object of worship with Allah. Al-Sa'di: this is the root of fleeing to Allah.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "051-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "لُعن الخرّاصون الذين قالوا في القرآن والنبي ﷺ بالظن، وقال السعدي: الذين يقولون على الله ما لا يعلمون.",
+          "after": "لُعن الخرّاصون الذين قالوا في القرآن والنبي ﷺ بالظن، وقال السعدي: هم الذين يتكلمون في شأن الله بلا علم.",
+          "note": "al-Sa'di's gloss repeated a 4-word verse formula (saying about Allah what one does not know); rephrased."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Beenaalayaashii mala ku hadlay ee wax ka sheegay Qur'aanka iyo Nebiga ﷺ waa la habaaray. al-Sacdi: waa kuwa Alle ka sheega wax aanay aqoon.",
+          "after": "Beenaalayaashii mala ku hadlay ee wax ka sheegay Qur'aanka iyo Nebiga ﷺ waa la habaaray. Al-Sacdi: waa kuwa Alle ka sheega wax aanay aqoon.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The conjecturing liars who spoke about the Quran and the Prophet ﷺ are cursed. al-Sa'di: those who say about Allah what they do not know.",
+          "after": "The conjecturing liars who spoke about the Quran and the Prophet ﷺ are cursed. Al-Sa'di: those who say about Allah what they do not know.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

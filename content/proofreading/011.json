@@ -1,0 +1,286 @@
+{
+  "surah": 11,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "011-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "011-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa la faray inay Rabbigood dambi-dhaaf weyddiistaan kadibna toobad ugu laabtaan; wuxuu adduunka ku siinayaa nolol wanaagsan ilaa ajalkoodu ka dhammaado, qof kasta oo wanaag sameeyana abaalka camalkiisa ayuu siinayaa.",
+          "after": "Dadka waxaa la faray inay Rabbigood dambi-dhaaf weyddiistaan, kadibna toobad ugu laabtaan; markaas wuxuu adduunka ku siinayaa nolol wanaagsan ilaa ajalkoodu ka dhammaado, qof kasta oo wanaag sameeyana abaalka camalkiisa ayuu siinayaa.",
+          "note": "The Arabic links the good life to the seeking of forgiveness (فيرزقهم); added 'markaas' so the result is not read as an unconnected statement."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "011-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "Insaanku marka nicmo laga qaado wuu quustaa, marka la siiyana wuu kibroodaa — marka laga reebo kuwa sabra oo camal wanaagsan sameeya; iyaga dambi-dhaaf iyo ajar weyn ayaa u sugnaaday.",
+          "after": "Insaanku marka nicmo laga qaado wuu quustaa, marka la siiyana wuu kibroodaa, marka laga reebo kuwa sabra oo camal wanaagsan sameeya; iyaga dambi-dhaaf iyo ajar weyn ayaa u sugnaaday.",
+          "note": "Dash before the exception replaced by a comma."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "People despair when a blessing is taken away and grow boastful when it returns — except those who are patient and do good deeds; for them are forgiveness and a great reward.",
+          "after": "People despair when a blessing is taken away and grow boastful when they are given one, except those who are patient and do good deeds; for them are forgiveness and a great reward.",
+          "note": "إذا أُعطيها = when given it, not 'when it returns'; dash before 'except' replaced by a comma."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "011-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "011-c04",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "إقامة الصلاة، والحسنات يذهبن السيئات",
+          "after": "إقامة الصلاة، ومحو الحسنات للسيئات",
+          "note": "Title repeated the verse's own phrase (الحسنات يذهبن السيئات, 3 words); reworded in plain MSA with the same meaning, as the explanation already does (تمحو)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Item carries the 'disputed' flag (Phase 11/12): which sins are erased by good deeds differs between the sources (minor sins: al-Mukhtasar; past sins: al-Muyassar). The explanation states it generally; scholar to word. Not changed."
+        }
+      ]
+    },
+    {
+      "claimId": "011-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Samirka; ajarka kuwa wanaagga sameeya Alle agtiisa waa u dhawran yahay",
+          "after": "Samirka; ajarka kuwa wanaagga sameeya waa ku dhawran yahay Alle agtiisa",
+          "note": "'u dhawran' (reserved for) → 'ku dhawran ... Alle agtiisa' (kept safe with Allah, محفوظ عند الله)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "The Messenger ﷺ is commanded to be patient in obedience and in avoiding sin, for Allah gives those who do good their reward in full and lets none of it go to waste.",
+          "after": "The Messenger ﷺ is commanded to be patient in obedience and in avoiding sin, for Allah gives those who do good their reward in full and does not reduce any of it.",
+          "note": "ولا يُنقص منه شيئًا = does not reduce any of it (Somali already 'waxna kama dhimo')."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "011-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Alle ma halaago magaalo dadkeedu wax hagaajinayaan oo ka fogaanayaan fasaadka iyo dulmiga; wuxuu halaagaa marka ay fasaadiyaan.",
+          "after": "Alle ma halaago magaalo dadkeedu wax hagaajinayaan oo ka fogaanayaan fasaadka iyo dulmiga; wuxuu u halaagaa fasaadkeeda darteed.",
+          "note": "بفسادها = because of its corruption; Somali said 'when they corrupt'."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "011-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "011-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "011-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "011-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Those commanded to stand firm are forbidden to go beyond the limits Allah set for them.",
+          "after": "Those commanded to stand firm are prohibited from going beyond the limits Allah set for them.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "011-p05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "punctuation",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa loo diiday inay u janjeeraan dulmiilayaasha — sasabasho, jacayl ama raalli ka ahaanshaha dulmigooda — si aanay Naartu u taaban.",
+          "after": "Mu'miniinta waxaa loo diiday inay u janjeeraan dulmiilayaasha, ha ahaato sasabasho, jacayl ama raalli ka ahaanshaha dulmigooda, si aanay Naartu u taaban.",
+          "note": "Dash-enclosed list had no link to the sentence; 'ha ahaato' introduces the means (بمداهنة أو مودة أو رضا)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "Believers are forbidden to incline towards wrongdoers — through flattery, affection or approving their wrong — lest the Fire touch them.",
+          "after": "Believers are prohibited from inclining towards wrongdoers through flattery, affection or approval of their wrong, lest the Fire touch them.",
+          "note": "نُهي → 'prohibited' (glossary §5); dashes removed."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "011-p06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

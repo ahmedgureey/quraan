@@ -1,0 +1,279 @@
+{
+  "surah": 42,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "042-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "سورة الشورى سورة مكية. تذكر الوحي وعظمة الله، وأن الدين المشروع للأنبياء جميعًا واحد أُمر بإقامته وعدم التفرق فيه، ورد الاختلاف إلى الله، والرزق والمصائب، وصفات المؤمنين: التوكل واجتناب الكبائر والعفو والصلاة والشورى والإنفاق، وتختم بالدعوة إلى الاستجابة لله قبل يوم لا مرد له. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة الشورى سورة مكية. تذكر الوحي وعظمة الله، وأن الدين المشروع للأنبياء جميعًا واحد أُمر بإقامته وعدم التفرق فيه، ورد الاختلاف إلى الله، والرزق والمصائب، وصفات المؤمنين: التوكل واجتناب الكبائر والعفو والصلاة والشورى والإنفاق، وتختم بالدعوة إلى الاستجابة لله قبل مجيء يوم لا يمكن ردّه. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "Four-word run of verse wording (42:47) rephrased; meaning unchanged."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Ash-Shuuraa waa suurad Makki ah. Waxay sheegtaa waxyiga iyo weynaanta Alle, in diinta loo jideeyey dhammaan nebiyada ay tahay mid, oo la faray in la oogo oo aan lagu kala qaybsamin, in khilaafka loo celiyo Alle, rizqiga iyo musiibooyinka, iyo sifooyinka mu'miniinta: tawakkulka, ka fogaanshaha dambiyada waaweyn, cafiska, salaadda, tashiga iyo bixinta. Waxay ku dhammaataa ugu yeedhidda in Alle loo jawaabo ka hor maalin aan dib loo celin karin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ash-Shuuraa waa suurad Makki ah. Waxay sheegtaa waxyiga iyo weynaanta Alle, in diinta loo jideeyey dhammaan nebiyada ay tahay mid, oo la faray in la oogo oo aan lagu kala qaybsamin, in khilaafka loo celiyo Alle, iyo rizqiga iyo musiibooyinka. Waxay kale oo ay sheegtaa sifooyinka mu'miniinta: tawakkulka, ka fogaanshaha dambiyada waaweyn, cafiska, salaadda, tashiga iyo bixinta. Waxay ku dhammaataa ugu yeedhidda in Alle loo jawaabo ka hor maalin aan dib loo celin karin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "50-word sentence split in two."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "042-c01",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أُمر الناس بالاستجابة لربهم بالمسارعة إلى امتثال أوامره واجتناب نواهيه وترك التسويف، قبل أن يأتي يوم القيامة الذي لا مرد له.",
+          "after": "أُمر الناس بالاستجابة لربهم بالمسارعة إلى امتثال أوامره واجتناب نواهيه وترك التسويف، قبل مجيء يوم القيامة الذي لا يمكن ردّه.",
+          "note": "Four-word run of verse wording (42:47) rephrased; meaning unchanged."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "042-c02",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "شرع الله للناس من الدين ما وصّى به نوحًا وإبراهيم وموسى وعيسى وما أوحاه إلى نبيه ﷺ، وخلاصته: أن يقيموا الدين ولا يتفرقوا فيه.",
+          "after": "شرع الله للناس الدين الذي وصّى به نوحًا وإبراهيم وموسى وعيسى، والذي أوحاه إلى نبيه ﷺ، وخلاصته: أن يقيموا الدين ولا يتفرقوا فيه.",
+          "note": "Six-word run of verse wording (42:13) rephrased; the list of prophets' names is kept; meaning unchanged."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Open (Phase 11/12): whether 42:13 (establish the religion, do not divide in it) is explicit for this Ummah or derived, since it is framed as what was enjoined on earlier prophets."
+        }
+      ]
+    },
+    {
+      "claimId": "042-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "042-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "042-c05",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أُثني على المؤمنين بأنهم استجابوا لربهم وأقاموا الصلاة وأمرهم شورى بينهم ومما رزقهم الله ينفقون.",
+          "after": "أُثني على المؤمنين بإجابتهم دعوة ربهم، وإقامتهم الصلاة، وتشاورهم فيما بينهم في شؤونهم، وإنفاقهم مما رزقهم الله.",
+          "note": "The explanation repeated 42:38 almost word for word (not flagged by verse_overlap, apparently because the cached Tafsir does not quote that span); rephrased with verbal nouns; meaning unchanged."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Believers are praised for responding to their Lord, establishing prayer, conducting their affairs by consultation among themselves and spending from what Allah has provided them.",
+          "after": "Believers are praised for responding to their Lord, establishing the prayer, conducting their affairs by consultation among themselves and spending from what Allah has provided them.",
+          "note": "Glossary G51: 'establishing the prayer'."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "042-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "042-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Diinta loo jideeyey nebiyada oo dhan waxaa ku jira in aan lagu kala qaybsamin. al-Muyassar: diinta waxaa lagu oogaa tawxiidka iyo adeecidda Alle.",
+          "after": "Diinta loo jideeyey nebiyada oo dhan waxaa ku jira in aan lagu kala qaybsamin. Al-Muyassar: diinta waxaa lagu oogaa tawxiidka iyo adeecidda Alle.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The religion ordained for all the prophets includes not being divided in it. al-Muyassar: it is established through the oneness of Allah and obedience to Him.",
+          "after": "The religion ordained for all the prophets includes not being divided in it. Al-Muyassar: it is established through the oneness of Allah and obedience to Him.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Open (Phase 11): 042-p01 duplicates part of 042-c02; editorial/scholar decision whether to keep both."
+        }
+      ]
+    },
+    {
+      "claimId": "042-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mushrikiinta waxaa lagu canaantay inay qabsadeen shuraako u alifay arrimo diini ah oo Alle aanu jideyn, sida xalaal oo laga dhigo xaaraan iyo xaaraan oo laga dhigo xalaal. al-Sacdi: shirkiga iyo bidcooyinka.",
+          "after": "Mushrikiinta waxaa lagu canaantay inay qabsadeen shuraako u alifay arrimo diini ah oo Alle aanu jideyn, sida xalaal oo laga dhigo xaaraan iyo xaaraan oo laga dhigo xalaal. Al-Sacdi: shirkiga iyo bidcooyinka.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The polytheists are rebuked for taking partners who invented for them religious practices that Allah never sanctioned, such as forbidding the lawful and permitting the forbidden. al-Sa'di: shirk and innovations.",
+          "after": "The polytheists are rebuked for taking partners who invented for them religious practices that Allah never sanctioned, such as forbidding the lawful and permitting the forbidden. Al-Sa'di: shirk and innovations.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "042-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "042-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Qofkii camalkiisa ku doona aakhirada waa loo laba jibbaaraa; qofkii adduunka keliya doonana waa la siiyaa qaybtiisa, aakhiradana qayb kuma leh.",
+          "after": "Qofkii camalkiisa ku doona ajarka aakhirada, waa loo labanlaabaa; qofkii adduunka keliya doonana waa la siiyaa qaybtiisa, aakhiradana qayb kuma leh.",
+          "note": "Arabic ثواب الآخرة: 'the reward of' was missing; 'labanlaabaa' as elsewhere in the content."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

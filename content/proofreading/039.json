@@ -1,0 +1,405 @@
+{
+  "surah": 39,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "039-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Az-Zumar waa suurad Makki ah. Waxay ku bilaabantaa soo dejinta Kitaabka iyo amarka ah in cibaadada Alle daacad loo yeelo, waxayna buriysaa doodda kuwa Alle ka sokow yeesha gargaarayaal ay ku sheegaan inay Alle u dhoweeyaan. Waxay is barbar dhigtaa qofka habeenkii saacadihiisa Alle u cibaadeysta iyo qofka aan Rabbigiis xusuusan dhibka mooyee, waxay ugu yeedhaa kuwa naftooda ku xadgudbay inaanay ka quusan naxariista Alle oo ay toobad keenaan, waxayna ku dhammaataa dadka oo kooxo-kooxo loogu kexeeyo Naarta iyo Jannada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Az-Zumar waa suurad Makki ah. Waxay ku bilaabantaa soo dejinta Kitaabka iyo amarka ah in cibaadada Alle daacad loo yeelo, waxayna burisaa doodda kuwa Alle ka sokow yeesha gargaarayaal ay ku sheegaan inay Alle u dhoweeyaan. Waxay is barbar dhigtaa qofka habeenkii saacadihiisa Alle u cibaadeysta iyo qofka aan Rabbigiis xusuusan dhibka mooyee. Waxay ugu yeedhaa kuwa naftooda ku xadgudbay inaanay ka quusan naxariista Alle oo ay toobad keenaan, waxayna ku dhammaataa dadka oo kooxo-kooxo loogu kexeeyo Naarta iyo Jannada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "'buriysaa' → 'burisaa'; 55-word sentence split."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Az-Zumar is a Makkan Surah. It opens with the revelation of the Book and the command to worship Allah with sincere devotion, refutes the argument of those who take protectors besides Allah, claiming they bring them closer to Him, contrasts the one devoted in worship through the hours of the night with the one who remembers his Lord only in hardship, calls those who have transgressed against themselves not to despair but to repent, and closes with people being led in groups to the Fire and to Paradise. The selected teachings are not a complete list.",
+          "after": "Az-Zumar is a Makkan Surah. It opens with the revelation of the Book and the command to worship Allah with sincere devotion. It refutes the argument of those who take protectors besides Allah, claiming they bring them closer to Him, and contrasts the one devoted in worship through the hours of the night with the one who remembers his Lord only in hardship. It calls those who have transgressed against themselves not to despair but to repent, and closes with people being led in groups to the Fire and to Paradise. The selected teachings are not a complete list.",
+          "note": "A single 75-word sentence split into three."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "039-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu Nebiga ﷺ faray inuu addoomada naftooda ku xadgudbay u sheego inaanay ka quusan naxariista Alle, maadaama uu dhaafo dambiyada oo dhan qofkii toobad keena; waxaana la faray inay Alle ugu noqdaan toobad oo isu dhiibaan ka hor intaan cadaabku iman.",
+          "after": "Alle wuxuu Nebiga ﷺ faray inuu addoomada naftooda ku xadgudbay u sheego inaanay ka quusan naxariista Alle, maadaama uu dhaafo dambiyada oo dhan qofkii toobad keena; wuxuuna faray inay isaga ugu noqdaan toobad oo isu dhiibaan ka hor intaan cadaabku iman.",
+          "note": "Arabic: Allah commanded them (وأمرهم); Somali used an impersonal passive."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "039-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "readability",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يعبد الله وحده مخلصًا له الدين، وقال الميسر: أمرني الله ومن تبعني بإخلاص العبادة له.",
+          "after": "أُمر النبي ﷺ أن يعبد الله وحده مخلصًا له الدين، وقال الميسر: أمره الله ومن تبعه بإخلاص العبادة له.",
+          "note": "First-person wording read like a quotation; turned into reported speech (same meaning, as in Somali and English)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu Alle keligiis caabudo, cibaadadana isaga u daacadeeyo. al-Muyassar: Alle wuxuu sidaas faray isaga iyo kuwa raaca.",
+          "after": "Nebiga ﷺ waxaa la faray inuu Alle keligiis caabudo, cibaadadana isaga u daacadeeyo. Al-Muyassar: Alle wuxuu sidaas faray isaga iyo kuwa raaca.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to worship Allah alone with sincere devotion. al-Muyassar: Allah commanded this of him and of those who follow him.",
+          "after": "The Prophet ﷺ is commanded to worship Allah alone with sincere devotion. Al-Muyassar: Allah commanded this of him and of those who follow him.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "039-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "أمر الله نبيه ﷺ أن يأمر المؤمنين بتقوى ربهم، ووعد المحسنين بالحسنى، وأن أرض الله فسيحة؛ قال المختصر والميسر: فهاجروا إلى حيث تعبدون الله، وقال السعدي: إذا مُنعتم من عبادته في أرض. ويُعطى الصابرون ثوابهم بلا عدّ ولا مقدار.",
+          "after": "أمر الله نبيه ﷺ أن يأمر المؤمنين بتقوى ربهم، ووعد المحسنين بالحسنى، وبيّن أن أرض الله فسيحة؛ قال المختصر والميسر: فهاجروا إلى حيث تعبدون الله، وقال السعدي: أي إذا مُنعتم من عبادته في أرض. ويُعطى الصابرون ثوابهم بلا عدّ ولا مقدار.",
+          "note": "'وأن أرض الله فسيحة' had no governing verb (added 'وبيّن'); al-Sa'di's conditional fragment introduced with 'أي'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "punctuation",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu Nebiga ﷺ faray inuu mu'miniinta ku amro inay Rabbigood ka cabsadaan, kuwa wanaagga falana wanaag ayuu u ballanqaaday. Dhulka Alle wuu ballaadhan yahay: al-Mukhtasar iyo al-Muyassar: u guura meel aad Alle ku caabudi kartaan; al-Sacdi: marka laydinka hor istaago cibaadadiisa dhul ka mid ah. Samirayaasha ajarkooda waxaa la siiyaa tiro iyo qiyaas la'aan.",
+          "after": "Alle wuxuu Nebiga ﷺ faray inuu mu'miniinta ku amro inay Rabbigood ka cabsadaan, kuwa wanaagga falana wanaag ayuu u ballanqaaday. Wuxuuna caddeeyey in dhulka Alle ballaadhan yahay. al-Mukhtasar iyo al-Muyassar: u guura meel aad Alle ku caabudi kartaan; al-Sacdi: taasi waa marka laydinka hor istaago cibaadadiisa dhul ka mid ah. Samirayaasha ajarkooda waxaa la siiyaa tiro iyo qiyaas la'aan.",
+          "note": "Two colons in one sentence; speaker added as in the Arabic; al-Sa'di fragment made a clause."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "punctuation",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Allah commands the Prophet ﷺ to command the believers to be mindful of their Lord, and promises good to those who do good. Allah's earth is spacious — al-Mukhtasar and al-Muyassar: so emigrate to where you can worship Him; al-Sa'di: when prevented from worshipping Him in one land. The patient are given their reward without count or measure.",
+          "after": "Allah commands the Prophet ﷺ to command the believers to be mindful of their Lord, and promises good to those who do good. He makes clear that His earth is spacious. al-Mukhtasar and al-Muyassar: so emigrate to where you can worship Him; al-Sa'di: that is, when prevented from worshipping Him in one land. The patient are given their reward without count or measure.",
+          "note": "Dash-joined attribution split into sentences; speaker added as in the Arabic."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu Nebiga ﷺ faray inuu mu'miniinta ku amro inay Rabbigood ka cabsadaan, kuwa wanaagga falana wanaag ayuu u ballanqaaday. Wuxuuna caddeeyey in dhulka Alle ballaadhan yahay. al-Mukhtasar iyo al-Muyassar: u guura meel aad Alle ku caabudi kartaan; al-Sacdi: taasi waa marka laydinka hor istaago cibaadadiisa dhul ka mid ah. Samirayaasha ajarkooda waxaa la siiyaa tiro iyo qiyaas la'aan.",
+          "after": "Alle wuxuu Nebiga ﷺ faray inuu mu'miniinta ku amro inay Rabbigood ka cabsadaan, kuwa wanaagga falana wanaag ayuu u ballanqaaday. Wuxuuna caddeeyey in dhulka Alle ballaadhan yahay. Al-Mukhtasar iyo al-Muyassar: u guura meel aad Alle ku caabudi kartaan; al-Sacdi: taasi waa marka laydinka hor istaago cibaadadiisa dhul ka mid ah. Samirayaasha ajarkooda waxaa la siiyaa tiro iyo qiyaas la'aan.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah commands the Prophet ﷺ to command the believers to be mindful of their Lord, and promises good to those who do good. He makes clear that His earth is spacious. al-Mukhtasar and al-Muyassar: so emigrate to where you can worship Him; al-Sa'di: that is, when prevented from worshipping Him in one land. The patient are given their reward without count or measure.",
+          "after": "Allah commands the Prophet ﷺ to command the believers to be mindful of their Lord, and promises good to those who do good. He makes clear that His earth is spacious. Al-Mukhtasar and al-Muyassar: so emigrate to where you can worship Him; al-Sa'di: that is, when prevented from worshipping Him in one land. The patient are given their reward without count or measure.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "039-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "039-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu bishaareeyey kuwa ka fogaada cibaadada cid aan isaga ahayn oo isaga u noqda, ee dhegaysta hadalka, kala sooca wanaaggiisa iyo xumaantiisa, raacana kan ugu wanaagsan. al-Muyassar iyo al-Sacdi: hadalka ugu wanaagsan waa kan Alle, kadib kan Rasuulkiisa.",
+          "after": "Alle wuxuu bishaareeyey kuwa ka fogaada cibaadada cid aan isaga ahayn oo isaga u noqda, ee dhegaysta hadalka, kala sooca wanaaggiisa iyo xumaantiisa, raacana kan ugu wanaagsan. Al-Muyassar iyo al-Sacdi: hadalka ugu wanaagsan waa kan Alle, kadib kan Rasuulkiisa.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah gives good news to those who avoid worshipping others and turn to Him — who listen to what is said, tell good from bad and follow the best of it. al-Muyassar and al-Sa'di: the best speech is Allah's, then His Messenger's.",
+          "after": "Allah gives good news to those who avoid worshipping others and turn to Him — who listen to what is said, tell good from bad and follow the best of it. Al-Muyassar and al-Sa'di: the best speech is Allah's, then His Messenger's.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "039-c06",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "قابل الله بين المطيع الذي يقضي الليل ساجدًا وقائمًا يخاف الآخرة ويرجو رحمة ربه وبين من لا يعبده إلا في الشدة، وبيّن أن الذين يعلمون والذين لا يعلمون لا يستوون.",
+          "after": "قابل الله بين المطيع الذي يقضي الليل ساجدًا وقائمًا يخشى الآخرة ويأمل رحمة ربه وبين من لا يعبده إلا في الشدة، وبيّن أن أهل العلم لا يستوون مع من لا علم لهم.",
+          "note": "Two runs of verse wording (39:9, 4 and 5 words) rephrased in reported speech; meaning unchanged."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "039-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu u waxyooday Nebiga ﷺ iyo rasuulladii ka horreeyey in qofkii shirki sameeya camalkiisu baabba'o oo uu ka mid noqdo khasaarayaasha. al-Muyassar: camal wanaagsan lalama aqbalo shirki.",
+          "after": "Alle wuxuu u waxyooday Nebiga ﷺ iyo rasuulladii ka horreeyey in qofkii shirki sameeya camalkiisu baabba'o oo uu ka mid noqdo khasaarayaasha. al-Muyassar: camal wanaagsan lama aqbalo haddii shirki la jiro.",
+          "note": "'lalama aqbalo shirki' was ungrammatical."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu u waxyooday Nebiga ﷺ iyo rasuulladii ka horreeyey in qofkii shirki sameeya camalkiisu baabba'o oo uu ka mid noqdo khasaarayaasha. al-Muyassar: camal wanaagsan lama aqbalo haddii shirki la jiro.",
+          "after": "Alle wuxuu u waxyooday Nebiga ﷺ iyo rasuulladii ka horreeyey in qofkii shirki sameeya camalkiisu baabba'o oo uu ka mid noqdo khasaarayaasha. Al-Muyassar: camal wanaagsan lama aqbalo haddii shirki la jiro.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah revealed to the Prophet ﷺ and the messengers before him that whoever associates partners with Him has his deeds nullified and is among the losers. al-Muyassar: no good deed is accepted alongside shirk.",
+          "after": "Allah revealed to the Prophet ﷺ and the messengers before him that whoever associates partners with Him has his deeds nullified and is among the losers. Al-Muyassar: no good deed is accepted alongside shirk.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "039-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "039-p03",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "إذا أصاب الإنسان ضر دعا ربه منيبًا إليه، فإذا أنعم عليه نسي دعاءه وجعل لله شركاء.",
+          "after": "إذا نزل بالإنسان ضرر توجّه إلى ربه بالدعاء راجعًا إليه، فإذا أنعم الله عليه نسي دعاءه وجعل لله شركاء.",
+          "note": "Six-word run of verse wording (39:8) rephrased in reported speech; meaning unchanged."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "039-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "039-p05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "repetition"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu ku boorriyey toobadda ka hor inta aanay naf Maalinta Qiyaamaha ka qoomamayn sidii ay u dayacday xaqa Alle iyo jees jeeskii ay ku jees jeesi jirtay dadka iimaanka leh.",
+          "after": "Alle wuxuu ku boorriyey toobadda ka hor inta aanay naf Maalinta Qiyaamaha ka qoomamayn sidii ay u dayacday xaqa Alle iyo sidii ay ugu jees jeesi jirtay dadka iimaanka leh.",
+          "note": "'jees jeeskii ay ku jees jeesi jirtay' repeated the word."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "039-p06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu sheegay inaan cidi ka daalimsanayn qof Alle u nisbeeya wax aan ku habboonayn sida shariig ama ilmo, ama beeniya xaqa markuu u yimaado. al-Muyassar iyo al-Sacdi: ama sheegta waxyi aan loo soo dirin.",
+          "after": "Alle wuxuu sheegay inaan cidi ka daalimsanayn qof Alle u nisbeeya wax aan ku habboonayn sida shariig ama ilmo, ama beeniya xaqa markuu u yimaado. Al-Muyassar iyo al-Sacdi: ama sheegta waxyi aan loo soo dirin.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah states that no one does greater wrong than one who attributes to Him what does not befit Him, such as a partner or a child, or denies the truth when it comes. al-Muyassar and al-Sa'di add: or falsely claims revelation.",
+          "after": "Allah states that no one does greater wrong than one who attributes to Him what does not befit Him, such as a partner or a child, or denies the truth when it comes. Al-Muyassar and al-Sa'di add: or falsely claims revelation.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

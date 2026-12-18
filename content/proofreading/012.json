@@ -1,0 +1,213 @@
+{
+  "surah": 12,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "012-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Yuusuf waxay ka sheekaynaysaa qisadii Nebi Yuusuf oo dhammaystiran: riyadiisa, xaasidnimadii walaalihiis, ceelka, gurigii Caziizka iyo imtixaankii haweeneyda, xabsiga, tafsiirka riyooyinka, maamulka kaydka Masar, iyo isu-imaatinka qoyska. Waxay muujinaysaa samirkii Yacquub iyo Yuusuf, daahirnimada, tawakkulka, cafiska iyo in aan laga quusan naxariista Alle. Qisooyinkooda waxaa ku jira cibra kuwa caqliga leh. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Yuusuf waxay ka sheekaynaysaa qisadii Nebi Yuusuf oo dhammaystiran: riyadiisa, xaasidnimadii walaalihiis, ceelka, gurigii Caziizka iyo fitnadii xaaskiisa, xabsiga, tafsiirka riyooyinka, maamulka kaydka Masar, iyo isu-imaatinka qoyska. Waxay muujinaysaa samirkii Yacquub iyo Yuusuf, dhawrsanaanta, tawakkulka, cafiska iyo in aan laga quusan naxariista Alle. Qisooyinkooda waxaa ku jira cibra kuwa caqliga leh. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "فتنة امرأته = the trial caused by the 'Aziz's wife ('imtixaankii haweeneyda' was unclear); العفة = chastity ('dhawrsanaanta' rather than 'daahirnimada', purity)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Yusuf tells the full story of the Prophet Joseph: his dream, his brothers' envy, the well, the house of the 'Aziz and the trial of his wife, prison, interpreting dreams, charge of Egypt's stores, and the family's reunion. It shows the patience of Jacob and Joseph, chastity, reliance on Allah, forgiveness, and never despairing of Allah's mercy; in their stories is a lesson for people of understanding. The selected teachings are not a complete list.",
+          "after": "Yusuf tells the full story of the Prophet Joseph: his dream, his brothers' envy, the well, the house of the 'Aziz and the trial caused by his wife, prison, interpreting dreams, charge of Egypt's stores, and the family's reunion. It shows the patience of Jacob and Joseph, chastity, reliance on Allah, forgiveness, and never despairing of Allah's mercy; in their stories is a lesson for people of understanding. The selected teachings are not a complete list.",
+          "note": "'the trial of his wife' could be read as the wife being tried; فتنة امرأته = the trial she caused."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "012-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "012-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "012-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "012-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Joseph explained that whoever is mindful of Allah and remains patient will be rewarded, for Allah never lets the reward of those who do good go to nothing.",
+          "after": "Joseph explained that whoever is mindful of Allah and remains patient will be rewarded, for Allah never lets the reward of those who do good go to waste.",
+          "note": "'go to nothing' is not idiomatic; 'go to waste'."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "012-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "012-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "Rasuulka ﷺ waxaa la faray inuu sheego in jidkiisu yahay u yeeridda Alle iyadoo xujo cad la haysto — isaga iyo kuwa raacaba.",
+          "after": "Rasuulka ﷺ waxaa la faray inuu caddeeyo in jidkiisa iyo jidka kuwa raacaa ay yihiin u yeeridda Alle iyadoo xujo cad la haysto.",
+          "note": "Follows the reworded Arabic (his way and the way of his followers); dash removed."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أُمر الرسول ﷺ أن يقول: هذه سبيلي أدعو إلى الله على بصيرة أنا ومن اتبعني.",
+          "after": "أُمر الرسول ﷺ أن يعلن أن سبيله وسبيل من اتبعه هي الدعوة إلى الله دعوةً قائمة على بصيرة.",
+          "note": "The Arabic quoted 12:108 verbatim after أن يقول; rewritten as reported speech in own wording. Same content: the command to declare that calling to Allah with clear insight is his way and that of his followers."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "The Messenger ﷺ is commanded to declare that his way is calling to Allah on the basis of clear insight, both he and those who follow him.",
+          "after": "The Messenger ﷺ is commanded to declare that his way, and the way of those who follow him, is calling to Allah on the basis of clear insight.",
+          "note": "Follows the reworded Arabic."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Open scholar question (Phase 11/12, rule 5): the item is an explicit command to the Messenger ﷺ; is presenting the followers' call as part of the command acceptable as worded? Wording kept as the Arabic had it (only the verse quotation was paraphrased)."
+        }
+      ]
+    },
+    {
+      "claimId": "012-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "012-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "012-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "012-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

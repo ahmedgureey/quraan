@@ -1,0 +1,73 @@
+{
+  "surah": 106,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "106-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "106-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Ku mahadnaqidda nimcada rizqiga iyo amniga adigoo Alle keligiis caabudaya",
+          "after": "Ku mahadnaqidda nimcada rizqiga iyo amniga iyadoo Alle keligiis la caabudayo",
+          "note": "Second person (\"adigoo\") does not fit a title."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Quraysh waxaa lagu amray inay caabudaan Alle keligiis, Rabbiga Gurigan xurmaysan, oo aanay cidna la wadaajin, maxaa yeelay wuxuu siiyey cunto gaajo kadib iyo amni cabsi kadib. al-Sacdi: rizqi ballaadhan iyo amni waa nimcooyinka adduunka ugu waaweyn ee waajibiya shukriga Alle.",
+          "after": "Quraysh waxaa lagu amray inay caabudaan Alle keligiis, Rabbiga Gurigan, oo aanay cidna la wadaajin, maxaa yeelay wuxuu siiyey cunto gaajo kadib iyo amni cabsi kadib. Al-Sacdi: rizqi ballaadhan iyo amni waa nimcooyinka adduunka ugu waaweyn ee waajibiya shukriga Alle.",
+          "note": "Arabic رب هذا البيت; \"sacred\" was added. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Quraysh were commanded to worship Allah alone, the Lord of this sacred House, without partners, because He gave them food after hunger and safety after fear. al-Sa'di: ample provision and safety are among the greatest worldly favours, and they require gratitude to Allah.",
+          "after": "Quraysh were commanded to worship Allah alone, the Lord of this House, without partners, because He gave them food after hunger and safety after fear. Al-Sa'di: ample provision and safety are among the greatest worldly favours, and they require gratitude to Allah.",
+          "note": "Arabic رب هذا البيت; \"sacred\" was added. Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "surah": 1,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "001-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "سورة الفاتحة أول سور المصحف، وتُقرأ في كل ركعة من الصلاة. تبدأ بحمد الله والثناء عليه بأسمائه وصفاته، وتذكّر بأنه وحده مالك يوم الجزاء. ثم تعلّم العبد أن يخصّ الله وحده بالعبادة والاستعانة، وأن يسأله الهداية إلى الطريق المستقيم، طريق الذين أنعم الله عليهم، وأن يجنّبه طريق من عرف الحق فتركه ومن ضلّ عنه.",
+          "after": "سورة الفاتحة أول سور المصحف، وتُقرأ في كل ركعة من الصلاة. تبدأ بحمد الله والثناء عليه بأسمائه وصفاته، وتذكّر بأنه وحده مالك يوم الجزاء. ثم تعلّم العبد أن يخصّ الله وحده بالعبادة والاستعانة، وأن يسأله الهداية إلى الطريق المستقيم، طريق من أنعم الله عليهم، وأن يجنّبه طريق من عرف الحق فتركه ومن ضلّ عنه.",
+          "note": "Four-word run of verse wording (الذين أنعم الله عليهم) rephrased as reported speech; same meaning."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "sentence_structure",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Faatixah waa suuradda ugu horreysa Qur'aanka, waxaana lagu akhriyaa rakcad kasta oo salaadda ah. Waxay ku bilaabantaa ammaanta Alle iyadoo lagu xusayo magacyadiisa iyo sifooyinkiisa, waxayna xusuusinaysaa inuu Isaga keligiis iska leeyahay Maalinta Abaal-marinta. Kadib waxay addoonka baraysaa inuu Alle keligiis caabudo oo keligiis kaalmo weyddiisto, iyo inuu ka baryo hanuunka jidka toosan — jidka kuwa uu Alle nimceeyey — kana fogeeyo jidka kuwa xaqa gartay oo ka tegey iyo kuwa ka lumay.",
+          "after": "Suuradda Al-Faatixah waa suuradda ugu horreysa Qur'aanka, waxaana lagu akhriyaa rakcad kasta oo salaadda ah. Waxay ku bilaabantaa ammaanta Alle iyadoo lagu xusayo magacyadiisa iyo sifooyinkiisa, waxayna xusuusinaysaa inuu Isaga keligiis iska leeyahay Maalinta Abaal-marinta. Kadib waxay addoonka baraysaa inuu Alle keligiis caabudo oo keligiis kaalmo weyddiisto, iyo inuu ka baryo inuu ku hanuuniyo jidka toosan — jidka kuwa Alle nicmadiisa siiyey — kana fogeeyo jidka kuwa xaqa gartay oo ka tegey iyo kuwa ka lumay.",
+          "note": "\"kana fogeeyo\" had no clear subject (Arabic: that Allah keeps him away); \"nimceeyey\" is not standard Somali, rephrased with \"nicmadiisa siiyey\"."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Al-Fatihah opens the Quran and is recited in every unit of prayer. It begins with praise of Allah through His names and attributes and is a reminder that He alone is Master of the Day of Recompense. It then teaches the servant to devote worship and the seeking of help to Allah alone, and to ask Him for guidance to the straight path — the way of those He has favoured — away from the way of those who knew the truth and abandoned it, and of those who strayed from it.",
+          "after": "Al-Fatihah opens the Quran and is recited in every unit of prayer. It begins with praise of Allah through His names and attributes and is a reminder that He alone is Master of the Day of Recompense. It then teaches the servant to devote worship and the seeking of help to Allah alone, and to ask Him for guidance to the straight path — the way of those He has favoured — and to be kept away from the way of those who knew the truth and abandoned it, and of those who strayed from it.",
+          "note": "\"away from\" hung without a verb; Arabic وأن يجنّبه = that He keeps him away."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "001-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "grammar"
+          ],
+          "severity": "major",
+          "before": "Suuraddu waxay xustay magacyada Alle: Allah, Ar-Raxmaan iyo Ar-Raxiim, oo tilmaamaya naxariistiisa ballaaran. Muslimku wuxuu rumeeyaa magacyada iyo sifooyinka Alle sida ku habboon weynidiisa.",
+          "after": "Suuraddu waxay xustaa magacyada Alle qaarkood: Allah, Ar-Raxmaan iyo Ar-Raxiim, kuwaas oo tilmaamaya naxariistiisa ballaaran. Muslimku wuxuu rumeeyaa magacyada iyo sifooyinka Alle sida ku habboon weynidiisa.",
+          "note": "Arabic من أسماء الله = some of the names; Somali implied the full list. Relative clause made explicit."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "The Surah mentions the names Allah, ar-Rahman and ar-Rahim, which indicate His vast mercy. A Muslim believes in Allah's names and attributes in the way befitting His majesty.",
+          "after": "Among Allah's names, the Surah mentions Allah, ar-Rahman and ar-Rahim, which indicate His vast mercy. A Muslim believes in Allah's names and attributes in the way befitting His majesty.",
+          "note": "Arabic من أسماء الله = some of the names; English now says \"among\"."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "001-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "All praise belongs to Allah alone: He deserves it for His perfect attributes and His favours to all creation. This praise implicitly instructs His servants to praise Him.",
+          "after": "All praise belongs to Allah alone: He deserves it for His perfect attributes and His favours to all creation. This praise carries an implicit command to His servants to praise Him.",
+          "note": "Arabic أمر ضمني = implicit command; \"instructs\" weakened it."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "001-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "001-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Addoonku wuxuu caddeynayaa inuu cibaadada u gaar yeelo Alle keligiis. Cibaadadu waa magac koobaya hadal iyo fal kasta, kan muuqda iyo kan qarsoon, ee Alle jecel yahay oo uu raalli ka yahay; cibaado ma noqoto ilaa loogu talagalo wajiga Alle oo lagu sameeyo sidii Rasuulku ﷺ baray.",
+          "after": "Addoonku wuxuu caddeynayaa inuu cibaadada u gaar yeelo Alle keligiis. Cibaadadu waa magac koobaya hadal iyo fal kasta, kan muuqda iyo kan qarsoon, ee Alle jecel yahay oo uu raalli ka yahay; cibaado ma noqoto ilaa loo sameeyo Alle dartiis oo lagu sameeyo sidii Rasuulku ﷺ baray.",
+          "note": "\"loogu talagalo wajiga Alle\" is a word-for-word calque of قصد وجه الله; \"Alle dartiis\" is the natural Somali."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "001-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "001-c06",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "يدعو العبد ربه أن يدله على الطريق المستقيم، وهو الإسلام، ويوفقه للعمل به ويثبته عليه، وهو طريق النبيين والصديقين والشهداء والصالحين. وهذا دعاء لا أمر موجّه إلى الناس، ويحتاج إليه العبد في كل ركعة.",
+          "after": "يدعو العبد ربه أن يدله على الطريق المستقيم، وهو الإسلام، ويوفقه للعمل به ويثبته عليه، وهو طريق الأنبياء والصدّيقين والشهداء والصالحين. وهذا دعاء لا أمر موجّه إلى الناس، ويحتاج إليه العبد في كل ركعة.",
+          "note": "Four-word run of verse wording (list of categories); النبيين → الأنبياء breaks the run, same meaning and order."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "001-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "grammar"
+          ],
+          "severity": "major",
+          "before": "In cibaadada Alle keligiis loo gaar yeelo waxay tusinaysaa in aanay bannaanayn in nooc kasta oo cibaado ah — sida ducada, gargaar-dalabka iyo gowraca — loo jeediyo cid aan Alle ahayn; taasina waa Alle la wadaajin (shirki).",
+          "after": "In cibaadada Alle keligiis loo gaar yeelo waxay tusinaysaa in aanay bannaanayn in wax ka mid ah noocyada cibaadada — sida ducada, gargaar-dalabka iyo gowraca — loo jeediyo cid aan Alle ahayn; taasina waa Alle la wadaajin (shirki).",
+          "note": "\"nooc kasta ... aanay bannaanayn\" could read \"not every kind\"; Arabic لا يجوز صرف شيء من أنواعها = no kind at all."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "001-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "001-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

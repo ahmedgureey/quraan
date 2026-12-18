@@ -1,0 +1,341 @@
+{
+  "surah": 40,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "040-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Ghaafir waa suurad Makki ah. Waxay ku bilaabanaysaa sifooyinka Alle — inuu dambiga dhaafo, toobadda aqbalo, ciqaabtiisuna daran tahay — iyo malaa'igta u ducaysa mu'miniinta toobad keena. Waxay sheegaysaa qisada Muuse iyo Fircoon iyo ninkii mu'minka ahaa ee qoyska Fircoon, doodda raacayaasha iyo madaxda Naarta, amarka ducada, iyo in iimaanku aanu anfacayn marka cadaabka la arko. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ghaafir waa suurad Makki ah. Waxay ku bilaabantaa sifooyinka Alle — inuu dambiga dhaafo, toobadda aqbalo, ciqaabtiisuna daran tahay — iyo malaa'igta u ducaysa mu'miniinta toobad keena. Waxay sheegtaa qisada Muuse iyo Fircoon iyo ninkii mu'minka ahaa ee qoyska Fircoon, doodda raacayaasha iyo madaxda Naarta, amarka ducada, iyo in iimaanku aanu anfacayn marka cadaabka la arko. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Progressive verb forms unified with the habitual forms used in the other overviews."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "040-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu addoomadiisa faray inay isaga keligiis baryaan oo caabudaan, wuxuuna u ballanqaaday inuu ka aqbalo. al-Sacdi: waxaa ku jira ducada cibaadada iyo ducada weydiisiga.",
+          "after": "Alle wuxuu addoomadiisa faray inay isaga keligiis baryaan oo caabudaan, wuxuuna u ballanqaaday inuu ka aqbalo. Al-Sacdi: waxaa ku jira ducada cibaadada iyo ducada weydiisiga.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah commands His servants to call upon Him alone and devote their worship to Him, and promises to respond. al-Sa'di: this covers both the supplication of worship and the supplication of asking.",
+          "after": "Allah commands His servants to call upon Him alone and devote their worship to Him, and promises to respond. Al-Sa'di: this covers both the supplication of worship and the supplication of asking.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "040-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay Alle baryaan oo adeecaan iyagoo daacad u ah oo aan shirki samaynayn, xataa haddii gaaladu karhaan. al-Muyassar: hana dan ka yeelanina iyaga.",
+          "after": "Mu'miniinta waxaa la faray inay Alle baryaan oo adeecaan iyagoo daacad u ah oo aan shirki samaynayn, xataa haddii gaaladu karhaan. Al-Muyassar: hana dan ka yeelanina iyaga.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to call on Allah and obey Him with sincere devotion, free of shirk, even if the disbelievers dislike it. al-Muyassar: so pay no heed to them.",
+          "after": "Believers are commanded to call on Allah and obey Him with sincere devotion, free of shirk, even if the disbelievers dislike it. Al-Muyassar: so pay no heed to them.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "040-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "040-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Markii qowmkiisu diideen waanadiisa, ninkii mu'minka ahaa wuxuu arrimihiisa oo dhan u wakiishay Alle, isagoo og in Alle arko addoomadiisa.",
+          "after": "Markii qowmkiisu diideen waanadiisa, ninkii mu'minka ahaa wuxuu arrimihiisa oo dhan u wakiishay Alle, maxaa yeelay Alle wuu arkaa addoomadiisa.",
+          "note": "Arabic states that Allah sees His servants (فالله بصير بعباده); Somali turned it into the man's knowledge."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "040-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "040-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku samro beeninta iyo dhibka qowmkiisa, maadaama ballanka Alle xaq yahay, inuu dambi dhaaf weydiisto, uuna Alle ku tasbiixsado ammaantiisa subax iyo galabba.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ku samro beeninta iyo dhibka qowmkiisa, maadaama ballanka Alle xaq yahay, inuu dambi-dhaaf weydiisto, uuna Alle ku tasbiixsado ammaantiisa subax iyo galabba.",
+          "note": "Glossary G67 'dambi-dhaaf' (hyphenated)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Open (Phase 11/12): whether the command to the Prophet ﷺ in 40:55 (patience, seeking forgiveness, glorification morning and evening) extends to every believer, and how that should be stated."
+        }
+      ]
+    },
+    {
+      "claimId": "040-p01",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "التحذير من الجدال في آيات الله بغير حجة",
+          "after": "التحذير من الجدال في آيات الله بلا حجة",
+          "note": "Four-word run of verse wording ('في آيات الله بغير') broken by 'بلا حجة'; meaning unchanged."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "040-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu ku goodiyey kuwa iska weyneeya inay isaga keligiis caabudaan oo baryaan inay Maalinta Qiyaamaha galayaan Jahannamo iyagoo dullaysan.",
+          "after": "Alle wuxuu kuwa iska weyneeya inay isaga keligiis caabudaan oo baryaan ugu goodiyey inay Maalinta Qiyaamaha Jahannamo galaan iyagoo dullaysan.",
+          "note": "Two 'inay' clauses in a row made the threat hard to follow."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "040-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "In the Fire, the followers will blame their arrogant leaders for misleading them and ask them to bear some of the punishment, but they can do nothing for them.",
+          "after": "In the Fire, the followers will argue with their arrogant leaders who misled them and ask them to bear some of the punishment, but they can do nothing for them.",
+          "note": "Arabic يحتج على = argue against (Somali 'la doodi doonaan'), not 'blame'."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "040-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Markii ay cadaabka arkeen ayay iimaan qirteen, laakiin iimaankoodu ma anfacin; taasina waa sunnada Alle ee addoomadiisa. al-Muyassar: maadaama uu ahaa iimaan qasab ah, oo aan ahayn mid ikhtiyaar ah.",
+          "after": "Markii ay cadaabka arkeen ayay iimaan qirteen, laakiin iimaankoodu ma anfacin; taasina waa sunnada Alle ee addoomadiisa. Al-Muyassar: maadaama uu ahaa iimaan qasab ah, oo aan ahayn mid ikhtiyaar ah.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "When they saw the punishment they declared faith, but it did not help them — that is Allah's way with His servants. al-Muyassar: because it was faith under compulsion, not by choice.",
+          "after": "When they saw the punishment they declared faith, but it did not help them — that is Allah's way with His servants. Al-Muyassar: because it was faith under compulsion, not by choice.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "040-p05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "repetition"
+          ],
+          "severity": "minor",
+          "before": "Dadka Naarta waxaa loo sheegi doonaa in cadaabkoodu ka dhashay farxaddii ay baadilka ku farxeen iyo isla-weynidoodii. al-Muyassar: dambiyada, kibirka iyo xadgudubka dadka.",
+          "after": "Dadka Naarta waxaa loo sheegi doonaa in cadaabkoodu ka dhashay ku farxiddoodii baadilka iyo isla-weynidoodii. al-Muyassar: dambiyada, kibirka iyo xadgudubka dadka.",
+          "note": "'farxaddii ay … ku farxeen' repeated the root."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "The people of the Fire will be told their punishment is because they rejoiced in falsehood and were insolent. al-Muyassar: in sins, arrogance and wronging people.",
+          "after": "The people of the Fire will be told that their punishment is because they rejoiced in falsehood and were insolent. al-Muyassar: in sins, arrogance and wronging people.",
+          "note": "Missing complementiser."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka Naarta waxaa loo sheegi doonaa in cadaabkoodu ka dhashay ku farxiddoodii baadilka iyo isla-weynidoodii. al-Muyassar: dambiyada, kibirka iyo xadgudubka dadka.",
+          "after": "Dadka Naarta waxaa loo sheegi doonaa in cadaabkoodu ka dhashay ku farxiddoodii baadilka iyo isla-weynidoodii. Al-Muyassar: dambiyada, kibirka iyo xadgudubka dadka.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The people of the Fire will be told that their punishment is because they rejoiced in falsehood and were insolent. al-Muyassar: in sins, arrogance and wronging people.",
+          "after": "The people of the Fire will be told that their punishment is because they rejoiced in falsehood and were insolent. Al-Muyassar: in sins, arrogance and wronging people.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

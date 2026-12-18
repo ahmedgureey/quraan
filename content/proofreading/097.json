@@ -1,0 +1,94 @@
+{
+  "surah": 97,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "097-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "097-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Habeenka Qadarka waa habeen khayr weyn leh: camalka wanaagsan ee lagu sameeyo wuxuu ka khayr badan yahay camalka kun bilood oo aan habeenkaas ku jirin. al-Mukhtasar: qofkii salaad ku istaaga isagoo rumaysan oo ajar raadinaya; al-Sacdi: waa nimco Alle ugu deeqay ummaddan.",
+          "after": "Habeenka Qadarka waa habeen khayr weyn leh: camalka wanaagsan ee lagu sameeyo wuxuu ka khayr badan yahay camalka kun bilood oo aan habeenkaas ku jirin. Al-Mukhtasar: qofkii salaad ku istaaga isagoo rumaysan oo ajar raadinaya; al-Sacdi: waa nimco Alle ugu deeqay ummaddan.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Night of Decree is a night of great good: a good deed done in it is better than deeds over a thousand months without it. al-Mukhtasar: for whoever stands it in prayer with faith, seeking reward; al-Sa'di: a favour Allah granted this community.",
+          "after": "The Night of Decree is a night of great good: a good deed done in it is better than deeds over a thousand months without it. Al-Mukhtasar: for whoever stands it in prayer with faith, seeking reward; al-Sa'di: a favour Allah granted this community.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "097-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu Qur'aanka soo dejiyey habeenka sharafta leh ee Qadarka, oo ka mid ah habeenada Ramadaan. al-Sacdi: waxaa loo magacaabay Qadar weynida qaddarkiisa darteed, iyo in habeenkaas la qaddaro waxa sanadka dhici doona sida cimriyada iyo rizqiga.",
+          "after": "Alle wuxuu Qur'aanka soo dejiyey habeenka sharafta leh ee Qadarka, oo ka mid ah habeenada Ramadaan. Al-Sacdi: waxaa loo magacaabay Qadar weynida qaddarkiisa darteed, iyo in habeenkaas la qaddaro waxa sanadka dhici doona sida cimriyada iyo rizqiga.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah sent down the Quran on the Night of Decree and honour, one of the nights of Ramadan. al-Sa'di: it is so named for its great worth, and because what will happen in the year, such as life spans and provisions, is decreed in it.",
+          "after": "Allah sent down the Quran on the Night of Decree and honour, one of the nights of Ramadan. Al-Sa'di: it is so named for its great worth, and because what will happen in the year, such as life spans and provisions, is decreed in it.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

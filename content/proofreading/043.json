@@ -1,0 +1,357 @@
+{
+  "surah": 43,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "043-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "043-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "043-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "القرآن شرف للنبي ﷺ ولقومه، وسيُسألون عنه يوم القيامة، قال المختصر: عن الإيمان به واتباع هديه والدعوة إليه، وقال الميسر: عن الشكر لله عليه والعمل به.",
+          "after": "القرآن شرف للنبي ﷺ ولقومه، وسيُسألون عنه يوم القيامة. قال المختصر: عن الإيمان به واتباع هديه والدعوة إليه. وقال الميسر: عن الشكر لله عليه والعمل به.",
+          "note": "Run-on sentence with three clauses joined by commas; split at the attributions."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Qur'aanku waa sharaf Nebiga ﷺ iyo qowmkiisa; Maalinta Qiyaamahana waa laga weydiin doonaa. al-Mukhtasar: rumayntiisa, raacidda hanuunkiisa iyo u yeedhiddiisa. al-Muyassar: ku mahadnaqidda Alle iyo ku camal falkiisa.",
+          "after": "Qur'aanku waa sharaf u ah Nebiga ﷺ iyo qowmkiisa; Maalinta Qiyaamahana waa laga weydiin doonaa. al-Mukhtasar: rumayntiisa, raacidda hanuunkiisa iyo u yeedhiddiisa. al-Muyassar: ku mahadnaqidda Alle iyo ku camal falkiisa.",
+          "note": "\"waa sharaf Nebiga\" lacked the linking \"u ah\" (an honour for)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qur'aanku waa sharaf u ah Nebiga ﷺ iyo qowmkiisa; Maalinta Qiyaamahana waa laga weydiin doonaa. al-Mukhtasar: rumayntiisa, raacidda hanuunkiisa iyo u yeedhiddiisa. al-Muyassar: ku mahadnaqidda Alle iyo ku camal falkiisa.",
+          "after": "Qur'aanku waa sharaf u ah Nebiga ﷺ iyo qowmkiisa; Maalinta Qiyaamahana waa laga weydiin doonaa. Al-Mukhtasar: rumayntiisa, raacidda hanuunkiisa iyo u yeedhiddiisa. Al-Muyassar: ku mahadnaqidda Alle iyo ku camal falkiisa.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Quran is an honour for the Prophet ﷺ and his people, and they will be asked about it on the Day of Resurrection. al-Mukhtasar: about believing in it, following its guidance and calling to it. al-Muyassar: about thanking Allah for it and acting on it.",
+          "after": "The Quran is an honour for the Prophet ﷺ and his people, and they will be asked about it on the Day of Resurrection. Al-Mukhtasar: about believing in it, following its guidance and calling to it. Al-Muyassar: about thanking Allah for it and acting on it.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "043-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "043-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "043-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "043-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "043-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Mushrikiintu waxay shirkigooda ku marmarsiyoodeen doonista Alle. al-Muyassar iyo al-Sacdi: tani waa xujo baadil ah, maxaa yeelay Alle xujadiisa wuu ku oogay addoomadiisa; al-Muyassar: isagoo rasuullo diray oo kutub soo dejiyay.",
+          "after": "Mushrikiintu doonista Alle ayay marmarsiiyo uga dhigteen shirkigooda. al-Muyassar iyo al-Sacdi: tani waa xujo baadil ah, maxaa yeelay Alle xujadiisa wuu ku oogay addoomadiisa; al-Muyassar: isagoo rasuullo diray oo kutub soo dejiyay.",
+          "note": "\"ku marmarsiyoodeen\" is an unnatural verb form; rephrased as \"marmarsiiyo uga dhigteen\"."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mushrikiintu doonista Alle ayay marmarsiiyo uga dhigteen shirkigooda. al-Muyassar iyo al-Sacdi: tani waa xujo baadil ah, maxaa yeelay Alle xujadiisa wuu ku oogay addoomadiisa; al-Muyassar: isagoo rasuullo diray oo kutub soo dejiyay.",
+          "after": "Mushrikiintu doonista Alle ayay marmarsiiyo uga dhigteen shirkigooda. Al-Muyassar iyo al-Sacdi: tani waa xujo baadil ah, maxaa yeelay Alle xujadiisa wuu ku oogay addoomadiisa; al-Muyassar: isagoo rasuullo diray oo kutub soo dejiyay.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The polytheists used Allah's will as an excuse for associating partners with Him. al-Muyassar and al-Sa'di: this is a false argument, for Allah has established His proof against His servants; al-Muyassar: by sending messengers and revealing scriptures.",
+          "after": "The polytheists used Allah's will as an excuse for associating partners with Him. Al-Muyassar and al-Sa'di: this is a false argument, for Allah has established His proof against His servants; al-Muyassar: by sending messengers and revealing scriptures.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Digniin: in qadarka laga dhigto marmarsiiyo dembiyada",
+          "after": "Digniin: in qadarka laga dhigto marmarsiiyo dambiyada",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "043-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "احتج المكذبون بأنهم وجدوا آباءهم على دين وهم على آثارهم مقتدون، وقال السعدي: هي من أوهى الشبه.",
+          "after": "احتج المكذبون بأنهم وجدوا آباءهم على دين، وأنهم يتبعون طريقتهم. وقال السعدي: هي من أوهى الشبه.",
+          "note": "Closing phrase about following in the forefathers' footsteps echoed the verse wording; rephrased in reported speech. Sentence split before the attribution."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Dadka diiday rasuullada waxay ku marmarsiyoodeen inay awoowayaashood ku heleen diin, raadkoodana ay raacayaan. al-Sacdi: tani waa shubhada ugu tabarta yar.",
+          "after": "Dadka diiday rasuullada waxay marmarsiiyo ka dhigteen inay awoowayaashood ku heleen diin, raadkoodana ay raacayaan. al-Sacdi: tani waa shubhada ugu tabarta yar.",
+          "note": "\"ku marmarsiyoodeen\" is an unnatural verb form; rephrased."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka diiday rasuullada waxay marmarsiiyo ka dhigteen inay awoowayaashood ku heleen diin, raadkoodana ay raacayaan. al-Sacdi: tani waa shubhada ugu tabarta yar.",
+          "after": "Dadka diiday rasuullada waxay marmarsiiyo ka dhigteen inay awoowayaashood ku heleen diin, raadkoodana ay raacayaan. Al-Sacdi: tani waa shubhada ugu tabarta yar.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Those who rejected the messengers argued that they found their forefathers on a religion and were following in their footsteps. al-Sa'di: this is the flimsiest of arguments.",
+          "after": "Those who rejected the messengers argued that they found their forefathers on a religion and were following in their footsteps. Al-Sa'di: this is the flimsiest of arguments.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "043-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "من أعرض عن ذكر الرحمن وهو القرآن قُيّض له شيطان ملازم يزيده غواية، وقال الميسر: يمنعه الحلال ويبعثه على الحرام.",
+          "after": "من أعرض عن ذكر الرحمن، وهو القرآن، قُيّض له شيطان ملازم يزيده غواية. وقال الميسر: يمنعه الحلال ويبعثه على الحرام.",
+          "note": "Parenthetical gloss (the Quran) set off with commas; sentence split before the attribution."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofkii ka jeedsada xusidda Raxmaanka, oo ah Qur'aanka, waxaa loo yeelaa shaydaan had iyo jeer la socda oo sii lumiya. al-Muyassar: wuxuu ka celiyaa xalaasha, xaaraantana u kiciyaa.",
+          "after": "Qofkii ka jeedsada xusidda Raxmaanka, oo ah Qur'aanka, waxaa loo yeelaa shaydaan had iyo jeer la socda oo sii lumiya. Al-Muyassar: wuxuu ka celiyaa xalaasha, xaaraantana u kiciyaa.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever turns away from the remembrance of the Most Merciful — the Quran — is assigned a devil as a constant companion who leads him further astray. al-Muyassar: it keeps him from the lawful and drives him to the forbidden.",
+          "after": "Whoever turns away from the remembrance of the Most Merciful — the Quran — is assigned a devil as a constant companion who leads him further astray. Al-Muyassar: it keeps him from the lawful and drives him to the forbidden.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "043-p05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "repetition"
+          ],
+          "severity": "minor",
+          "before": "Kuwii ku saaxiibay gaalnimada iyo caasinimada Alle, Maalinta Qiyaamaha way iska bari noqonayaan oo cadow ayay isu noqonayaan.",
+          "after": "Kuwii ku saaxiibay gaalnimada iyo caasinimada Alle, Maalinta Qiyaamaha way iska bari noqonayaan, waxayna isu noqonayaan cadow.",
+          "note": "\"noqonayaan\" repeated in two coordinated clauses; restructured."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Digniin: saaxiibtinimada dembiga",
+          "after": "Digniin: saaxiibtinimada dambiga",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "043-p06",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أنكر الله على المشركين أن يقسموا رحمته كما يشاؤون، فهو الذي قسم بينهم معيشتهم، ورحمة ربك خير مما يجمعون.",
+          "after": "أنكر الله على المشركين أن يقسموا رحمته كما يشاؤون، فهو الذي قسم بينهم معيشتهم، ورحمته أفضل مما يجمعونه من متاع الدنيا.",
+          "note": "verse_overlap: 5-word run of verse wording (the closing clause about the Lord's mercy being better than what they gather); rephrased in reported speech with the same meaning."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

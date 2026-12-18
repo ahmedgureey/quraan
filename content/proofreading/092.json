@@ -1,0 +1,160 @@
+{
+  "surah": 92,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "092-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Al-Layl is a Makkan Surah. It swears by the night, the day and the creation of male and female that people's efforts differ. Whoever gives, is mindful of Allah and affirms the reward is eased towards good; whoever is stingy, thinks himself self-sufficient and denies is eased towards evil. It warns of the Fire and praises the one who spends his wealth seeking Allah's face. The selected teachings are not a complete list.",
+          "after": "Al-Layl is a Makkan Surah. It swears by the night, the day and the creation of male and female that people's efforts differ. Whoever gives, is mindful of Allah and affirms the reward, the way to good is made easy for him; whoever is stingy, thinks himself self-sufficient and denies it, the way to evil is made easy for him. It warns of the Fire and praises the one who spends his wealth seeking Allah's face. The selected teachings are not a complete list.",
+          "note": "The sentence read as \"affirms that the reward is eased\"; restructured to remove the ambiguity."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "092-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kan bixiya waxa ku waajibka ah sida sakada, nafaqada iyo kafaaraadka, ka dhawrsada waxa Alle reebay, rumeeyana ballanka Alle, Alle wuxuu u fududeeyaa camalka wanaagsan. al-Sacdi: bixintu waxay ka kooban tahay cibaadooyinka maalka iyo jidhka.",
+          "after": "Kan bixiya waxa ku waajibka ah sida sakada, nafaqada iyo kafaaraadka, ka dhawrsada waxa Alle reebay, rumeeyana ballanka Alle, Alle wuxuu u fududeeyaa camalka wanaagsan. Al-Sacdi: bixintu waxay ka kooban tahay cibaadooyinka maalka iyo jidhka.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever gives what is due, such as zakah, maintenance and expiation, guards against what Allah forbade, and affirms Allah's promise, Allah makes good deeds easy for him. al-Sa'di: giving includes financial and bodily acts of worship.",
+          "after": "Whoever gives what is due, such as zakah, maintenance and expiation, guards against what Allah forbade, and affirms Allah's promise, Allah makes good deeds easy for him. Al-Sa'di: giving includes financial and bodily acts of worship.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "092-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Qofka ugu taqwada badan wuxuu hantidiisa u bixiyaa si uu dembiyada uga daahirsado, isagoon u bixin si uu ugu abaal gudo nimco qof kale u galay, wejiga Rabbigiis ee sare oo keliya ayuu doonayaa.",
+          "after": "Qofka ugu taqwada badan wuxuu hantidiisa u bixiyaa si uu dambiyada uga daahirsado, isagoon u bixin si uu ugu abaal gudo nimco qof kale u galay, wejiga Rabbigiis ee sare oo keliya ayuu doonayaa.",
+          "note": "Glossary spelling dambi (not dembi)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "الأتقى ينفق ماله ليتطهر من الذنوب، لا ليكافئ نعمة أسداها إليه أحد، وإنما يريد وجه ربه الأعلى.",
+          "after": "الأتقى ينفق ماله ليتطهر من الذنوب، لا ليكافئ نعمة أسداها إليه أحد، وإنما يقصد بإنفاقه وجه ربه العليّ.",
+          "note": "Open Phase 12 verse_wording issue: the ending followed verse wording; rephrased with the same meaning."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open question stays open: whether to restore al-Sa'di's point on spending that neglects an obligation. Not changed here."
+        }
+      ]
+    },
+    {
+      "claimId": "092-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kan ku bakhaylo waxa ku waajibka ah, isku kaafiya hantidiisa oo aan Alle fadligiisa weydiisan, beeniyana ballanka Alle, sharka ayaa loo fududeeyaa, hantidiisuna waxba uma taro marka uu halaagsamo. al-Sacdi: wuxuu ka tagay cibaadada Alle, ma uusan arag baahida uu u qabo Rabbigiis.",
+          "after": "Kan ku bakhaylo waxa ku waajibka ah, isku kaafiya hantidiisa oo aan Alle fadligiisa weydiisan, beeniyana ballanka Alle, sharka ayaa loo fududeeyaa, hantidiisuna waxba uma taro marka uu halaagsamo. Al-Sacdi: wuxuu ka tagay cibaadada Alle, ma uusan arag baahida uu u qabo Rabbigiis.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "من بخل بماله فلم يبذله فيما يجب، واستغنى بماله عن الله فلم يسأله من فضله، وكذّب بما وعد الله، يُيسّر له الشر ولا يغني عنه ماله إذا هلك، وقال السعدي: ترك عبوديته ولم ير نفسه مفتقرة إلى ربها.",
+          "after": "من بخل بماله فلم يبذله فيما يجب، واستغنى بماله عن الله فلم يسأله من فضله، وكذّب بما وعد الله، يُيسّر له الشر ولا ينفعه ماله إذا هلك، وقال السعدي: ترك عبوديته ولم ير نفسه مفتقرة إلى ربها.",
+          "note": "verse_overlap flagged a 4-word run of verse wording; rephrased with the same meaning."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever withholds his wealth from what is due, thinks his wealth makes him independent of Allah so he asks nothing of His bounty, and denies Allah's promise, is eased towards evil, and his wealth will not help him when he perishes. al-Sa'di: he abandons worship and does not see his own need for his Lord.",
+          "after": "Whoever withholds his wealth from what is due, thinks his wealth makes him independent of Allah so he asks nothing of His bounty, and denies Allah's promise, is eased towards evil, and his wealth will not help him when he perishes. Al-Sa'di: he abandons worship and does not see his own need for his Lord.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

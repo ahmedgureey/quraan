@@ -1,0 +1,359 @@
+{
+  "surah": 58,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "058-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Al-Mujadila is a Madinan Surah. It opens with the woman who complained to Allah about her husband, and the ruling on zihar. It affirms Allah's knowledge of every private conversation, sets the manners of private talk and gatherings, warns of the hypocrites and their false oaths, and distinguishes the party of Allah from the party of Satan. The details of the zihar expiation are not summarised. The selected teachings are not a complete list.",
+          "after": "Al-Mujadila is a Madinan Surah. It opens with the woman who complained to Allah about her husband, and the ruling on zihar. It affirms Allah's knowledge of every private conversation and sets the manners of private talk and gatherings. It warns of the hypocrites and their false oaths, and distinguishes the party of Allah from the party of Satan. The details of the zihar expiation are not summarised. The selected teachings are not a complete list.",
+          "note": "35-word sentence split in two."
+        }
+      ]
+    },
+    {
+      "claimId": "058-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray in markay qarsoodi isula hadlaan ay ka hadlaan wanaag iyo adeecidda Alle, oo ay Alle ka cabsadaan. al-Sacdi: \"birr\" waa magac guud oo khayr kasta iyo adeec kasta koobaya.",
+          "after": "Mu'miniinta waxaa la faray in markay qarsoodi isula hadlaan ay ka hadlaan wanaag iyo adeecidda Alle, oo ay Alle ka cabsadaan. Al-Sacdi: \"birr\" waa magac guud oo khayr kasta iyo adeecid kasta koobaya.",
+          "note": "'adeec' → noun 'adeecid' (obedience). Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded, when they talk privately, to talk of goodness and obedience and to be mindful of Allah. al-Sa'di: \"birr\" is a comprehensive name for every good and every act of obedience.",
+          "after": "Believers are commanded, when they talk privately, to talk of goodness and obedience and to be mindful of Allah. Al-Sa'di: \"birr\" is a comprehensive name for every good and every act of obedience.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "058-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay fadhiyada isu ballaadhiyaan marka laga codsado, iyo inay kacaan marka laga codsado; Alle wuxuu kor u qaadaa darajada mu'miniinta iyo kuwa cilmiga la siiyey. al-Sacdi: tani waa anshax Alle addoomadiisa baray.",
+          "after": "Mu'miniinta waxaa la faray inay fadhiyada isu ballaadhiyaan marka laga codsado, iyo inay kacaan marka laga codsado; Alle wuxuu kor u qaadaa darajada mu'miniinta iyo kuwa cilmiga la siiyey. Al-Sacdi: tani waa anshax Alle addoomadiisa mu'miniinta ah baray.",
+          "note": "Arabic لعباده المؤمنين: 'believing' servants was missing in Somali. Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أُمر المؤمنون أن يتفسحوا في المجالس إذا طُلب منهم، وأن ينهضوا إذا طُلب منهم، ويرفع الله المؤمنين والذين أوتوا العلم درجات، وقال السعدي: هذا تأديب من الله لعباده المؤمنين.",
+          "after": "أُمر المؤمنون أن يتفسحوا في المجالس إذا طُلب منهم، وأن ينهضوا إذا طُلب منهم، ويرفع الله منازل المؤمنين ومن آتاهم العلم، وقال السعدي: هذا تأديب من الله لعباده المؤمنين.",
+          "note": "Four-word run of 58:11 rephrased in reported wording; same meaning (Allah raises the rank of the believers and of those given knowledge)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to make room in gatherings when asked, and to rise when asked; Allah raises in rank the believers and those given knowledge. al-Sa'di: this is etiquette Allah teaches His believing servants.",
+          "after": "Believers are commanded to make room in gatherings when asked, and to rise when asked; Allah raises in rank the believers and those given knowledge. Al-Sa'di: this is etiquette Allah teaches His believing servants.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open verse_wording issue (58:11) resolved by rephrasing; a reviewer should confirm the new Arabic wording."
+        }
+      ]
+    },
+    {
+      "claimId": "058-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Markii Alle mu'miniinta ka dhaafay sadaqadii ka horraysay wada-hadalka Nebiga ﷺ, waxaa la faray inay salaadda oogaan, sakada bixiyaan, Alle iyo Rasuulkiisana adeecaan. al-Muyassar: ku sugnaada oo ku joogteeya.",
+          "after": "Markii Alle mu'miniinta ka dhaafay sadaqadii ka horraysay wada-hadalka Nebiga ﷺ, waxaa la faray inay salaadda oogaan, sakada bixiyaan, Alle iyo Rasuulkiisana adeecaan. Al-Muyassar: ku sugnaada oo ku joogteeya.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "When Allah relieved the believers of the charity before a private talk with the Prophet ﷺ, they were commanded to establish the prayer, give zakah and obey Allah and His Messenger. al-Muyassar: hold firm and keep it up.",
+          "after": "When Allah relieved the believers of the charity before a private talk with the Prophet ﷺ, they were commanded to establish the prayer, give zakah and obey Allah and His Messenger. Al-Muyassar: hold firm and keep it up.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "058-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Wada-hadalka qarsoodiga ah ee dembiga ahi wuxuu ka yimaadaa Shaydaanka si uu mu'miniinta u murugeeyo, mana dhibi karto waxba haddii aanu Alle doonin mooyee; mu'miniintu Alle keligiis ha isku halleeyaan.",
+          "after": "Wada-hadalka qarsoodiga ah ee dambiga ahi wuxuu ka yimaadaa Shaydaanka si uu mu'miniinta u murugeeyo, mana dhibi karto waxba haddii aanu Alle doonin mooyee; mu'miniintu Alle keligiis ha isku halleeyaan.",
+          "note": "dembi → dambi (glossary G67 spelling)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Open from Phase 12: should the jussive فليعتمد (58:10) make this an explicit_command rather than derived_guidance? Scholar to decide."
+        }
+      ]
+    },
+    {
+      "claimId": "058-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Saddex qof oo qarsoodi isula hadla Alle ayaa cilmigiisa kula jira, shan qofna sidoo kale, meel kasta oo ay joogaan; kadibna Maalinta Qiyaamaha ayuu u sheegi doonaa waxay sameeyeen. al-Sacdi: la-jirkani waa la-jir cilmi iyo koobid.",
+          "after": "Saddex qof oo qarsoodi isula hadla Alle ayaa cilmigiisa kula jira, shan qofna sidoo kale, meel kasta oo ay joogaan; kadibna Maalinta Qiyaamaha ayuu u sheegi doonaa waxay sameeyeen. Al-Sacdi: la-jirkani waa la-jir cilmi iyo koobid.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah's knowledge is present in every secret conversation: with three He is the fourth, with five the sixth, wherever they are, and on the Day of Resurrection He will tell them what they did. al-Sa'di: this nearness is that of knowledge and encompassing.",
+          "after": "Allah's knowledge is present in every secret conversation: with three He is the fourth, with five the sixth, wherever they are, and on the Day of Resurrection He will tell them what they did. Al-Sa'di: this nearness is that of knowledge and encompassing.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "058-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Reebidda wada-hadalka qarsoodiga ah ee dembiga, xadgudubka iyo caasinimada",
+          "after": "Reebidda wada-hadalka qarsoodiga ah ee dambiga, xadgudubka iyo caasinimada",
+          "note": "dembi → dambi (glossary G67 spelling)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa laga reebay inay qarsoodi isula hadlaan wax dembi ah, xadgudub ku ah dadka kale, ama caasinimo Rasuulka ah.",
+          "after": "Mu'miniinta waxaa laga reebay inay qarsoodi isula hadlaan wax dambi ah, xadgudub ku ah dadka kale, ama caasinimo Rasuulka ah.",
+          "note": "dembi → dambi (glossary G67 spelling)."
+        }
+      ]
+    },
+    {
+      "claimId": "058-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Ninka xaaskiisa ku yidhaahda \"waxaad ii tahay sida dhabarka hooyaday\" wuxuu ku hadlay hadal xun oo been ah; xaaskiisu hooyadiis ma aha. al-Muyassar: wuxuu caasiyey Alle oo ka hor yimid sharciga. Alle wuxuu u dejiyey kafaaraad; faahfaahinteeda culimada ayaa laga weydiiyaa.",
+          "after": "Ninka xaaskiisa ku yidhaahda \"waxaad ii tahay sida dhabarka hooyaday\" wuxuu ku hadlay hadal xun oo been ah; xaaskiisu hooyadiis ma aha. Al-Muyassar: wuxuu caasiyey Alle oo ka hor yimid sharciga. Alle wuxuu u dejiyey kafaaraad; faahfaahinteeda culimada ayaa laga weydiiyaa.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "A man who says to his wife, 'You are to me like my mother's back', has said something repugnant and false; his wife is not his mother. al-Muyassar: such men disobey Allah and break the law. Allah legislated an expiation; its details are for scholars.",
+          "after": "A man who says to his wife, 'You are to me like my mother's back', has said something repugnant and false; his wife is not his mother. Al-Muyassar: such men disobey Allah and break the law. Allah legislated an expiation; its details are to be learned from scholars.",
+          "note": "Arabic تُعرف تفاصيلها من أهل العلم: the details are learned from scholars. Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "058-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": []
+    },
+    {
+      "claimId": "058-p04",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "اتخذ المنافقون أيمانهم الكاذبة وقاية، فصدوا عن سبيل الله، فلهم عذاب مهين.",
+          "after": "اتخذ المنافقون أيمانهم الكاذبة وقاية، فصرفوا الناس بذلك عن طريق الله، فلهم عذاب مهين.",
+          "note": "Four-word run of 58:16 rephrased; meaning unchanged (they turned people from Allah's path), and the object 'people' made explicit as in so/en."
+        }
+      ]
+    },
+    {
+      "claimId": "058-p05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "verse_wording",
+            "capitalization"
+          ],
+          "severity": "major",
+          "before": "Qof rumeeya Alle iyo Maalinta Aakhiro lama arko isagoo jecel oo la saaxiib ah kuwa la cadaawada Alle iyo Rasuulkiisa, xataa haddii ay yihiin aabbayaashood ama qaraabadood. al-Mukhtasar: xidhiidhka iimaanku wuu ka sarreeyaa xidhiidh kasta.",
+          "after": "Iimaanka Alle iyo Maalinta Aakhiro iskuma darsamaan jacaylka iyo saaxiibtinimada kuwa la cadaawada Alle iyo Rasuulkiisa, xataa haddii ay yihiin aabbayaal ama qaraabo. Al-Mukhtasar: xidhiidhka iimaanku wuu ka sarreeyaa xidhiidh kasta.",
+          "note": "Somali read like a translation of the verse ('you will not find…'); the Arabic says faith does not coexist with loving and allying with those hostile to Allah. Rewritten to match the Arabic. Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Faith in Allah and the Last Day does not coexist with loving and allying with those who oppose Allah and His Messenger, even fathers or kin. al-Mukhtasar: the bond of faith is higher than every other bond.",
+          "after": "Faith in Allah and the Last Day does not coexist with loving and allying with those who oppose Allah and His Messenger, even fathers or kin. Al-Mukhtasar: the bond of faith is higher than every other bond.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    }
+  ]
+}

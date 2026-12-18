@@ -1,0 +1,130 @@
+{
+  "surah": 99,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "099-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "099-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofkii sameeya khayr le'eg miisaanka qudhaanjo yar, wuxuu arki doonaa abaalgudkiisa aakhiro. al-Sacdi: haddii waxa ugu yar la arko oo lagu abaal mariyo, waxa ka weynna sidaas oo kale ayay ka mudan tahay; aayaddu waxay ka kooban tahay khayrka oo dhan.",
+          "after": "Qofkii sameeya khayr le'eg miisaanka qudhaanjo yar, wuxuu arki doonaa abaalgudkiisa aakhirada. Al-Sacdi: haddii waxa ugu yar la arko oo lagu abaal mariyo, waxa ka weynna sidaas oo kale ayay ka mudan tahay; aayaddu waxay ka kooban tahay khayrka oo dhan.",
+          "note": "Glossary form aakhirada. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever does good the weight of a tiny ant will see its reward in the Hereafter. al-Sa'di: if the smallest thing is seen and repaid, anything greater is even more so; this covers all good.",
+          "after": "Whoever does good the weight of a tiny ant will see its reward in the Hereafter. Al-Sa'di: if the smallest thing is seen and repaid, anything greater is even more so; this covers all good.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "099-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "consistency",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Dhulka ayaa ka marag kici doona camallada",
+          "after": "Dhulku wuxuu ka marag kici doonaa waxa dushiisa lagu sameeyey",
+          "note": "Arabic بما عُمل عليها (what was done on it)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Maalinta Qiyaamaha dhulku wuxuu ka warrami doonaa khayrka iyo sharka dushiisa lagu sameeyey, maxaa yeelay Alle ayaa amray. al-Sacdi: dhulku wuxuu ka mid yahay markhaatiyaasha addoomaha ka marag kaca.",
+          "after": "Maalinta Qiyaamaha dhulku wuxuu ka warrami doonaa khayrka iyo sharka dushiisa lagu sameeyey, maxaa yeelay Alle ayaa amray. Al-Sacdi: dhulku wuxuu ka mid yahay markhaatiyaasha addoomaha ka marag kaca.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "On the Day of Resurrection the earth will report the good and evil done on it, because Allah commanded it. al-Sa'di: the earth is among the witnesses that testify about people's deeds.",
+          "after": "On the Day of Resurrection the earth will report the good and evil done on it, because Allah commanded it. Al-Sa'di: the earth is among the witnesses that testify about people's deeds.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "099-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Qofkii sameeya shar le'eg miisaanka qudhaanjo yar, wuxuu arki doonaa ciqaabkiisa aakhiro. Dadku waxay ka soo baxaan goobta xisaabta kooxo kala duwan si Alle u tuso camalladoodii wanaagsanaa iyo kuwii xumaa.",
+          "after": "Qofkii sameeya shar le'eg miisaanka qudhaanjo yar, wuxuu arki doonaa ciqaabkiisa aakhirada. Dadku waxay ka soo baxaan goobta xisaabta kooxo kala duwan si Alle u tuso camalladoodii wanaagsanaa iyo kuwii xumaa.",
+          "note": "Glossary form aakhirada."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

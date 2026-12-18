@@ -1,0 +1,403 @@
+{
+  "surah": 34,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "034-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Saba' waa suurad Makki ah. Waxay ku bilaabantaa ammaanta Alle iyo ballaadhka cilmigiisa, waxayna ka jawaabtaa kuwa diida soo bixidda. Waxay sheegtaa nimcooyinkii Alle siiyey Daa'uud iyo Sulaymaan iyo shukrigooda, qowmkii Saba' iyo sidii nimcadoodii loogu beddelay markay ka jeesteen, doodda raacayaasha iyo madaxda ee aakhirada, iyo in hantida iyo carruurtu aanay qofka Alle u dhowaynin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Saba' waa suurad Makki ah. Waxay ku bilaabantaa ammaanta Alle iyo ballaadhka cilmigiisa, waxayna ka jawaabtaa kuwa diida soo-bixinta. Waxay sheegtaa nimcooyinkii Alle siiyey Daa'uud iyo Sulaymaan iyo shukrigooda, iyo qowmkii Saba' iyo sidii nimcadoodii loogu beddelay markay ka jeesteen. Waxay kale oo ay sheegtaa doodda raacayaasha iyo madaxda ee aakhirada, iyo in hantida iyo carruurtu aanay qofka Alle u dhowaynin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "البعث → 'soo-bixinta' (glossary G35); long list sentence split in two."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "034-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Ehelka Daa'uud waxaa la faray inay camal ku shukriyaan nimcooyinka Alle siiyey; addoomada Alle kuwa shukriya waa yar yihiin.",
+          "after": "Ehelka Daa'uud waxaa la faray inay camal ku shukriyaan nimcooyinka Alle siiyey. Alle wuxuu sheegay in addoomadiisa kuwa shukriya ay yar yihiin.",
+          "note": "Arabic attributes the statement to Allah (أخبر الله); Somali left it unattributed."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "034-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "034-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Alle ayaa rizqiga u ballaadhiya ama u cidhiidhiya cidduu doono; wixii loo bixiyo jidkiisa wuu beddelaa adduunka, aakhirana ajar buu ku bixiyaa. al-Muyassar: rizqiga isaga keligiis ka raadsada.",
+          "after": "Alle ayaa rizqiga u ballaadhiya ama u cidhiidhiya cidduu doono; wixii jidkiisa lagu bixiyo adduunka ayuu ku beddelaa, aakhirana ajar buu ka siiyaa. al-Muyassar: rizqiga isaga keligiis ka raadsada.",
+          "note": "Missing locative 'ku' for 'in this world'; 'loo bixiyo jidkiisa' → 'jidkiisa lagu bixiyo'; 'ajar ku bixiyaa' → 'ajar ka siiyaa'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle ayaa rizqiga u ballaadhiya ama u cidhiidhiya cidduu doono; wixii jidkiisa lagu bixiyo adduunka ayuu ku beddelaa, aakhirana ajar buu ka siiyaa. al-Muyassar: rizqiga isaga keligiis ka raadsada.",
+          "after": "Alle ayaa rizqiga u ballaadhiya ama u cidhiidhiya cidduu doono; wixii jidkiisa lagu bixiyo adduunka ayuu ku beddelaa, aakhirana ajar buu ka siiyaa. Al-Muyassar: rizqiga isaga keligiis ka raadsada.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah makes clear that He widens or restricts provision for whom He wills, and that whatever is spent in His way He replaces in this world and rewards in the next. al-Muyassar: so seek provision from Him alone.",
+          "after": "Allah makes clear that He widens or restricts provision for whom He wills, and that whatever is spent in His way He replaces in this world and rewards in the next. Al-Muyassar: so seek provision from Him alone.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "034-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Hantida iyo carruurtu iskood qofka Alle uma dhoweeyaan; waxaa u dhoweeya iimaanka iyo camalka wanaagsan. al-Mukhtasar: hantidu markii jidka Alle lagu bixiyo, carruurtuna ducadooda.",
+          "after": "Hantida iyo carruurtu iskood qofka Alle uma dhoweeyaan; waxaa u dhoweeya iimaanka iyo camalka wanaagsan. al-Mukhtasar: hantidu markii jidka Alle lagu bixiyo, carruurtuna markay u duceeyaan.",
+          "note": "Elliptic phrase made into a clear clause (children by their supplication)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Hantida iyo carruurtu iskood qofka Alle uma dhoweeyaan; waxaa u dhoweeya iimaanka iyo camalka wanaagsan. al-Mukhtasar: hantidu markii jidka Alle lagu bixiyo, carruurtuna markay u duceeyaan.",
+          "after": "Hantida iyo carruurtu iskood qofka Alle uma dhoweeyaan; waxaa u dhoweeya iimaanka iyo camalka wanaagsan. Al-Mukhtasar: hantidu markii jidka Alle lagu bixiyo, carruurtuna markay u duceeyaan.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah makes clear that wealth and children do not in themselves bring anyone closer to Him; faith and good deeds do. al-Mukhtasar: wealth when spent in His way, and children through their supplication.",
+          "after": "Allah makes clear that wealth and children do not in themselves bring anyone closer to Him; faith and good deeds do. Al-Mukhtasar: wealth when spent in His way, and children through their supplication.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "034-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "034-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Raacayaasha iyo madaxda aakhirada way is eedayn doonaan; raacayaashu waxay ku doodi doonaan dhagartii madaxdoodu habeen iyo maalin samayn jirtay. al-Muyassar: aayaddu waxay leedahay digniin adag oo ka dhan ah raacidda kuwa baadida ugu yeera iyo hoggaamiyeyaasha xadgudubka.",
+          "after": "Raacayaasha iyo madaxda aakhirada way is eedayn doonaan; raacayaashu waxay ku doodi doonaan dhagartii madaxdoodu habeen iyo maalin samayn jirtay. Al-Muyassar: aayaddu waxay leedahay digniin adag oo ka dhan ah raacidda kuwa baadida ugu yeera iyo hoggaamiyeyaasha xadgudubka.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Followers and leaders will blame each other in the Hereafter, the followers pointing to their leaders' scheming night and day. al-Muyassar: the verse carries a strong warning against following those who call to misguidance and the leaders of tyranny.",
+          "after": "Followers and leaders will blame each other in the Hereafter, the followers pointing to their leaders' scheming night and day. Al-Muyassar: the verse carries a strong warning against following those who call to misguidance and the leaders of tyranny.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "034-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "افتخر المترفون بكثرة الأموال والأولاد وزعموا أنهم لن يعذبوا، وقال الميسر: ظنوا أن الله أعطاهم ذلك لرضاه عنهم.",
+          "after": "افتخر المترفون بكثرة الأموال والأولاد وزعموا أنهم لن يُعذبوا، وقال الميسر: ظنوا أن الله أعطاهم ذلك لرضاه عنهم.",
+          "note": "Added damma to mark the passive (would not be punished)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "repetition",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Kuwa barwaaqada leh waxay ku faaneen hanti iyo carruur badan, waxayna sheegteen in aan la cadaabi doonin. al-Muyassar: waxay moodeen in Alle u siiyey raallinimo uu ka raalli yahay darteed.",
+          "after": "Kuwa barwaaqada leh waxay ku faaneen hanti iyo carruur badan, waxayna sheegteen in aan la cadaabi doonin. al-Muyassar: waxay moodeen in Alle waxaas u siiyey isagoo ka raalli ah.",
+          "note": "Garbled repetition ('raallinimo uu ka raalli yahay') and missing object fixed."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "The affluent boasted of their wealth and children and claimed they would not be punished. al-Muyassar: they assumed Allah gave them these out of pleasure with them.",
+          "after": "The affluent boasted of their wealth and children and claimed they would not be punished. al-Muyassar: they assumed Allah gave them these because He was pleased with them.",
+          "note": "Clearer English for لرضاه عنهم."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa barwaaqada leh waxay ku faaneen hanti iyo carruur badan, waxayna sheegteen in aan la cadaabi doonin. al-Muyassar: waxay moodeen in Alle waxaas u siiyey isagoo ka raalli ah.",
+          "after": "Kuwa barwaaqada leh waxay ku faaneen hanti iyo carruur badan, waxayna sheegteen in aan la cadaabi doonin. Al-Muyassar: waxay moodeen in Alle waxaas u siiyey isagoo ka raalli ah.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The affluent boasted of their wealth and children and claimed they would not be punished. al-Muyassar: they assumed Allah gave them these because He was pleased with them.",
+          "after": "The affluent boasted of their wealth and children and claimed they would not be punished. Al-Muyassar: they assumed Allah gave them these because He was pleased with them.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "034-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "word_choice"
+          ],
+          "severity": "major",
+          "before": "The people of Saba' were told to eat from Allah's provision and thank Him; when they turned away, He sent a flood that ruined their gardens and replaced their blessing.",
+          "after": "The people of Saba' were commanded to eat from Allah's provision and thank Him; when they turned away, He sent a flood that ruined their gardens and changed their blessings.",
+          "note": "Arabic أُمر is a command, not 'told'; بدّل نعمتهم = changed their blessings ('replaced their blessing' was ambiguous)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "034-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "لما مات سليمان لم يدل الجن على موته إلا دابة الأرض تأكل عصاه، فلما سقط تبينوا أنهم لا يعلمون الغيب، وقال الميسر: في الآية رد على من يعتقد أن الجن يعلمون الغيب.",
+          "after": "لما مات سليمان لم يعرف الجن موته، ولم يدلهم على ذلك سوى دابة الأرض وهي تأكل عصاه، فلما سقط تبينوا أنهم لا يعلمون الغيب، وقال الميسر: في الآية رد على من يعتقد أن الجن يعلمون الغيب.",
+          "note": "Six-word run of verse wording (34:14) rephrased in reported speech; meaning unchanged."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Markii Sulaymaan dhintay, jinniga uma muuqan dhimashadiisa ilaa xasharaad ka cuntay ushiisii; markuu dhacay ayay ogaadeen inaanay waxa maqan aqoon. al-Muyassar: aayaddu waxay beenisaa aaminaadda ah in jinnigu yaqaan waxa maqan.",
+          "after": "Markii Sulaymaan dhintay, jinniga uma muuqan dhimashadiisa ilaa xasharaad ka cuntay ushiisii; markuu dhacay ayay ogaadeen inaanay waxa maqan aqoon. Al-Muyassar: aayaddu waxay beenisaa aaminaadda ah in jinnigu yaqaan waxa maqan.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "When Solomon died, nothing showed the jinn his death but a creature eating his staff; when he fell, they realised they did not know the unseen. al-Muyassar: the verse refutes the belief that the jinn know the unseen.",
+          "after": "When Solomon died, nothing showed the jinn his death but a creature eating his staff; when he fell, they realised they did not know the unseen. Al-Muyassar: the verse refutes the belief that the jinn know the unseen.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "034-p05",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "يقول الكفار حين يرون مصيرهم آمنا، ولا ينفعهم الإيمان حينئذ، لأن الدنيا دار العمل وقد خرجوا منها.",
+          "after": "يقول الكفار حين يرون مصيرهم: آمنا، ولا ينفعهم الإيمان حينئذ، لأن الدنيا دار العمل وقد خرجوا منها.",
+          "note": "Colon before the reported words, as in Somali."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "034-p06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "consistency",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Digniin: baryidda ilaahyo kale",
+          "after": "Digniin: baryidda cid aan Alle ahayn",
+          "note": "Arabic دعاء غير الله = calling on anyone other than Allah; 'ilaahyo kale' (other gods) narrowed it."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Waxyaabaha Alle ka sokow la caabudo ma lahan xataa culayska qardhaas samooyinka iyo dhulka, kuma lahan wax shirko ah, Allena kaalmo kama helo.",
+          "after": "Waxyaabaha Alle ka sokow la caabudo ma lahan xataa culayska qardhaas samooyinka iyo dhulka, wax qayb ahna kuma lahan, Allena kaalmo kama helo.",
+          "note": "'shirko' (partnership) is easily confused with shirk; 'qayb' (share) is clearer."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

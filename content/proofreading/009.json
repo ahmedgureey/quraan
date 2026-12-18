@@ -1,0 +1,378 @@
+{
+  "surah": 9,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "009-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "consistency",
+            "sentence_structure",
+            "word_choice"
+          ],
+          "severity": "major",
+          "before": "Suuradda At-Tawbah waa suurad Madani ah oo aan ku bilaabmin \"Bismillaah\". Waxay ka hadlaysaa heshiisyadii mushrikiinta iyo waqtiga loo qabtay, duullaankii Tabuuk, iyo sifooyinka munaafiqiinta iyo marmarsiyooyinkooda. Waxay caddaynaysaa kuwa sakada mutaysta, sifooyinka mu'miniinta, qaddarinta jacaylka Alle iyo Rasuulka, iyo in Alle aqbalo toobadda — sida saddexdii dib u dhacday. Xukunno badan oo dagaalka ku saabsan oo ku jira waxay ku xidhan yihiin xaalado gaar ah. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda At-Tawbah waa suurad Madani ah oo aan ku bilaabmin \"Bismillaah\". Waxay ka hadlaysaa heshiisyadii mushrikiinta iyo muddadooda, duullaankii Tabuuk, iyo sifooyinka munaafiqiinta iyo marmarsiyooyinkooda. Waxay caddaynaysaa kuwa sakada mutaysta, sifooyinka mu'miniinta, ka hormarinta jacaylka Alle iyo Rasuulkiisa, iyo in Alle aqbalo toobadda, sida toobaddii saddexdii dib u haray. Qaar badan oo ka mid ah xukunnada dagaalka ee suuradda ku jira waxay ku xidhan yihiin xaalado gaar ah. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Phase 12 fix (تقديم = putting first, ورسوله = His Messenger) had been lost: 'qaddarinta jacaylka Alle iyo Rasuulka' restored to 'ka hormarinta ... Rasuulkiisa'. Reworded the awkward 'Xukunno badan ... oo ku jira' sentence (same meaning: many, not most); أجلها = their term (muddadooda); كتوبة الثلاثة = like the repentance of the three."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "text",
+          "note": "Open scholar question (Phase 11/12): is the sentence that many of the Surah's rulings on fighting are tied to particular circumstances acceptable as worded, or should it be removed or replaced with wording from a named source? Not changed."
+        }
+      ]
+    },
+    {
+      "claimId": "009-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "009-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Only those are worthy of tending Allah's mosques who have faith in Allah and the Day of Resurrection, perform the prayer, pay zakah and fear no one besides Allah.",
+          "after": "Only those who believe in Allah and the Day of Resurrection, perform the prayer, pay zakah and fear no one besides Allah are worthy of tending His mosques.",
+          "note": "Split subject and long relative clause read awkwardly; reordered. صدّق = believe."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "009-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "readability",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Jacaylka Alle, Rasuulkiisa iyo dadaalka jidkiisa waa in laga hormariyo qaraabada, xoolaha, ganacsiga iyo guryaha; kuwa ka hormariya waxaa loo sheegay inay sugaan amarka Alle.",
+          "after": "Jacaylka Alle, Rasuulkiisa iyo dadaalka jidkiisa waa in laga hormariyo jacaylka qaraabada, xoolaha, ganacsiga iyo guryaha; kuwa waxyaalahaas ka hormariyana waxaa loo sheegay inay sugaan amarka Alle.",
+          "note": "Clarified that it is the love of relatives etc. (محبة الأقارب) and what 'those who put them first' refers to."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "009-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "009-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Sakada waajibka ah waxaa la siiyaa siddeed kooxood oo keliya: fuqarada, masaakiinta, shaqaalaha ururiya, kuwa qalbigooda la soo jiidanayo, xoraynta addoonta, deynlayaasha, jidka Alle, iyo musaafurka go'ay.",
+          "after": "Sakada waajibka ah waxaa la siiyaa siddeed kooxood oo keliya: fuqarada, masaakiinta, shaqaalaha ka shaqeeya sakada, kuwa qalbigooda la soo jiidanayo, xoraynta addoonta, deynlayaasha, jidka Alle, iyo musaafurka go'ay.",
+          "note": "العاملين عليها = those who work on it; 'shaqaalaha ururiya' lacked an object."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Obligatory zakah goes only to eight groups: the poor, the needy, those who collect it, those whose hearts are to be reconciled, freeing slaves, debtors, the cause of Allah, and stranded travellers.",
+          "after": "Obligatory zakah goes only to eight groups: the poor, the needy, those who collect it, those whose hearts are to be reconciled, freeing slaves, debtors, those in the cause of Allah, and stranded travellers.",
+          "note": "List item 'the cause of Allah' is not a recipient group; 'those in the cause of Allah' matches في سبيل الله as a category."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "009-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta ragga iyo dumarkuba waa isu-gargaarayaal: wanaagga ayay faraan, xumaha ayay reebaan, salaadda ayay oogaan, Alle iyo Rasuulkana way adeecaan.",
+          "after": "Mu'miniinta ragga iyo dumarkuba waa isu-gargaarayaal; waxaa ka mid ah sifooyinkooda inay wanaagga faraan, xumaanta reebaan, salaadda oogaan, Alle iyo Rasuulkiisana adeecaan.",
+          "note": "Follows the reworded Arabic (ومن صفاتهم = among their qualities); xumaanta (G70); ورسوله = Rasuulkiisa."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "المؤمنون والمؤمنات بعضهم أولياء بعض، يأمرون بالمعروف وينهون عن المنكر، ويقيمون الصلاة، ويطيعون الله ورسوله.",
+          "after": "المؤمنون والمؤمنات يوالي بعضهم بعضًا ويتناصرون، ومن صفاتهم الأمر بالمعروف والنهي عن المنكر، وإقامة الصلاة، وطاعة الله ورسوله.",
+          "note": "Rephrased the run of 5 words of verse wording (9:71) as a description in the editor's own words; same content (mutual alliance, enjoining right, forbidding wrong, prayer, obedience)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Believing men and women support one another: they enjoin what is right, forbid what is wrong, establish prayer and obey Allah and His Messenger.",
+          "after": "Believing men and women are allies who support one another; among their qualities are enjoining what is right, forbidding what is wrong, establishing the prayer and obeying Allah and His Messenger.",
+          "note": "Follows the reworded Arabic (أولياء = allies; ومن صفاتهم = among their qualities)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "009-c07",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Alle ayaa keligiis aqbala toobadda addoomihiisa oo qaata sadaqooyinka, wuuna ku abaal mariyaa; waa toobad-aqbale naxariis badan.",
+          "after": "Alle keligiis ayaa aqbala toobadda addoomihiisa marka ay u soo noqdaan, wuxuuna qaataa sadaqooyinka oo ku abaal mariyaa; waa toobad-aqbale naxariis badan.",
+          "note": "Run-on 'Alle ayaa keligiis aqbala ... oo qaata ..., wuuna ku abaal mariyaa' restructured; رجوع عباده إليه = when they return to Him."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "009-c08",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Taqwo iyo la jirka kuwa runta ah",
+          "after": "Taqwada iyo la jirka kuwa runta ah",
+          "note": "Definite form in running title (glossary §1)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "009-c09",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "009-p01",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "punctuation"
+          ],
+          "severity": "major",
+          "before": "نُهي المؤمنون عن اتخاذ آبائهم وإخوانهم أولياء — إن استحبوا الكفر على الإيمان — يفشون إليهم أسرار المسلمين ويشاورونهم.",
+          "after": "نُهي المؤمنون عن اتخاذ آبائهم وإخوانهم أولياء إن آثروا الكفر على الإيمان، يُفشون إليهم أسرار المسلمين ويشاورونهم.",
+          "note": "Removed a 4-word run of verse wording (إن استحبوا الكفر على الإيمان → إن آثروا الكفر على الإيمان, same meaning) and the dashes, which are not Arabic punctuation."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Believers are forbidden to take their fathers and brothers — if they prefer disbelief to faith — as allies to whom they reveal Muslims' secrets and whom they consult.",
+          "after": "Believers are prohibited from taking their fathers and brothers as allies, if those relatives prefer disbelief to faith, revealing Muslims' secrets to them and consulting them.",
+          "note": "نُهي → 'prohibited' (glossary §5); dashes removed and sentence reordered so the condition is clear."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "009-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu cadaab xanuun badan ugu goodiyey kuwa kaydiya dahabka iyo qalinka oo aan ku bixin jidkiisa, wuxuuna ka digay culimada iyo caabidiinta xoolaha dadka si baadil ah u cuna.",
+          "after": "Alle wuxuu cadaab xanuun badan ugu goodiyey kuwa kaydiya dahabka iyo qalinka oo aan ku bixin jidkiisa, wuxuuna ka digay culimada iyo caabidiinta xoolaha dadka si aan xaq ahayn u qaata.",
+          "note": "Follows the reworded Arabic (يأخذون ... بغير حق = take without right)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "توعّد الله الذين يكنزون الذهب والفضة ولا ينفقونها في سبيله بعذاب أليم، وحذّر من الأحبار والرهبان الذين يأكلون أموال الناس بالباطل.",
+          "after": "توعّد الله بعذاب أليم من يكنز الذهب والفضة فلا يُنفقهما في سبيله، وحذّر من الأحبار والرهبان الذين يأخذون أموال الناس بغير حق.",
+          "note": "Rephrased the 6-word run of 9:34 (يكنزون الذهب والفضة ولا ينفقونها في) and the 4-word run (يأكلون أموال الناس بالباطل) in own wording; same threat and same warning."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Allah threatens painful punishment for those who hoard gold and silver and do not spend it in His way, and warns of scholars and devotees who consume people's wealth wrongfully.",
+          "after": "Allah threatens those who hoard gold and silver and do not spend them in His way with a painful punishment, and warns against scholars and devotees who take people's wealth without right.",
+          "note": "'threatens painful punishment for' → 'threatens ... with'; 'spend it' → 'them' (gold and silver); 'warns of' → 'warns against' (glossary §5); follows reworded Arabic."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "009-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "ar",
+          "field": "explanation",
+          "note": "The hypocrites' words كنا نخوض ونلعب are reported as a 3-word quotation from 9:65 (below the 4-word threshold); kept as reported speech. Editor may prefer a paraphrase."
+        }
+      ]
+    },
+    {
+      "claimId": "009-p04",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "ما كان للنبي ﷺ والمؤمنين أن يستغفروا للمشركين ولو كانوا أقرباء، بعدما اتضح أنهم ماتوا على الشرك.",
+          "after": "ليس للنبي ﷺ والمؤمنين أن يطلبوا المغفرة للمشركين، حتى لو كانوا من أقاربهم، بعدما اتضح أنهم ماتوا على الشرك.",
+          "note": "Rephrased the 5-word run of 9:113 (ما كان ... أن يستغفروا للمشركين ولو كانوا); ليس لـ keeps the same force as ما كان لـ."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

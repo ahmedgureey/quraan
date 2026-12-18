@@ -1,0 +1,265 @@
+{
+  "surah": 36,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "036-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar",
+            "terminology",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Yaa-Siin waa suurad Makki ah. Waxay caddaynaysaa risaaladda Nebiga ﷺ iyo in waanadu anfacdo kuwa Qur'aanka raaca. Waxay sheegaysaa qisada magaaladii iyo rasuulladii loo diray iyo ninkii meel fog ka yimid ee qowmkiisa la taliyey, calaamooyinka Alle ee dhulka, cirka iyo badda, soo bixidda iyo xisaabta, ballankii Alle la galay Banii Aadam ee ahaa in aan shaydaanka la adeecin, iyo caddaynta soo bixidda. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Yaa-Siin waa suurad Makki ah. Waxay caddaysaa risaaladda Nebiga ﷺ iyo in waanadu anfacdo kuwa Qur'aanka raaca. Waxay sheegtaa qisada magaaladii iyo rasuulladii loo diray iyo ninkii ka yimid darafka fog ee magaalada ee qowmkiisa la taliyey. Waxay kale oo ay sheegtaa calaamooyinka Alle ee dhulka, cirka iyo badda, soo-bixinta iyo xisaabta, ballankii Alle la galay Banii Aadam ee ahaa in aan shaydaanka la adeecin, iyo caddaynta soo-bixinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Progressive verb forms unified with the habitual forms used in the other overviews; البعث → 'soo-bixinta' (glossary G35); 'meel fog' made 'the far end of the city' (أقصى المدينة) as in 036-c05; long sentence split."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "036-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "036-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "036-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu sheegay inuu qoro camalka addoomada iyo raadkooda ka dambeeya geeridooda: wanaag sida sadaqo socota, cilmi anfacaya iyo ilmo wanaagsan, ama xumaan. al-Muyassar: qofka caqliga leh ha xisaabiyo naftiisa si uu tusaale wanaagsan u noqdo noloshiisa iyo geeridiisa kadibba.",
+          "after": "Alle wuxuu sheegay inuu qoro camalka addoomada iyo raadkooda ka dambeeya geeridooda: wanaag sida sadaqo socota, cilmi anfacaya iyo ilmo wanaagsan, ama xumaan. Al-Muyassar: qofka caqliga leh ha xisaabiyo naftiisa si uu tusaale wanaagsan u noqdo noloshiisa iyo geeridiisa kadibba.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah states that He records people's deeds and the effects they leave after death — good ones such as ongoing charity, beneficial knowledge and a righteous child, or bad ones. al-Muyassar: so the wise should hold themselves to account, to be an example of good in life and after death.",
+          "after": "Allah states that He records people's deeds and the effects they leave after death — good ones such as ongoing charity, beneficial knowledge and a righteous child, or bad ones. Al-Muyassar: so the wise should hold themselves to account, to be an example of good in life and after death.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "036-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Allah reminds people of the fruits He created that their hands did not make and of livestock and their benefits, and reproaches them for not giving thanks. al-Mukhtasar: thanking Him by worshipping Him alone.",
+          "after": "Allah reminds people of the fruits He created that their hands did not make and of livestock and their benefits, and reproaches them for not giving thanks. al-Mukhtasar: thanking Him means worshipping Him alone.",
+          "note": "Verbless fragment made a clear statement."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu dadka xusuusiyey mirihii uu u abuuray ee aanay gacmahoodu samayn, iyo xoolaha iyo waxtarkooda, wuxuuna ku canaantay inaanay shukrin. al-Mukhtasar: shukrigiisu waa in isaga keligiis la caabudo.",
+          "after": "Alle wuxuu dadka xusuusiyey mirihii uu u abuuray ee aanay gacmahoodu samayn, iyo xoolaha iyo waxtarkooda, wuxuuna ku canaantay inaanay shukrin. Al-Mukhtasar: shukrigiisu waa in isaga keligiis la caabudo.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah reminds people of the fruits He created that their hands did not make and of livestock and their benefits, and reproaches them for not giving thanks. al-Mukhtasar: thanking Him means worshipping Him alone.",
+          "after": "Allah reminds people of the fruits He created that their hands did not make and of livestock and their benefits, and reproaches them for not giving thanks. Al-Mukhtasar: thanking Him means worshipping Him alone.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "036-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nin ayaa magaalada darafkeeda fog ka yimid isagoo degdegaya, si uu qowmkiisa ugu waaniyo inay raacaan rasuullada. al-Muyassar: tani waxay muujinaysaa fadliga qofka ku dadaala faridda wanaagga iyo reebidda xumaanta.",
+          "after": "Nin ayaa magaalada darafkeeda fog ka yimid isagoo degdegaya, si uu qowmkiisa ugu waaniyo inay raacaan rasuullada. Al-Muyassar: tani waxay muujinaysaa fadliga qofka ku dadaala faridda wanaagga iyo reebidda xumaanta.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "A man came hurrying from the far end of the city to counsel his people to follow the messengers. al-Muyassar: this shows the virtue of whoever strives in enjoining what is right and forbidding what is wrong.",
+          "after": "A man came hurrying from the far end of the city to counsel his people to follow the messengers. Al-Muyassar: this shows the virtue of whoever strives in enjoining what is right and forbidding what is wrong.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "036-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "036-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "036-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "036-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Calaamad kasta oo mushrikiinta uga timaada Rabbigood way ka jeestaan oo cibro kama qaataan.",
+          "after": "Alle wuxuu sheegay in mushrikiinta, mar kasta oo ay calaamad uga timaaddo Rabbigood, ay ka jeestaan oo aanay cibro ka qaadan.",
+          "note": "Arabic attributes the statement to Allah (أخبر الله); Somali left it unattributed."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "036-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "036-p06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "repetition"
+          ],
+          "severity": "minor",
+          "before": "Mushrikiintu waxay Alle ka sokow yeesheen ilaahyo ay rajaynayaan inay u gargaaraan, iyagoo awood la'aan ah oo aan u gargaari karin, xataa naftoodana aan u gargaari karin.",
+          "after": "Mushrikiintu waxay Alle ka sokow yeesheen ilaahyo ay rajaynayaan inay u gargaaraan, iyagoo aan awood u lahayn inay u gargaaraan, xataa naftoodana.",
+          "note": "Repeated 'aan u gargaari karin' removed."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

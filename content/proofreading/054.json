@@ -1,0 +1,163 @@
+{
+  "surah": 54,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "054-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Qamar waa suurad Makki ah. Waxay sheegaysaa in Saacaddu soo dhowaatay iyo in mushrikiintu ka jeedsadaan calaamadaha. Waxay xusaysaa qowmkii Nuux, Caad, Thamuud, qowmkii Luud iyo Fircoon, iyadoo ku celcelinaysa in Qur'aanka loo fududeeyey xusuusta. Waxay ku dhammaanaysaa in wax walba qadar ku dhacaan oo la qoray, iyo abaalmarinta kuwa Alle ka cabsada. Suuraddu waa sheekooyin u badan; casharro yar ayaa laga doortay.",
+          "after": "Suuradda Al-Qamar waa suurad Makki ah. Waxay sheegaysaa in Saacaddu soo dhowaatay iyo in mushrikiintu ka jeedsadaan calaamadaha. Waxay xusaysaa qowmkii Nuux, Caad, Thamuud, qowmkii Luud iyo Fircoon, iyadoo ku celcelinaysa in Qur'aanka loo fududeeyey xusuusta. Waxay ku dhammaanaysaa in wax walba qadar ku dhacaan oo la qoray, iyo abaalmarinta kuwa Alle ka cabsada. Suuradda inteeda badani waa sheekooyin; sidaas darteed casharro yar ayaa laga doortay.",
+          "note": "\"Suuraddu waa sheekooyin u badan\" is ungrammatical; rephrased and the causal link (Arabic ف) made explicit."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "054-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu fududeeyey erayada Qur'aanka si loo akhriyo loona xifdiyo, macnihiisana si loo fahmo, si dadku u xusuustaan oo uga waanoobaan, wuxuuna ugu yeedhay inay ka waanoobaan. al-Muyassar: aayadan iyo kuwa la midka ah waxay ku boorrinayaan akhris badan, barasho iyo barid.",
+          "after": "Alle wuxuu fududeeyey erayada Qur'aanka si loo akhriyo loona xifdiyo, macnihiisana si loo fahmo, si dadku u xusuustaan oo uga waanoobaan, wuxuuna ugu yeedhay inay ka waanoobaan. Al-Muyassar: aayadan iyo kuwa la midka ah waxay ku boorrinayaan akhris badan, barasho iyo barid.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah made the Quran's words easy to recite and memorise and its meanings easy to understand, so that people remember and take heed, and He invites them to take heed. al-Muyassar: this verse and those like it urge much recitation, learning and teaching of it.",
+          "after": "Allah made the Quran's words easy to recite and memorise and its meanings easy to understand, so that people remember and take heed, and He invites them to take heed. Al-Muyassar: this verse and those like it urge much recitation, learning and teaching of it.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "054-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "054-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Gaalada reer Makka waxaa la weydiiyey inay ka khayr badan yihiin ummadihii la halaagay, ama ay haystaan ballan nabadgelyo oo kutubta ku qoran. al-Sacdi: ma aha sidaas.",
+          "after": "Gaalada reer Makka waxaa la weydiiyey inay ka khayr badan yihiin ummadihii la halaagay, ama ay haystaan ballan nabadgelyo oo kutubta ku qoran. Al-Sacdi: ma aha sidaas.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The disbelievers of Makkah are asked whether they are better than the destroyed nations, or have a guarantee of safety in the scriptures. al-Sa'di: it is not so.",
+          "after": "The disbelievers of Makkah are asked whether they are better than the destroyed nations, or have a guarantee of safety in the scriptures. Al-Sa'di: it is not so.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "054-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Wax kasta oo dadku sameeyaan, mid yar iyo mid weynba, waa qoran yahay, waana lagu abaalmarin doonaa. al-Sacdi: tani waa xaqiiqada qadaa'a iyo qadarka.",
+          "after": "Wax kasta oo dadku sameeyaan, mid yar iyo mid weynba, waa la qoray, waana lagu abaalmarin doonaa. al-Sacdi: tani waa xaqiiqada qadaa'a iyo qadarka.",
+          "note": "\"waa qoran yahay\" mixed waa with the verb yahay; corrected to \"waa la qoray\"."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Wax kasta oo dadku sameeyaan, mid yar iyo mid weynba, waa la qoray, waana lagu abaalmarin doonaa. al-Sacdi: tani waa xaqiiqada qadaa'a iyo qadarka.",
+          "after": "Wax kasta oo dadku sameeyaan, mid yar iyo mid weynba, waa la qoray, waana lagu abaalmarin doonaa. Al-Sacdi: tani waa xaqiiqada qadaa'a iyo qadarka.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Everything people do, small or great, is written down, and they will be repaid for it. al-Sa'di: this is the reality of divine decree.",
+          "after": "Everything people do, small or great, is written down, and they will be repaid for it. Al-Sa'di: this is the reality of divine decree.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

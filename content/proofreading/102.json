@@ -1,0 +1,132 @@
+{
+  "surah": 102,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "102-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "sentence_structure",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Suuradda At-Takaathur waa suurad Makki ah. Waxay canaanaysaa dadka uu ka mashquuliyey adeecidda Alle isku faanka hantida iyo carruurta ilaa ay dhintaan, waxayna u sheegaysaa inay ogaan doonaan cawaaqibta, inay Naarta arki doonaan, iyo in kadib la weydiin doono nimcooyinkii la siiyey. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda At-Takaathur waa suurad Makki ah. Waxay canaanaysaa dadka uu isku faanka hantida iyo carruurtu ka mashquuliyey adeecidda Alle ilaa ay dhintaan, waxayna u sheegaysaa inay ogaan doonaan cidhibta, inay Naarta arki doonaan, iyo in kadib la weydiin doono nimcooyinkii la siiyey. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "The subject of \"distracted\" came after its object; Somali \"cidhibta\" instead of the loanword \"cawaaqibta\"."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "102-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Nimcooyinka waa lagu weydiin doonaa; ku shukri",
+          "after": "Weydiinta nimcooyinka iyo ku shukriddooda",
+          "note": "Arabic is a noun phrase (السؤال عن النعيم وشكره); the imperative was not in it."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "capitalization"
+          ],
+          "severity": "major",
+          "before": "Maalinta Qiyaamaha Alle wuxuu dadka weydiin doonaa nimcooyinkii uu siiyey sida caafimaadka iyo hodantinimada. al-Sacdi: ma ku shukrideen oo xaqa Alle ma ku guteen, mise way ku hodmeen oo ku kaashadeen dembiyadiisa?",
+          "after": "Maalinta Qiyaamaha Alle wuxuu dadka weydiin doonaa nimcooyinkii uu siiyey sida caafimaadka iyo hodantinimada. Al-Sacdi: ma ku shukrideen oo xaqa Alle ma ku guteen, mise way ku hodmeen oo ugu adeegsadeen ku caasiyoodkiisa?",
+          "note": "\"dembiyadiisa\" read as \"His (Allah's) sins\"; Arabic معاصيه = disobeying Him. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Blessings will be asked about; be grateful for them",
+          "after": "Being questioned about blessings, and gratitude for them",
+          "note": "Arabic is a noun phrase (السؤال عن النعيم وشكره); the imperative was not in it."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "On the Day of Resurrection Allah will ask people about the blessings He gave them, such as health and wealth. al-Sa'di: did they thank Him and fulfil His right in them, or were they deluded by them and did they use them to disobey Him?",
+          "after": "On the Day of Resurrection Allah will ask people about the blessings He gave them, such as health and wealth. Al-Sa'di: did they thank Him and fulfil His right in them, or were they deluded by them and did they use them to disobey Him?",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "102-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "word_choice",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Isku faanka hantida iyo carruurta ayaa dadka ka mashquuliyey adeecidda Alle ilaa ay dhinteen. Haddii ay hubaal u ogaan lahaayeen in loo soo bixin doono Alle oo lagu abaal marin doono, kuma ay mashquuleen lahayn. al-Sacdi: waxaa ku jira wax kasta oo lagu tartamo: hanti, carruur, taageerayaal, sharaf iyo kuwo kale.",
+          "after": "Isku faanka hantida iyo carruurta ayaa dadka ka mashquuliyey adeecidda Alle ilaa ay dhinteen. Haddii ay hubaal u ogaan lahaayeen in dib loo soo nooleyn doono oo lagu abaal marin doono, kuma ay mashquuleen lahayn. Al-Sacdi: waxaa ku jira wax kasta oo lagu tartamo: hanti, carruur, taageerayaal, sharaf iyo kuwo kale.",
+          "note": "Arabic مبعوثون مجزيون; the phrase \"loo soo bixin doono Alle\" was garbled. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Boasting of wealth and children kept people from obeying Allah until they died; had they known with certainty that they would be raised and repaid, they would not have been distracted. al-Sa'di: it includes every kind of rivalry: wealth, children, supporters, status and more.",
+          "after": "Boasting of wealth and children kept people from obeying Allah until they died; had they known with certainty that they would be raised and repaid, they would not have been distracted. Al-Sa'di: it includes every kind of rivalry: wealth, children, supporters, status and more.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

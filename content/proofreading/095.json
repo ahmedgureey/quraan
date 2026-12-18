@@ -1,0 +1,96 @@
+{
+  "surah": 95,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "095-overview",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "سورة التين سورة مكية. تقسم بالتين والزيتون وطور سيناء والبلد الأمين مكة، على أن الله خلق الإنسان في أحسن صورة، ثم يُردّ إلى الأسفل إلا الذين آمنوا وعملوا الصالحات، وتسأل الإنسان عما يحمله على التكذيب بيوم الجزاء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة التين سورة مكية. تقسم بالتين والزيتون وطور سيناء والبلد الأمين مكة، على أن الله خلق الإنسان في أحسن صورة، ثم يُردّ إلى الأسفل، ويُستثنى من ذلك أهل الإيمان والعمل الصالح، وتسأل الإنسان عما يحمله على التكذيب بيوم الجزاء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "verse_overlap flagged a 5-word run of verse wording (open in Phase 12); rephrased as reported speech with the same exception."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "095-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle bini-aadamka wuxuu ku abuuray qaab ugu wanaagsan, kuwa rumeeya Alle oo camallo wanaagsan fala waxaa u sugan abaalgud joogto ah oo aan go'ayn, xataa haddii ay gaboobaan. al-Sacdi: nimcadan weyn waxaa habboon in lagu mahadnaqo; inta badan abuurkuna way ka leexdeen ku mahadnaqidda kan nimcada bixiyey.",
+          "after": "Alle bini-aadamka wuxuu ku abuuray qaab ugu wanaagsan, kuwa rumeeya Alle oo camallo wanaagsan fala waxaa u sugan abaalgud joogto ah oo aan go'ayn, xataa haddii ay gaboobaan. Al-Sacdi: nimcadan weyn waxaa habboon in lagu mahadnaqo; inta badan abuurkuna way ka leexdeen ku mahadnaqidda kan nimcada bixiyey.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah created man in the most balanced form; those who believe in Allah and do good deeds have a lasting reward that is never cut off, even if they grow old. al-Sa'di: this great favour calls for gratitude, yet most people turn away from thanking the Giver.",
+          "after": "Allah created man in the most balanced form; those who believe in Allah and do good deeds have a lasting reward that is never cut off, even if they grow old. Al-Sa'di: this great favour calls for gratitude, yet most people turn away from thanking the Giver.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "095-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Bini-aadamka waxaa la weydiinayaa waxa ku kalifaya beeninta abaalgudka kadib markuu arkay calaamadaha awoodda Alle. Alle waa kan ugu xikmadda badan xaakimiinta; abuurka sidaas looma dayn karo iyagoon la amrin, la reebin, la abaal marin, lana ciqaabin.",
+          "after": "Bini-aadamka waxaa la weydiinayaa waxa ku kalifaya beeninta Maalinta Abaalgudka kadib markuu arkay calaamadaha awoodda Alle. Alle waa kan ugu xikmadda badan xaakimiinta; abuurkana looma dayn doono ujeeddo la'aan, iyagoon la amrin, la reebin, la abaal marin, lana ciqaabin.",
+          "note": "Arabic يوم الجزاء: \"the Day\" was missing. سدى (without purpose) was rendered only as \"sidaas\"; made explicit as in the English."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

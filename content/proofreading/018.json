@@ -1,0 +1,286 @@
+{
+  "surah": 18,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "018-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "consistency",
+            "sentence_structure"
+          ],
+          "severity": "major",
+          "before": "Suuradda Al-Kahf waa suurad Makki ah. Waxay ammaanaysaa Alle oo soo dejiyey Kitaab toosan, waxayna ka sheekaynaysaa afar qiso: dhallinyaradii godka, ninkii labada beerood lahaa, Muuse iyo Al-Khadir, iyo Dul-Qarnayn. Waxay caddaynaysaa in qurxinta dhulku imtixaan tahay, in camallada wanaagsan ee hadhaa ay khayr badan yihiin, iyo in qofka rajeeya abaalmarinta Rabbigiis marka uu la kulmo uu sameeyo camal shareecada waafaqsan, Alle keligiisna caabudo isagoo aan shariig la yeelin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Kahf waa suurad Makki ah. Waxay Alle ku ammaanaysaa soo dejinta Kitaabka toosan, waxayna ka sheekaynaysaa afar qiso: dhallinyaradii godka, ninkii labada beerood lahaa, Muuse iyo Al-Khadir, iyo Dul-Qarnayn. Waxay caddaynaysaa in qurxinta dhulku imtixaan tahay, in camallada wanaagsan ee hadhaa ay khayr badan yihiin, iyo in qofka rajeeya abaalmarinta Rabbigiis marka uu la kulmo ay waajib ku tahay inuu sameeyo camal shareecada waafaqsan, oo uu Alle keligiis caabudo isagoo aan shariig la yeelin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "فعليه (= must, as in en) was missing in Somali ('uu sameeyo' read as a plain statement); added 'ay waajib ku tahay'. تحمد الله على إنزال = praises Allah for sending down ('ammaanaysaa Alle oo soo dejiyey' was a calque)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "018-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "word_choice"
+          ],
+          "severity": "major",
+          "before": "Qofkii rajeeya abaalmarinta Rabbigiis marka uu la kulmo ha sameeyo camal shareecada waafaqsan, cibaadadana Alle keligiis ha u kaliyeeyo, cidna yuusan la wadaajin.",
+          "after": "Qofkii rajeeya abaalmarinta Rabbigiis marka uu la kulmo waa inuu sameeyo camal shareecada waafaqsan, oo uu cibaadada Alle keligiis ugu daacad ahaado, isagoo aan cidna la wadaajin.",
+          "note": "فعليه أن = must (item is an obligation; en 'must'); Somali 'ha sameeyo' (let him do) was weaker. 'u kaliyeeyo' replaced by 'ugu daacad ahaado' (يخلص)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "018-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Ku xidh mashiiadda Alle waxa aad berri samaynayso",
+          "after": "Ku xidh mashiiadda Alle waxaad berri samaynayso",
+          "note": "'waxa aad' → 'waxaad'."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la reebay in qofku yidhaahdo \"berri waan samayn doonaa\" isagoo aan ku xidhin mashiiadda Alle; al-Sacdi wuxuu sheegay in khitaabku guud u yahay dhammaan kuwa diinta lagu waajibiyey.",
+          "after": "Waxaa la reebay in qofku sheego inuu wax berri samayn doono isagoo aan ku xidhin mashiiadda Alle; al-Sacdi wuxuu sheegay in khitaabku guud u yahay dhammaan kuwa diinta lagu waajibiyey.",
+          "note": "Quoted first-person sentence (a rendering of the verse) turned into reported speech, following the reworded Arabic."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "نُهي أن يقول المرء لشيء: إني فاعل ذلك غدًا إلا أن يعلّقه بمشيئة الله، وقال السعدي: الخطاب عام للمكلفين.",
+          "after": "نُهي المرء أن يعزم على فعل شيء في المستقبل قائلًا إنه سيفعله غدًا دون أن يعلّق ذلك بمشيئة الله، وقال السعدي: الخطاب عام للمكلفين.",
+          "note": "Removed the 7-word run of 18:23–24 (لشيء إني فاعل ذلك غدًا إلا أن); reported speech in own words with the same prohibition and al-Sa'di's note. Prohibition wording (نُهي) kept, so the open classification question is unaffected."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "It is prohibited to say \"I will do this tomorrow\" without tying it to Allah's will; al-Sa'di says the address is general to all who are accountable.",
+          "after": "It is prohibited to say that one will do something tomorrow without tying it to Allah's will; al-Sa'di says the address is general to all who are accountable.",
+          "note": "Quoted first-person sentence (a rendering of the verse) turned into reported speech, following the reworded Arabic."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Open classification question (Phase 12): the item is typed explicit_command (title: tie future plans to Allah's will) but the Arabic explanation is worded as a prohibition (نُهي). Translations follow the Arabic; scholar to decide the type or wording. Not changed."
+        }
+      ]
+    },
+    {
+      "claimId": "018-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "018-c04",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "الباقيات الصالحات خير",
+          "after": "الأعمال الصالحة الباقية خير",
+          "note": "Title repeated the verse phrase الباقيات الصالحات خير; same meaning in plain MSA (as the en title)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "المال والبنون زينة الحياة الدنيا، والباقيات الصالحات خير ثوابًا وخير أملًا.",
+          "after": "الأموال والأولاد مما يتزين به الناس في حياتهم الدنيا، أما الأعمال الصالحة الباقية فهي أفضل جزاءً وأحسن ما يُرجى.",
+          "note": "The Arabic reproduced 18:46 almost verbatim; rewritten in own words with the same contrast and the same two qualities (better reward, better hope)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "018-p01",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "جعل الله ما على الأرض زينة لها ليبلو الناس أيهم أحسن عملًا.",
+          "after": "جعل الله كل ما فوق الأرض زينةً لها، ليختبر الناس فيظهر من هو أحسن منهم عملًا.",
+          "note": "Removed the 5-word run of 18:7 (ما على الأرض زينة لها) and the verse's ending (أيهم أحسن عملًا); same meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "018-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is forbidden to obey one whose heart Allah has made heedless of His remembrance and who follows his desires.",
+          "after": "The Prophet ﷺ is prohibited from obeying one whose heart Allah has made heedless of His remembrance and who follows his desires.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "018-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "018-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Cidna kama dulmi badna qof lagu waaniyey aayadaha Rabbigiis oo ka jeestay, illoobayna waxa gacmihiisu hormariyeen.",
+          "after": "Cidna kama dulmi badna qof lagu waaniyey aayadaha Rabbigiis oo ka jeestay, illoobayna camalkii uu hormariyey.",
+          "note": "Follows the reworded Arabic (ما قدّمه من عمل); the 'hands' image was verse wording."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "لا أحد أظلم ممن ذُكّر بآيات ربه فأعرض عنها ونسي ما قدمت يداه.",
+          "after": "لا أحد أظلم ممن ذُكّر بآيات ربه فأعرض عنها ونسي ما قدّمه من عمل.",
+          "note": "Removed the 4-word run of 18:57 (ونسي ما قدمت يداه); same meaning."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "None is more unjust than one reminded of the signs of their Lord who turns away and forgets what their hands have sent ahead.",
+          "after": "None is more unjust than one reminded of the signs of their Lord who turns away and forgets the deeds they have sent ahead.",
+          "note": "Follows the reworded Arabic; 'what their hands have sent ahead' rendered the verse wording."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "018-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

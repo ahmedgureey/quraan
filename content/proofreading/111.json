@@ -1,0 +1,71 @@
+{
+  "surah": 111,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "111-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "111-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Abuu Lahab wuu khasaaray oo camalkiisu wuu lumay, maxaa yeelay wuxuu dhibi jiray Nebiga ﷺ; hantidiisa iyo waxa uu kasbaday cadaab kama aysan celin. al-Sacdi: wuxuu ahaa cadaw aad u daran oo Nebiga ﷺ dhiba, diin iyo xigto ilaalin midna ma lahayn.",
+          "after": "Abuu Lahab wuu khasaaray oo camalkiisu wuu lumay, maxaa yeelay wuxuu dhibi jiray Nebiga ﷺ; hantidiisa iyo waxa uu kasbaday cadaab kama aysan celin. Al-Sacdi: wuxuu ahaa cadaw aad u daran oo Nebiga ﷺ dhiba, diin iyo xigto ilaalin midna ma lahayn.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "خسر أبو لهب وخاب سعيه إذ كان يؤذي النبي ﷺ، ولم يدفع عنه ماله وما كسب شيئًا من العذاب، وقال السعدي: كان شديد العداوة والأذية للنبي ﷺ، فلا فيه دين ولا حمية للقرابة.",
+          "after": "خسر أبو لهب وخاب سعيه إذ كان يؤذي النبي ﷺ، ولم ينفعه ماله ولا كسبه في دفع شيء من العذاب، وقال السعدي: كان شديد العداوة والأذية للنبي ﷺ، فلا فيه دين ولا حمية للقرابة.",
+          "note": "verse_overlap flagged a 4-word run of verse wording (open in Phase 12); rephrased with the same meaning."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Abu Lahab lost and his efforts failed because he harmed the Prophet ﷺ; his wealth and earnings did not keep the punishment from him. al-Sa'di: he was a fierce enemy who harmed the Prophet ﷺ, with neither religion nor regard for kinship.",
+          "after": "Abu Lahab lost and his efforts failed because he harmed the Prophet ﷺ; his wealth and earnings did not keep the punishment from him. Al-Sa'di: he was a fierce enemy who harmed the Prophet ﷺ, with neither religion nor regard for kinship.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

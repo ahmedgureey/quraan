@@ -1,0 +1,128 @@
+{
+  "surah": 86,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "086-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "086-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Bini-aadamku ha ka fiirsado waxa Alle ka abuuray, si uu u arko awoodda Alle iyo itaal darradiisa. al-Muyassar: si uu u ogaado in soo celintiisu aanay ka adkayn abuuristiisa koowaad; al-Sacdi: ha ka fikiro abuurkiisa iyo bilowgiisa.",
+          "after": "Bini-aadamku ha ka fiirsado waxa Alle ka abuuray, si uu u arko awoodda Alle iyo itaal darradiisa. Al-Muyassar: si uu u ogaado in soo celintiisu aanay ka adkayn abuuristiisa koowaad; al-Sacdi: ha ka fikiro abuurkiisa iyo bilowgiisa.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Let man consider what Allah created him from, so that Allah's power and his own weakness become clear. al-Muyassar: so he knows that recreating him is no harder than creating him at first; al-Sa'di: let him reflect on his creation and origin.",
+          "after": "Let man consider what Allah created him from, so that Allah's power and his own weakness become clear. Al-Muyassar: so he knows that recreating him is no harder than creating him at first; al-Sa'di: let him reflect on his creation and origin.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "086-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Naf kasta Alle wuxuu u wakiishay malag ilaaliya camalkeeda si loogu xisaabiyo. al-Sacdi: wuxuu ilaaliyaa camalladeeda wanaagsan iyo kuwa xun, waana loogu abaal marin doonaa.",
+          "after": "Naf kasta Alle wuxuu u wakiishay malag ilaaliya camalkeeda si loogu xisaabiyo. Al-Sacdi: wuxuu ilaaliyaa camalladeeda wanaagsan iyo kuwa xun, waana loogu abaal marin doonaa.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "For every soul Allah has appointed an angel who keeps its deeds for the reckoning. al-Sa'di: it keeps its good and bad deeds, and the soul will be recompensed for them.",
+          "after": "For every soul Allah has appointed an angel who keeps its deeds for the reckoning. Al-Sa'di: it keeps its good and bad deeds, and the soul will be recompensed for them.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "086-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Maalinta Qiyaamaha waxaa la baadhi doonaa siraha, waxaana la muujin doonaa niyadaha iyo caqiidooyinka qalbiyadu qarinayeen; bini-aadamkuna ma yeelan doono xoog ama gargaare. al-Sacdi: adduunka waxyaabo badan ayaa qarsoon, aakhirana way muuqan doonaan.",
+          "after": "Maalinta Qiyaamaha waxaa la baadhi doonaa siraha, waxaana la muujin doonaa niyadaha iyo caqiidooyinka qalbiyadu qarinayeen; bini-aadamkuna ma yeelan doono xoog ama gargaare. Al-Sacdi: adduunka waxyaabo badan ayaa qarsoon, aakhirana way muuqan doonaan.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "On the Day of Resurrection secrets will be tested and the intentions and beliefs hidden in hearts exposed; man will have no strength and no helper. al-Sa'di: much is hidden in this world, but it will appear in the Hereafter.",
+          "after": "On the Day of Resurrection secrets will be tested and the intentions and beliefs hidden in hearts exposed; man will have no strength and no helper. Al-Sa'di: much is hidden in this world, but it will appear in the Hereafter.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

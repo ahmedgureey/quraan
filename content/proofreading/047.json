@@ -1,0 +1,447 @@
+{
+  "surah": 47,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "047-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Muhammad is a Madinan Surah. It contrasts the deeds of believers and disbelievers and those who follow the truth with those who follow falsehood. It contains rulings on fighting, describes Paradise and the Fire, the hypocrites who dread fighting, corruption and severing kinship, reflecting on the Quran, obeying Allah and the Messenger, and spending in Allah's cause. The rulings on fighting are not summarised. The selected teachings are not a complete list.",
+          "after": "Muhammad is a Madinan Surah. It contrasts the deeds of believers and disbelievers and those who follow the truth with those who follow falsehood. It contains rulings on fighting and speaks of Paradise and the Fire, the hypocrites who dread fighting, corruption and severing kinship, reflecting on the Quran, obeying Allah and the Messenger, and spending in Allah's cause. The rulings on fighting are not summarised. The selected teachings are not a complete list.",
+          "note": "\"describes\" governed a list that mixed descriptions and topics; restructured with \"speaks of\"."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "047-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay adeecaan Alle iyo Rasuulka iyagoo fulinaya amarkooda oo ka fogaanaya reebabkooda. al-Sacdi: arrin kasta oo diinta ah, asal iyo laan.",
+          "after": "Mu'miniinta waxaa la faray inay adeecaan Alle iyo Rasuulka iyagoo fulinaya amarkooda oo ka fogaanaya reebabkooda. Al-Sacdi: arrin kasta oo diinta ah, asal iyo laan.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to obey Allah and the Messenger by following their commands and avoiding their prohibitions. al-Sa'di: in the foundations and the branches of religion.",
+          "after": "Believers are commanded to obey Allah and the Messenger by following their commands and avoiding their prohibitions. Al-Sa'di: in the foundations and the branches of religion.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "047-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu hubaal ogaado in aan ilaah xaq ah jirin Alle mooyee, inuu dambigiisa dambi-dhaaf uga weydiisto, una weydiisto mu'miniinta iyo mu'minaadka. al-Sacdi: aqoonta tawxiidku waa waajib qof kasta saaran.",
+          "after": "Nebiga ﷺ waxaa la faray inuu hubaal ogaado in aan ilaah xaq ah jirin Alle mooyee, inuu dambigiisa dambi-dhaaf uga weydiisto, una weydiisto mu'miniinta iyo mu'minaadka. Al-Sacdi: aqoonta tawxiidku waa waajib qof kasta saaran.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to know with certainty that there is no true god but Allah, and to seek forgiveness for his sin and for the believing men and women. al-Sa'di: knowledge of the oneness of Allah (tawheed) is an individual obligation on every person.",
+          "after": "The Prophet ﷺ is commanded to know with certainty that there is no true god but Allah, and to seek forgiveness for his sin and for the believing men and women. Al-Sa'di: knowledge of the oneness of Allah (tawheed) is an individual obligation on every person.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "047-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa ka jeedsada waxaa lagu canaantay inaanay Qur'aanka ka fiirsan. al-Mukhtasar iyo al-Sacdi: haddii ay ka fiirsan lahaayeen, wuxuu ku hanuunin lahaa khayr kasta, wuxuuna ka fogayn lahaa shar kasta.",
+          "after": "Kuwa ka jeedsada waxaa lagu canaantay inaanay Qur'aanka ka fiirsan. Al-Mukhtasar iyo al-Sacdi: haddii ay ka fiirsan lahaayeen, wuxuu ku hanuunin lahaa khayr kasta, wuxuuna ka fogayn lahaa shar kasta.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Those who turn away are rebuked for not reflecting on the Quran. al-Mukhtasar and al-Sa'di: had they reflected, it would have led them to every good and kept them from every evil.",
+          "after": "Those who turn away are rebuked for not reflecting on the Quran. Al-Mukhtasar and al-Sa'di: had they reflected, it would have led them to every good and kept them from every evil.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "047-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa loo ballanqaaday in haddii ay taageeraan diinta Alle uu iyaga taageerayo oo cagahooda sugayo. al-Muyassar: jihaad, ku xukunka Kitaabkiisa, fulinta amarradiisa iyo ka fogaanshaha reebabkiisa; al-Sacdi: oogidda diintiisa, ugu yeedhiddeeda iyo jihaadka cadaawayaashiisa.",
+          "after": "Mu'miniinta waxaa loo ballanqaaday in haddii ay taageeraan diinta Alle uu iyaga taageerayo oo cagahooda sugayo. Al-Muyassar: jihaad, ku xukunka Kitaabkiisa, fulinta amarradiisa iyo ka fogaanshaha reebabkiisa; al-Sacdi: oogidda diintiisa, ugu yeedhiddeeda iyo jihaadka cadaawayaashiisa.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are promised that if they support Allah's religion He will support them and make their feet firm. al-Muyassar: by striving (jihad), judging by His Book, obeying His commands and avoiding His prohibitions; al-Sa'di: by upholding His religion, calling to it and striving against His enemies.",
+          "after": "Believers are promised that if they support Allah's religion He will support them and make their feet firm. Al-Muyassar: by striving (jihad), judging by His Book, obeying His commands and avoiding His prohibitions; al-Sa'di: by upholding His religion, calling to it and striving against His enemies.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "047-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "047-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa loogu yeedhay inay qayb ka mid ah xoolahooda ku bixiyaan jidka Alle, oo aan dhammaantood la weydiisan. al-Muyassar wuxuu ku xidhay ku bixinta jihaadka iyo taageerada diinta.",
+          "after": "Mu'miniinta waxaa loogu yeedhay inay qayb ka mid ah xoolahooda ku bixiyaan jidka Alle, oo aan dhammaantood la weydiisan. Al-Muyassar wuxuu ku xidhay ku bixinta jihaadka iyo taageerada diinta.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are called to spend part of their wealth — not all of it — in Allah's cause. al-Muyassar links it to spending on striving (jihad) and supporting the religion.",
+          "after": "Believers are called to spend part of their wealth — not all of it — in Allah's cause. Al-Muyassar links it to spending on striving (jihad) and supporting the religion.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "047-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "نُهي المؤمنون عن إبطال أعمالهم، قال المختصر: بالكفر والرياء وغير ذلك، وقال الميسر: بالكفر والمعاصي.",
+          "after": "نُهي المؤمنون عن إبطال أعمالهم. قال المختصر: بالكفر والرياء وغير ذلك، وقال الميسر: بالكفر والمعاصي.",
+          "note": "Comma before the first attribution replaced by a full stop."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Believers are forbidden from rendering their deeds void. al-Mukhtasar: through disbelief, showing off and the like; al-Muyassar: through disbelief and sins.",
+          "after": "Believers are prohibited from rendering their deeds void. al-Mukhtasar: through disbelief, showing off and the like; al-Muyassar: through disbelief and sins.",
+          "note": "Arabic نُهي → \"prohibited\" (glossary §5); \"forbidden\" is kept for حرّم."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa laga reebay inay camalladooda baabi'iyaan. al-Mukhtasar: gaalnimo, istus iyo wax la mid ah; al-Muyassar: gaalnimo iyo dembiyo.",
+          "after": "Mu'miniinta waxaa laga reebay inay camalladooda baabi'iyaan. Al-Mukhtasar: gaalnimo, istus iyo wax la mid ah; al-Muyassar: gaalnimo iyo dembiyo.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are prohibited from rendering their deeds void. al-Mukhtasar: through disbelief, showing off and the like; al-Muyassar: through disbelief and sins.",
+          "after": "Believers are prohibited from rendering their deeds void. Al-Mukhtasar: through disbelief, showing off and the like; al-Muyassar: through disbelief and sins.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa laga reebay inay camalladooda baabi'iyaan. Al-Mukhtasar: gaalnimo, istus iyo wax la mid ah; al-Muyassar: gaalnimo iyo dembiyo.",
+          "after": "Mu'miniinta waxaa laga reebay inay camalladooda baabi'iyaan. Al-Mukhtasar: gaalnimo, istus iyo wax la mid ah; al-Muyassar: gaalnimo iyo dambiyo.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "047-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Haddii ay ka jeedsadaan iimaanka iyo adeecidda Alle, waxaa laga cabsanayaa inay dhulka fasaadiyaan oo qaraabadooda goyaan; kuwa sidaas fala Alle wuu nacladay.",
+          "after": "Haddii ay ka jeedsadaan iimaanka iyo adeecidda Alle, waxaa laga filayaa inay dhulka fasaadiyaan oo qaraabadooda goyaan; kuwa sidaas fala Alle wuu nacladay.",
+          "note": "Arabic المتوقع = what is expected; \"waxaa laga cabsanayaa\" (it is feared) changed the sense."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "047-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Those who promised the haters of revelation to obey them in some matters went astray. al-Muyassar: let the Muslim beware of obeying anyone other than Allah in what contradicts the command of Allah and His Messenger.",
+          "after": "Those who promised the people who hated the revelation that they would obey them in some matters went astray. al-Muyassar: let the Muslim beware of obeying anyone other than Allah in what contradicts the command of Allah and His Messenger.",
+          "note": "\"the haters of revelation\" is unidiomatic; rephrased."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa u sheegay kuwa necbaa waxyiga in ay arrimaha qaarkood ku adeeci doonaan, waa lumeen. al-Muyassar: muslimku ha ka digtoonaado inuu cid aan Alle ahayn ku adeeco waxa ka soo horjeeda amarka Alle iyo Rasuulkiisa.",
+          "after": "Kuwa u sheegay kuwa necbaa waxyiga in ay arrimaha qaarkood ku adeeci doonaan, waa lumeen. Al-Muyassar: muslimku ha ka digtoonaado inuu cid aan Alle ahayn ku adeeco waxa ka soo horjeeda amarka Alle iyo Rasuulkiisa.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Those who promised the people who hated the revelation that they would obey them in some matters went astray. al-Muyassar: let the Muslim beware of obeying anyone other than Allah in what contradicts the command of Allah and His Messenger.",
+          "after": "Those who promised the people who hated the revelation that they would obey them in some matters went astray. Al-Muyassar: let the Muslim beware of obeying anyone other than Allah in what contradicts the command of Allah and His Messenger.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "047-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Qofkii ka bakhayla bixinta jidka Alle, naftiisa ayuu ka bakhaylay, isagoo ka xarimaya ajarka. Alle waa ka deeqtoon yahay, dadkuna waa u baahan yihiin.",
+          "after": "Qofkii ka bakhayla bixinta jidka Alle, naftiisa ayuu ka bakhaylay, isagoo ka xarimaya ajarka. Alle waa deeqtoon, dadkuna isaga ayay u baahan yihiin.",
+          "note": "\"waa ka deeqtoon yahay\" and \"waa u baahan yihiin\" mixed waa with a verb; corrected."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "047-p05",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "الحياة الدنيا لعب ولهو، وقال المختصر: فلا ينشغل بها عاقل عن العمل لآخرته.",
+          "after": "بيّن الله أن الدنيا لا تعدو أن تكون لعبًا ولهوًا، وقال المختصر: فلا ينشغل بها عاقل عن العمل لآخرته.",
+          "note": "verse_overlap: 4-word run of verse wording (the life of this world is play and amusement); rephrased in reported speech."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "Nolosha adduunku waa ciyaar iyo madadaalo; al-Mukhtasar: qof caqli leh kuma mashquulo oo kama tago camalka aakhiradiisa.",
+          "after": "Alle wuxuu caddeeyey in adduunku aanu ka badnayn ciyaar iyo madadaalo. al-Mukhtasar: qof caqli leh kuma mashquulo oo kama tago camalka aakhiradiisa.",
+          "note": "Followed the Arabic rephrasing (reported speech); semicolon before the attribution replaced by a full stop."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "The life of this world is play and amusement. al-Mukhtasar: no person of sense lets it distract him from working for his Hereafter.",
+          "after": "Allah makes clear that this world is nothing more than play and amusement. al-Mukhtasar: no person of sense lets it distract him from working for his Hereafter.",
+          "note": "The opening sentence read like a verse translation; rephrased in reported speech, following the Arabic."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu caddeeyey in adduunku aanu ka badnayn ciyaar iyo madadaalo. al-Mukhtasar: qof caqli leh kuma mashquulo oo kama tago camalka aakhiradiisa.",
+          "after": "Alle wuxuu caddeeyey in adduunku aanu ka badnayn ciyaar iyo madadaalo. Al-Mukhtasar: qof caqli leh kuma mashquulo oo kama tago camalka aakhiradiisa.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah makes clear that this world is nothing more than play and amusement. al-Mukhtasar: no person of sense lets it distract him from working for his Hereafter.",
+          "after": "Allah makes clear that this world is nothing more than play and amusement. Al-Mukhtasar: no person of sense lets it distract him from working for his Hereafter.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

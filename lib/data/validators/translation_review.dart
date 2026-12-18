@@ -1,6 +1,8 @@
 import 'dart:convert';
 
 import 'content_hash.dart';
+import 'proofreading.dart'
+    show kAiTracks, kHumanTracks, kProofStatuses, proofBaselines;
 
 /// Phase 12 cross-language review: checks the review records in
 /// `content/translation/review/NNN.json` against the current Surah files and
@@ -142,8 +144,12 @@ TranslationOutput buildTranslationReview({
   required Map<int, String> surahFiles,
   required Map<int, String> reviewFiles,
   String? glossary,
+  Map<int, String> proofFiles = const {},
 }) {
   final issues = <TranslationIssue>[];
+  // Phase 13 proofreading may edit a field after this review; the review
+  // must then match the text as it was before proofreading.
+  final baselines = proofBaselines(proofFiles.values);
   final perSurah = <int, TranslationStats>{};
   final total = TranslationStats();
   final avoid = <_Avoid>[];
@@ -349,7 +355,11 @@ TranslationOutput buildTranslationReview({
           '$note |',
         );
         if (status == 'open') {
-          openRows.add('| $claimId | $lang | $field | $typeText | $note |');
+          final rewritten = baselines.containsKey('$claimId|$lang|$field');
+          openRows.add(
+            '| $claimId | $lang | $field | $typeText | $note'
+            '${rewritten ? ' (field edited in Phase 13 proofreading: see LANGUAGE_CORRECTIONS_LOG.md)' : ''} |',
+          );
         }
         report.writeln(
           '- **$lang · $field** — $typeText ($severity, $status): '
@@ -364,7 +374,8 @@ TranslationOutput buildTranslationReview({
       if (itemIssues.isNotEmpty) report.writeln();
       for (final e in lastAfter.entries) {
         final parts = e.key.split('/');
-        if (current[parts[1]]![parts[0]] != e.value) {
+        if (current[parts[1]]![parts[0]] != e.value &&
+            baselines['$claimId|${parts[0]}|${parts[1]}'] != e.value) {
           issues.add(
             TranslationIssue(
               at,
@@ -415,7 +426,11 @@ TranslationOutput buildTranslationReview({
     total.add(stats);
   }
 
-  documents['TRANSLATION_VERIFICATION_MATRIX.md'] = _matrix(matrixRows, total);
+  documents['TRANSLATION_VERIFICATION_MATRIX.md'] = _matrix(
+    matrixRows,
+    total,
+    _proofSummary(proofFiles),
+  );
   documents['TRANSLATION_ISSUES_LOG.md'] = _log(
     logRows,
     openRows,
@@ -451,7 +466,7 @@ String _matrixRow(
       '| ${surah['contentVersion']} |';
 }
 
-String _matrix(List<String> rows, TranslationStats t) {
+String _matrix(List<String> rows, TranslationStats t, String proof) {
   final b = StringBuffer()
     ..writeln('# TRANSLATION_VERIFICATION_MATRIX — 114 Surahs × 3 languages')
     ..writeln()
@@ -463,6 +478,7 @@ String _matrix(List<String> rows, TranslationStats t) {
     ..writeln()
     ..writeln(kTranslationDisclaimer)
     ..writeln()
+    ..write(proof)
     ..writeln('## Totals')
     ..writeln()
     ..writeln('| Measure | Somali | Arabic (master) | English |')
@@ -582,3 +598,45 @@ String _log(
 String _cell(String s) => s.replaceAll('|', '\\|').replaceAll('\n', ' ').trim();
 
 String _inline(Object? s) => '${s ?? ''}'.replaceAll('\n', ' ');
+
+/// Phase 13 proofreading status per track (Surah counts), from
+/// content/proofreading/. Details: LANGUAGE_CORRECTIONS_LOG.md.
+String _proofSummary(Map<int, String> proofFiles) {
+  if (proofFiles.isEmpty) return '';
+  final tracks = [...kAiTracks, ...kHumanTracks];
+  final counts = {
+    for (final t in tracks) t: {for (final s in kProofStatuses) s: 0},
+  };
+  for (final raw in proofFiles.values) {
+    final Json r;
+    try {
+      r = jsonDecode(raw) as Json;
+    } on FormatException {
+      continue;
+    }
+    final st = r['status'] as Json? ?? const {};
+    for (final t in tracks) {
+      final v = st[t];
+      if (v is String && counts[t]!.containsKey(v)) {
+        counts[t]![v] = counts[t]![v]! + 1;
+      }
+    }
+  }
+  final b = StringBuffer()
+    ..writeln('## Phase 13 proofreading status (Surahs per status)')
+    ..writeln()
+    ..writeln(
+      'AI proofreading records: `content/proofreading/`; every correction: '
+      'LANGUAGE_CORRECTIONS_LOG.md. Missing records: '
+      '${114 - proofFiles.length}.',
+    )
+    ..writeln()
+    ..writeln('| Track | ${kProofStatuses.join(' | ')} |')
+    ..writeln('|-------|${kProofStatuses.map((_) => '---:').join('|')}|');
+  for (final t in tracks) {
+    b.writeln(
+      '| $t | ${kProofStatuses.map((s) => counts[t]![s]).join(' | ')} |',
+    );
+  }
+  return (b..writeln()).toString();
+}

@@ -1,0 +1,307 @@
+{
+  "surah": 74,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "074-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "074-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu kaco oo dadka uga digo cadaabka Alle, Rabbigiisna weyneeyo. al-Sacdi: ku weynee tawxiidka, ujeeddada digniintaadana ka dhig wejiga Alle.",
+          "after": "Nebiga ﷺ waxaa la faray inuu kaco oo dadka uga digo cadaabka Alle, Rabbigiisna weyneeyo. Al-Sacdi: ku weynee tawxiidka, ujeeddada digniintaadana ka dhig wejiga Alle.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to rise and warn people of Allah's punishment and to magnify his Lord. al-Sa'di: magnify Him through His oneness and make your aim in warning the face of Allah.",
+          "after": "The Prophet ﷺ is commanded to rise and warn people of Allah's punishment and to magnify his Lord. Al-Sa'di: magnify Him through His oneness and make your aim in warning the face of Allah.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "074-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "major",
+          "before": "Nebiga ﷺ waxaa la faray daahirin. al-Mukhtasar: nafsaddaada dambiyada ka daahiri, dharkaagana najaasada; al-Muyassar: daahirnimada muuqataa waxay ka mid tahay dhammaystirka daahirnimada gudaha; al-Sacdi: waxay suurtowdaa in loola jeedo camalka oo dhan.",
+          "after": "Nebiga ﷺ waxaa la faray daahirinta. Al-Mukhtasar: nafsaddaada dambiyada ka daahiri, dharkaagana najaasada; al-Muyassar: daahirnimada muuqataa waxay ka mid tahay dhammaystirka daahirnimada gudaha; al-Sacdi: waxay suurtowdaa in dharka loola jeedo camallada oo dhan.",
+          "note": "Verbal noun needs the definite form here. Arabic: \"garments\" may mean all deeds; the Somali left out what is meant (\"dharka\"). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to purify. al-Mukhtasar: purify yourself of sins and your garments of impurities; al-Muyassar: outward purity completes inner purity; al-Sa'di: \"garments\" may mean all of one's deeds.",
+          "after": "The Prophet ﷺ is commanded to practise purification. Al-Mukhtasar: purify yourself of sins and your garments of impurities; al-Muyassar: outward purity completes inner purity; al-Sa'di: \"garments\" may mean all of one's deeds.",
+          "note": "\"purify\" lacked an object. Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "074-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ka fogaado cibaadada sanamyada. al-Muyassar: iyo camallada shirkiga oo dhan; al-Sacdi: waxay suurtowdaa inay ka mid tahay ka tagidda dambiyada yar iyo waaweynba.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ka fogaado cibaadada sanamyada. Al-Muyassar: iyo camallada shirkiga oo dhan; al-Sacdi: waxay suurtowdaa in loola jeedo camallada xun oo dhan, kuwa yar iyo kuwa waaweynba.",
+          "note": "Matched to the Arabic (it may mean all evil deeds, small and great). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to keep away from the worship of idols. al-Muyassar: and all acts of shirk; al-Sa'di: it may also mean all evil deeds, small and great.",
+          "after": "The Prophet ﷺ is commanded to keep away from the worship of idols. Al-Muyassar: and all acts of shirk; al-Sa'di: it may also mean all evil deeds, small and great.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "074-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu Alle dartiis u samro. al-Mukhtasar: dhibta uu la kulmo; al-Muyassar: amarrada iyo reebabka; al-Sacdi: samirkaaga ajar ku raadi oo wejiga Alle ku ujeeddee.",
+          "after": "Nebiga ﷺ waxaa la faray inuu Alle dartiis u samro. Al-Mukhtasar: dhibta uu la kulmo; al-Muyassar: amarrada iyo reebabka; al-Sacdi: samirkaaga ajar ku raadi oo wejiga Alle ku ujeeddee.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to be patient for his Lord. al-Mukhtasar: with the harm he meets; al-Muyassar: in keeping the commands and prohibitions; al-Sa'di: seek reward through patience, intending Allah's face.",
+          "after": "The Prophet ﷺ is commanded to be patient for his Lord. Al-Mukhtasar: with the harm he meets; al-Muyassar: in keeping the commands and prohibitions; al-Sa'di: seek reward through patience, intending Allah's face.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "074-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Alle waa ka mudan in laga cabsado iyo inuu dambi-dhaafo",
+          "after": "Alle ayaa mudan in laga cabsado iyo inuu dambi-dhaafo",
+          "note": "\"waa ka mudan\" reads as a comparison (\"more deserving than\"); the Arabic states worthiness."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الله أهلٌ لأن يُتّقى وأن يغفر",
+          "after": "الله أهل لأن يُتّقى وأن يغفر",
+          "note": "Decorative tanween on أهل removed; the passive mark on يُتّقى is kept because it disambiguates."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "074-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "sentence_structure",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dambiilayaasha Naarta ku jira waxay sheegeen inaanay tukan jirin, miskiinka quudin jirin, baadilka ku dhex dhacsanaan jireen iyagoo la jira dadkiisa, oo Maalinta Abaal-marinta beenin jireen ilaa geeridu u timid. al-Sacdi: daacadnimo Alle uma lahayn, wax tarna uma lahayn abuurka u baahan.",
+          "after": "Dambiilayaasha Naarta ku jira waxay sheegeen inaanay tukan jirin, miskiinkana aanay quudin jirin, oo ay baadilka kala qayb geli jireen dadkiisa, Maalinta Abaal-marintana beenin jireen ilaa geeridu u timid. Al-Sacdi: daacadnimo Alle uma lahayn, wax tarna uma lahayn abuurka u baahan.",
+          "note": "The negation wrongly covered all four clauses; recast so only prayer and feeding are negated. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The guilty in the Fire say they did not pray, did not feed the poor, joined others in falsehood and denied the Day of Judgement until death came to them. al-Sa'di: no sincerity towards the One worshipped and no benefit to needy people.",
+          "after": "The guilty in the Fire say they did not pray, did not feed the needy, joined others in falsehood and denied the Day of Judgement until death came to them. Al-Sa'di: no sincerity towards the One worshipped and no benefit to needy people.",
+          "note": "المسكين rendered as in the title (\"the needy\"). Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "074-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Naf kastaa waxay ku xidhan tahay camalkeeda: ama camalkeedu way halaagaa ama wuu badbaadiyaa. al-Sacdi: waxay ku xidhan tahay camallada xun ee ay samaysay.",
+          "after": "Naf kastaa waxay ku xidhan tahay camalkeeda: ama camalkeedu wuu halaagaa ama wuu badbaadiyaa. Al-Sacdi: waxay ku xidhan tahay camallada xun ee ay samaysay.",
+          "note": "Verb agreement: camal is masculine. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Every soul is held by the deeds it earned: they either ruin it or save it. al-Sa'di: it is bound by the evil it did.",
+          "after": "Every soul is held by the deeds it earned: they either ruin it or save it. Al-Sa'di: it is bound by the evil it did.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "074-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mushrikiinta waxaa la weydiiyey waxa ka jeediyey Qur'aanka iyo waanadiisa, iyagoo la mid ah dameerro duurjoog ah oo libaax ka cararaya. al-Sacdi: way ka leexanayaan oo ka halmaamayaan.",
+          "after": "Mushrikiinta waxaa la weydiiyey waxa ka jeediyey Qur'aanka iyo waanadiisa, iyagoo la mid ah dameerro duurjoog ah oo libaax ka cararaya. Al-Sacdi: way ka leexanayaan oo ka halmaamayaan.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The polytheists are asked what turned them away from the Quran and its admonitions, likened to wild donkeys fleeing a lion. al-Sa'di: turning aside, heedless of it.",
+          "after": "The polytheists are asked what turned them away from the Quran and its admonitions, and they are likened to wild donkeys fleeing a lion. Al-Sa'di: turning aside, heedless of it.",
+          "note": "Dangling participle. Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

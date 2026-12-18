@@ -1,0 +1,435 @@
+{
+  "surah": 7,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "007-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "007-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "007-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "007-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "The children of Adam are commanded to cover themselves and wear clean, fitting clothes for prayer, and to eat and drink of the good things Allah made lawful.",
+          "after": "The children of Adam are commanded to cover themselves and adorn themselves with clean clothes for prayer, and to eat and drink of the good things Allah made lawful.",
+          "note": "\"fitting\" was not in the Arabic (التزين باللباس النظيف = adorning oneself with clean clothing)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "007-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "repetition"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay Rabbigood u baryaan si is-hoosaysiin iyo qarsoodi ah, iyagoo daacad ah, iyagoo ka cabsanaya ciqaabtiisa oo rajaynaya abaalkiisa; Alle ma jecla kuwa ku xadgudba baryada.",
+          "after": "Mu'miniinta waxaa la faray inay Rabbigood u baryaan si is-hoosaysiin iyo qarsoodi ah, si daacad ah, iyagoo ka cabsanaya ciqaabtiisa oo rajaynaya abaalkiisa; Alle ma jecla kuwa ku xadgudba baryada.",
+          "note": "Repeated \"iyagoo\"."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "007-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "الإيمان بالرسول المبعوث إلى الناس جميعًا",
+          "after": "الإيمان بالرسول ﷺ المبعوث إلى الناس جميعًا",
+          "note": "Honorific ﷺ added after الرسول (glossary §1)."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Rumaynta Rasuulka loo soo diray dadka oo dhan",
+          "after": "Rumaynta Rasuulka ﷺ ee loo soo diray dadka oo dhan",
+          "note": "Honorific ﷺ added (glossary §1)."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Believing in the Messenger sent to all people",
+          "after": "Believing in the Messenger ﷺ sent to all people",
+          "note": "Honorific ﷺ added (glossary §1)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Rasuulka ﷺ waxaa la faray inuu dadka oo dhan u sheego inuu yahay Rasuulka Alle ee loo soo diray dhammaantood, waxaana la faray in la rumeeyo oo la raaco si loo hanuunsado.",
+          "after": "Rasuulka ﷺ waxaa la faray inuu dadka oo dhan u sheego inuu yahay Rasuulka Alle ee loo soo diray dhammaantood, dadkana waxaa la faray inay rumeeyaan oo raacaan si ay u hanuunsadaan.",
+          "note": "Arabic وأُمر الناس names the addressees; Somali had an impersonal passive."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "007-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "لله الأسماء الحسنى، فأُمر الناس أن يدعوه بها، وأن يتركوا الذين يُلحدون في أسمائه.",
+          "after": "لله الأسماء الحسنى، فأُمر الناس أن يدعوه بها، وأن يتركوا من يُلحد في أسمائه.",
+          "note": "Four-word run of verse wording (الذين يلحدون في أسمائه) rephrased; same meaning."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu leeyahay magacyada ugu wanaagsan; waxaa la faray in lagu baryo, loona daayo kuwa ka leexda xaqa magacyadiisa.",
+          "after": "Alle wuxuu leeyahay magacyada ugu wanaagsan; dadka waxaa la faray inay ku baryaan, kana tagaan kuwa ka leexda xaqa magacyadiisa.",
+          "note": "Arabic فأُمر الناس names the addressees."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "007-c07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Pardon, enjoin good and turn away from the ignorant",
+          "after": "Pardon, enjoin what is right and turn away from the ignorant",
+          "note": "Glossary G70 wording for الأمر بالعرف/بالمعروف."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "The Messenger ﷺ is commanded to accept from people what comes easily to them, to enjoin what is good and to turn away from the ignorant; al-Muyassar says this applies to him and his community.",
+          "after": "The Messenger ﷺ is commanded to accept from people what comes easily to them, to enjoin what is right and to turn away from the ignorant; al-Muyassar says this applies to him and his community.",
+          "note": "Glossary G70 wording for الأمر بالمعروف."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "007-c08",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "المتقون إذا مسّهم طائف من الشيطان تذكروا الله فتابوا وأبصروا الحق.",
+          "after": "المتقون إذا أصابتهم وسوسة من الشيطان ذكروا الله فتابوا وأبصروا الحق.",
+          "note": "Six-word run of verse wording (إذا مسهم طائف من الشيطان تذكروا) rephrased; same meaning."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Kuwa Alle ka cabsada marka waswaas Shaydaan ku dhaco way xusuustaan Alle, toobad keenaan, oo arkaan xaqa.",
+          "after": "Kuwa Alle ka cabsada marka waswaas Shaydaan ku dhaco Alle way xusuustaan, toobad bay keenaan, xaqana way arkaan.",
+          "note": "Verb series without focus markers read unevenly."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "007-c09",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Marka Qur'aanka la akhriyo waxaa la faray in la dhegaysto oo la aamuso, si naxariis loo helo.",
+          "after": "Marka Qur'aanka la akhriyo dadka waxaa la faray inay dhegaystaan oo aamusaan, si ay naxariis u helaan.",
+          "note": "Arabic أُمر الناس names the addressees."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "007-c10",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Rasuulka ﷺ waxaa la faray inuu Rabbigiis ku xuso naftiisa si is-hoosaysiin iyo cabsi leh, cod dhexdhexaad ah, subax iyo galab, oo aanu noqon kuwa halmaama.",
+          "after": "Rasuulka ﷺ waxaa la faray inuu Rabbigiis ku xuso qalbigiisa si is-hoosaysiin iyo cabsi leh, cod dhexdhexaad ah, subax iyo galab, oo aanu noqon kuwa halmaama.",
+          "note": "\"ku xuso naftiisa\" is a calque of في نفسه; \"qalbigiisa\" (inwardly) is the natural Somali."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "007-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "major",
+          "before": "Ha raacina awliyo kale oo aan Alle ahayn",
+          "after": "Ha raacina ilaaliyeyaal kale oo aan Alle ahayn",
+          "note": "Somali \"awliyo\" usually means saints; أولياء here means patrons."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "major",
+          "before": "Dadka waxaa laga reebay inay raacaan awliyo kale — shayaadiin ama culimo xun — iyagoo ka tagaya waxa Alle soo dejiyey.",
+          "after": "Dadka waxaa laga reebay inay raacaan ilaaliyeyaal kale — shayaadiin ama culimo xun — iyagoo ka tagaya waxa Alle soo dejiyey.",
+          "note": "Somali \"awliyo\" usually means saints; أولياء here means patrons."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "so",
+          "field": "explanation",
+          "note": "أولياء rendered \"ilaaliyeyaal\" (patrons) here and \"xulafo/saaxiibo\" (allies) in 003-p01 and 005-p04 instead of \"awliyo\", which ordinary readers take to mean saints. A native reviewer should confirm the terms."
+        }
+      ]
+    },
+    {
+      "claimId": "007-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "title",
+          "note": "Phase 12 open classification mismatch: the type is explicit_prohibition and the explanation says نُهي, but the Arabic title says التحذير (warning). Scholar to decide title or type; not changed."
+        }
+      ]
+    },
+    {
+      "claimId": "007-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "007-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "007-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "007-p06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "007-p07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "007-p08",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "كثير من الجن والإنس لهم قلوب لا يفقهون بها، وأعين لا يبصرون بها، وآذان لا يسمعون بها، كالأنعام بل أضل، أولئك هم الغافلون.",
+          "after": "كثير من الجن والإنس لا ينتفعون بقلوبهم في الفهم، ولا بأعينهم في الإبصار، ولا بآذانهم في السماع، فهم كالبهائم بل أشد ضلالًا، وهؤلاء هم أهل الغفلة.",
+          "note": "The field repeated the verse almost verbatim (لهم قلوب لا يفقهون بها … أولئك هم الغافلون); rephrased with the same meaning."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

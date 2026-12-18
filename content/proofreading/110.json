@@ -1,0 +1,83 @@
+{
+  "surah": 110,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "110-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Suuradda An-Nasr waa suurad Madani ah. Waxay Nebiga ﷺ ugu bishaaraynaysaa gargaarka Alle iyo furashada Makka, iyo dadka oo kooxo kooxo u soo gala Islaamka, waxayna faraysaa in markaas uu Rabbigiis tasbiixsado isagoo ammaanaya, dambi-dhaafna weydiisto. al-Mukhtasar wuxuu sheegay inay calaamad u tahay dhammaadka hawshii loo soo diray; al-Sacdi wuxuu sheegay inay calaamad u tahay in ajalkiisu soo dhowaaday. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda An-Nasr waa suurad Madani ah. Waxay Nebiga ﷺ ugu bishaaraynaysaa gargaarka Alle iyo furashada Makka, iyo dadka oo kooxo kooxo u soo gala Islaamka, waxayna faraysaa in markaas uu Rabbigiis tasbiixsado isagoo ammaanaya, dambi-dhaafna weydiisto. Al-Mukhtasar wuxuu sheegay inay calaamad u tahay dhammaadka hawshii loo soo diray; al-Sacdi wuxuu sheegay inay calaamad u tahay in ajalkiisu soo dhowaaday. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "An-Nasr is a Madinan Surah. It gives the Prophet ﷺ the good news of Allah's help, the conquest of Makkah, and people entering Islam in crowds, and commands him then to glorify his Lord with praise and seek His forgiveness. al-Mukhtasar says it signals that his mission was nearing its end; al-Sa'di says it signals that his life was nearing its end. The selected teachings are not a complete list.",
+          "after": "An-Nasr is a Madinan Surah. It gives the Prophet ﷺ the good news of Allah's help, the conquest of Makkah, and people entering Islam in crowds, and commands him then to glorify his Lord with praise and seek His forgiveness. Al-Mukhtasar says it signals that his mission was nearing its end; al-Sa'di says it signals that his life was nearing its end. The selected teachings are not a complete list.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "110-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Marka gargaarka iyo furashadu yimaadaan, Nebiga ﷺ waxaa la faray inuu Rabbigiis tasbiixsado isagoo ammaanaya si uu ugu mahadnaqo, dambi-dhaafna weydiisto; Alle waa toobad aqbale. al-Sacdi: tani waa shukri, waxaana ku jirta tilmaan ah in gargaarku sii socon doono oo kordhi doono; al-Muyassar: isu diyaari la kulanka Rabbigaa adigoo badinaya tasbiixda iyo dambi-dhaaf weydiisiga.",
+          "after": "Marka gargaarka iyo furashadu yimaadaan, Nebiga ﷺ waxaa la faray inuu Rabbigiis tasbiixsado isagoo ammaanaya si uu ugu mahadnaqo, dambi-dhaafna weydiisto; Alle waa toobad aqbale. Al-Sacdi: tani waa shukri, waxaana ku jirta tilmaan ah in gargaarku sii socon doono oo kordhi doono; al-Muyassar: isu diyaari la kulanka Rabbigaa adigoo badinaya tasbiixda iyo dambi-dhaaf weydiisiga.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "When help and victory come, the Prophet ﷺ was commanded to glorify his Lord with praise in thanks and seek His forgiveness; Allah accepts repentance. al-Sa'di: this is gratitude, which points to help continuing and increasing; al-Muyassar: prepare to meet your Lord by much glorification and seeking forgiveness.",
+          "after": "When help and victory come, the Prophet ﷺ was commanded to glorify his Lord with praise in thanks and seek His forgiveness; Allah accepts repentance. Al-Sa'di: this is gratitude, which points to help continuing and increasing; al-Muyassar: prepare to meet your Lord by much glorification and seeking forgiveness.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

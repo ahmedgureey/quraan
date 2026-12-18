@@ -1,0 +1,339 @@
+{
+  "surah": 23,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "023-overview",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "سورة المؤمنون سورة مكية. تبدأ بصفات المؤمنين المفلحين: الخشوع في الصلاة، والإعراض عن اللغو، والزكاة، وحفظ الفروج، ورعاية الأمانات، والمحافظة على الصلوات، وتذكر أطوار خلق الإنسان، وقصص نوح والرسل، وتفرّق الأتباع، وصفات المسارعين في الخيرات، وتُختم بأن الإنسان لم يُخلق عبثًا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة المؤمنون سورة مكية. تبدأ بصفات المؤمنين المفلحين: الخشوع في الصلاة، والإعراض عن اللغو، والزكاة، وحفظ الفروج، ورعاية الأمانات، والمحافظة على الصلوات. وتذكر أطوار خلق الإنسان، وقصص نوح والرسل، وتفرّق الأتباع، وصفات المسارعين في الخيرات، وتُختم بأن الإنسان لم يُخلق عبثًا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "Full stop closes the list of qualities before the next topic."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Al-Mu'minun is a Makkan Surah. It opens with the qualities of the successful believers: humility in prayer, turning from idle talk, zakah, guarding chastity, keeping trusts and guarding the prayers. It describes the stages of human creation, the stories of Noah and other messengers, the splitting of their followers, and those who hasten to good deeds, and closes by stating that people were not created in vain. The selected teachings are not a complete list.",
+          "after": "Al-Mu'minun is a Makkan Surah. It opens with the qualities of the successful believers: humility in prayer, turning from idle talk, zakah, guarding chastity, keeping trusts and guarding the prayers. It describes the stages of human creation, the stories of Noah and other messengers, the splitting of their followers, and those who hasten to good deeds. It closes by stating that people were not created in vain. The selected teachings are not a complete list.",
+          "note": "Split a 37-word sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "023-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "major",
+          "before": "Mu'miniinta liibaanay waxaa ka mid ah kuwa salaaddooda ku khushuuca: qalbigu wuu u bannaanaadaa, xubnahuna way degaan. al-Sacdi: tilmaantan waxaa ku jira dhiirrigelin in sifooyinkaas la yeesho.",
+          "after": "Sifooyinka mu'miniinta liibaanay waxaa ka mid ah inay salaaddooda ku khushuucaan: qalbigu wuu u bannaanaadaa, xubnahuna way degaan. Al-Sacdi wuxuu yiri: tilmaantan waxaa ku jira dhiirrigelin in sifooyinkaas la yeesho.",
+          "note": "Arabic says humility is one of the qualities of the successful believers; Somali said some of the believers are humble. Sentence-initial Al-Sacdi capitalised and given a verb."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "major",
+          "before": "Among the successful believers are those humble in their prayer, their hearts devoted to it and their limbs at rest. al-Sa'di: describing them urges others to take on these qualities.",
+          "after": "One quality of the successful believers is that they are humble in their prayer, their hearts devoted to it and their limbs at rest. Al-Sa'di says that describing them urges others to take on these qualities.",
+          "note": "Arabic says humility is one of the qualities of the successful believers; English said some of the believers are humble. Sentence-initial Al-Sa'di capitalised and given a verb."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "023-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "023-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "023-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniintu way joogteeyaan salaadaha, waxayna ku tukadaan waqtigooda iyo qaabka Nebiga ﷺ laga soo weriyey.",
+          "after": "Mu'miniintu way joogteeyaan salaadaha, waxayna ku tukadaan waqtiyadooda iyo qaabka Nebiga ﷺ laga soo weriyey.",
+          "note": "Plural prayers need the plural waqtiyada."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "023-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu rasuullada faray inay cunaan risiqa xalaasha ah ee wanaagsan, samaynayna camal wanaagsan; al-Muyassar wuxuu sheegay in khitaabku rasuullada iyo kuwa raacaba guud u yahay.",
+          "after": "Alle wuxuu rasuullada faray inay cunaan risiqa xalaasha ah ee wanaagsan, camal wanaagsanna ay sameeyaan; al-Muyassar wuxuu sheegay in hadalkaasi u socdo rasuullada iyo kuwa raacaba.",
+          "note": "samaynayna did not agree with inay cunaan; khitaab (Arabic term) replaced by plain Somali."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "023-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Those who are in awe of their Lord despite their faith and good deeds, who believe in the verses of His Book and worship Him alone, associating nothing with Him, do good while fearing it may not be accepted from them, and they hasten to good deeds.",
+          "after": "Some people are in awe of their Lord despite their faith and good deeds; they believe in the verses of His Book and worship Him alone, associating nothing with Him. They do good while fearing it may not be accepted from them, and they hasten to righteous deeds.",
+          "note": "A 47-word sentence split into two; content unchanged."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Kuwa Rabbigood ka cabsada iyagoo iimaan iyo samaan leh, rumeeya aayadaha kitaabkiisa, kaligiis caabuda oo aan waxba la wadaajin, wanaag bay sameeyaan iyagoo ka cabsanaya in aan laga aqbalin, waxayna u degdegaan camallada wanaagsan.",
+          "after": "Kuwa Rabbigood ka cabsada iyagoo iimaan iyo samaan leh, rumeeya aayadaha kitaabkiisa, keligiis caabuda oo aan waxba la wadaajin, wanaag bay sameeyaan iyagoo ka cabsanaya in aan laga aqbalin, waxayna u degdegaan camallada wanaagsan.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "023-c07",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Alle naf kuma waajibiyo wax aanay awoodin, camalladooduna waxay ku qoran yihiin kitaab xaqa ku marag kaca; cidna lama dulmiyo.",
+          "after": "Alle naf kuma waajibiyo wax aanay awoodin, camalladuna waxay ku qoran yihiin kitaab xaqa ku marag kaca; cidna lama dulmiyo.",
+          "note": "Possessive \"their\" had no antecedent (naf is singular); Arabic الأعمال."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "023-c08",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "023-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "023-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "023-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Kuwii raacay rasuullada waxay diintooda u kala qaybiyeen kooxo, koox walbana waxay ku faraxsan tahay waxa ay haysato; al-Muyassar: kadib markii la faray inay midoobaan.",
+          "after": "Kuwii raacay rasuullada waxay diintooda u kala qaybiyeen kooxo, koox walbana waxay ku faraxsan tahay waxa ay haysato; al-Muyassar wuxuu sheegay inay sidaas sameeyeen kaddib markii la faray inay midoobaan.",
+          "note": "Telegraphic attribution made into a full clause, as in the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Followers split their religion into factions, each pleased with what it has; al-Muyassar: after they had been commanded to unite.",
+          "after": "Followers split their religion into factions, each pleased with what it has; al-Muyassar notes that they did so after they had been commanded to unite.",
+          "note": "Telegraphic attribution made into a full clause, as in the Arabic."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "023-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Disbelievers think the wealth and children given to them are good hastened to them, but they are a trial and a gradual drawing-on; they do not perceive it.",
+          "after": "Disbelievers think the wealth and children given to them are good hastened to them, but they are a trial and a gradual luring; they do not perceive it.",
+          "note": "استدراج: \"drawing-on\" is unclear English."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "023-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Allah rebukes those who think people were created in vain — with no command, prohibition, reward or punishment — and will not return to Him.",
+          "after": "Allah rebukes those who think people were created in vain — with no command, prohibition, reward or punishment — and that they will not return to Him.",
+          "note": "Second object clause of \"think\" lacked its subject, which made it ambiguous."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "023-p06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

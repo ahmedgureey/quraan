@@ -1,0 +1,441 @@
+{
+  "surah": 2,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "002-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "سورة البقرة سورة مدنية متعددة الموضوعات. تبدأ ببيان أن القرآن هدى للمتقين، وتصف المؤمنين والكافرين والمنافقين، وتدعو الناس جميعًا إلى عبادة الله وحده. وتذكّر بقصة آدم، وبأحوال بني إسرائيل وما أُخذ عليهم من المواثيق، وبإبراهيم وبنائه الكعبة، ثم بتحويل القبلة.\n\nوتشرع للمؤمنين أحكامًا كثيرة: في العبادات كالصيام والحج، وفي القصاص والوصية، والنكاح والطلاق والنفقة، وفي المعاملات المالية ومنها تحريم الربا وكتابة الدين، وتُختم بإيمان الرسول والمؤمنين ودعائهم. والتعاليم المختارة هنا نماذج من أهمها، وليست حصرًا لكل ما في السورة.",
+          "after": "سورة البقرة سورة مدنية متعددة الموضوعات. تبدأ ببيان أن القرآن هدى للمتقين، وتصف المؤمنين والكافرين والمنافقين، وتدعو الناس جميعًا إلى عبادة الله وحده. وتذكّر بقصة آدم، وبأحوال بني إسرائيل وما أُخذ عليهم من المواثيق، وبإبراهيم وبنائه الكعبة، ثم بتحويل القبلة.\n\nوتشرع للمؤمنين أحكامًا كثيرة: في العبادات كالصيام والحج، وفي القصاص والوصية، والنكاح والطلاق والنفقة، وفي المعاملات المالية ومنها تحريم الربا وكتابة الدين، وتُختم بإيمان الرسول ﷺ والمؤمنين ودعائهم. والتعاليم المختارة هنا نماذج من أهمها، وليست حصرًا لكل ما في السورة.",
+          "note": "Honorific ﷺ added after الرسول (glossary §1)."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Baqarah waa suurad Madani ah oo maaddooyin badan ka hadasha. Waxay ku bilaabantaa in Qur'aanku hanuun u yahay kuwa Alle ka cabsada, waxayna sifaynaysaa mu'miniinta, gaalada iyo munaafiqiinta, waxayna dadka oo dhan ugu yeeraysaa inay Alle keligiis caabudaan. Waxay xusuusinaysaa qisadii Aadam, taariikhda Banii Israa'iil iyo ballamadii laga qaaday, iyo Ibraahiim oo dhisay Kacbada, kadibna beddelidda qiblada.\n\nWaxay mu'miniinta u dejinaysaa xukunno badan — cibaadada sida soonka iyo xajka, qisaaska iyo dardaaranka, guurka, furriinka iyo nafaqada, iyo macaamilka lacagta, oo ay ku jiraan xaaraantinimada ribada iyo qoridda deynta — waxayna ku dhammaanaysaa iimaanka iyo baryada Rasuulka iyo mu'miniinta. Casharrada hoos lagu doortay waa qaar ka mid ah kuwa ugu muhiimsan; ma aha liis dhammaystiran oo ah wax kasta oo suuradda ku jira.",
+          "after": "Suuradda Al-Baqarah waa suurad Madani ah oo maaddooyin badan ka hadasha. Waxay ku bilaabantaa in Qur'aanku hanuun u yahay kuwa Alle ka cabsada, waxayna sifaynaysaa mu'miniinta, gaalada iyo munaafiqiinta, waxayna dadka oo dhan ugu yeeraysaa inay Alle keligiis caabudaan. Waxay xusuusinaysaa qisadii Aadam, taariikhda Banii Israa'iil iyo ballamadii laga qaaday, iyo Ibraahiim oo dhisay Kacbada, kadibna beddelidda qiblada.\n\nWaxay mu'miniinta u dejinaysaa xukunno badan — cibaadada sida soonka iyo xajka, qisaaska iyo dardaaranka, guurka, furriinka iyo nafaqada, iyo macaamilka lacagta, oo ay ku jiraan xaaraantinimada ribada iyo qoridda deynta — waxayna ku dhammaanaysaa iimaanka iyo baryada Rasuulka ﷺ iyo mu'miniinta. Casharrada hoos lagu doortay waa qaar ka mid ah kuwa ugu muhiimsan; ma aha liis dhammaystiran oo ah wax kasta oo suuradda ku jira.",
+          "note": "Honorific ﷺ added after Rasuulka (glossary §1)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Al-Baqarah is a Madinan Surah with many subjects. It opens by describing the Quran as guidance for those mindful of Allah, describes believers, disbelievers and hypocrites, and calls all people to worship Allah alone. It recalls Adam, the history of the Children of Israel and the covenants taken from them, and Abraham's building of the Kaaba, followed by the change of the qibla.\n\nIt lays down many rulings for the believers — on worship such as fasting and Hajj, on retaliation and bequests, on marriage, divorce and maintenance, and on financial dealings, including the prohibition of riba and the recording of debts — and it closes with the faith and supplication of the Messenger and the believers. The teachings selected below are some of the most important; they are not a complete list of everything in the Surah.",
+          "after": "Al-Baqarah is a Madinan Surah with many subjects. It opens by describing the Quran as guidance for those mindful of Allah, describes believers, disbelievers and hypocrites, and calls all people to worship Allah alone. It recalls Adam, the history of the Children of Israel and the covenants taken from them, and Abraham's building of the Kaaba, followed by the change of the qibla.\n\nIt lays down many rulings for the believers — on worship such as fasting and Hajj, on retaliation and bequests, on marriage, divorce and maintenance, and on financial dealings, including the prohibition of riba and the recording of debts — and it closes with the faith and supplication of the Messenger ﷺ and the believers. The teachings selected below are some of the most important; they are not a complete list of everything in the Surah.",
+          "note": "Honorific ﷺ added after \"the Messenger\" (glossary §1)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "002-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "002-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "002-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay caddeeyaan iimaankooda Alle, Qur'aanka iyo waxa loo soo dejiyey Ibraahiim, Muuse, Ciise iyo nebiyada kale oo dhan, iyagoon kala soocin midkoodna, oo ay Alle keligiis u hoggaansamaan.",
+          "after": "Mu'miniinta waxaa la faray inay caddeeyaan inay rumaysan yihiin Alle, Qur'aanka iyo waxa loo soo dejiyey Ibraahiim, Muuse, Ciise iyo nebiyada kale oo dhan, iyagoon kala soocin midkoodna, oo ay Alle keligiis u hoggaansamaan.",
+          "note": "\"caddeeyaan iimaankooda Alle\" was ungrammatical (no link between faith and its objects)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "002-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "grammar"
+          ],
+          "severity": "major",
+          "before": "Alle wuxuu mu'miniinta faray inay ku xusaan qalbiga iyo xubnaha, wuxuuna u ballanqaaday inuu iyaga xusi doono, wuxuuna faray inay hadal iyo ficil ugu mahadnaqaan nicmooyinkiisa, oo aanay dafirin ama u isticmaalin waxa uu xarrimay.",
+          "after": "Alle wuxuu mu'miniinta faray inay Isaga ku xusaan qalbiyadooda iyo xubnahooda, wuxuuna u ballanqaaday inuu iyaga xusi doono, wuxuuna faray inay hadal iyo ficil ugu mahadnaqaan nicmooyinkiisa, wuxuuna ka reebay inay dafiraan ama u isticmaalaan waxa uu xarrimay.",
+          "note": "Object \"Isaga\" was missing; Arabic ونهاهم is an explicit prohibition, Somali had turned it into a description."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Allah commands the believers to remember Him with their hearts and actions, promising to remember them in return, and to thank Him for His favours in word and deed, not denying them or using them in what He has forbidden.",
+          "after": "Allah commands the believers to remember Him with their hearts and actions, promising to remember them in return, and to thank Him for His favours in word and deed, and He prohibits them from denying those favours or using them in what He has forbidden.",
+          "note": "Arabic ونهاهم is an explicit prohibition; English had softened it to a participle phrase."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "002-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "002-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "002-c07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "002-c08",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "002-c09",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أمر الله المؤمنين أن ينفقوا مما رزقهم من المال الحلال الطيب قبل يوم القيامة الذي لا بيع فيه ولا صداقة تنفع، وأن يقصدوا الطيب لا الرديء.",
+          "after": "أمر الله المؤمنين أن ينفقوا مما رزقهم من المال الحلال الطيب قبل يوم القيامة الذي لا تجارة فيه ولا صداقة تنفع، وأن يقصدوا الطيب لا الرديء.",
+          "note": "Four-word run of verse wording (لا بيع فيه ولا) rephrased; same meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "002-c10",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Qoridda deynta muddada leh",
+          "after": "Qoridda deynta muddada leh iyo markhaati u yeelideeda",
+          "note": "Arabic title also has والإشهاد عليه (having it witnessed); it was missing."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Recording deferred debts in writing",
+          "after": "Recording deferred debts in writing and having them witnessed",
+          "note": "Arabic title also has والإشهاد عليه; it was missing."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Marka mu'miniintu is deyntaan muddo go'an, waxay si caddaalad ah u qoraan: qofka deynta qabaa wuu yeeriyaa waxa lagu leeyahay isagoon waxba ka dhimin (ama waliyigiisu haddii uusan awoodin), waxaana markhaati ka ah laba nin — ama nin iyo laba haween. Tani waxay ilaalisaa xuquuqda waxayna ka hortagtaa khilaafka. Tafsiirradu waxay ku kala duwan yihiin in amarka qoridda uu yahay waajib ama hanuun la jecel yahay.",
+          "after": "Marka mu'miniintu is deyntaan muddo go'an, waxay si caddaalad ah u qoraan: qofka deynta qabaa wuu yeeriyaa waxa lagu leeyahay isagoon waxba ka dhimin (ama waliyigiisu haddii uusan awoodin), waxayna markhaati uga dhigaan laba nin — ama nin iyo laba haween. Tani waxay ilaalisaa xuquuqda waxayna ka hortagtaa khilaafka. Tafsiirradu waxay ku kala duwan yihiin in amarka qoridda uu yahay waajib ama hanuun la jecel yahay.",
+          "note": "Arabic ويُشهدون = they call witnesses; Somali said the men \"are witnesses\"."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "When believers take on a debt for a fixed term, they write it down fairly: the debtor dictates without reducing anything (or a guardian does so for one unable to), and two men — or one man and two women — witness it. This protects rights and prevents disputes. The commentaries differ on whether the instruction to write is obligatory or a recommended guidance.",
+          "after": "When believers take on a debt for a fixed term, they write it down fairly: the debtor dictates without reducing anything (or a guardian does so for one unable to), and two men — or one man and two women — witness it. This protects rights and prevents disputes. The commentaries differ on whether the instruction to write is obligatory or a matter of guidance and recommendation.",
+          "note": "\"a recommended guidance\" was awkward; Arabic للإرشاد والندب."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Phase 12 unresolved religious item (disputed flag; OPEN_QUESTIONS 002-c10): whether the app should state a view on writing deferred debts being obligatory. Text kept at the neutral Arabic wording."
+        }
+      ]
+    },
+    {
+      "claimId": "002-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "002-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "002-p03",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "grammar"
+          ],
+          "severity": "major",
+          "before": "توعّدت السورة الذين يُخفون ما أنزل الله من البينات والهدى بعد أن بيّنه للناس بالطرد من رحمته، إلا من تاب وأصلح وبيّن ما كتمه، فإن الله يتوب عليه.",
+          "after": "توعّدت السورة الذين يُخفون البينات والهدى التي أنزلها الله بعد أن بيّنها للناس بالطرد من رحمته، إلا من تاب وأصلح وبيّن ما كتمه، فإن الله يتوب عليه.",
+          "note": "Four-word run of verse wording (ما أنزل الله من) rephrased; pronoun agreement adjusted; same meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "002-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "002-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "002-p06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "002-p07",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu ragga ka reebay inay xaasaskooda furriinka kadib dib ugu celiyaan iyagoo ula jeeda inay dhibaateeyaan oo xuquuqdooda ku xadgudbaan, sidii jaahiliyadda la samayn jiray. Kii sidaas sameeya naftiisa ayuu dulmiyey.",
+          "after": "Alle wuxuu ragga ka reebay inay xaasaskooda furriinka kadib dib ugu celiyaan iyagoo ula jeeda inay dhibaateeyaan oo xuquuqdooda ku xadgudbaan, sidii xilligii jaahiliyadda la samayn jiray. Kii sidaas sameeya naftiisa ayuu dulmiyey.",
+          "note": "\"jaahiliyadda\" alone read as a group; Arabic في الجاهلية = in the pre-Islamic era."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "002-p08",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu mu'miniinta ka reebay inay abaalka sadaqadooda ku baabi'iyaan inay qofka la siiyey ku xusuusiyaan wanaagga ay u galeen ama dhibaateeyaan; taasi waxay u egtahay qofka wax u bixiya in dadku arkaan, kaas oo abaalkiisu lumo.",
+          "after": "Alle wuxuu mu'miniinta ka reebay inay abaalka sadaqadooda ku baabi'iyaan ku-xusuusinta qofka la siiyey wanaagga ay u galeen ama dhibaateyntiisa; taasi waxay u eg tahay qofka wax u bixiya in dadku arkaan, kaas oo abaalkiisu lumo.",
+          "note": "Two stacked \"inay\" clauses made the sentence hard to read; \"u egtahay\" → \"u eg tahay\"."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "002-p09",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أحلّ الله البيع وحرّم الربا، وأمر المؤمنين بترك ما بقي لهم منه، فمن تاب فله رأس ماله لا يَظلم ولا يُظلم، ومن أصرّ فقد توعّده الله بحرب منه ومن رسوله.",
+          "after": "جعل الله البيع حلالًا والربا حرامًا، وأمر المؤمنين بترك ما بقي لهم منه، فمن تاب فله رأس ماله لا يَظلم ولا يُظلم، ومن أصرّ فقد توعّده الله بحرب منه ومن رسوله.",
+          "note": "Four-word run of verse wording (الله البيع وحرم الربا) rephrased; same ruling."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Allah has made trade lawful and riba unlawful, and commands the believers to give up whatever riba is still owed to them. Whoever repents keeps their capital, neither wronging nor being wronged; whoever persists is warned of war from Allah and His Messenger.",
+          "after": "Allah has made trade lawful and riba unlawful, and commands the believers to give up whatever riba is still owed to them. Whoever repents keeps their capital, neither wronging nor being wronged; whoever persists is threatened with war from Allah and His Messenger.",
+          "note": "Arabic توعّده = threatened (glossary §5), not \"warned\"."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "002-p10",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "surah": 55,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "055-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "055-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa la faray inay miisaanka caddaalad ku oogaan markay dadka kale wax u miisaamaan ama u qiyaasaan. al-Sacdi: caddaaladda ilaa inta awooddooda gaadho.",
+          "after": "Dadka waxaa la faray inay miisaanka caddaalad ku oogaan markay dadka kale wax u miisaamaan ama u qiyaasaan. Al-Sacdi: caddaaladda ilaa inta awooddooda gaadho.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "People are commanded to keep the balance just when they weigh or measure for others. al-Sa'di: with as much justice as they are able.",
+          "after": "People are commanded to keep the balance just when they weigh or measure for others. Al-Sa'di: with as much justice as they are able.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "055-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Jinniga iyo insiga waxaa la hor dhigayaa nimcooyinka Rabbigood si ay u qirtaan. al-Muyassar iyo al-Sacdi waxay sheegaan in jinnigu, markii Nebiga ﷺ u akhriyey, qirteen inaanay nimcadiisa waxba beenin oo ay isaga ammaaneen; al-Muyassar: sidaas ayaa ku habboon addoonka.",
+          "after": "Jinniga iyo insiga waxaa la hor dhigayaa nimcooyinka Rabbigood si ay u qirtaan. Al-Muyassar iyo al-Sacdi waxay sheegaan in jinnigu, markii Nebiga ﷺ u akhriyey, qirteen inaanay nimcadiisa waxba beenin oo ay isaga ammaaneen; al-Muyassar: sidaas ayaa ku habboon addoonka.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Jinn and humans are confronted with their Lord's favours so that they acknowledge them. al-Muyassar and al-Sa'di report that the jinn, when the Prophet ﷺ recited it to them, affirmed that they deny none of His favours and praised Him; al-Muyassar: this is how a servant should respond.",
+          "after": "Jinn and humans are confronted with their Lord's favours so that they acknowledge them. Al-Muyassar and al-Sa'di report that the jinn, when the Prophet ﷺ recited it to them, affirmed that they deny none of His favours and praised Him; al-Muyassar: this is how a servant should respond.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "055-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofkii ka cabsada inuu Rabbigiis hortiisa istaago, oo sidaas ku adeeca oo dembiyada ka taga, laba Jannadood ayuu leeyahay. al-Sacdi: mid waa abaalka ka tagidda reebabka, midna fulinta adeecaadka.",
+          "after": "Qofkii ka cabsada inuu Rabbigiis hortiisa istaago, oo sidaas ku adeeca oo dembiyada ka taga, laba Jannadood ayuu leeyahay. Al-Sacdi: mid waa abaalka ka tagidda reebabka, midna fulinta adeecaadka.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever fears standing before his Lord, and so obeys Him and leaves sins, will have two gardens. al-Sa'di: one for leaving what is forbidden, the other for doing what is commanded.",
+          "after": "Whoever fears standing before his Lord, and so obeys Him and leaves sins, will have two gardens. Al-Sa'di: one for leaving what is forbidden, the other for doing what is commanded.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Qofkii ka cabsada inuu Rabbigiis hortiisa istaago, oo sidaas ku adeeca oo dembiyada ka taga, laba Jannadood ayuu leeyahay. Al-Sacdi: mid waa abaalka ka tagidda reebabka, midna fulinta adeecaadka.",
+          "after": "Qofkii ka cabsada inuu Rabbigiis hortiisa istaago, oo sidaas ku adeeca oo dambiyada ka taga, laba Jannadood ayuu leeyahay. Al-Sacdi: mid waa abaalka ka tagidda reebabka, midna fulinta adeecaadka.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "055-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofkii wanaag fala, Alle wanaag ayuu ku abaalmariyaa. al-Sacdi: qofkii cibaadada Abuuraha wanaajiyey oo addoomadiisa anfacay.",
+          "after": "Qofkii wanaag fala, Alle wanaag ayuu ku abaalmariyaa. Al-Sacdi: qofkii cibaadada Abuuraha wanaajiyey oo addoomadiisa anfacay.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever does good, Allah repays him with good. al-Sa'di: whoever worships the Creator well and benefits His servants.",
+          "after": "Whoever does good, Allah repays him with good. Al-Sa'di: whoever worships the Creator well and benefits His servants.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "055-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

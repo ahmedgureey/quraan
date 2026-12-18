@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'content_hash.dart';
+import 'proofreading.dart' show proofBaselines, revertProofreading;
 
 /// Phase 11 claim-by-claim audit: checks the audit records in
 /// `content/audit/claims/NNN.json` against the current Surah files and
@@ -127,7 +128,11 @@ const String kAuditDisclaimer =
 AuditOutput buildAudit({
   required Map<int, String> surahFiles,
   required Map<int, String> auditFiles,
+  Map<int, String> proofFiles = const {},
 }) {
+  // Phase 13 proofreading may edit the Arabic after the audit; the audited
+  // hash must then match the Arabic as it was before proofreading.
+  final baselines = proofBaselines(proofFiles.values);
   final issues = <AuditIssue>[];
   final per = <int, AuditStats>{};
   final total = AuditStats();
@@ -192,7 +197,9 @@ AuditOutput buildAudit({
         ),
       );
     } else if (after < now &&
-        audit['canonicalHashAfter'] != canonicalHash(surah)) {
+        audit['canonicalHashAfter'] != canonicalHash(surah) &&
+        audit['canonicalHashAfter'] !=
+            canonicalHash(revertProofreading(surah, baselines, 'ar'))) {
       issues.add(
         AuditIssue(
           where,

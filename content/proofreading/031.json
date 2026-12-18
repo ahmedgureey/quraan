@@ -1,0 +1,405 @@
+{
+  "surah": 31,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "031-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Luqmaan waa suurad Makki ah. Waxay ku bilaabanaysaa in Qur'aanku hanuun iyo naxariis u yahay samafalayaasha. Waxay digaysaa kuwa hadal-madadaalo ku lumiya dadka, waxayna soo bandhigaysaa waanadii Luqmaan siiyey wiilkiisa: tawxiidka, wanaagga waalidka, salaadda, faridda wanaagga iyo reebidda xumaanta, samirka iyo is-hoosaysiinta. Waxay ku dhammaanaysaa amarka taqwada iyo shanta arrimood ee Alle keligiis yaqaan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Luqmaan waa suurad Makki ah. Waxay ku bilaabanaysaa in Qur'aanku hanuun iyo naxariis u yahay samafalayaasha. Waxay digaysaa kuwa hadal-madadaalo ku lumiya dadka, waxayna soo bandhigaysaa waanadii Luqmaan siiyey wiilkiisa: tawxiidka, baarriga waalidka, salaadda, faridda wanaagga iyo reebidda xumaanta, samirka iyo is-hoosaysiinta. Waxay ku dhammaanaysaa amarka taqwada iyo shanta arrimood ee Alle keligiis yaqaan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "\"wanaagga waalidka\" can read as \"the parents' goodness\"; بر الوالدين → baarriga waalidka (G76)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Luqman is a Makkan Surah. It opens by describing the Quran as guidance and mercy for those who do good, warns against those who choose distracting talk to mislead people, and presents Luqman's counsel to his son: the oneness of Allah, kindness to parents, prayer, enjoining good and forbidding evil, patience and humility. It closes with the command to be mindful of Allah and the five matters whose knowledge is Allah's alone. The selected teachings are not a complete list.",
+          "after": "Luqman is a Makkan Surah. It opens by describing the Quran as guidance and mercy for those who do good. It warns against those who choose distracting talk to mislead people and presents Luqman's counsel to his son: the oneness of Allah, kindness to parents, prayer, enjoining good and forbidding evil, patience and humility. It closes with the command to be mindful of Allah and the five matters whose knowledge is Allah's alone. The selected teachings are not a complete list.",
+          "note": "Split a 48-word sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "031-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Wanaagga waalidka iyo shukrigooda",
+          "after": "Baarriga waalidka iyo ku shukrigooda",
+          "note": "بر الوالدين → baarriga waalidka (G76); \"shukrigooda\" read as the parents' own gratitude."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Allah has enjoined on every person kindness and obedience to their parents in what is not sin, mentions the hardship the mother bore in carrying them, and commands gratitude to Allah and then to the parents.",
+          "after": "Allah has enjoined on every person kindness and obedience to their parents in what is not sin. He mentions the hardship their mother bore in carrying them, and He commands gratitude to Allah and then to the parents.",
+          "note": "Split a 36-word sentence; \"the mother\" → \"their mother\"."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "031-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Even if parents press their child towards shirk, the child is commanded to keep good company with them in this world and to follow the path of those who turn to Allah by affirming His oneness and obeying Him.",
+          "after": "Even if parents press their child towards shirk, the child is commanded to keep good company with them in this world. The child is also commanded to follow the path of those who turn to Allah by affirming His oneness and obeying Him.",
+          "note": "Split a 39-word sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "031-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Salaadda, amarka wanaagga iyo samirka",
+          "after": "Salaadda, faridda wanaagga iyo samirka",
+          "note": "Glossary G70 form faridda wanaagga."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Luqmaan wuxuu wiilkiisa ku waaniyey inuu salaadda si buuxda u oogo, wanaagga faro, xumaanta ka reebo, kuna samro dhibka ka yimaada. al-Muyassar: si naxariis, jilicsanaan iyo xikmad leh, inta awooddiisu tahay.",
+          "after": "Luqmaan wuxuu wiilkiisa ku waaniyey inuu salaadda si buuxda u oogo, wanaagga faro, xumaanta ka reebo, kuna samro dhibka ka yimaada. Al-Muyassar wuxuu yiri: waa in sidaas lagu sameeyo naxariis, jilicsanaan iyo xikmad, inta awoodda qofku tahay.",
+          "note": "Sentence-initial name capitalised; telegraphic attribution made a full sentence."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Luqman counselled his son to perform prayer fully, enjoin good, forbid evil and bear patiently the harm that comes with it. al-Muyassar: with gentleness, kindness and wisdom, as far as one is able.",
+          "after": "Luqman counselled his son to establish the prayer completely, enjoin good, forbid evil and bear patiently the harm that comes with it. Al-Muyassar says this is to be done with gentleness, kindness and wisdom, as far as one is able.",
+          "note": "Glossary G51; Sentence-initial name capitalised; telegraphic attribution made a full sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "031-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "031-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu Luqmaan siiyey xikmad, wuxuuna faray inuu shukriyo. Faa'iidada shukrigu qofka shukriya ayay ku noqotaa; qofka nimcada diidana Alle waa ka kaaftoon yahay.",
+          "after": "Alle wuxuu Luqmaan siiyey xikmad, wuxuuna faray inuu shukriyo. Faa'iidada shukrigu qofka shukriya ayay ku noqotaa; qofka nimcada diidana Alle wuu ka kaaftoon yahay.",
+          "note": "waa + yahay mixed two copula patterns."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "031-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "031-c07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "031-c08",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الناس بتقوى ربهم، والحذر من يوم لا ينفع فيه أبٌ ابنه ولا ابنٌ أباه بشيء.",
+          "after": "أُمر الناس بتقوى ربهم، والحذر من يوم لا ينفع فيه أب ابنه ولا ابن أباه بشيء.",
+          "note": "Decorative tanween removed; the words are unambiguous without it."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "031-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Luqman forbade his son to associate anything with Allah, explaining that shirk is a great wrong and the gravest sin.",
+          "after": "Luqman prohibited his son from associating anything with Allah, explaining that shirk is a great wrong and the gravest sin.",
+          "note": "نهى/نُهي → prohibited (glossary §5)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "031-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Haddii waalidku ku cadaadiyaan ilmahooda inuu Alle wax la wadaajiyo, waxaa laga reebay inuu adeeco; makhluuq looma adeeco caasinimada Khaaliqa. al-Muyassar wuxuu ku daray: ama haddii ay ku faraan dambi.",
+          "after": "Haddii waalidku ku cadaadiyaan ilmahooda inuu Alle wax la wadaajiyo, waxaa laga reebay inuu adeeco; makhluuq looma adeeco wax Khaaliqa lagu caasiyayo. Al-Muyassar wuxuu ku daray: ama haddii ay ku faraan dambi.",
+          "note": "\"in disobeying the Creator\" made grammatical; Sentence-initial name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "A child is forbidden to obey parents who press them to associate partners with Allah, for there is no obedience to a creature in disobeying the Creator. al-Muyassar adds: or if they command a sin.",
+          "after": "A child is prohibited from obeying parents who press them to associate partners with Allah, for there is no obedience to a creature in disobeying the Creator. Al-Muyassar adds: or if they command a sin.",
+          "note": "نهى/نُهي → prohibited (glossary §5). Sentence-initial name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "031-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Luqman forbade his son to turn his face away from people in arrogance or to walk the earth in conceit, for Allah does not love anyone arrogant, self-admiring and boastful.",
+          "after": "Luqman prohibited his son from turning his face away from people in arrogance or walking the earth in conceit, for Allah does not love anyone arrogant, self-admiring and boastful.",
+          "note": "نهى/نُهي → prohibited (glossary §5)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "031-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Qofkii doorta hadal madadaalo ah si uu dadka uga leexiyo diinta Alle oo aayaadka Alle ku jees jeesa, wuxuu mudan yahay cadaab dulli ah. al-Muyassar: wax kasta oo ka mashquuliya adeecidda Alle.",
+          "after": "Qofkii doorta hadal madadaalo ah si uu dadka uga leexiyo diinta Alle oo aayadaha Alle ku jees-jeesa, wuxuu mudan yahay cadaab dulli ah. Al-Muyassar wuxuu ku fasiray wax kasta oo ka mashquuliya adeecidda Alle.",
+          "note": "aayadaha as elsewhere in the content (G17); jees-jeesa hyphenated; Sentence-initial name capitalised and given a verb (عرّفه)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Whoever chooses distracting talk to turn people from Allah's religion and mocks His verses faces a humiliating punishment. al-Muyassar: anything that distracts from obeying Allah.",
+          "after": "Whoever chooses distracting talk to turn people from Allah's religion and mocks His verses faces a humiliating punishment. Al-Muyassar defines it as anything that distracts from obeying Allah.",
+          "note": "Sentence-initial name capitalised and given a verb (عرّفه)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "031-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "031-p06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa laga reebay inay ku khiyaamoobaan nolosha adduunka iyo raaxadeeda, ama in khiyaamaystuhu ku khiyaameeyo arrinta Alle. al-Mukhtasar: waa Shaydaanka; al-Muyassar: khiyaamayaasha jinni iyo insiba.",
+          "after": "Dadka waxaa laga reebay inay ku khiyaamoobaan nolosha adduunka iyo raaxadeeda, ama in khiyaamaystuhu ku khiyaameeyo arrinta Alle. Al-Mukhtasar wuxuu yiri: waa Shaydaanka; al-Muyassar wuxuu yiri: waa khiyaamaale kasta oo jinni ama insi ah.",
+          "note": "Sentence-initial name capitalised; telegraphic attributions given a verb; كل مخادع → every deceiver."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization",
+            "sentence_structure",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "People are forbidden to be deceived by the life of this world and its pleasures, or to let the Deceiver deceive them about Allah. al-Mukhtasar: Satan; al-Muyassar: deceivers among jinn and humans.",
+          "after": "People are prohibited from being deceived by the life of this world and its pleasures, or to let the Deceiver deceive them about Allah. Al-Mukhtasar identifies the Deceiver as Satan; al-Muyassar, as any deceiver among jinn and humans.",
+          "note": "نهى/نُهي → prohibited (glossary §5). Sentence-initial name capitalised; كل مخادع → any deceiver."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

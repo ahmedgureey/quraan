@@ -1,0 +1,211 @@
+{
+  "surah": 75,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "075-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "075-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Bini-aadamku waa markhaati ka dhan ah naftiisa: xubnihiisa ayaa ka markhaati furaya wixii uu kasbaday, cudurdaar kasta oo uu keenana ma anfacayo. al-Sacdi: waa markhaati iyo xisaabiye naftiisa.",
+          "after": "Bini-aadamku waa markhaati ka dhan ah naftiisa: xubnihiisa ayaa ka markhaati furaya wixii uu kasbaday, cudurdaar kasta oo uu keenana ma anfacayo. Al-Sacdi: waa markhaati iyo xisaabiye naftiisa u ah.",
+          "note": "Missing copula/preposition (\"u ah\"). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Man is a witness against himself: his limbs testify against him about what he earned, and any excuses he brings will not help him. al-Sa'di: he is his own witness and reckoner.",
+          "after": "Man is a witness against himself: his limbs testify against him about what he earned, and any excuses he brings will not help him. Al-Sa'di: he is his own witness and reckoner.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "075-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Bini-aadamka lama dayacayo isagoo aan la amrin, aan la reebin, aan la xisaabin. al-Sacdi: taas oo kale waa male baadil ah oo aan ku habboonayn xikmadda Alle.",
+          "after": "Bini-aadamka lama dayacayo isagoo aan la amrin, aan la reebin, aan la xisaabin. Al-Sacdi: taas oo kale waa male baadil ah oo aan ku habboonayn xikmadda Alle.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Man is not left neglected, without command, prohibition or reckoning. al-Sa'di: such a thought is false and unworthy of Allah's wisdom.",
+          "after": "Man is not left neglected, without command, prohibition or reckoning. Al-Sa'di: such a thought is false and unworthy of Allah's wisdom.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "075-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Sababta ay beeniyeyaashu u diideen soo noolaynta waa jacaylka adduunka degdegga ah iyo ka tagidda aakhirada, oo jidkeedu yahay adeecidda Alle. al-Sacdi: tani waa waxa keenay halmaanka iyo ka jeedsashada waanada Alle.",
+          "after": "Sababta ay beeniyeyaashu u diideen soo noolaynta waa jacaylka adduunka degdegga ah iyo ka tagidda aakhirada, oo jidkeedu yahay adeecidda Alle. Al-Sacdi: tani waa waxa keenay halmaanka iyo ka jeedsashada waanada Alle.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "word_choice",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The deniers rejected resurrection because they love this hasty life and abandon the Hereafter, whose path is obeying Allah. al-Sa'di: this is what caused heedlessness and turning away from Allah's admonition.",
+          "after": "The deniers rejected resurrection because they love this fleeting life and abandon the Hereafter, whose path is obeying Allah. Al-Sa'di: this is what caused heedlessness and turning away from Allah's admonition.",
+          "note": "العاجلة rendered as in the overview and title (\"fleeting\"). Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "075-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Gaalku ma rumaysan, ma tukan, wuu beeniyey oo ka jeestay, kadibna qoyskiisa ayuu u tagay isagoo isla weyn. al-Muyassar: ma gudan waajibaadka salaadda; al-Sacdi: wuxuu ka jeestay amarka iyo reebista isagoo aan Rabbigiis ka cabsan.",
+          "after": "Gaalku ma rumaysan, ma tukan, wuu beeniyey oo ka jeestay, kadibna qoyskiisa ayuu u tagay isagoo isla weyn. Al-Muyassar: ma gudan waajibaadka salaadda; al-Sacdi: wuxuu ka jeestay amarka iyo reebista isagoo aan Rabbigiis ka cabsan.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "لم يصدّق الكافر ولم يصلّ، بل كذّب وأعرض، ثم ذهب إلى أهله يختال متكبرًا، وقال الميسر: لم يؤدّ فرائض الصلاة، وقال السعدي: تولّى عن الأمر والنهي غير خائف من ربه.",
+          "after": "لم يصدّق الكافر ولم يصلّ، بل كذّب وأعرض، ثم رجع إلى أهله يختال متكبرًا، وقال الميسر: لم يؤدّ فرائض الصلاة، وقال السعدي: تولّى عن الأمر والنهي غير خائف من ربه.",
+          "note": "\"ثم ذهب إلى أهله\" repeated four words of the verse (verse_overlap; open in Phase 12); rephrased with the same meaning."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The disbeliever neither believed nor prayed, but denied and turned away, then went to his family strutting in arrogance. al-Muyassar: he did not perform the obligatory prayers; al-Sa'di: he turned from command and prohibition without fearing his Lord.",
+          "after": "The disbeliever neither believed nor prayed, but denied and turned away, then went to his family strutting in arrogance. Al-Muyassar: he did not perform the obligatory prayers; al-Sa'di: he turned from command and prohibition without fearing his Lord.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "075-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Bini-aadamku wuxuu diidaa soo noolaynta si uu ugu sii jiro dambiga isagoo aan wax ka celinayn. al-Sacdi: diidmadiisu kama timaado caddayn la'aan, ee waa rabitaankiisa inuu beeniyo.",
+          "after": "Bini-aadamku wuxuu diidaa soo noolaynta si uu ugu sii jiro dambiga iyadoo aanay jirin wax ka celiya. Al-Sacdi: diidmadiisu kama timaado caddayn la'aan, ee waa rabitaankiisa inuu beeniyo.",
+          "note": "\"without a deterrent\" made grammatical. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Man denies resurrection to keep on sinning without restraint. al-Sa'di: his denial is not for lack of evidence but because he wants to deny what lies ahead.",
+          "after": "Man denies resurrection to keep on sinning without restraint. Al-Sa'di: his denial is not for lack of evidence but because he wants to deny what lies ahead.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

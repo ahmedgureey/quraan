@@ -1,0 +1,350 @@
+{
+  "surah": 29,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "029-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Cankabuut waa suurad Makki ah. Waxay ku bilaabanaysaa in iimaanka la imtixaamo. Waxay sheegaysaa wanaagga waalidka, qisooyinka Nuux, Ibraahiim, Luud, Shucayb iyo ummadihii la halaagay, tusaalaha guriga caarada, salaadda iyo doodda Ahlul-Kitaabka, hijrada, iyo xaqiiqada adduunka. Waxay ku dhammaanaysaa in kuwa jidka Alle ku dadaala la hanuuniyo. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Cankabuut waa suurad Makki ah. Waxay ku bilaabanaysaa in iimaanka la imtixaamo. Waxay sheegaysaa baarriga waalidka, qisooyinka Nuux, Ibraahiim, Luud, Shucayb iyo ummadihii la halaagay, tusaalaha guriga caarada, salaadda iyo doodda Ahlul-Kitaabka, hijrada, iyo xaqiiqada adduunka. Waxay ku dhammaanaysaa in kuwa jidka Alle ku dadaala la hanuuniyo. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "\"wanaagga waalidka\" can read as \"the parents' goodness\"; بر الوالدين → baarriga waalidka (G76)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Al-'Ankabut is a Makkan Surah. It opens with the testing of faith and speaks of kindness to parents, the stories of Noah, Abraham, Lot, Shu'ayb and destroyed nations, the parable of the spider's house, prayer and debate with the People of the Book, emigration, and the true nature of this world. It closes with guidance for those who strive in Allah's cause. The selected teachings are not a complete list.",
+          "after": "Al-'Ankabut is a Makkan Surah. It opens with the testing of faith. It speaks of kindness to parents, the stories of Noah, Abraham, Lot, Shu'ayb and destroyed nations, the parable of the spider's house, prayer and debate with the People of the Book, emigration, and the true nature of this world. It closes with guidance for those who strive in Allah's cause. The selected teachings are not a complete list.",
+          "note": "Split a 46-word sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "029-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "029-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Wanaagga waalidka",
+          "after": "U samo-falidda waalidka",
+          "note": "\"Wanaagga waalidka\" can read as \"the parents' goodness\"; Arabic الإحسان إلى الوالدين."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu insaanka u dardaarmay inuu waalidkiis u samo falo; al-Muyassar: hadal iyo ficilba.",
+          "after": "Alle wuxuu insaanka u dardaarmay inuu waalidkiis u samo falo; al-Muyassar wuxuu yiri: hadal iyo ficilba.",
+          "note": "Telegraphic attribution given a verb."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Allah has enjoined on every person kindness to their parents; al-Muyassar: in word and deed.",
+          "after": "Allah has enjoined on every person kindness to their parents; al-Muyassar says this means in word and deed.",
+          "note": "Telegraphic attribution given a verb."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "029-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu akhriyo waxa loo waxyooday oo uu oogo salaadda. Salaadda si buuxda loo oogo waxay qofka ka celisaa dambiyada iyo xumaanta, xusidda Allena waa ka weyn tahay.",
+          "after": "Nebiga ﷺ waxaa la faray inuu akhriyo waxa loo waxyooday oo uu oogo salaadda. Alle wuxuu caddeeyey in salaadda si buuxda loo oogo ay qofka ka celisaa dambiyada iyo xumaanta, iyo in xusidda Alle ay ka weyn tahay.",
+          "note": "Arabic وبيّن الله: the statement is attributed to Allah; Somali dropped the attribution."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to recite what is revealed to him and to establish prayer. Allah states that prayer performed fully keeps a person from sins and wrongdoing, and that remembering Allah is greater.",
+          "after": "The Prophet ﷺ is commanded to recite what is revealed to him and to establish the prayer. Allah states that prayer performed fully keeps a person from sins and wrongdoing, and that remembering Allah is greater.",
+          "note": "Glossary G51."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "029-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inaanay Yuhuudda iyo Nasaarada la doodin si aan ahayn habka ugu wanaagsan, marka laga reebo kuwa iyaga ka mid ah ee dulmiga sameeya, oo ay u sheegaan inay rumaysan yihiin waxa iyaga iyo kuwaasba loo soo dejiyey, iyo in Ilaahoodu mid yahay. Al-Mukhtasar iyo al-Muyassar waxay dulmiyayaasha ku fasireen kuwa cinaadka ah ee dagaal ku dhawaaqay mu'miniinta; al-Sacdi wuxuu ku fasiray kuwa u dooda inay guulaystaan ee aan xaqa raadin.",
+          "after": "Mu'miniinta waxaa la faray inaanay Yuhuudda iyo Nasaarada la doodin si aan ahayn habka ugu wanaagsan, marka laga reebo kuwa iyaga ka mid ah ee dulmiga sameeya. Waxaa kale oo la faray inay u sheegaan inay rumaysan yihiin waxa iyaga iyo kuwaasba loo soo dejiyey, iyo in Ilaahoodu mid yahay. Al-Mukhtasar iyo al-Muyassar waxay dulmiyayaasha ku fasireen kuwa cinaadka ah ee dagaal ku dhawaaqay mu'miniinta; al-Sacdi wuxuu ku fasiray kuwa u dooda inay guulaystaan ee aan xaqa raadin.",
+          "note": "Split a 46-word sentence."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to argue with Jews and Christians only in the best manner, except the wrongdoers among them, and to declare their faith in what was revealed to them and to the People of the Book, and that their God is One. Al-Mukhtasar and al-Muyassar explain the wrongdoers as the obstinate who declare war on the believers; al-Sa'di as those who argue only to prevail, not to seek the truth.",
+          "after": "Believers are commanded to argue with Jews and Christians only in the best manner, except the wrongdoers among them. They are also commanded to declare their faith in what was revealed to them and to the People of the Book, and that the One they all worship is one and the same. Al-Mukhtasar and al-Muyassar explain the wrongdoers as the obstinate who declare war on the believers; al-Sa'di explains them as those who argue only to prevail, not to seek the truth.",
+          "note": "Split a 43-word sentence; معبودهم واحد rendered without \"God\" (glossary §1); elliptic attribution given a verb."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open question (still open): whether the neutral two-view wording of the exception (the wrongdoers) is acceptable. Both views and attributions kept."
+        }
+      ]
+    },
+    {
+      "claimId": "029-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay Alle keligiis caabudaan, dhulkiisuna wuu ballaadhan yahay. al-Mukhtasar: inay ka hijroodaan dhul aanay ku caabudi karin; al-Muyassar: haddii ay ku cidhiidhi yihiin muujinta iimaanka.",
+          "after": "Mu'miniinta waxaa la faray inay Alle keligiis caabudaan, dhulkiisuna wuu ballaadhan yahay. Al-Mukhtasar wuxuu yiri: waa inay ka hijroodaan dhul aanay ku caabudi karin; al-Muyassar wuxuu yiri: waa haddii ay ku cidhiidhi yihiin muujinta iimaanka.",
+          "note": "Sentence-initial name capitalised; Telegraphic attribution given a verb."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to worship Allah alone, His earth being wide. al-Mukhtasar: by emigrating from a land where they cannot worship Him; al-Muyassar: if they are constrained in showing their faith.",
+          "after": "Believers are commanded to worship Allah alone, His earth being wide. Al-Mukhtasar says this means emigrating from a land where they cannot worship Him; al-Muyassar says this applies if they are constrained in showing their faith.",
+          "note": "Sentence-initial name capitalised; Telegraphic attribution given a verb."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open question (still open): the \"obligation\" nature of emigration and its application today. Conditions kept as attributed views."
+        }
+      ]
+    },
+    {
+      "claimId": "029-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "ar",
+          "field": "explanation",
+          "note": "أثنى الله على جزاء من صبروا (\"praised the reward of\") is an unusual collocation; an Arabic editor may prefer مدح الله جزاء… or أثنى على الصابرين وبيّن جزاءهم. Not changed, as the choice affects meaning."
+        }
+      ]
+    },
+    {
+      "claimId": "029-c07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "029-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Haddii waalidku qofka ku cadaadiyaan inuu Alle wax la wadaajiyo, waxaa laga reebay inuu adeeco. al-Mukhtasar: makhluuq looma adeeco caasinimada Khaaliqa.",
+          "after": "Haddii waalidku qofka ku cadaadiyaan inuu Alle wax la wadaajiyo, waxaa laga reebay inuu adeeco. Al-Mukhtasar wuxuu yiri: makhluuq looma adeeco wax Khaaliqa lagu caasiyayo.",
+          "note": "Sentence-initial name capitalised; Telegraphic attribution given a verb; \"in disobeying the Creator\" made grammatical."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "readability",
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "A person is forbidden to obey their parents if they press them to associate partners with Allah. al-Mukhtasar: no obedience to a creature in disobeying the Creator.",
+          "after": "A person is prohibited from obeying their parents if the parents press them to associate partners with Allah. Al-Mukhtasar says there is no obedience to a creature in disobeying the Creator.",
+          "note": "نُهي → prohibited (glossary §5); ambiguous \"they ... them\" clarified; sentence-initial name capitalised and given a verb."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "029-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "029-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Shu'ayb called his people to worship Allah alone and hope for the Last Day, and forbade them to spread corruption in the land through sin.",
+          "after": "Shu'ayb called his people to worship Allah alone and hope for the Last Day, and prohibited them from spreading corruption in the land through sin.",
+          "note": "نهاهم → prohibited (glossary §5)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "029-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "029-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

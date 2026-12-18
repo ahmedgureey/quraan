@@ -1,0 +1,106 @@
+{
+  "surah": 94,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "094-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Suuradda Ash-Sharx waa suurad Makki ah. Waxay xusuusinaysaa nimcooyinkii Alle ee Nebiga ﷺ: laabtiisa oo la ballaadhiyey, culayskii oo laga qaaday, iyo magaciisa oo kor loo qaaday. Waxay u ballanqaadaysaa in dhibka uu la socdo faraj, waxayna faraysaa in marka shaqada laga dhammeeyo cibaadada lagu dadaalo, Alle keligiisna loo jeesto. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ash-Sharx waa suurad Makki ah. Waxay xusuusinaysaa nimcooyinkii Alle ee Nebiga ﷺ: laabtiisa oo la ballaadhiyey, culayskii oo laga qaaday, iyo magaciisa oo kor loo qaaday. Waxay u ballanqaadaysaa in dhibka uu la socdo faraj, waxayna faraysaa in marka uu shaqadiisa ka dhammeeyo uu cibaadada ku dadaalo, Alle keligiisna u jeesto. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic addresses the command to the Prophet ﷺ (تأمره); the Somali had made it impersonal."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "094-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dhibka iyo cidhiidhiga waxaa la socda fudayd iyo faraj. al-Mukhtasar: markaad taas ogaato, dhibka qoomkaagu kuu geysanayo yuusan ku cabsi gelin oo yuusan kaa celin dacwada; al-Sacdi: waa bishaaro weyn: mar kasta oo dhib jiro, fududaan ayaa la socota.",
+          "after": "Dhibka iyo cidhiidhiga waxaa la socda fudayd iyo faraj. Al-Mukhtasar: markaad taas ogaato, dhibka qoomkaagu kuu geysanayo yuusan ku cabsi gelin oo yuusan kaa celin dacwada; al-Sacdi: waa bishaaro weyn: mar kasta oo dhib jiro, fududaan ayaa la socota.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "With difficulty and distress come ease and relief. al-Mukhtasar: once you know this, do not let your people's harm frighten you or turn you from calling to Allah; al-Sa'di: great good news, for whenever there is hardship, ease accompanies it.",
+          "after": "With difficulty and distress come ease and relief. Al-Mukhtasar: once you know this, do not let your people's harm frighten you or turn you from calling to Allah; al-Sa'di: great good news, for whenever there is hardship, ease accompanies it.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "094-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray in marka uu shaqadiisa ka dhammeeyo uu cibaadada ku dadaalo, Alle keligiisna u jeedsado. al-Sacdi: Alle wuxuu tan ku amray Rasuulkiisa asal ahaan, mu'miniintana raac ahaan; ha noqon kuwa marka ay firaaqo helaan ciyaar u jeedsada oo ka jeedsada xuska Rabbigood.",
+          "after": "Nebiga ﷺ waxaa la faray in marka uu shaqadiisa ka dhammeeyo uu cibaadada ku dadaalo, Alle keligiisna u jeedsado. Al-Sacdi: Alle wuxuu tan ku amray Rasuulkiisa asal ahaan, mu'miniintana raac ahaan; ha noqon kuwa marka ay firaaqo helaan ciyaar u jeedsada oo ka jeedsada xuska Rabbigood.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was commanded, when free of his work, to strive in worshipping his Lord and to turn his hopes to Allah alone. al-Sa'di: Allah commanded His Messenger primarily, and the believers as his followers; do not be like those who, when free, turn to play and away from remembering their Lord.",
+          "after": "The Prophet ﷺ was commanded, when free of his work, to strive in worshipping his Lord and to turn his hopes to Allah alone. Al-Sa'di: Allah commanded His Messenger primarily, and the believers as his followers; do not be like those who, when free, turn to play and away from remembering their Lord.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

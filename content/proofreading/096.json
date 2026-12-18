@@ -1,0 +1,226 @@
+{
+  "surah": 96,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "096-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Calaq waa suurad Makki ah; al-Sacdi wuxuu sheegay inay tahay suuradda ugu horraysay ee soo degtay. Waxay Nebiga ﷺ faraysaa inuu akhriyo isagoo ku bilaabaya magaca Rabbigiis ee abuuray, waxayna xusaysaa deeqsinimada Alle ee bini-aadamka wax ku baray qalinka. Waxay ka digaysaa xad gudubka bini-aadamka marka uu isu arko inuu hodan yahay, iyo kan addoonka ka reeba salaadda, waxayna ku dhammaanaysaa amar ah in la sujuudo oo Alle loo dhawaado. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Calaq waa suurad Makki ah; al-Sacdi wuxuu sheegay inay tahay suuradda ugu horraysay ee soo degtay. Waxay Nebiga ﷺ faraysaa inuu akhriyo isagoo ku bilaabaya magaca Rabbigiis ee abuuray, waxayna xusaysaa deeqsinimada Alle ee bini-aadamka wax ku baray qalinka. Waxay ka digaysaa xad-gudubka bini-aadamka marka uu isu arko inuu hodan yahay, iyo kan addoonka ka reeba salaadda, waxayna ku dhammaanaysaa amar ah in la sujuudo oo Alle loo dhawaado. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Hyphenated compound, as elsewhere."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "096-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu akhriyo waxa loo waxyoodo, isagoo ku bilaabaya magaca Rabbigiis ee abuuray. Alle waa deeqsiga ugu weyn ee wax ku baray qalinka, bini-aadamkana baray wixii uusan ogeyn. al-Sacdi: qalinka ayaa lagu ilaaliyaa cilmiga, waxaana lagu xaqiijiyaa xuquuqda; waa nimco aan la abaal marin karin.",
+          "after": "Nebiga ﷺ waxaa la faray inuu akhriyo waxa loo waxyoodo, isagoo ku bilaabaya magaca Rabbigiis ee abuuray. Alle waa deeqsiga ugu weyn ee wax ku baray qalinka, bini-aadamkana baray wixii uusan ogeyn. Al-Sacdi: qalinka ayaa lagu ilaaliyaa cilmiga, waxaana lagu xaqiijiyaa xuquuqda; waa nimco aan la abaal marin karin.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was commanded to recite what is revealed to him, beginning in the name of his Lord the Creator. Allah, the Most Generous, taught by the pen and taught man what he did not know. al-Sa'di: by the pen knowledge is preserved and rights are recorded; these are favours no one can repay.",
+          "after": "The Prophet ﷺ was commanded to recite what is revealed to him, beginning in the name of his Lord the Creator. Allah, the Most Generous, taught by the pen and taught man what he did not know. Al-Sa'di: by the pen knowledge is preserved and rights are recorded; these are favours no one can repay.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "096-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "major",
+          "before": "Nebiga ﷺ waxaa la faray inaanu adeecin kan ka reebaya salaadda, ee uu Alle u sujuudo oo ugu dhawaado adeecidda. al-Sacdi: tani waa guud u ah qof kasta oo khayr ka reeba iyo qof kasta oo khayr laga reebo, in kasta oo ay ku soo degtay Abuu Jahl markii uu Nebiga ﷺ ka reebay salaadda.",
+          "after": "Nebiga ﷺ waxaa la faray inaanu adeecin kan ka reebaya salaadda, ee uu Alle u sujuudo oo ugu dhawaado adeecidda. Al-Sacdi: tani waa guud u ah qof kasta oo khayr ka reeba iyo qof kasta oo khayr laga reebo, in kasta oo ay ku soo degtay arrinta Abuu Jahl.",
+          "note": "The Somali added a detail (that he forbade the Prophet ﷺ to pray) that this Arabic explanation does not have. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was commanded not to obey the one who forbids him to pray, but to prostrate to Allah and draw near Him through obedience. al-Sa'di: this applies to everyone who forbids good and everyone forbidden from it, though it was revealed about Abu Jahl.",
+          "after": "The Prophet ﷺ was commanded not to obey the one who forbids him to pray, but to prostrate to Allah and draw near Him through obedience. Al-Sa'di: this applies to everyone who forbids good and everyone forbidden from it, though it was revealed about Abu Jahl.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "096-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "major",
+          "before": "Bini-aadamku Maalinta Qiyaamaha Rabbigiis ayuu u noqon doonaa, oo qof walba wuxuu ku abaal marin doonaa waxa uu mudan yahay. Kan salaadda ka reeba miyuusan ogayn in Alle arko waxa uu samaynayo? al-Sacdi: hodankii xad gudbay wuxuu illaaway inuu Rabbigiis u noqonayo, kamana uu cabsan abaalgudka.",
+          "after": "Bini-aadamku Maalinta Qiyaamaha Alle ayuu u noqon doonaa, Allena qof walba wuxuu ku abaal marin doonaa waxa uu mudan yahay. Kan salaadda ka reeba miyuusan ogayn in Alle arko waxa uu samaynayo? Al-Sacdi: kii xad-gudbay wuxuu illaaway inuu Rabbigiis u noqonayo, kamana uu cabsan abaalgudka.",
+          "note": "Arabic إلى الله; the subject of \"repays\" was unclear. Arabic الطاغي (the transgressor); \"the rich one\" was added. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Man returns to his Lord on the Day of Resurrection, who repays each as he deserves. Does the one who forbids prayer not know that Allah sees what he does? al-Sa'di: the transgressor forgot that his return is to his Lord and did not fear the recompense.",
+          "after": "Man returns to Allah on the Day of Resurrection, and He repays each as he deserves. Does the one who forbids prayer not know that Allah sees what he does? Al-Sa'di: the transgressor forgot that his return is to his Lord and did not fear the recompense.",
+          "note": "Dangling relative clause; Arabic إلى الله. Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "096-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Digniin: xad gudubka marka la isu arko hodan",
+          "after": "Digniin: xad-gudubka marka la isu arko hodan",
+          "note": "Hyphenated compound, as elsewhere."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Bini-aadamku wuxuu ka gudbaa xuduudda Alle marka uu isu arko inuu ku filan yahay sharafta iyo hantida uu haysto. al-Muyassar: xad-gudbe kasta ha ogaado in loo noqonayo Alle; al-Sacdi: jahligiisa iyo dulmigiisa dartiis ayuu u kibraa uguna kaco hanuunka.",
+          "after": "Bini-aadamku wuxuu ka gudbaa xuduudda Alle marka uu isu arko inuu ku filan yahay sharafta iyo hantida uu haysto. Al-Muyassar: xad-gudbe kasta ha ogaado in loo noqonayo Alle; al-Sacdi: jahligiisa iyo dulmigiisa dartiis ayuu u kibraa uguna kaco hanuunka.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Man oversteps Allah's limits when he sees himself as self-sufficient through his status and wealth. al-Muyassar: let every tyrant know that the return is to Allah; al-Sa'di: out of ignorance and injustice he grows arrogant and rejects guidance.",
+          "after": "Man oversteps Allah's limits when he sees himself as self-sufficient through his status and wealth. Al-Muyassar: let every tyrant know that the return is to Allah; al-Sa'di: out of ignorance and injustice he grows arrogant and rejects guidance.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "096-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Waxay ku soo degtay Abuu Jahl oo Nebiga ﷺ ka reebay inuu ku salaado Kacbada agteeda (al-Mukhtasar, al-Muyassar). Waxaa la canaanay kan addoonka Alle ka reeba salaadda, isagoo ah mid hanuun ku jira oo dadka faraya taqwada. Haddii uusan joojin dhibkiisa, waxaa lagu qaban doonaa foodda oo Naarta lagu tuuri doonaa. al-Sacdi: wuxuu ka reebay salaadda oo ah camalka ugu fiican ee iimaanka.",
+          "after": "Waxay ku soo degtay Abuu Jahl oo Nebiga ﷺ ka reebay inuu ku salaado Kacbada agteeda (al-Mukhtasar, al-Muyassar). Waxaa la canaanay kan addoonka Alle ka reeba salaadda, isagoo ah mid hanuun ku jira oo dadka faraya taqwada. Haddii uusan joojin dhibkiisa, waxaa lagu qaban doonaa foodda oo Naarta la gayn doonaa. Al-Sacdi: wuxuu ka reebay salaadda oo ah camalka ugu fiican ee iimaanka.",
+          "note": "Arabic يؤخذ … إلى النار (taken to the Fire), not \"thrown\". Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "It was revealed about Abu Jahl, who forbade the Prophet ﷺ to pray at the Ka'bah (al-Mukhtasar, al-Muyassar). The one who forbids Allah's servant to pray, while that servant is rightly guided and enjoins mindfulness of Allah (taqwa), is censured; if he does not stop his harm he will be seized by the forelock into the Fire. al-Sa'di: he forbids prayer, the best of the deeds of faith.",
+          "after": "It was revealed about Abu Jahl, who forbade the Prophet ﷺ to pray at the Ka'bah (al-Mukhtasar, al-Muyassar). The one who forbids Allah's servant to pray, while that servant is rightly guided and enjoins mindfulness of Allah (taqwa), is censured; if he does not stop his harm he will be seized by the forelock and taken to the Fire. Al-Sa'di: he forbids prayer, the best of the deeds of faith.",
+          "note": "Missing verb (\"seized … into\"). Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

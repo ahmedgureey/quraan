@@ -1,0 +1,211 @@
+{
+  "surah": 82,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "082-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "082-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa wanaagsani nimco ayay ku jiri doonaan. al-Muyassar iyo al-Sacdi: waa kuwa gudaya xuquuqda Alle iyo xuquuqda addoomihiisa; al-Mukhtasar: kuwa khayrka iyo adeecidda badiya.",
+          "after": "Kuwa wanaagsani nimco ayay ku jiri doonaan. Al-Muyassar iyo al-Sacdi: waa kuwa gudaya xuquuqda Alle iyo xuquuqda addoomihiisa; al-Mukhtasar: kuwa khayrka iyo adeecidda badiya.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The righteous will be in bliss. al-Muyassar and al-Sa'di: those who fulfil the rights of Allah and the rights of His servants; al-Mukhtasar: those who do much good and obedience.",
+          "after": "The righteous will be in bliss. Al-Muyassar and al-Sa'di: those who fulfil the rights of Allah and the rights of His servants; al-Mukhtasar: those who abound in good deeds and obedience.",
+          "note": "\"do much obedience\" is unidiomatic. Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "082-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "readability",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa la saaray malaa'ig sharaf leh oo ilaaliya oo qora camalladooda, oo og waxay samaynayaan. al-Sacdi: waxaa ku jira camallada qalbiga iyo xubnaha, waxaana habboon in la sharfo oo la ixtiraamo.",
+          "after": "Dadka waxaa la saaray malaa'ig sharaf leh oo ilaaliya oo qora camalladooda, oo og waxay samaynayaan. Al-Sacdi: waxaa ku jira camallada qalbiga iyo xubnaha, waxaana habboon in malaa'igtaas la sharfo oo la ixtiraamo.",
+          "note": "Object made explicit (the angels), as in the Arabic يكرموهم. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Noble angels are set over people, guarding and recording their deeds and knowing what they do. al-Sa'di: this includes deeds of the heart and of the limbs, so it is fitting to honour and respect them.",
+          "after": "Noble angels are set over people, guarding and recording their deeds and knowing what they do. Al-Sa'di: this includes deeds of the heart and of the limbs, so it is fitting to honour and respect them.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "082-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Maalintaas cidna cid kale wax uma tari karto, amarkuna wuxuu u yahay Alle keligiis. al-Sacdi: xataa qaraabo ama saaxiib, qof kastaa naftiisa ayuu ku mashquulsan yahay; Alle-na kan la dulmiyey xaqiisa ayuu uga qaadaa kii dulmiyey.",
+          "after": "Maalintaas cidna cid kale wax uma tari karto, amarkuna wuxuu u yahay Alle keligiis. Al-Sacdi: xataa qaraabo ama saaxiib, qof kastaa naftiisa ayuu ku mashquulsan yahay; Alle ayaana kan la dulmiyey xaqiisa uga qaada kii dulmiyey.",
+          "note": "\"Alle-na\" is not standard Somali; focus construction normalised. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "On that Day no one can benefit anyone, and the command belongs to Allah alone. al-Sa'di: even a relative or close friend; each is busy with himself, and Allah takes the wronged person's right from the wrongdoer.",
+          "after": "On that Day no one can benefit anyone, and the command belongs to Allah alone. Al-Sa'di: even a relative or close friend; each is busy with himself, and Allah takes the wronged person's right from the wrongdoer.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "082-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Bini-aadamka waxaa la weydiinayaa waxa ku khiyaameeyey Rabbigiisa deeqsiga ah ee abuuray oo si qumman u sameeyey. al-Mukhtasar: inuu amarka Rabbigiis ka hor yimaado markuu deeqsinimo ugu dulqaatay; al-Sacdi: ma xuquuqdiisa ayaad fududaysatay, mise cadaabkiisa ayaad yaraysatay, mise abaalmarintiisa ayaadan rumaysnayn?",
+          "after": "Bini-aadamka waxaa la weydiinayaa waxa ku khiyaameeyey Rabbigiisa deeqsiga ah ee abuuray oo si qumman u sameeyey. Al-Mukhtasar: inuu amarka Rabbigiis ka hor yimaado markuu deeqsinimo ugu dulqaatay; al-Sacdi: ma xuquuqdiisa ayaad fududaysatay, mise cadaabkiisa ayaad yaraysatay, mise abaalmarintiisa ayaadan rumaysnayn?",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "يُعاتَب الإنسان: ما الذي جعله يغتر بربه الكريم الذي خلقه فسوّاه، قال المختصر: يخالف أمر ربه حين أمهله تكرمًا، وقال السعدي: أتهاونًا بحقوقه أم احتقارًا لعذابه أم عدم إيمان بجزائه؟",
+          "after": "يُعاتَب الإنسان: ما الذي جعله يغتر بربه الكريم، وهو الذي أوجده وعدّل خلقه، قال المختصر: يخالف أمر ربه حين أمهله تكرمًا، وقال السعدي: أتهاونًا بحقوقه أم احتقارًا لعذابه أم عدم إيمان بجزائه؟",
+          "note": "\"بربه الكريم الذي خلقه فسوّاه\" followed the verse wording closely; rephrased with the same meaning."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Man is asked what deceived him about his generous Lord who created and fashioned him. al-Mukhtasar: defying his Lord's command when He, out of generosity, gave him respite; al-Sa'di: was it taking His rights lightly, belittling His punishment, or disbelief in His recompense?",
+          "after": "Man is asked what deceived him about his generous Lord who created and fashioned him. Al-Mukhtasar: defying his Lord's command when He, out of generosity, gave him respite; al-Sa'di: was it taking His rights lightly, belittling His punishment, or disbelief in His recompense?",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "082-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa xun waxay ku jiri doonaan Naarta. al-Muyassar iyo al-Sacdi: waa kuwa ka gaabiyey xuquuqda Alle iyo xuquuqda addoomihiisa; al-Mukhtasar: dadka fujuurta leh.",
+          "after": "Kuwa xun waxay ku jiri doonaan Naarta. Al-Muyassar iyo al-Sacdi: waa kuwa ka gaabiyey xuquuqda Alle iyo xuquuqda addoomihiisa; al-Mukhtasar: dadka fujuurta leh.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The wicked will be in the Blazing Fire. al-Muyassar and al-Sa'di: those who fell short in the rights of Allah and of His servants; al-Mukhtasar: the people of wickedness.",
+          "after": "The wicked will be in the Blazing Fire. Al-Muyassar and al-Sa'di: those who fell short in the rights of Allah and of His servants; al-Mukhtasar: the people of wickedness.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

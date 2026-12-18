@@ -1,0 +1,433 @@
+{
+  "surah": 4,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "004-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "consistency",
+            "sentence_structure"
+          ],
+          "severity": "major",
+          "before": "Suuradda An-Nisaa' waa suurad Madani ah oo xukunno badan ka hadasha. Waxay ku bilaabantaa taqwada Alle iyo xidhiidhka qaraabada, waxayna dejinaysaa xuquuqda agoonta iyo dumarka, guurka, dhaxalka iyo nolosha qoyska. Waxay faraysaa caddaalad, amaano-celin iyo adeecidda Alle iyo Rasuulka, waxayna ka hadlaysaa jihaadka, hijrada, salaadda safarka iyo cabsida, munaafiqiinta iyo Ahlul-Kitaabka. Casharrada la doortay ma aha liis dhammaystiran; xukunnada fiqhiga waxay u baahan yihiin faahfaahinta culimada.",
+          "after": "Suuradda An-Nisaa' waa suurad Madani ah oo xukunno badan ka hadasha. Waxay ku bilaabantaa taqwada Alle iyo xidhiidhka qaraabada, waxayna caddaynaysaa xuquuqda agoonta iyo dumarka, iyo xukunnada guurka, dhaxalka iyo qoyska. Waxay faraysaa caddaalad, amaano-celin iyo adeecidda Alle iyo Rasuulka, waxayna ka hadlaysaa jihaadka, hijrada, salaadda safarka iyo cabsida, munaafiqiinta iyo Ahlul-Kitaabka. Casharrada la doortay ma aha liis dhammaystiran; xukunnada fiqhiga waxay u baahan yihiin faahfaahinta culimada.",
+          "note": "Arabic separates حقوق (rights of orphans and women) from أحكام (rulings on marriage, inheritance, family); Somali listed marriage and inheritance as \"rights\"."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "consistency",
+            "readability"
+          ],
+          "severity": "major",
+          "before": "An-Nisa is a Madinan Surah rich in rulings. It opens with mindfulness of Allah and ties of kinship, sets out the rights of orphans and women, marriage, inheritance and family life, commands justice, the return of trusts and obedience to Allah and His Messenger, and speaks of striving, emigration, prayer when travelling and in fear, the hypocrites and the People of the Book. The selected teachings are not a complete list; legal rulings need scholars' detail.",
+          "after": "An-Nisa is a Madinan Surah rich in rulings. It opens with mindfulness of Allah and ties of kinship, sets out the rights of orphans and women and the rulings on marriage, inheritance and the family, commands justice, the return of trusts and obedience to Allah and His Messenger, and speaks of striving, emigration, prayer when travelling and in fear, the hypocrites and the People of the Book. The selected teachings are not a complete list; legal rulings need detailed explanation by scholars.",
+          "note": "Arabic separates rights from rulings (أحكام); \"need scholars' detail\" was unclear."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "004-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "004-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "004-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Aayaddu waxay ku saabsan tahay ragga ka baqay inaanay caddaalad u samayn gabdhaha agoonta ah ee ay mas'uulka ka yihiin, waxaana loo tilmaamay inay guursadaan haween kale. Ninka waxaa loo bannaynay inuu guursado haweenka uu jecel yahay ilaa afar, haddii uu se ka baqo inaanu dhexdooda caddaalad ku samayn karin, wuxuu ku ekaadaa mid keliya.",
+          "after": "Aayaddu waxay ku saabsan tahay ragga ka baqay inaanay caddaalad u samayn gabdhaha agoonta ah ee ay mas'uulka ka yihiin, waxaana loo tilmaamay inay guursadaan haween kale. Ninka waxaa loo banneeyey inuu guursado haweenka uu jecel yahay ilaa afar; laakiin haddii uu ka baqo inaanu dhexdooda caddaalad ku samayn karin, wuxuu ku ekaadaa mid keliya.",
+          "note": "\"loo bannaynay\" is not a correct verb form; clause linking clarified."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Phase 12 unresolved religious item (OPEN_QUESTIONS 004-c03): should the item mention the alternative of slave women stated by all three sources? Not changed."
+        }
+      ]
+    },
+    {
+      "claimId": "004-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "004-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "004-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la faray in Alle keligiis la caabudo, loona wanaag falo waalidka, qaraabada, agoonta, masaakiinta, deriska, saaxiibka iyo musaafurka.",
+          "after": "Dadka waxaa la faray inay Alle keligiis caabudaan, una wanaag falaan waalidka, qaraabada, agoonta, masaakiinta, deriska, saaxiibka iyo musaafurka.",
+          "note": "Arabic أُمر الناس names the addressees (people); Somali had an impersonal passive with no addressee."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "004-c07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "004-c08",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Mu'miniinta waxaa la faray inay adeecaan Alle iyo Rasuulka, iyo madaxdooda inta aanay amrin macsiyad; khilaafkana waxaa loo celiyaa Kitaabka iyo Sunnada.",
+          "after": "Mu'miniinta waxaa la faray inay adeecaan Alle iyo Rasuulka, iyo madaxdooda inta aanay amrin macsiyad; iyo inay waxa ay isku khilaafaan u celiyaan Kitaabka iyo Sunnada.",
+          "note": "Referring disputes is part of the command in the Arabic (وردّ ما اختلفوا فيه); Somali stated it as a general fact."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "004-c09",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Marka laguu salaamo, waxaa la faray inaad ku celiso salaan ka wanaagsan ama mid la mid ah; ta ka wanaagsan ayaa ka fiican.",
+          "after": "Marka muslimka la salaamo, waxaa la faray inuu ku celiyo salaan ka wanaagsan ama mid la mid ah; tan ka wanaagsan ayaa ka fiican.",
+          "note": "Arabic speaks of \"the Muslim\" in the third person; Somali switched to \"you\"."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "004-c10",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay caddaaladda ku taagnaadaan oo markhaati xaq ah u furaan Alle dartiis, xataa haddii ay ka gees tahay iyaga, waalidkood ama qaraabadooda, oo aanay hawadooda raacin.",
+          "after": "Mu'miniinta waxaa la faray inay caddaaladda ku taagnaadaan oo markhaati xaq ah u furaan Alle dartiis, xataa haddii ay ka dhan tahay naftooda, waalidkood ama qaraabadooda, oo aanay hawadooda raacin.",
+          "note": "\"ka gees tahay iyaga\" was unclear; Arabic ولو على أنفسهم = even against themselves."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "004-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "004-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Ma bannaana in haweenka loo dhaxlo sida xoolaha, ama xaaska loo haysto si loogu dhibaateeyo inay meherka dib u celiso, haddii aysan samayn xumaan cad sida sinada.",
+          "after": "Ma bannaana in haweenka loo dhaxlo sida xoolaha, ama xaaska loo haysto si loogu dhibaateeyo inay meherka dib u celiso, marka laga reebo haddii ay samayso xumaan cad sida sinada.",
+          "note": "Arabic إلا أن is an exception; rendered with \"marka laga reebo\" (glossary §5) instead of a negative condition."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "004-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Alle wuxuu xarrimay guurka hooyooyinka, gabdhaha, walaalaha, eedooyinka, habaryarta, gabdhaha walaalaha, hooyooyinka iyo walaalaha naas-nuujinta, iyo kuwa kale ee la xusay, iyo isku-darka laba walaalo ah.",
+          "after": "Alle wuxuu xarrimay guurka hooyooyinka, gabdhaha, walaalaha dumarka ah, eedooyinka, habaryarooyinka, gabdhaha walaalka iyo walaasha, hooyooyinka iyo walaalaha dumarka ah ee naas-nuujinta, iyo kuwa kale ee la xusay, iyo isku-darka laba walaalood oo dumar ah.",
+          "note": "\"walaalaha\" (siblings) does not specify sisters (الأخوات); \"gabdhaha walaalaha\" did not say brother's and sister's daughters; plural of habaryar corrected."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "004-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "004-p05",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "major",
+          "before": "نُهي المؤمنون عن الصلاة وهم سكارى أو جنب حتى يغتسلوا، والتيمم عند فقد الماء؛ وكان ذلك قبل تحريم الخمر مطلقًا.",
+          "after": "نُهي المؤمنون عن الصلاة وهم سكارى أو جنب حتى يغتسلوا، ويُشرع التيمم عند فقد الماء؛ وكان ذلك قبل تحريم الخمر مطلقًا.",
+          "note": "\"والتيمم\" was grammatically governed by نُهي عن, so it read as if dry ablution were forbidden; the verb makes the intended meaning (as in so/en) explicit."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "004-p06",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "إن الله لا يغفر أن يُشرك به، ويغفر ما دون ذلك لمن يشاء.",
+          "after": "الشرك بالله ذنب لا يغفره الله، أما الذنوب التي دونه فيغفرها لمن يشاء.",
+          "note": "The field repeated the verse almost verbatim (13-word run); rephrased with the same meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "004-p07",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "لا يحب الله الذين يبخلون ويأمرون الناس بالبخل، ولا الذين ينفقون رياء الناس، ومن كان الشيطان قرينه فساء قرينًا.",
+          "after": "لا يحب الله من يبخل ويدعو غيره إلى البخل، ولا من ينفق ليراه الناس، ومن صاحَب الشيطان فبئس الصاحب صاحبُه.",
+          "note": "Reproduced verse wording (الذين يبخلون ويأمرون الناس بالبخل؛ فساء قرينًا); rephrased with the same meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "004-p08",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Whoever kills a believer deliberately and unjustly, their recompense is Hell, Allah's anger and a great punishment.",
+          "after": "The recompense of whoever kills a believer deliberately and unjustly is Hell, Allah's anger and a great punishment.",
+          "note": "Dangling subject (\"Whoever …, their recompense\")."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Phase 12 unresolved religious item (disputed flag): the sources differ on \"forever\" in the threat; the Arabic omits it. Scholar to confirm the wording."
+        }
+      ]
+    },
+    {
+      "claimId": "004-p09",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Believers going out for jihad in Allah's cause are commanded to verify, and forbidden to say \"you are not a believer\" to someone showing signs of Islam out of a desire for worldly gain.",
+          "after": "Believers going out for jihad in Allah's cause are commanded to verify, and forbidden, out of a desire for worldly gain, to say \"you are not a believer\" to someone showing signs of Islam.",
+          "note": "The phrase \"out of a desire for worldly gain\" attached to the wrong person."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "004-p10",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

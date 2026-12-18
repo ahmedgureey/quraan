@@ -1,0 +1,117 @@
+{
+  "surah": 105,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "105-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Fiil waa suurad Makki ah. Waxay xusuusinaysaa waxa Alle ku sameeyey Abrahah iyo ciidankiisii maroodiga watay markii ay doonayeen inay dumiyaan Kacbada: Alle wuu khasaariyey dhagartoodii, shimbiro kooxo kooxo ah ayuu u diray oo dhagxaan dhoobo adag ka sameysan ku tuuray, wuxuuna ka dhigay sida caleen beereed la cunay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Fiil waa suurad Makki ah. Waxay xusuusinaysaa waxa Alle ku sameeyey Abrahah iyo ciidankiisii maroodiga watay markii ay doonayeen inay dumiyaan Kacbada: Alle wuu khasaariyey dhagartoodii, shimbiro kooxo kooxo ah ayuu u diray oo dhagxaan dhoobo adag ka samaysan ku tuuray, wuxuuna ka dhigay sida caleen beereed la cunay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling samaysan."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Al-Fil is a Makkan Surah. It recalls what Allah did to Abrahah and his army with the elephant when they set out to destroy the Ka'bah: He brought their plan to nothing, sent birds in flocks pelting them with stones of hardened clay, and left them like eaten stalks. The selected teachings are not a complete list.",
+          "after": "Al-Fil is a Makkan Surah. It recalls what Allah did to Abrahah and his army with the elephant when they set out to destroy the Ka'bah: He brought their plan to nothing, sent birds in flocks pelting them with stones of hardened clay, and left them like eaten-up leaves of crops. The selected teachings are not a complete list.",
+          "note": "Arabic كورق زرع مأكول (leaves of crops), as in the Somali."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "105-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Waxa Alle ku sameeyey ciidankii maroodiga ee doonayey inay Kacbada dumiyaan wuxuu tilmaamayaa awoodda Alle iyo weynidiisa, naxariistiisa addoomihiisa, tawxiidkiisa iyo run ahaanshaha Rasuulkiisa. al-Sacdi: waxay dhacday sannadkii Rasuulka Alle ﷺ dhashay, waxayna ka mid noqotay horudhacyada risaaladiisa.",
+          "after": "Waxa Alle ku sameeyey ciidankii maroodiga ee doonayey inay Kacbada dumiyaan wuxuu tilmaamayaa awoodda Alle iyo weynidiisa, naxariistiisa addoomihiisa, tawxiidkiisa iyo run ahaanshaha Rasuulkiisa. Al-Sacdi: waxay dhacday sannadkii Rasuulka Alle ﷺ dhashay, waxayna ka mid noqotay horudhacyada risaaladiisa.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "What Allah did to the army of the elephant when they sought to destroy the Ka'bah is a sign of His power and greatness, His mercy to His servants, His oneness and His Messenger's truthfulness. al-Sa'di: it happened in the year the Messenger of Allah ﷺ was born and was among the forerunners of his mission.",
+          "after": "What Allah did to the army of the elephant when they sought to destroy the Ka'bah is a sign of His power and greatness, His mercy to His servants, His oneness and His Messenger's truthfulness. Al-Sa'di: it happened in the year the Messenger of Allah ﷺ was born and was among the forerunners of his mission.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "105-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu khasaariyey dhagartii ciidankii doonayey inay Kacbada dumiyaan, waxba kama ay helin waxay rajaynayeen. al-Sacdi: Alle wuu ka badbaadiyey sharkooda, dhagartoodiina iyaga ayuu ku celiyey.",
+          "after": "Alle wuxuu khasaariyey dhagartii ciidankii doonayey inay Kacbada dumiyaan, waxba kama ay helin waxay rajaynayeen. Al-Sacdi: Alle wuu ka badbaadiyey sharkooda, dhagartoodiina iyaga ayuu ku celiyey.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah brought to nothing the plan of those who sought to destroy the Ka'bah; they gained nothing of what they hoped for. al-Sa'di: Allah warded off their evil and turned their plot back on them.",
+          "after": "Allah brought to nothing the plan of those who sought to destroy the Ka'bah; they gained nothing of what they hoped for. Al-Sa'di: Allah warded off their evil and turned their plot back on them.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

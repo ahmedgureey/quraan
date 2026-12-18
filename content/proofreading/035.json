@@ -1,0 +1,347 @@
+{
+  "surah": 35,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "035-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Fatir is a Makkan Surah. It opens with the praise of Allah, Originator of the heavens and the earth, reminds people of His favours, warns against the deception of this world and of Satan, presents the signs of creation, people's need of Allah, and the rule that no soul bears another's burden. It praises those who recite the Book and establish prayer, and closes with Allah's forbearance in delaying punishment. The selected teachings are not a complete list.",
+          "after": "Fatir is a Makkan Surah. It opens with the praise of Allah, Originator of the heavens and the earth, reminds people of His favours, warns against the deception of this world and of Satan, presents the signs of creation, people's need of Allah, and the rule that no soul bears another's burden. It praises those who recite the Book and establish the prayer, and closes with Allah's forbearance in delaying punishment. The selected teachings are not a complete list.",
+          "note": "إقامة الصلاة → 'establishing the prayer' (glossary G51)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "035-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "035-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa loo sheegay in shaydaanku cadow joogto ah u yahay, waxaana la faray inay cadow ka dhigaan oo had iyo jeer la dagaallamaan; isagu wuxuu raacayaashiisa ugu yeedhaa Naarta. al-Muyassar: hana adeecina.",
+          "after": "Alle wuxuu dadka u sheegay in shaydaanku cadow joogto ah u yahay, wuxuuna faray inay cadow ka dhigaan oo had iyo jeer la dagaallamaan; isagu wuxuu raacayaashiisa ugu yeedhaa Naarta. al-Muyassar: hana adeecina.",
+          "note": "Arabic names Allah as the one who informs and commands (أخبر الله… وأمرهم); Somali used impersonal passives."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu dadka u sheegay in shaydaanku cadow joogto ah u yahay, wuxuuna faray inay cadow ka dhigaan oo had iyo jeer la dagaallamaan; isagu wuxuu raacayaashiisa ugu yeedhaa Naarta. al-Muyassar: hana adeecina.",
+          "after": "Alle wuxuu dadka u sheegay in shaydaanku cadow joogto ah u yahay, wuxuuna faray inay cadow ka dhigaan oo had iyo jeer la dagaallamaan; isagu wuxuu raacayaashiisa ugu yeedhaa Naarta. Al-Muyassar: hana adeecina.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah tells people that Satan is their constant enemy and commands them to treat him as an enemy and resist him at all times, for he calls his followers to the Fire. al-Muyassar: and do not obey him.",
+          "after": "Allah tells people that Satan is their constant enemy and commands them to treat him as an enemy and resist him at all times, for he calls his followers to the Fire. Al-Muyassar: and do not obey him.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "035-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "من أراد العزة في الدنيا أو الآخرة فليطلبها من الله، فالعزة له جميعًا، ولا تنال إلا بطاعته، وإليه يصعد الكلم الطيب والعمل الصالح يرفعه، وقال الميسر: من اعتز بالمخلوق أذله الله.",
+          "after": "من أراد العزة في الدنيا أو الآخرة فليطلبها من الله، فالعزة له جميعًا، ولا تنال إلا بطاعته، والقول الطيب يرتفع إليه، ويرفعه العمل الصالح، وقال الميسر: من اعتز بالمخلوق أذله الله.",
+          "note": "Six-word run of verse wording (35:10) rephrased in reported speech; meaning unchanged."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Qofkii doonaya sharaf adduunka ama aakhirada ha ka raadsado Alle, maadaama sharafta oo dhami isaga tahay, lagana helo oo keliya adeecitaankiisa; hadalka wanaagsan ayaa u kora, camalka wanaagsanna kor buu u qaadaa. al-Muyassar: qofkii makhluuq ku sharaf raadsada Alle ayaa dulleeya.",
+          "after": "Qofkii doonaya sharaf adduunka ama aakhirada ha ka raadsado Alle, maadaama sharafta oo dhan uu isagu leeyahay, lagana helo oo keliya adeecitaankiisa; hadalka wanaagsan ayaa u kora, camalka wanaagsanna kor buu u qaadaa. al-Muyassar: qofkii makhluuq ku sharaf raadsada Alle ayaa dulleeya.",
+          "note": "Possession was expressed ungrammatically ('isaga tahay')."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Whoever wants honour in this world or the next should seek it from Allah, to whom all honour belongs, and it is gained only through obeying Him; good words rise to Him and good deeds raise them. al-Muyassar: whoever seeks honour through created beings, Allah humbles.",
+          "after": "Whoever wants honour in this world or the next should seek it from Allah, to whom all honour belongs, and it is gained only through obeying Him; good words rise to Him and good deeds raise them. al-Muyassar: Allah humbles whoever seeks honour through created beings.",
+          "note": "Object-first word order was hard to read."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofkii doonaya sharaf adduunka ama aakhirada ha ka raadsado Alle, maadaama sharafta oo dhan uu isagu leeyahay, lagana helo oo keliya adeecitaankiisa; hadalka wanaagsan ayaa u kora, camalka wanaagsanna kor buu u qaadaa. al-Muyassar: qofkii makhluuq ku sharaf raadsada Alle ayaa dulleeya.",
+          "after": "Qofkii doonaya sharaf adduunka ama aakhirada ha ka raadsado Alle, maadaama sharafta oo dhan uu isagu leeyahay, lagana helo oo keliya adeecitaankiisa; hadalka wanaagsan ayaa u kora, camalka wanaagsanna kor buu u qaadaa. Al-Muyassar: qofkii makhluuq ku sharaf raadsada Alle ayaa dulleeya.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever wants honour in this world or the next should seek it from Allah, to whom all honour belongs, and it is gained only through obeying Him; good words rise to Him and good deeds raise them. al-Muyassar: Allah humbles whoever seeks honour through created beings.",
+          "after": "Whoever wants honour in this world or the next should seek it from Allah, to whom all honour belongs, and it is gained only through obeying Him; good words rise to Him and good deeds raise them. Al-Muyassar: Allah humbles whoever seeks honour through created beings.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "035-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Allah praises those who recite His Book and act on it, establish prayer and spend from His provision secretly and openly, hoping for a trade that will never fail.",
+          "after": "Allah praises those who recite His Book and act on it, establish the prayer and spend from His provision secretly and openly, hoping for a trade that will never fail.",
+          "note": "Glossary G51: 'establish the prayer'."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "035-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Allah makes clear that those who truly fear Him are those who know Him — His attributes, His law and the signs of His power.",
+          "after": "Allah makes clear that only those who know Him fear Him as He should be feared, because they know His attributes, His law and the signs of His power.",
+          "note": "Arabic restricts true fear to those who know Him (إنما) and gives their knowledge as the reason (لمعرفتهم); English blurred both."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "035-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa loo sheegay inay Alle ugu baahan yihiin arrimahooda oo dhan, isaguna uu ka kaaftoon yahay oo ammaan mudan yahay.",
+          "after": "Alle wuxuu dadka u sheegay inay Alle ugu baahan yihiin arrimahooda oo dhan, isaguna uu ka kaaftoon yahay oo ammaan mudan yahay.",
+          "note": "Arabic: أخبر الله الناس; speaker restored."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "035-c07",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "بيّن الله أن الذين أورثهم الكتاب من هذه الأمة منهم ظالم لنفسه، ومنهم مقتصد يؤدي الواجبات، ومنهم سابق بالخيرات بإذن الله، وذلك هو الفضل الكبير.",
+          "after": "بيّن الله أن الذين أورثهم الكتاب من هذه الأمة أصناف: منهم من يظلم نفسه، ومنهم المقتصد الذي يؤدي الواجبات، ومنهم من يسبق إلى الخيرات بإذن الله، وذلك هو الفضل الكبير.",
+          "note": "Two runs of verse wording (35:32, 4 and 5 words) rephrased in reported speech; meaning unchanged."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "title",
+          "note": "Open (Phase 11/12): whether a description of three ranks (35:32) may be titled as guidance to race ahead in good deeds, since no cited Tafsir states the exhortation explicitly."
+        }
+      ]
+    },
+    {
+      "claimId": "035-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa loo sheegay in ballanka Alle ee soo bixidda iyo abaalmarintu xaq yahay; waxaa laga reebay inay raaxada adduunka ku khiyaamoobaan, ama shaydaanku ka khiyaameeyo Alle.",
+          "after": "Alle wuxuu dadka u sheegay in ballankiisa ee soo-bixinta iyo abaalmarintu xaq yahay, wuxuuna ka reebay inay raaxada adduunka ku khiyaamoobaan, ama shaydaanku ka khiyaameeyo Alle.",
+          "note": "Speaker restored (أخبر الله… ونهاهم); البعث → 'soo-bixinta' (glossary G35)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Allah tells people that His promise of resurrection and recompense is true, and forbids them to be deceived by the pleasures of this world or by Satan about Allah.",
+          "after": "Allah tells people that His promise of resurrection and recompense is true, and prohibits them from being deceived by the pleasures of this world or by Satan about Allah.",
+          "note": "نهى → 'prohibit' (glossary §5)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "so",
+          "field": "explanation",
+          "note": "Somali 'khiyaamoobaan' / 'ka khiyaameeyo Alle' for غرّ (to delude); a native editor should confirm the verb and the phrase 'deceive about Allah'."
+        }
+      ]
+    },
+    {
+      "claimId": "035-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "035-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "035-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "035-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

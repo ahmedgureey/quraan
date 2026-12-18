@@ -1,0 +1,325 @@
+{
+  "surah": 10,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "010-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Yuunus waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku xaq yahay iyo in Alle keligiis yahay Abuuraha iyo Maamulaha, waxayna ka jawaabaysaa shakiga mushrikiinta ee waxyiga, soo-bixinta iyo shafeecada. Waxay muujinaysaa sida insaanku Alle u baryo marka uu dhib galo oo u illoobo marka laga dulqaado, iyo sida degdegga ah ee nolosha adduunku u baaba'do. Waxay ka sheekaynaysaa Nuux, Muuse iyo Fircoon, iyo qoomkii Yuunus oo iimaankoodu anfacay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Yuunus waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku xaq yahay iyo in Alle keligiis yahay Abuuraha iyo Maamulaha, waxayna ka jawaabaysaa shakiga mushrikiinta ee waxyiga, soo-bixinta iyo shafeecada. Waxay muujinaysaa sida insaanku Alle u baryo marka uu dhib galo, kadibna u illoobo marka dhibka laga dulqaado, iyo sida degdegga ah ee nolosha adduunku u baaba'do. Waxay ka sheekaynaysaa Nuux, Muuse iyo Fircoon, iyo qoomkii Yuunus oo iimaankoodu anfacay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "'laga dulqaado' had no subject; added 'dhibka' and a clear sequence (kadibna)."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "سورة يونس سورة مكية. تقرر صدق القرآن وأن الله وحده الخالق المدبر، وتردّ شبهات المشركين في الوحي والبعث والشفاعة، وتصف حال الإنسان يدعو الله في الضر وينساه بعد كشفه، وسرعة زوال الدنيا، وتقص خبر نوح وموسى وفرعون، وقوم يونس الذين نفعهم إيمانهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة يونس سورة مكية. تقرر صدق القرآن وأن الله وحده الخالق المدبر، وتردّ شبهات المشركين في الوحي والبعث والشفاعة، وتصف حال الإنسان حين يدعو الله في الضر ثم ينساه بعد كشفه، وسرعة زوال الدنيا، وتقص خبر نوح وموسى وفرعون، وقوم يونس الذين نفعهم إيمانهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "حال الإنسان يدعو read as an unlinked clause; added حين / ثم."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "010-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "Alle, kan abuuray samooyinka iyo dhulka oo maamula arrimaha caalamka, ayaa ah kan keliya ee xaqa u leh in aad caabuddaan; cidna uma shafeeci karto Isaga ogolaanshihiisa kadib mooyee — sidaas darteed Isaga keligiis caabuda oo waano qaata.",
+          "after": "Alle, kan abuuray samooyinka iyo dhulka oo maamula arrimaha caalamka, ayaa ah kan keliya ee xaqa u leh inaad caabuddaan; cidna uma shafeeci karto Isaga ogolaanshihiisa kadib mooyee. Sidaas darteed Isaga keligiis caabuda oo waano qaata.",
+          "note": "'in aad' → 'inaad'; long sentence split at the dash."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "Allah, who brought the heavens and the earth into being and governs the affairs of the universe, is the One truly worthy of your worship; no one intercedes with Him except after He permits — so worship Him alone and take heed.",
+          "after": "Allah, who brought the heavens and the earth into being and governs the affairs of the universe, is the One truly worthy of your worship; no one intercedes with Him except after He permits. So worship Him alone and take heed.",
+          "note": "Long sentence split at the dash."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "010-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "010-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "010-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "010-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "010-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Rasuulka ﷺ waxaa la faray inuu ku toosnaado diinta Islaamka isagoo ka leexday wax kasta oo kale; al-Muyassar wuxuu sheegay in amarkani u socdo ummadda oo dhan.",
+          "after": "Rasuulka ﷺ waxaa la faray inuu ku toosnaado diinta Islaamka isagoo ka leexanaya wax kasta oo kale; al-Muyassar wuxuu sheegay in amarkani u socdo ummadda oo dhan.",
+          "note": "'ka leexday' (past) → 'ka leexanaya' (ongoing state, حنيفًا)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "010-c07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "The Messenger ﷺ is commanded to follow and act on what is revealed to him, and to be patient in obedience, in avoiding sin and with people's harm, until Allah judges.",
+          "after": "The Messenger ﷺ is commanded to follow and act on what is revealed to him, and to be patient in obedience, in avoiding sin and in bearing people's harm, until Allah judges.",
+          "note": "'patient ... with people's harm' → 'in bearing people's harm' (الصبر على أذى الناس)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "010-p01",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "major",
+          "before": "إذا مسّ الإنسان الضر دعا الله في كل أحواله، فلما كشفه مضى كأن لم يدعه، وفي هذا تحذير من الجحود.",
+          "after": "إذا مسّ الإنسان الضر دعا الله في كل أحواله، فلما كشفه الله عنه مضى كأن لم يدعه، وفي هذا تحذير من الجحود.",
+          "note": "فلما كشفه made the person the one who removed the harm; the remover is Allah (فلما كشفه الله عنه), as so/en already say."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "010-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar",
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Digniin: xadgudubkiinnu idinkuu soo noqonayaa",
+          "after": "Digniin: xadgudubkiinnu idinka ayuu ku soo noqonayaa",
+          "note": "'idinkuu soo noqonayaa' is not a correct form; 'idinka ayuu ku soo noqonayaa' = it rebounds on you."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Kadib markii Alle badbaadiyo, waxay dhulka fasaad ku sameeyaan dulmi iyo xadgudub; dadka waxaa loo sheegay in cawaaqibta xadgudubkoodu iyaga keligood ku soo noqonayso.",
+          "after": "Kadib markii Alle iyaga badbaadiyo, waxay dhulka fasaad ku sameeyaan dulmi iyo xadgudub; dadka waxaa loo sheegay in cawaaqibta xadgudubkoodu iyaga keligood ku soo noqonayso.",
+          "note": "'badbaadiyo' had no object; added 'iyaga' (ينجيهم)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "010-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "Nolosha adduunku waa sida dhir roob soo saaray oo qurxoonaatay, kadibna amarka Alle si lama filaan ah ugu yimid oo ay noqotay wax la gooyay — sidaas ayay u baaba'daa.",
+          "after": "Nolosha adduunku waa sida dhir roob soo saaray oo qurxoonaatay, kadibna amarka Alle si lama filaan ah ugu yimid oo ay noqotay beer la goostay. Sidaas ayay u baaba'daa.",
+          "note": "'wax la gooyay' (something cut) → 'beer la goostay' (a reaped field, حصيدًا); dash replaced by a full stop."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "The life of this world is like plants brought out by rain that flourish, then Allah's command comes upon them suddenly and they become a reaped field — so it passes away.",
+          "after": "The life of this world is like plants brought out by rain that flourish, then Allah's command comes upon them suddenly and they become a reaped field. In the same way, it passes away.",
+          "note": "Dash replaced by a sentence (فهكذا تزول)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "010-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "010-p05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu canaantay kuwa risiqiisa qaar xarrima qaarna xalaaleeya hawadooda; taasi waa been Alle loo nisbeeyo.",
+          "after": "Alle wuxuu canaantay kuwa risiqiisa qaar xarrima qaarna xalaaleeya iyagoo hawadooda raacaya; taasi waa been Alle loo nisbeeyo.",
+          "note": "'hawadooda' hung without a verb; بهواه = following their own desire."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "010-p06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "The Messenger ﷺ is forbidden to be among those who associate partners with Allah or to call on anything besides Allah that can neither benefit nor harm him; according to al-Muyassar, this is addressed to the whole community.",
+          "after": "The Messenger ﷺ is prohibited from being among those who associate partners with Allah or calling on anything besides Allah that can neither benefit nor harm him; according to al-Muyassar, this is addressed to the whole community.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

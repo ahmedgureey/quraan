@@ -1,0 +1,209 @@
+{
+  "surah": 44,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "044-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Ad-Dukhaan waa suurad Makki ah. Waxay ku bilaabanaysaa soo dejinta Qur'aanka habeen barakaysan, waxayna sheegaysaa kuwa shaki ku ciyaaraya, qiiqa iyo cadaabka, qisada Muuse iyo qowmka Fircoon, beeninta soo-bixinta, in abuurku ujeeddo leeyahay, geedka Zaqquum iyo nimcada kuwa Alle ka cabsada. Suuraddu waa gaaban tahay; casharro yar ayaa laga doortay.",
+          "after": "Suuradda Ad-Dukhaan waa suurad Makki ah. Waxay ku bilaabanaysaa soo dejinta Qur'aanka habeen barakaysan, waxayna sheegaysaa kuwa shaki ku ciyaaraya, qiiqa iyo cadaabka, qisada Muuse iyo qowmka Fircoon, beeninta soo-bixinta, in abuurku ujeeddo leeyahay, geedka Zaqquum iyo nimcada kuwa Alle ka cabsada. Suuraddu way gaaban tahay; sidaas darteed casharro yar ayaa laga doortay.",
+          "note": "\"waa gaaban tahay\" mixes the focus marker waa with the verb tahay; corrected to \"way gaaban tahay\" and the causal link (Arabic ف) made explicit."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "044-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qur'aanka waxaa lagu soo dejiyey Laylatul-Qadar, habeen khayr badan, si dadka loogu digo. al-Muyassar: habeenkaasi wuxuu ku jiraa Ramadaan.",
+          "after": "Qur'aanka waxaa lagu soo dejiyey Laylatul-Qadar, habeen khayr badan, si dadka loogu digo. Al-Muyassar: habeenkaasi wuxuu ku jiraa Ramadaan.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Quran was sent down on the Night of Decree, a night of abundant good, to warn people. al-Muyassar: that night is in Ramadan.",
+          "after": "The Quran was sent down on the Night of Decree, a night of abundant good, to warn people. Al-Muyassar: that night is in Ramadan.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "044-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle samooyinka iyo dhulka uma abuurin ciyaar, ee wuxuu u abuuray xigmad; mushrikiinta badankoodu taas ma oga, sidaas darteed kama fikiraan. al-Sacdi: si isaga keligiis loo caabudo.",
+          "after": "Alle samooyinka iyo dhulka uma abuurin ciyaar, ee wuxuu u abuuray xigmad; mushrikiinta badankoodu taas ma oga, sidaas darteed kama fikiraan. Al-Sacdi: si isaga keligiis loo caabudo.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah did not create the heavens and the earth in play but for profound wisdom; most polytheists do not know it and so do not reflect. al-Sa'di: so that He alone is worshipped.",
+          "after": "Allah did not create the heavens and the earth in play but for profound wisdom; most polytheists do not know it and so do not reflect. Al-Sa'di: so that He alone is worshipped.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "044-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "044-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Muuse wuxuu qowmka Fircoon uga digay inay Alle ka kibraan iyagoo cibaadadiisa ka taga, addoomadiisana ku kibra. al-Muyassar: iyagoo rasuulladiisa beeniya.",
+          "after": "Muuse wuxuu qowmka Fircoon uga digay inay Alle ka kibraan iyagoo cibaadadiisa ka taga, addoomadiisana ku kibra. Al-Muyassar: iyagoo rasuulladiisa beeniya.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Moses warned Pharaoh's people against exalting themselves over Allah by abandoning His worship and lording it over His servants. al-Muyassar: by denying His messengers.",
+          "after": "Moses warned Pharaoh's people against exalting themselves over Allah by abandoning His worship and lording it over His servants. Al-Muyassar: by denying His messengers.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "044-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "044-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "ترك فرعون وقومه بعد هلاكهم بساتين وعيونًا وزروعًا ومنازل ونعمة كانوا فيها متنعمين.",
+          "after": "ترك فرعون وقومه بعد هلاكهم بساتين وعيونًا وزروعًا ومنازل، ونعيمًا كانوا يتمتعون به.",
+          "note": "The closing phrase on the comfort they lived in echoed the verse wording; rephrased."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Fircoon iyo qowmkiisa waxay ka tageen beero, ilo, dalag iyo hoyo iyo nolol ay ku raaxaysan jireen, markii la halaagay.",
+          "after": "Markii la halaagay, Fircoon iyo qowmkiisa waxay ka tageen beero, ilo, dalag, hoyo iyo nolol ay ku raaxaysan jireen.",
+          "note": "Doubled \"iyo\" in a list; time clause moved to the front for clarity."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Pharaoh and his people left behind gardens, springs, crops, dwellings and the comfort they enjoyed when they were destroyed.",
+          "after": "When Pharaoh and his people were destroyed, they left behind gardens, springs, crops, dwellings and the comfort they had enjoyed.",
+          "note": "\"the comfort they enjoyed when they were destroyed\" was ambiguous; time clause moved to the front."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "surah": 73,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "073-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Muzzammil waa suurad Makki ah. Waxay ku bilaabanaysaa amar Nebiga ﷺ loogu jeediyey inuu habeenka salaad u istaago, Qur'aankana si tartiib ah u akhriyo, iyadoo loo diyaarinayo hadal culus. Waxay faraysaa xusidda Alle, isku-dhiibidda iyo samirka, waxayna ka digaysaa caasinimada Rasuulka sidii Fircoon. Aayadda ugu dambaysa ayaa fududaysay qiyaamka habeenka, waxayna mu'miniinta faraysaa salaadda, sakada, bixinta iyo dambi-dhaaf weydiisiga. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Muzzammil waa suurad Makki ah. Waxay ku bilaabanaysaa amar Nebiga ﷺ loogu jeediyey inuu habeenka salaad u istaago, Qur'aankana si tartiib ah u akhriyo, iyadoo loo diyaarinayo hadal culus. Waxay faraysaa xusidda Alle, isku-dhiibidda iyo samirka, waxayna ka digaysaa caasinimada Rasuulka sidii Fircoon. Aayadda ugu dambaysa ayaa fududaysay salaadda habeenka, waxayna mu'miniinta faraysaa salaadda, sakada, bixinta iyo dambi-dhaaf weydiisiga. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "\"qiyaamka\" could be confused with Qiyaamaha (Resurrection); \"salaadda habeenka\" is clear."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "073-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu ogaa in dadku aanay xisaabin karin saacadaha habeenka, sidaas darteed wuu u fududeeyey: waxaa la faray inay habeenka ka tukadaan ama akhriyaan intii u fudud. al-Sacdi: asalku waa in ummaddu Nebiga ku dayato xukunnada; Alle wuxuu u fududeeyey si aad ah.",
+          "after": "Alle wuxuu ogaa in dadku aanay xisaabin karin saacadaha habeenka, sidaas darteed wuu u fududeeyey: waxaa la faray inay habeenka ka tukadaan ama akhriyaan intii u fudud. Al-Sacdi: asalku waa in ummaddu Nebiga ku dayato xukunnada; Alle wuxuu u fududeeyey si aad ah.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah knew people could not keep count of the night hours, so He lightened it for them: they are commanded to pray or recite at night what is easy. al-Sa'di: the principle is that his community follows him in rulings; Allah made it very easy for them.",
+          "after": "Allah knew people could not keep count of the night hours, so He lightened it for them: they are commanded to pray or recite at night what is easy. Al-Sa'di: the principle is that his community follows him in rulings; Allah made it very easy for them.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Open from Phase 12: does night prayer remain obligatory in any measure after 73:20, or is it recommended? The item deliberately states no ruling; not changed."
+        }
+      ]
+    },
+    {
+      "claimId": "073-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "073-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to spend of their wealth in Allah's cause and to seek His forgiveness; any good they send ahead they will find rewarded with Allah, better and greater.",
+          "after": "Believers are commanded to spend of their wealth in Allah's cause and to seek His forgiveness; for any good they send ahead they will find its reward with Allah, better and greater.",
+          "note": "Unclear clause made explicit (its reward), as in the Arabic ثوابه."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "073-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu Qur'aanka u akhriyo si tartiib ah oo cad. al-Sacdi: akhriska tartiibka ah ayaa keena fiirsasho, ka fikir iyo dhaqdhaqaaqa qalbiyada.",
+          "after": "Nebiga ﷺ waxaa la faray inuu Qur'aanka u akhriyo si tartiib ah oo cad. Al-Sacdi: akhriska tartiibka ah ayaa keena fiirsasho, ka fikir iyo dhaqdhaqaaqa qalbiyada.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to recite the Quran clearly and unhurriedly. al-Sa'di: measured recitation brings reflection, thought and the stirring of hearts.",
+          "after": "The Prophet ﷺ is commanded to recite the Quran clearly and unhurriedly. Al-Sa'di: measured recitation brings reflection, thought and the stirring of hearts.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "073-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu Rabbigiis ku xuso noocyada xuska kala duwan, cibaadada daacadda ah isaga ugu go'o, arrimihiisa oo dhanna isaga ku tiirsanaado, maxaa yeelay isagu waa Mulkiilaha bari iyo galbeed. al-Sacdi: ugu go'idda Alle waa in qalbigu ka go'o abuurka oo uu yeesho jacaylkiisa.",
+          "after": "Nebiga ﷺ waxaa la faray inuu Rabbigiis ku xuso noocyada xuska kala duwan, cibaadada daacadda ah isaga ugu go'o, arrimihiisa oo dhanna isaga ku tiirsanaado, maxaa yeelay isagu waa Mulkiilaha bari iyo galbeed. Al-Sacdi: ugu go'idda Alle waa in qalbigu ka go'o abuurka oo uu yeesho jacaylkiisa.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to remember his Lord with all kinds of remembrance, devote himself to Him through sincere worship and rely on Him in all his affairs, for He is the Owner of the east and the west. al-Sa'di: devotion means detaching the heart from created beings and taking on love of Him.",
+          "after": "The Prophet ﷺ is commanded to remember his Lord with all kinds of remembrance, devote himself to Him through sincere worship and rely on Him in all his affairs, for He is the Owner of the east and the west. Al-Sa'di: devotion means detaching the heart from created beings and taking on love of Him.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "073-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku samro dhibta beeniyeyaasha, oo uu si wanaagsan uga fogaado. al-Mukhtasar: ka fogaansho aan dhib lahayn; al-Muyassar: ka jeedsasho iyo aargoosi la'aan.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ku samro dhibta beeniyeyaasha, oo uu si wanaagsan uga fogaado. Al-Mukhtasar: ka fogaansho aan dhib lahayn; al-Muyassar: ka jeedsasho iyo aargoosi la'aan.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to bear patiently the harm of the deniers and to withdraw from them graciously. al-Mukhtasar: without harming them; al-Muyassar: turning away and not taking revenge.",
+          "after": "The Prophet ﷺ is commanded to bear patiently the harm of the deniers and to withdraw from them graciously. Al-Mukhtasar: without harming them; al-Muyassar: turning away and not taking revenge.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "073-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "spelling",
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu u diray Rasuul markhaati ka ah, sidii uu Muuse ugu diray Fircoon; Fircoon rasuulkii wuu caasiyey, Alle-na wuu ciqaabay ciqaab adag. al-Mukhtasar: ha caasiyina Rasuulkiinna si aanay idiinku dhicin wixii ku dhacay; al-Muyassar: tani waa digniin ka dhan ah caasinimada Rasuulka.",
+          "after": "Alle wuxuu u diray Rasuul markhaati ah, sidii uu Muuse ugu diray Fircoon; Fircoon wuu caasiyey, markaas Alle wuu ciqaabay ciqaab adag. Al-Mukhtasar: ha caasiyina Rasuulkiinna si aanay idiinku dhicin wixii ku dhacay; al-Muyassar: tani waa digniin ka dhan ah caasinimada Rasuulka.",
+          "note": "\"markhaati ka ah\" was incomplete; \"Alle-na\" is not standard; follows the revised Arabic (pronoun for the messenger). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "أرسل الله رسولًا شاهدًا كما أرسل موسى إلى فرعون، فعصى فرعون الرسول فعاقبه الله عقابًا شديدًا، قال المختصر: فلا تعصوا رسولكم فيصيبكم ما أصابه، وقال الميسر: في هذا تحذير من معصية الرسول.",
+          "after": "أرسل الله رسولًا شاهدًا كما أرسل موسى إلى فرعون، فعصاه فرعون فعاقبه الله عقابًا شديدًا، قال المختصر: فلا تعصوا رسولكم فيصيبكم ما أصابه، وقال الميسر: في هذا تحذير من معصية الرسول.",
+          "note": "\"فعصى فرعون الرسول\" repeated the verse wording; recast with a pronoun, same meaning."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah sent a messenger as a witness, as He sent Moses to Pharaoh; Pharaoh disobeyed the messenger, so Allah punished him severely. al-Mukhtasar: so do not disobey your Messenger lest the same befall you; al-Muyassar: this warns against disobeying the Messenger.",
+          "after": "Allah sent a messenger as a witness, as He sent Moses to Pharaoh; Pharaoh disobeyed him, so Allah punished him severely. Al-Mukhtasar: so do not disobey your Messenger lest the same befall you; al-Muyassar: this warns against disobeying the Messenger.",
+          "note": "Follows the revised Arabic (pronoun for the messenger). Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

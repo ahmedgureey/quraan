@@ -1,0 +1,116 @@
+{
+  "surah": 103,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "103-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Casr waa suurad gaaban oo farriin dhammaystiran xambaarsan. Alle wuxuu ku dhaartay Al-Casr — oo lagu fasiray waqtiga ay ka dhacaan camallada dadka, waxaana kale oo la yiri: waa waqtiga casarka — in insaanku khasaare ku jiro, marka laga reebo kuwa leh afar sifo: iimaan, camal wanaagsan, isku dardaarmid xaqa, iyo isku dardaarmid samirka. Labada hore qofka naftiisa ayay dhammaystiraan, labada dambena kuwa kale ayay u dhammaystiraan.",
+          "after": "Suuradda Al-Casr waa suurad gaaban oo farriin dhammaystiran xambaarsan. Alle wuxuu ku dhaartay Al-Casr — oo lagu fasiray waqtiga ay ka dhacaan camallada dadka, waxaana kale oo la yiri: waa waqtiga casarka — in bini-aadamku khasaare ku jiro, marka laga reebo kuwa leh afar sifo: iimaan, camal wanaagsan, isku dardaarmid xaqa, iyo isku dardaarmid samirka. Labada hore qofka naftiisa ayay dhammaystiraan, labada dambena kuwa kale ayay u dhammaystiraan.",
+          "note": "Same word for الإنسان as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Al-'Asr is a short Surah with a comprehensive message. Allah swears by al-'Asr — explained as time, in which people's deeds take place; it is also said to mean the time of the afternoon prayer — that humankind is in loss, except those with four qualities: faith, righteous deeds, urging one another to the truth, and urging one another to patience. The first two perfect a person's own self; the last two help perfect others.",
+          "after": "Al-'Asr is a short Surah with a comprehensive message. Allah swears by al-'Asr — explained as time, in which people's deeds take place; it is also said to mean the time of the afternoon prayer — that humankind is in loss, except those with four qualities: faith, righteous deeds, urging one another to the truth, and urging one another to patience. The first two perfect a person's own self; the last two perfect others.",
+          "note": "Arabic يكمّل غيره; \"help\" weakened it and differed from the Somali."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "103-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "103-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "103-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "103-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniintu waxay isku boorriyaan samir: ku samirka adeecidda Alle, ka samirka macsiyadda, iyo ku samirka dhibaatooyinka uu Alle qadaro.",
+          "after": "Mu'miniintu waxay isku boorriyaan samir: ku samirka adeecidda Alle, ka samirka macsiyadda, iyo ku samirka dhibaatooyinka uu Alle qaddaro.",
+          "note": "Spelling as elsewhere (qaddar)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "103-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

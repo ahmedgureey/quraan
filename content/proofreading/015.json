@@ -1,0 +1,129 @@
+{
+  "surah": 15,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "015-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "015-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu Rasuulka ﷺ faray inuu addoommada u sheego inuu yahay Dambi-dhaafe, Naxariis badan u leh kuwa toobad keena, iyo in ciqaabtiisu tahay ciqaab xanuun badan.",
+          "after": "Alle wuxuu Rasuulka ﷺ faray inuu addoomihiisa u sheego inuu yahay Dambi-dhaafe, Naxariis badan u leh kuwa toobad keena, iyo in ciqaabtiisu tahay ciqaab xanuun badan.",
+          "note": "عباده = His servants ('addoommada' had no possessive)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "015-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Rasuulka ﷺ waxaa la faray inuu Rabbigiis tasbiixsado oo mahadiyo, tukado, cibaadadana sii wado ilaa geeridu u timaado; taasina waxay ballaadhisaa laabta (al-Sacdi).",
+          "after": "Rasuulka ﷺ waxaa la faray inuu Rabbigiis tasbiixsado isagoo mahadinaya, inuu ka mid noqdo kuwa tukada ee sujuuda, iyo inuu Rabbigiis caabudo ilaa geeridu (yaqiinka) u timaado; taasina waxay ballaadhisaa laabta (al-Sacdi).",
+          "note": "Follows the reworded Arabic; 'tukado' alone had dropped 'among those who prostrate'."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أُمر الرسول ﷺ أن يسبح بحمد ربه ويكون من الساجدين، وأن يعبد ربه حتى يأتيه اليقين وهو الموت؛ وذلك يشرح الصدر (السعدي).",
+          "after": "أُمر الرسول ﷺ أن ينزّه ربه حامدًا له، وأن يكون من المصلّين الساجدين، وأن يداوم على عبادة ربه إلى أن يأتيه الموت (اليقين)؛ وذلك يشرح الصدر (السعدي).",
+          "note": "The Arabic followed 15:98–99 word by word with only pronouns changed (يسبح بحمد ربه ويكون من الساجدين ... حتى يأتيه اليقين); rephrased in own words with the same three commands and al-Sa'di's note."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "The Messenger ﷺ is commanded to glorify and praise his Lord, be among those who prostrate, and worship his Lord until certainty — death — comes; this brings ease to the heart (al-Sa'di).",
+          "after": "The Messenger ﷺ is commanded to glorify his Lord with praise, to be among those who pray and prostrate, and to keep worshipping his Lord until death (certainty) comes to him; this brings ease to the heart (al-Sa'di).",
+          "note": "Follows the reworded Arabic; dashes around 'death' replaced by parentheses."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "015-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "015-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "The Messenger ﷺ is forbidden to cast longing eyes on the enjoyment given to some kinds of disbelievers or to grieve over them, and is commanded to be humble towards the believers.",
+          "after": "The Messenger ﷺ is prohibited from casting longing eyes on the enjoyment given to some kinds of disbelievers or grieving over them, and is commanded to be humble towards the believers.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

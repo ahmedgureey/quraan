@@ -1,0 +1,351 @@
+{
+  "surah": 25,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "025-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Furqaan waa suurad Makki ah. Waxay ku bilaabanaysaa weynaynta Kan soo dejiyey Qur'aanka kala saara xaqa iyo baadilka. Waxay ka jawaabaysaa eedaymaha gaalada ee Qur'aanka iyo Rasuulka, waxay sheegaysaa ummadihii la halaagay, calaamooyinka Alle, waxayna ku dhammaanaysaa sifooyinka \"addoomada Raxmaanka\". Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Furqaan waa suurad Makki ah. Waxay ku bilaabanaysaa weynaynta Kan soo dejiyey Qur'aanka kala saara xaqa iyo baadilka. Waxay ka jawaabaysaa eedaymaha gaalada ee Qur'aanka iyo Rasuulka, waxay sheegaysaa ummadihii la halaagay iyo calaamooyinka Alle, waxayna ku dhammaanaysaa sifooyinka \"addoomada Raxmaanka\". Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Two objects of sheegaysaa joined with iyo instead of a comma."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Al-Furqan is a Makkan Surah. It opens by glorifying the One who sent down the Quran as the criterion between truth and falsehood, answers the disbelievers' charges against the Quran and the Messenger, recalls destroyed nations and Allah's signs, and closes with the qualities of the \"servants of the Most Merciful\". The selected teachings are not a complete list.",
+          "after": "Al-Furqan is a Makkan Surah. It opens by glorifying the One who sent down the Quran as the criterion between truth and falsehood. It answers the disbelievers' charges against the Quran and the Messenger, recalls destroyed nations and Allah's signs, and closes with the qualities of the \"servants of the Most Merciful\". The selected teachings are not a complete list.",
+          "note": "Split a 46-word sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "025-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "025-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Is-hoosaysiin iyo jawaab wanaagsan",
+          "after": "Is-hoosaysiin iyo u jawaabidda jaahilka si wanaagsan",
+          "note": "The Arabic title names the ignorant (الرد الحسن على الجاهل); Somali left it out."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "025-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "025-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "025-c05",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "وعد الله من تاب وآمن وعمل صالحًا يدل على صدق توبته أن يجعل مكان سيئاته حسنات.",
+          "after": "وعد الله التائب المؤمن الذي يعمل عملًا صالحًا يدل على صدق توبته أن يجعل مكان سيئاته حسنات.",
+          "note": "Shared a 4-word run with the verse wording; rephrased (the repentant believer who does a good deed), same meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "025-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "025-c07",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "التوكل على الحي الذي لا يموت",
+          "after": "التوكل على الحي الباقي",
+          "note": "Shared a 5-word run with the verse wording; rephrased (the Ever-Living who remains), same meaning."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "terminology"
+          ],
+          "severity": "major",
+          "before": "أُمر الرسول أن يتوكل على الحي الذي لا يموت ويسبح بحمده.",
+          "after": "أُمر الرسول ﷺ أن يعتمد على الحي الباقي الذي لا يفنى، وأن يسبّحه حامدًا له.",
+          "note": "Shared a 5-word run with the verse wording; rephrased with the same meaning (rely on the Ever-Living who does not perish, glorify Him with praise). Honorific ﷺ added after الرسول (glossary §1; Phase 12 open style point)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Rasuulka waxaa la faray inuu ku tala-saarto Alle, Kan nool ee aan dhimanayn, oo uu ku tasbiixsado ammaantiisa.",
+          "after": "Rasuulka ﷺ waxaa la faray inuu ku tala-saarto Alle, Kan nool ee aan dhimanayn, oo uu ku tasbiixsado ammaantiisa.",
+          "note": "Honorific ﷺ added after الرسول (glossary §1; Phase 12 open style point)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "The Messenger is told to rely on the Ever-Living who never dies and to glorify Him with praise.",
+          "after": "The Messenger ﷺ is commanded to rely on the Ever-Living who never dies and to glorify Him with praise.",
+          "note": "Honorific ﷺ added after الرسول (glossary §1; Phase 12 open style point). Arabic أُمر: \"is told\" weakened the command."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "025-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "The servants of the Most Merciful do not worship anyone else besides Allah, do not kill a soul whose killing Allah has forbidden except by right, and do not commit zina; Allah threatens whoever does so with punishment, except those who repent.",
+          "after": "The servants of the Most Merciful do not worship anyone else alongside Allah, do not kill a soul whose killing Allah has forbidden except by right, and do not commit zina. Allah threatens whoever does so with punishment, except those who repent.",
+          "note": "Split a 42-word sentence; مع الله → alongside Allah."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "025-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Addoomada Raxmaanku ma joogaan goobaha baadilka; al-Muyassar: ma furaan markhaati been ah. Markay ag maraan hadal aan faa'iido lahayn way ka jeestaan iyagoo sharaftooda ilaalinaya.",
+          "after": "Addoomada Raxmaanku ma joogaan goobaha baadilka; al-Muyassar wuxuu yiri: mana furaan markhaati been ah. Markay ag maraan hadal aan faa'iido lahayn way ka jeestaan iyagoo sharaftooda ilaalinaya.",
+          "note": "Telegraphic attribution given a verb."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "They do not attend places of falsehood; al-Muyassar: they give no false testimony. When they come across empty talk, they turn away from it, keeping their dignity.",
+          "after": "They do not attend places of falsehood; according to al-Muyassar, they also give no false testimony. When they come across empty talk, they turn away from it, keeping their dignity.",
+          "note": "Telegraphic attribution made into a clause."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "025-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Maalinta Qiyaamaha daalimku aad buu uga qoomamayn doonaa inuu la saaxiibay qofkii xaqa ka leexiyey. al-Muyassar: tani waa digniin ka dhan ah saaxiibka xun.",
+          "after": "Maalinta Qiyaamaha daalimku aad buu uga qoomamayn doonaa inuu la saaxiibay qofkii xaqa ka leexiyey. Al-Muyassar wuxuu yiri: tani waa digniin ka dhan ah saaxiibka xun.",
+          "note": "Sentence-initial name capitalised and given a verb."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "On the Day of Resurrection the wrongdoer will bitterly regret keeping company with the one who turned him away from the truth. al-Muyassar: this warns against keeping bad company.",
+          "after": "On the Day of Resurrection the wrongdoer will bitterly regret keeping company with the one who turned him away from the truth. Al-Muyassar says this warns against keeping bad company.",
+          "note": "Sentence-initial name capitalised and given a verb."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "025-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "شكا الرسول أن قومه تركوا القرآن وأعرضوا عنه، وقال الميسر: في ذلك تخويف شديد لمن هجر القرآن فلم يتدبره ولم يعمل به ولم يبلغه.",
+          "after": "شكا الرسول ﷺ أن قومه تركوا القرآن وأعرضوا عنه، وقال الميسر: في ذلك تخويف شديد لمن هجر القرآن فلم يتدبره ولم يعمل به ولم يبلغه.",
+          "note": "Honorific ﷺ added after الرسول (glossary §1; Phase 12 open style point)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Rasuulku wuxuu ka cabanayay in qowmkiisu Qur'aanka ka tageen oo ka jeesteen. al-Muyassar: tani waa cabsi-gelin weyn oo loogu talagalay qofkii ka taga Qur'aanka, oo aan ka fiirsan, aan ku dhaqmin, aanna gaadhsiin.",
+          "after": "Rasuulku ﷺ wuxuu ka cabanayay in qowmkiisu Qur'aanka ka tageen oo ka jeesteen. Al-Muyassar wuxuu yiri: tani waa cabsi-gelin weyn oo loogu talagalay qofkii ka taga Qur'aanka, oo aan ka fiirsan, aan ku dhaqmin, aanna gaadhsiin.",
+          "note": "Honorific ﷺ added after الرسول (glossary §1; Phase 12 open style point). Sentence-initial name capitalised and given a verb."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "The Messenger complained that his people abandoned the Quran and turned away from it. al-Muyassar: this is a severe warning to whoever abandons the Quran, not reflecting on it, acting on it or conveying it.",
+          "after": "The Messenger ﷺ complained that his people abandoned the Quran and turned away from it. Al-Muyassar says this is a severe warning to whoever abandons the Quran, neither reflecting on it, acting on it nor conveying it.",
+          "note": "Honorific ﷺ added after الرسول (glossary §1; Phase 12 open style point). Sentence-initial name capitalised; the negation now covers all three verbs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "025-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

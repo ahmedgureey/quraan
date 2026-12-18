@@ -1,0 +1,369 @@
+{
+  "surah": 41,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "041-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Fussilat waa suurad Makki ah. Waxay ku bilaabantaa Qur'aanka aayadihiisa la faahfaahiyey iyo dadka badankood oo ka jeedsada. Waxay sheegtaa abuurka samooyinka iyo dhulka, halaagii Caad iyo Thamuud, markhaati-furka maqalka, aragga iyo maqaarka Maalinta Qiyaamaha, kuwa toosnaada iyo malaa'igta ku soo degta, fadliga in dadka loogu yeedho Alle, iyo in xumaanta lagu celiyo wanaag. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Fussilat waa suurad Makki ah. Waxay ku bilaabantaa Qur'aanka aayadihiisa la faahfaahiyey iyo dadka badankood oo ka jeesta. Waxay sheegtaa abuurka samooyinka iyo dhulka, halaagii Caad iyo Thamuud, markhaati-furka maqalka, aragga iyo maqaarka Maalinta Qiyaamaha, kuwa toosnaada iyo malaa'igta ku soo degta, fadliga in dadka loogu yeedho Alle, iyo in xumaanta lagu celiyo wanaag. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "'ka jeedsada' → standard 'ka jeesta' (turn away), as used elsewhere in the content."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "grammar",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "Fussilat is a Makkan Surah. It opens with the Quran whose verses are made distinct and with most people turning away from it. It tells of the creation of the heavens and the earth, the destruction of 'Ad and Thamud, the testimony of hearing, sight and skin on the Day of Resurrection, those who stand firm and the angels who descend on them, the merit of calling to Allah and repelling evil with good. The selected teachings are not a complete list.",
+          "after": "Fussilat is a Makkan Surah. It opens with the Quran whose verses are made distinct and with most people turning away from it. It tells of the creation of the heavens and the earth, the destruction of 'Ad and Thamud, the testimony of hearing, sight and skin on the Day of Resurrection, those who stand firm and the angels who descend on them, and the merit of calling to Allah and of repelling evil with good. The selected teachings are not a complete list.",
+          "note": "Missing 'and' before the last item of the list."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "041-c01",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "الليل والنهار والشمس والقمر من آيات الله، وأُمر الناس أن يسجدوا لله وحده الذي خلقهن لا للشمس ولا للقمر.",
+          "after": "من آيات الله الشمس والقمر والليل والنهار، وأُمر الناس أن يسجدوا لله وحده الذي خلقهن لا للشمس ولا للقمر.",
+          "note": "Four-word run of verse wording (41:37) broken by reordering the list; meaning unchanged."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "041-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa qirta in Alle keligiis yahay Rabbigood, kadibna ku adkaysta fulinta amarradiisa iyo ka fogaanshaha reebabkiisa, malaa'igtu waxay ugu soo degtaa bishaaro. al-Sacdi: arrintaas waxaa si dadban ugu jirta ku dhiirrigelin in lagu daydo.",
+          "after": "Kuwa qirta in Alle keligiis yahay Rabbigood, kadibna ku adkaysta fulinta amarradiisa iyo ka fogaanshaha reebabkiisa, malaa'igtu waxay ugu soo degtaa bishaaro. Al-Sacdi: arrintaas waxaa si dadban ugu jirta ku dhiirrigelin in lagu daydo.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Those who affirm that Allah alone is their Lord and then remain steadfast in obeying His commands and avoiding His prohibitions — the angels descend upon them with good news. al-Sa'di: this implicitly urges following their example.",
+          "after": "Those who affirm that Allah alone is their Lord and then remain steadfast in obeying His commands and avoiding His prohibitions — the angels descend upon them with good news. Al-Sa'di: this implicitly urges following their example.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "041-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "repetition",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Dadka hadalka ugu wanaagsan waa qofka dadka ugu yeedha tawxiidka iyo shareecada Alle, camal wanaagsan sameeya, oo si cad u caddeeya inuu Alle u hoggaansan yahay. al-Muyassar: aayaddu waxay ku boorrinaysaa dacwada.",
+          "after": "Dadka hadalka ugu wanaagsan waa qofka dadka ugu yeedha tawxiidka iyo shareecada Alle, camal wanaagsan sameeya, oo si cad u muujiya inuu Alle u hoggaansan yahay. al-Muyassar: aayaddu waxay ku boorrinaysaa in dadka loogu yeedho Alle.",
+          "note": "'si cad u caddeeya' repeated the root; 'dacwada' replaced by plain Somali for الدعوة إلى الله, as in the title."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka hadalka ugu wanaagsan waa qofka dadka ugu yeedha tawxiidka iyo shareecada Alle, camal wanaagsan sameeya, oo si cad u muujiya inuu Alle u hoggaansan yahay. al-Muyassar: aayaddu waxay ku boorrinaysaa in dadka loogu yeedho Alle.",
+          "after": "Dadka hadalka ugu wanaagsan waa qofka dadka ugu yeedha tawxiidka iyo shareecada Alle, camal wanaagsan sameeya, oo si cad u muujiya inuu Alle u hoggaansan yahay. Al-Muyassar: aayaddu waxay ku boorrinaysaa in dadka loogu yeedho Alle.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The best of people in speech is one who calls others to Allah's oneness and law, does good deeds, and openly declares his submission to Allah. al-Muyassar: the verse urges calling to Allah.",
+          "after": "The best of people in speech is one who calls others to Allah's oneness and law, does good deeds, and openly declares his submission to Allah. Al-Muyassar: the verse urges calling to Allah.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "041-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Wanaagga iyo xumaantu isku mid ma aha. Nebiga ﷺ waxaa la faray inuu xumaanta qofka ku xumeeyey ku celiyo wanaag, si cadowgu u noqdo saaxiib dhow; al-Mukhtasar wuxuu u qaatay qof kasta oo ku xumeeya.",
+          "after": "Wanaagga iyo xumaantu isku mid ma aha. Nebiga ﷺ waxaa la faray inuu xumaanta qofka ku xumeeyey ku celiyo wanaag, si cadowgu u noqdo saaxiib dhow; al-Mukhtasar wuxuu xukunkaas ku fidiyey qof kasta oo dadka ka mid ah oo ku xumeeya.",
+          "note": "'u qaatay' did not convey that al-Mukhtasar generalised the command (عمّمه) to anyone who wrongs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "041-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Marka Shaydaanku qofka xumaan ku waswaaso, waxaa la faray inuu Alle magangeliyo. al-Sacdi: cadowga aadanaha waxaa lagu celiyaa wanaag, cadowga jinniga ahna magangelinta Alle.",
+          "after": "Marka Shaydaanku qofka xumaan ku waswaaso, waxaa la faray inuu Alle magangeliyo. Al-Sacdi: cadowga aadanaha waxaa lagu celiyaa wanaag, cadowga jinniga ahna magangelinta Alle.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever is prompted to evil by Satan is commanded to take refuge in Allah. al-Sa'di: a human enemy is repelled by kindness, the jinn enemy by seeking refuge.",
+          "after": "Whoever is prompted to evil by Satan is commanded to take refuge in Allah. Al-Sa'di: a human enemy is repelled by kindness, the jinn enemy by seeking refuge.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "041-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofkii camal wanaagsan sameeya, faa'iidadiisu isaga ayay u noqotaa; qofkii xumaan sameeyana dhibkeedu isaga ayuu ku noqdaa. Alle addoomadiisa ma dulmiyo. al-Sacdi: tani waxay ku boorrinaysaa khayrka.",
+          "after": "Qofkii camal wanaagsan sameeya, faa'iidadiisu isaga ayay u noqotaa; qofkii xumaan sameeyana dhibkeedu isaga ayuu ku noqdaa. Alle addoomadiisa ma dulmiyo. Al-Sacdi: tani waxay ku boorrinaysaa khayrka.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever does good, its benefit returns to him, and whoever does evil, its harm is upon him; Allah does not wrong His servants. al-Sa'di: this urges doing good.",
+          "after": "Whoever does good, its benefit returns to him, and whoever does evil, its harm is upon him; Allah does not wrong His servants. Al-Sa'di: this urges doing good.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "041-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "People are forbidden from prostrating to the sun or the moon, since they are created and governed things.",
+          "after": "People are prohibited from prostrating to the sun or the moon, since they are created and governed things.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "041-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "041-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "041-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Gaalada waxaa loo qadaray saaxiibbo shayaadiin ah oo u qurxiyey camalkooda xun, illowsiiyeyna aakhirada. al-Muyassar: shayaadiinta aadanaha iyo jinniga.",
+          "after": "Gaalada waxaa loo qadaray saaxiibbo shayaadiin ah oo u qurxiyey camalkooda xun, illowsiiyeyna aakhirada. Al-Muyassar: shayaadiinta aadanaha iyo jinniga.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The disbelievers were assigned companions from among the devils who made their evil deeds look good and made them forget the Hereafter. al-Muyassar: devils of mankind and jinn.",
+          "after": "The disbelievers were assigned companions from among the devils who made their evil deeds look good and made them forget the Hereafter. Al-Muyassar: devils of mankind and jinn.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "041-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "041-p06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofku kama daalo weydiisashada khayrka, laakiin markii shar gaadho wuu ka quustaa naxariista Alle. al-Muyassar: taasi waxay ka timaaddaa malaha xun ee uu Rabbigiis ka qabo.",
+          "after": "Qofku kama daalo weydiisashada khayrka, laakiin markii shar gaadho wuu ka quustaa naxariista Alle. Al-Muyassar: taasi waxay ka timaaddaa malaha xun ee uu Rabbigiis ka qabo.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "A person never tires of asking for good, yet when harm touches him he despairs of Allah's mercy. al-Muyassar: from a bad opinion of his Lord.",
+          "after": "A person never tires of asking for good, yet when harm touches him he despairs of Allah's mercy. Al-Muyassar: from a bad opinion of his Lord.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

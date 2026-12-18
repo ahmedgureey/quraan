@@ -1,0 +1,128 @@
+{
+  "surah": 77,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "077-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "077-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa Rabbigood ka cabsada oo amarradiisa fuliya, reebabkiisana ka fogaada waxay ku jiraan hadhka iyo ilaha Jannada; sidaas ayaa loogu abaal mariyaa kuwa samaha fala. al-Sacdi: taas ma noqon karto waajibaadka oo la gudo iyo xaaraanta oo laga tago mooyee.",
+          "after": "Kuwa Rabbigood ka cabsada oo amarradiisa fuliya, reebabkiisana ka fogaada waxay ku jiraan hadhka iyo ilaha Jannada; sidaas ayaa loogu abaal mariyaa kuwa samaha fala. Al-Sacdi: taas ma noqon karto waajibaadka oo la gudo iyo xaaraanta oo laga tago mooyee.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Those mindful of their Lord, obeying His commands and avoiding what He forbids, are in the shade and springs of Paradise; so are the good-doers rewarded. al-Sa'di: this comes only by fulfilling obligations and leaving what is forbidden.",
+          "after": "Those mindful of their Lord, obeying His commands and avoiding what He forbids, are in the shade and springs of Paradise; so are the good-doers rewarded. Al-Sa'di: this comes only by fulfilling obligations and leaving what is forbidden.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "077-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Haddii aanay rumaynin Qur'aanka Rabbigood ka soo degay, hadal kale oo ay rumaynayaan ma jiro. al-Muyassar: waa kan wax kasta caddeeya; al-Sacdi: nuurka cad kadib waxaa jira mugdi oo keliya.",
+          "after": "Haddii aanay rumaynin Qur'aanka Rabbigood ka soo degay, hadal kale oo ay rumaynayaan ma jiro. Al-Muyassar: waa kan wax kasta caddeeya; al-Sacdi: nuurka cad kadib waxaa jira mugdi oo keliya.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "If they do not believe in the Quran sent down from their Lord, there is no other discourse they will believe. al-Muyassar: it makes everything clear; al-Sa'di: after the clear light there is only darkness.",
+          "after": "If they do not believe in the Quran sent down from their Lord, there is no other discourse they will believe. Al-Muyassar: it makes everything clear; al-Sa'di: after the clear light there is only darkness.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "077-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Marka beeniyeyaasha lagu yidhaahdo Alle u tukada, ma tukadaan. al-Muyassar: kuma khushuucaan, isla weynidooda ayay ku adkaystaan; al-Sacdi: salaaddu waa cibaadada ugu sharafta badan, maxaa dambi ka weyn diidmadeeda?",
+          "after": "Marka beeniyeyaasha lagu yidhaahdo Alle u tukada, ma tukadaan. Al-Muyassar: kuma khushuucaan, isla weynidooda ayay ku adkaystaan; al-Sacdi: salaaddu waa cibaadada ugu sharafta badan, maxaa dambi ka weyn diidmadeeda?",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "When the deniers are told to pray to Allah, they do not. al-Muyassar: they do not humble themselves but persist in arrogance; al-Sa'di: prayer is the noblest worship, so what crime is greater than refusing it?",
+          "after": "When the deniers are told to pray to Allah, they do not. Al-Muyassar: they do not humble themselves but persist in arrogance; al-Sa'di: prayer is the noblest worship, so what crime is greater than refusing it?",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

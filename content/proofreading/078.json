@@ -1,0 +1,96 @@
+{
+  "surah": 78,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "078-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "078-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Maalintaas way dhacaysaa, shaki kuma jiro; qofkii doona inuu ka badbaado cadaabka Alle, ha u qaato jid xaggiisa ah oo ah camallo wanaagsan oo Rabbigiis raalli geliya ah. al-Sacdi: waa camal iyo hormaris run ah oo uu Maalinta Qiyaamaha ku noqdo.",
+          "after": "Maalintaas way dhacaysaa, shaki kuma jiro; qofkii doona inuu ka badbaado cadaabka Alle, ha u qaato jid xaggiisa ah oo ah camallo wanaagsan oo Rabbigiis raalli geliya. Al-Sacdi: waa camal iyo hormaris run ah oo uu Maalinta Qiyaamaha ku noqdo.",
+          "note": "Stray \"ah\" after the relative verb removed. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "That Day is certain; whoever wishes to be saved from Allah's punishment, let him take a way to Him through good deeds that please his Lord. al-Sa'di: deeds and a sincere footing by which he returns to Him on the Day of Resurrection.",
+          "after": "That Day is certain; whoever wishes to be saved from Allah's punishment, let him take a way to Him through good deeds that please his Lord. Al-Sa'di: deeds and a sincere footing by which he returns to Him on the Day of Resurrection.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "078-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Ehelka Naarta adduunka kama cabsan jirin xisaabta Alle, maxaa yeelay ma rumaysnayn soo noolaynta, aayadahana way beeniyeen. al-Mukhtasar: hadday ka cabsan lahaayeen soo noolaynta, way rumayn lahaayeen oo camal wanaagsan qaban lahaayeen; al-Sacdi: sidaas darteed ayay camalka aakhirada u dayaceen.",
+          "after": "Dadka Naarta adduunka kama cabsan jirin xisaabta Alle, maxaa yeelay ma rumaysnayn soo noolaynta, aayadahana way beeniyeen. Al-Mukhtasar: hadday ka cabsan lahaayeen soo noolaynta, way rumayn lahaayeen oo camal wanaagsan qaban lahaayeen; al-Sacdi: sidaas darteed ayay camalka aakhirada u dayaceen.",
+          "note": "\"Ehelka\" (family) is less clear than \"Dadka\" for أهل النار. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The people of the Fire did not fear Allah's reckoning because they did not believe in resurrection, and they denied the signs. al-Mukhtasar: had they feared resurrection they would have believed and done good; al-Sa'di: so they neglected working for the Hereafter.",
+          "after": "The people of the Fire did not fear Allah's reckoning because they did not believe in resurrection, and they denied the signs. Al-Mukhtasar: had they feared resurrection they would have believed and done good; al-Sa'di: so they neglected working for the Hereafter.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

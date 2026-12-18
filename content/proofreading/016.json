@@ -1,0 +1,320 @@
+{
+  "surah": 16,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "016-overview",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "سورة النحل سورة مكية. تعدّد نعم الله من الأنعام والمطر والزروع والبحر والنحل والعسل ليشكره الناس ويعبدوه وحده، وتبطل الشرك، وتأمر بالعدل والإحسان وإيتاء ذي القربى، والوفاء بالعهد، والدعوة إلى الله بالحكمة والموعظة الحسنة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة النحل سورة مكية. تعدّد نعم الله من الأنعام والمطر والزروع والبحر والنحل والعسل ليشكره الناس ويعبدوه وحده، وتبطل الشرك، وتأمر بالعدل والإحسان وإعطاء ذوي القرابة، والوفاء بالعهد، والدعوة إلى الله بالحكمة والموعظة الحسنة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "Removed the 5-word run of 16:90 (بالعدل والإحسان وإيتاء ذي القربى): إيتاء ذي القربى → إعطاء ذوي القرابة, same meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "016-c01",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "العدل والإحسان وإيتاء ذي القربى",
+          "after": "العدل والإحسان وإعطاء الأقارب",
+          "note": "Removed the 4-word run of 16:90 (والإحسان وإيتاء ذي القربى); same meaning."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "يأمر الله بالعدل بأداء حقوق الله وحقوق العباد، وبالإحسان بما زاد على الواجب، وبإيتاء ذي القربى وصلتهم.",
+          "after": "يأمر الله بالعدل بأداء حقوق الله وحقوق العباد، وبالإحسان بما زاد على الواجب، وبإعطاء الأقارب وصلتهم.",
+          "note": "إيتاء ذي القربى → إعطاء الأقارب, in line with the reworded title."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "016-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la faray in la oofiyo ballan kasta oo lala galo Alle ama dadka. al-Muyassar wuxuu shardi ka dhigay inaanu ka hor imaan Kitaabka iyo Sunnada.",
+          "after": "Waxaa la faray in la oofiyo ballan kasta oo lala galo Alle ama dadka. Al-Muyassar wuxuu shardi ka dhigay inaanu ka hor imaan Kitaabka iyo Sunnada.",
+          "note": "Sentence-initial 'al-Muyassar' capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "016-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Whoever does good, male or female, as a believer, Allah grants a good life and repays them their reward; faith is the condition for deeds to be valid (al-Sa'di).",
+          "after": "Whoever does good, male or female, while being a believer, will be granted a good life by Allah and given their reward; faith is the condition for deeds to be valid (al-Sa'di).",
+          "note": "'Whoever does good ..., Allah grants a good life' left 'whoever' without a role in the sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "016-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "016-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "016-c06",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "أُمر الرسول ﷺ ومن اتبعه بالدعوة إلى سبيل الله بالحكمة والموعظة الحسنة والمجادلة بالتي هي أحسن.",
+          "after": "أُمر الرسول ﷺ ومن اتبعه بدعوة الناس إلى سبيل الله بالحكمة وبالموعظة الحسنة، وبالمجادلة بأحسن طريقة.",
+          "note": "Shortened the verse-like sequence of 16:125 (بالحكمة والموعظة الحسنة والمجادلة بالتي هي أحسن); same three means."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "016-c07",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "إن أردتم معاقبة من اعتدى عليكم فعاقبوا بمثل ما فُعل بكم دون زيادة، ولئن صبرتم لهو خير.",
+          "after": "من أراد أن يعاقب من اعتدى عليه فليعاقبه بمثل ما فُعل به دون زيادة، وصبره خير له.",
+          "note": "Removed the verse run ولئن صبرتم لهو خير and the verse's second-person form; same content and same strength (imperative of equal measure, patience better). The open classification question is untouched."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Whoever seeks to punish someone who wronged them must punish only in equal measure, without exceeding it; yet being patient is better.",
+          "after": "Whoever seeks to punish someone who wronged them must punish only in equal measure, without exceeding it; yet being patient is better for them.",
+          "note": "Follows the reworded Arabic (خير له = better for them)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Open scholar question (Phase 11/12): should 16:126 be presented as a permission limited to equal measure with a recommendation of patience (al-Sa'di, Ibn Kathir) rather than as an explicit command, and should the Uhud occasion be mentioned? Type and strength not changed; only verse wording paraphrased."
+        }
+      ]
+    },
+    {
+      "claimId": "016-p01",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "النهي عن الفحشاء والمنكر والبغي",
+          "after": "النهي عن الفاحشة والمنكر والبغي",
+          "note": "Title repeated 4 words of 16:90 (عن الفحشاء والمنكر والبغي); الفحشاء → الفاحشة (same meaning) breaks the run."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "016-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Breaking oaths after confirming them by swearing by Allah, with Allah made witness, is forbidden.",
+          "after": "Breaking oaths after confirming them by swearing by Allah, with Allah made witness, is prohibited.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "016-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu xarrimay bakhtiga, dhiigga la daadiyey, hilibka doofaarka iyo waxa loo gowracay cid aan Alle ahayn; qofkii qasab ku khasbo isagoo aan doonayn oo aan xadka dhaafin, Alle waa Dambi-dhaafe, Naxariis badan.",
+          "after": "Alle wuxuu xarrimay bakhtiga, dhiigga la daadiyey, hilibka doofaarka iyo waxa loo gowracay cid aan Alle ahayn; qofkii baahi ku qasabto inuu wax ka mid ah cuno, isagoo aan ula kac doonayn oo aan dhaafin xaddiga baahida, Alle wuu u dambi dhaafayaa oo u naxariisanayaa.",
+          "note": "'qasab ku khasbo' was redundant; follows the reworded Arabic (أكل شيء منها، قدر الحاجة)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "حرّم الله الميتة والدم المسفوح ولحم الخنزير وما ذُبح لغير الله، فمن اضطر غير باغ ولا عاد فإن الله غفور رحيم.",
+          "after": "حرّم الله الميتة والدم المسفوح ولحم الخنزير وما ذُبح لغير الله، ومن اضطر إلى أكل شيء منها دون أن يقصد ذلك ولا يتجاوز قدر الحاجة فإن الله يغفر له ويرحمه.",
+          "note": "Removed the run فمن اضطر غير باغ ولا عاد فإن الله غفور رحيم; the condition (no wilful seeking, no exceeding need, per the existing so/en) and Allah's forgiveness and mercy are kept."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Allah has forbidden carrion, poured-out blood, pork, and what is slaughtered for other than Allah; whoever is forced by necessity, without wilfully seeking it or going beyond the limit, Allah is Forgiving, Merciful.",
+          "after": "Allah has forbidden carrion, poured-out blood, pork, and what is slaughtered for other than Allah; whoever is forced by necessity to eat some of it, without wilfully seeking it or going beyond what is needed, Allah forgives and shows mercy to them.",
+          "note": "Follows the reworded Arabic; 'whoever ..., Allah is Forgiving' left 'whoever' without a role in the sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "016-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Hadalkan waxaa loo jeediyay mushrikiinta: yeyan wax ku tilmaamin xalaal ama xaaraan been ay Alle u nisbeynayaan. al-Sacdi wuxuu ka dhigay mid guud: qofna yuusan iska xalaalayn ama iska xaaraamayn. Qofkii Alle been ku sheega khayr ma gaadho.",
+          "after": "Hadalkan waxaa loo jeediyay mushrikiinta: yeyan wax ku tilmaamin xalaal ama xaaraan been ay Alle u nisbeynayaan. Al-Sacdi wuxuu ka dhigay mid guud: qofna yuusan iska xalaalayn ama iska xaaraamayn. Qofkii Alle been ku sheega khayr ma gaadho.",
+          "note": "Sentence-initial 'al-Sacdi' capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

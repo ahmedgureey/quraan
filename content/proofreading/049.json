@@ -1,0 +1,492 @@
+{
+  "surah": 49,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "049-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Al-Hujurat is a Madinan Surah. It teaches believers proper conduct towards Allah and His Messenger ﷺ, verifying news brought by a wrongdoer, reconciling believers who fight, and the brotherhood of faith. It forbids mockery, fault-finding, offensive nicknames, suspicion, spying and backbiting, and makes clear that honour with Allah lies in mindfulness of Allah (taqwa). The selected teachings are not a complete list.",
+          "after": "Al-Hujurat is a Madinan Surah. It teaches believers proper conduct towards Allah and His Messenger ﷺ, verifying news brought by a wrongdoer, reconciling believers who fight, and the brotherhood of faith. It prohibits mockery, fault-finding, offensive nicknames, suspicion, spying and backbiting, and makes clear that honour with Allah lies in mindfulness of Allah (taqwa). The selected teachings are not a complete list.",
+          "note": "Arabic تنهى → \"prohibits\" (glossary §5)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "049-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "049-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray in marka qof faasiq ahi war u keeno ay hubiyaan runtiisa ka hor intaanay rumaysan, si aanay dad aan dembi lahayn wax ugu gaysan oo kadib u qoomamayn. al-Muyassar: iyo ka hor intaanay gudbin.",
+          "after": "Mu'miniinta waxaa la faray in marka qof faasiq ahi war u keeno ay hubiyaan runtiisa ka hor intaanay rumaysan, si aanay dad aan dembi lahayn wax ugu gaysan oo kadib u qoomamayn. Al-Muyassar: iyo ka hor intaanay gudbin.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded, when a wrongdoer brings them news, to verify it before believing it, lest they harm innocent people and come to regret it. al-Muyassar adds: and before passing it on.",
+          "after": "Believers are commanded, when a wrongdoer brings them news, to verify it before believing it, lest they harm innocent people and come to regret it. Al-Muyassar adds: and before passing it on.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray in marka qof faasiq ahi war u keeno ay hubiyaan runtiisa ka hor intaanay rumaysan, si aanay dad aan dembi lahayn wax ugu gaysan oo kadib u qoomamayn. Al-Muyassar: iyo ka hor intaanay gudbin.",
+          "after": "Mu'miniinta waxaa la faray in marka qof faasiq ahi war u keeno ay hubiyaan runtiisa ka hor intaanay rumaysan, si aanay dad aan dambi lahayn wax ugu gaysan oo kadib u qoomamayn. Al-Muyassar: iyo ka hor intaanay gudbin.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "049-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "049-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "049-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniintu waa walaalo diinta ah; walaalnimadaasi waxay keenaysaa in dhexdooda la heshiisiiyo. al-Sacdi: waxay waajib ka dhigaysaa inuu walaalkiis u jeclaado waxa uu naftiisa u jecel yahay.",
+          "after": "Mu'miniintu waa walaalo diinta ah; walaalnimadaasi waxay keenaysaa in dhexdooda la heshiisiiyo. Al-Sacdi: waxay waajib ka dhigaysaa inuu walaalkiis u jeclaado waxa uu naftiisa u jecel yahay.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are brothers in faith, and this brotherhood requires making peace between them. al-Sa'di: it requires loving for one's brother what one loves for oneself.",
+          "after": "Believers are brothers in faith, and this brotherhood requires making peace between them. Al-Sa'di: it requires loving for one's brother what one loves for oneself.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "049-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "049-c07",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Toobadda dembiyada carrabka",
+          "after": "Toobadda dambiyada carrabka",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "049-c08",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la baray inay Nebiga ﷺ kula hadlaan codkooda oo hoos u dhigan, xushmad iyo debecsanaan. al-Mukhtasar: lagama yeedho magaciisa ee waxaa lagu yeedhaa nebinimada iyo risaaladda.",
+          "after": "Mu'miniinta waxaa la baray inay Nebiga ﷺ kula hadlaan codkooda oo hoos u dhigan, xushmad iyo debecsanaan. Al-Mukhtasar: lagama yeedho magaciisa ee waxaa lagu yeedhaa nebinimada iyo risaaladda.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are taught to address the Prophet ﷺ with lowered voices, respect and gentleness. al-Mukhtasar: call him by his prophethood and messengership, not by his name.",
+          "after": "Believers are taught to address the Prophet ﷺ with lowered voices, respect and gentleness. Al-Mukhtasar: call him by his prophethood and messengership, not by his name.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "049-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "النهي عن التقدم بين يدي الله ورسوله",
+          "after": "النهي عن التقدم على الله ورسوله",
+          "note": "verse_overlap: 4-word run of verse wording (بين يدي الله ورسوله); rephrased as التقدم على الله ورسوله with the same meaning."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "نُهي المؤمنون عن التقدم بين يدي الله ورسوله بقول أو فعل، وقال الميسر: فيه تحذير من الابتداع في الدين.",
+          "after": "نُهي المؤمنون عن أن يتقدموا على الله ورسوله بقول أو فعل، وقال الميسر: فيه تحذير من الابتداع في الدين.",
+          "note": "verse_overlap: 4-word run of verse wording; rephrased with the same meaning."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa laga reebay inay hadal ama fal ka horumaraan Alle iyo Rasuulkiisa. al-Muyassar: tani waa digniin ka dhan ah in diinta wax cusub lagu soo kordhiyo.",
+          "after": "Mu'miniinta waxaa laga reebay inay hadal ama fal ka horumaraan Alle iyo Rasuulkiisa. Al-Muyassar: tani waa digniin ka dhan ah in diinta wax cusub lagu soo kordhiyo.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are forbidden from putting themselves before Allah and His Messenger in word or deed. al-Muyassar: this warns against innovating in the religion.",
+          "after": "Believers are forbidden from putting themselves before Allah and His Messenger in word or deed. Al-Muyassar: this warns against innovating in the religion.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "049-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "049-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "049-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa laga reebay inay isceebeeyaan iyo inay ugu yeedhaan naanays uu qofku neceb yahay; al-Mukhtasar: walaalahaa waa sidii naftaada oo kale.",
+          "after": "Mu'miniinta waxaa laga reebay inay isceebeeyaan iyo inay ugu yeedhaan naanays uu qofku neceb yahay. al-Mukhtasar: walaalihiin waa sidii naftiinna oo kale.",
+          "note": "Arabic أنفسكم is plural (\"yourselves\"); Somali had singular \"naftaada\". Semicolon before the attribution replaced by a full stop."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa laga reebay inay isceebeeyaan iyo inay ugu yeedhaan naanays uu qofku neceb yahay. al-Mukhtasar: walaalihiin waa sidii naftiinna oo kale.",
+          "after": "Mu'miniinta waxaa laga reebay inay isceebeeyaan iyo inay ugu yeedhaan naanays uu qofku neceb yahay. Al-Mukhtasar: walaalihiin waa sidii naftiinna oo kale.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are forbidden from finding fault with one another and from calling one another by nicknames they dislike. al-Mukhtasar: your brothers are like yourselves.",
+          "after": "Believers are forbidden from finding fault with one another and from calling one another by nicknames they dislike. Al-Mukhtasar: your brothers are like yourselves.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "049-p05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay ka fogaadaan mala badan oo aan sabab lahayn, maadaama malaha qaarkiis dembi yahay. al-Muyassar: malaha xun ee mu'miniinta.",
+          "after": "Mu'miniinta waxaa la faray inay ka fogaadaan mala badan oo aan sabab lahayn, maadaama malaha qaarkiis dembi yahay. Al-Muyassar: malaha xun ee mu'miniinta.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to avoid much suspicion that has no basis, for some suspicion is sin. al-Muyassar: suspicion of evil about believers.",
+          "after": "Believers are commanded to avoid much suspicion that has no basis, for some suspicion is sin. Al-Muyassar: suspicion of evil about believers.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay ka fogaadaan mala badan oo aan sabab lahayn, maadaama malaha qaarkiis dembi yahay. Al-Muyassar: malaha xun ee mu'miniinta.",
+          "after": "Mu'miniinta waxaa la faray inay ka fogaadaan mala badan oo aan sabab lahayn, maadaama malaha qaarkiis dambi yahay. Al-Muyassar: malaha xun ee mu'miniinta.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "049-p06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "049-p07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Believers are forbidden from mentioning their brother in his absence with what he dislikes. It is likened to eating his dead flesh, and they are commanded to detest it.",
+          "after": "Believers are forbidden from mentioning their brother in his absence with what he dislikes. It is likened to eating his flesh when he is dead, and they are commanded to detest it.",
+          "note": "\"eating his dead flesh\" is misleading; the likeness is eating the brother's flesh when he is dead."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "049-p08",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Since all people share one origin, al-Mukhtasar draws the lesson that none should boast over another in lineage. al-Muyassar: there is no superiority in lineage.",
+          "after": "Since all people share one origin, al-Mukhtasar draws the lesson that none should boast over another in lineage. Al-Muyassar: there is no superiority in lineage.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "049-p09",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was commanded to answer the Bedouins who claimed complete faith that they should only say they had entered Islam, since faith had not yet entered their hearts. al-Muyassar: the verse rebukes anyone who displays faith while his deeds testify otherwise.",
+          "after": "The Prophet ﷺ was commanded to answer the desert Arabs who claimed complete faith that they should only say they had entered Islam, since faith had not yet entered their hearts. al-Muyassar: the verse rebukes anyone who displays faith while his deeds testify otherwise.",
+          "note": "الأعراب rendered \"desert Arabs\" as elsewhere in the Surahs (048), not \"Bedouins\"."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ugu jawaabo Carabtii baadiyaha ee sheegtay iimaan dhammaystiran inay ku ekaadaan inay yidhaahdaan waxay galeen Islaamka, maadaama iimaanku aanu weli qalbigooda gelin. al-Muyassar: aayaddu waxay canaanaysaa qofkii iimaan muujiya iyadoo camalkiisu ka marag kacayo.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ugu jawaabo Carabtii baadiyaha ee sheegtay iimaan dhammaystiran inay ku ekaadaan inay yidhaahdaan waxay galeen Islaamka, maadaama iimaanku aanu weli qalbigooda gelin. Al-Muyassar: aayaddu waxay canaanaysaa qofkii iimaan muujiya iyadoo camalkiisu ka marag kacayo.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was commanded to answer the desert Arabs who claimed complete faith that they should only say they had entered Islam, since faith had not yet entered their hearts. al-Muyassar: the verse rebukes anyone who displays faith while his deeds testify otherwise.",
+          "after": "The Prophet ﷺ was commanded to answer the desert Arabs who claimed complete faith that they should only say they had entered Islam, since faith had not yet entered their hearts. Al-Muyassar: the verse rebukes anyone who displays faith while his deeds testify otherwise.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

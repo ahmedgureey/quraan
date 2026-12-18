@@ -1,0 +1,350 @@
+{
+  "surah": 5,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "005-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "005-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay dhammaystiraan ballan kasta oo u dhexeeya iyaga iyo Alle, iyo kuwa u dhexeeya iyaga iyo dadka.",
+          "after": "Mu'miniinta waxaa la faray inay oofiyaan ballan kasta oo u dhexeeya iyaga iyo Alle, iyo kuwa u dhexeeya iyaga iyo dadka.",
+          "note": "\"dhammaystiraan\" (complete) → \"oofiyaan\" (fulfil), the usual Somali verb for keeping a covenant, as in the overview."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "005-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "005-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "005-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Caddaalad xataa qofka aad necebtahay",
+          "after": "Caddaalad xataa qofka aad neceb tahay",
+          "note": "\"necebtahay\" → \"neceb tahay\" (standard spelling)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay Alle dartiis u taagnaadaan oo si caddaalad ah u markhaati furaan; nacaybka qoom kale yaanu ku riixin caddaalad-darro, maxaa yeelay caddaaladdu waxay u dhowdahay taqwada.",
+          "after": "Mu'miniinta waxaa la faray inay Alle dartiis u taagnaadaan oo si caddaalad ah u markhaati furaan; nacaybka qoom kale yaanu ku riixin caddaalad-darro, maxaa yeelay caddaaladdu waxay u dhow tahay taqwada.",
+          "note": "\"u dhowdahay\" → \"u dhow tahay\"."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "005-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "005-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "005-c07",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "كفارة اليمين المعقودة إذا حُنث فيها إطعام عشرة مساكين أو كسوتهم أو تحرير رقبة، فمن لم يجد فصيام ثلاثة أيام، ولا مؤاخذة باللغو.",
+          "after": "كفارة اليمين المعقودة إذا حُنث فيها: إطعام عشرة مساكين، أو كسوتهم، أو عتق رقبة، ومن عجز عن ذلك صام ثلاثة أيام، ولا مؤاخذة على يمين اللغو.",
+          "note": "Two runs of verse wording (أو كسوتهم أو تحرير رقبة؛ فمن لم يجد فصيام ثلاثة أيام) rephrased; same options, same order and same condition."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Dhaarta la ula jeedo ee la jebiyo waxaa kafaaro u ah quudinta toban masaakiin, ama dharkooda, ama xorayn addoon; haddii aan la helin, saddex maalmood ayaa la soomaa. Dhaarta aan loola jeedin laguma xisaabiyo.",
+          "after": "Dhaarta la ula jeedo ee la jebiyo waxaa kafaaro u ah quudinta toban masaakiin, ama dhar siintooda, ama xorayn addoon; haddii aan la helin, saddex maalmood ayaa la soomaa. Dhaarta aan loola jeedin laguma xisaabiyo.",
+          "note": "\"dharkooda\" (their clothes) → \"dhar siintooda\" (clothing them), Arabic كسوتهم."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "005-c08",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "Reforming oneself, while enjoining good",
+          "after": "Reforming oneself while enjoining what is right",
+          "note": "Glossary G70 wording; stray comma removed."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to reform themselves; those who stray cannot harm them if they are guided — and being guided includes enjoining good and forbidding evil.",
+          "after": "Believers are commanded to reform themselves; those who stray cannot harm them if they are guided — and being guided includes enjoining what is right and forbidding what is wrong.",
+          "note": "Glossary G70 wording for الأمر بالمعروف والنهي عن المنكر."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay naftooda hagaajiyaan; qofka lumay ma dhibi karo haddii ay hanuunsan yihiin — hanuunkaasna waxaa ka mid ah faridda wanaagga iyo reebidda xumaanta.",
+          "after": "Mu'miniinta waxaa la faray inay naftooda hagaajiyaan; qofka lumay ma dhibi karo iyaga haddii ay hanuunsan yihiin — hanuunkaasna waxaa ka mid ah faridda wanaagga iyo reebidda xumaanta.",
+          "note": "Object of \"dhibi\" was missing."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "005-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "005-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Allah has forbidden carrion, flowing blood, pork, what is slaughtered in another name than Allah's, and animals killed by strangling, a blow, a fall, goring or a wild beast — unless slaughtered while alive.",
+          "after": "Allah has forbidden carrion, flowing blood, pork, what is slaughtered in a name other than Allah's, and animals killed by strangling, a blow, a fall, goring or a wild beast — unless slaughtered while alive.",
+          "note": "Idiomatic word order."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "005-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Digniin: dilka naf aan xaq ahayn",
+          "after": "Digniin: dilka naf si xaq darro ah",
+          "note": "\"naf aan xaq ahayn\" said \"a soul that is not right\"; Arabic بغير حق qualifies the killing."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "005-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "major",
+          "before": "Reebista in Yahuudda iyo Nasaarada laga dhigto awliyo",
+          "after": "Reebista in Yahuudda iyo Nasaarada laga dhigto xulafo",
+          "note": "Somali \"awliyo\" usually means saints; أولياء here means allies."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "major",
+          "before": "Mu'miniinta waxaa laga reebay inay Yahuudda iyo Nasaarada ka dhigtaan awliyo iyo xulafo ay u gargaaraan; al-Muyassar wuxuu reebkan ku xaddiday in loo gargaaro iyaga oo ka dhan ah mu'miniinta.",
+          "after": "Mu'miniinta waxaa laga reebay inay Yahuudda iyo Nasaarada ka dhigtaan saaxiibo iyo xulafo ay u gargaaraan; al-Muyassar wuxuu reebkan ku xaddiday in loo gargaaro iyaga oo ka dhan ah mu'miniinta.",
+          "note": "Somali \"awliyo\" usually means saints; أولياء وحلفاء = allies and confederates."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "005-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "005-p06",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "الخمر والميسر والأنصاب والأزلام رجس من عمل الشيطان فاجتنبوه، يريد به الشيطان العداوة والصد عن ذكر الله وعن الصلاة.",
+          "after": "وصف الله الخمر والميسر والأنصاب والأزلام بأنها رجس من صنيع الشيطان، وأمر باجتنابها، فالشيطان يريد بها العداوة وصدّ الناس عن ذكر الله والصلاة.",
+          "note": "Runs of verse wording (… رجس من عمل الشيطان فاجتنبوه؛ عن ذكر الله وعن الصلاة) rephrased in reported speech; the command to avoid them is kept. The four names remain (fixed term)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "ar",
+          "field": "title",
+          "note": "The four-word list الخمر والميسر والأنصاب والأزلام (title and explanation) is kept: it is the fixed names of the four forbidden things and cannot be paraphrased. verse_overlap still reports it."
+        }
+      ]
+    },
+    {
+      "claimId": "005-p07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

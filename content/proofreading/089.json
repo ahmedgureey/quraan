@@ -1,0 +1,224 @@
+{
+  "surah": 89,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "089-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar",
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Fajr waa suurad Makki ah. Waxay ku dhaartaa waaberiga iyo tobanka habeen, waxayna xusaysaa halaaggii Caad, Thamuud iyo Fircoon. Waxay caddaynaysaa in hodantinimada iyo faqriguba yihiin imtixaan ee aanay ahayn sharaf iyo sharaf-dhac, waxayna canaanaysaa kuwa aan sharfin agoonta, aan isu boorrin quudinta miskiinka, cuna xuquuqda dadka, oo hantida aad u jecel. Waxay ku dhammaanaysaa nafta xasilloon ee lagu soo dhaweeyo Jannada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Fajr waa suurad Makki ah. Waxay ku dhaartaa waaberiga iyo tobanka habeen, waxayna xusaysaa halaaggii Caad, Thamuud iyo Fircoon. Waxay caddaynaysaa in hodantinimada iyo faqriguba yihiin imtixaan, oo aanay ahayn sharaf iyo sharaf-dhac, waxayna canaanaysaa kuwa aan sharfin agoonta, aan isu boorrin quudinta miskiinka, cuna xuquuqda dadka, oo hantida aad u jecel. Waxay ku dhammaanaysaa nafta xasilloon ee lagu soo dhaweeyo Jannada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "\"ee\" cannot link these clauses; \"oo\" with a comma."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "089-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Bini-aadamku marka la nimceeyo wuxuu u maleeyaa inay tahay sharaf uu Alle u leeyahay, marka rizqiga laga cidhiidhiyana inay tahay sharaf-dhac; arrinku sidaas ma aha. al-Sacdi: hodantinimada iyo faqriga waa imtixaan Alle ku imtixaamo addoomihiisa si uu u arko cidda ku shukrida iyo cidda ku samirta; al-Muyassar: sharaftu waa adeecidda Alle, sharaf-dhacuna waa caasinimadiisa.",
+          "after": "Bini-aadamku marka la nimceeyo wuxuu u maleeyaa inay tahay sharaf Alle siiyey, marka rizqiga laga cidhiidhiyana inay tahay sharaf-dhac; arrinku sidaas ma aha. Al-Sacdi: hodantinimada iyo faqriga waa imtixaan Alle ku imtixaamo addoomihiisa si uu u arko cidda ku shukrida iyo cidda ku samirta; al-Muyassar: sharaftu waa adeecidda Alle, sharaf-dhacuna waa caasinimadiisa.",
+          "note": "\"sharaf uu Alle u leeyahay\" was unclear; Arabic: an honour from Allah. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Man thinks that favour is Allah honouring him and restricted provision is Allah humiliating him; it is not so. al-Sa'di: wealth and poverty are a test from Allah to see who is grateful and who is patient; al-Muyassar: honour is in obeying Allah and humiliation in disobeying Him.",
+          "after": "Man thinks that favour is Allah honouring him and restricted provision is Allah humiliating him; it is not so. Al-Sa'di: wealth and poverty are a test from Allah to see who is grateful and who is patient; al-Muyassar: honour is in obeying Allah and humiliation in disobeying Him.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "089-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nafta mu'minka ah ee ku xasilloon iimaanka iyo camalka wanaagsan, geerida iyo Maalinta Qiyaamaha waxaa lagu odhan doonaa inay Rabbigeed ku noqoto iyadoo ku raalli ah abaalgudkiisa, Alle-na uu ka raalli yahay. al-Muyassar iyo al-Sacdi: waa ku xasilloon xuska Alle.",
+          "after": "Nafta mu'minka ah ee ku xasilloon iimaanka iyo camalka wanaagsan, geerida iyo Maalinta Qiyaamaha waxaa lagu odhan doonaa inay Rabbigeed ku noqoto iyadoo ku raalli ah abaalgudkiisa, Allena uu ka raalli yahay. Al-Muyassar iyo al-Sacdi: waa tan ku xasilloon xuska Alle.",
+          "note": "\"Alle-na\" is not standard spelling; missing \"tan\" (the one that). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The believer's soul, at peace with faith and good deeds, will be told at death and on the Day of Resurrection to return to its Lord, pleased with His reward, with Allah pleased with it. al-Muyassar and al-Sa'di: at peace with the remembrance of Allah.",
+          "after": "The believer's soul, at peace with faith and good deeds, will be told at death and on the Day of Resurrection to return to its Lord, pleased with His reward, with Allah pleased with it. Al-Muyassar and al-Sa'di: at peace with the remembrance of Allah.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "089-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la canaanay kuwa aan agoonta ka sharfin rizqiga Alle siiyey, oo aan dadka kale ku boorrin quudinta miskiinka aan haysan wax uu ku noolaado. al-Sacdi: taasi waxay ka timaaddaa bakhaylnimada adduunka iyo jacaylkiisa daran.",
+          "after": "Waxaa la canaanay kuwa aan agoonta ka sharfin rizqiga Alle siiyey, oo aan dadka kale ku boorrin quudinta miskiinka aan haysan wax uu ku noolaado. Al-Sacdi: taasi waxay ka timaaddaa bakhaylnimada adduunka iyo jacaylkiisa daran.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Warning against not honouring the orphan and not urging feeding the poor",
+          "after": "Warning against not honouring the orphan and not urging others to feed the poor",
+          "note": "Clumsy gerund chain; the Arabic الحض means urging others."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Those who do not honour the orphan from what Allah gave them, and do not urge others to feed the poor who lack food, are censured. al-Sa'di: this comes from avarice and a strong love of the world.",
+          "after": "Those who do not honour the orphan from what Allah gave them, and do not urge others to feed the poor who lack food, are censured. Al-Sa'di: this comes from avarice and a strong love of the world.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "089-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "readability",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la canaanay kuwa si xad dhaaf ah u cuna xuquuqda dadka itaalka daran, iyagoon eegin xalaasha. al-Mukhtasar: haweenka iyo agoonta; al-Muyassar: xuquuqda dadka kale ee dhaxalka; al-Sacdi: hantida laga tegey oo dhan bay cunaan.",
+          "after": "Waxaa la canaanay kuwa si xad dhaaf ah u cuna xuquuqda dadka itaalka daran, iyagoo aan eegin inay xalaal tahay iyo in kale. Al-Mukhtasar: haweenka iyo agoonta; al-Muyassar: xuquuqda dadka kale ee dhaxalka; al-Sacdi: hantida laga tegey oo dhan bay cunaan.",
+          "note": "\"without regard to what is lawful\" made clear. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Those who greedily devour the rights of the weak without regard to what is lawful are censured. al-Mukhtasar: of women and orphans; al-Muyassar: others' rights in inheritance; al-Sa'di: they consume inherited wealth entirely.",
+          "after": "Those who greedily devour the rights of the weak without regard to what is lawful are censured. Al-Mukhtasar: of women and orphans; al-Muyassar: others' rights in inheritance; al-Sa'di: they consume inherited wealth entirely.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "089-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la canaanay jacaylka badan ee hantida, kaas oo keena in laga bakhaylo bixinteeda jidka Alle. al-Sacdi: waa jacayl badan oo adag, sida doorbidka adduunka.",
+          "after": "Waxaa la canaanay jacaylka badan ee hantida, kaas oo keena in laga bakhaylo bixinteeda jidka Alle. Al-Sacdi: waa jacayl badan oo adag, sida doorbidka adduunka.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Loving wealth intensely, which leads to withholding it from Allah's cause, is censured. al-Sa'di: a great and strong love, like preferring this world.",
+          "after": "Loving wealth intensely, which leads to withholding it from Allah's cause, is censured. Al-Sa'di: a great and strong love, like preferring this world.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

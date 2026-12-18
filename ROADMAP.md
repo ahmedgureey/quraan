@@ -246,7 +246,16 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Deliverables: TRANSLATION_REPORT.md, TRANSLATION_VERIFICATION_MATRIX.md, TRANSLATION_ISSUES_LOG.md, MULTILINGUAL_GLOSSARY.md, TRANSLATION_REVIEW_GUIDELINES.md, `content/translation/`, `reports/translation/`.
 - **Not done:** native-speaker language review, meaning review and approval (B-01); Arabic verse-wording fixes; on-device tests.
 
-## Phase 13 — NOT authorized (requires owner approval)
+## Phase 13 — Multilingual Proofreading & Linguistic QA ✅ AI-assisted proofreading done (2026-12-18); human language and meaning review NOT done
+
+**Actual status:** see LANGUAGE_QUALITY_REPORT.md.
+- Proofreading records `content/proofreading/NNN.json` (before and after of every edit, status per track, findings); `scripts/proofreading.dart` (generator and `--check`); new TEXT_INTEGRITY (control and zero-width characters) and TEXT_TYPOGRAPHY checks.
+- All 986 claims proofread by AI in so/ar/en: 1,369 edits (so 636, ar 217, en 516). Arabic verse wording rewritten (134 edits; `verse_overlap` now finds only the fixed list in 005-p06). Open: 23 linguistic, 1 semantic, 46 religious findings. Proofreading tracks are `corrected` (AI); language review and meaning review are `pending` in all 114.
+- Arabic RTL checked in the app (dark, 320 dp, 160%); one line-break problem with numeric ranges fixed in the text.
+- Deliverables: LANGUAGE_QUALITY_REPORT.md, SOMALI/ARABIC/ENGLISH_PROOFREADING_REPORT.md, CROSS_LANGUAGE_CONSISTENCY_REPORT.md, LANGUAGE_CORRECTIONS_LOG.md, `reports/proofreading/`.
+- **Not done:** qualified native-speaker and Arabic editor review, scholar meaning review (B-01), on-device tests.
+
+## Phase 14 — NOT authorized (requires owner approval)
 
 ### Phase 5b — Full Search (owner: Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.

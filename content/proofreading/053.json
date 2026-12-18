@@ -1,0 +1,286 @@
+{
+  "surah": 53,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "053-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Suuradda An-Najm waa suurad Makki ah. Waxay caddaynaysaa in waxyiga Nebiga ﷺ uu xaq yahay, waxayna buriyaysaa sanamyada iyo sheegashada in malaa'igtu yihiin dumar. Waxay tilmaamaysaa kuwa wanaagga fala ee ka fogaada dembiyada waaweyn, mabda'a ah in qofka loo abaal mariyo camalkiisa oo keliya, iyo ummadihii la halaagay. Waxay ku dhammaanaysaa amar sujuud iyo cibaado Alle keligiis ah. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda An-Najm waa suurad Makki ah. Waxay caddaynaysaa in waxyiga Nebiga ﷺ uu xaq yahay, waxayna buriyaysaa sanamyada iyo sheegashada in malaa'igtu yihiin dumar. Waxay tilmaamaysaa kuwa wanaagga fala ee ka fogaada dambiyada waaweyn, mabda'a ah in qofka loo abaal mariyo camalkiisa oo keliya, iyo ummadihii la halaagay. Waxay ku dhammaanaysaa amar sujuud iyo cibaado Alle keligiis ah. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "053-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa la faray inay Alle keligiis u sujuudaan, cibaadadana isaga keliya u daacadeeyaan. al-Sacdi: sujuudda ayaa gaar loo sheegay maadaama ay tahay xaaladda ugu weyn ee addoonku isku hoosaysiiyo.",
+          "after": "Dadka waxaa la faray inay Alle keligiis u sujuudaan, cibaadadana isaga keliya u daacadeeyaan. Al-Sacdi: sujuudda ayaa gaar loo sheegay maadaama ay tahay xaaladda ugu weyn ee addoonku isku hoosaysiiyo.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "People are commanded to prostrate to Allah alone and make their worship sincerely His. al-Sa'di: prostration is named specifically because it is the greatest state of a servant's humility.",
+          "after": "People are commanded to prostrate to Allah alone and make their worship sincerely His. Al-Sa'di: prostration is named specifically because it is the greatest state of a servant's humility.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "053-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "وُصف المحسنون بأنهم يبتعدون عن كبائر الذنوب وقبائح المعاصي إلا صغائر الذنوب، ومغفرة الله واسعة، قال المختصر: الصغائر تغفر بترك الكبائر والإكثار من الطاعات، وقال الميسر: هي الصغائر التي لا يصر عليها صاحبها.",
+          "after": "وُصف المحسنون بأنهم يبتعدون عن كبائر الذنوب وقبائح المعاصي إلا صغائر الذنوب، ومغفرة الله واسعة. قال المختصر: الصغائر تغفر بترك الكبائر والإكثار من الطاعات، وقال الميسر: هي الصغائر التي لا يصر عليها صاحبها.",
+          "note": "Long run-on sentence; split before the attributions."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Kuwa wanaagga fala waxaa lagu tilmaamay inay ka fogaadaan dembiyada waaweyn iyo xumaanta foosha xun, marka laga reebo dembiyada yaryar; dambi-dhaafka Alle waa ballaadhan yahay. al-Mukhtasar: dembiyada yaryar waxaa lagu dhaafaa ka fogaanshaha kuwa waaweyn iyo adeec badan; al-Muyassar: waa kuwa aan lagu adkaysan.",
+          "after": "Kuwa wanaagga fala waxaa lagu tilmaamay inay ka fogaadaan dembiyada waaweyn iyo xumaanta foosha xun, marka laga reebo dembiyada yaryar; dambi-dhaafka Alle wuu ballaadhan yahay. al-Mukhtasar: dembiyada yaryar waxaa lagu dhaafaa ka fogaanshaha kuwa waaweyn iyo adeec badan; al-Muyassar: waa kuwa aan lagu adkaysan.",
+          "note": "\"waa ballaadhan yahay\" mixed waa with the verb yahay; corrected to \"wuu ballaadhan yahay\"."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa wanaagga fala waxaa lagu tilmaamay inay ka fogaadaan dembiyada waaweyn iyo xumaanta foosha xun, marka laga reebo dembiyada yaryar; dambi-dhaafka Alle wuu ballaadhan yahay. al-Mukhtasar: dembiyada yaryar waxaa lagu dhaafaa ka fogaanshaha kuwa waaweyn iyo adeec badan; al-Muyassar: waa kuwa aan lagu adkaysan.",
+          "after": "Kuwa wanaagga fala waxaa lagu tilmaamay inay ka fogaadaan dembiyada waaweyn iyo xumaanta foosha xun, marka laga reebo dembiyada yaryar; dambi-dhaafka Alle wuu ballaadhan yahay. Al-Mukhtasar: dembiyada yaryar waxaa lagu dhaafaa ka fogaanshaha kuwa waaweyn iyo adeec badan; al-Muyassar: waa kuwa aan lagu adkaysan.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The doers of good are described as keeping away from major sins and shameful deeds, apart from minor faults, and Allah's forgiveness is vast. al-Mukhtasar: minor sins are forgiven by avoiding major ones and doing many acts of obedience; al-Muyassar: they are minor sins not persisted in.",
+          "after": "The doers of good are described as keeping away from major sins and shameful deeds, apart from minor faults, and Allah's forgiveness is vast. Al-Mukhtasar: minor sins are forgiven by avoiding major ones and doing many acts of obedience; al-Muyassar: they are minor sins not persisted in.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Ka fogaanshaha dembiyada waaweyn iyo foolxumooyinka",
+          "after": "Ka fogaanshaha dambiyada waaweyn iyo foolxumooyinka",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Kuwa wanaagga fala waxaa lagu tilmaamay inay ka fogaadaan dembiyada waaweyn iyo xumaanta foosha xun, marka laga reebo dembiyada yaryar; dambi-dhaafka Alle wuu ballaadhan yahay. Al-Mukhtasar: dembiyada yaryar waxaa lagu dhaafaa ka fogaanshaha kuwa waaweyn iyo adeec badan; al-Muyassar: waa kuwa aan lagu adkaysan.",
+          "after": "Kuwa wanaagga fala waxaa lagu tilmaamay inay ka fogaadaan dambiyada waaweyn iyo xumaanta foosha xun, marka laga reebo dambiyada yaryar; dambi-dhaafka Alle wuu ballaadhan yahay. Al-Mukhtasar: dambiyada yaryar waxaa lagu dhaafaa ka fogaanshaha kuwa waaweyn iyo adeec badan; al-Muyassar: waa kuwa aan lagu adkaysan.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "053-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofna dembi qof kale ma qaado, aadanahana wuxuu leeyahay ajarka camalka uu sameeyey. al-Sacdi: qof kastaa camalkiisa wanaagsan iyo kan xun ayuu leeyahay.",
+          "after": "Qofna dembi qof kale ma qaado, aadanahana wuxuu leeyahay ajarka camalka uu sameeyey. Al-Sacdi: qof kastaa camalkiisa wanaagsan iyo kan xun ayuu leeyahay.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "No one carries the sins of another, and a person has only the reward of what he did. al-Sa'di: every doer has his own good and bad deeds.",
+          "after": "No one carries the sins of another, and a person has only the reward of what he did. Al-Sa'di: every doer has his own good and bad deeds.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Qofna dembi qof kale ma qaado, aadanahana wuxuu leeyahay ajarka camalka uu sameeyey. Al-Sacdi: qof kastaa camalkiisa wanaagsan iyo kan xun ayuu leeyahay.",
+          "after": "Qofna dambi qof kale ma qaado, aadanahana wuxuu leeyahay ajarka camalka uu sameeyey. Al-Sacdi: qof kastaa camalkiisa wanaagsan iyo kan xun ayuu leeyahay.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Open scholar question (OPEN_QUESTIONS 053-c03): Ibn Kathir (53:39) reports that al-Shafi'i derived from this verse that the reward of recitation does not reach the dead, while supplication and charity do by consensus. Should the item mention that the question of deeds benefiting the deceased is discussed by scholars? Text not changed."
+        }
+      ]
+    },
+    {
+      "claimId": "053-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa laga reebay inay naftooda ku ammaanaan taqwo; Alle ayaa og cidda ka cabsatay. al-Sacdi: taqwadu qalbiga ayay ku jirtaa, Allena isagaa la socda.",
+          "after": "Dadka waxaa laga reebay inay naftooda ku ammaanaan taqwo; Alle ayaa og cidda ka cabsatay. Al-Sacdi: taqwadu qalbiga ayay ku jirtaa, Allena isagaa la socda.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "People are forbidden to praise themselves for mindfulness of Allah (taqwa); Allah knows best who is truly mindful of Him. al-Sa'di: taqwa lies in the heart, and Allah alone sees it.",
+          "after": "People are forbidden to praise themselves for mindfulness of Allah (taqwa); Allah knows best who is truly mindful of Him. Al-Sa'di: taqwa lies in the heart, and Allah alone sees it.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "053-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "053-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ka jeedsado qofkii xusidda Alle dib uga jeestay oo aan doonin waxaan adduunka ahayn. al-Muyassar: tani waa digniin adag oo loogu talagalay kuwa ka jeedsada ku camal falidda Kitaabka Alle iyo Sunnada Rasuulkiisa.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ka jeedsado qofkii xusidda Alle dib uga jeestay oo aan doonin waxaan adduunka ahayn. Al-Muyassar: tani waa digniin adag oo loogu talagalay kuwa ka jeedsada ku camal falidda Kitaabka Alle iyo Sunnada Rasuulkiisa.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to turn away from whoever turns his back on Allah's remembrance and wants nothing but this world. al-Muyassar: this is a severe warning to those who turn from acting on Allah's Book and His Messenger's Sunnah.",
+          "after": "The Prophet ﷺ is commanded to turn away from whoever turns his back on Allah's remembrance and wants nothing but this world. Al-Muyassar: this is a severe warning to those who turn from acting on Allah's Book and His Messenger's Sunnah.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

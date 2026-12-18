@@ -1,0 +1,193 @@
+{
+  "surah": 114,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "114-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "114-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Aayadda kowaad waxay ku bilaabanaysaa amar ah in la yidhaahdo: waxaan magan galayaa Rabbiga dadka, Boqorka ku tasarrufa arrimahooda, iyo Ilaaha keliya ee xaqa loo caabudo. al-Mukhtasar iyo al-Muyassar: khitaabku waa Rasuulka; al-Sacdi: waxaa habboon in addoonku kaalmo iyo magangelyo ka raadsado rabbinimada Alle ee dadka oo dhan, isna ku xidho.",
+          "after": "Aayadda kowaad waxay ku bilaabanaysaa amar ah in la yidhaahdo: waxaan magan galayaa Rabbiga dadka, Boqorka ku tasarrufa arrimahooda, iyo Ilaaha keliya ee xaqa loo caabudo. Al-Mukhtasar iyo al-Muyassar: khitaabku wuxuu u socdaa Rasuulka ﷺ; al-Sacdi: waxaa habboon in addoonku kaalmo iyo magangelyo ka raadsado rabbinimada Alle ee dadka oo dhan, isna ku xidho.",
+          "note": "Missing verb (\"the address is the Messenger\"); honorific ﷺ added. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "تفتتح الآية الأولى بالأمر بالقول متعوذًا برب الناس، المتصرف في شؤونهم، ومعبودهم بحق لا معبود سواه، وقال المختصر والميسر: الخطاب للرسول، وقال السعدي: فينبغي للعبد أن يستعين ويستعيذ ويعتصم بربوبية الله للناس كلهم.",
+          "after": "تفتتح الآية الأولى بالأمر بالقول متعوذًا برب الناس، المتصرف في شؤونهم، ومعبودهم بحق لا معبود سواه، وقال المختصر والميسر: الخطاب للرسول ﷺ، وقال السعدي: فينبغي للعبد أن يستعين ويستعيذ ويعتصم بربوبية الله للناس كلهم.",
+          "note": "Honorific ﷺ after the Messenger (glossary §1)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The first verse opens with a command to say that one seeks refuge with the Lord of mankind, the King who governs their affairs, and their only true God. al-Mukhtasar and al-Muyassar: addressed to the Messenger; al-Sa'di: the servant should seek help and refuge in Allah's lordship over all people.",
+          "after": "The first verse opens with a command to say that one seeks refuge with the Lord of mankind, the King who governs their affairs, and their only true God. Al-Mukhtasar and al-Muyassar: addressed to the Messenger ﷺ; al-Sa'di: the servant should seek help and refuge in Allah's lordship over all people.",
+          "note": "Honorific ﷺ after the Messenger. Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open question stays open: explicit_command addressed to the Messenger ﷺ (al-Mukhtasar, al-Muyassar)."
+        },
+        {
+          "kind": "linguistic",
+          "language": "en",
+          "field": "title",
+          "note": "English \"God of mankind\" renders إله الناس (not الله); a reviewer may prefer \"the deity of mankind\". Kept as in Phase 12."
+        }
+      ]
+    },
+    {
+      "claimId": "114-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "capitalization",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Xuska Alle wuxuu celiyaa waswaasta shaydaanka",
+          "after": "Xuska Alle wuxuu celiyaa waswaasta Shaydaanka",
+          "note": "Glossary: Shaydaanka (الشيطان)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Shaydaanku wuxuu waswaasta ku tuuraa bini-aadamka marka uu halmaamo xuska Alle, wuuna dib u gurtaa marka uu Alle xuso. al-Sacdi: wuxuu u qurxiyaa sharka oo khayrka u fooleeyaa, wuxuuna dib u gurtaa marka addoonku Rabbigiis xuso oo ka kaalmaysto.",
+          "after": "Shaydaanku wuxuu waswaasta ku tuuraa bini-aadamka marka uu halmaamo xuska Alle, wuuna dib u gurtaa marka uu Alle xuso. Al-Sacdi: wuxuu u qurxiyaa sharka khayrkana u foolxumeeyaa, wuxuuna dib u gurtaa marka addoonku Rabbigiis xuso oo ka kaalmaysto.",
+          "note": "Verb form foolxumee. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Remembering Allah drives away the devil's whispering",
+          "after": "Remembering Allah drives away Satan's whispering",
+          "note": "Glossary: الشيطان = Satan."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The devil casts his whispers into a person when he forgets to remember Allah, and withdraws when he remembers Him. al-Sa'di: he makes evil look good and good look ugly, and withdraws when the servant remembers his Lord and seeks His help against him.",
+          "after": "Satan casts his whispers into a person when he forgets to remember Allah, and withdraws when he remembers Him. Al-Sa'di: he makes evil look good and good look ugly, and withdraws when the servant remembers his Lord and seeks His help against him.",
+          "note": "Glossary: الشيطان = Satan. Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "114-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Digniin: waswaasta shaydaannada jinniga iyo dadka",
+          "after": "Digniin: waswaasta shayaadiinta jinniga iyo dadka",
+          "note": "Glossary: الشياطين = shayaadiinta."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Waswaasiyuhu wuxuu sharka iyo shakiga ku faafiyaa laabaha dadka, wuxuuna ka mid yahay jinniga iyo dadka labadaba. al-Sacdi: shaydaanku waa asalka sharka oo dhan.",
+          "after": "Waswaasiyuhu wuxuu sharka iyo shakiga ku faafiyaa laabaha dadka, wuxuuna ka mid yahay jinniga iyo dadka labadaba. Al-Sacdi: Shaydaanku waa asalka sharka oo dhan.",
+          "note": "Glossary: Shaydaanka (الشيطان). Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The whisperer spreads evil and doubt in people's hearts, and is found among jinn as among humans. al-Sa'di: the devil is the root and source of all evil.",
+          "after": "The whisperer spreads evil and doubt in people's hearts, and is found among jinn as among humans. Al-Sa'di: Satan is the root and source of all evil.",
+          "note": "Glossary: الشيطان = Satan. Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "surah": 14,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "014-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Ibraahiim waxay sheegaysaa in Kitaabka loo soo dejiyey si dadka looga saaro gaalnimada, jahliga iyo baadida loona geeyo iimaanka, cilmiga iyo hanuunka. Waxay xusuusinaysaa Muuse iyo qoomkiisa iyo in shukrigu kordhiyo nicmada, iyo halgankii rasuullada iyo qoomamkooda. Waxay masaal ka dhigtay erayga wanaagsan (tawxiidka) geed wanaagsan, waxayna sheegaysaa khudbadda Shaydaanka ee Maalinta Qiyaamaha iyo baryooyinkii Ibraahiim ee Makka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ibraahiim waxay sheegaysaa in Kitaabka loo soo dejiyey si dadka looga saaro gaalnimada, jahliga iyo baadida loona geeyo iimaanka, cilmiga iyo hanuunka. Waxay xusuusinaysaa Muuse iyo qoomkiisa iyo in shukrigu kordhiyo nicmada, iyo halgankii rasuullada iyo qoomamkooda. Waxay erayga wanaagsan (erayga tawxiidka) ku masaalaysaa geed wanaagsan, waxayna sheegaysaa khudbadda Shaydaanka ee Maalinta Qiyaamaha iyo baryooyinkii Ibraahiim ee Makka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "'Waxay masaal ka dhigtay' (past, calque) → present 'ku masaalaysaa', matching the rest of the overview; كلمة التوحيد = erayga tawxiidka."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Ibrahim explains that the Book was sent to bring people out of disbelief, ignorance and misguidance into faith, knowledge and guidance. It recalls Moses and his people and that gratitude increases blessings, the struggle of the messengers with their nations, the parable of the good word (the word of tawheed) as a good tree, Satan's speech on the Day of Resurrection, and Abraham's prayers for Makkah. The selected teachings are not a complete list.",
+          "after": "Ibrahim explains that the Book was sent to bring people out of disbelief, ignorance and misguidance into faith, knowledge and guidance. It recalls Moses and his people and that gratitude increases blessings, the struggle of the messengers with their nations, the parable of the good word (the word of tawheed) as a good tree, Satan's speech on the Day of Resurrection, and Abraham's supplications for Makkah. The selected teachings are not a complete list.",
+          "note": "دعوات = supplications (glossary G57); 'prayers' can be read as salah."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "014-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "014-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "014-c03",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "كلمة التوحيد «لا إله إلا الله» كشجرة طيبة هي النخلة، أصلها ثابت في الأرض وفرعها في السماء، تؤتي ثمرها كل حين.",
+          "after": "كلمة التوحيد «لا إله إلا الله» كشجرة طيبة هي النخلة، جذورها راسخة في الأرض وأغصانها مرتفعة نحو السماء، وتعطي ثمرها في كل وقت.",
+          "note": "Rephrased the parable's verse wording (أصلها ثابت ... وفرعها في السماء، تؤتي ثمرها كل حين) in own words; same image and meaning. «لا إله إلا الله» kept as the fixed formula of tawheed."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "014-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "014-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "014-p01",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أعمال الكفار من البر كرماد اشتدت به الريح في يوم عاصف، لا يقدرون منها على شيء.",
+          "after": "أعمال الكفار من البر كرماد فرّقته ريح شديدة في يوم شديد العصف، فلا ينتفعون منها بشيء.",
+          "note": "The Arabic reproduced 14:18 almost verbatim (كرماد اشتدت به الريح في يوم عاصف لا يقدرون ... على شيء); rewritten in own words with the same simile and meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "014-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Maalinta Qiyaamaha Shaydaanku wuxuu odhan doonaa: Alle ballan run ah ayuu idin siiyey wuuna idiinku oofiyey, anna ballan been ah ayaan idin siiyey kumana oofin; awood aan idinku qasbo inaad i raacdaan ma lahayn, ee naftiinna canaanta.",
+          "after": "Maalinta Qiyaamaha Shaydaanku wuxuu u sheegi doonaa kuwii raacay in ballankii Alle u qaaday run ahaa oo uu oofiyey, ballankiisuna been ahaa oo aanu oofin, iyo inaanu lahayn awood uu ku qasbo inay raacaan; sidaas darteed ha canaanteen naftooda.",
+          "note": "Direct speech that read like a verse translation converted to reported speech, following the reworded Arabic."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "sentence_structure"
+          ],
+          "severity": "major",
+          "before": "يقول الشيطان يوم القيامة: وعدكم الله وعدًا صادقًا فوفّى لكم به، ووعدتكم وعدًا باطلًا فلم أفِ به، ولم تكن لي قوة أقهركم بها على اتباعي، فلوموا أنفسكم.",
+          "after": "يقول الشيطان لأتباعه يوم القيامة إن وعد الله لهم كان صادقًا فوفّى به، وإن وعده هو كان باطلًا فلم يفِ به، وإنه لم تكن له قوة يقهرهم بها على اتباعه، فليلوموا أنفسهم.",
+          "note": "Satan's speech was given in direct first/second person close to the verse (14:22); converted to reported speech. Same four points."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "On the Day of Resurrection Satan will say: Allah promised you truly and fulfilled it, while I promised you falsely and did not keep it; I had no power to force you to follow me, so blame yourselves.",
+          "after": "On the Day of Resurrection Satan will tell his followers that Allah's promise to them was true and He fulfilled it, while his own promise was false and he did not keep it, and that he had no power to force them to follow him, so they should blame themselves.",
+          "note": "Direct speech that read like a verse translation converted to reported speech, following the reworded Arabic."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "014-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Alle ma halmaamo camalka dulmiilayaasha, ee wuu og yahay; wuxuu keliya dib ugu dhigaa ciqaabtooda Maalinta Qiyaamaha, maalinta indhuhu kor u fiirsan doonaan iyagoo ka naxsan cabsida waxa ay arkaan.",
+          "after": "Alle ma halmaamo camalka dulmiilayaasha, ee wuu og yahay; wuxuu keliya dib ugu dhigaa ciqaabtooda Maalinta Qiyaamaha, maalinta indhuhu kor u dhaygagi doonaan argagaxa waxa ay arkaan awgeed.",
+          "note": "'kor u fiirsan doonaan iyagoo ka naxsan cabsida' was awkward and repetitive; 'kor u dhaygagi doonaan argagaxa ... awgeed' (ترتفع ... من هول ما تراه)."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

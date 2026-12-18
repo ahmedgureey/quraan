@@ -1,0 +1,73 @@
+{
+  "surah": 109,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "109-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Kaafiruun waa suurad Makki ah. Nebiga ﷺ waxaa la faray inuu gaalada si cad ugu sheego inaanu caabudin waxay caabudaan, iyaguna aanay caabudin Alle keligiis ee uu caabudo, iyo in diintooda iyo diintiisu kala gooni yihiin. Waa caddayn tawxiid iyo ka bari noqoshada shirkiga. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Kaafiruun waa suurad Makki ah. Nebiga ﷺ waxaa la faray inuu gaalada si cad ugu sheego inaanu caabudin waxay caabudaan, iyaguna aanay caabudin Alle keligiis ee uu caabudo, iyo in diintooda iyo diintiisu kala gooni yihiin. Waa caddaynta tawxiidka iyo ka bari noqoshada shirkiga. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Definite forms, as in the glossary (tawxiidka)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "109-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu gaalada si cad ugu sheego inaanu caabudin, hadda iyo mustaqbalka, sanamyada ay caabudaan, oo uu caabudo Alle keligiis. al-Sacdi: waa ka bari noqosho, dibadda iyo gudahaba, waxa laga caabudo Alle sokadiis. Kadibna wuu kala soocay labada kooxood oo kala gooyey.",
+          "after": "Nebiga ﷺ waxaa la faray inuu gaalada si cad ugu sheego inaanu caabudin, hadda iyo mustaqbalka, sanamyada ay caabudaan, oo uu caabudo Alle keligiis. Al-Sacdi: waa ka bari noqosho, dibadda iyo gudahaba, waxa laga caabudo Alle sokadiis. Kadibna wuu kala soocay labada kooxood oo kala gooyey.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was commanded to declare openly to the disbelievers that he does not, now or in the future, worship the idols they worship, and that he worships Allah alone. al-Sa'di: a disowning, outward and inward, of what is worshipped besides Allah; then he distinguished and separated the two groups.",
+          "after": "The Prophet ﷺ was commanded to declare openly to the disbelievers that he does not, now or in the future, worship the idols they worship, and that he worships Allah alone. Al-Sa'di: a disowning, outward and inward, of what is worshipped besides Allah; then he distinguished and separated the two groups.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "surah": 22,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "022-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "sentence_structure",
+            "word_choice",
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Xajj waxay ku bilaabanaysaa amarka dadka in ay Rabbigood ka cabsadaan iyo cabsida Saacadda. Waxay keenaysaa caddaymaha soo bixidda, waxay sheegaysaa Ibraahiim iyo Baytka, baaqa Xajka iyo cibaadooyinkiisa, qurbaanka iyo ujeeddadiisa, fasaxa dagaal ee loo bixiyey kuwa la dulmiyey, waxayna ku dhammaanaysaa amarka mu'miniinta in ay rukuucaan, sujuudaan, Rabbigood caabudaan oo khayr falaan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Xajj waxay ku bilaabanaysaa amarka dadka inay Rabbigood ka cabsadaan iyo argagaxa Saacadda. Waxay keenaysaa caddaymaha soo bixidda, waxay sheegaysaa Ibraahiim iyo Baytka, baaqa Xajka iyo cibaadooyinkiisa, qurbaanka iyo ujeeddadiisa, fasaxa dagaalka ee loo bixiyey kuwa la dulmiyey. Waxay ku dhammaanaysaa amarka mu'miniinta inay rukuucaan, sujuudaan, Rabbigood caabudaan oo khayr falaan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Split a 39-word sentence; هول rendered as argagax (terror) to avoid repeating cabsi; inay written as one word."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Al-Hajj opens by commanding people to be mindful of their Lord and describing the terror of the Hour. It gives proofs of resurrection, tells of Abraham and the House, the call to Hajj and its rites, the sacrifice and its purpose, and the permission to fight for those who were wronged, and closes by commanding the believers to bow, prostrate, worship their Lord and do good. The selected teachings are not a complete list.",
+          "after": "Al-Hajj opens by commanding people to be mindful of their Lord and describing the terror of the Hour. It gives proofs of resurrection and tells of Abraham and the House, the call to Hajj and its rites, the sacrifice and its purpose, and the permission to fight given to those who were wronged. It closes by commanding the believers to bow, prostrate, worship their Lord and do good. The selected teachings are not a complete list.",
+          "note": "Split a 48-word sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "022-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Dadka oo dhan waxaa la faray inay Rabbigood ka cabsadaan iyagoo fulinaya amarkiisa kana fogaanaya waxa uu reebay, maadaama argagaxa la socda imaatinka Saacaddu uu weyn yahay.",
+          "after": "Dadka oo dhan waxaa la faray inay Rabbigood ka cabsadaan iyagoo fulinaya amarkiisa kana fogaanaya waxa uu reebay, maadaama argagaxa la socda imaatinka Saacadda uu weyn yahay.",
+          "note": "Genitive needs Saacadda, not the subject form Saacaddu."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "022-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "أُمر إبراهيم أن يدعو الناس إلى حج البيت، وقال الميسر: أن يعلمهم بوجوبه، ثم يُتم الحجاج ما بقي من مناسكهم ويوفون بما أوجبوه على أنفسهم ويطوفون بالكعبة.",
+          "after": "أُمر إبراهيم أن يدعو الناس إلى حج البيت، وقال الميسر: أن يعلمهم بوجوبه. ثم يُتم الحجاج ما بقي من مناسكهم، ويوفون بما أوجبوه على أنفسهم ويطوفون بالكعبة.",
+          "note": "Full stop after the al-Muyassar gloss so it does not run into the next clause."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Ibraahiim waxaa la faray inuu dadka ugu yeero Xajka Baytka; al-Muyassar: in loo sheego waajibnimada Xajka. Kadib xujaajtu waxay dhammaystiraan cibaadooyinkooda inta ka hartay, way oofiyaan nidarradooda, wayna dawaafaan Kacbada.",
+          "after": "Ibraahiim waxaa la faray inuu dadka ugu yeero Xajka Baytka; al-Muyassar wuxuu yiri: waa inuu u sheego in Xajku waajib yahay. Kadib xujaajtu waxay dhammaystiraan cibaadooyinkooda inta ka hartay, way oofiyaan nidarradooda, wayna dawaafaan Kacbada.",
+          "note": "Telegraphic attribution made into a full sentence (al-Muyassar said: to tell them it is obligatory)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Abraham was commanded to call people to Hajj to the House; al-Muyassar: to inform them that it is obligatory. Pilgrims then complete their remaining rites, fulfil their vows and circle the Ka'ba.",
+          "after": "Abraham was commanded to call people to Hajj to the House; al-Muyassar says this means informing them that it is obligatory. Pilgrims then complete their remaining rites, fulfil their vows and circle the Ka'ba.",
+          "note": "Telegraphic attribution made into a full clause."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "022-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Weynaynta waxa Alle xurmeeyey waa khayr qofka u ah Rabbigiis agtiisa, weynaynta calaamadaha diintana waxay ka timaaddaa taqwada quluubta.",
+          "after": "Weynaynta waxa Alle xurmeeyey waa khayr qofka u ah Rabbigiis agtiisa, weynaynta calaamadaha diintana waxay ka timaaddaa taqwada qalbiyada.",
+          "note": "quluub (Arabic plural) replaced by the Somali qalbiyada."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "022-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "022-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "022-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Those promised Allah's help are described as people who, once given power, keep up prayer and zakah, enjoin what Allah commands and forbid what He forbids.",
+          "after": "Those promised Allah's help are described as people who, once given power, establish the prayer and pay zakah, enjoin what Allah commands and forbid what He forbids.",
+          "note": "أدّوا الصلاة والزكاة: zakah is paid, not kept up; glossary G51."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "022-c07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "022-c08",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay Alle dartiis u dadaalaan si daacad ah; Alle ayaa doortay, diintoodana wuxuu ka dhigay mid fudud oo aan cidhiidhi lahayn, oo ah diinta Ibraahiim. Waxaa kale oo la faray salaadda, sakada iyo ku xidhnaanshaha Alle.",
+          "after": "Mu'miniinta waxaa la faray inay Alle dartiis u dadaalaan si daacad ah; Alle ayaa iyaga doortay, diintoodana wuxuu ka dhigay mid fudud oo aan cidhiidhi lahayn, oo ah diinta Ibraahiim. Waxaa kale oo la faray oogidda salaadda, bixinta sakada iyo ku xidhnaanshaha Alle.",
+          "note": "Missing object of doortay; إقامة الصلاة وإيتاء الزكاة rendered as oogidda salaadda, bixinta sakada (G51)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "The believers are commanded to strive sincerely for Allah; He chose them and made their religion free of hardship, the way of Abraham. They are also commanded to keep up prayer, pay the zakah and hold fast to Allah.",
+          "after": "The believers are commanded to strive sincerely for Allah; He chose them and made their religion free of hardship, the way of Abraham. They are also commanded to establish the prayer, pay zakah and hold fast to Allah.",
+          "note": "Glossary G51/G52 forms."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open question (still open): whether to state the scope of striving for Allah (al-Muyassar vs al-Sa'di). Wording kept general."
+        }
+      ]
+    },
+    {
+      "claimId": "022-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "التحذير من المجادلة في الله بغير علم",
+          "after": "التحذير من الجدال في شأن الله دون علم",
+          "note": "Shared a 4-word run with the verse wording; rephrased with the same meaning."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "ذمّ الله من يخاصم في قدرته وتوحيده بلا علم ولا هدى ولا كتاب، متبعًا الشياطين وأئمة الضلال.",
+          "after": "ذمّ الله من يخاصم في قدرته وتوحيده دون أن يستند إلى علم أو هداية أو كتاب، متبعًا الشياطين وأئمة الضلال.",
+          "note": "Shared a 5-word run with the verse wording; rephrased (without relying on knowledge, guidance or a book)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la canaantay kuwa ku dooda awoodda Alle iyo tawxiidkiisa iyagoo aan aqoon, hanuun iyo kitaab midna haysan, oo raaca shayaadiinta iyo hoggaamiyeyaasha baadida.",
+          "after": "Alle wuxuu canaantay kuwa ku dooda awoodda Alle iyo tawxiidkiisa iyagoo aan aqoon, hanuun iyo kitaab midna haysan, oo raaca shayaadiinta iyo hoggaamiyeyaasha baadida.",
+          "note": "Arabic ذمّ الله names Allah as the one who condemns; Somali used an impersonal passive."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "022-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la sheegay qof Alle ku caabuda shaki: haddii khayr gaadho wuu sii wadaa, haddii imtixaan gaadhana diinta wuu ka noqdaa; adduunka iyo aakhiradaba wuu khasaaraa.",
+          "after": "Alle wuxuu sifeeyey qofka isaga ku caabuda shaki: haddii khayr gaadho wuu sii wadaa, haddii imtixaan gaadhana diinta wuu ka noqdaa; adduunka iyo aakhiradaba wuu khasaaraa.",
+          "note": "Arabic وصف الله: Allah describes; Somali used an impersonal passive."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Allah describes someone who worships Him in doubt, staying when good comes and turning back when a trial comes, and so losing both this world and the next.",
+          "after": "Allah describes someone who worships Him in doubt, staying when good comes and turning back when a trial comes, and so losing both this world and the Hereafter.",
+          "note": "دنياه وآخرته: glossary G30."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "022-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "022-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "022-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

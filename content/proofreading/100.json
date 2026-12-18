@@ -1,0 +1,110 @@
+{
+  "surah": 100,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "100-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "100-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "verse_wording",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Marka Alle meydadka qabuuraha ka soo saaro xisaab dartiis, waxaa la muujin doonaa waxa laabaha ku jira ee niyado iyo caqiido ah, khayr ama shar. Rabbigood maalintaas aad buu uga war hayaa, wuuna ku abaal marin doonaa. al-Sacdi: sirtu waxay noqotaa mid muuqata.",
+          "after": "Marka Alle meydadka qabuuraha ka soo saaro xisaab dartiis, waxaa la muujin doonaa waxa laabaha ku jira ee niyado iyo caqiido ah, khayr ama shar. Alle maalintaas aad buu uga war hayaa xaaladahooda, wuuna ku abaal marin doonaa. Al-Sacdi: sirtu waxay noqotaa mid muuqata.",
+          "note": "Follows the rephrased Arabic; the old sentence read like a verse translation. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "إذا أخرج الله الأموات من القبور للحساب أُبرز ما في الصدور من النيات والاعتقادات من خير أو شر، وربهم بهم يومئذ خبير يجازيهم، وقال السعدي: فصار السر علانية والباطن ظاهرًا.",
+          "after": "إذا أخرج الله الأموات من القبور للحساب أُبرز ما في الصدور من النيات والاعتقادات من خير أو شر، والله يومئذ عليم بأحوالهم فيجازيهم، وقال السعدي: فصار السر علانية والباطن ظاهرًا.",
+          "note": "The clause repeated verse wording almost word for word; rephrased with the same meaning."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "verse_wording",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "When Allah brings the dead out of their graves for the reckoning, the intentions and beliefs in hearts, good or evil, will be brought out. Their Lord is fully aware of them that Day and will repay them. al-Sa'di: the secret becomes open and the hidden apparent.",
+          "after": "When Allah brings the dead out of their graves for the reckoning, the intentions and beliefs in hearts, good or evil, will be brought out. On that Day Allah is fully aware of their state and will repay them. Al-Sa'di: the secret becomes open and the hidden apparent.",
+          "note": "Follows the rephrased Arabic; the old sentence read like a verse translation. Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "100-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Bini-aadamku wuxuu diidaa khayrka Rabbigiis ka rabo, wuuna ka marag yahay taas, jacaylka badan ee hantidana wuu ku bakhaylaa. al-Sacdi: jacaylka hantida ayaa keenay inuu ka tago xuquuqda waajibka ah, oo uu shahwadiisa ka hormariyo xaqa Rabbigiis, maxaa yeelay wuxuu eegay adduunka oo keliya.",
+          "after": "Bini-aadamku wuxuu diidaa khayrka Rabbigiis ka rabo, wuuna ka marag yahay taas, jacaylka xad-dhaafka ah ee uu hantida u qabo darteedna wuu ku bakhaylaa. Al-Sacdi: jacaylka hantida ayaa keenay inuu ka tago xuquuqda waajibka ah, oo uu shahwadiisa ka hormariyo xaqa Rabbigiis, maxaa yeelay wuxuu eegay adduunka oo keliya.",
+          "note": "The causal phrase (لفرط حبه للمال) was not marked. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Man withholds the good his Lord wants from him, is himself witness to it, and out of excessive love of wealth is stingy with it. al-Sa'di: love of wealth led him to abandon obligatory rights and put his desire before his Lord's right, because he looked only at this world.",
+          "after": "Man withholds the good his Lord wants from him, is himself witness to it, and out of excessive love of wealth is stingy with it. Al-Sa'di: love of wealth led him to abandon obligatory rights and put his desire before his Lord's right, because he looked only at this world.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "surah": 27,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "027-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Suuradda An-Naml waa suurad Makki ah. Waxay ku bilaabanaysaa in Qur'aanku hanuun iyo bishaaro u yahay mu'miniinta. Waxay sheegaysaa Muuse, Daa'uud iyo Sulaymaan (quraanyada, hud-hudka iyo boqoradda Saba'), Saalix iyo Luud, kadibna caddaymo isdaba-joog ah oo muujinaya in aan ilaah kale Alle la jirin. Waxay ku dhammaanaysaa abaalmarinta wanaagga iyo xumaanta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda An-Naml waa suurad Makki ah. Waxay ku bilaabanaysaa in Qur'aanku hanuun iyo bishaaro u yahay mu'miniinta. Waxay sheegaysaa Muuse, Daa'uud iyo Sulaymaan (quraanyada, hud-hudka iyo boqoradda Saba'), Saalix iyo Luud, kadibna waxay keenaysaa caddaymo isdaba-joog ah oo muujinaya in aan ilaah kale Alle la jirin. Waxay ku dhammaanaysaa abaalmarinta wanaagga iyo xumaanta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Clause after kadibna had no verb."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "An-Naml is a Makkan Surah. It opens by describing the Quran as guidance and good news for believers, tells of Moses, David and Solomon (the ant, the hoopoe and the Queen of Saba'), Salih and Lot, then gives a series of proofs that there is no god besides Allah, and closes with the recompense of good and evil. The selected teachings are not a complete list.",
+          "after": "An-Naml is a Makkan Surah. It opens by describing the Quran as guidance and good news for believers. It tells of Moses, David and Solomon (the ant, the hoopoe and the Queen of Saba'), Salih and Lot, then gives a series of proofs that there is no god besides Allah. It closes with the recompense of good and evil. The selected teachings are not a complete list.",
+          "note": "Split a 53-word sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "027-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "The believers who benefit from the Quran's guidance are described as performing prayer fully, giving zakah to those entitled, and being certain of the Hereafter.",
+          "after": "The believers who benefit from the Quran's guidance are described as establishing the prayer in the most complete way, giving zakah to those entitled, and being certain of the Hereafter.",
+          "note": "يؤدون الصلاة على أكمل وجه; glossary G51."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "027-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Allah makes clear that whoever wrongs himself with a sin, then repents and replaces the evil with good, Allah forgives him and has mercy on him.",
+          "after": "Allah makes clear that He forgives and has mercy on whoever wrongs himself with a sin, then repents and replaces the evil with good.",
+          "note": "The sentence lost its construction (that whoever …, Allah forgives him)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "027-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "027-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "027-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Saalix wuxuu qowmkiisa ku canaantay inay degdegsiiyaan cadaabka naxariista ka hor, wuxuuna ugu baaqay inay Alle dambi dhaaf weydiistaan iyagoo rajaynaya in loo naxariisto.",
+          "after": "Saalix wuxuu qowmkiisa ku canaantay inay degdegsiiyaan cadaabka naxariista ka hor, wuxuuna ugu baaqay inay Alle dambi-dhaaf weydiistaan iyagoo rajaynaya in loo naxariisto.",
+          "note": "Glossary G67 form dambi-dhaaf."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "027-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "027-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "027-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Pharaoh's people rejected the signs although they were inwardly certain of them, out of injustice and arrogance.",
+          "after": "Pharaoh's people rejected the signs although they were inwardly certain that they were true, out of injustice and arrogance.",
+          "note": "Arabic: certain that they were the truth."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "027-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "027-p04",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "احتج الله على المشركين بأنه وحده يجيب المضطر إذا دعاه ويكشف عنه الضر، فكيف يُعبد معه غيره؟",
+          "after": "احتج الله على المشركين بأنه وحده الذي يستجيب للمكروب حين يدعوه ويرفع عنه الضر، فكيف يُعبد معه غيره؟",
+          "note": "Shared a 5-word run with the verse wording; rephrased (He alone responds to the one in distress when he calls and lifts the harm), same meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "027-p05",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "من جاء بالكفر والمعاصي، وقال الميسر: بالشرك والأعمال السيئة، أُلقي في النار على وجهه.",
+          "after": "من جاء بالكفر والمعاصي (وقال الميسر: بالشرك والأعمال السيئة) أُلقي في النار على وجهه.",
+          "note": "The inserted al-Muyassar gloss set off in parentheses, as in so/en, so the conditional sentence reads clearly."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "surah": 33,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "033-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "grammar",
+            "spelling",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Axzaab waa suurad Madani ah. Waxay ku bilaabantaa amarka taqwada iyo ku tala-saarashada Alle. Waxay buriysaa caadooyinkii jaahiliyadda ee ilmo-korsashada iyo dhihaarka, waxayna sheegtaa dagaalkii Axzaabta iyo imtixaankii mu'miniinta ku dhacay iyo sida xaqiiqada munaafiqiinta loo kashifay. Waxay caddaynaysaa in Rasuulka ﷺ uu yahay tusaale wanaagsan, waxay dejinaysaa xukunno gaar u ah xaasaska Nebiga ﷺ, waxay amraysaa xusidda Alle iyo ku salligidda Nebiga ﷺ, waxayna ku dhammaanaysaa weynaanta amaanada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Axzaab waa suurad Madani ah. Waxay ku bilaabantaa amarka taqwada iyo ku tala-saarashada Alle. Waxay burisaa caadooyinkii jaahiliyadda ee ilmo-korsashada iyo dhihaarka, waxayna sheegtaa dagaalkii Axzaabta iyo imtixaankii mu'miniinta ku dhacay iyo sida xaqiiqada munaafiqiinta loo kashifay. Waxay caddaysaa in Rasuulka ﷺ uu yahay tusaale wanaagsan, waxayna dejisaa xukunno gaar u ah xaasaska Nebiga ﷺ. Waxay amartaa xusidda Alle iyo ku salligidda Nebiga ﷺ, waxayna ku dhammaataa weynaanta amaanada. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "'buriysaa' is not a standard verb form (burisaa); progressive forms mixed with habitual ones in a list of what the Surah does were unified; the 50-word sentence was split."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ بالثبات على تقوى الله، واتباع ما يوحى إليه، والاعتماد على الله وحده، قال المختصر: هو ومن معه، وقال الميسر: وليقتد به المؤمنون.",
+          "after": "أُمر النبي ﷺ بالثبات على تقوى الله، واتباع ما يوحى إليه، والاعتماد على الله وحده. وقال المختصر: الأمر له ولمن معه، وقال الميسر: وليقتد به المؤمنون.",
+          "note": "New sentence before the attributions; the elliptic 'هو ومن معه' made explicit as 'the command is for him and those with him' (same meaning)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku adkaado taqwada Alle, raaco waxa loo waxyooday, kuna tala-saarto Alle keligiis. al-Mukhtasar: isaga iyo kuwa la jira; al-Muyassar: mu'miniintu ha ku daydaan.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ku adkaado taqwada Alle, raaco waxa loo waxyooday, kuna tala-saarto Alle keligiis. al-Mukhtasar: amarku wuxuu u socdaa isaga iyo kuwa la jira; al-Muyassar: mu'miniintu ha ku daydaan.",
+          "note": "Elliptic attribution made into a clear clause, following the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to hold firm to mindfulness of Allah, follow what is revealed to him and rely on Allah alone. al-Mukhtasar: he and those with him; al-Muyassar: let the believers follow his example in this.",
+          "after": "The Prophet ﷺ is commanded to hold firm to mindfulness of Allah, follow what is revealed to him and rely on Allah alone. al-Mukhtasar: the command is for him and those with him; al-Muyassar: let the believers follow his example in this.",
+          "note": "Elliptic attribution made into a clear clause, following the Arabic."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku adkaado taqwada Alle, raaco waxa loo waxyooday, kuna tala-saarto Alle keligiis. al-Mukhtasar: amarku wuxuu u socdaa isaga iyo kuwa la jira; al-Muyassar: mu'miniintu ha ku daydaan.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ku adkaado taqwada Alle, raaco waxa loo waxyooday, kuna tala-saarto Alle keligiis. Al-Mukhtasar: amarku wuxuu u socdaa isaga iyo kuwa la jira; al-Muyassar: mu'miniintu ha ku daydaan.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to hold firm to mindfulness of Allah, follow what is revealed to him and rely on Allah alone. al-Mukhtasar: the command is for him and those with him; al-Muyassar: let the believers follow his example in this.",
+          "after": "The Prophet ﷺ is commanded to hold firm to mindfulness of Allah, follow what is revealed to him and rely on Allah alone. Al-Mukhtasar: the command is for him and those with him; al-Muyassar: let the believers follow his example in this.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Open (Phase 11/12): whether singular imperatives to the Prophet ﷺ (33:1-3), extended to believers by al-Mukhtasar/al-Muyassar, are correctly an explicit_command with nature obligation."
+        }
+      ]
+    },
+    {
+      "claimId": "033-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "بيّن الله أن في أقوال الرسول ﷺ وأفعاله وأحواله قدوة حسنة، يتأسى بها من يرجو الله واليوم الآخر ويذكر الله كثيرًا، وقال الميسر: فالزموا سنته.",
+          "after": "بيّن الله أن في أقوال الرسول ﷺ وأفعاله وأحواله قدوة حسنة، يقتدي بها من يرجو الله ويرجو اليوم الآخر ويُكثر من ذكر الله، وقال الميسر: فالزموا سنته.",
+          "note": "Four-word run of verse wording (33:21) rephrased in reported speech; meaning unchanged."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Rasuulka ﷺ hadalkiisa, ficilkiisa iyo xaaladihiisa waxaa ku jira tusaale wanaagsan. Waxaa ku dayda qofka rajeeya Alle iyo Maalinta Aakhiro, Allena badi xusa. al-Muyassar: sunnadiisa ku dhega.",
+          "after": "Rasuulka ﷺ hadalkiisa, ficilkiisa iyo xaaladihiisa waxaa ku jira tusaale wanaagsan. Waxaa ku dayda qofka rajeeya Alle iyo Maalinta Aakhiro, Allena badi xusa. Al-Muyassar: sunnadiisa ku dhega.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah states that the words, deeds and conduct of the Messenger ﷺ are an excellent example, followed by those who hope for Allah and the Last Day and remember Allah often. al-Muyassar: so keep to his Sunnah.",
+          "after": "Allah states that the words, deeds and conduct of the Messenger ﷺ are an excellent example, followed by those who hope for Allah and the Last Day and remember Allah often. Al-Muyassar: so keep to his Sunnah.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "readability",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Allah praises believers who were true to their covenant with Him to stand firm and be patient in jihad, and did not change, unlike the hypocrites who broke theirs; a covenant with Allah will be asked about.",
+          "after": "Allah praises believers who were true to the covenant they made with Him to stand firm and be patient in jihad, and who did not change, unlike the hypocrites who broke their covenants; a covenant made with Allah will be asked about.",
+          "note": "Clearer sentence: 'their covenant with Him to stand firm' was hard to parse; 'theirs' made explicit."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-c04",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون بنسبة من تبنَّوهم إلى آبائهم الحقيقيين، فإن لم يُعلم آباؤهم فهم إخوانهم في الدين، ولا إثم في الخطأ، وإنما الإثم فيما تُعُمِّد.",
+          "after": "أُمر المؤمنون بنسبة من تبنوهم إلى آبائهم الحقيقيين، فإن لم يُعلم آباؤهم فهم إخوانهم في الدين، ولا إثم في الخطأ، وإنما الإثم في التعمد.",
+          "note": "Removed a decorative shadda; the heavily vocalised passive 'تُعُمِّد' replaced by the noun 'التعمد' (same meaning, no diacritics needed)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to attribute those they adopted to their real fathers; if the fathers are unknown, they are brothers in faith. There is no sin in an error, only in what is done deliberately.",
+          "after": "Believers are commanded to attribute those they adopted to their real fathers; if the fathers are unknown, they are their brothers in religion. There is no sin in an error, only in what is done deliberately.",
+          "note": "Arabic إخوانهم في الدين: 'their brothers in religion'; possessive restored."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "033-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay Alle si badan ugu xusaan qalbiga, carrabka iyo addimada, oo ay tasbiixsadaan subaxa iyo galabta. al-Sacdi: ugu yaraan adkaarta subaxa, fiidka iyo salaadaha kadib.",
+          "after": "Mu'miniinta waxaa la faray inay Alle si badan ugu xusaan qalbiga, carrabka iyo addimada, oo ay tasbiixsadaan subaxa iyo galabta. al-Sacdi: ugu yaraantiisu waa joogteynta adkaarta subaxa iyo fiidka iyo kuwa salaadaha kadib.",
+          "note": "The al-Sa'di clause had no verb or noun for 'keeping' (ملازمة); restored."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay Alle si badan ugu xusaan qalbiga, carrabka iyo addimada, oo ay tasbiixsadaan subaxa iyo galabta. al-Sacdi: ugu yaraantiisu waa joogteynta adkaarta subaxa iyo fiidka iyo kuwa salaadaha kadib.",
+          "after": "Mu'miniinta waxaa la faray inay Alle si badan ugu xusaan qalbiga, carrabka iyo addimada, oo ay tasbiixsadaan subaxa iyo galabta. Al-Sacdi: ugu yaraantiisu waa joogteynta adkaarta subaxa iyo fiidka iyo kuwa salaadaha kadib.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to remember Allah often with heart, tongue and limbs, and to glorify Him at the start and end of the day. al-Sa'di: at the least, keeping the morning and evening remembrances and those after the prayers.",
+          "after": "Believers are commanded to remember Allah often with heart, tongue and limbs, and to glorify Him at the start and end of the day. Al-Sa'di: at the least, keeping the morning and evening remembrances and those after the prayers.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-c07",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Marka nin furo haweeney uu meher la galay ka hor galmada, cido ma saarna. Waxaa la faray in la siiyo hadiyad (mutco) oo xoolo ah oo awoodda qiyaasteeda ah, si loogu qalbi qaboojiyo, iyo in si wanaagsan loo sii daayo iyadoo aan dhib loo geysan.",
+          "after": "Marka nin furo haweeney uu meher la galay ka hor galmada, ciddo ma saarna. Waxaa la faray in la siiyo hadiyad (mutco) oo xoolo ah oo awoodda qiyaasteeda ah, si loogu qalbi qaboojiyo, iyo in si wanaagsan loo sii daayo iyadoo aan dhib loo geysan.",
+          "note": "Spelling of the waiting period: ciddo (glossary G74 ciddada)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-c08",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu Nebiga ﷺ ku ammaanaa malaa'igta agtooda, malaa'igtuna way u duceeyaan. Mu'miniinta waxaa la faray inay ku salliyaan oo salaamaan. al-Sacdi: waa la sharciyeeyey waqti kasta, culimo badanna salaadda dhexdeeda bay ku waajibiyeen.",
+          "after": "Alle wuxuu Nebiga ﷺ ku ammaanaa malaa'igta agtooda, malaa'igtuna way u duceeyaan. Mu'miniinta waxaa la faray inay ku salliyaan oo salaamaan. Al-Sacdi: waa la sharciyeeyey waqti kasta, culimo badanna salaadda dhexdeeda bay ku waajibiyeen.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah states that He praises the Prophet ﷺ before the angels and that the angels pray for him, and commands the believers to send blessings and peace on him. al-Sa'di: it is prescribed at all times, and many scholars made it obligatory within the prayer.",
+          "after": "Allah states that He praises the Prophet ﷺ before the angels and that the angels pray for him, and commands the believers to send blessings and peace on him. Al-Sa'di: it is prescribed at all times, and many scholars made it obligatory within the prayer.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-c09",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu xaasaskiisa, gabdhihiisa iyo haweenka mu'miniinta ah ku amro inay jilbaabkooda isku soo dejiyaan si ay u asturnaadaan oo aan loo dhibin. al-Muyassar iyo al-Sacdi waxay xuseen asturidda wejiga, laabta iyo madaxa; al-Mukhtasar: si aan cawro u muuqan, wejigana ma xusin.",
+          "after": "Nebiga ﷺ waxaa la faray inuu xaasaskiisa, gabdhihiisa iyo haweenka mu'miniinta ah ku amro inay jilbaabkooda isku soo dejiyaan si ay u asturnaadaan oo aan loo dhibin. Al-Muyassar iyo al-Sacdi waxay xuseen asturidda wejiga, laabta iyo madaxa; al-Mukhtasar: si aan cawro u muuqan, wejigana ma xusin.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to tell his wives, his daughters and the believing women to draw their outer garments over themselves for covering and protection from harm. al-Muyassar and al-Sa'di: covering face, chest and head; al-Mukhtasar: so that no awra is exposed, without mentioning the face.",
+          "after": "The Prophet ﷺ is commanded to tell his wives, his daughters and the believing women to draw their outer garments over themselves for covering and protection from harm. Al-Muyassar and al-Sa'di: covering face, chest and head; al-Mukhtasar: so that no awra is exposed, without mentioning the face.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-c10",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan oo ay ku hadlaan hadal toosan oo run ah; Alle wuxuu u hagaajinayaa camalkooda, dambiyadoodana wuu u dhaafayaa.",
+          "after": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan oo ay ku hadlaan hadal toosan oo run ah; Alle wuxuu u ballanqaaday inuu camalkooda u hagaajiyo, dambiyadoodana u dhaafo.",
+          "note": "Arabic says Allah promised (وعدهم الله); Somali stated it as a plain fact."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa laga reebay inuu adeeco gaalada iyo munaafiqiinta waxa naftoodu jeceshahay; Alle waa og yahay dhagartooda.",
+          "after": "Nebiga ﷺ waxaa laga reebay inuu gaalada iyo munaafiqiinta ku adeeco waxa naftoodu jeceshahay; Alle waa og yahay dhagartooda.",
+          "note": "Missing preposition 'ku' (obey them in what they desire)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is forbidden to obey the disbelievers and hypocrites in what they desire; Allah knows what they plot.",
+          "after": "The Prophet ﷺ is prohibited from obeying the disbelievers and hypocrites in what they desire; Allah knows what they plot.",
+          "note": "نُهي → 'prohibited' (glossary §5); 'forbidden' is kept for حرّم."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Open (Phase 12): type is derived_warning but the Arabic words it as a direct prohibition (نُهي النبي ﷺ); a scholar should decide the type or the wording."
+        }
+      ]
+    },
+    {
+      "claimId": "033-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa Alle iyo Rasuulkiisa ku dhiba hadal ama ficil, Alle wuu ka fogeeyey naxariistiisa adduun iyo aakhiraba, wuxuuna aakhirada ugu diyaariyey cadaab dulli ah. al-Muyassar: dhibidda Alle waxaa ka mid ah shirkiga iyo dambiyada.",
+          "after": "Kuwa Alle iyo Rasuulkiisa ku dhiba hadal ama ficil, Alle wuu ka fogeeyey naxariistiisa adduun iyo aakhiraba, wuxuuna aakhirada ugu diyaariyey cadaab dulli ah. Al-Muyassar: dhibidda Alle waxaa ka mid ah shirkiga iyo dambiyada.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah states that whoever offends Him or His Messenger in word or deed is banished from His mercy in this world and the next, and that He has prepared for them in the Hereafter a humiliating punishment. al-Muyassar: offending Allah includes shirk and sins.",
+          "after": "Allah states that whoever offends Him or His Messenger in word or deed is banished from His mercy in this world and the next, and that He has prepared for them in the Hereafter a humiliating punishment. Al-Muyassar: offending Allah includes shirk and sins.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Kuwa mu'miniinta iyo mu'minaadka ku dhiba hadal ama ficil iyagoon wax gefin, waxay qaateen been abuur iyo dambi cad.",
+          "after": "Kuwa mu'miniinta iyo mu'minaadka ku dhiba hadal ama ficil, iyadoo kuwa la dhibayaa aanay wax dambi ah galin, waxay xambaarteen been abuur iyo dambi cad.",
+          "note": "'iyagoon wax gefin' could be read as referring to the harmers; made clear that the victims committed no wrong; 'qaateen' → 'xambaarteen' (bore)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-p04",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "نُهي المؤمنون عن إيذاء رسولهم، وأن يكونوا كالذين آذوا موسى فبرّأه الله مما قالوا.",
+          "after": "نُهي المؤمنون عن إيذاء رسولهم، وعن التشبه بمن آذوا موسى، فقد برّأه الله مما قالوه فيه.",
+          "note": "Seven-word run of verse wording (33:69) rephrased in reported speech; meaning unchanged."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Believers are forbidden to harm their Messenger and to be like those who harmed Moses, whom Allah cleared of what they said.",
+          "after": "Believers are prohibited from harming their Messenger and from being like those who harmed Moses, whom Allah cleared of what they said.",
+          "note": "نُهي → 'prohibited' (glossary §5)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-p05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka Naarta waxay ku doodi doonaan inay adeeceen madaxdoodii iyo waaweynahoodii oo lumiyey. al-Muyassar: adeecidda cid kale oo lagaga horyimaado amarka Alle iyo Rasuulkiisa waxay keentaa cadhada Alle, raacaha iyo la raacaana cadaabka way wadaagaan.",
+          "after": "Dadka Naarta waxay ku doodi doonaan inay adeeceen madaxdoodii iyo waaweynahoodii oo lumiyey. Al-Muyassar: adeecidda cid kale oo lagaga horyimaado amarka Alle iyo Rasuulkiisa waxay keentaa cadhada Alle, raacaha iyo la raacaana cadaabka way wadaagaan.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The people of the Fire will plead that they obeyed their chiefs and elders, who misled them. al-Muyassar: obeying others against the command of Allah and His Messenger brings His anger, and follower and followed share the punishment.",
+          "after": "The people of the Fire will plead that they obeyed their chiefs and elders, who misled them. Al-Muyassar: obeying others against the command of Allah and His Messenger brings His anger, and follower and followed share the punishment.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-p06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Munaafiqiintu waxay jebiyeen ballankii ay Alle la galeen. Waxaa loo sheegay in ka cararka dagaalka, iyagoo ka baqaya inay dhintaan ama la dilo, aanu waxba u tari doonin, maadaama ajalladu go'an yihiin.",
+          "after": "Munaafiqiintu waxay jebiyeen ballankii ay Alle la galeen. Alle wuxuu u sheegay in ka cararka dagaalka, iyagoo ka baqaya inay dhintaan ama la dilo, aanu waxba u tari doonin, maadaama ajalladu go'an yihiin.",
+          "note": "Arabic names the speaker (أخبرهم الله); Somali used an impersonal passive."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "033-p07",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "عرض الله الأمانة، وهي امتثال الأوامر واجتناب النواهي، على السماوات والأرض والجبال فأبين حملها وخفن منها، وحملها الإنسان، وكان ظلومًا لنفسه جهولًا.",
+          "after": "عرض الله الأمانة، وهي امتثال الأوامر واجتناب النواهي، على السماوات والأرض وعلى الجبال، فامتنعت من حملها وأشفقت منها، وحملها الإنسان، وكان كثير الظلم لنفسه شديد الجهل.",
+          "note": "Five-word run of verse wording (33:72) and the verse adjectives ظلوما/جهولا rephrased; meaning unchanged."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

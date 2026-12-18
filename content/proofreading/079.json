@@ -1,0 +1,130 @@
+{
+  "surah": 79,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "079-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "079-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofkii ka cabsada istaagga Rabbigiis hortiisa oo naftiisa ka celiya hawada, Jannada ayaa hoygiisa ah. al-Mukhtasar: waxa ay jeceshahay ee Alle xaaraantimeeyey; al-Muyassar: hawooyinka fasahaadsan; al-Sacdi: hawadu waxay noqotaa mid raacsan waxa Rasuulku keenay.",
+          "after": "Qofkii ka cabsada istaagga Rabbigiis hortiisa oo naftiisa ka celiya hawada, Jannada ayaa hoygiisa ah. Al-Mukhtasar: raacidda waxa ay jeceshahay ee Alle xarrimay; al-Muyassar: hawooyinka fasahaadsan; al-Sacdi: hawadiisu waxay noqotaa mid raacsan waxa Rasuulku keenay.",
+          "note": "Arabic اتباع (\"following\") was missing; \"xaaraantimeeyey\" replaced by the glossary form \"xarrimay\". Arabic هواه = his desire. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever fears standing before his Lord and restrains himself from desire, Paradise is his abode. al-Mukhtasar: from following desires Allah has forbidden; al-Muyassar: from corrupt desires; al-Sa'di: his desire comes to follow what the Messenger brought.",
+          "after": "Whoever fears standing before his Lord and restrains himself from desire, Paradise is his abode. Al-Mukhtasar: from following desires Allah has forbidden; al-Muyassar: from corrupt desires; al-Sa'di: his desire comes to follow what the Messenger brought.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "079-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Ciqaabtii Fircoon ee adduunka iyo aakhirada waxaa ku jira cashar u ah qofka Alle ka cabsada. al-Sacdi: kan Alle ka cabsadaa wuxuu ogaadaa in qof kasta oo isla weyneysta oo caasiya uu Alle ciqaabo adduunka iyo aakhirada.",
+          "after": "Ciqaabtii Fircoon ee adduunka iyo aakhirada waxaa ku jira cashar u ah qofka Alle ka cabsada. Al-Sacdi: kan Alle ka cabsadaa wuxuu ogaadaa in qof kasta oo isla weyneysta oo caasiya uu Alle ciqaabo adduunka iyo aakhirada.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "In Pharaoh's punishment in this world and the next is a lesson for whoever fears Allah. al-Sa'di: he learns that Allah punishes whoever is arrogant and disobeys, in this world and the Hereafter.",
+          "after": "In Pharaoh's punishment in this world and the next is a lesson for whoever fears Allah. Al-Sa'di: he learns that Allah punishes whoever is arrogant and disobeys, in this world and the Hereafter.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "079-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofkii xadgudba oo nolosha adduunka ka doorbida aakhirada, Naarta ayaa hoygiisa ah. al-Muyassar: kii ku caasiyey amarka Alle; al-Sacdi: kii ku dhiirraday dambiyada waaweyn, oo dadaalkiisa adduunka u huray, aakhirana illaaway.",
+          "after": "Qofkii xadgudba oo nolosha adduunka ka doorbida aakhirada, Naarta ayaa hoygiisa ah. Al-Muyassar: kii ku caasiyey amarka Alle; al-Sacdi: kii ku dhiirraday dambiyada waaweyn, oo dadaalkiisa adduunka u huray, aakhirana illaaway.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever transgresses and prefers the life of this world over the Hereafter, the Fire is his abode. al-Muyassar: rebelled against Allah's command; al-Sa'di: dared to commit major sins, gave his effort to this world and forgot the Hereafter.",
+          "after": "Whoever transgresses and prefers the life of this world over the Hereafter, the Fire is his abode. Al-Muyassar: rebelled against Allah's command; al-Sa'di: dared to commit major sins, gave his effort to this world and forgot the Hereafter.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

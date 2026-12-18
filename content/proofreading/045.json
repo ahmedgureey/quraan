@@ -1,0 +1,369 @@
+{
+  "surah": 45,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "045-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Jaathiyah waa suurad Makki ah. Waxay tilmaamaysaa calaamadaha Alle ee abuurka, dadka iyo xayawaanka, iyo waxa Alle dadka u sakhiray. Waxay ku goodinaysaa beenaalaha dembiga badan ee aayadaha ka jeedsada ama ku jees jeesa, waxay sheegaysaa Banii Israa'iil iyo kala qaybsankoodii, shareecada Nebiga ﷺ, qofka hawadiisa ilaah ka dhigta, beeninta soo-bixinta iyo ummad kasta oo jilba jabsatay Maalinta Xisaabta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Jaathiyah waa suurad Makki ah. Waxay tilmaamaysaa calaamadaha Alle ee abuurka, dadka iyo xayawaanka, iyo waxa Alle dadka u sakhiray. Waxay ku goodinaysaa beenaalaha dambiga badan ee aayadaha ka jeedsada ama ku jees jeesa, waxay sheegaysaa Banii Israa'iil iyo kala qaybsankoodii, shareecada Nebiga ﷺ, qofka hawadiisa ilaah ka dhigta, beeninta soo-bixinta iyo ummad kasta oo jilba jabsatay Maalinta Xisaabta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "045-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أُمر النبي ﷺ أن يقول للمؤمنين أن يصفحوا عمن أساء إليهم ممن لا يرجون أيام الله، والله يجزي كل قوم بما كسبوا، وقال السعدي: يأمر عباده المؤمنين بحسن الخلق والصبر. وقال ابن كثير: كان هذا في ابتداء الإسلام، ثم لما أصر المشركون على العناد شُرع للمؤمنين الجهاد.",
+          "after": "أُمر النبي ﷺ أن يقول للمؤمنين أن يصفحوا عمن أساء إليهم من الذين لا رجاء لهم في أيام الله، والله يجزي كل قوم بما كسبوا، وقال السعدي: يأمر عباده المؤمنين بحسن الخلق والصبر. وقال ابن كثير: كان هذا في ابتداء الإسلام، ثم لما أصر المشركون على العناد شُرع للمؤمنين الجهاد.",
+          "note": "verse_overlap: 4-word run of verse wording (those who do not hope for Allah's days); rephrased with the same meaning (لا رجاء لهم في أيام الله)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was commanded to tell the believers to overlook those who harm them and do not hope for Allah's days; Allah will repay every people for what they earned. al-Sa'di: Allah commands the believers to good character and patience. Ibn Kathir: this was at the beginning of Islam; later, when the polytheists persisted in obstinacy, striving (jihad) was prescribed for the believers.",
+          "after": "The Prophet ﷺ was commanded to tell the believers to overlook those who harm them and do not hope for Allah's days; Allah will repay every people for what they earned. al-Sa'di: Allah commands His believing servants to show good character and patience. Ibn Kathir: this was at the beginning of Islam; later, when the polytheists persisted in obstinacy, striving (jihad) was prescribed for the believers.",
+          "note": "\"commands the believers to good character\" is ungrammatical; Arabic عباده المؤمنين = His believing servants."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu mu'miniinta u sheego inay dhaafaan kuwa dhibaya ee aan rajayn maalmaha Alle; Alle ayaa qolo kasta ku abaalmarin doona waxay kasbadeen. al-Sacdi: Alle wuxuu mu'miniinta faray akhlaaq wanaagsan iyo samir. Ibn Kathiir: tani waxay ahayd bilowgii Islaamka; markii dambe, markii mushrikiintu ku adkaysteen madax-adayggooda, mu'miniinta waxaa loo sharciyeeyay jihaad.",
+          "after": "Nebiga ﷺ waxaa la faray inuu mu'miniinta u sheego inay dhaafaan kuwa dhibaya ee aan rajayn maalmaha Alle; Alle ayaa qolo kasta ku abaalmarin doona waxay kasbadeen. Al-Sacdi: Alle wuxuu mu'miniinta faray akhlaaq wanaagsan iyo samir. Ibn Kathiir: tani waxay ahayd bilowgii Islaamka; markii dambe, markii mushrikiintu ku adkaysteen madax-adayggooda, mu'miniinta waxaa loo sharciyeeyay jihaad.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was commanded to tell the believers to overlook those who harm them and do not hope for Allah's days; Allah will repay every people for what they earned. al-Sa'di: Allah commands His believing servants to show good character and patience. Ibn Kathir: this was at the beginning of Islam; later, when the polytheists persisted in obstinacy, striving (jihad) was prescribed for the believers.",
+          "after": "The Prophet ﷺ was commanded to tell the believers to overlook those who harm them and do not hope for Allah's days; Allah will repay every people for what they earned. Al-Sa'di: Allah commands His believing servants to show good character and patience. Ibn Kathir: this was at the beginning of Islam; later, when the polytheists persisted in obstinacy, striving (jihad) was prescribed for the believers.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Open scholar question (OPEN_QUESTIONS 045-c01): Ibn Kathir reports this command as belonging to early Islam before jihad was prescribed; should it be presented as abrogated, limited in scope, or a general virtue of pardoning? Wording kept as in the Arabic."
+        }
+      ]
+    },
+    {
+      "claimId": "045-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "سخّر الله للناس ما في السماوات والأرض جميعًا من فضله، وفي ذلك آيات لقوم يتفكرون، وقال الميسر: فإياه فاعبدوا ولا تجعلوا له شريكًا.",
+          "after": "سخّر الله للناس ما في السماوات والأرض جميعًا من فضله، وفي ذلك دلائل للمتفكرين، وقال الميسر: فإياه فاعبدوا ولا تجعلوا له شريكًا.",
+          "note": "\"وفي ذلك آيات لقوم يتفكرون\" stays very close to the verse wording; rephrased."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu dadka u sakhiray waxa samooyinka iyo dhulka ku jira oo dhan fadligiisa; tani waxay calaamad u tahay kuwa fikira. al-Muyassar: isaga keligiis caabuda oo shariig ha u yeelina.",
+          "after": "Alle, fadligiisa darteed, wuxuu dadka u sakhiray waxa samooyinka iyo dhulka ku jira oo dhan; taasna waxaa ku jira calaamado loogu talagalay kuwa fikira. al-Muyassar: isaga keligiis caabuda oo shariig ha u yeelina.",
+          "note": "\"fadligiisa\" hung loosely at the end of the clause and \"calaamad u tahay\" was singular for آيات; restructured."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle, fadligiisa darteed, wuxuu dadka u sakhiray waxa samooyinka iyo dhulka ku jira oo dhan; taasna waxaa ku jira calaamado loogu talagalay kuwa fikira. al-Muyassar: isaga keligiis caabuda oo shariig ha u yeelina.",
+          "after": "Alle, fadligiisa darteed, wuxuu dadka u sakhiray waxa samooyinka iyo dhulka ku jira oo dhan; taasna waxaa ku jira calaamado loogu talagalay kuwa fikira. Al-Muyassar: isaga keligiis caabuda oo shariig ha u yeelina.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah has made all that is in the heavens and the earth serve people, out of His bounty; people who reflect find signs in this. al-Muyassar: so worship Him alone and set up no partner.",
+          "after": "Allah has made all that is in the heavens and the earth serve people, out of His bounty; people who reflect find signs in this. Al-Muyassar: so worship Him alone and set up no partner.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "045-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "open"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la saaray shareeco cad, waxaana la faray inuu raaco oo aanu raacin hawada kuwa aan xaqa aqoon. al-Muyassar: aayaddu waxay muujinaysaa waajibnimada u hoggaansanka xukunkeeda.",
+          "after": "Nebiga ﷺ waxaa la saaray shareeco cad, waxaana la faray inuu raaco oo aanu raacin hawada kuwa aan xaqa aqoon. Al-Muyassar: aayaddu waxay muujinaysaa waajibnimada u hoggaansanka xukunkeeda.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was set on a clear way and commanded to follow it and not the whims of those ignorant of the truth. al-Muyassar: the verse shows the obligation to submit to its rulings.",
+          "after": "The Prophet ﷺ was set on a clear way and commanded to follow it and not the whims of those ignorant of the truth. Al-Muyassar: the verse shows the obligation to submit to its rulings.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "semantic",
+          "language": "all",
+          "field": "explanation",
+          "note": "Carried over from Phase 12: in al-Muyassar's sentence the masculine pronoun of حكمه may refer to Allah or to the Prophet ﷺ; Somali (xukunkeeda) and English (its rulings) refer it to the Sharia. Not changed without knowing the referent; a human should confirm."
+        }
+      ]
+    },
+    {
+      "claimId": "045-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "045-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qofka hawadiisa ilaah ka dhigta oo wax kasta oo uu jecel yahay sameeya, Alle wuu lumiyaa, qalbigiisana wuu shaabadeeyaa. al-Muyassar: kadib markii aqoontu gaadhay oo xujadu ku oogantay.",
+          "after": "Qofka hawadiisa ilaah ka dhigta oo wax kasta oo uu jecel yahay sameeya, Alle wuu lumiyaa, qalbigiisana wuu shaabadeeyaa. Al-Muyassar: kadib markii aqoontu gaadhay oo xujadu ku oogantay.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever takes his desire as his god, following it in everything, is led astray by Allah and his heart is sealed. al-Muyassar: after knowledge reached him and the proof was established.",
+          "after": "Whoever takes his desire as his god, following it in everything, is led astray by Allah and his heart is sealed. Al-Muyassar: after knowledge reached him and the proof was established.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "045-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Banii Israa'iil kuma kala qaybsamin ilaa ay xaqa garteen oo xujadu ku oogantay kadib, waxaana u horseeday xadgudub iyo raadinta madaxnimo. al-Muyassar: tani waa digniin ummaddan uga digaysa inay jidkooda raacdo.",
+          "after": "Banii Israa'iil kuma kala qaybsamin ilaa ay xaqa garteen oo xujadu ku oogantay kadib, waxaana u horseeday xadgudub iyo raadinta madaxnimo. Al-Muyassar: tani waa digniin ummaddan uga digaysa inay jidkooda raacdo.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Children of Israel divided only after they had come to know the truth and the proof had been established against them, out of transgression and the desire for leadership. al-Muyassar: this warns this community against following their path.",
+          "after": "The Children of Israel divided only after they had come to know the truth and the proof had been established against them, out of transgression and the desire for leadership. Al-Muyassar: this warns this community against following their path.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "045-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "The people of the Fire will be told their punishment came from mocking Allah's verses and being deceived by the life of this world.",
+          "after": "The people of the Fire will be told that their punishment is because they mocked Allah's verses and were deceived by the life of this world.",
+          "note": "Missing \"that\" after \"told\"; reported clause made explicit."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "045-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "زعم منكرو البعث أنه لا حياة غير هذه الحياة الدنيا، ولا علم لهم بما يقولون، وإنما يتبعون الظن، وقال المختصر: والظن لا يُغني عن الحق شيئًا.",
+          "after": "زعم منكرو البعث أنه لا حياة غير هذه الحياة الدنيا، ولا علم لهم بما يقولون، وإنما يتبعون الظن. وقال المختصر: والظن لا يقوم مقام الحق.",
+          "note": "al-Mukhtasar's closing sentence nearly repeated the verse wording on conjecture and the truth; rephrased with the same meaning."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "Kuwa diiday soo-bixinta waxay yidhaahdeen nolosha adduunka ayaa keliya jirta; aqoon uma laha, mala keliya ayay raacaan. al-Mukhtasar: maluhu xaqa waxba kama taro.",
+          "after": "Kuwa diiday soo-bixinta waxay yidhaahdeen nolosha adduunka ayaa keliya jirta; aqoon uma laha, mala keliya ayay raacaan. al-Mukhtasar: maluhu xaqa meeshiisa ma buuxin karo.",
+          "note": "Followed the Arabic rephrasing; the old clause read like a verse translation."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "The deniers of resurrection claimed there is only this worldly life; they have no knowledge and follow only conjecture. al-Mukhtasar: conjecture is of no avail against the truth.",
+          "after": "The deniers of resurrection claimed there is only this worldly life; they have no knowledge and follow only conjecture. al-Mukhtasar: conjecture cannot take the place of the truth.",
+          "note": "\"is of no avail against the truth\" is a common English rendering of the verse; rephrased."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa diiday soo-bixinta waxay yidhaahdeen nolosha adduunka ayaa keliya jirta; aqoon uma laha, mala keliya ayay raacaan. al-Mukhtasar: maluhu xaqa meeshiisa ma buuxin karo.",
+          "after": "Kuwa diiday soo-bixinta waxay yidhaahdeen nolosha adduunka ayaa keliya jirta; aqoon uma laha, mala keliya ayay raacaan. Al-Mukhtasar: maluhu xaqa meeshiisa ma buuxin karo.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The deniers of resurrection claimed there is only this worldly life; they have no knowledge and follow only conjecture. al-Mukhtasar: conjecture cannot take the place of the truth.",
+          "after": "The deniers of resurrection claimed there is only this worldly life; they have no knowledge and follow only conjecture. Al-Mukhtasar: conjecture cannot take the place of the truth.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "surah": 46,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "046-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "046-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu aadanaha ku adkeeyey inuu u wanaag falo waalidkiis noloshooda iyo geeridooda kadib, gaar ahaan hooyadiis oo ku uurqaadday una dhashay dhib. al-Muyassar: xaqa hooyadu wuu ka weyn yahay kan aabbaha.",
+          "after": "Alle wuxuu aadanaha ku adkeeyey inuu u wanaag falo waalidkiis noloshooda iyo geeridooda kadib, gaar ahaan hooyadiis oo dhib ku uurqaadday, dhibna ku dhashay. al-Muyassar: xaqa hooyadu wuu ka weyn yahay kan aabbaha.",
+          "note": "\"una dhashay dhib\" was awkward; \"with hardship\" now qualifies both carrying and bearing, as in the Arabic."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu aadanaha ku adkeeyey inuu u wanaag falo waalidkiis noloshooda iyo geeridooda kadib, gaar ahaan hooyadiis oo dhib ku uurqaadday, dhibna ku dhashay. al-Muyassar: xaqa hooyadu wuu ka weyn yahay kan aabbaha.",
+          "after": "Alle wuxuu aadanaha ku adkeeyey inuu u wanaag falo waalidkiis noloshooda iyo geeridooda kadib, gaar ahaan hooyadiis oo dhib ku uurqaadday, dhibna ku dhashay. Al-Muyassar: xaqa hooyadu wuu ka weyn yahay kan aabbaha.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah has firmly enjoined on every person kindness to his parents in their lifetime and after their death, especially his mother who carried and bore him with hardship. al-Muyassar: her right over her child is greater than the father's.",
+          "after": "Allah has firmly enjoined on every person kindness to his parents in their lifetime and after their death, especially his mother who carried and bore him with hardship. Al-Muyassar: her right over her child is greater than the father's.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "046-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "046-c03",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "الذين قالوا ربنا الله ثم استقاموا على الإيمان والعمل الصالح لا خوف عليهم ولا هم يحزنون.",
+          "after": "من أقرّوا بأن الله ربهم، ثم ثبتوا على الإيمان والعمل الصالح، فلا يلحقهم خوف ولا حزن.",
+          "note": "verse_overlap: 6-word run, and Phase 12 open issue (the affirmation formula and the closing phrase about fear and grief repeated the verse); rephrased in reported speech with the same meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "046-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Kooxdii jinniga ahayd waxay qowmkoodii ugu yeedheen inay ka jawaabaan Nebiga ﷺ oo rumeeyaan, si Alle u dhaafo dembiyadooda una badbaadiyo cadaab xanuun badan.",
+          "after": "Kooxdii jinniga ahayd waxay qowmkoodii ugu yeedheen inay ka jawaabaan Nebiga ﷺ oo rumeeyaan, si Alle u dhaafo dambiyadooda una badbaadiyo cadaab xanuun badan.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "046-c05",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أُمر النبي ﷺ أن يصبر على تكذيب قومه كما صبر أولو العزم من الرسل، وألا يستعجل لهم العذاب.",
+          "after": "أُمر النبي ﷺ أن يصبر على تكذيب قومه صبرَ الرسل أصحاب العزم، وألا يستعجل لهم العذاب.",
+          "note": "verse_overlap: 6-word run of verse wording (patience like that of the messengers of firm resolve); rephrased with the same meaning."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to be patient with his people's denial as the messengers of firm resolve were, and not to seek to hasten their punishment.",
+          "after": "The Prophet ﷺ was commanded to be patient with his people's denial as the messengers of firm resolve were, and not to seek to hasten their punishment.",
+          "note": "Arabic أُمر is past; aligned the tense with the other items (\"was commanded\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "046-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "The most misguided of people is one who worships something other than Allah that will not answer his prayers even until the Day of Resurrection, and is unaware of his call.",
+          "after": "The most misguided of people is one who worships something other than Allah that will not answer his call until the Day of Resurrection and is unaware of it.",
+          "note": "\"and is unaware of his call\" had an unclear subject; دعاء rendered consistently as call."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "046-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "The son is described who spoke with contempt to his parents when they called him to believe in the resurrection while they implored Allah's help for him. al-Sa'di: this is the state of the undutiful child, the worst of states.",
+          "after": "The Surah describes the son who spoke with contempt to his parents when they called him to believe in the resurrection, while they implored Allah's help for him. al-Sa'di: this is the state of the undutiful child, the worst of states.",
+          "note": "Relative clause separated from its noun (\"The son is described who…\"); restructured."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la sheegay wiilkii waalidkiis quudhsi kula hadlay markay ugu yeedheen inuu rumeeyo soo-bixinta, iyagoo Alle uga gargaar baryaya. al-Sacdi: tani waa xaaladda caasiga, waana xaaladda ugu xun.",
+          "after": "Waxaa la sheegay wiilkii waalidkiis quudhsi kula hadlay markay ugu yeedheen inuu rumeeyo soo-bixinta, iyagoo Alle uga gargaar baryaya. Al-Sacdi: tani waa xaaladda caasiga, waana xaaladda ugu xun.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Surah describes the son who spoke with contempt to his parents when they called him to believe in the resurrection, while they implored Allah's help for him. al-Sa'di: this is the state of the undutiful child, the worst of states.",
+          "after": "The Surah describes the son who spoke with contempt to his parents when they called him to believe in the resurrection, while they implored Allah's help for him. Al-Sa'di: this is the state of the undutiful child, the worst of states.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "046-p03",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "يوبَّخ الكفار بأنهم أذهبوا طيباتهم في حياتهم الدنيا، ويجزون بسبب استكبارهم في الأرض بغير الحق وخروجهم عن طاعة الله.",
+          "after": "يوبَّخ الكفار بأنهم أذهبوا طيباتهم في حياتهم الدنيا، ويُجزَون بسبب تكبّرهم في الأرض دون حق وخروجهم عن طاعة الله.",
+          "note": "verse_overlap: 4-word run of verse wording (arrogance on earth without right); rephrased."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "046-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qowmkii Caad waxaa la siiyey maqal, arag iyo qalbi, laakiin waxba uma tarin markay aayadaha Alle diideen. al-Muyassar: waxay u isticmaaleen waxa Alle ka cadhaysiiya.",
+          "after": "Qowmkii Caad waxaa la siiyey maqal, arag iyo qalbi, laakiin waxba uma tarin markay aayadaha Alle diideen. Al-Muyassar: waxay u isticmaaleen waxa Alle ka cadhaysiiya.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The people of 'Ad were given hearing, sight and hearts, yet these did not help them when they rejected Allah's signs. al-Muyassar: they used them in what angers Allah.",
+          "after": "The people of 'Ad were given hearing, sight and hearts, yet these did not help them when they rejected Allah's signs. Al-Muyassar: they used them in what angers Allah.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

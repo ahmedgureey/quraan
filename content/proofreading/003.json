@@ -1,0 +1,408 @@
+{
+  "surah": 3,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "003-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "003-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "003-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Bixinta waxa aad jeceshahay",
+          "after": "Bixinta waxa aad jeceshihiin",
+          "note": "Arabic تحبون is plural; Somali used the singular \"aad jeceshahay\"."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Heerka wanaagga (birr) lama gaadho ilaa qofku ku bixiyo jidka Alle xoolaha uu jecel yahay; wax kasta oo la bixiyo, yar iyo badanba, Alle waa ogyahay.",
+          "after": "Heerka wanaagga (birr) lama gaadho ilaa qofku ku bixiyo jidka Alle xoolaha uu jecel yahay; wax kasta oo la bixiyo, yar iyo badanba, Alle wuu og yahay.",
+          "note": "\"waa ogyahay\" → standard \"wuu og yahay\"."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "003-c03",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أوجب الله على الناس حجّ البيت على من استطاع إليه سبيلًا.",
+          "after": "أوجب الله حجّ بيته الحرام على كل قادر على الوصول إليه من الناس.",
+          "note": "Two four-word runs of verse wording (على الناس حج البيت؛ من استطاع إليه سبيلا) rephrased in reported speech; same ruling and condition."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "003-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "003-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay si wadajir ah ugu dhegaan Kitaabka iyo Sunnada, xusuustaana nicmada Alle ee isu soo dhoweeyey qalbiyadooda kadib cadaawad.",
+          "after": "Mu'miniinta waxaa la faray inay si wadajir ah ugu dhegaan Kitaabka iyo Sunnada, xusuustaana nicmada Alle markii uu qalbiyadooda isku soo dhoweeyey kadib cadaawad.",
+          "note": "The relative clause made \"the favour\" the subject of uniting; Arabic إذ ألّف = when He united."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "003-c06",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "لتكن من المؤمنين جماعة تدعو إلى الخير، وتأمر بالمعروف، وتنهى عن المنكر، وأولئك هم المفلحون.",
+          "after": "أُمر المؤمنون أن تقوم منهم جماعة تدعو إلى الخير، وتأمر بالمعروف وتنهى عن المنكر، وأولئك هم أهل الفلاح.",
+          "note": "The sentence reproduced the verse almost word for word (لتكن ... وأولئك هم المفلحون); rephrased as reported speech with the same command and promise."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "003-c07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "003-c08",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "By Allah's mercy the Prophet ﷺ was gentle with his companions; he was commanded to pardon them, seek forgiveness for them and consult them, then rely on Allah once decided.",
+          "after": "By Allah's mercy the Prophet ﷺ was gentle with his companions; he was commanded to pardon them, seek forgiveness for them and consult them, and, once he had decided, to rely on Allah.",
+          "note": "\"once decided\" had no subject."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "003-c09",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "003-c10",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "003-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "major",
+          "before": "Reebista in gaalada laga dhigto awliyo halkii mu'miniinta",
+          "after": "Reebista in gaalada laga dhigto xulafo halkii mu'miniinta",
+          "note": "Somali \"awliyo\" usually means saints; أولياء here means allies."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "grammar"
+          ],
+          "severity": "major",
+          "before": "Mu'miniinta waxaa laga reebay inay gaalada ka dhigtaan awliyo ay jecel yihiin oo ay u gargaaraan halkii mu'miniinta, marka laga reebo qof ka baqaya dhibkooda marka uu awooddooda ku hoos jiro.",
+          "after": "Mu'miniinta waxaa laga reebay inay gaalada ka dhigtaan xulafo ay jecel yihiin oo ay u gargaaraan halkii mu'miniinta, marka laga reebo qof ka baqaya dhibkooda isagoo awooddooda ku hoos jira.",
+          "note": "Somali \"awliyo\" usually means saints; أولياء here means allies. \"marka uu\" → \"isagoo\" (Arabic وهو = while)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "003-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "003-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Reebista in cadow loo dhigto saaxiib sir-hayaha ah",
+          "after": "Reebista in cadow laga dhigto saaxiib sir-hayaha ah",
+          "note": "\"loo dhigto\" → \"laga dhigto\" (make someone into)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa laga reebay inay sir-hayaal ka dhigtaan kuwa aan mu'minka ahayn oo cadaawaddoodu muuqato, siraha muslimiintana u sheegaan.",
+          "after": "Mu'miniinta waxaa laga reebay inay sir-hayaal ka dhigtaan kuwa aan mu'miniinta ahayn oo cadaawaddoodu muuqato, siraha muslimiintana u sheegaan.",
+          "note": "Number agreement: \"mu'minka\" (singular) → \"mu'miniinta\"."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "003-p04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "word_choice"
+          ],
+          "severity": "major",
+          "before": "Mu'miniinta waxaa laga reebay inay cunaan ribada, taas oo jaahiliyadda deynta laban-laab uga dhigi jirtay, waxaana la faray inay Alle ka cabsadaan. Xusidda laban-laabku waxay muujinaysaa sida ay ribadu u xun tahay, ribaduna waa xaaraan xataa haddii korodhku yar yahay.",
+          "after": "Mu'miniinta waxaa laga reebay inay cunaan ribada, taas oo xilligii jaahiliyadda deynta ku laban-laabmi jirtay marar badan, waxaana la faray inay Alle ka cabsadaan. Xusidda laban-laabku waxay muujinaysaa sida ay ribadu u xun tahay, ribaduna waa xaaraan xataa haddii korodhku yar yahay.",
+          "note": "Arabic أضعافًا كثيرة = many times over; Somali said only \"double\". \"jaahiliyadda\" alone read as a subject."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Phase 12 unresolved religious item (disputed flag; OPEN_QUESTIONS 003-p04): is the disputed flag still needed? Wording kept exactly at the Arabic level."
+        }
+      ]
+    },
+    {
+      "claimId": "003-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "003-p06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "003-p07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "003-p08",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "لا يظن الذين يبخلون بما آتاهم الله ويمنعون حقه أنه خير لهم، بل يُطوَّقونه يوم القيامة.",
+          "after": "لا يظنّ من بخل بما أعطاه الله ومنع حقه أن ذلك خير له، بل يُطوَّقه يوم القيامة.",
+          "note": "Five-word run of verse wording (الذين يبخلون بما آتاهم الله) rephrased; same warning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "003-p09",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "كل نفس ذائقة الموت، وتوفّى الأجور يوم القيامة، وما الحياة الدنيا إلا متاع الغرور.",
+          "after": "كل إنسان سيموت، وتُوفّى الأجور كاملة يوم القيامة، وليست الحياة الدنيا إلا متاعًا خادعًا.",
+          "note": "The field reproduced verse wording (كل نفس ذائقة الموت؛ وما الحياة الدنيا إلا متاع الغرور); rephrased in plain MSA with the same meaning."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "003-p10",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

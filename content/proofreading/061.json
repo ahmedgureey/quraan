@@ -1,0 +1,309 @@
+{
+  "surah": 61,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "061-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "capitalization",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Suuradda As-Saf waa suurad Madani ah. Waxay ku bilaabanaysaa tasbiixda abuurka, waxayna canaanaysaa qofka sheega wax uusan samayn. Waxay xusaysaa Muuse iyo qowmkiisii, iyo bishaaradii Ciise ee Rasuul gadaashiis iman doona, iyo in diinta Alle ay ka adkaan doonto. Waxay u yeedhaysaa \"ganacsi\" badbaadiya: iimaanka iyo ku dadaalidda jidka Alle, waxayna ku dhammaanaysaa amarka ah inay noqdaan gargaarayaasha diinta Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda As-Saf waa suurad Madani ah. Waxay ku bilaabanaysaa tasbiixda abuurka, waxayna canaanaysaa qofka sheega wax uusan samayn. Waxay xusaysaa Muuse iyo qowmkiisii, iyo bishaaradii Ciise ee rasuul gadaashiis iman doona, iyo in diinta Alle ay ka adkaan doonto. Waxay u yeedhaysaa \"ganacsi\" badbaadiya: iimaanka iyo ku dadaalidda jidka Alle, waxayna ku dhammaanaysaa amarka ah inay noqdaan gargaarayaasha Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Indefinite برسول → lower-case 'rasuul'; the overview Arabic says أنصار الله (helpers of Allah), as the English, without 'diinta'."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "سورة الصف سورة مدنية. تبدأ بتسبيح الخلق، وتنكر على من يقول ما لا يفعل، وتذكر موسى وقومه، وبشارة عيسى برسول يأتي من بعده، وظهور دين الله، وتدعو إلى تجارة منجية هي الإيمان والجهاد في سبيل الله، وتختم بالأمر بأن يكونوا أنصار الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة الصف سورة مدنية. تبدأ بتسبيح الخلق، وتنكر على من يقول ما لا يفعل، وتذكر موسى وقومه، وبشارة عيسى برسول يأتي من بعده، وظهور دين الله. وتدعو إلى تجارة منجية هي الإيمان والجهاد في سبيل الله، وتختم بالأمر بأن يكونوا أنصار الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "38-word sentence split."
+        }
+      ]
+    },
+    {
+      "claimId": "061-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay noqdaan gargaarayaasha diinta Alle sidii xawaariyiintii Ciise. al-Sacdi: hadal iyo ficil, iyagoo diinta Alle oogaya oo ku dadaalaya in la oogo.",
+          "after": "Mu'miniinta waxaa la faray inay noqdaan gargaarayaasha diinta Alle sidii xawaariyiintii Ciise. Al-Sacdi: hadal iyo ficil, iyagoo diinta Alle oogaya oo ku dadaalaya in la oogo.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are commanded to be helpers of Allah's religion, as the disciples were for Jesus. al-Sa'di: in word and deed, by upholding Allah's religion and striving to establish it.",
+          "after": "Believers are commanded to be helpers of Allah's religion, as the disciples were for Jesus. Al-Sa'di: in word and deed, by upholding Allah's religion and striving to establish it.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "061-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa loo tilmaamay ganacsi ka badbaadiya cadaab xanuun badan: inay rumeeyaan Alle iyo Rasuulkiisa, oo ku dadaalaan jidkiisa hantidooda iyo naftooda. al-Mukhtasar iyo al-Muyassar waxay ku daraan in sidaas loo degdego, loona hoggaansamo.",
+          "after": "Mu'miniinta waxaa loo tilmaamay ganacsi ka badbaadiya cadaab xanuun badan: inay rumeeyaan Alle iyo Rasuulkiisa, oo ku dadaalaan jidkiisa hantidooda iyo naftooda. Al-Mukhtasar iyo al-Muyassar waxay ku daraan in sidaas loo degdego, loona hoggaansamo.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "دُل المؤمنون على تجارة تنجيهم من عذاب أليم: الإيمان بالله ورسوله والجهاد في سبيله بالأموال والأنفس، وزاد المختصر والميسر: فسارعوا إليه، فامتثلوا ذلك.",
+          "after": "دُل المؤمنون على تجارة تنجيهم من عذاب أليم: الإيمان بالله ورسوله والجهاد في سبيله بالأموال والأنفس، وأضاف المختصر والميسر الحث على المسارعة إلى ذلك وامتثاله.",
+          "note": "Two bare imperatives after the attribution read like a quotation; rephrased as reported speech with the same content (hasten to it and carry it out)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are shown a trade that saves them from a painful punishment: believing in Allah and His Messenger and striving in His way with wealth and self. al-Mukhtasar and al-Muyassar add a call to hasten to it and carry it out.",
+          "after": "Believers are shown a trade that saves them from a painful punishment: believing in Allah and His Messenger and striving in His way with wealth and self. Al-Mukhtasar and al-Muyassar add a call to hasten to it and carry it out.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "061-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Suuraddu waxay sheegaysaa in Alle jecel yahay kuwa jidkiisa ugu dagaallama iyagoo saf habaysan ah, oo isku dhegan sida hal dhisme oo adag. al-Sacdi: saffafku ha ahaadeen kuwo isku siman oo aan dildilaac lahayn, si isu gargaar iyo midnimo u dhacdo.",
+          "after": "Suuraddu waxay sheegaysaa in Alle jecel yahay kuwa jidkiisa ugu dagaallama iyagoo saf habaysan ah, oo isku dhegan sida hal dhisme oo adag. Al-Sacdi: saffafku ha ahaadeen kuwo isku siman oo aan dildilaac lahayn, si isu gargaar iyo midnimo u dhacdo.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "diacritics"
+          ],
+          "severity": "major",
+          "before": "يحب الله الذين يقاتلون في سبيله صفًّا كأنهم بنيان مرصوص، وقال السعدي: صفًّا متراصًّا متساويًا من غير خلل، به يحصل التعاضد.",
+          "after": "يحب الله من يقاتلون في سبيله وهم صفوف متلاصقة كالبناء المتين، وقال السعدي: صفا متراصا متساويا من غير خلل، به يحصل التعاضد.",
+          "note": "Eight-word run of 61:4 rephrased (ranks joined like a solid building); decorative tanwin/shadda on صفا متراصا متساويا removed."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Surah states that Allah loves those who fight in His cause standing in ordered ranks, joined firmly together like one solid building. al-Sa'di: ranks even and closed, without gaps, so that they support one another.",
+          "after": "The Surah states that Allah loves those who fight in His cause standing in ordered ranks, joined firmly together like one solid building. Al-Sa'di: ranks even and closed, without gaps, so that they support one another.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open verse_wording issue (61:4) resolved by rephrasing; a reviewer should confirm the new Arabic wording."
+        }
+      ]
+    },
+    {
+      "claimId": "061-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa lagu canaantay inay sheegaan wax aanay samayn; arrintaas waa nacayb weyn Alle agtiisa. al-Muyassar: waa canaanta qofka ficilkiisu ka duwan yahay hadalkiisa; al-Sacdi: waxaa habboon in kan wanaagga faraa uu ugu horreeyo ku dhaqankiisa.",
+          "after": "Mu'miniinta waxaa lagu canaantay inay sheegaan wax aanay samayn; arrintaas waa nacayb weyn Alle agtiisa. Al-Muyassar: waa canaanta qofka ficilkiisu ka duwan yahay hadalkiisa; al-Sacdi: waxaa habboon in kan wanaagga faraa uu ugu horreeyo ku dhaqankiisa.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "أنكر الله على المؤمنين أن يقولوا ما لا يفعلون، وكبر ذلك مقتًا عنده، قال الميسر: هذا إنكار على من يخالف فعله قوله، وقال السعدي: ينبغي للآمر بالخير أن يكون أول الناس إليه مبادرة.",
+          "after": "أنكر الله على المؤمنين أن يقولوا ما لا يفعلون، وكبر ذلك مقتًا عنده، وقال الميسر: هذا إنكار على من يخالف فعله قوله، وقال السعدي: ينبغي للآمر بالخير أن يكون أول الناس إليه مبادرة.",
+          "note": "Coordinating و added before the attribution."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Believers are rebuked for saying what they do not do; it is most hateful to Allah. al-Muyassar: a rebuke to whoever's deeds contradict his words; al-Sa'di: whoever enjoins good should be the first to do it.",
+          "after": "Believers are rebuked for saying what they do not do; it is most hateful to Allah. Al-Muyassar: a rebuke to whoever's deeds contradict his words; al-Sa'di: whoever enjoins good should be the first to do it.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "061-p02",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "لا أحد أشد ظلمًا ممن اختلق على الله الكذب وجعل له شركاء، وهو يُدعى إلى الإسلام.",
+          "after": "لا أحد أشد ظلمًا ممن اختلق على الله الكذب وجعل له شركاء، مع أنه مدعوّ إلى الإسلام.",
+          "note": "Four-word run of 61:7 rephrased; same meaning (while being invited to Islam)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open verse_wording issue (61:7) resolved by rephrasing; reviewer to confirm."
+        }
+      ]
+    },
+    {
+      "claimId": "061-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qowmkii Muuse way dhibeen iyagoo og inuu Rasuulka Alle yahay; leexashadii ay xaqa ka doorteen darteed ayuu Alle qalbiyadooda u leexiyey. al-Muyassar: ciqaab u ah leexashadii ay naftooda u doorteen.",
+          "after": "Qowmkii Muuse way dhibeen Nebigooda iyagoo og inuu Rasuulka Alle yahay; leexashadii ay xaqa ka doorteen darteed ayuu Alle qalbiyadooda u leexiyey. Al-Muyassar: ciqaab u ah leexashadii ay naftooda u doorteen.",
+          "note": "Object (نبيهم, their prophet) was missing. Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "grammar"
+          ],
+          "severity": "major",
+          "before": "آذى قوم موسى نبيهم وهم يعلمون أنه رسول الله، فلما زاغوا أزاغ الله قلوبهم، قال الميسر: عقوبة لهم على زيغهم الذي اختاروه لأنفسهم.",
+          "after": "آذى قوم موسى نبيهم وهم يعلمون أنه رسول الله، فلما مالوا عن الحق أمال الله قلوبهم عنه، وقال الميسر: عقوبة لهم على زيغهم الذي اختاروه لأنفسهم.",
+          "note": "Five-word run of 61:5 rephrased (when they turned from the truth Allah turned their hearts from it); و added before the attribution."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Moses' people harmed him though they knew he was Allah's messenger; because they chose to turn from the truth, Allah let their hearts turn away. al-Muyassar: a punishment for the deviation they chose for themselves.",
+          "after": "Moses' people harmed him though they knew he was Allah's messenger; because they chose to turn from the truth, Allah let their hearts turn away. Al-Muyassar: a punishment for the deviation they chose for themselves.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open verse_wording issue (61:5) resolved by rephrasing; reviewer to confirm."
+        }
+      ]
+    }
+  ]
+}

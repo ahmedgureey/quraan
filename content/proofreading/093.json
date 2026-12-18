@@ -1,0 +1,141 @@
+{
+  "surah": 93,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "093-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "consistency",
+            "terminology"
+          ],
+          "severity": "major",
+          "before": "Suuradda Ad-Duxaa waa suurad Makki ah. Waxay u degsiinaysaa Nebiga ﷺ in Rabbigiis aanu ka tegin oo aanu nicin markii waxyigu daahay, in aakhiro ay uga khayr badan tahay adduunka, iyo in uu siin doono wax uu raalli ku noqdo. Waxay xusuusinaysaa nimcooyinkii Alle u galay markuu agoonta ahaa, iyo hanuunka iyo hodantinimada uu siiyey, kadibna waxay faraysaa sharfidda agoonta, aan la canaanan kan wax weyddiista, iyo ka sheekaynta nimcada Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ad-Duxaa waa suurad Makki ah. Waxay u degsiinaysaa Nebiga ﷺ in Rabbigiis aanu ka tegin oo aanu nicin markii waxyigu daahay, in aakhiradu u khayr badan tahay, iyo in uu siin doono wax uu raalli ku noqdo. Waxay xusuusinaysaa nimcooyinkii Alle u galay markuu agoonta ahaa, iyo hanuunka iyo hodantinimada uu siiyey, kadibna waxay faraysaa sharfidda agoonta, aan la canaanan kan wax weyddiista, iyo ka sheekaynta nimcada Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Arabic says only that the Hereafter is better for him; \"than this world\" was added. Glossary form aakhirada."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "093-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku mahadnaqo nimcooyinka Alle oo ka sheekeeyo. al-Sacdi: waxay ka kooban tahay nimcooyinka diinta iyo adduunka; ka sheekaynta nimcada Alle waxay ku baaqdaa shukrigeeda, qalbiyadana waxay u jeclaysiisaa kan nimcada bixiyey.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ku mahadnaqo nimcooyinka Alle oo ka sheekeeyo. Al-Sacdi: waxay ka kooban tahay nimcooyinka diinta iyo adduunka; ka sheekaynta nimcada Alle waxay ku baaqdaa shukrigeeda, qalbiyadana waxay u jeclaysiisaa kan nimcada bixiyey.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was commanded to thank Allah for His favours and speak of them. al-Sa'di: this covers favours of religion and of this world; speaking of Allah's favour leads to gratitude and makes hearts love the One who gave it.",
+          "after": "The Prophet ﷺ was commanded to thank Allah for His favours and speak of them. Al-Sa'di: this covers favours of religion and of this world; speaking of Allah's favour leads to gratitude and makes hearts love the One who gave it.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "093-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa laga reebay inuu si xun ula dhaqmo agoonta oo uu dulleeyo. al-Sacdi: laabtaadu yaanay ka cidhiidhiyin, hana canaanan, ee sharraf, wax u fududaada sii, una samee sida aad jeceshahay in loogu sameeyo ilmahaaga adiga kadib.",
+          "after": "Nebiga ﷺ waxaa laga reebay inuu si xun ula dhaqmo agoonta oo uu dulleeyo. Al-Sacdi: laabtaadu yaanay ka cidhiidhiyin, hana canaanan, ee sharraf, wax u fududaada sii, una samee sida aad jeceshahay in loogu sameeyo ilmahaaga adiga kadib.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was prohibited from mistreating or humiliating the orphan. al-Sa'di: do not be impatient with him or scold him; honour him, give what you can, and treat him as you would want your own child treated after you.",
+          "after": "The Prophet ﷺ was prohibited from mistreating or humiliating the orphan. Al-Sa'di: do not be impatient with him or scold him; honour him, give what you can, and treat him as you would want your own child treated after you.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "093-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa laga reebay inuu canaanto kan baahan ee wax weyddiista. al-Muyassar: quudi oo baahidiisa u gud; al-Sacdi: sii wax kuu fudud ama si wanaagsan u celi. Waxaa ku jira kan hanti weyddiista iyo kan cilmi weyddiista.",
+          "after": "Nebiga ﷺ waxaa laga reebay inuu canaanto kan baahan ee wax weyddiista. Al-Muyassar: quudi oo baahidiisa u gud; al-Sacdi: sii wax kuu fudud ama si wanaagsan u celi. Waxaa ku jira kan hanti weyddiista iyo kan cilmi weyddiista.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ was prohibited from rebuffing the needy person who asks. al-Muyassar: feed him and meet his need; al-Sa'di: give what you can or turn him away kindly. This includes one asking for wealth and one asking for knowledge.",
+          "after": "The Prophet ﷺ was prohibited from rebuffing the needy person who asks. Al-Muyassar: feed him and meet his need; al-Sa'di: give what you can or turn him away kindly. This includes one asking for wealth and one asking for knowledge.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "surah": 13,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "013-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "sentence_structure",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Ar-Racd waxay caddaynaysaa in Kitaabku xaq yahay, waxayna muujinaysaa calaamadaha Alle ee samooyinka, dhulka, dhirta iyo onkodka. Waxay ku sifaynaysaa xaqa iyo baadilka masaal xumbo iyo bir ah, waxayna tilmaamaysaa sifooyinka kuwa caqliga leh: oofinta ballanka, xidhiidhka qaraabada, samirka, salaadda iyo bixinta. Waxay sheegaysaa in qalbiyadu ku degaan xusidda Alle, iyo in Alle aanu qoom ka wareejin nicmo ay ku jiraan ilaa ay iyagu ka leexdaan shukrigii iyo adeecaddii ay ku jireen. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ar-Racd waxay caddaynaysaa in Kitaabku xaq yahay, waxayna muujinaysaa calaamadaha Alle ee samooyinka, dhulka, dhirta iyo onkodka. Waxay xaqa iyo baadilka ku masaalaysaa xumbada iyo birta, waxayna tilmaamaysaa sifooyinka kuwa caqliga leh: oofinta ballanka, xidhiidhka qaraabada, samirka, salaadda iyo wax-bixinta. Waxay sheegaysaa in qalbiyadu ku degaan xusidda Alle, iyo in Alle aanu qoom ka wareejin nicmo ay ku jiraan ilaa ay iyagu ka leexdaan shukrigii iyo adeecaddii ay ku jireen. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "'ku sifaynaysaa ... masaal xumbo iyo bir ah' was a calque; 'ku masaalaysaa xumbada iyo birta'; الإنفاق = wax-bixinta."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "سورة الرعد تقرر أن الكتاب حق، وتعرض آيات الله في السماوات والأرض والنبات والرعد، وتضرب مثل الحق والباطل بالزبد والمعدن، وتصف أولي الألباب: الوفاء بالعهد، وصلة الرحم، والصبر، والصلاة، والإنفاق، وتبيّن أن القلوب تسكن وتأنس بذكر الله، وأن الله لا يحوّل قومًا عن نعمة هم فيها حتى يتحوّلوا هم عمّا كانوا عليه من الشكر والطاعة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة الرعد تقرر أن الكتاب حق، وتعرض آيات الله في السماوات والأرض والنبات والرعد، وتضرب مثل الحق والباطل بالزبد والمعدن، وتذكر صفات أولي الألباب: الوفاء بالعهد، وصلة الرحم، والصبر، والصلاة، والإنفاق، وتبيّن أن القلوب تسكن وتأنس بذكر الله، وأن الله لا يحوّل قومًا عن نعمة هم فيها حتى يتحوّلوا هم عمّا كانوا عليه من الشكر والطاعة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "وتصف أولي الألباب: الوفاء... described people by a list of acts; وتذكر صفات أولي الألباب."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "013-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "013-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Oofinta ballanka iyo xidhiidhka qaraabada",
+          "after": "Oofinta ballanka iyo xidhidda waxa Alle faray in la xidho",
+          "note": "The Somali title narrowed صلة ما أمر الله بوصله (joining all that Allah commanded to be joined) to kinship only; the explanation gives kinship only as an example."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "013-c03",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "يصبرون على الطاعة وعن المعصية ابتغاء وجه ربهم، ويقيمون الصلاة، وينفقون سرًّا وعلانية، ويدرؤون بالحسنة السيئة.",
+          "after": "يصبرون على الطاعة وعن المعصية طلبًا لرضا ربهم، ويؤدّون الصلاة، وينفقون في السر والعلن، ويدفعون الإساءة بالإحسان.",
+          "note": "Several short runs of 13:22 wording (ابتغاء وجه ربهم، ويدرؤون بالحسنة السيئة) rephrased in own words; same four qualities."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "013-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "013-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "013-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "013-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "Alle ayaa risiqa ballaadhiya oo cidhiidhiya cidduu doono; gaaladu waxay ku farxeen nolosha adduunka, iyadoo aakhirada marka la barbar dhigo ay tahay raaxo yar oo dhammaanaysa.",
+          "after": "Alle ayaa risiqa ballaadhiya oo cidhiidhiya cidduu doono; gaaladu waxay ku farxeen nolosha adduunka, halka nolosha adduunku, marka aakhirada lala barbar dhigo, ay tahay raaxo yar oo dhammaanaysa.",
+          "note": "'iyadoo aakhirada marka la barbar dhigo ay tahay' had an unclear subject; made the world the subject."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Allah widens and narrows provision for whom He wills; the disbelievers rejoiced in the life of this world, which next to the Hereafter is only brief enjoyment.",
+          "after": "Allah widens and narrows provision for whom He wills; the disbelievers rejoiced in the life of this world, which next to the Hereafter is only a small and passing enjoyment.",
+          "note": "متاعًا قليلًا زائلًا = small and passing enjoyment ('brief' dropped 'small')."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

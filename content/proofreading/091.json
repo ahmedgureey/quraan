@@ -1,0 +1,160 @@
+{
+  "surah": 91,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "091-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Ash-Shams waa suurad Makki ah. Waxay ku dhaartaa qorraxda, dayaxa, maalinta, habeenka, samada, dhulka iyo nafta, in Alle nafta u caddeeyey jidka khayrka iyo jidka sharka, in uu guulaystay kan naftiisa daahiriya, uuna khasaaray kan ku qariya dembiyada. Waxay xusaysaa Thamuud oo beeniyey nebigooda Saalix oo halaagsantay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ash-Shams waa suurad Makki ah. Waxay ku dhaartaa qorraxda, dayaxa, maalinta, habeenka, samada, dhulka iyo nafta, in Alle nafta u caddeeyey jidka khayrka iyo jidka sharka, in uu guulaystay kan naftiisa daahiriya, uuna khasaaray kan ku qariya dambiyada. Waxay xusaysaa Thamuud oo beeniyey nebigooda Saalix oo halaagsantay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Glossary spelling dambi (not dembi)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "091-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "spelling",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Alle nafta wuxuu u fahamsiiyey waxa xun si ay uga fogaato iyo waxa wanaagsan si ay u samayso. Waxaa guulaystay kan naftiisa ku qurxiya akhlaaqda wanaagsan oo ka nadiifiya xumaha. al-Sacdi: wuxuu ka daahiriyey dembiyada, kor ugu qaaday adeecidda Alle, kuna sarraysiiyey cilmi waxtar leh iyo camal wanaagsan.",
+          "after": "Alle nafta wuxuu u fahamsiiyey waxa xun si ay uga fogaato iyo waxa wanaagsan si ay u samayso. Waxaa guulaystay kan naftiisa ku qurxiya akhlaaqda wanaagsan oo ka nadiifiya xumaha. Al-Sacdi: wuxuu ka daahiriyey dambiyada, kor ugu qaaday adeecidda Alle, kuna sarraysiiyey cilmi waxtar leh iyo camal wanaagsan.",
+          "note": "Sentence-initial scholar name capitalised. Glossary spelling dambi (not dembi)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah made the soul understand what is evil, to avoid it, and what is good, to do it. Whoever purifies his soul, adorning it with virtues and clearing it of vices, succeeds. al-Sa'di: he cleanses it of sins and raises it through obedience to Allah, beneficial knowledge and good deeds.",
+          "after": "Allah made the soul understand what is evil, to avoid it, and what is good, to do it. Whoever purifies his soul, adorning it with virtues and clearing it of vices, succeeds. Al-Sa'di: he cleanses it of sins and raises it through obedience to Allah, beneficial knowledge and good deeds.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "091-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Digniin: in nafta lagu qariyo dembiyada",
+          "after": "Digniin: in nafta lagu qariyo dambiyada",
+          "note": "Glossary spelling dambi (not dembi)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "spelling",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Waa khasaaray kan naftiisa ku qariya dembiyada iyo xumaha. al-Sacdi: kan ku wasakheeya akhlaaq xun, ka taga waxa kamilaya oo kobciya, oo adeegsada waxa fool xumeeya.",
+          "after": "Waa khasaaray kan naftiisa ku qariya dambiyada iyo xumaha. Al-Sacdi: kan ku wasakheeya akhlaaq xun, ka taga waxa kamilaya oo kobciya, oo adeegsada waxa fool xumeeya.",
+          "note": "Sentence-initial scholar name capitalised. Glossary spelling dambi (not dembi)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever hides his soul away in sins and wrongdoing fails. al-Sa'di: he stains it with vices, leaves what perfects it and makes it grow, and uses what disgraces it.",
+          "after": "Whoever hides his soul away in sins and wrongdoing fails. Al-Sa'di: he stains it with vices, leaves what perfects it and makes it grow, and uses what disgraces it.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "091-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization",
+            "spelling",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Thamuud waxay nebigooda u beeniyeen xad gudubkooda dembiyada. Kan ugu xun ayaa dilay hasha, kuwa kalena way ku raalli ahaayeen, sidaas darteed dembiga way la wadaageen, cadaabkuna wuu wada gaadhay. al-Sacdi: xad-gudubkooda iyo iska-sarraysiintooda xaqa darteed.",
+          "after": "Thamuud waxay nebigooda u beeniyeen xad-gudubkooda dambiyada darteed. Kan ugu xun ayaa dilay hasha, kuwa kalena way ku raalli ahaayeen, sidaas darteed dambiga way la wadaageen, cadaabkuna wuu wada gaadhay. Al-Sacdi: xad-gudubkooda iyo iska-sarraysiintooda xaqa darteed.",
+          "note": "The causal phrase lacked \"darteed\" (بسبب). Sentence-initial scholar name capitalised. Glossary spelling dambi (not dembi)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Thamud denied their prophet because of their excess in sin. The most wretched of them killed the she-camel with the others' approval, so they shared the sin and the punishment covered them all. al-Sa'di: because of their transgression and holding themselves above the truth.",
+          "after": "Thamud denied their prophet because of their excess in sin. The most wretched of them killed the she-camel with the others' approval, so they shared the sin and the punishment covered them all. Al-Sa'di: because of their transgression and holding themselves above the truth.",
+          "note": "Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

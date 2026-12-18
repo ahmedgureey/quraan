@@ -1,0 +1,277 @@
+{
+  "surah": 8,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "008-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Anfaal waa suurad Madani ah oo inteeda badan soo degtay xilligii dagaalkii Badar. Waxay caddaysay in qaniimadu Alle iyo Rasuulkiisa u taallo, waxayna sifaysay mu'miniinta dhabta ah. Waxay xusuusinaysaa gargaarkii Alle ee Badar, waxayna ku amraysaa adeecidda Alle iyo Rasuulka, ilaalinta amaanada iyo cabsida Alle. Waxay kaloo dejinaysaa anshaxa la-kulanka cadowga, xeerarka heshiisyada iyo nabadda, maxaabiista, iyo isu-gargaarka mu'miniinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Anfaal waa suurad Madani ah oo inteeda badan soo degtay xilligii dagaalkii Badar. Waxay caddaysay in qaniimadu Alle iyo Rasuulkiisa u taallo, waxayna sifaysay mu'miniinta dhabta ah. Waxay xusuusinaysaa gargaarkii Alle ee Badar, waxayna ku amraysaa adeecidda Alle iyo Rasuulka, ilaalinta amaanada iyo cabsida Alle. Waxay kale oo dejinaysaa anshaxa la-kulanka cadowga, xeerarka heshiisyada iyo nabadda, maxaabiista, iyo isu-gargaarka mu'miniinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "\"kaloo\" → standard \"kale oo\"."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "008-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan, waxa dhexdooda ah hagaajiyaan oo khilaafka ka dhaafaan, Alle iyo Rasuulkana adeecaan. Waxay soo degtay markii qaniimadii Badar lagu murmay.",
+          "after": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan, waxa dhexdooda ah hagaajiyaan oo khilaafka ka dhaafaan, Alle iyo Rasuulkana adeecaan. Tanina waxay soo degtay markii ay isku khilaafeen qaniimadii Badar.",
+          "note": "Sentence had no subject; Arabic حين تنازعوا names the believers as those who disputed."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "008-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "True believers' hearts tremble when Allah is mentioned, His verses increase their faith, they rely on their Lord, establish prayer and spend from what He provides.",
+          "after": "When Allah is mentioned, the hearts of true believers tremble; His verses increase their faith, and they rely on their Lord, establish prayer and spend from what He has provided.",
+          "note": "Subject shifted from \"hearts\" to \"they\" mid-list."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "008-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay Alle iyo Rasuulkiisa adeecaan, uguna jawaabaan marka loogu yeero waxa noloshooda ku jirto, iyagoo hubsan in Isaga loo soo kulmin doono.",
+          "after": "Mu'miniinta waxaa la faray inay Alle iyo Rasuulkiisa adeecaan, uguna jawaabaan marka loogu yeero waxa noloshooda ku jirto, iyagoo hubaa in Isaga loo soo kulmin doono.",
+          "note": "\"hubsan\" (checked) → \"hubaa\" (certain), Arabic موقنين."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "008-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "008-c05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "008-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Phase 12 unresolved religious item (OPEN_QUESTIONS 008-c06): Ibn Kathir records a view that 8:61 was abrogated (which he rejects); should the item mention it? Not changed."
+        }
+      ]
+    },
+    {
+      "claimId": "008-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "all",
+          "field": "explanation",
+          "note": "Phase 12 unresolved religious item (disputed flag; OPEN_QUESTIONS 008-p01): should the item mention the view that the verse was specific to Badr? Not changed."
+        }
+      ]
+    },
+    {
+      "claimId": "008-p02",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "نُهي المؤمنون أن يكونوا كالذين قالوا سمعنا وهم لا يسمعون سماع تدبّر واتعاظ.",
+          "after": "نُهي المؤمنون أن يتشبهوا بمن ادّعى السماع وهو لا يسمع سماع تدبّر واتعاظ.",
+          "note": "Six-word run of verse wording (كالذين قالوا سمعنا وهم لا يسمعون) rephrased in reported speech; same prohibition."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "008-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "008-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "008-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "008-p06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "008-p07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "008-p08",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "008-p09",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Haddii laga baqo khiyaano qoom heshiis lala galay, Rasuulka ﷺ waxaa la faray inuu si cad ugu sheego joojinta heshiiska; weerar lama-filaan ah waa khiyaano, Allena ma jecla khaa'imiinta.",
+          "after": "Haddii laga baqo khiyaano qoom heshiis lala galay, Rasuulka ﷺ waxaa la faray inuu si cad ugu sheego joojinta heshiiska; weerar lama-filaan ah waa khiyaano, Allena ma jecla kuwa khiyaanada leh.",
+          "note": "\"khaa'imiinta\" is an unfamiliar Arabic loan; \"kuwa khiyaanada leh\" is the everyday Somali, matching \"khiyaano\" earlier in the sentence."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

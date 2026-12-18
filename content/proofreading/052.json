@@ -1,0 +1,220 @@
+{
+  "surah": 52,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "052-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "052-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "readability"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to be patient with his Lord's decree, being under Allah's watch and care, and to glorify and praise his Lord when he rises. al-Sa'di: both the decreed and the legislated.",
+          "after": "The Prophet ﷺ is commanded to be patient with his Lord's decree, being under Allah's watch and care, and to glorify and praise his Lord when he rises. al-Sa'di: this covers both what Allah decrees in creation and what He legislates.",
+          "note": "\"both the decreed and the legislated\" left the noun implicit and was hard to follow."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku samro xukunka Rabbigiis, maadaama Alle arkayo oo ilaalinayo, iyo inuu Rabbigiis tasbiixsado oo ammaano marka uu kaco. al-Sacdi: xukunka qadarka iyo kan sharciga labadaba.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ku samro xukunka Rabbigiis, maadaama Alle arkayo oo ilaalinayo, iyo inuu Rabbigiis tasbiixsado oo ammaano marka uu kaco. Al-Sacdi: xukunka qadarka iyo kan sharciga labadaba.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to be patient with his Lord's decree, being under Allah's watch and care, and to glorify and praise his Lord when he rises. al-Sa'di: this covers both what Allah decrees in creation and what He legislates.",
+          "after": "The Prophet ﷺ is commanded to be patient with his Lord's decree, being under Allah's watch and care, and to glorify and praise his Lord when he rises. Al-Sa'di: this covers both what Allah decrees in creation and what He legislates.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "052-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka Jannada waxay sheegaan inay adduunka, iyagoo ehelkooda dhex jooga, ka cabsan jireen cadaabka Alle. al-Sacdi: cabsidaas ayaa ka dhigtay inay dembiyada ka tagaan.",
+          "after": "Dadka Jannada waxay sheegaan inay adduunka, iyagoo ehelkooda dhex jooga, ka cabsan jireen cadaabka Alle. Al-Sacdi: cabsidaas ayaa ka dhigtay inay dembiyada ka tagaan.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The people of Paradise recall that in the world, among their families, they feared Allah's punishment. al-Sa'di: that fear made them abandon sins.",
+          "after": "The people of Paradise recall that in the world, among their families, they feared Allah's punishment. Al-Sa'di: that fear made them abandon sins.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Dadka Jannada waxay sheegaan inay adduunka, iyagoo ehelkooda dhex jooga, ka cabsan jireen cadaabka Alle. Al-Sacdi: cabsidaas ayaa ka dhigtay inay dembiyada ka tagaan.",
+          "after": "Dadka Jannada waxay sheegaan inay adduunka, iyagoo ehelkooda dhex jooga, ka cabsan jireen cadaabka Alle. Al-Sacdi: cabsidaas ayaa ka dhigtay inay dambiyada ka tagaan.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "052-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta ay carruurtoodu iimaanka ku raacday, Alle wuxuu carruurtaas gaadhsiinayaa darajadooda Jannada xataa haddii camalkoodu gaadhi waayo, iyadoo aan waalidka abaalkooda waxba laga dhimin. Qof kastaa wuxuu ku xidhan yahay camalkiisa, mana qaado dembiga qof kale.",
+          "after": "Mu'miniinta ay carruurtoodu iimaanka ku raacday, Alle wuxuu carruurtaas gaadhsiinayaa darajadooda Jannada xataa haddii camalkoodu gaadhi waayo, iyadoo aan waalidka abaalkooda waxba laga dhimin. Qof kastaa wuxuu ku xidhan yahay camalkiisa, mana qaado dambiga qof kale.",
+          "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "052-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Maalintaas halaag iyo khasaare ayaa u sugaya beenaalayaasha. al-Muyassar: kuwa baadilka ku ciyaara oo diintooda jees jees iyo ciyaar ka dhiga.",
+          "after": "Maalintaas halaag iyo khasaare ayaa u sugaya beenaalayaasha. Al-Muyassar: kuwa baadilka ku ciyaara oo diintooda jees jees iyo ciyaar ka dhiga.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Ruin and loss await the deniers on that Day. al-Muyassar: those who play in falsehood and take their religion as mockery and play.",
+          "after": "Ruin and loss await the deniers on that Day. Al-Muyassar: those who play in falsehood and take their religion as mockery and play.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "052-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "زعم المشركون أن النبي ﷺ اختلق القرآن، قال المختصر: بل هم يستكبرون عن الإيمان، وقال الميسر والسعدي: لو آمنوا لم يقولوا ما قالوا.",
+          "after": "زعم المشركون أن النبي ﷺ اختلق القرآن. قال المختصر: بل هم يستكبرون عن الإيمان، وقال الميسر والسعدي: لو آمنوا لم يقولوا ما قالوا.",
+          "note": "Comma before the first attribution replaced by a full stop."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mushrikiintu waxay sheegeen in Nebiga ﷺ uu Qur'aanka iska hindisay. al-Mukhtasar: kibir ayaa ka celiyey iimaanka; al-Muyassar iyo al-Sacdi: haddii ay rumayn lahaayeen, ma odhan lahaayeen.",
+          "after": "Mushrikiintu waxay sheegeen in Nebiga ﷺ uu Qur'aanka iska hindisay. Al-Mukhtasar: kibir ayaa ka celiyey iimaanka; al-Muyassar iyo al-Sacdi: haddii ay rumayn lahaayeen, ma odhan lahaayeen.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The polytheists claimed the Prophet ﷺ invented the Quran. al-Mukhtasar: their arrogance kept them from faith; al-Muyassar and al-Sa'di: had they believed, they would not have said it.",
+          "after": "The polytheists claimed the Prophet ﷺ invented the Quran. Al-Mukhtasar: their arrogance kept them from faith; al-Muyassar and al-Sa'di: had they believed, they would not have said it.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

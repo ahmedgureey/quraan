@@ -1,0 +1,119 @@
+{
+  "surah": 85,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "085-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Buruuj waa suurad Makki ah. Waxay ka warramaysaa kuwii godadka qoday oo mu'miniinta dab ku gubay iimaankooda dartiis, waxayna sheegaysaa in kuwa mu'miniinta dhibay oo aan toobad keenin cadaab u sugan yahay, mu'miniintana Janno. Waxay xusaysaa qabashada adag ee Alle, dambi-dhaafkiisa iyo jacaylkiisa, iyo in Qur'aanku ku jiro Looxa la dhawray. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Buruuj waa suurad Makki ah. Waxay ka warramaysaa kuwii godadka qoday oo mu'miniinta dab ku gubay iimaankooda dartiis, waxayna sheegaysaa in kuwa mu'miniinta dhibay oo aan toobad keenin cadaab u sugan yahay, mu'miniintana Jannada. Waxay xusaysaa qabashada adag ee Alle, dambi-dhaafkiisa iyo jacaylkiisa, iyo in Qur'aanku ku jiro Looxa la dhawray. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Definite form Jannada (glossary G36)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "085-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Alle waa u dambi-dhaafe kuwa toobad keena, wuuna jecel yahay awliyadiisa",
+          "after": "Alle wuu u dambi-dhaafaa kuwa toobad keena, wuuna jecel yahay awliyadiisa",
+          "note": "\"waa u dambi-dhaafe\" is ungrammatical; verbal form used."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle waa u dambi-dhaafe addoomihiisa toobad keena, wuuna jecel yahay awliyadiisa Alle ka cabsada. al-Sacdi: wuxuu dhaafaa dambiyada oo dhan qofkii toobad keena, wuuna cafiyaa qofkii dambi-dhaaf weydiista oo u soo noqda.",
+          "after": "Alle wuu u dambi-dhaafaa addoomihiisa toobad keena, wuuna jecel yahay awliyadiisa Alle ka cabsada. Al-Sacdi: wuxuu dhaafaa dambiyada oo dhan qofkii toobad keena, wuuna cafiyaa qofkii dambi-dhaaf weydiista oo u soo noqda.",
+          "note": "\"waa u dambi-dhaafe\" is ungrammatical; verbal form used. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah forgives the sins of those of His servants who repent and loves His allies who are mindful of Him. al-Sa'di: He forgives all sins for whoever repents and pardons whoever seeks His forgiveness and turns back to Him.",
+          "after": "Allah forgives the sins of those of His servants who repent and loves His allies who are mindful of Him. Al-Sa'di: He forgives all sins for whoever repents and pardons whoever seeks His forgiveness and turns back to Him.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "085-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwii mu'miniinta dhibay waxba kama aysan cayban iimaankooda Alle mooyee. Kuwa mu'miniinta iyo mu'minaadka dab ku cadaabay si ay diintooda uga leexiyaan, kadibna aan toobad keenin, waxaa u sugan cadaabka Jahannamo. al-Sacdi: Alle wuxuu u bandhigay toobadda.",
+          "after": "Kuwii mu'miniinta dhibay waxba kama aysan cayban iimaankooda Alle mooyee. Kuwa mu'miniinta iyo mu'minaadka dab ku cadaabay si ay diintooda uga leexiyaan, kadibna aan toobad keenin, waxaa u sugan cadaabka Jahannamo. Al-Sacdi: Alle wuxuu u bandhigay toobadda.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The persecutors held nothing against the believers except their faith in Allah. Those who tormented believing men and women with fire to turn them from their religion, and then did not repent, will have the punishment of Hell. al-Sa'di: the door of repentance was offered to them.",
+          "after": "The persecutors held nothing against the believers except their faith in Allah. Those who tormented believing men and women with fire to turn them from their religion, and then did not repent, will have the punishment of Hell. Al-Sa'di: repentance was offered to them.",
+          "note": "\"the door of\" is not in the Arabic (عرض عليهم التوبة). Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

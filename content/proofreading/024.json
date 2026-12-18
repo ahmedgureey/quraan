@@ -1,0 +1,485 @@
+{
+  "surah": 24,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "024-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "An-Nur is a Madinan Surah whose rulings Allah made binding. It deals with the penalties for zina and false accusation, li'an, the incident of the slander (al-ifk) and its lessons, asking permission to enter homes, lowering the gaze and guarding chastity, marriage, the parable of Allah's light, and obedience to Allah and the Messenger. The selected teachings are not a complete list.",
+          "after": "An-Nur is a Madinan Surah whose rulings Allah made binding. It deals with the penalties for zina and false accusation, li'an, and the incident of the slander (al-ifk) and its lessons. It also covers asking permission to enter homes, lowering the gaze and guarding chastity, marriage, the parable of Allah's light, and obedience to Allah and the Messenger. The selected teachings are not a complete list.",
+          "note": "Split a 44-word list sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "024-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Markii mu'miniintu maqleen beentii, waxay ahayd inay walaalahood u maleeyaan wanaag oo ay yidhaahdaan: tani waa been cad. al-Sacdi: Alle wuxuu addoomihiisa ku hanuuniyey sidan markii ay maqlaan hadal noocan ah.",
+          "after": "Markii mu'miniintu maqleen beentii, waxay ahayd inay walaalahood u maleeyaan wanaag oo ay yidhaahdaan: tani waa been cad. Al-Sacdi wuxuu yiri: Alle wuxuu addoomihiisa ku hanuuniyey sidan markii ay maqlaan hadal noocan ah.",
+          "note": "Sentence-initial name capitalised; telegraphic attribution given a verb."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "When the believers heard the slander, they should have thought well of their brothers and said: this is a clear lie. al-Sa'di: Allah guides His servants on hearing such talk.",
+          "after": "When the believers heard the slander, they should have thought well of their brothers and said: this is a clear lie. Al-Sa'di says that Allah guided His servants in what to do when they hear such talk.",
+          "note": "Sentence-initial name capitalised; tense follows the Arabic أرشد."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "024-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Ahlu-fadliga iyo kuwa hantida haysta waxaa laga reebay inay ku dhaartaan inay joojiyaan kaalmada qaraabadooda baahan dambi dartiis, waxaana la faray inay cafiyaan oo dhaafaan. al-Mukhtasar wuxuu sheegay sababta: Abu Bakar iyo Misdax.",
+          "after": "Kuwa fadliga leh iyo kuwa hantida haysta waxaa laga reebay inay ku dhaartaan inay joojiyaan kaalmada qaraabadooda baahan dambi dartiis, waxaana la faray inay cafiyaan oo dhaafaan. Al-Mukhtasar wuxuu sheegay in sababtu ahayd Abu Bakar iyo Misdax.",
+          "note": "Arabic construct Ahlu-fadli replaced by plain Somali; sentence-initial name capitalised; telegraphic ending made a clause."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "People of virtue and means were forbidden to swear to cut off their giving to needy relatives because of a sin, and were commanded to pardon and overlook. al-Mukhtasar names the occasion: Abu Bakr and Mistah.",
+          "after": "People of virtue and means were prohibited from swearing to cut off their giving to needy relatives because of a sin, and were commanded to pardon and overlook. Al-Mukhtasar names the occasion: Abu Bakr and Mistah.",
+          "note": "نُهي → prohibited (glossary §5); sentence-initial name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "024-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "024-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "word_choice",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Raggu ha dhawreen indhahooda iyo cismadooda",
+          "after": "Indho-dhawrka iyo cismo-ilaalinta ragga",
+          "note": "Jussive title (let the men guard) made nominal like the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "grammar",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Men lower their gaze and guard their chastity",
+          "after": "Men lowering their gaze and guarding their chastity",
+          "note": "Title made nominal like the Arabic."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "terminology"
+          ],
+          "severity": "major",
+          "before": "The Messenger ﷺ is told to tell believing men to lower their gaze from what is unlawful for them and to guard their chastity from what is forbidden.",
+          "after": "The Messenger ﷺ is commanded to tell believing men to lower their gaze from what is unlawful for them and to guard their chastity from what is forbidden.",
+          "note": "Arabic أُمر: \"is told\" weakened the command (glossary §5)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "024-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "word_choice",
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Haweenku ha dhawreen indhahooda, cismadooda iyo qurxintooda",
+          "after": "Indho-dhawrka iyo cismo-ilaalinta haweenka iyo inaanay qurxintooda muujin",
+          "note": "Jussive title made nominal; \"guard their adornment\" did not render عدم إبداء الزينة (not displaying adornment)."
+        },
+        {
+          "language": "en",
+          "field": "title",
+          "types": [
+            "grammar",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Women lower their gaze, guard their chastity and conceal adornment",
+          "after": "Women lowering their gaze, guarding their chastity and not displaying adornment",
+          "note": "Title made nominal; عدم إبداء الزينة rendered literally (not displaying)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "terminology"
+          ],
+          "severity": "major",
+          "before": "The Messenger ﷺ is told to tell believing women to lower their gaze from what is unlawful, guard their chastity, not display their adornment except what cannot be hidden, and cover their chests with their head-coverings.",
+          "after": "The Messenger ﷺ is commanded to tell believing women to lower their gaze from what is unlawful, guard their chastity, not display their adornment except what cannot be hidden, and cover their chests with their head-coverings.",
+          "note": "Arabic أُمر: \"is told\" weakened the command (glossary §5)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open question (still open): details of 24:31 (scope of \"their women\", face covering). Translations add none of these details."
+        }
+      ]
+    },
+    {
+      "claimId": "024-c06",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Toobadda Alle loo keeno, dhammaan mu'miniinta",
+          "after": "Toobad u keenidda Alle ee mu'miniinta oo dhan",
+          "note": "Awkward comma construction made one noun phrase."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "024-c07",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open question (still open): grade of the command to marry off the unmarried (al-Sa'di vs the others). Translations keep \"commanded\" without a grade."
+        },
+        {
+          "kind": "linguistic",
+          "language": "so",
+          "field": "explanation",
+          "note": "\"hodmiyo\" (enrich) should be confirmed by a native Somali editor."
+        }
+      ]
+    },
+    {
+      "claimId": "024-c08",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Rasuulka ﷺ waxaa la faray inuu ku amro adeecidda Alle iyo Rasuulka si muuqata iyo si qarsoonba; waxaa kale oo la faray oogidda salaadda si dhammaystiran iyo bixinta sakada, iyadoo naxariis la rajaynayo.",
+          "after": "Rasuulka ﷺ waxaa la faray inuu iyaga ku amro adeecidda Alle iyo Rasuulka si muuqata iyo si qarsoonba; waxaa kale oo la faray oogidda salaadda si dhammaystiran iyo bixinta sakada, iyadoo naxariis la rajaynayo.",
+          "note": "Missing object (them) of amro."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "terminology"
+          ],
+          "severity": "major",
+          "before": "The Messenger ﷺ is told to command them to obey Allah and the Messenger outwardly and inwardly; they are also commanded to perform prayer properly and give zakah, hoping for mercy.",
+          "after": "The Messenger ﷺ is commanded to order them to obey Allah and the Messenger outwardly and inwardly. They are also commanded to establish the prayer in the most complete way and to give zakah, hoping for mercy.",
+          "note": "Arabic أُمر: \"is told\" weakened the command (glossary §5). أداء الصلاة على أكمل وجه rendered fully (G51)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "024-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله حد الزنا لغير المتزوجين مائة جلدة، ونهى أن تمنع الرحمة إقامته؛ وشروط الإثبات ومن يقيمه من مسائل الفقه.",
+          "after": "بيّن الله أن حد الزنا لغير المتزوجين مائة جلدة، ونهى أن تمنع الرحمة إقامته؛ وشروط الإثبات ومن يقيمه من مسائل الفقه.",
+          "note": "بيّن needed أنّ before the nominal clause."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "major",
+          "before": "Alle wuxuu sheegay ciqaabta sinada ee kuwa aan guursan (boqol jeedal), naxariisna yaanay ka hor istaagin fulinteeda. Shuruudaha caddaynta iyo cidda fulinaysa waa arrimo fiqhi.",
+          "after": "Alle wuxuu sheegay ciqaabta sinada ee kuwa aan guursan (boqol jeedal), wuxuuna reebay in naxariisi ka hor istaagto fulinteeda. Shuruudaha caddaynta iyo cidda fulinaysa waa arrimo fiqhi.",
+          "note": "Arabic ونهى: Allah prohibited it; the Somali jussive did not state the prohibition."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Allah set the penalty for unmarried offenders (one hundred lashes) and forbade letting pity stop it. The conditions of proof and who carries it out are matters of fiqh.",
+          "after": "Allah set the penalty for unmarried offenders (one hundred lashes) and prohibited letting pity stop it. The conditions of proof and who carries it out are matters of fiqh.",
+          "note": "نهى → prohibited (glossary §5)."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open question (still open): penalty wording and whether to mention Sunnah additions."
+        }
+      ]
+    },
+    {
+      "claimId": "024-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "punctuation"
+          ],
+          "severity": "major",
+          "before": "من اتهم العفيفين بالفاحشة دون أربعة شهود عُوقب ورُدّت شهادته، ومن تاب منهم وأصلح غفر الله له، وذكر المختصر والسعدي أن شهادته تُقبل حينئذ، ومن قذف المؤمنات العفيفات الغافلات طُرد من رحمة الله في الدنيا والآخرة.",
+          "after": "من اتهم العفيفين بالفاحشة دون أربعة شهود عُوقب ورُدّت شهادته، ومن تاب منهم وأصلح غفر الله له، وذكر المختصر والسعدي أن شهادته تُقبل حينئذ. ومن قذف المؤمنات العفيفات الغافلات طُرد من رحمة الله في دنياه وآخرته.",
+          "note": "Shared a 4-word run with the verse wording; rephrased (in his world and his Hereafter), same meaning. Full stop splits the long sentence."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Kuwa ku eedeeya dad cafiif ah sino, oo aan keenin afar markhaati, waxaa lagu xukumay ciqaab, markhaatigoodana lama aqbalo; kuwa toobad keena oo wanaajiya Alle waa u dambi dhaafaa, al-Mukhtasar iyo al-Sacdi waxay sheegeen in markaas markhaatigooda la aqbalo. Kuwa ku eedeeya haweenka mu'miniinta ah ee cafiifka ah ee aan waxba ka ogayn waxaa laga fogeeyey naxariista Alle adduunka iyo aakhiraba.",
+          "after": "Kuwa ku eedeeya dad cafiif ah sino, oo aan keenin afar markhaati, waxaa lagu xukumay ciqaab, markhaatigoodana lama aqbalo. Kuwa toobad keena oo wanaajiya Alle wuu u dambi dhaafaa; al-Mukhtasar iyo al-Sacdi waxay sheegeen in markaas markhaatigooda la aqbalo. Kuwa ku eedeeya haweenka mu'miniinta ah ee cafiifka ah ee aan waxba ka ogayn waxaa laga fogeeyey naxariista Alle adduunka iyo aakhiraba.",
+          "note": "Split a 39-word sentence; waa → wuu before the verb."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "religious",
+          "language": "ar",
+          "field": "explanation",
+          "note": "Phase 12 open question (still open): whether to state that the repentant accuser's testimony is accepted (al-Sa'di signals a difference). Attributions kept."
+        }
+      ]
+    },
+    {
+      "claimId": "024-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "024-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Allah threatens those who love that evils, including false accusation, should spread among the believers with a painful punishment in this world and the next.",
+          "after": "Allah threatens a painful punishment in this world and the Hereafter for those who love to see evils, including false accusation, spread among the believers.",
+          "note": "Word order made the sentence hard to follow; the Hereafter (G30)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "024-p05",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Believers are forbidden to follow Satan's ways of making falsehood look attractive, since he calls to shameful deeds and wrong.",
+          "after": "Believers are prohibited from following Satan's ways of making falsehood look attractive, since he calls to shameful deeds and wrong.",
+          "note": "نُهي → prohibited (glossary §5)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "024-p06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "terminology"
+          ],
+          "severity": "major",
+          "before": "Believers are told to address the Messenger with honour, not as they call one another; those who oppose his command are warned of a trial or a painful punishment.",
+          "after": "Believers are commanded to address the Messenger with honour, not as they call one another; those who oppose his command are warned of a trial or a painful punishment.",
+          "note": "Arabic أُمر: \"is told\" weakened the command (glossary §5)."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

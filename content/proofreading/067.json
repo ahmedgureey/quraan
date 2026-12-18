@@ -1,0 +1,342 @@
+{
+  "surah": 67,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "067-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "consistency",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Mulk waa suurad Makki ah. Waxay caddaynaysaa in boqortooyadu Alle gacantiisa ku jirto, oo uu abuuray geerida iyo nolosha si uu u imtixaamo cidda camal wanaagsan. Waxay ugu yeedhaysaa ka fiirsashada samooyinka aan dillaac lahayn, waxayna sharraxaysaa Naarta iyo qirashada gaalada, abaalka kuwa Alle qarsoodi uga cabsada, ogaalka Alle ee qarsoodiga, iyo nimcooyinka dhulka, shimbiraha iyo dareemada. Inteeda badan waxaa loo jeediyey mushrikiinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Mulk waa suurad Makki ah. Waxay caddaynaysaa in boqortooyadu Alle gacantiisa ku jirto, oo uu abuuray geerida iyo nolosha si uu u imtixaamo cidda ugu camal wanaagsan. Waxay ugu yeedhaysaa ka fiirsashada samooyinka aan dillaac lahayn, waxayna sharraxaysaa Naarta iyo qirashada gaalada, abaalka kuwa Alle qarsoodi uga cabsada, ogaalka Alle ee qarsoodiga, iyo nimcooyinka dhulka, shimbiraha, maqalka iyo aragga. Inteeda badan waxaa loo jeediyey mushrikiinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "أحسن عملًا = BEST in deeds ('ugu' was missing); السمع والأبصار = hearing and sight, not the general 'senses'."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "سورة الملك سورة مكية. تقرر أن الملك بيد الله، وأنه خلق الموت والحياة ليبلو الناس أيهم أحسن عملًا، وتدعو إلى النظر في السماوات التي لا فطور فيها، وتصف النار واعتراف الكفار، وجزاء من يخشى ربه بالغيب، وعلم الله بالسر، ونعمه في الأرض والطير والسمع والأبصار. وأكثرها خطاب للمشركين. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة الملك سورة مكية. تقرر أن الملك بيد الله، وأنه خلق الموت والحياة ليبلو الناس أيهم أحسن عملًا. وتدعو إلى النظر في السماوات التي لا فطور فيها، وتصف النار واعتراف الكفار، وجزاء من يخشى ربه بالغيب، وعلم الله بالسر، ونعمه في الأرض والطير والسمع والأبصار. وأكثرها خطاب للمشركين. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "41-word sentence split."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Al-Mulk is a Makkan Surah. It affirms that dominion is in Allah's hand and that He created death and life to test who is best in deeds. It invites looking at the flawless heavens, describes the Fire and the disbelievers' admission, the reward of those who fear their Lord unseen, Allah's knowledge of secrets, and His favours in the earth, the birds, hearing and sight. Much of it addresses the polytheists. The selected teachings are not a complete list.",
+          "after": "Al-Mulk is a Makkan Surah. It affirms that dominion is in Allah's hand and that He created death and life to test who is best in deeds. It invites looking at the flawless heavens. It describes the Fire and the disbelievers' admission, the reward of those who fear their Lord unseen, Allah's knowledge of secrets, and His favours in the earth, the birds, hearing and sight. Much of it addresses the polytheists. The selected teachings are not a complete list.",
+          "note": "38-word sentence split."
+        }
+      ]
+    },
+    {
+      "claimId": "067-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu abuuray geerida iyo nolosha si uu dadka u imtixaamo kooda ugu camal wanaagsan. al-Muyassar iyo al-Sacdi: kan ugu daacadsan; al-Sacdi: ugu saxsan. al-Muyassar: aayaddu waxay ku boorrinaysaa adeecaadka, kana celinaysaa dembiyada.",
+          "after": "Alle wuxuu abuuray geerida iyo nolosha si uu dadka u imtixaamo kooda ugu camal wanaagsan. Al-Muyassar iyo al-Sacdi: kan ugu daacadsan; al-Sacdi: ugu saxsan. Al-Muyassar: aayaddu waxay ku boorrinaysaa adeecaadka, kana celinaysaa dambiyada.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-). dembi → dambi (glossary G67 spelling)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "خلق الله الموت والحياة ليبلو الناس أيهم أحسن عملًا، قال الميسر والسعدي: أخلصه، وزاد السعدي: وأصوبه، وقال الميسر: في الآية ترغيب في الطاعات وزجر عن المعاصي.",
+          "after": "خلق الله الموت والحياة ليبلو الناس أيهم أحسن عملًا، وقال الميسر والسعدي: أخلصه، وزاد السعدي: وأصوبه، وقال الميسر: في الآية ترغيب في الطاعات وزجر عن المعاصي.",
+          "note": "Coordinating و added before the attribution."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah created death and life to test people as to who is best in deeds. al-Muyassar and al-Sa'di: the most sincere; al-Sa'di adds: the most correct. al-Muyassar: the verse encourages obedience and deters from sin.",
+          "after": "Allah created death and life to test people as to who is best in deeds. Al-Muyassar and al-Sa'di: the most sincere; al-Sa'di adds: the most correct. Al-Muyassar: the verse encourages obedience and deters from sin.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "067-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa Rabbigood ka cabsada iyagoo aan la arkayn waxay leeyihiin dambi-dhaaf iyo ajar weyn. al-Muyassar: ma caasiyaan iyagoo ka maqan indhaha dadka; al-Sacdi: xaaladahooda oo dhan.",
+          "after": "Kuwa Rabbigood ka cabsada iyagoo aan la arkayn waxay leeyihiin dambi-dhaaf iyo ajar weyn. Al-Muyassar: ma caasiyaan iyagoo ka maqan indhaha dadka; al-Sacdi: xaaladahooda oo dhan.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "الذين يخافون ربهم في خلواتهم لهم مغفرة لذنوبهم وثواب عظيم، قال الميسر: لا يعصونه وهم غائبون عن أعين الناس، وقال السعدي: في جميع أحوالهم.",
+          "after": "الذين يخافون ربهم في خلواتهم لهم مغفرة لذنوبهم وثواب عظيم، وقال الميسر: لا يعصونه وهم غائبون عن أعين الناس، وقال السعدي: في جميع أحوالهم.",
+          "note": "Coordinating و added before the attribution."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Those who fear their Lord in private have their sins forgiven and a great reward. al-Muyassar: they do not disobey Him when hidden from people's eyes; al-Sa'di: in all their states.",
+          "after": "Those who fear their Lord in private have their sins forgiven and a great reward. Al-Muyassar: they do not disobey Him when hidden from people's eyes; al-Sa'di: in all their states.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "067-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadku hadalkooda ha qariyeen ama ha muujiyeen, Alle wuu og yahay; wuxuu og yahay waxa qalbiyada ku jira. Sidee buu Abuuruhu u ogaan waayi karaa abuurkiisa? al-Sacdi: waa caddayn caqli ah oo ogaalkiisa ku saabsan.",
+          "after": "Dadku hadalkooda ha qariyeen ama ha muujiyeen, Alle wuu og yahay; wuxuu og yahay waxa qalbiyada ku jira. Sidee buu Abuuruhu u ogaan waayi karaa abuurkiisa? Al-Sacdi: waa caddayn caqli ah oo ogaalkiisa ku saabsan.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whether people hide their words or speak them openly, Allah knows them; He knows what is in the hearts. How could the Creator not know His creation? al-Sa'di: a rational proof of His knowledge.",
+          "after": "Whether people hide their words or speak them openly, Allah knows them; He knows what is in the hearts. How could the Creator not know His creation? Al-Sa'di: a rational proof of His knowledge.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "067-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu dhulka ka dhigay mid sahlan; dadka waxaa loogu yeedhay inay ku socdaan dhinacyadiisa oo ay cunaan rizqiga uu uga soo saaro, isaga keligiis ayaana loo soo bixi doonaa xisaabta. al-Muyassar iyo al-Sacdi: waxay tilmaamaysaa raadinta rizqiga iyo kasbiga.",
+          "after": "Alle wuxuu dhulka ka dhigay mid sahlan; dadka waxaa loogu yeedhay inay ku socdaan dhinacyadiisa oo ay cunaan rizqiga uu uga soo saaro, isaga keligiis ayaana loo soo bixi doonaa xisaabta. Al-Muyassar iyo al-Sacdi: waxay tilmaamaysaa raadinta rizqiga iyo kasbiga.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah made the earth easy to live on; people are invited to travel its regions and eat from the provision He brings out of it, and to Him alone they will be raised for the Reckoning. al-Muyassar and al-Sa'di: it points to seeking provision and earning.",
+          "after": "Allah made the earth easy to live on; people are invited to travel its regions and eat from the provision He brings out of it. To Him alone they will be raised for the Reckoning. Al-Muyassar and al-Sa'di: it points to seeking provision and earning.",
+          "note": "36-word sentence split. Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "067-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu abuuray toddoba samo oo midba mid kale ka sarreeyo; qofka fiiriya kama helo abuurkiisa cillad iyo dhimmanaan, waxaana lagu dhiirri-geliyaa inuu mar kale fiiriyo, mana arko dillaac iyo jeexdin. al-Sacdi: wuxuu amray in mar walba loo fiirsado laguna fakaro.",
+          "after": "Alle wuxuu abuuray toddoba samo oo midba mid kale ka sarreeyo; qofka fiiriya kama helo abuurkiisa cillad iyo dhimmanaan, waxaana lagu dhiirri-geliyaa inuu mar kale fiiriyo, mana arko dillaac iyo jeexdin. Al-Sacdi: wuxuu amray in mar iyo mar kale loo fiirsado laguna fakaro.",
+          "note": "تكرار النظر = looking again and again, not 'always'. Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "خلق الله سبع سماوات كل واحدة فوق الأخرى، لا يرى الناظر في خلقه خللًا ولا تفاوتًا، ويُدعى إلى إعادة النظر فيها فلا يجد شقوقًا ولا صدوعًا، وقال السعدي: أمر تعالى بتكرار النظر إليها والتأمل في أرجائها.",
+          "after": "خلق الله سبع سماوات كل واحدة فوق الأخرى، لا يرى الناظر في خلقه خللًا ولا تفاوتًا، ويُدعى إلى إعادة النظر فيها فلا يجد شقوقًا ولا صدوعًا. وقال السعدي: أمر تعالى بتكرار النظر إليها والتأمل في أرجائها.",
+          "note": "36-word sentence split before the attribution."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah created seven heavens, one above another; the viewer finds no flaw or disparity in His creation and is invited to look again, finding no cracks or rifts. al-Sa'di: He commanded looking at them repeatedly and reflecting on them.",
+          "after": "Allah created seven heavens, one above another; the viewer finds no flaw or disparity in His creation and is invited to look again, finding no cracks or rifts. Al-Sa'di: He commanded looking at them repeatedly and reflecting on them.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "067-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Gaalada waxaa la weydiiyey ma ka aamin yihiin in Alle dhulka la liqsiiyo isagoo la gariiraya. al-Sacdi: waa hanjabaad u socota kuwa ku sii socda xadgudubkooda iyo caasinimadooda.",
+          "after": "Gaalada waxaa la weydiiyey ma ka aamin yihiin in Alle dhulka la liqsiiyo isagoo la gariiraya. Al-Sacdi: waa hanjabaad u socota kuwa ku sii socda xadgudubkooda iyo caasinimadooda.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The disbelievers are asked whether they feel safe from Allah causing the earth to swallow them as it quakes beneath them. al-Sa'di: a threat to those who persist in transgression and disobedience.",
+          "after": "The disbelievers are asked whether they feel safe from Allah causing the earth to swallow them as it quakes beneath them. Al-Sa'di: a threat to those who persist in transgression and disobedience.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "067-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu mushrikiinta xusuusiyo in Alle abuuray oo siiyey maqal, arag iyo qalbi, haddana shukrigoodu yar yahay. al-Sacdi: wuxuu addoomadiisa ugu yeedhayaa shukrigiisa iyo cibaadadiisa keligiis.",
+          "after": "Nebiga ﷺ waxaa la faray inuu mushrikiinta xusuusiyo in Alle iyaga abuuray oo siiyey maqal, arag iyo qalbi, haddana shukrigoodu yar yahay. Al-Sacdi: wuxuu addoomadiisa ugu yeedhayaa shukrigiisa iyo cibaadadiisa keligiis.",
+          "note": "Object pronoun (أنشأهم, created THEM) was missing. Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يذكّر المشركين بأن الله أنشأهم وجعل لهم السمع والأبصار والقلوب، وأن شكرهم قليل، وقال السعدي: داعيًا عباده إلى شكره وإفراده بالعبادة.",
+          "after": "أُمر النبي ﷺ أن يذكّر المشركين بأن الله أنشأهم وجعل لهم السمع والأبصار والقلوب، وأن شكرهم قليل، وقال السعدي: يدعو الله بذلك عباده إلى شكره وإفراده بالعبادة.",
+          "note": "The hāl داعيًا was left hanging after the attribution; made a full verbal clause with the same meaning."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to remind the polytheists that Allah brought them into being and gave them hearing, sight and hearts, yet their gratitude is little. al-Sa'di: He calls His servants to thank Him and worship Him alone.",
+          "after": "The Prophet ﷺ is commanded to remind the polytheists that Allah brought them into being and gave them hearing, sight and hearts, yet their gratitude is little. Al-Sa'di: He calls His servants to thank Him and worship Him alone.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "surah": 19,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "019-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Maryam waa suurad Makki ah. Waxay ka sheekaynaysaa baryadii Zakariyaa iyo dhalashada Yaxye, dhalashada Ciise iyo daahirnimada Maryam, yeeristii Ibraahiim ee aabbihiis, iyo sifooyinka Muuse, Ismaaciil iyo Idriis. Waxay sheegaysaa jiilal salaadda dayacay, waxayna si adag u beeninaysaa sheegashada in Raxmaanku ilmo yeeshay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Maryam waa suurad Makki ah. Waxay ka sheekaynaysaa baryadii Zakariyaa iyo dhalashada Yaxye, dhalashada Ciise iyo eed-la'aanta Maryam, baaqii Ibraahiim u jeediyey aabbihiis, iyo sifooyinka Muuse, Ismaaciil iyo Idriis. Waxay sheegaysaa jiilal salaadda dayacay, waxayna si adag u beeninaysaa sheegashada in Raxmaanku ilmo yeeshay. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "براءة مريم = Mary's innocence of the accusation ('daahirnimada' = purity); دعوة إبراهيم لأبيه = Abraham's call to his father ('yeeristii ... ee aabbihiis' was unclear)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "019-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle waa Rabbiga samooyinka iyo dhulka; Isaga keligiis caabud oo ku samir cibaadadiisa. al-Muyassar wuxuu sheegay in amarku Nebiga ﷺ iyo kuwa raacaba khuseeyo.",
+          "after": "Alle waa Rabbiga samooyinka iyo dhulka; waxaa la faray in Isaga keligiis la caabudo laguna samro cibaadadiisa. Al-Muyassar wuxuu sheegay in amarku Nebiga ﷺ iyo kuwa raacaba khuseeyo.",
+          "note": "Follows the reworded Arabic (reported command); sentence-initial 'al-Muyassar' capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "minor",
+          "before": "الله رب السماوات والأرض، فاعبده وحده واصطبر لعبادته؛ وذكر الميسر أن الخطاب للنبي ﷺ ومن تبعه.",
+          "after": "الله رب السماوات والأرض، فأُمر بعبادته وحده والصبر على عبادته؛ وذكر الميسر أن الخطاب للنبي ﷺ ومن تبعه.",
+          "note": "فاعبده ... واصطبر لعبادته kept the verse's own imperative wording (19:65); turned into reported speech (أُمر), same command."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Allah is Lord of the heavens and the earth, so worship Him alone and persevere in His worship; al-Muyassar says this addresses the Prophet ﷺ and those who follow him.",
+          "after": "Allah is Lord of the heavens and the earth, and the command is to worship Him alone and persevere in His worship; al-Muyassar says this addresses the Prophet ﷺ and those who follow him.",
+          "note": "Follows the reworded Arabic (reported command instead of the verse's direct imperative)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "019-c02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "019-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "019-p01",
+      "result": {
+        "so": "ok",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "punctuation"
+          ],
+          "severity": "major",
+          "before": "خلف من بعد الأنبياء خلف أضاعوا الصلاة — تركًا أو تفويتًا لوقتها أو تركًا لأركانها — واتبعوا الشهوات فسوف يلقون غيًّا.",
+          "after": "جاء بعد الأنبياء أجيال ضيّعوا الصلاة بتركها أو بتفويت وقتها أو بترك أركانها، وانقادوا لشهواتهم، فسيلقون الخسران.",
+          "note": "Removed the verse wording of 19:59 (خلف من بعد ... خلف أضاعوا الصلاة؛ واتبعوا الشهوات فسوف يلقون غيًّا); same content in own words; dashes replaced by Arabic punctuation."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "019-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    }
+  ]
+}

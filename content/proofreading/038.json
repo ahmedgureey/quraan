@@ -1,0 +1,252 @@
+{
+  "surah": 38,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "038-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "repetition"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Saad waa suurad Makki ah. Waxay ku bilaabantaa dhaar lagu dhaartay Qur'aanka xusuusinta leh, waxayna sheegtaa kibirka madaxdii Quraysh iyo yaabkii ay ka qabeen tawxiidka. Waxay sheegtaa qisada Daa'uud iyo labadii isdacwiyey, Sulaymaan, samirkii Ayyuub iyo nebiyo kale, abaalka kuwa Alle ka cabsada iyo ciqaabta kuwa xadka gudba, iyo kibirkii Ibliis ee uu ku diiday inuu Aadam u sujuudo. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Saad waa suurad Makki ah. Waxay ku bilaabantaa dhaar lagu dhaartay Qur'aanka xusuusinta leh, waxayna sheegtaa kibirka madaxdii Quraysh iyo yaabkii ay ka qabeen tawxiidka. Waxay kale oo ay ka warrantaa qisada Daa'uud iyo labadii isdacwiyey, Sulaymaan, samirkii Ayyuub iyo nebiyo kale, abaalka kuwa Alle ka cabsada iyo ciqaabta kuwa xadka gudba, iyo kibirkii Ibliis ee uu ku diiday inuu Aadam u sujuudo. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Two consecutive sentences began with the same verb ('sheegtaa')."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "038-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Daa'uud waxaa la faray inuu dadka ku dhex xukumo caddaalad, oo aanu raacin hawada, sida inuu u janjeedho mid ka mid ah labada isdacwiyey qaraabo ama saaxiibtinimo darteed. al-Muyassar: tani waa dardaaran loo jeedo kuwa amarka haya inay ku xukumaan xaqa la soo dejiyey.",
+          "after": "Daa'uud waxaa la faray inuu dadka ku dhex xukumo caddaalad, oo aanu raacin hawada, sida inuu u janjeedho mid ka mid ah labada isdacwiyey qaraabo ama saaxiibtinimo darteed. Al-Muyassar: tani waa dardaaran loo jeedo kuwa amarka haya inay ku xukumaan xaqa la soo dejiyey.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "David was commanded to judge between people with justice and not to follow desire by leaning to one disputant out of kinship or friendship. al-Muyassar: this is counsel to those in authority to judge by the revealed truth.",
+          "after": "David was commanded to judge between people with justice and not to follow desire by leaning to one disputant out of kinship or friendship. Al-Muyassar: this is counsel to those in authority to judge by the revealed truth.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "038-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Qur'aanku waa kitaab barakaysan oo loo soo dejiyey si dadku ugu fikiraan aayaadkiisa, ugu camal falaan hanuunkiisa, kuwa caqliga lehna ugu waano qaataan.",
+          "after": "Alle wuxuu caddeeyey in Qur'aanku yahay kitaab barakaysan oo loo soo dejiyey si dadku uga fikiraan aayadihiisa, ugu camal falaan hanuunkiisa, kuwa caqliga lehna ugu waano qaataan.",
+          "note": "Speaker restored (بيّن الله); plural of aayad is 'aayadihiisa'; 'ugu fikiraan' → 'uga fikiraan'."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "038-c03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "so",
+          "field": "explanation",
+          "note": "'la-hawlgalayaal' for الشركاء (partners who mix their property); a native editor should confirm it is the clearest Somali word (alternative: 'shuraakada')."
+        }
+      ]
+    },
+    {
+      "claimId": "038-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Ayyuub waxaa lagu ammaanay inuu ku samray balaayadii lagu imtixaamay, uuna ahaa addoon wanaagsan oo had iyo jeer Alle u noqda. Sulaymaanna waxaa lagu ammaanay inuu badan yahay u noqoshada Alle.",
+          "after": "Alle wuxuu Ayyuub ku ammaanay inuu ku samray balaayadii lagu imtixaamay, uuna ahaa addoon wanaagsan oo had iyo jeer Alle u noqda. Sulaymaanna wuxuu ku ammaanay inuu badan yahay u noqoshada Alle.",
+          "note": "Arabic names Allah as the one who praises (أثنى الله); Somali used impersonal passives."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "038-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "terminology"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu caddeeyey in raacidda hawada marka wax la xukumayo ay qofka ka lumiso jidka Alle, iyo in kuwa jidkiisa ka lumaa ay sugayso ciqaab xoog leh, maadaama ay illoobeen Maalinta abaal-marinta iyo xisaabta.",
+          "after": "Alle wuxuu caddeeyey in raacidda hawada marka wax la xukumayo ay qofka ka lumiso jidka Alle, iyo in kuwa jidkiisa ka lumaa ay sugayso ciqaab xoog leh, maadaama ay illoobeen Maalinta Abaal-marinta iyo xisaabta.",
+          "note": "Glossary G32 capitalisation 'Maalinta Abaal-marinta'."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "038-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Ibliis wuxuu isla weynaan ku diiday inuu u sujuudo Aadam, isagoo ku andacoonaya inuu ka khayr badan yahay maadaama dab laga abuuray. al-Sacdi: tani waa qiyaas fasaadsan.",
+          "after": "Ibliis wuxuu isla weynaan ku diiday inuu u sujuudo Aadam, isagoo ku andacoonaya inuu ka khayr badan yahay maadaama dab laga abuuray. Al-Sacdi: tani waa qiyaas fasaadsan.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Iblis refused out of arrogance to prostrate to Adam, claiming to be better because he was created from fire. al-Sa'di: this is a false analogy.",
+          "after": "Iblis refused out of arrogance to prostrate to Adam, claiming to be better because he was created from fire. Al-Sa'di: this is a false analogy.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "038-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu caddeeyey inaanu samada iyo dhulka u abuurin ciyaar, iyo in malahaasi yahay malaha gaalada oo keliya; halaag ayaa u sugan cadaabka Naarta.",
+          "after": "Alle wuxuu caddeeyey inaanu samada iyo dhulka u abuurin ciyaar, iyo in malahaasi yahay malaha gaalada oo keliya; halaag ayaana uga sugan cadaabka Naarta.",
+          "note": "Missing 'ka' (woe to them from the punishment) and connector."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "038-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "038-p05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Digniin: lumiyayaasha iyo raacayaashooda",
+          "after": "Digniin: kuwa dadka lumiya",
+          "note": "Arabic التحذير من المضلين names only those who mislead; Somali added 'and their followers'."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

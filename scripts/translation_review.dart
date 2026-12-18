@@ -15,6 +15,8 @@ import 'dart:io';
 
 import 'package:hanuunkaquraanka/data/validators/translation_review.dart';
 
+import 'proofreading.dart' show readProofFiles;
+
 TranslationOutput runReview() {
   final surahs = <int, String>{};
   final reviews = <int, String>{};
@@ -30,6 +32,7 @@ TranslationOutput runReview() {
     surahFiles: surahs,
     reviewFiles: reviews,
     glossary: g.existsSync() ? g.readAsStringSync() : null,
+    proofFiles: readProofFiles(),
   );
 }
 

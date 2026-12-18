@@ -1,0 +1,276 @@
+{
+  "surah": 68,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "068-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "terminology",
+            "capitalization",
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Qalam waa suurad Makki ah. Waxay ku dhaaranaysaa qalinka, waxayna Nebiga ﷺ ka difaacaysaa eedaynta waalida, iyadoo amaanaysa akhlaaqdiisa weyn. Waxay Nebiga ka reebaysaa adeecidda beeniyeyaasha iyo qof lagu tilmaamay dabeecado xun, waxayna ka sheekaynaysaa reer beertii ku heshiiyey inay masaakiinta ka reebaan. Waxay caddaynaysaa in Muslimiinta iyo dembiilayaasha aan loo sinnayn, waxayna ku dhammaanaysaa amar samir ah. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Qalam waa suurad Makki ah. Waxay ku dhaaranaysaa qalinka, waxayna Nebiga ﷺ ka difaacaysaa eedaynta waalida, iyadoo amaanaysa akhlaaqdiisa weyn. Waxay Nebiga ﷺ ka reebaysaa adeecidda beeniyeyaasha iyo qof lagu tilmaamay dabeecado xun, waxayna ka sheekaynaysaa reer beertii ku heshiiyey inay masaakiinta ka reebaan. Waxay caddaynaysaa in muslimiinta iyo dambiilayaasha aan loo sinnayn, waxayna ku dhammaanaysaa amar samir ah. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Honorific ﷺ after Nebiga; 'muslimiinta' lower case (glossary G09). dembi → dambi (glossary G67 spelling)."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "سورة القلم سورة مكية. تقسم بالقلم، وتبرئ النبي ﷺ من الجنون، وتثني على خلقه العظيم، وتنهاه عن طاعة المكذبين ومن اتصف بصفات ذميمة، وتقص خبر أصحاب الجنة الذين تواطؤوا على منع المساكين، وتقرر أن المسلمين لا يُسوّى بينهم وبين المجرمين، وتختم بالأمر بالصبر. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة القلم سورة مكية. تقسم بالقلم، وتبرئ النبي ﷺ من الجنون، وتثني على خلقه العظيم، وتنهاه عن طاعة المكذبين ومن اتصف بصفات ذميمة. وتقص خبر أصحاب الجنة الذين تواطؤوا على منع المساكين، وتقرر أن المسلمين لا يُسوّى بينهم وبين المجرمين، وتختم بالأمر بالصبر. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "39-word sentence split."
+        }
+      ]
+    },
+    {
+      "claimId": "068-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa lagu amaanay inuu leeyahay akhlaaq weyn. al-Mukhtasar iyo al-Muyassar: waa akhlaaqda Qur'aanku xambaarsan yahay; al-Muyassar: fulinta Qur'aanka ayaa dabeecad u ahayd. al-Sacdi wuxuu soo xigtay hadalka Caa'isha: \"akhlaaqdiisu waxay ahayd Qur'aanka\".",
+          "after": "Nebiga ﷺ waxaa lagu amaanay inuu leeyahay akhlaaq weyn. Al-Mukhtasar iyo al-Muyassar: waa akhlaaqda Qur'aanku xambaarsan yahay; al-Muyassar: fulinta Qur'aanka ayaa dabeecad u ahayd. Al-Sacdi wuxuu soo xigtay hadalka Caa'isha: \"akhlaaqdiisu waxay ahayd Qur'aanka\".",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "أُثني على النبي ﷺ بأنه على خلق عظيم، قال المختصر والميسر: هو ما جاء به القرآن، وقال الميسر: كان امتثال القرآن سجية له، وذكر السعدي قول عائشة: كان خلقه القرآن.",
+          "after": "أُثني على النبي ﷺ بأنه على خلق عظيم، وقال المختصر والميسر: هو ما جاء به القرآن، وقال الميسر: كان امتثال القرآن سجية له، وذكر السعدي قول عائشة: كان خلقه القرآن.",
+          "note": "Coordinating و added before the attribution."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is praised for his great character. al-Mukhtasar and al-Muyassar: the character the Quran contains; al-Muyassar: acting on the Quran was his nature. al-Sa'di cites 'A'ishah: \"his character was the Quran\".",
+          "after": "The Prophet ﷺ is praised for his great character. Al-Mukhtasar and al-Muyassar: the character the Quran contains; al-Muyassar: acting on the Quran was his nature. Al-Sa'di cites 'A'ishah: \"his character was the Quran\".",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "068-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku samro waxa Rabbigiis xukumay, oo aanu noqon sidii saaxiibkii kalluunka (Yuunus) markuu qowmkiisa ka xanaaqay. al-Sacdi: xukunka qadarka waa lagu samraa iyadoo aan la cadhoon, xukunka sharcigana waa la aqbalaa.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ku samro waxa Rabbigiis xukumay, oo aanu noqon sidii saaxiibkii kalluunka (Yuunus) markuu qowmkiisa ka xanaaqay. Al-Sacdi: xukunka qadarka waa lagu samraa iyadoo aan la cadhoon, xukunka sharcigana waa la aqbalaa.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to be patient with his Lord's decree, and not to be like the companion of the whale (Jonah) in his distress with his people. al-Sa'di: decreed events are met with patience, not anger, and the Law with acceptance.",
+          "after": "The Prophet ﷺ is commanded to be patient with his Lord's decree, and not to be like the companion of the whale (Jonah) in his distress with his people. Al-Sa'di: decreed events are met with patience, not anger, and the Law with acceptance.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "068-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Muslimiinta iyo dembiilayaashu ma sinna",
+          "after": "Muslimiinta iyo dambiilayaashu ma sinna",
+          "note": "dembi → dambi (glossary G67 spelling)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "terminology",
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Alle abaalmarinta kuma sinnaysiiyo Muslimiinta iyo gaalada sidii mushrikiintu sheegteen. al-Sacdi: xikmaddiisu kuma eka inuu Muslimiinta adeeca la mid dhigo dembiilayaasha.",
+          "after": "Alle abaalmarinta kuma sinnaysiiyo muslimiinta iyo gaalada sidii mushrikiintu sheegteen. Al-Sacdi: xikmaddiisu kuma eka inuu muslimiinta adeeca la mid dhigo dambiilayaasha.",
+          "note": "'muslimiinta' lower case in running text (glossary G09). Scholar name at the start of a sentence capitalised (Al-). dembi → dambi (glossary G67 spelling)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah does not treat those who submit like the disbelievers in recompense, as the polytheists claimed. al-Sa'di: His wisdom does not allow treating devout Muslims like the criminals.",
+          "after": "Allah does not treat those who submit like the disbelievers in recompense, as the polytheists claimed. Al-Sa'di: His wisdom does not allow treating devout Muslims like the criminals.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "068-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa laga reebay inuu adeeco qof kasta oo dhaar been ah badan oo dulli ah, xan badan oo dadka dhexdooda hadal-qaad ku socda, khayrka diida, xadgudba oo dembi badan. al-Muyassar: in kastoo aayadahan ay ku soo degeen mushrikiin qaarkood, waxay Muslimka uga digayaan inuu la mid noqdo cidda dabeecadahaas leh.",
+          "after": "Nebiga ﷺ waxaa laga reebay inuu adeeco qof kasta oo dhaar been ah badan oo dulli ah, xan badan oo dadka dhexdooda hadal-qaad ku socda, khayrka diida, xadgudba oo dambi badan. Al-Muyassar: in kastoo aayadahan ay ku soo degeen mushrikiin qaarkood, waxay muslimka uga digayaan inuu la mid noqdo cidda dabeecadahaas leh.",
+          "note": "'muslimka' lower case in running text (glossary G09). Scholar name at the start of a sentence capitalised (Al-). dembi → dambi (glossary G67 spelling)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "نُهي النبي ﷺ عن طاعة كل كثير الحلف بالباطل حقير، كثير الاغتياب للناس والمشي بينهم بالنميمة، كثير المنع للخير، معتدٍ على الناس، كثير الآثام، وقال الميسر: هذه الآيات وإن نزلت في بعض المشركين ففيها تحذير للمسلم من موافقة من اتصف بهذه الصفات الذميمة.",
+          "after": "نُهي النبي ﷺ عن طاعة كل كثير الحلف بالباطل حقير، كثير الاغتياب للناس والمشي بينهم بالنميمة، كثير المنع للخير، معتدٍ على الناس، كثير الآثام. وقال الميسر: هذه الآيات وإن نزلت في بعض المشركين ففيها تحذير للمسلم من موافقة من اتصف بهذه الصفات الذميمة.",
+          "note": "43-word sentence split before the attribution."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is prohibited from obeying anyone who swears many false oaths and is base, who backbites and spreads tales, withholds good, transgresses and sins much. al-Muyassar: though revealed about certain polytheists, the verses warn Muslims against sharing these blameworthy traits.",
+          "after": "The Prophet ﷺ is prohibited from obeying anyone who swears many false oaths and is base, who backbites and spreads tales, withholds good, transgresses and sins much. Al-Muyassar: though revealed about certain polytheists, the verses warn Muslims against sharing these blameworthy traits.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "068-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Reer beertii waxay ku dhaarteen inay midhaha subax hore gooyaan si aanu miskiin uga cunin, wayna isu sheegeen inaan miskiin u soo gelin; beertoodii waa la baabbi'iyey. al-Muyassar: ciqaab la mid ah ayaa adduunka ku dhacda qofkii amarka Alle ka hor yimaada oo ku bakhayla waxa Alle siiyey.",
+          "after": "Reer beertii waxay ku dhaarteen inay midhaha subax hore gooyaan si aanu miskiin uga cunin, wayna isu sheegeen inaan miskiin u soo gelin; beertoodii waa la baabbi'iyey. Al-Muyassar: ciqaab la mid ah ayaa adduunka ku dhacda qofkii amarka Alle ka hor yimaada oo ku bakhayla waxa Alle siiyey.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "حلف أصحاب الحديقة ليقطعُنّ ثمارها مبكرين حتى لا يطعم منها مسكين، وتواصوا ألا يمكّنوا مسكينًا من دخولها، فأُهلكت حديقتهم، وقال الميسر: مثل ذلك العقاب يكون في الدنيا لكل من خالف أمر الله وبخل بما آتاه الله.",
+          "after": "حلف أصحاب الحديقة ليقطعُنّ ثمارها مبكرين حتى لا يطعم منها مسكين، وتواصوا ألا يمكّنوا مسكينًا من دخولها، فأُهلكت حديقتهم. وقال الميسر: مثل ذلك العقاب يكون في الدنيا لكل من خالف أمر الله وبخل بما آتاه الله.",
+          "note": "36-word sentence split before the attribution."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The garden owners swore to harvest early so that no poor person would eat from it, and told one another to let none in; their garden was destroyed. al-Muyassar: a similar punishment comes in this world to whoever opposes Allah's command and withholds what Allah gave him.",
+          "after": "The garden owners swore to harvest early so that no poor person would eat from it, and told one another to let none in; their garden was destroyed. Al-Muyassar: a similar punishment comes in this world to whoever opposes Allah's command and withholds what Allah gave him.",
+          "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        }
+      ]
+    },
+    {
+      "claimId": "068-p03",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": []
+    }
+  ]
+}

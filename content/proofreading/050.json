@@ -1,0 +1,262 @@
+{
+  "surah": 50,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "050-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "Qaf is a Makkan Surah. It answers the astonishment at and denial of resurrection, pointing to the sky, the earth and the rain as proof. It recalls the destroyed nations, Allah's knowledge of what the soul whispers, the two angels recording speech, death, the Day of Resurrection, the Fire and Paradise. It closes with patience, glorification and reminding by the Quran. The selected teachings are not a complete list.",
+          "after": "Qaf is a Makkan Surah. It answers the astonishment at and denial of resurrection, pointing to the sky, the earth and the rain as proof. It recalls the destroyed nations, Allah's knowledge of what the soul whispers, the two angels recording speech, death, the Day of Resurrection, the Fire and Paradise. It closes with patience, glorification and reminding people with the Quran. The selected teachings are not a complete list.",
+          "note": "\"reminding by the Quran\" is unidiomatic."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "050-c01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "050-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu og yahay waxa naftu aadanaha ugu waswaasto, wuxuuna uga dhow yahay; eray kasta oo uu ku hadlo malag jooga ayaa ilaaliya oo qora. al-Sacdi: tani waxay qofka ugu yeedhaysaa inuu ka digtoonaado Abuurihiisa.",
+          "after": "Alle wuxuu og yahay waxa naftu aadanaha ugu waswaasto, wuxuuna uga dhow yahay; eray kasta oo uu ku hadlo malag jooga ayaa ilaaliya oo qora. Al-Sacdi: tani waxay qofka ugu yeedhaysaa inuu ka digtoonaado Abuurihiisa.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Allah knows what a person's soul whispers and is closer to him, and every word he speaks has an angel present who watches and records it. al-Sa'di: this calls a person to be mindful of his Creator.",
+          "after": "Allah knows what a person's soul whispers and is closer to him, and every word he speaks has an angel present who watches and records it. Al-Sa'di: this calls a person to be mindful of his Creator.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "050-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Jannada waxaa loo soo dhoweeyaa kuwa Alle ka cabsada, ee Alle uga baqay meel qarsoon oo aan cidi arkayn isaga mooyee, ulana kulma qalbi badanaa u noqda. al-Sacdi wuxuu sheegay in cabsida dadka hortooda oo keliya la muujiyo ay istus noqon karto, wuxuuna sheegay macne kale oo uu u arkay inuu ka muuqda: in Alle laga cabsado ka hor inta aan cadaabka la arkin.",
+          "after": "Jannada waxaa loo soo dhoweeyaa kuwa Alle ka cabsada, ee Alle uga baqay meel qarsoon oo aan cidi arkayn isaga mooyee, Allena la kulmay iyagoo wata qalbi badanaa u noqda. al-Sacdi wuxuu sheegay in cabsida dadka hortooda oo keliya la muujiyo ay istus noqon karto, wuxuuna sheegay macne kale oo uu u arkay inuu ka muuqda: in Alle laga cabsado ka hor inta aan cadaabka la arkin.",
+          "note": "\"ulana kulma qalbi\" lacked its object (Alle) and the past tense of لقوه."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Jannada waxaa loo soo dhoweeyaa kuwa Alle ka cabsada, ee Alle uga baqay meel qarsoon oo aan cidi arkayn isaga mooyee, Allena la kulmay iyagoo wata qalbi badanaa u noqda. al-Sacdi wuxuu sheegay in cabsida dadka hortooda oo keliya la muujiyo ay istus noqon karto, wuxuuna sheegay macne kale oo uu u arkay inuu ka muuqda: in Alle laga cabsado ka hor inta aan cadaabka la arkin.",
+          "after": "Jannada waxaa loo soo dhoweeyaa kuwa Alle ka cabsada, ee Alle uga baqay meel qarsoon oo aan cidi arkayn isaga mooyee, Allena la kulmay iyagoo wata qalbi badanaa u noqda. Al-Sacdi wuxuu sheegay in cabsida dadka hortooda oo keliya la muujiyo ay istus noqon karto, wuxuuna sheegay macne kale oo uu u arkay inuu ka muuqda: in Alle laga cabsado ka hor inta aan cadaabka la arkin.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Paradise is brought near for those mindful of Allah, who feared Allah in private where only He sees them and met Him with a heart that often turns back to Him. al-Sa'di notes that fear shown only before people may be for show, and gives another meaning he considers more apparent: fearing Allah before the punishment is seen.",
+          "after": "Paradise is brought near for those mindful of Allah, who feared Allah in private where only He sees them and met Him with a heart that often turns back to Him. Al-Sa'di notes that fear shown only before people may be for show, and gives another meaning he considers more apparent: fearing Allah before the punishment is seen.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "050-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "050-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ بالصبر على ما يقوله المكذبون، وبالتسبيح بحمد ربه، قال المختصر والميسر: صلاة الفجر والعصر، وقال السعدي: أول النهار وآخره.",
+          "after": "أُمر النبي ﷺ بالصبر على ما يقوله المكذبون، وبالتسبيح بحمد ربه. قال المختصر والميسر: صلاة الفجر والعصر، وقال السعدي: أول النهار وآخره.",
+          "note": "Comma before the attributions replaced by a full stop."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku samro waxa beenaalayaashu yidhaahdaan, una tasbiixsado Rabbigiis isagoo ammaanaya. al-Mukhtasar iyo al-Muyassar: salaadda subaxa iyo casarka; al-Sacdi: bilowga iyo dhammaadka maalinta.",
+          "after": "Nebiga ﷺ waxaa la faray inuu ku samro waxa beenaalayaashu yidhaahdaan, una tasbiixsado Rabbigiis isagoo ammaanaya. Al-Mukhtasar iyo al-Muyassar: salaadda subaxa iyo casarka; al-Sacdi: bilowga iyo dhammaadka maalinta.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to be patient with what the deniers say and to glorify his Lord with praise. al-Mukhtasar and al-Muyassar: the dawn and afternoon prayers; al-Sa'di: the start and end of the day.",
+          "after": "The Prophet ﷺ is commanded to be patient with what the deniers say and to glorify his Lord with praise. Al-Mukhtasar and al-Muyassar: the dawn and afternoon prayers; al-Sa'di: the start and end of the day.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "050-c06",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "050-p01",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "050-p02",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "050-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "Kuwa beeniyey soo-bixinta waxaa lagu canaantay inaanay ka fiirsan samada; al-Mukhtasar: kan abuuray samadan kama itaal darna soo nooleynta meydka.",
+          "after": "Kuwa beeniyey soo-bixinta waxaa lagu canaantay inaanay ka fiirsan samada. al-Mukhtasar: kan abuuray samadan kama itaal darna soo nooleynta meydka.",
+          "note": "Semicolon before the attribution replaced by a full stop, as in the other items."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kuwa beeniyey soo-bixinta waxaa lagu canaantay inaanay ka fiirsan samada. al-Mukhtasar: kan abuuray samadan kama itaal darna soo nooleynta meydka.",
+          "after": "Kuwa beeniyey soo-bixinta waxaa lagu canaantay inaanay ka fiirsan samada. Al-Mukhtasar: kan abuuray samadan kama itaal darna soo nooleynta meydka.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The deniers of resurrection are rebuked for not looking at the sky. al-Mukhtasar: the One who created it is not unable to raise the dead.",
+          "after": "The deniers of resurrection are rebuked for not looking at the sky. Al-Mukhtasar: the One who created it is not unable to raise the dead.",
+          "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

@@ -13,6 +13,8 @@ import 'dart:io';
 
 import 'package:hanuunkaquraanka/data/validators/content_audit.dart';
 
+import 'proofreading.dart' show readProofFiles;
+
 AuditOutput runAudit() {
   final surahs = <int, String>{};
   final audits = <int, String>{};
@@ -23,7 +25,11 @@ AuditOutput runAudit() {
     final a = File('content/audit/claims/$id.json');
     if (a.existsSync()) audits[n] = a.readAsStringSync();
   }
-  return buildAudit(surahFiles: surahs, auditFiles: audits);
+  return buildAudit(
+    surahFiles: surahs,
+    auditFiles: audits,
+    proofFiles: readProofFiles(),
+  );
 }
 
 void main(List<String> args) {

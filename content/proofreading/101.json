@@ -1,0 +1,116 @@
+{
+  "surah": 101,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "101-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Al-Qari'ah is a Makkan Surah. It describes the Hour that strikes hearts with its terror, when people are like scattered moths and mountains like carded wool. Whoever's good deeds outweigh his bad will have a pleasing life, and whoever's bad deeds outweigh his good will have an intensely hot Fire as his abode. The selected teachings are not a complete list.",
+          "after": "Al-Qari'ah is a Makkan Surah. It describes the Hour that strikes hearts with its terror, when people are like scattered moths and mountains like carded wool. Anyone whose good deeds outweigh his bad ones will have a pleasing life, and anyone whose bad deeds outweigh his good ones will have an intensely hot Fire as his abode. The selected teachings are not a complete list.",
+          "note": "\"Whoever's\" is non-standard."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "linguistic",
+          "language": "so",
+          "field": "text",
+          "note": "Somali \"suuf la kala fiiqay\" for carded wool (الصوف المنفوش): a native speaker should confirm the verb."
+        }
+      ]
+    },
+    {
+      "claimId": "101-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "consistency",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kan camalladiisa wanaagsani ka culus yihiin kuwa xun, wuxuu ku jiri doonaa nolol raalli laga yahay oo Jannada ah. al-Sacdi: kan xasanaadkiisu ka badan yihiin sayyi'aadkiisa.",
+          "after": "Kan camalladiisa wanaagsani ka culus yihiin kuwa xun, wuxuu ku jiri doonaa nolol raalli laga yahay oo Jannada ah. Al-Sacdi: kan xasanaadkiisu ka culus yihiin sayyi'aadkiisa.",
+          "note": "Arabic رجحت (outweighed), as in the first sentence. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever's good deeds outweigh his bad deeds will be in a pleasing life in Paradise. al-Sa'di: his good deeds outweigh his bad ones.",
+          "after": "Anyone whose good deeds outweigh his bad deeds will be in a pleasing life in Paradise. Al-Sa'di: his good deeds outweigh his bad ones.",
+          "note": "\"Whoever's\" is non-standard. Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "101-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kan camalladiisa xumi ka culus yihiin kuwa wanaagsan, hoygiisa iyo meesha uu degi doono waa Jahannamo, oo ah Naar aad u kulul. al-Sacdi: kan aan lahayn xasanaad ka hor timaadda sayyi'aadkiisa.",
+          "after": "Kan camalladiisa xumi ka culus yihiin kuwa wanaagsan, hoygiisa iyo meesha uu degi doono waa Jahannamo, oo ah Naar aad u kulul. Al-Sacdi: kan aan lahayn xasanaad ka hor timaadda sayyi'aadkiisa.",
+          "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever's bad deeds outweigh his good deeds will have Hell as his home and resting place, an intensely hot Fire. al-Sa'di: one with no good deeds to stand against his bad ones.",
+          "after": "Anyone whose bad deeds outweigh his good deeds will have Hell as his home and resting place, an intensely hot Fire. Al-Sa'di: one with no good deeds to stand against his bad ones.",
+          "note": "\"Whoever's\" is non-standard. Sentence-initial scholar name capitalised."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

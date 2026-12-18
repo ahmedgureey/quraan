@@ -20,6 +20,11 @@ It records the forms the 114 drafts actually use after the Phase 12 review (coun
 | Honorific ﷺ | After "the Messenger / the Prophet / Muhammad" in all three languages. The same character is used everywhere; it is the only Arabic-script character allowed in Somali and English text |
 | Allah | Somali **Alle**, English **Allah**, never "God" for الله. Lower-case "god(s)" only for false gods or the general idea of a deity (إله) |
 | Names of prophets | Somali as in the drafts: Aadam, Nuux, Ibraahiim, Muuse, Ciise, Yuusuf, Maryam, Zakariyaa. English: Adam, Noah, Abraham, Moses, Jesus, Joseph, Mary, Zechariah, Jacob, Lot, Jonah, David, Solomon, Job, Aaron (applied in Phase 12 across all 114 files). Hud, Salih, Shu'ayb, Ilyas, Idris, Yahya and Qarun stay transliterated (no single established English form; reviewer may revisit). A Surah's own English name (Yunus, Yusuf, Ibrahim, Maryam, Nuh) is not changed |
+| Capitalisation (Phase 13) | English: Allah and He/Him/His for Allah; "the Prophet ﷺ" / "the Messenger ﷺ" for Muhammad ﷺ, generic "a prophet", "messengers" in lower case; the Hereafter, the Day of Resurrection, Paradise, Hell, the Fire, Quran, Surah, Sunnah. Somali: Alle, Nebiga ﷺ / Rasuulka ﷺ, Jannada; "muslimiinta" in lower case in running text (G09) |
+| Scholar names (Phase 13) | Mid-sentence: al-Sa'di, al-Muyassar, Ibn Kathir, al-Mukhtasar (Somali: al-Sacdi …). At the start of a sentence: **Al-**Sa'di / **Al-**Sacdi. An attribution keeps its verb ("Al-Sa'di says …" / "Al-Sacdi wuxuu leeyahay …") rather than a bare colon where that reads better |
+| Verse references in Arabic text (Phase 13) | Digits 0–9, as in the app's reference labels; not ١٥١ (TEXT_TYPOGRAPHY warning). Write a range in words, «في الآيات من 22 إلى 39», not «22–39»: in RTL the dash range breaks badly at line ends (found in the Phase 13 app test) |
+| Arabic punctuation (Phase 13) | ، ؛ ؟ in Arabic; never , ; ? (TEXT_TYPOGRAPHY warning) |
+| Arabic diacritics (Phase 13) | Only where a word would otherwise be misread: passive (أُمِر، نُهِي، يُشرع، أُعطي)، a distinguishing shadda (مطهّرة، يصلّون)، a needed ending. No decorative tanween or shadda. Highest share in any field after Phase 13: 13% |
 
 ## 2. Belief
 
@@ -103,11 +108,11 @@ The strength of an instruction must not change in translation (Phase 12 brief §
 | Arabic | Somali | English | Never render as |
 |--------|--------|---------|-----------------|
 | فرض / أوجب / واجب | waa waajib, waxaa lagu waajibiyey | is obligatory, must | "should", "is encouraged" |
-| أمر | wuu faray, wuu amray | commanded | "advised" |
+| أمر / أُمر | wuu faray, wuu amray | commanded | "advised", "told" |
 | ينبغي / يُستحب / مستحب / ندب | waa la jecel yahay, waa wanaag | is recommended, should | "must", "is obligatory" |
 | رخّص / أباح / مباح | waa loo fasaxay, waa bannaan | is permitted | "is recommended" |
 | حرّم / محرّم | wuu xarrimay, waa xaaraan | forbade, is forbidden (unlawful) | "discouraged", "warned against" |
-| نهى | wuu reebay | prohibited | "disliked" |
+| نهى / نُهي | wuu reebay, waa laga reebay | prohibited (Phase 13: used for نهى throughout; "forbade/forbidden" is kept for حرّم) | "disliked", "told not to" |
 | كُره / مكروه | waa la nacay (makruuh) | is disliked | "forbidden" |
 | حذّر / توعّد | ka digay / ku goodiyey | warned against / threatened with | "forbade" (unless the Arabic also forbids) |
 | إن / إذا (condition) | haddii / marka | if / when | dropping the condition |
@@ -124,4 +129,6 @@ The strength of an instruction must not change in translation (Phase 12 brief §
 | TQ-03 | التقوى in English: "mindfulness of Allah" (current proposal) vs "God-consciousness" vs "piety". |
 | TQ-04 | Somali for "verse": content uses *aayad*; check that ordinary readers understand it without the Arabic. |
 | TQ-05 | Should Somali content add the Arabic loanword in parentheses (e.g. "kelinimaynta Alle (tawxiid)") or prefer pure Somali? The drafts mix both. |
+| TQ-07 | أولياء (allies/patrons) in Somali: Phase 13 replaced *awliyo* (which most readers take to mean "saints") by *xulafo / saaxiibo* (allies) or *ilaaliyeyaal* (patrons) by context. A native reviewer should confirm (003-p01, 005-p04, 007-p01). |
+| TQ-08 | إله الناس in Surah 114: English "God of mankind" (capital G for the true deity) or "the deity of mankind"? Kept as "God" in Phase 13. |
 | TQ-06 | Transliteration with diacritic marks (Āyah) in UI labels vs plain (ayah) in content. |

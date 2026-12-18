@@ -1,0 +1,141 @@
+{
+  "surah": 88,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "088-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "088-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa lagu baaqay inay ka fiirsadaan sida Alle u abuuray geela oo uu bini-aadamka ugu sakhiray, samada sida uu kor ugu qaaday, buuraha sida uu dhulka ugu xasiliyey, iyo dhulka sida uu u fidiyey. al-Sacdi: waa dhiirri gelin loo jeediyey beeniyeyaasha iyo dadka kale inay ka fikiraan abuurka Alle ee tilmaamaya tawxiidkiisa.",
+          "after": "Dadka waxaa lagu baaqay inay ka fiirsadaan sida Alle u abuuray geela oo uu bini-aadamka ugu sakhiray, samada sida uu kor ugu qaaday, buuraha sida uu dhulka ugu xasiliyey, iyo dhulka sida uu u fidiyey. Al-Sacdi: waa dhiirri gelin loo jeediyey beeniyeyaasha iyo dadka kale inay ka fikiraan abuurka Alle ee tilmaamaya tawxiidkiisa.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "People are invited to consider how Allah created camels and made them serve man, raised the sky, set up the mountains to steady the earth, and spread out the earth. al-Sa'di: it urges the deniers and others to reflect on Allah's creation, which points to His oneness.",
+          "after": "People are invited to consider how Allah created camels and made them serve man, raised the sky, set up the mountains to steady the earth, and spread out the earth. Al-Sa'di: it urges the deniers and others to reflect on Allah's creation, which points to His oneness.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "088-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "grammar"
+          ],
+          "severity": "minor",
+          "before": "Waajibka waa xusuusin; hanuunku waa gacanta Alle",
+          "after": "Waajibka waa xusuusin; hanuunku wuxuu ku jiraa gacanta Alle",
+          "note": "\"is in Allah's hand\" needs the locative verb in Somali."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu waaniyo; isagu waa xusuusiye keliya, kuma khasbo iimaanka, hanuunkuna waa gacanta Alle keligiis. al-Sacdi: haddii uu guto waxa ku waajib ah, eed kuma jirto.",
+          "after": "Nebiga ﷺ waxaa la faray inuu waaniyo; isagu waa xusuusiye keliya, kuma khasbo iimaanka, hanuunkuna wuxuu ku jiraa gacanta Alle keligiis. Al-Sacdi: haddii uu guto waxa ku waajib ah, eed kuma jirto.",
+          "note": "\"is in Allah's hand\" needs the locative verb in Somali. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "word_choice",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "The Prophet ﷺ is commanded to remind; he is only a reminder, not one who compels faith, and success in believing is in Allah's hand alone. al-Sa'di: once he has done what is due, no blame remains on him.",
+          "after": "The Prophet ﷺ is commanded to remind; he is only one who reminds, not one who compels people to believe, and success in believing is in Allah's hand alone. Al-Sa'di: once he has done what is due, no blame remains on him.",
+          "note": "\"a reminder\" could be confused with the Quran as reminder; مذكّر = one who reminds; يُكره الناس على الإيمان = compels people to believe. Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "088-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Kan ka jeesta iimaanka oo gaaloobo, Alle wuxuu ku cadaabi doonaa cadaabka ugu weyn. al-Muyassar: kan ka jeesta xusuusinta oo ku adkaysta gaalnimadiisa; al-Sacdi: kan ka jeesta adeecidda oo gaaloobay.",
+          "after": "Kan ka jeesta iimaanka oo gaaloobo, Alle wuxuu ku cadaabi doonaa cadaabka ugu weyn. Al-Muyassar: kan ka jeesta xusuusinta oo ku adkaysta gaalnimadiisa; al-Sacdi: kan ka jeesta adeecidda oo gaaloobay.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whoever turns away from faith and disbelieves, Allah will punish him with the greatest punishment. al-Muyassar: turns from the reminder and persists in disbelief; al-Sa'di: turns away from obedience and disbelieves.",
+          "after": "Whoever turns away from faith and disbelieves, Allah will punish him with the greatest punishment. Al-Muyassar: turns from the reminder and persists in disbelief; al-Sa'di: turns away from obedience and disbelieves.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

@@ -1115,10 +1115,12 @@ final class ContentValidator {
         _error(
           'TEXT_INTEGRITY',
           where,
-          'replacement or bidi control characters (never reverse text by '
-              'hand; layout direction comes from the locale)',
+          'replacement, control, zero-width or bidi control characters '
+              '(never reverse text by hand; layout direction comes from the '
+              'locale)',
         );
       }
+      _checkTypography(value, l, where);
       final arabicLetters = _arabicLetter.allMatches(value).length;
       if (l == AppLanguage.ar) {
         if (arabicLetters == 0 || _latinWord.hasMatch(value)) {
@@ -1147,7 +1149,36 @@ final class ContentValidator {
     }
   }
 
-  static final _brokenChars = RegExp('[\uFFFD\u202A-\u202E\u2066-\u2069]');
+  static final _brokenChars = RegExp(
+    '[\uFFFD\u202A-\u202E\u2066-\u2069\u0000-\u0008\u000B\u000C'
+    '\u000E-\u001F\u007F-\u009F\u200B-\u200F\u2060\uFEFF]',
+  );
+
+  /// Phase 13 typography warnings: things a proofreader would fix that do
+  /// not change meaning.
+  void _checkTypography(String value, AppLanguage l, String where) {
+    final problems = <String>[
+      if (value != value.trim()) 'leading or trailing space',
+      if (value.contains('  ')) 'double space',
+      if (_spaceBeforePunct.hasMatch(value)) 'space before punctuation',
+      if ('('.allMatches(value).length != ')'.allMatches(value).length)
+        'unbalanced parentheses',
+      if (l == AppLanguage.ar && _latinPunct.hasMatch(value))
+        'Latin comma, semicolon or question mark in Arabic (use ، ؛ ؟)',
+      if (l == AppLanguage.ar && _easternDigits.hasMatch(value))
+        'Arabic-Indic digits (verse references in the app use 0–9)',
+      if (l != AppLanguage.ar && _lowercaseStart.hasMatch(value))
+        'starts with a lower-case letter',
+    ];
+    if (problems.isNotEmpty) {
+      _warn('TEXT_TYPOGRAPHY', where, problems.join('; '));
+    }
+  }
+
+  static final _spaceBeforePunct = RegExp(r'\s[,.;:!?،؛؟]');
+  static final _latinPunct = RegExp('[,;?]');
+  static final _easternDigits = RegExp('[\u0660-\u0669\u06F0-\u06F9]');
+  static final _lowercaseStart = RegExp('^[a-z]');
   static final _arabicLetter = RegExp('[\u0621-\u064A]');
   static final _arabicWord = RegExp('[\u0621-\u064A]{2,}');
   static final _latinWord = RegExp('[A-Za-z]{2,}');

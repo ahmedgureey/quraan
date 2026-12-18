@@ -1,0 +1,284 @@
+{
+  "surah": 71,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "071-overview",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "071-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nuux wuxuu qowmkiisa ugu yeedhay inay Alle keligiis caabudaan, shirki ka fogaadaan, Alle ka cabsadaan, isagana adeecaan. al-Sacdi: in Alle loo kaliyeeyo tawxiidka iyo cibaadada, shirkiga iyo jidadkiisana laga fogaado.",
+          "after": "Nuux wuxuu qowmkiisa ugu yeedhay inay Alle keligiis caabudaan, shirki ka fogaadaan, Alle ka cabsadaan, isagana adeecaan. Al-Sacdi: in Alle loo kaliyeeyo tawxiidka iyo cibaadada, shirkiga iyo jidadkiisana laga fogaado.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nuh called his people to worship Allah alone, avoid associating partners, be mindful of Allah and obey him. al-Sa'di: devoting worship to Allah alone and keeping away from shirk and the paths to it.",
+          "after": "Noah called his people to worship Allah alone, avoid associating partners, be mindful of Allah and obey him. Al-Sa'di: devoting worship to Allah alone and keeping away from shirk and the paths to it.",
+          "note": "English prophet name per MULTILINGUAL_GLOSSARY §1 (Nuh → Noah; the Surah name stays Nuh). Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "071-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "grammar",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nuux wuxuu qowmkiisa faray inay Rabbigood dambi-dhaaf weydiistaan oo u toobad keenaan, maxaa yeelay isagu waa dambi-dhaaf badane; haddii ay sidaas yeelaan wuxuu u soo dejin lahaa roob isdaba joog ah, una badin lahaa hantidooda iyo carruurtooda, una yeeli lahaa beero iyo webiyo. al-Sacdi: wuxuu ku xiisaysiiyey dambi-dhaafka dambiyada iyo khayrka degdegga ah ee adduunka.",
+          "after": "Nuux wuxuu qowmkiisa faray inay Rabbigood dambi-dhaaf weydiistaan oo u toobad keenaan, maxaa yeelay isagu aad buu dambiyada u dhaafaa; haddii ay sidaas yeelaan wuxuu u soo dejin lahaa roob isdaba joog ah, una badin lahaa hantidooda iyo carruurtooda, una yeeli lahaa beero iyo webiyo. Al-Sacdi: wuxuu ku xiisaysiiyey dambi-dhaafka dambiyada iyo khayrka degdegga ah ee adduunka.",
+          "note": "\"waa dambi-dhaaf badane\" was ungrammatical; recast as a natural verbal phrase (He forgives sins much). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nuh commanded his people to seek forgiveness from their Lord and to repent to Him, for He is much forgiving; if they did, He would send them rain in succession, increase their wealth and children, and give them gardens and rivers. al-Sa'di: he made them desire forgiveness of sins and the immediate good of this world.",
+          "after": "Noah commanded his people to seek forgiveness from their Lord and to repent to Him, for He is much forgiving; if they did, He would send them rain in succession, increase their wealth and children, and give them gardens and rivers. Al-Sa'di: he made them desire forgiveness of sins and the immediate good of this world.",
+          "note": "English prophet name per MULTILINGUAL_GLOSSARY §1 (Nuh → Noah; the Surah name stays Nuh). Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "071-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nuux wuxuu qowmkiisa ugu yeedhay si cad, kadibna cod dheer iyo si qarsoodi ah. al-Mukhtasar: isagoo kala duwaya hababka dacwadiisa; al-Sacdi: kaas oo dhan waa dadaal iyo naseexo.",
+          "after": "Nuux wuxuu qowmkiisa ugu yeedhay si cad, kadibna cod dheer iyo si qarsoodi ah. Al-Mukhtasar: isagoo kala duwaya hababka dacwadiisa; al-Sacdi: kaas oo dhan waa dadaal iyo naseexo.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording",
+            "word_choice"
+          ],
+          "severity": "minor",
+          "before": "دعا نوح قومه جهارًا، ثم أعلن لهم وأسرّ إسرارًا، قال المختصر: منوّعًا أسلوب دعوته، وقال السعدي: كل هذا حرص ونصح.",
+          "after": "دعا نوح قومه جهرًا، ثم جمع لهم بين الإعلان والإسرار، قال المختصر: منوّعًا أسلوب دعوته، وقال السعدي: كل هذا حرص ونصح.",
+          "note": "\"أعلن لهم وأسرّ إسرارًا\" echoed the verse wording; rephrased in reported MSA with the same meaning."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nuh called his people openly, then publicly and privately. al-Mukhtasar: varying the manner of his call; al-Sa'di: all of it out of eagerness and sincere counsel.",
+          "after": "Noah called his people openly, then publicly and privately. Al-Mukhtasar: varying the manner of his call; al-Sa'di: all of it out of eagerness and sincere counsel.",
+          "note": "English prophet name per MULTILINGUAL_GLOSSARY §1 (Nuh → Noah; the Surah name stays Nuh). Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "071-c04",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nuux wuxuu qowmkiisa weydiiyey sababta aanay uga cabsanayn weynida Alle, isagoo heer heer u abuuray. al-Sacdi: kan keligiis abuurka iyo maaraynta leh ayaa mudan in keligiis la caabudo.",
+          "after": "Nuux wuxuu qowmkiisa weydiiyey sababta aanay uga cabsanayn weynida Alle, isagoo heer heer u abuuray. Al-Sacdi: kan keligiis abuurka iyo maaraynta leh ayaa mudan in keligiis la caabudo.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nuh asked his people why they did not fear Allah's greatness when He created them in stages. al-Sa'di: the One alone in creating and governing deserves to be worshipped alone.",
+          "after": "Noah asked his people why they did not fear Allah's greatness when He created them in stages. Al-Sa'di: the One alone in creating and governing deserves to be worshipped alone.",
+          "note": "English prophet name per MULTILINGUAL_GLOSSARY §1 (Nuh → Noah; the Surah name stays Nuh). Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "071-c05",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nuux wuxuu Alle weydiistay inuu u dambi-dhaafo isaga, waalidkiis, cidda gurigiisa ku soo gasha iyagoo mu'min ah, iyo mu'miniinta iyo mu'minaadka guud ahaan. al-Sacdi: kuwaas ayuu gaar u xusay xaqooda oo adag dartiis, kadibna ducada ayuu guud ka dhigay.",
+          "after": "Nuux wuxuu Alle weydiistay inuu u dambi-dhaafo isaga, waalidkiis, cidda gurigiisa ku soo gasha iyagoo mu'min ah, iyo mu'miniinta iyo mu'minaadka guud ahaan. Al-Sacdi: kuwaas ayuu gaar u xusay xaqooda oo adag dartiis, kadibna ducada ayuu guud ka dhigay.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nuh asked his Lord to forgive him, his parents, every believer who entered his house, and the believing men and women in general. al-Sa'di: he named those first because of their stronger right, then made the prayer general.",
+          "after": "Noah asked his Lord to forgive him, his parents, every believer who entered his house, and the believing men and women in general. Al-Sa'di: he named those first because of their stronger right, then made the prayer general.",
+          "note": "English prophet name per MULTILINGUAL_GLOSSARY §1 (Nuh → Noah; the Surah name stays Nuh). Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "071-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Qowmkii Nuux Nebigoodii way caasiyeen, waxayna raaceen madax ay hantidooda iyo carruurtoodu lumis mooyee waxba u kordhin; madaxdaasi waxay dhigeen dabin weyn, waxayna raacyadoodii faray inay ku adkaystaan caabudidda sanamyadooda. al-Sacdi: waxay ugu yeedheen inay ku adkaystaan shirkiga awowayaashood.",
+          "after": "Qowmkii Nuux Nebigoodii way caasiyeen, waxayna raaceen madax ay hantidooda iyo carruurtoodu lumis mooyee waxba u kordhin; madaxdaasi waxay dhigeen dabin weyn, waxayna raacyadoodii faray inay ku adkaystaan caabudidda sanamyadooda. Al-Sacdi: waxay ugu yeedheen inay ku adkaystaan shirkiga awowayaashood.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "terminology",
+            "readability",
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Nuh's people disobeyed their prophet and followed leaders whose wealth and children only increased them in misguidance; those great ones plotted a great plot and ordered their followers to hold to the worship of their idols. al-Sa'di: they called them to cling to their forefathers' shirk.",
+          "after": "Noah's people disobeyed their prophet and followed leaders whose wealth and children only increased them in misguidance; those chiefs devised a great plot and ordered their followers to hold to the worship of their idols. Al-Sa'di: they called them to cling to their forefathers' shirk.",
+          "note": "English prophet name per MULTILINGUAL_GLOSSARY §1 (Nuh → Noah; the Surah name stays Nuh). \"plotted a great plot\" was a calque; smoothed. Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "071-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Mar kasta oo Nuux u yeedho, qowmkiisu farahooda ayay dhegaha ku ridayeen, wejiyadoodana dharkooda ku dabooleen, gaalnimadoodana way ku adkaysteen oo aad u isla weynaadeen. al-Sacdi: waxay diideen wax aan ahayn inay ku sii socdaan baadilkooda iyo inay xaqa ka cararaan.",
+          "after": "Mar kasta oo Nuux u yeedho, qowmkiisu farahooda ayay dhegaha ku ridayeen, wejiyadoodana dharkooda ku dabooleen, gaalnimadoodana way ku adkaysteen oo aad u isla weynaadeen. Al-Sacdi: waxay diideen wax aan ahayn inay ku sii socdaan baadilkooda iyo inay xaqa ka cararaan.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization"
+          ],
+          "severity": "minor",
+          "before": "Whenever Noah called them, his people put their fingers in their ears, covered their faces with their garments, persisted in their disbelief and grew very arrogant. al-Sa'di: they insisted on their falsehood and fled from the truth.",
+          "after": "Whenever Noah called them, his people put their fingers in their ears, covered their faces with their garments, persisted in their disbelief and grew very arrogant. Al-Sa'di: they insisted on their falsehood and fled from the truth.",
+          "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}

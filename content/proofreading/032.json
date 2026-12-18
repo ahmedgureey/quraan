@@ -1,0 +1,329 @@
+{
+  "surah": 32,
+  "reviewDate": "2026-12-18",
+  "reviewer": "AI-assisted proofreading (Claude); not a human language or meaning review",
+  "status": {
+    "so": "corrected",
+    "ar": "corrected",
+    "en": "corrected",
+    "crossLanguage": "corrected",
+    "languageReview": "pending",
+    "meaningReview": "pending"
+  },
+  "items": [
+    {
+      "claimId": "032-overview",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "punctuation"
+          ],
+          "severity": "minor",
+          "before": "سورة السجدة سورة مكية. تقرر أن القرآن منزل من رب العالمين، وتذكر خلق السماوات والإنسان، وإنكار البعث، وذل المجرمين يوم القيامة، وصفات المؤمنين الذين يسجدون ويقومون الليل، وتذكر موسى وأئمة بني إسرائيل الذين صبروا وأيقنوا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سورة السجدة سورة مكية. تقرر أن القرآن منزل من رب العالمين، وتذكر خلق السماوات والإنسان، وإنكار البعث، وذل المجرمين يوم القيامة، وصفات المؤمنين الذين يسجدون ويقومون الليل. وتذكر موسى وأئمة بني إسرائيل الذين صبروا وأيقنوا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "note": "Full stop before the second وتذكر to avoid a run-on sentence."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Suuradda As-Sajda waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku ka yimid Rabbiga caalamka, waxayna sheegaysaa abuurka samooyinka iyo insaanka, diidmada soo bixidda, ceebta dambiilayaasha Maalinta Qiyaamaha, iyo sifooyinka mu'miniinta sujuuda oo habeenkii tukada. Waxay xustaa Muuse iyo imaamyadii Banii Israa'iil ee samirka iyo yaqiinta lahaa. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda As-Sajdah waa suurad Makki ah. Waxay caddaynaysaa in Qur'aanku ka yimid Rabbiga caalamka, waxayna sheegaysaa abuurka samooyinka iyo insaanka, diidmada soo bixidda, ceebta dambiilayaasha Maalinta Qiyaamaha, iyo sifooyinka mu'miniinta sujuuda oo habeenkii tukada. Waxay xustaa Muuse iyo imaamyadii Banii Israa'iil ee samirka iyo yaqiinta lahaa. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Surah name as in names.so (As-Sajdah)."
+        },
+        {
+          "language": "en",
+          "field": "text",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "As-Sajdah is a Makkan Surah. It affirms that the Quran is from the Lord of the worlds, speaks of the creation of the heavens and of man, the denial of resurrection and the disgrace of the criminals on the Day of Resurrection, and describes the believers who prostrate and pray at night. It mentions Moses and the leaders of the Children of Israel who were patient and certain. The selected teachings are not a complete list.",
+          "after": "As-Sajdah is a Makkan Surah. It affirms that the Quran is from the Lord of the worlds. It speaks of the creation of the heavens and of man, the denial of resurrection and the disgrace of the criminals on the Day of Resurrection, and describes the believers who prostrate and pray at night. It mentions Moses and the leaders of the Children of Israel who were patient and certain. The selected teachings are not a complete list.",
+          "note": "Split a 47-word sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "032-c01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Sujuudda iyo tasbiixa marka aayaadka lagu waaniyo",
+          "after": "Sujuudda iyo tasbiixa marka aayadaha lagu waaniyo",
+          "note": "Plural aayadaha as elsewhere in the content (G17)."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta dhabta ah waxaa lagu tilmaamay in marka aayaadka lagu waaniyo ay Alle u sujuudaan iyagoo ku tasbiixsanaya ammaantiisa, oo aanay iska weynayn cibaadadiisa.",
+          "after": "Mu'miniinta dhabta ah waxaa lagu tilmaamay in marka aayadaha lagu waaniyo ay Alle u sujuudaan iyagoo ku tasbiixsanaya ammaantiisa, oo aanay iska weynayn cibaadadiisa.",
+          "note": "Plural aayadaha as elsewhere in the content (G17)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "032-c02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa lagu ammaanay inay sariirahooda ka kacaan si ay Alle u baryaan iyagoo ka cabsanaya cadaabkiisa oo rajaynaya naxariistiisa, waxna ka bixiyaan waxa la siiyey. al-Muyassar iyo al-Sacdi: waa salaadda habeenka.",
+          "after": "Mu'miniinta waxaa lagu ammaanay inay sariirahooda ka kacaan si ay Alle u baryaan iyagoo ka cabsanaya cadaabkiisa oo rajaynaya naxariistiisa, waxna ka bixiyaan waxa la siiyey. Al-Muyassar iyo al-Sacdi waxay yiraahdeen: waa salaadda habeenka.",
+          "note": "Sentence-initial name capitalised; telegraphic attribution given a verb."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Allah praises the believers who leave their beds to call on Him in fear of His punishment and hope for His mercy, and who spend from what He provided. al-Muyassar and al-Sa'di: this is the night prayer.",
+          "after": "Allah praises the believers who leave their beds to call on Him in fear of His punishment and hope for His mercy, and who spend from what He provided. Al-Muyassar and al-Sa'di say this refers to the night prayer.",
+          "note": "Sentence-initial name capitalised; telegraphic attribution given a verb."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "032-c03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu Banii Israa'iil ka dhigay imaamyo xaqa ku hanuuniya markii ay ku samreen fulinta amarkiisa, ka fogaanshaha reebabkiisa iyo dhibka dacwada, oo ay aayaadkiisa yaqiin u lahaayeen.",
+          "after": "Alle wuxuu Banii Israa'iil ka dhigay imaamyo xaqa ku hanuuniya markii ay ku samreen fulinta amarkiisa, ka fogaanshaha reebabkiisa iyo dhibka dacwada, oo ay aayadahiisa yaqiin u lahaayeen.",
+          "note": "Plural aayadaha as elsewhere in the content (G17)."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Allah made leaders from the Children of Israel who guided to the truth, because they were patient in obeying His commands, avoiding His prohibitions and bearing harm in calling to Him, and were certain of His signs.",
+          "after": "Allah made leaders from the Children of Israel who guided to the truth, because they were patient in obeying His commands, avoiding His prohibitions and bearing harm in calling to Him. They were also certain of His signs.",
+          "note": "Split a 37-word sentence."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "032-c04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "032-p01",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu sheegay inaan cidi ka daalimsanayn qof aayaadkiisa lagu waaniyey kadibna ka jeestay oo aan ka waano qaadan, iyo inuu dambiilayaasha ka aarsanayo.",
+          "after": "Alle wuxuu sheegay inaan cidi ka daalimsanayn qof aayadahiisa lagu waaniyey kadibna ka jeestay oo aan ka waano qaadan, iyo inuu dambiilayaasha ka aarsanayo.",
+          "note": "Plural aayadaha as elsewhere in the content (G17)."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "032-p02",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Dambiilayaasha waxaa la odhan doonaa: dhadhamiya cadaabka maadaama aad ka gafleen la kulanka maalintan. al-Muyassar: iyo ku dhex-milmiddiinna raaxada adduunka.",
+          "after": "Dambiilayaasha waxaa la odhan doonaa: dhadhamiya cadaabka maadaama aad ka gafleen la kulanka maalintan. Al-Muyassar wuxuu ku daray: iyo ku dhex-milmiddiinna raaxada adduunka.",
+          "note": "Sentence-initial name capitalised; telegraphic attribution given a verb."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "The criminals will be told to taste the punishment because they were heedless of meeting this Day. al-Muyassar: and immersed in the pleasures of this world.",
+          "after": "The criminals will be told to taste the punishment because they were heedless of meeting this Day. Al-Muyassar adds: and because they were immersed in the pleasures of this world.",
+          "note": "Sentence-initial name capitalised; telegraphic attribution given a verb."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "032-p03",
+      "result": {
+        "so": "corrected",
+        "ar": "ok",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Dambiilayaashu Maalinta Qiyaamaha madaxa ayay hoos u dhigi doonaan, waxayna weydiisan doonaan in adduunka loo celiyo si ay wanaag u sameeyaan; al-Sacdi: waqtigii celinta wuu dhammaaday.",
+          "after": "Dambiilayaashu Maalinta Qiyaamaha madaxa ayay hoos u dhigi doonaan, waxayna weydiisan doonaan in adduunka loo celiyo si ay wanaag u sameeyaan; al-Sacdi wuxuu yiri: waqtigii celinta wuu dhammaaday.",
+          "note": "Telegraphic attribution given a verb."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "On the Day of Resurrection the criminals will hang their heads and ask to be returned to the world to do good. al-Sa'di: the time for returning has passed.",
+          "after": "On the Day of Resurrection the criminals will hang their heads and ask to be returned to the world to do good. Al-Sa'di says the time for returning has passed.",
+          "note": "Sentence-initial name capitalised; telegraphic attribution given a verb."
+        }
+      ],
+      "findings": []
+    },
+    {
+      "claimId": "032-p04",
+      "result": {
+        "so": "ok",
+        "ar": "ok",
+        "en": "ok",
+        "crossLanguage": "consistent"
+      },
+      "edits": [],
+      "findings": []
+    },
+    {
+      "claimId": "032-p05",
+      "result": {
+        "so": "corrected",
+        "ar": "corrected",
+        "en": "corrected",
+        "crossLanguage": "consistent"
+      },
+      "edits": [
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "verse_wording"
+          ],
+          "severity": "major",
+          "before": "أخبر الله أنه يذيق المكذبين من العذاب الأدنى قبل العذاب الأكبر لعلهم يرجعون، وفسّره المختصر والميسر بمحن الدنيا ومصائبها، والسعدي بعذاب البرزخ أو القتل أو عند الموت.",
+          "after": "أخبر الله أنه يذيق المكذبين شيئًا من العذاب الأدنى قبل العذاب الأكبر رجاء أن يرجعوا إليه، وفسّره المختصر والميسر بمحن الدنيا ومصائبها، والسعدي بعذاب البرزخ أو القتل أو عند الموت.",
+          "note": "Shared a 4-word run with the verse wording; rephrased (in the hope that they return to Him), same meaning."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure",
+            "consistency"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu sheegay inuu beeniyayaasha dhadhamiyo ciqaab yar ka hor cadaabka weyn, si ay ugu soo noqdaan. al-Mukhtasar iyo al-Muyassar: dhibaatooyinka adduunka; al-Sacdi: cadaabka barzakhka, dil ama dhimashada.",
+          "after": "Alle wuxuu sheegay inuu beeniyayaasha dhadhamiyo ciqaab yar ka hor cadaabka weyn, si ay ugu soo noqdaan. Al-Mukhtasar iyo al-Muyassar waxay ku fasireen dhibaatooyinka iyo musiibooyinka adduunka; al-Sacdi wuxuu ku fasiray cadaabka barzakhka, dil, ama waxa la kulma marka la dhimanayo.",
+          "note": "Sentence-initial name capitalised; telegraphic attributions given a verb; محن الدنيا ومصائبها rendered in full; عند الموت = at the time of death."
+        },
+        {
+          "language": "en",
+          "field": "explanation",
+          "types": [
+            "capitalization",
+            "sentence_structure"
+          ],
+          "severity": "minor",
+          "before": "Allah states that He makes the deniers taste a lesser punishment before the greater one so that they may return. al-Mukhtasar and al-Muyassar: trials and calamities in this world; al-Sa'di: the punishment of the barzakh, killing, or at death.",
+          "after": "Allah states that He makes the deniers taste a lesser punishment before the greater one so that they may return. Al-Mukhtasar and al-Muyassar explain it as trials and calamities in this world; al-Sa'di as the punishment of the barzakh, killing, or what comes at death.",
+          "note": "Sentence-initial name capitalised; telegraphic attributions given a verb."
+        }
+      ],
+      "findings": []
+    }
+  ]
+}
