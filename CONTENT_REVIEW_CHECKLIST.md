@@ -21,6 +21,8 @@ Surah: `NNN` · contentVersion: `__` · Reviewer ID: `R-__` · Role: `________` 
 
 ## B. Source check (source checker)
 
+Start from the Phase 11 audit record `reports/audit/NNN.md`: it shows each claim's original wording, the entries an AI read and what it found, and any correction. **Re-check every reference yourself in the selected edition**, including those the AI marked `verified`. An AI result is not a source check.
+
 For **each** reference:
 - [ ] The source ID is one of `saadi`, `ibn-kathir`, `muyassar`, `mukhtasar`
 - [ ] The passage was found in the **selected edition** (TS §3); `location` filled from the book, or left `null`
@@ -82,4 +84,6 @@ Language: `so` / `en` / `ar`
 
 ## F. Automated checks (for information — they do not replace A–E)
 
-The validator detects: missing fields; duplicate teaching IDs; invalid classifications; more than 10 items; invalid verse references; missing Tafsir references; invalid states; missing approval information; unreviewed translations; placeholder text in production; inconsistent content versions; changes that invalidate an approval; undeclared empty sections; invalid nature; missing cross-check sources; invalid reviewer IDs and dates; history/status mismatches; missing corrections. Codes: DATA_MODEL.md §7.
+The validator detects: missing fields; duplicate teaching IDs; invalid classifications; more than 10 items; invalid verse references; missing Tafsir references; invalid states; missing approval information; unreviewed translations; placeholder text in production; inconsistent content versions; changes that invalidate an approval; undeclared empty sections; invalid nature; missing cross-check sources; invalid reviewer IDs and dates; history/status mismatches; missing corrections; identical explanations or same-Surah titles (`DUPLICATE_CONTENT`, warning). Codes: DATA_MODEL.md §7.
+
+Development checks added in Phase 11 (need the git-ignored Tafsir cache): `dart run tool/research/verse_overlap.dart 4` lists Arabic text sharing 4+ consecutive words with Quranic wording; `dart run scripts/content_audit.dart --check` confirms every claim has an audit record and the audit documents are current.

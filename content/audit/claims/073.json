@@ -1,0 +1,652 @@
+{
+  "surah": 73,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "073-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة المزمل سورة مكية. تبدأ بأمر النبي ﷺ بقيام الليل وترتيل القرآن تهيئة للقول الثقيل، وتأمر بالذكر والتبتل والصبر، وتحذر من معصية الرسول كما عصى فرعون، وتخفف في آخرها قيام الليل، وتأمر المؤمنين بالصلاة والزكاة والإنفاق والاستغفار. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Muzzammil is a Makkan Surah. It opens by commanding the Prophet ﷺ to stand in prayer at night and recite the Qur'an in measured tones, in preparation for a weighty word. It commands remembrance, devotion and patience, and warns against disobeying the Messenger as Pharaoh did. Its last verse lightens the night prayer and commands believers to pray, give zakat, spend and seek forgiveness. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "73:4",
+          "location": "QuranEnc arabic_mokhtasar, entry 73:4",
+          "result": "verified",
+          "evidence": "Or add to half up to two-thirds; recite the Qur'an clearly and slowly."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "73:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 73:1",
+          "result": "verified",
+          "evidence": "Wrapped one told to pray the night except a little; recite slowly and clearly."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "73:4",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 73:4",
+          "result": "verified",
+          "evidence": "Measured recitation brings reflection and stirs hearts."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "73:15-16",
+          "location": "QuranEnc arabic_mokhtasar, entries 73:15-16",
+          "result": "verified",
+          "evidence": "A messenger sent as witness as Musa was to Pharaoh; Pharaoh disobeyed and was punished; do not disobey yours."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "73:15",
+          "location": "Quran.com ar-tafsir-muyassar, entry 73:15",
+          "result": "verified",
+          "evidence": "Muhammad sent as witness like Musa to Pharaoh; warning against disobeying the Messenger."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "73:15-16",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 73:15-16",
+          "result": "verified",
+          "evidence": "Be grateful for the Prophet's sending; do not disobey him like Pharaoh did Musa."
+        },
+        {
+          "index": 6,
+          "sourceId": "mukhtasar",
+          "cited": "73:20",
+          "location": "QuranEnc arabic_mokhtasar, entry 73:20",
+          "result": "verified",
+          "evidence": "Prophet and some believers prayed parts of the night; Allah lightened it: pray what is easy; establish obligatory prayer, give zakat, spend in Allah's way, seek forgiveness."
+        },
+        {
+          "index": 7,
+          "sourceId": "muyassar",
+          "cited": "73:20",
+          "location": "Quran.com ar-tafsir-muyassar, entry 73:20",
+          "result": "verified",
+          "evidence": "Allah knew they could not pray the whole night and lightened it: recite what is easy; keep obligatory prayers, give due zakat, give charity, seek forgiveness."
+        },
+        {
+          "index": 8,
+          "sourceId": "saadi",
+          "cited": "73:20",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 73:20",
+          "result": "verified",
+          "evidence": "Community follows the Prophet in rulings; Allah eased the timing; then commanded prayer and zakat, sincere giving, all good, and seeking forgiveness."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "73:5",
+          "finding": "A weighty word: the Qur'an, with its obligations, limits and rulings, is to be cast upon the Messenger."
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "entry": "73:20",
+          "finding": "States the verse, indeed the whole Surah, is Makkan; reports al-Hasan regarding some night prayer as due on Qur'an bearers; Hanafi/majority difference on al-Fatihah."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": "Overview, not a classified item."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "073-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [
+          "legal_ruling"
+        ],
+        "verses": "20",
+        "title": {
+          "ar": "قيام ما تيسر من الليل",
+          "en": "Praying at night what is easy"
+        },
+        "text": {
+          "ar": "علم الله أن الناس لن يحصوا ساعات الليل فخفف عنهم، فأُمروا أن يصلوا أو يقرؤوا ما تيسر، وقال السعدي: الأصل أن أمته أسوة له في الأحكام، وقد سهل عليهم غاية التسهيل.",
+          "en": "Allah knew people could not keep count of the night hours, so He lightened it for them: they are told to pray or recite at night what is easy. al-Sa'di: the principle is that his community follows him in rulings; Allah made it very easy for them."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "73:20",
+          "location": "QuranEnc arabic_mokhtasar, entry 73:20",
+          "result": "verified",
+          "evidence": "Prophet and some believers prayed parts of the night; Allah lightened it: pray what is easy; establish obligatory prayer, give zakat, spend in Allah's way, seek forgiveness."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "73:20",
+          "location": "Quran.com ar-tafsir-muyassar, entry 73:20",
+          "result": "verified",
+          "evidence": "Allah knew they could not pray the whole night and lightened it: recite what is easy; keep obligatory prayers, give due zakat, give charity, seek forgiveness."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "73:20",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 73:20",
+          "result": "verified",
+          "evidence": "Community follows the Prophet in rulings; Allah eased the timing; then commanded prayer and zakat, sincere giving, all good, and seeking forgiveness."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "ibn-kathir",
+          "entry": "73:20",
+          "finding": "Reads recitation as prayer; reports al-Hasan al-Basri's view that some night prayer is a due on Qur'an bearers; jurists differ on recitation required."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative addressed to the believers; explicit is right; legal_ruling flag present."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Reason for lightening kept; obligation status not asserted."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "flag_added",
+        "problem": "Approved sources record a difference on whether some night prayer remains a duty; item lacked the disputed flag.",
+        "evidence": "Ibn Kathir 73:20 reports al-Hasan al-Basri's view of a binding duty on Qur'an bearers; al-Sa'di 73:20 speaks of voluntary prayer being left when hard.",
+        "changedFields": [
+          "verification.flags"
+        ],
+        "after": {
+          "type": "explicit_command",
+          "verses": "20",
+          "title": {
+            "ar": "قيام ما تيسر من الليل",
+            "en": "Praying at night what is easy"
+          },
+          "text": {
+            "ar": "علم الله أن الناس لن يحصوا ساعات الليل فخفف عنهم، فأُمروا أن يصلوا أو يقرؤوا ما تيسر، وقال السعدي: الأصل أن أمته أسوة له في الأحكام، وقد سهل عليهم غاية التسهيل.",
+            "en": "Allah knew people could not keep count of the night hours, so He lightened it for them: they are told to pray or recite at night what is easy. al-Sa'di: the principle is that his community follows him in rulings; Allah made it very easy for them."
+          }
+        }
+      },
+      "scholarQuestion": "Does night prayer remain obligatory in any measure after 73:20 or is it recommended? The item deliberately states no ruling.",
+      "notes": "Ibn Kathir records differing views on the remaining duty of night prayer; disputed flag added."
+    },
+    {
+      "claimId": "073-c02",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "obligation",
+        "flags": [],
+        "verses": "20",
+        "title": {
+          "ar": "إقامة الصلاة وإيتاء الزكاة",
+          "en": "Establishing prayer and giving zakat"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون بإقامة الصلاة المفروضة على أكمل وجه وإيتاء زكاة أموالهم.",
+          "en": "Believers are commanded to establish the obligatory prayer in its best form and to give the zakat of their wealth."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "73:20",
+          "location": "QuranEnc arabic_mokhtasar, entry 73:20",
+          "result": "verified",
+          "evidence": "Prophet and some believers prayed parts of the night; Allah lightened it: pray what is easy; establish obligatory prayer, give zakat, spend in Allah's way, seek forgiveness."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "73:20",
+          "location": "Quran.com ar-tafsir-muyassar, entry 73:20",
+          "result": "verified",
+          "evidence": "Allah knew they could not pray the whole night and lightened it: recite what is easy; keep obligatory prayers, give due zakat, give charity, seek forgiveness."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "73:20",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 73:20",
+          "result": "verified",
+          "evidence": "Community follows the Prophet in rulings; Allah eased the timing; then commanded prayer and zakat, sincere giving, all good, and seeking forgiveness."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative addressed to believers; explicit; obligation nature supported (obligatory prayer, due zakat)."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "flag_added",
+        "problem": "Item states a fiqh obligation (obligatory prayer and zakat) without the legal_ruling flag (§9).",
+        "evidence": "al-Mukhtasar 73:20: the prescribed prayer and zakat of wealth; al-Muyassar: obligatory prayers and due zakat.",
+        "changedFields": [
+          "verification.flags"
+        ],
+        "after": {
+          "type": "explicit_command",
+          "verses": "20",
+          "title": {
+            "ar": "إقامة الصلاة وإيتاء الزكاة",
+            "en": "Establishing prayer and giving zakat"
+          },
+          "text": {
+            "ar": "أُمر المؤمنون بإقامة الصلاة المفروضة على أكمل وجه وإيتاء زكاة أموالهم.",
+            "en": "Believers are commanded to establish the obligatory prayer in its best form and to give the zakat of their wealth."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Content verified, but an item stating an obligation (nature: obligation) lacked the legal_ruling flag."
+    },
+    {
+      "claimId": "073-c03",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "20",
+        "title": {
+          "ar": "الإنفاق والاستغفار وتقديم الخير",
+          "en": "Spending, seeking forgiveness and sending good ahead"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون بالإنفاق في سبيل الله والاستغفار، وما يقدموا لأنفسهم من خير يجدوه عند الله خيرًا وأعظم أجرًا.",
+          "en": "Believers are commanded to spend for Allah's sake and to seek His forgiveness; whatever good they send ahead they will find with Allah, better and greater in reward."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "73:20",
+          "location": "QuranEnc arabic_mokhtasar, entry 73:20",
+          "result": "verified",
+          "evidence": "Prophet and some believers prayed parts of the night; Allah lightened it: pray what is easy; establish obligatory prayer, give zakat, spend in Allah's way, seek forgiveness."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "73:20",
+          "location": "Quran.com ar-tafsir-muyassar, entry 73:20",
+          "result": "verified",
+          "evidence": "Allah knew they could not pray the whole night and lightened it: recite what is easy; keep obligatory prayers, give due zakat, give charity, seek forgiveness."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "73:20",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 73:20",
+          "result": "verified",
+          "evidence": "Community follows the Prophet in rulings; Allah eased the timing; then commanded prayer and zakat, sincere giving, all good, and seeking forgiveness."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperatives addressed to believers; explicit."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic explanation reproduced the verse wording (CONTENT_GUIDELINES §13 forbids Quranic verse text) (73:20 clause on good sent ahead); Somali not consistent with ar/en (loan vs spending).",
+        "evidence": "al-Mukhtasar 73:20: spend in Allah's way; any good you send ahead you will find better and greater in reward; seek forgiveness.",
+        "changedFields": [
+          "explanation"
+        ],
+        "after": {
+          "type": "explicit_command",
+          "verses": "20",
+          "title": {
+            "ar": "الإنفاق والاستغفار وتقديم الخير",
+            "en": "Spending, seeking forgiveness and sending good ahead"
+          },
+          "text": {
+            "ar": "أُمر المؤمنون بالإنفاق من أموالهم في سبيل الله وبطلب المغفرة من الله، وأيّ خير يقدمونه لأنفسهم يجدون ثوابه عند الله أفضل وأعظم.",
+            "en": "Believers are commanded to spend of their wealth for Allah's sake and to seek His forgiveness; any good they send ahead they will find rewarded with Allah, better and greater."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Substance verified; Arabic reproduced the 73:20 clause on good sent ahead verbatim, and the Somali spoke of a \"goodly loan\" while ar/en say spending."
+    },
+    {
+      "claimId": "073-c04",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "4",
+        "title": {
+          "ar": "ترتيل القرآن",
+          "en": "Reciting the Qur'an in measured tones"
+        },
+        "text": {
+          "ar": "أُمر النبي ﷺ بترتيل القرآن وتبيينه والتمهل في قراءته، وقال السعدي: بترتيله يحصل التدبر والتفكر وتحريك القلوب.",
+          "en": "The Prophet ﷺ is told to recite the Qur'an clearly and unhurriedly. al-Sa'di: measured recitation brings reflection, thought and the stirring of hearts."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "73:4",
+          "location": "QuranEnc arabic_mokhtasar, entry 73:4",
+          "result": "verified",
+          "evidence": "Make the Qur'an clear when reciting and go slowly."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "73:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 73:1",
+          "result": "verified",
+          "evidence": "Recite deliberately and slowly, making letters and pauses clear."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "73:4",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 73:4",
+          "result": "verified",
+          "evidence": "Measured recitation brings reflection, thought, stirring of hearts and readiness."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative to the Prophet, stated; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "073-c05",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "8-9",
+        "title": {
+          "ar": "الذكر والتبتل والتوكل",
+          "en": "Remembering Allah, devoting oneself to Him, relying on Him"
+        },
+        "text": {
+          "ar": "أُمر النبي ﷺ أن يذكر ربه بأنواع الذكر وينقطع إليه بإخلاص العبادة ويعتمد عليه في أموره كلها، فهو مالك المشرق والمغرب، وقال السعدي: الانقطاع إلى الله انفصال القلب عن الخلائق والاتصاف بمحبته.",
+          "en": "The Prophet ﷺ is told to remember his Lord's name, devote himself to Him completely and take Him as guardian, Lord of the east and the west. al-Sa'di: devotion means detaching the heart from creation and being filled with love of Allah."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "73:8-9",
+          "location": "QuranEnc arabic_mokhtasar, entries 73:8-9",
+          "result": "verified",
+          "evidence": "Remember Allah with all kinds of remembrance; devote yourself sincerely; take Him as trustee."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "73:8",
+          "location": "Quran.com ar-tafsir-muyassar, entry 73:8",
+          "result": "verified",
+          "evidence": "Remember your Lord's name, devote yourself fully, rely on Him, Lord of east and west."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "73:8-9",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 73:8-9",
+          "result": "verified",
+          "evidence": "Devotion is detaching the heart from creation and being filled with love of Allah."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative to the Prophet, stated; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "073-c06",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "10",
+        "title": {
+          "ar": "الصبر والهجر الجميل",
+          "en": "Patience and a gracious withdrawal"
+        },
+        "text": {
+          "ar": "أُمر النبي ﷺ بالصبر على أذى المكذبين ومفارقتهم مفارقة حسنة، قال المختصر: هجرًا لا أذية فيه، وقال الميسر: مع الإعراض عنهم وترك الانتقام منهم.",
+          "en": "The Prophet ﷺ is told to bear patiently what the deniers say and to withdraw from them graciously. al-Mukhtasar: without harming them; al-Muyassar: turning away and not taking revenge."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "73:10",
+          "location": "QuranEnc arabic_mokhtasar, entry 73:10",
+          "result": "verified",
+          "evidence": "Bear the deniers' mockery patiently and leave them without harming them."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "73:10",
+          "location": "Quran.com ar-tafsir-muyassar, entry 73:10",
+          "result": "verified",
+          "evidence": "Be patient with what the idolaters say, oppose their deeds, turn away without revenge."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "73:10",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 73:10",
+          "result": "verified",
+          "evidence": "Patience with insults; a beautiful withdrawal without harm where it is beneficial."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative to the Prophet, stated; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "073-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "15-16",
+        "title": {
+          "ar": "التحذير من معصية الرسول كما عصى فرعون",
+          "en": "Warning against disobeying the Messenger as Pharaoh did"
+        },
+        "text": {
+          "ar": "أرسل الله رسولًا شاهدًا كما أرسل موسى إلى فرعون، فعصى فرعون الرسول فعاقبه الله عقابًا شديدًا، قال المختصر: فلا تعصوا رسولكم فيصيبكم ما أصابه، وقال الميسر: في هذا تحذير من معصية الرسول.",
+          "en": "Allah sent a messenger as a witness, as He sent Musa to Pharaoh; Pharaoh disobeyed and was seized severely. al-Mukhtasar: so do not disobey your Messenger lest the same befall you; al-Muyassar: this warns against disobeying the Messenger."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "73:15-16",
+          "location": "QuranEnc arabic_mokhtasar, entries 73:15-16",
+          "result": "verified",
+          "evidence": "Pharaoh disobeyed Musa and was punished; so do not disobey your Messenger."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "73:15",
+          "location": "Quran.com ar-tafsir-muyassar, entry 73:15",
+          "result": "verified",
+          "evidence": "Warning against disobeying the Messenger lest the disobedient suffer as Pharaoh did."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "73:15-16",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 73:15-16",
+          "result": "verified",
+          "evidence": "Do not disobey your Messenger and become like Pharaoh, who was seized severely."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived warning from a comparison."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "None material.",
+    "sourceDifferences": [
+      {
+        "verses": "73:20",
+        "sources": [
+          "mukhtasar",
+          "muyassar"
+        ],
+        "difference": "al-Mukhtasar: pray what is easy; al-Muyassar: recite what is easy in night prayer. Both noted in the item.",
+        "material": false
+      },
+      {
+        "verses": "73:20",
+        "sources": [
+          "saadi",
+          "ibn-kathir"
+        ],
+        "difference": "Status of night prayer after the lightening: al-Sa'di treats it as voluntary for those it burdens; Ibn Kathir reports al-Hasan al-Basri holding some night prayer due on Qur'an bearers.",
+        "material": true
+      }
+    ],
+    "openQuestions": [
+      "073-c01: remaining status of night prayer (obligatory/recommended)."
+    ]
+  }
+}

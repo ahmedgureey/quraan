@@ -1,0 +1,479 @@
+{
+  "surah": 19,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "019-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة مريم سورة مكية. تقص دعاء زكريا وولادة يحيى، وولادة عيسى وبراءة مريم، ودعوة إبراهيم لأبيه، وصفات موسى وإسماعيل وإدريس، وتذكر خلفًا أضاعوا الصلاة، وتردّ بشدة على من زعم أن للرحمن ولدًا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Maryam is a Makkan Surah. It tells of Zakariyya's prayer and the birth of Yahya, the birth of 'Isa and Maryam's innocence, Ibrahim's call to his father, and the qualities of Musa, Isma'il and Idris. It mentions generations who neglected prayer and strongly refutes the claim that the Most Merciful has taken a son. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "19:2",
+          "location": "QuranEnc arabic_mokhtasar, entry 19:2",
+          "result": "verified",
+          "evidence": "Mention of your Lord's mercy to His servant Zakariyya."
+        },
+        {
+          "index": 1,
+          "sourceId": "mukhtasar",
+          "cited": "19:30",
+          "location": "QuranEnc arabic_mokhtasar, entry 19:30",
+          "result": "verified",
+          "evidence": "'Isa said: I am Allah's servant, given the Injil and made a prophet."
+        },
+        {
+          "index": 2,
+          "sourceId": "mukhtasar",
+          "cited": "19:88",
+          "location": "QuranEnc arabic_mokhtasar, entry 19:88",
+          "result": "verified",
+          "evidence": "Jews, Christians and some polytheists claimed the Most Merciful took a son."
+        },
+        {
+          "index": 3,
+          "sourceId": "muyassar",
+          "cited": "19:88",
+          "location": "Quran.com ar-tafsir-muyassar, entry 19:88",
+          "result": "verified",
+          "evidence": "These disbelievers said so."
+        },
+        {
+          "index": 4,
+          "sourceId": "saadi",
+          "cited": "19:88",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 19:88",
+          "result": "verified",
+          "evidence": "Condemns the claim, citing Christian, Jewish and polytheist forms."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "19:7",
+          "finding": "Zakariyya given a son named Yahya."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "19:27",
+          "finding": "Maryam brought her son; her people accused her."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "19:42",
+          "finding": "Ibrahim asks his father why he worships an idol."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "19:51, 19:54, 19:56",
+          "finding": "Musa chosen; Isma'il true to his promise; Idris truthful."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Cited entries support the central themes; the remaining narrative or list items are confirmed only by entries outside the overview references (listed in additionalSourcesChecked or cited for other claims). No change needed. Neglect of prayer is supported by entries cited for 019-p01."
+    },
+    {
+      "claimId": "019-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "65",
+        "title": {
+          "ar": "عبادة الله والاصطبار على عبادته",
+          "en": "Worship Allah and persevere in His worship"
+        },
+        "text": {
+          "ar": "الله رب السماوات والأرض، فاعبده وحده واصطبر لعبادته؛ وذكر الميسر أن الخطاب للنبي ﷺ ومن تبعه.",
+          "en": "Allah is Lord of the heavens and the earth, so worship Him alone and persevere in His worship; al-Muyassar says this addresses the Prophet ﷺ and those who follow him."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "19:65",
+          "location": "QuranEnc arabic_mokhtasar, entry 19:65",
+          "result": "verified",
+          "evidence": "Creator and Lord of heavens and earth; worship Him alone and stay firm in it."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "19:65",
+          "location": "Quran.com ar-tafsir-muyassar, entry 19:65",
+          "result": "verified",
+          "evidence": "Worship Him alone, O Prophet, and be patient in obedience, you and your followers."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "19:65",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 19:65",
+          "result": "verified",
+          "evidence": "Occupy yourself with His worship alone and persevere in it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Explicit imperative; addressee (the Prophet and followers) stated via al-Muyassar."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the Arabic text reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "019-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "60",
+        "title": {
+          "ar": "التوبة والإيمان والعمل الصالح",
+          "en": "Repentance, faith and good deeds"
+        },
+        "text": {
+          "ar": "من تاب من تقصيره وآمن وعمل صالحًا دخل الجنة ولا يُظلم شيئًا.",
+          "en": "Whoever repents of their shortcomings, believes and does good deeds will enter Paradise and not be wronged at all."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "19:60",
+          "location": "QuranEnc arabic_mokhtasar, entry 19:60",
+          "result": "verified",
+          "evidence": "Except whoever repents of shortcomings, believes and does good: they enter Paradise, not wronged."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "19:60",
+          "location": "Quran.com ar-tafsir-muyassar, entry 19:60",
+          "result": "verified",
+          "evidence": "Those who repent, believe and do good enter Paradise."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "19:60",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 19:60",
+          "result": "verified",
+          "evidence": "Repentance from shirk, innovation and sin, faith and good deeds lead to Paradise."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "019-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "14, 32",
+        "title": {
+          "ar": "بر الوالدين — قدوة يحيى وعيسى",
+          "en": "Dutifulness to parents — the example of Yahya and 'Isa"
+        },
+        "text": {
+          "ar": "مُدح يحيى بأنه كان برًّا بوالديه، وذكر عيسى أن الله جعله برًّا بوالدته ولم يجعله جبارًا شقيًا.",
+          "en": "Yahya is praised for being dutiful to his parents, and 'Isa said Allah made him dutiful to his mother, not arrogant or disobedient."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "19:14",
+          "location": "QuranEnc arabic_mokhtasar, entry 19:14",
+          "result": "verified",
+          "evidence": "Yahya was dutiful and kind to his parents, not arrogant or disobedient."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "19:14",
+          "location": "Quran.com ar-tafsir-muyassar, entry 19:14",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "19:14",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 19:14",
+          "result": "verified",
+          "evidence": "He was good to his parents in word and deed, humble."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "19:32",
+          "location": "QuranEnc arabic_mokhtasar, entry 19:32",
+          "result": "verified",
+          "evidence": "'Isa: made dutiful to my mother, not arrogant or disobedient."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "19:32",
+          "location": "Quran.com ar-tafsir-muyassar, entry 19:32",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "19:32",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 19:32",
+          "result": "verified",
+          "evidence": "He was enjoined to honour his mother; not arrogant or wretched."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "019-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "59",
+        "title": {
+          "ar": "التحذير من إضاعة الصلاة واتباع الشهوات",
+          "en": "Warning against neglecting prayer and following desires"
+        },
+        "text": {
+          "ar": "خلف من بعد الأنبياء خلف أضاعوا الصلاة — تركًا أو تفويتًا لوقتها أو تركًا لأركانها — واتبعوا الشهوات فسوف يلقون غيًّا.",
+          "en": "After the prophets came generations who neglected prayer — abandoning it, missing its time or omitting its pillars — and followed desires; they will meet ruin."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "19:59",
+          "location": "QuranEnc arabic_mokhtasar, entry 19:59",
+          "result": "verified",
+          "evidence": "Bad successors neglected prayer and followed desires; they will meet evil in Jahannam."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "19:59",
+          "location": "Quran.com ar-tafsir-muyassar, entry 19:59",
+          "result": "verified",
+          "evidence": "Abandoned prayer, missed its time, or omitted its pillars; followed desires."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "19:59",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 19:59",
+          "result": "verified",
+          "evidence": "Neglected prayer and followed desires; doubled punishment."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the closing Arabic clause reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "019-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "88-92",
+        "title": {
+          "ar": "التحذير من نسبة الولد إلى الرحمن",
+          "en": "Warning against claiming the Most Merciful has a son"
+        },
+        "text": {
+          "ar": "القول بأن الرحمن اتخذ ولدًا قول شنيع تكاد السماوات تتفطر منه، وما ينبغي للرحمن أن يتخذ ولدًا.",
+          "en": "Saying that the Most Merciful has taken a son is a monstrous claim at which the heavens almost burst; it does not befit the Most Merciful to take a son."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "19:88",
+          "location": "QuranEnc arabic_mokhtasar, entry 19:88",
+          "result": "verified",
+          "evidence": "Jews, Christians and some polytheists claimed a son."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "19:88",
+          "location": "Quran.com ar-tafsir-muyassar, entry 19:88",
+          "result": "verified",
+          "evidence": "These disbelievers said so."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "19:88",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 19:88",
+          "result": "verified",
+          "evidence": "Condemnation of the claim."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "19:92",
+          "location": "QuranEnc arabic_mokhtasar, entry 19:92",
+          "result": "verified",
+          "evidence": "It is not fitting for the Most Merciful, being above it."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "19:90",
+          "finding": "The heavens almost split, the earth cracks and mountains collapse at this saying."
+        },
+        {
+          "sourceId": "muyassar",
+          "entry": "19:90",
+          "finding": "Same, out of anger for Allah."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "The statement that the heavens almost burst is from 19:90, which no reference covered. Also: Arabic text repeated Quranic wording (4 shared words); reworded.",
+        "evidence": "Al-Mukhtasar 19:90 states it.",
+        "changedFields": [
+          "references[3]",
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "نسبة الولد إلى الرحمن قول منكر شنيع تكاد السماوات تتشقق منه، ولا يليق اتخاذ الولد بالرحمن.",
+            "en": "Saying that the Most Merciful has taken a son is a monstrous claim at which the heavens almost burst; it does not befit the Most Merciful to take a son."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the Arabic text reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "None material.",
+    "sourceDifferences": [],
+    "openQuestions": [
+      "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of 019-c01, p01, p02 reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    ]
+  }
+}

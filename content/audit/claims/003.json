@@ -1,0 +1,1508 @@
+{
+  "surah": 3,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "003-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة آل عمران سورة مدنية. تقرر توحيد الله وأن الإسلام هو الدين المقبول عنده، وتذكر آل عمران ومريم وزكريا وعيسى، وتحاجّ أهل الكتاب. وتأمر المؤمنين بالتقوى والاعتصام والأمر بالمعروف، وتستخلص دروس بدر وأحد: الصبر والتوكل والطاعة والشورى، وتُختم بالتفكر في الخلق ودعاء أولي الألباب. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Aal Imran is a Madinan Surah. It affirms Allah's oneness and that Islam is the religion He accepts, tells of the family of Imran, Maryam, Zakariyya and Isa, and argues with the People of the Book. It commands the believers to be mindful of Allah, hold together and enjoin what is right, draws lessons from the battles of Badr and Uhud — patience, reliance on Allah, obedience and consultation — and closes with reflection on creation and the prayers of people of understanding. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:18-19",
+          "location": "QuranEnc arabic_mokhtasar, entries 3:18-19",
+          "result": "verified",
+          "evidence": "Allah, the angels and people of knowledge testify to His oneness; the religion accepted by Allah is Islam."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:33-37",
+          "location": "Quran.com ar-tafsir-muyassar, entries 3:33-37",
+          "result": "verified",
+          "evidence": "Allah chose the family of Imran; story of Imran's wife, Maryam and Zakariyya; mentions Isa to answer claims about him."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:64",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:64",
+          "result": "verified",
+          "evidence": "Call to the People of the Book to a common word: worship Allah alone."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "3:121",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:121",
+          "result": "partially_verified",
+          "evidence": "The Prophet set out for Uhud and positioned the believers. Supports Uhud only, not Badr or the listed lessons."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "3:190-194",
+          "location": "Quran.com ar-tafsir-muyassar, entries 3:190-194",
+          "result": "verified",
+          "evidence": "Signs in creation for people of understanding; they remember Allah, reflect and supplicate."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "ibn-kathir",
+          "entry": "3:1",
+          "finding": "States al-Baqarah and Al Imran are both Madinan."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "3:123",
+          "finding": "Allah gave victory at Badr while the believers were few."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "\"Madinan\" and Badr are not in the cited overview entries but are supported by the additional entries; commands and Uhud lessons are supported by the item references (c04-c08, p05). No change made."
+    },
+    {
+      "claimId": "003-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "31-32",
+        "title": {
+          "ar": "محبة الله باتباع الرسول ﷺ",
+          "en": "Loving Allah means following the Messenger"
+        },
+        "text": {
+          "ar": "من ادعى محبة الله فعليه اتباع الرسول ﷺ ظاهرًا وباطنًا، فينال محبة الله ومغفرته، ويطيع الله ورسوله.",
+          "en": "Whoever claims to love Allah must follow the Messenger ﷺ outwardly and inwardly, and so gain Allah's love and forgiveness, obeying Allah and His Messenger."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:31",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:31",
+          "result": "verified",
+          "evidence": "Say, O Messenger: if you truly love Allah, follow what I brought outwardly and inwardly; you gain His love and forgiveness."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:31",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:31",
+          "result": "verified",
+          "evidence": "Same; the verse judges anyone claiming love of Allah without truly following the Prophet."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:31",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:31",
+          "result": "verified",
+          "evidence": "Love of Allah requires following the Messenger in all matters outwardly and inwardly; whoever does not is not truthful."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "3:32",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:32",
+          "result": "verified",
+          "evidence": "Say, O Messenger: obey Allah and His Messenger."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Explicit: content commands people, conveyed through \"Say\"."
+      },
+      "context": {
+        "result": "qualification_missing",
+        "note": "Explanation did not state that the imperative is addressed to the Messenger ﷺ (guideline §5 rule 5)."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Command conveyed via the Messenger was not identified as such.",
+        "evidence": "Al-Mukhtasar 3:31 and 3:32, al-Muyassar 3:31: \"Say, O Messenger\".",
+        "changedFields": [
+          "explanation"
+        ],
+        "after": {
+          "type": "explicit_command",
+          "verses": "31-32",
+          "title": null,
+          "text": {
+            "ar": "أُمر الرسول ﷺ أن يبلّغ الناس أن من ادعى محبة الله فعليه اتباعه ظاهرًا وباطنًا، فينال محبة الله ومغفرته، وأن يأمرهم بطاعة الله ورسوله.",
+            "en": "The Messenger ﷺ is commanded to tell people that whoever claims to love Allah must follow him outwardly and inwardly, and so gain Allah's love and forgiveness, and to command them to obey Allah and His Messenger."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "92",
+        "title": {
+          "ar": "الإنفاق مما تحبون",
+          "en": "Spending from what you love"
+        },
+        "text": {
+          "ar": "لا يُنال البر حتى يُنفَق في سبيل الله من المال المحبوب، وما يُنفَق من قليل أو كثير فالله عليم به.",
+          "en": "Righteousness is not attained until one spends in Allah's way from wealth one loves; whatever is spent, little or much, Allah knows it."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:92",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:92",
+          "result": "verified",
+          "evidence": "You will not reach the reward of the righteous until you spend from wealth you love; Allah knows whatever is spent, little or much."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:92",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:92",
+          "result": "verified",
+          "evidence": "You will not reach Paradise until you give from what you love; Allah knows it."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:92",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:92",
+          "result": "verified",
+          "evidence": "An encouragement to spend; righteousness is reached by spending treasured wealth; all spending is rewarded."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Conditional statement, no imperative."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-c03",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [
+          "legal_ruling"
+        ],
+        "verses": "97",
+        "title": {
+          "ar": "وجوب الحج على المستطيع",
+          "en": "Hajj is a duty for those able"
+        },
+        "text": {
+          "ar": "أوجب الله على الناس حجّ البيت على من استطاع إليه سبيلًا.",
+          "en": "Allah has made pilgrimage to the House a duty on people who are able to make the journey."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:97",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:97",
+          "result": "verified",
+          "evidence": "It is due to Allah from people to go to the House for Hajj for those able to reach it."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:97",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:97",
+          "result": "verified",
+          "evidence": "Allah made it obligatory for able people anywhere to go to the House for Hajj; denying it is disbelief."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:97",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:97",
+          "result": "partially_verified",
+          "evidence": "Shown part covers the virtues of the House only; the Hajj obligation part is not in the shown text."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement of obligation addressed to people."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-c04",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "102",
+        "title": {
+          "ar": "تقوى الله حق تقاته والثبات على الإسلام",
+          "en": "True mindfulness of Allah until death as a Muslim"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون أن يتقوا الله حق تقواه، فيُطاع فلا يُعصى، ويُشكر فلا يُكفر، وأن يثبتوا على الإسلام حتى الموت.",
+          "en": "Believers are commanded to be mindful of Allah as He deserves — obeyed and not disobeyed, thanked and not denied — and to hold to Islam until death."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:102",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:102",
+          "result": "verified",
+          "evidence": "Fear your Lord as He deserves by obeying, avoiding, thanking; hold to your religion until death."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:102",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:102",
+          "result": "verified",
+          "evidence": "Fear Allah as due: obeyed, not disobeyed; thanked, not denied; remembered; keep Islam to the end."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:102",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:102",
+          "result": "verified",
+          "evidence": "A command to fear Him as due and remain firm until death; Ibn Mas'ud's definition."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-c05",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "103",
+        "title": {
+          "ar": "الاعتصام بحبل الله جميعًا",
+          "en": "Holding fast together to Allah's rope"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون بالتمسك جميعًا بالكتاب والسنة، وذكر نعمة الله إذ ألّف بين قلوبهم بعد العداوة.",
+          "en": "Believers are commanded to hold fast together to the Book and the Sunnah and to remember Allah's favour in making them brothers after enmity."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:103",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:103",
+          "result": "verified",
+          "evidence": "Hold to the Book and Sunnah; avoid division; remember enmity turned to brotherhood."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:103",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:103",
+          "result": "verified",
+          "evidence": "Hold to your Lord's Book and your Prophet's guidance; remember being made brothers."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:103",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:103",
+          "result": "verified",
+          "evidence": "Commanded to unite and hold to Allah's religion; reminded of past enmity."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "003-p02"
+        ],
+        "note": "p02 is the negative side citing 3:103 too."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-c06",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "104",
+        "title": {
+          "ar": "الدعوة إلى الخير والأمر بالمعروف والنهي عن المنكر",
+          "en": "Calling to good, enjoining right and forbidding wrong"
+        },
+        "text": {
+          "ar": "لتكن من المؤمنين جماعة تدعو إلى الخير، وتأمر بالمعروف، وتنهى عن المنكر، وأولئك هم المفلحون.",
+          "en": "There must be a group among the believers calling to good, enjoining what is right and forbidding what is wrong; they are the successful."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:104",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:104",
+          "result": "verified",
+          "evidence": "Let there be a group of believers calling to good, enjoining right and forbidding wrong; they are the successful."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:104",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:104",
+          "result": "verified",
+          "evidence": "Same, with definitions of right and wrong; they win Paradise."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:104",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:104",
+          "result": "verified",
+          "evidence": "Guidance that a group of believers undertake calling to Allah; lists scholars, preachers and others."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-c07",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "133-134",
+        "title": {
+          "ar": "المسارعة إلى المغفرة بالإنفاق وكظم الغيظ والعفو",
+          "en": "Hastening to forgiveness: giving, restraining anger and pardoning"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون بالمسارعة إلى مغفرة الله وجنته، ومن صفات المتقين الإنفاق في السراء والضراء، وكظم الغيظ، والعفو عن الناس.",
+          "en": "Believers are commanded to hasten to Allah's forgiveness and Paradise; the mindful give in ease and hardship, restrain their anger and pardon people."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:133-134",
+          "location": "QuranEnc arabic_mokhtasar, entries 3:133-134",
+          "result": "verified",
+          "evidence": "Hasten to good deeds to gain forgiveness and Paradise; the God-fearing spend in ease and hardship, restrain anger, pardon."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:133-134",
+          "location": "Quran.com ar-tafsir-muyassar, entries 3:133-134",
+          "result": "verified",
+          "evidence": "Hasten with obedience; they spend in ease and hardship, restrain anger, pardon when able."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:133-134",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 3:133-134",
+          "result": "verified",
+          "evidence": "Command to hasten to forgiveness; description of the God-fearing spending, restraining anger and pardoning."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative in 3:133; 3:134 description correctly framed as qualities."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-c08",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "159",
+        "title": {
+          "ar": "اللين والشورى",
+          "en": "Gentleness and consultation"
+        },
+        "text": {
+          "ar": "برحمة الله لان النبي ﷺ لأصحابه، وأُمر أن يعفو عنهم ويستغفر لهم ويشاورهم، فإذا عزم توكل على الله.",
+          "en": "By Allah's mercy the Prophet ﷺ was gentle with his companions; he was commanded to pardon them, seek forgiveness for them and consult them, then rely on Allah once decided."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:159",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:159",
+          "result": "verified",
+          "evidence": "By Allah's mercy the Prophet was gentle; told to pardon, seek forgiveness, consult, then rely on Allah."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:159",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:159",
+          "result": "verified",
+          "evidence": "Same, linking the pardon to the events of Uhud."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:159",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:159",
+          "result": "verified",
+          "evidence": "Allah's mercy made him gentle; good character of leaders draws people; following his manners is a duty."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperatives to the Prophet; explanation says so."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-c09",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "190-191",
+        "title": {
+          "ar": "ذكر الله والتفكر في الخلق",
+          "en": "Remembering Allah and reflecting on creation"
+        },
+        "text": {
+          "ar": "أولو الألباب يذكرون الله في كل أحوالهم قيامًا وقعودًا وعلى جنوبهم، ويتفكرون في خلق السماوات والأرض.",
+          "en": "People of understanding remember Allah in every state — standing, sitting and lying down — and reflect on the creation of the heavens and earth."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:191",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:191",
+          "result": "verified",
+          "evidence": "They remember Allah in all states and reflect on creation."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:191",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:191",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:191",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:191",
+          "result": "verified",
+          "evidence": "Describes people of understanding remembering Allah in all states; reflection is worship."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Praise of a quality."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 3:191).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "أولو الألباب يذكرون الله في كل أحوالهم: في حال القيام والجلوس والاضطجاع، ويتأملون كيف أوجد الله السماوات والأرض.",
+            "en": "People of understanding remember Allah in every state — standing, sitting and lying down — and reflect on the creation of the heavens and earth."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-c10",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "200",
+        "title": {
+          "ar": "الصبر والمصابرة والمرابطة والتقوى",
+          "en": "Patience, endurance and mindfulness of Allah"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون بالصبر على التكاليف والمصائب، ومغالبة العدو في الصبر، والمرابطة، وتقوى الله لعلهم يفلحون.",
+          "en": "Believers are commanded to be patient with duties and hardships, outlast the enemy in patience, hold their posts, and be mindful of Allah so that they may succeed."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:200",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:200",
+          "result": "verified",
+          "evidence": "Be patient with the duties and calamities, outlast the disbelievers in patience, persevere in jihad, fear Allah."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:200",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:200",
+          "result": "verified",
+          "evidence": "Same, with steadfastness against enemies."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:200",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:200",
+          "result": "verified",
+          "evidence": "Patience, persistence, guarding the frontier where the enemy may come, and success depends on them."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "\"Hold their posts\" is a fair paraphrase; the sources tie it to jihad and frontier guarding."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "28",
+        "title": {
+          "ar": "النهي عن موالاة الكافرين من دون المؤمنين",
+          "en": "Do not take disbelievers as allies instead of believers"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون عن اتخاذ الكافرين أولياء بالمحبة والنصرة من دون المؤمنين، إلا من خاف أذاهم وهو تحت سلطانهم.",
+          "en": "Believers are forbidden to take disbelievers as allies — in love and support — instead of believers, except one who fears their harm while under their power."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:28",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:28",
+          "result": "verified",
+          "evidence": "Do not take disbelievers as allies you love and support instead of believers; except under their power fearing harm, outward mildness allowed."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:28",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:28",
+          "result": "verified",
+          "evidence": "Forbids alliance in love and support; when weak and afraid, a truce is permitted."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:28",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:28",
+          "result": "verified",
+          "evidence": "Prohibition of alliance with disbelievers in love, support and seeking their help against Muslims."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Exception kept; sources word it differently (mildness vs truce)."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "103, 105",
+        "title": {
+          "ar": "النهي عن التفرق والاختلاف",
+          "en": "Do not split and differ"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون عن التفرق والاختلاف في الدين بعد مجيء البينات، كما فعل من قبلهم.",
+          "en": "Believers are forbidden to split and differ in their religion after clear proofs have come, as those before them did."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:103",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:103",
+          "result": "verified",
+          "evidence": "Do not do what leads you to division."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:103",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:103",
+          "result": "verified",
+          "evidence": "Do not do what leads to your division."
+        },
+        {
+          "index": 2,
+          "sourceId": "mukhtasar",
+          "cited": "3:105",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:105",
+          "result": "verified",
+          "evidence": "Do not be like the People of the Book who split and differed after clear proofs."
+        },
+        {
+          "index": 3,
+          "sourceId": "muyassar",
+          "cited": "3:105",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:105",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 4,
+          "sourceId": "saadi",
+          "cited": "3:105",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:105",
+          "result": "verified",
+          "evidence": "Allah forbade resembling the People of the Book in splitting and differing."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "003-c05"
+        ],
+        "note": "Shares 3:103."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "118",
+        "title": {
+          "ar": "النهي عن اتخاذ بطانة من الأعداء",
+          "en": "Do not take hostile outsiders as confidants"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون عن اتخاذ بطانة من غير المؤمنين ممن ظهرت عداوتهم، يُطلعونهم على أسرارهم.",
+          "en": "Believers are forbidden to take as confidants those outside the faith whose hostility is evident, sharing their private affairs with them."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:118",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:118",
+          "result": "verified",
+          "evidence": "Do not take close friends from other than believers to share secrets; their hostility shows."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:118",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:118",
+          "result": "verified",
+          "evidence": "Do not take disbelievers as allies sharing secrets; their hatred shows."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:118",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:118",
+          "result": "verified",
+          "evidence": "Forbids taking hypocrites of the People of the Book and others as intimates; they are enemies."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-p04",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [
+          "legal_ruling",
+          "disputed"
+        ],
+        "verses": "130",
+        "title": {
+          "ar": "النهي عن أكل الربا",
+          "en": "Do not consume riba"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون عن أكل الربا أضعافًا مضاعفة، وأُمروا بتقوى الله.",
+          "en": "Believers are forbidden to consume riba multiplying many times over, and are commanded to be mindful of Allah."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:130",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:130",
+          "result": "partially_verified",
+          "evidence": "Avoid taking riba as a doubled increase as in pre-Islamic times; fear Allah. Does not address small increases."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:130",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:130",
+          "result": "verified",
+          "evidence": "Beware all kinds of riba, even a small increase, how much more when it doubles."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:130",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:130",
+          "result": "verified",
+          "evidence": "\"Multiplied\" refers to the pre-Islamic practice and points to the severity and wisdom of the prohibition."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "ibn-kathir",
+          "entry": "3:130",
+          "finding": "Prohibition of riba multiplied as practised in pre-Islamic times when debts were extended; command to piety."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "qualification_missing",
+        "note": "Text could be read as forbidding only multiplied riba."
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "002-p09"
+        ],
+        "note": "Cross-Surah; acceptable."
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Possible misreading that only multiplied riba is forbidden.",
+        "evidence": "Al-Muyassar 3:130 (all kinds, even small); al-Sa'di 3:130 (multiplying shows severity, pre-Islamic practice).",
+        "changedFields": [
+          "explanation"
+        ],
+        "after": {
+          "type": "explicit_prohibition",
+          "verses": "130",
+          "title": null,
+          "text": {
+            "ar": "نُهي المؤمنون عن أكل الربا الذي كان يتضاعف على المدين أضعافًا كثيرة كما في الجاهلية، وأُمروا بتقوى الله. وذِكرُ التضعيف تنبيه على شدة قبحه، والربا محرّم وإن قلّت الزيادة.",
+            "en": "Believers are forbidden to consume riba, which in pre-Islamic practice multiplied a debt many times over, and are commanded to be mindful of Allah. The commentaries explain that the mention of multiplying shows how grave it is, and that riba is forbidden even when the increase is small."
+          }
+        }
+      },
+      "scholarQuestion": "Is the disputed flag on 003-p04 still needed, given no approved source permits a small increase?",
+      "notes": "The \"disputed\" flag looks stronger than the sources warrant: no approved source here says small riba is allowed; the difference is in emphasis. Flag kept for the scholar."
+    },
+    {
+      "claimId": "003-p05",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "139",
+        "title": {
+          "ar": "النهي عن الوهن والحزن",
+          "en": "Do not weaken or despair"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون عن الوهن والحزن لما أصابهم يوم أحد، فهم الأعلون إن كانوا مؤمنين.",
+          "en": "Believers are forbidden to weaken or grieve over what befell them at Uhud, for they are uppermost if they are believers."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:139",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:139",
+          "result": "verified",
+          "evidence": "Do not weaken or grieve over what befell you at Uhud; you are uppermost if believers."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:139",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:139",
+          "result": "verified",
+          "evidence": "Do not weaken in fighting or grieve over Uhud; you will prevail if you believe."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:139",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:139",
+          "result": "verified",
+          "evidence": "Encouragement not to weaken or grieve after the calamity; they are uppermost in faith."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-p06",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "156",
+        "title": {
+          "ar": "النهي عن مشابهة المنكرين للقدر",
+          "en": "Do not be like those who deny Allah's decree"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون عن مشابهة الكافرين الذين يقولون: لو كانوا عندنا ما ماتوا، منكرين أن الحياة والموت بيد الله.",
+          "en": "Believers are forbidden to be like the disbelievers who say \"had they stayed with us they would not have died\", denying that life and death are in Allah's hand."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:156",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:156",
+          "result": "verified",
+          "evidence": "Do not be like the disbelievers among hypocrites who say had they stayed they would not have died; Allah gives life and death."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:156",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:156",
+          "result": "verified",
+          "evidence": "Do not resemble disbelievers who say this; believers know it is by Allah's decree."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:156",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:156",
+          "result": "verified",
+          "evidence": "Forbids resembling disbelievers who do not believe in decree and who say this."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 3:156).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "نُهي المؤمنون عن التشبه بالكافرين الذين يزعمون أن من مات من إخوانهم لو بقي معهم لسلم من الموت، منكرين أن الحياة والموت بيد الله.",
+            "en": "Believers are forbidden to be like the disbelievers who claim that their brethren who died would have been spared death had they stayed with them, denying that life and death are in Allah's hand."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-p07",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [
+          "legal_ruling"
+        ],
+        "verses": "161",
+        "title": {
+          "ar": "التحذير من الغلول",
+          "en": "Warning against taking from shared spoils"
+        },
+        "text": {
+          "ar": "من غلّ من الغنيمة جاء بما غلّ يوم القيامة فيُفضح أمام الخلق.",
+          "en": "Whoever secretly takes from the spoils will bring it on the Day of Resurrection and be exposed before all creation."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:161",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:161",
+          "result": "verified",
+          "evidence": "No prophet would betray by taking from spoils; whoever does so will be exposed carrying it on Resurrection Day."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:161",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:161",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:161",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:161",
+          "result": "verified",
+          "evidence": "Ghulul is hiding from spoils and betrayal in any entrusted wealth; forbidden by consensus, a major sin."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement and threat, not a prohibition form."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 3:161).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "من أخذ من الغنيمة شيئًا خفية جاء يوم القيامة يحمل ما أخذه فيُفضح أمام الخلق.",
+            "en": "Whoever secretly takes from the spoils will bring it on the Day of Resurrection and be exposed before all creation."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-p08",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "180",
+        "title": {
+          "ar": "التحذير من البخل",
+          "en": "Warning against miserliness"
+        },
+        "text": {
+          "ar": "لا يظن الذين يبخلون بما آتاهم الله ويمنعون حقه أنه خير لهم، بل يُطوَّقونه يوم القيامة.",
+          "en": "Those who withhold what Allah has given them and keep back His due should not think it good for them; it will be a collar around their necks on the Day of Resurrection."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:180",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:180",
+          "result": "verified",
+          "evidence": "Those who withhold Allah's due from His favours should not think it good; it will be a collar on Resurrection Day."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:180",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:180",
+          "result": "verified",
+          "evidence": "Same; the hoarded wealth becomes a collar of fire."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:180",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:180",
+          "result": "verified",
+          "evidence": "Withholding wealth, status or knowledge is evil for them; it will be a collar."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-p09",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "185",
+        "title": {
+          "ar": "التحذير من الاغترار بالدنيا",
+          "en": "Warning against being deceived by this world"
+        },
+        "text": {
+          "ar": "كل نفس ذائقة الموت، وتوفّى الأجور يوم القيامة، وما الحياة الدنيا إلا متاع الغرور.",
+          "en": "Every soul will taste death and rewards are paid in full on the Day of Resurrection; the life of this world is only deceptive enjoyment."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:185",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:185",
+          "result": "verified",
+          "evidence": "Every soul tastes death; no creature should be deceived by this world; rewards paid in full on Resurrection Day."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:185",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:185",
+          "result": "verified",
+          "evidence": "Same; do not be deceived by it."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:185",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:185",
+          "result": "verified",
+          "evidence": "The verse urges detachment from the world, which deceives by its adornment."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "003-p10",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "188",
+        "title": {
+          "ar": "التحذير من حب المدح بما لم يُفعل",
+          "en": "Warning against loving praise one has not earned"
+        },
+        "text": {
+          "ar": "الذين يفرحون بما أتوا من القبائح ويحبون أن يُحمدوا بما لم يفعلوا ليسوا بمنجاة من العذاب.",
+          "en": "Those who rejoice in the wrong they have done and love to be praised for good they did not do will not escape punishment."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "3:188",
+          "location": "QuranEnc arabic_mokhtasar, entry 3:188",
+          "result": "verified",
+          "evidence": "Those who rejoice in evil deeds and love praise for good not done will not escape punishment."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "3:188",
+          "location": "Quran.com ar-tafsir-muyassar, entry 3:188",
+          "result": "verified",
+          "evidence": "Same; a severe threat to everyone who does so."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "3:188",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 3:188",
+          "result": "verified",
+          "evidence": "Same; includes People of the Book and innovators who rejoice in their innovation."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (6 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 3:188).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "من فرح بما ارتكبه من القبائح وأحب أن يُثنى عليه بخير لم يصنعه فليس بناجٍ من العذاب.",
+            "en": "Those who rejoice in the wrong they have done and love to be praised for good they did not do will not escape punishment."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "None material. The Surah's many passages on Isa's birth and the debate with the Christians of Najran (3:59-61) are covered only generally.",
+    "sourceDifferences": [
+      {
+        "verses": "3:28",
+        "sources": [
+          "mukhtasar",
+          "muyassar"
+        ],
+        "difference": "Exception: al-Mukhtasar allows outward mildness under their power; al-Muyassar speaks of a truce while weak. Item uses neutral wording.",
+        "material": false
+      },
+      {
+        "verses": "3:130",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "Emphasis only: al-Mukhtasar describes the doubled increase; al-Muyassar and al-Sa'di make clear any riba is forbidden. Not a real disagreement on the ruling.",
+        "material": false
+      },
+      {
+        "verses": "3:97",
+        "sources": [
+          "mukhtasar",
+          "muyassar"
+        ],
+        "difference": "On denying Hajj: al-Mukhtasar speaks of one who disbelieves in the obligation; al-Muyassar says who denies it has disbelieved. Not in the item.",
+        "material": false
+      }
+    ],
+    "openQuestions": [
+      "003-p04: is the \"disputed\" flag still needed?"
+    ]
+  }
+}

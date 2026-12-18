@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 60,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -161,6 +161,70 @@
         "edition": null,
         "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/51:56/tafsirs/ar-tafseer-al-saddi (verse 51:56; accessed 2026-12-18)",
         "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 51,
+        "verses": {
+          "from": 5,
+          "to": 5
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/51 (verse 51:5; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 51,
+        "verses": {
+          "from": 20,
+          "to": 20
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/51 (verse 51:20; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 51,
+        "verses": {
+          "from": 24,
+          "to": 24
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/51 (verse 51:24; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 51,
+        "verses": {
+          "from": 32,
+          "to": 33
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/51 (verses 51:32-33; accessed 2026-12-18)",
+        "status": "draft"
       }
     ]
   },
@@ -176,7 +240,7 @@
         "en": "Fleeing to Allah"
       },
       "explanation": {
-        "so": "Dadka waxaa la faray inay ka cararaan ciqaabta Alle una cararaan naxariistiisa, iyagoo adeeca oo aan caasiyin. al-Sacdi: waa ka cararidda waxa Alle neceb yahay una cararidda waxa uu jecel yahay, jahli ilaa cilmi, caasinimo ilaa adeec.",
+        "so": "Dadka waxaa la faray inay ka cararaan ciqaabta Alle una cararaan abaalkiisa, iyagoo adeeca oo aan caasiyin. al-Sacdi: waa ka cararidda waxa Alle neceb yahay una cararidda waxa uu jecel yahay, jahli ilaa cilmi, caasinimo ilaa adeec.",
         "ar": "أُمر الناس أن يفروا من عقاب الله إلى ثوابه بطاعته وترك معصيته، وقال السعدي: الفرار مما يكرهه الله إلى ما يحبه، من الجهل إلى العلم، ومن المعصية إلى الطاعة.",
         "en": "People are commanded to flee from Allah's punishment to His reward by obeying Him and not disobeying Him. al-Sa'di: fleeing from what Allah dislikes to what He loves — from ignorance to knowledge, from sin to obedience."
       },
@@ -239,7 +303,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit plural imperative to people. al-Muyassar's added report about the Prophet ﷺ turning to prayer is not drafted."
+        "notes": "AI research note (unreviewed): explicit plural imperative to people. al-Muyassar's added report about the Prophet ﷺ turning to prayer is not drafted. | Phase 11 AI audit 2026-12-18: Somali aligned with the Arabic master (reward, not mercy)."
       }
     },
     {
@@ -407,9 +471,9 @@
         "en": "The right of the needy in one's wealth"
       },
       "explanation": {
-        "so": "Kuwa wanaagga fala hantidooda waxaa ku jira xaq u ah kan weydiista iyo kan aan weydiisan ee baahan. al-Mukhtasar: waa wax ay iskood u bixiyaan; al-Muyassar iyo al-Sacdi: waajib iyo sunno.",
-        "ar": "في أموال المحسنين حق للسائل والمحروم، قال المختصر: يتطوعون به، وقال الميسر والسعدي: واجب ومستحب.",
-        "en": "In the wealth of the doers of good there is a right for the one who asks and the one deprived. al-Mukhtasar: given voluntarily; al-Muyassar and al-Sa'di: both obligatory and recommended."
+        "so": "Kuwa wanaagga fala hantidooda waxay qayb u yeelaan baahane weydiista iyo baahane aan weydiisan. al-Mukhtasar: waa wax ay iskood u bixiyaan; al-Muyassar iyo al-Sacdi: qaar waa waajib, qaarna waa sunno.",
+        "ar": "جعل المحسنون في أموالهم نصيبًا للمحتاج الذي يسأل وللمحتاج الذي لا يسأل، قال المختصر: يتطوعون به، وقال الميسر والسعدي: منه واجب ومنه مستحب.",
+        "en": "The doers of good set aside in their wealth a share for the needy who ask and the needy who do not. al-Mukhtasar: they give it voluntarily; al-Muyassar and al-Sa'di: some of it is obligatory and some recommended."
       },
       "verses": [
         {
@@ -469,8 +533,10 @@
       ],
       "verification": {
         "status": "draft",
-        "flags": [],
-        "notes": "AI research note (unreviewed): derived — praise. Not presented as zakat; the summaries differ on whether the right is obligatory."
+        "flags": [
+          "disputed"
+        ],
+        "notes": "AI research note (unreviewed): derived — praise. Not presented as zakat; the summaries differ on whether the right is obligatory. | Phase 11 AI audit 2026-12-18: explanation reworded to avoid the verse wording; disputed flag added because al-Mukhtasar (voluntary) and al-Muyassar/al-Sa'di (obligatory and recommended) differ."
       }
     },
     {
@@ -561,9 +627,9 @@
         "en": "Continuing to remind"
       },
       "explanation": {
-        "so": "Nebiga ﷺ waxaa la faray inuu sii wado waanada iyo xusuusinta, maadaama xusuusintu ay mu'miniinta anfacdo.",
-        "ar": "أُمر النبي ﷺ بالمداومة على الوعظ والتذكير، فإن الذكرى تنفع المؤمنين.",
-        "en": "The Prophet ﷺ is commanded to keep admonishing and reminding, for reminding benefits the believers."
+        "so": "Nebiga ﷺ waxaa la faray inuu sii wado waanada iyo xusuusinta, maadaama dadka iimaanka lihi ay ka faa'iidaystaan.",
+        "ar": "أُمر النبي ﷺ بالمداومة على الوعظ والتذكير، لأن أهل الإيمان ينتفعون به.",
+        "en": "The Prophet ﷺ is commanded to keep admonishing and reminding, because the people of faith benefit from it."
       },
       "verses": [
         {
@@ -624,7 +690,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ."
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ. | Phase 11 AI audit 2026-12-18: explanation reworded to avoid the verse wording of 51:55."
       }
     }
   ],

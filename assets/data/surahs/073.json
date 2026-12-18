@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 20,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -239,9 +239,10 @@
       "verification": {
         "status": "draft",
         "flags": [
-          "legal_ruling"
+          "legal_ruling",
+          "disputed"
         ],
-        "notes": "AI research note (unreviewed): explicit imperative; legal ruling. al-Mukhtasar reads it as praying what is easy, al-Muyassar as reciting what is easy in the night prayer. Whether night prayer remains obligatory or became recommended is not stated in the passages read — no nature given; refer to scholars."
+        "notes": "AI research note (unreviewed): explicit imperative; legal ruling. al-Mukhtasar reads it as praying what is easy, al-Muyassar as reciting what is easy in the night prayer. Whether night prayer remains obligatory or became recommended is not stated in the passages read — no nature given; refer to scholars. | Phase 11 AI audit 2026-12-18: Added flag \"disputed\": Ibn Kathir 73:20 records differing views on whether some night prayer remains a duty (al-Hasan al-Basri); wording kept neutral."
       }
     },
     {
@@ -317,8 +318,10 @@
       ],
       "verification": {
         "status": "draft",
-        "flags": [],
-        "notes": "AI research note (unreviewed): explicit imperatives (al-Mukhtasar: the prescribed prayer; al-Muyassar: the obligatory prayers and due zakat)."
+        "flags": [
+          "legal_ruling"
+        ],
+        "notes": "AI research note (unreviewed): explicit imperatives (al-Mukhtasar: the prescribed prayer; al-Muyassar: the obligatory prayers and due zakat). | Phase 11 AI audit 2026-12-18: Added flag \"legal_ruling\": the item states an obligation; two approved sources (al-Mukhtasar, al-Muyassar) are cited."
       }
     },
     {
@@ -332,9 +335,9 @@
         "en": "Spending, seeking forgiveness and sending good ahead"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa la faray inay Alle amaah wanaagsan siiyaan, dambi dhaafna weydiistaan; khayr kasta oo ay naftooda u hormariyaan Alle agtiisa ayay ka helayaan isagoo ka khayr badan oo ajar weyn.",
-        "ar": "أُمر المؤمنون بالإنفاق في سبيل الله والاستغفار، وما يقدموا لأنفسهم من خير يجدوه عند الله خيرًا وأعظم أجرًا.",
-        "en": "Believers are commanded to spend for Allah's sake and to seek His forgiveness; whatever good they send ahead they will find with Allah, better and greater in reward."
+        "so": "Mu'miniinta waxaa la faray inay hantidooda jidka Alle ku bixiyaan, dambi dhaafna Alle weydiistaan; khayr kasta oo ay naftooda u hormariyaan ajarkiisa ayay Alle agtiisa ka helayaan isagoo ka wanaagsan oo ka weyn.",
+        "ar": "أُمر المؤمنون بالإنفاق من أموالهم في سبيل الله وبطلب المغفرة من الله، وأيّ خير يقدمونه لأنفسهم يجدون ثوابه عند الله أفضل وأعظم.",
+        "en": "Believers are commanded to spend of their wealth for Allah's sake and to seek His forgiveness; any good they send ahead they will find rewarded with Allah, better and greater."
       },
       "verses": [
         {
@@ -395,7 +398,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit imperatives. No nature: spending here covers voluntary charity (al-Muyassar: in ways of goodness)."
+        "notes": "AI research note (unreviewed): explicit imperatives. No nature: spending here covers voluntary charity (al-Muyassar: in ways of goodness). | Phase 11 AI audit 2026-12-18: Arabic quoted the verse clause; reworded as al-Mukhtasar's paraphrase; Somali aligned with ar/en (spending, not \"loan\")."
       }
     },
     {

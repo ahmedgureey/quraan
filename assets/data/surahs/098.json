@@ -9,15 +9,31 @@
   },
   "revelation": "madani",
   "ayahCount": 8,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
       "so": "Suuradda Al-Bayyinah waa suurad Madani ah. Waxay sheegaysaa in gaalada Ahlul-Kitaabka iyo mushrikiinta loo keenay caddayn cad: rasuul ka yimid Alle oo akhrinaya kitaab nadiif ah. Waxay caddaynaysaa in diimihii oo dhan lagu amray in Alle keligiis si daacad ah loo caabudo, salaadda la oogo, sakadana la bixiyo, waxayna kala saaraysaa abaalgudka kuwa gaaloobay iyo kuwa rumeeyey. Casharrada la doortay ma aha liis dhammaystiran.",
-      "ar": "سورة البينة سورة مدنية. تخبر أن الكفار من أهل الكتاب والمشركين جاءتهم حجة واضحة، هي رسول من الله يتلو صحفًا مطهرة، وتقرر أن الشرائع كلها أمرت بعبادة الله وحده مخلصين له، وإقامة الصلاة وإيتاء الزكاة، وتبين جزاء الكافرين وجزاء المؤمنين. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "ar": "سورة البينة سورة مدنية. تخبر أن الكافرين من اليهود والنصارى ومن المشركين جاءتهم حجة واضحة، هي رسول من الله يتلو صحفًا مطهرة، وتقرر أن الشرائع كلها أمرت بعبادة الله وحده مخلصين له، وإقامة الصلاة وإيتاء الزكاة، وتبين جزاء الكافرين وجزاء المؤمنين. والتعاليم المختارة ليست حصرًا لما في السورة.",
       "en": "Al-Bayyinah is a Madinan Surah. It states that the disbelievers among the People of the Book and the idolaters were given clear proof: a messenger from Allah reciting purified pages. It affirms that every revealed law commanded worshipping Allah alone with sincerity, establishing prayer and giving zakat, and contrasts the fate of the disbelievers with that of the believers. The selected teachings are not a complete list."
     },
     "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 98,
+        "verses": {
+          "from": 1,
+          "to": 2
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/98 (verses 98:1-2; accessed 2026-12-18)",
+        "status": "draft"
+      },
       {
         "sourceId": "mukhtasar",
         "surah": 98,
@@ -206,8 +222,8 @@
       },
       "explanation": {
         "so": "Kuwa rumeeyey oo camal wanaagsan falay waa abuurka ugu khayrka badan. Abaalgudkoodu waa Jannooyin weligood ah; Alle waa ka raalli yahay, iyaguna waa ka raalli yihiin. Taasi waxay u tahay kan Alle ka cabsada oo amarkiisa fuliya oo reebabkiisa ka fogaada.",
-        "ar": "الذين آمنوا وعملوا الصالحات خير الخليقة، جزاؤهم جنات إقامة خالدين فيها، رضي الله عنهم ورضوا عنه، وذلك لمن خاف ربه فامتثل أمره واجتنب نهيه.",
-        "en": "Those who believe and do good deeds are the best of creation. Their reward is Gardens of permanence; Allah is pleased with them and they with Him. That is for whoever fears his Lord, obeys His commands and avoids what He forbids."
+        "ar": "من صدّقوا الله واتبعوا رسوله وعملوا الأعمال الصالحة هم خير الخلق، وثوابهم جنات إقامة يمكثون فيها أبدًا، والله راضٍ عنهم وهم راضون عنه، وذلك لمن خاف ربه فامتثل أمره واجتنب نهيه.",
+        "en": "Those who believe and do righteous deeds are the best of creatures. Their reward is Gardens of lasting residence where they remain for ever, with Allah pleased with them and they pleased with Him. That is for whoever fears his Lord, obeys His commands and avoids what He forbids."
       },
       "verses": [
         {
@@ -268,7 +284,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived. Descriptions of Paradise are not turned into commands."
+        "notes": "AI research note (unreviewed): derived. Descriptions of Paradise are not turned into commands. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13); English rephrased."
       }
     }
   ],
@@ -285,7 +301,7 @@
       },
       "explanation": {
         "so": "Ahlul-Kitaabku ma kala qaybsamin ilaa caddayntii u timid kadib: qaar way rumeeyeen, qaarna gaalnimadooda ayay ku sii socdeen iyagoo og run ahaanshaha Nebiga. Kuwa gaaloobay waxay ku jiri doonaan Jahannamo weligood, waana abuurka ugu xun. al-Sacdi: waxay garteen xaqa, kadibna way ka tageen.",
-        "ar": "ما تفرق أهل الكتاب إلا من بعد ما جاءتهم البينة، فمنهم من آمن، ومنهم من تمادى في كفره مع علمه بصدق النبي، والكافرون في نار جهنم خالدين وهم شر الخليقة، وقال السعدي: لأنهم عرفوا الحق وتركوه.",
+        "ar": "لم يتفرق أهل الكتاب إلا بعد أن جاءتهم الحجة الواضحة، فمنهم من آمن، ومنهم من تمادى في كفره مع علمه بصدق النبي، والكافرون ماكثون في جهنم أبدًا وهم شر الخلق، وقال السعدي: لأنهم عرفوا الحق وتركوه.",
         "en": "The People of the Book divided only after clear proof came to them: some believed, and some persisted in disbelief while knowing the Prophet was truthful. The disbelievers will be in Hell forever and are the worst of creation. al-Sa'di: because they knew the truth and left it."
       },
       "verses": [
@@ -398,8 +414,10 @@
       ],
       "verification": {
         "status": "draft",
-        "flags": [],
-        "notes": "AI research note (unreviewed): derived warning. Applying it to division among Muslims is an inference not drafted."
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): derived warning. Applying it to division among Muslims is an inference not drafted. | Phase 11 AI audit 2026-12-18: flag context_sensitive added (judgement on disbelievers among the People of the Book and idolaters; CONTENT_GUIDELINES §9). | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     }
   ],

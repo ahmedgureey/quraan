@@ -280,6 +280,11 @@ The validator (`lib/data/validators/surah_validator.dart`) is pure Dart: the CLI
 | `CONTENT_PENDING` | error (production) | a Surah's teachings are not written yet |
 | `INCOMPLETE_COLLECTION` / `AYAH_TOTAL` | error (production) | not exactly Surahs 1–114; ayah total ≠ 6,236 |
 | `NOT_VERIFIED` | error (production) | any Surah, teaching or reference not `verified` |
+| `DUPLICATE_CONTENT` | warning | identical explanation (per language, normalised) used twice anywhere, or the same title twice in one Surah (Phase 11). Differently worded repetition is a reviewer judgement |
+
+### 7.1 Audit records (Phase 11, not app data)
+
+`content/audit/claims/NNN.json`, one per Surah, outside `assets/` (never bundled): `surah`, `auditDate`, `auditor` (must state AI and "not a human" review), `contentVersionAudited`, `contentVersionAfter` (must equal the file's `contentVersion`), `claims[]` and `surahFindings`. Each claim: `claimId` (`NNN-overview` or a teaching ID), `section`, `original` (the pre-audit wording), `references[]` (one per original reference: `sourceId`, `cited`, `location` read, `result` ∈ verified / partially_verified / unsupported / source_unavailable / incorrect_reference, `evidence` paraphrase), `additionalSourcesChecked`, `classification`, `context`, `repetition`, `result` (verified / partially_verified / unsupported / incorrect_reference, before correction), `correction` (`action`, `problem`, `evidence`, `changedFields`, `after`), `scholarQuestion`, `notes`. `scripts/content_audit.dart` (`lib/data/validators/content_audit.dart`) checks them against the Surah files and generates CONTENT_VERIFICATION_MATRIX.md, CONTENT_CLAIM_AUDIT.md, CONTENT_CORRECTIONS_LOG.md and `reports/audit/`. These records never change a verification status.
 
 > Automated validation checks structural integrity only. It **does not replace** human verification against the Tafsir sources by a qualified reviewer.
 

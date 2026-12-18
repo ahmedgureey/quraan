@@ -1,0 +1,295 @@
+{
+  "surah": 85,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "085-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة البروج سورة مكية. تذكر أصحاب الأخدود الذين أحرقوا المؤمنين لإيمانهم، وأن من فتن المؤمنين ثم لم يتب فله العذاب، وللمؤمنين الجنة، وتذكر شدة بطش الله ومغفرته ومحبته، وأن القرآن في لوح محفوظ. ولم تُحوَّل القصة إلى أمر مباشر. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Buruj is a Makkan Surah. It tells of the people of the ditch who burned believers for their faith, and states that those who persecute believers and do not repent face punishment, while believers have Paradise. It mentions Allah's severe seizing, His forgiveness and love, and that the Qur'an is in a Preserved Tablet. The narrative is not turned into a direct command. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "85:8",
+          "location": "QuranEnc arabic_mokhtasar, entry 85:8",
+          "result": "verified",
+          "evidence": "The disbelievers held nothing against the believers except their faith in the Mighty, Praiseworthy Allah."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "85:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 85:1",
+          "result": "verified",
+          "evidence": "Block 1-9: cursed are those who dug the trench and burned believers, punished only for believing in Allah."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "85:8",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 85:8",
+          "result": "verified",
+          "evidence": "Their tyranny combined disbelief with torturing believers, faulting them only for faith in Allah."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "85:10",
+          "location": "QuranEnc arabic_mokhtasar, entry 85:10",
+          "result": "verified",
+          "evidence": "Those who tormented believers with fire to turn them from faith, and did not repent, get Hell and the burning."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "85:10",
+          "location": "Quran.com ar-tafsir-muyassar, entry 85:10",
+          "result": "verified",
+          "evidence": "Those who burned believers to turn them from Allah's religion and did not repent get Hell."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "85:10",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 85:10",
+          "result": "verified",
+          "evidence": "Threat combined with an offer of repentance; al-Hasan marvels that Allah invites His allies' killers to repent."
+        },
+        {
+          "index": 6,
+          "sourceId": "mukhtasar",
+          "cited": "85:14",
+          "location": "QuranEnc arabic_mokhtasar, entry 85:14",
+          "result": "verified",
+          "evidence": "He forgives the sins of those who repent and loves His God-fearing allies."
+        },
+        {
+          "index": 7,
+          "sourceId": "muyassar",
+          "cited": "85:12",
+          "location": "Quran.com ar-tafsir-muyassar, entry 85:12",
+          "result": "verified",
+          "evidence": "Block 12-16: your Lord's vengeance is severe; He forgives those who repent and loves His allies."
+        },
+        {
+          "index": 8,
+          "sourceId": "saadi",
+          "cited": "85:14",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 85:14",
+          "result": "verified",
+          "evidence": "He forgives all sins for whoever repents; al-Wadud loves His allies; repentant sinners are forgiven and loved."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "85:11",
+          "finding": "Believers who do good have gardens; that is the great success."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "85:22",
+          "finding": "In a Tablet preserved from change and distortion."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Overview contained an internal drafting note (that the narrative was not turned into a direct command), not content; removed.",
+        "evidence": "Editorial removal; no source claim affected.",
+        "changedFields": [
+          "overview.text.so",
+          "overview.text.ar",
+          "overview.text.en"
+        ],
+        "after": {
+          "text": {
+            "ar": "سورة البروج سورة مكية. تذكر أصحاب الأخدود الذين أحرقوا المؤمنين لإيمانهم، وأن من فتن المؤمنين ثم لم يتب فله العذاب، وللمؤمنين الجنة، وتذكر شدة بطش الله ومغفرته ومحبته، وأن القرآن في لوح محفوظ. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-Buruj is a Makkan Surah. It tells of the people of the ditch who burned believers for their faith, and states that those who persecute believers and do not repent face punishment, while believers have Paradise. It mentions Allah's severe seizing, His forgiveness and love, and that the Qur'an is in a Preserved Tablet. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Statements on Paradise for the believers (85:11) and the Preserved Tablet (85:22) rest on verses not cited in the overview's references; they were confirmed in the uncited al-Mukhtasar entries listed under additionalSourcesChecked. No content error found; adding references for those verses would make the overview fully sourced. The sentence \"The narrative is not turned into a direct command\" is an editorial remark, not a source statement (same pattern in other Surah files); left for owner review."
+    },
+    {
+      "claimId": "085-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "belief",
+        "flags": [],
+        "verses": "14",
+        "title": {
+          "ar": "الله يغفر لمن تاب ويحب أولياءه",
+          "en": "Allah forgives those who repent and loves His allies"
+        },
+        "text": {
+          "ar": "الله غفور لذنوب من تاب من عباده، ويحب أولياءه من المتقين، وقال السعدي: يغفر الذنوب جميعها لمن تاب، ويعفو عمن استغفره وأناب.",
+          "en": "Allah forgives the sins of those of His servants who repent and loves His God-fearing allies. al-Sa'di: He forgives all sins for whoever repents and pardons whoever seeks His forgiveness."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "85:14",
+          "location": "QuranEnc arabic_mokhtasar, entry 85:14",
+          "result": "verified",
+          "evidence": "He forgives the sins of those of His servants who repent and loves His God-fearing allies."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "85:12",
+          "location": "Quran.com ar-tafsir-muyassar, entry 85:12",
+          "result": "verified",
+          "evidence": "Block 12-16: He forgives whoever repents and has much love for His allies."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "85:14",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 85:14",
+          "result": "verified",
+          "evidence": "He forgives all sins for whoever repents and pardons whoever seeks forgiveness; al-Wadud loves His allies."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived type matches a non-imperative or Tafsir-drawn lesson."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "085-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "8, 10",
+        "title": {
+          "ar": "التحذير من فتنة المؤمنين عن دينهم",
+          "en": "Warning against persecuting believers for their faith"
+        },
+        "text": {
+          "ar": "لم يعب المعذِّبون على المؤمنين إلا إيمانهم بالله، ومن عذّب المؤمنين والمؤمنات بالنار ليصرفهم عن دينهم ثم لم يتب فله عذاب جهنم، وقال السعدي: وعرض عليهم التوبة.",
+          "en": "The persecutors held nothing against the believers except their faith in Allah. Those who tormented believing men and women with fire to turn them from their religion, and then did not repent, will have the punishment of Hell. al-Sa'di: the door of repentance was offered to them."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "85:8",
+          "location": "QuranEnc arabic_mokhtasar, entry 85:8",
+          "result": "verified",
+          "evidence": "The disbelievers held nothing against the believers except their faith in Allah."
+        },
+        {
+          "index": 1,
+          "sourceId": "mukhtasar",
+          "cited": "85:10",
+          "location": "QuranEnc arabic_mokhtasar, entry 85:10",
+          "result": "verified",
+          "evidence": "Those who tormented believers with fire to turn them from faith and did not repent get Hell."
+        },
+        {
+          "index": 2,
+          "sourceId": "muyassar",
+          "cited": "85:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 85:1",
+          "result": "verified",
+          "evidence": "Block 1-9: believers were punished only because they believed in Allah."
+        },
+        {
+          "index": 3,
+          "sourceId": "muyassar",
+          "cited": "85:10",
+          "location": "Quran.com ar-tafsir-muyassar, entry 85:10",
+          "result": "verified",
+          "evidence": "Those who burned believers to turn them from Allah's religion and did not repent get Hell."
+        },
+        {
+          "index": 4,
+          "sourceId": "saadi",
+          "cited": "85:8",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 85:8",
+          "result": "verified",
+          "evidence": "They faulted the believers only for their faith in Allah, the Mighty, the Praiseworthy."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "85:10",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 85:10",
+          "result": "verified",
+          "evidence": "Allah threatened them and offered them repentance."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived type matches a non-imperative or Tafsir-drawn lesson."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Narrative context (people of the ditch) kept; identity not drafted."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "None material.",
+    "sourceDifferences": [],
+    "openQuestions": []
+  }
+}

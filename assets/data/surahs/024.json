@@ -9,7 +9,7 @@
   },
   "revelation": "madani",
   "ayahCount": 64,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -183,7 +183,7 @@
       "verses": [
         {
           "from": 12,
-          "to": 12
+          "to": 13
         }
       ],
       "references": [
@@ -201,6 +201,22 @@
           },
           "edition": null,
           "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/24 (verse 24:12; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 24,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/24 (verse 24:13; accessed 2026-12-18)",
           "status": "draft"
         },
         {
@@ -239,7 +255,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — a rebuke on a past event; the general guidance is stated by al-Sa'di."
+        "notes": "AI research note (unreviewed): derived — a rebuke on a past event; the general guidance is stated by al-Sa'di. | Phase 11 AI audit 2026-12-18: verses widened to 12-13 and al-Mukhtasar 24:13 added; the title's \"demand proof\" (four witnesses) comes from 24:13, which no cited entry covered."
       }
     },
     {
@@ -457,9 +473,9 @@
         "en": "Men lower their gaze and guard their chastity"
       },
       "explanation": {
-        "so": "Rasuulka waxaa la faray inuu ragga mu'miniinta ah u sheego inay indhahooda ka dhawraan waxa aan u bannaanayn, cismadoodana dhawraan.",
-        "ar": "أُمر المؤمنون بكف أبصارهم عن النظر إلى ما لا يحل لهم، وبحفظ فروجهم عن الحرام.",
-        "en": "The Messenger is told to tell believing men to lower their gaze from what is unlawful for them and to guard their chastity."
+        "so": "Rasuulka ﷺ waxaa la faray inuu ragga mu'miniinta ah u sheego inay indhahooda ka dhawraan waxa aan u bannaanayn, cismadoodana ka dhawraan xaaraanta.",
+        "ar": "أُمر الرسول ﷺ أن يقول للمؤمنين أن يكفّوا أبصارهم عن النظر إلى ما لا يحل لهم، وأن يحفظوا فروجهم عن الحرام.",
+        "en": "The Messenger ﷺ is told to tell believing men to lower their gaze from what is unlawful for them and to guard their chastity from what is forbidden."
       },
       "verses": [
         {
@@ -522,7 +538,7 @@
         "flags": [
           "legal_ruling"
         ],
-        "notes": "AI research note (unreviewed): explicit — conveyed through \"say\" to the believers."
+        "notes": "AI research note (unreviewed): explicit — conveyed through \"say\" to the believers. | Phase 11 AI audit 2026-12-18: Arabic did not state that the command is conveyed through the Messenger (\"say\", 24:30) while English and Somali did; all three aligned (CONTENT_GUIDELINES §5 rule 5)."
       }
     },
     {
@@ -536,9 +552,9 @@
         "en": "Women lower their gaze, guard their chastity and conceal adornment"
       },
       "explanation": {
-        "so": "Haweenka mu'miniinta ah waxaa loo sheegay inay indhahooda dhawraan, cismadooda dhawraan, aanay muujin qurxintooda wixii muuqda mooyee, gambadahoodana dul saaraan laabtooda.",
-        "ar": "أُمرت المؤمنات بكف أبصارهن عما لا يحل، وحفظ فروجهن، وعدم إظهار الزينة إلا ما لا يمكن إخفاؤه، وتغطية الصدور بأغطية الرأس.",
-        "en": "Believing women are told to lower their gaze, guard their chastity, not display their adornment except what is apparent, and draw their head-coverings over their chests."
+        "so": "Rasuulka ﷺ waxaa la faray inuu haweenka mu'miniinta ah u sheego inay indhahooda ka dhawraan waxa aan u bannaanayn, cismadooda dhawraan, aanay muujin qurxintooda wixii aan la qarin karin mooyee, gambadahoodana dul saaraan laabtooda.",
+        "ar": "أُمر الرسول ﷺ أن يقول للمؤمنات أن يكففن أبصارهن عما لا يحل، ويحفظن فروجهن، ولا يُظهرن الزينة إلا ما لا يمكن إخفاؤه، ويغطين الصدور بأغطية الرأس.",
+        "en": "The Messenger ﷺ is told to tell believing women to lower their gaze from what is unlawful, guard their chastity, not display their adornment except what cannot be hidden, and cover their chests with their head-coverings."
       },
       "verses": [
         {
@@ -602,7 +618,7 @@
           "legal_ruling",
           "disputed"
         ],
-        "notes": "AI research note (unreviewed): explicit. The tafsirs differ on \"what is apparent\", the extent of the covering and some of the listed relatives; details are left to the scholar."
+        "notes": "AI research note (unreviewed): explicit. The tafsirs differ on \"what is apparent\", the extent of the covering and some of the listed relatives; details are left to the scholar. | Phase 11 AI audit 2026-12-18: added that the command is conveyed through the Messenger (\"say\", 24:31) in all three languages (§5 rule 5); English/Somali \"except what is apparent\" aligned with the Arabic master (\"what cannot be hidden\", al-Mukhtasar)."
       }
     },
     {
@@ -686,7 +702,7 @@
       "id": "024-c07",
       "order": 7,
       "type": "explicit_command",
-      "nature": "recommendation",
+      "nature": null,
       "title": {
         "so": "Guursiinta kuwa aan qabin iyo cismada kuwa aan awoodin",
         "ar": "إنكاح الأيامى والاستعفاف لمن لم يجد",
@@ -807,7 +823,7 @@
           "legal_ruling",
           "context_sensitive"
         ],
-        "notes": "AI research note (unreviewed): explicit imperatives (al-Sa'di: to guardians and masters). The grade of the command and the provisions on slaves in the same verses are left to the scholar."
+        "notes": "AI research note (unreviewed): explicit imperatives (al-Sa'di: to guardians and masters). The grade of the command and the provisions on slaves in the same verses are left to the scholar. | Phase 11 AI audit 2026-12-18: nature \"recommendation\" removed (set to null): al-Mukhtasar and al-Muyassar do not grade the command, and al-Sa'di 24:32 says it is obligatory on a relative/guardian to marry off a dependant who needs marriage; the grade is for the scholar."
       }
     },
     {
@@ -821,9 +837,9 @@
         "en": "Obeying Allah and the Messenger, prayer and zakat"
       },
       "explanation": {
-        "so": "Waxaa la faray adeecidda Alle iyo Rasuulka, oogidda salaadda iyo bixinta sakada, iyadoo naxariis la rajaynayo.",
-        "ar": "أُمر بطاعة الله وطاعة الرسول ظاهرًا وباطنًا، وبأداء الصلاة على أكمل وجه وإعطاء الزكاة، رجاء الرحمة.",
-        "en": "People are commanded to obey Allah and the Messenger, to perform prayer properly and to give zakat, hoping for mercy."
+        "so": "Rasuulka ﷺ waxaa la faray inuu ku amro adeecidda Alle iyo Rasuulka si muuqata iyo si qarsoonba; waxaa kale oo la faray oogidda salaadda si dhammaystiran iyo bixinta sakada, iyadoo naxariis la rajaynayo.",
+        "ar": "أُمر الرسول ﷺ أن يأمرهم بطاعة الله وطاعة الرسول ظاهرًا وباطنًا، وأُمروا بأداء الصلاة على أكمل وجه وإعطاء الزكاة، رجاء الرحمة.",
+        "en": "The Messenger ﷺ is told to command them to obey Allah and the Messenger outwardly and inwardly; they are also commanded to perform prayer properly and give zakat, hoping for mercy."
       },
       "verses": [
         {
@@ -936,7 +952,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit imperatives. al-Mukhtasar reads 24:54 as said to the hypocrites, al-Muyassar \"to the people\"."
+        "notes": "AI research note (unreviewed): explicit imperatives. al-Mukhtasar reads 24:54 as said to the hypocrites, al-Muyassar \"to the people\". | Phase 11 AI audit 2026-12-18: 24:54 is conveyed through the Messenger (\"say\"); this is now stated (§5 rule 5). English and Somali lacked \"outwardly and inwardly\" (al-Mukhtasar 24:54) present in the Arabic; aligned."
       }
     }
   ],
@@ -1032,9 +1048,9 @@
         "en": "Falsely accusing chaste people"
       },
       "explanation": {
-        "so": "Kuwa ku eedeeya dad cafiif ah sino, oo aan keenin afar markhaati, waxaa lagu xukumay ciqaab, markhaatigoodana lama aqbalo; kuwa toobad keena oo wanaajiya, Alle waa dambi dhaafe. Kuwa ku eedeeya haweenka mu'miniinta ah ee cafiifka ah waa la lacnaday.",
-        "ar": "من اتهم العفيفين بالفاحشة دون أربعة شهود عُوقب ورُدّت شهادته إلا إن تاب وأصلح، ومن قذف المؤمنات العفيفات الغافلات طُرد من رحمة الله في الدنيا والآخرة.",
-        "en": "Those who accuse chaste people without bringing four witnesses are penalised and their testimony rejected, except those who repent and reform; those who accuse chaste, unaware believing women are cursed in this world and the next."
+        "so": "Kuwa ku eedeeya dad cafiif ah sino, oo aan keenin afar markhaati, waxaa lagu xukumay ciqaab, markhaatigoodana lama aqbalo; kuwa toobad keena oo wanaajiya Alle waa u dambi dhaafaa, al-Mukhtasar iyo al-Sacdi waxay sheegeen in markaas markhaatigooda la aqbalo. Kuwa ku eedeeya haweenka mu'miniinta ah ee cafiifka ah ee aan waxba ka ogayn waa la lacnaday adduunka iyo aakhiraba.",
+        "ar": "من اتهم العفيفين بالفاحشة دون أربعة شهود عُوقب ورُدّت شهادته، ومن تاب منهم وأصلح غفر الله له، وذكر المختصر والسعدي أن شهادته تُقبل حينئذ، ومن قذف المؤمنات العفيفات الغافلات طُرد من رحمة الله في الدنيا والآخرة.",
+        "en": "Those who accuse chaste people without bringing four witnesses are penalised and their testimony rejected; Allah forgives those who repent and reform, and al-Mukhtasar and al-Sa'di say their testimony is then accepted. Those who accuse chaste, unaware believing women are cursed in this world and the next."
       },
       "verses": [
         {
@@ -1197,7 +1213,7 @@
         "flags": [
           "legal_ruling"
         ],
-        "notes": "AI research note (unreviewed): explicit; the penalty details are legal and left to the scholar."
+        "notes": "AI research note (unreviewed): explicit; the penalty details are legal and left to the scholar. | Phase 11 AI audit 2026-12-18: the exception for those who repent was attached to the penalty as a whole, implying repentance lifts the punishment, which no source says; reworded to what the sources state (forgiveness; testimony accepted per al-Mukhtasar and al-Sa'di 24:5, al-Muyassar silent on testimony)."
       }
     },
     {

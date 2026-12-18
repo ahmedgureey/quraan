@@ -9,7 +9,7 @@
   },
   "revelation": "madani",
   "ayahCount": 29,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -161,6 +161,70 @@
         "edition": null,
         "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/57:21/tafsirs/ar-tafseer-al-saddi (verse 57:21; accessed 2026-12-18)",
         "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 57,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/57 (verse 57:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 57,
+        "verses": {
+          "from": 3,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/57 (verse 57:3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 57,
+        "verses": {
+          "from": 12,
+          "to": 13
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/57 (verses 57:12-13; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 57,
+        "verses": {
+          "from": 25,
+          "to": 25
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/57 (verse 57:25; accessed 2026-12-18)",
+        "status": "draft"
       }
     ]
   },
@@ -169,16 +233,16 @@
       "id": "057-c01",
       "order": 1,
       "type": "explicit_command",
-      "nature": "obligation",
+      "nature": null,
       "title": {
         "so": "Iimaanka iyo bixinta waxa Alle ku beddeshay",
         "ar": "الإيمان والإنفاق مما استخلف الله فيه",
         "en": "Faith, and spending from what Allah has entrusted"
       },
       "explanation": {
-        "so": "Dadka waxaa la faray inay rumeeyaan Alle iyo Rasuulkiisa, oo ay ka bixiyaan hantida Alle ku beddeshay; kuwa rumeeya oo bixiya ajar weyn ayay leeyihiin. al-Sacdi: si Alle u eego sida ay u shaqaynayaan.",
-        "ar": "أُمر الناس بالإيمان بالله ورسوله والإنفاق من المال الذي استخلفهم الله فيه، وللذين آمنوا وأنفقوا أجر كبير، وقال السعدي: لينظر كيف يعملون.",
-        "en": "People are commanded to believe in Allah and His Messenger and to spend from the wealth Allah has made them stewards of; those who believe and spend have a great reward. al-Sa'di: so that He may see how they act."
+        "so": "Dadka waxaa la faray inay rumeeyaan Alle iyo Rasuulkiisa, oo ay ka bixiyaan hantida Alle ku beddeshay; qofkii iimaanka iyo bixinta isku daraa abaal weyn ayuu leeyahay. al-Sacdi: si Alle u eego sida ay u shaqaynayaan.",
+        "ar": "أُمر الناس بالإيمان بالله ورسوله والإنفاق من المال الذي استخلفهم الله فيه، ومن جمع بين الإيمان والإنفاق فله ثواب عظيم، وقال السعدي: لينظر كيف يعملون.",
+        "en": "People are commanded to believe in Allah and His Messenger and to spend from the wealth Allah has made them stewards of; whoever combines faith and spending has a great reward. al-Sa'di: so that He may see how they act."
       },
       "verses": [
         {
@@ -239,7 +303,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit imperative. No amount or legal category of spending is drafted."
+        "notes": "AI research note (unreviewed): explicit imperative. No amount or legal category of spending is drafted. | Phase 11 AI audit 2026-12-18: nature set to null (no source states the ruling of the spending); Arabic reworded to avoid verse wording."
       }
     },
     {
@@ -330,9 +394,9 @@
         "en": "Piety and believing in the Messenger"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan oo Rasuulkiisa rumeeyaan; Alle wuxuu siinayaa laba qaybood oo naxariis ah, nuur ay ku socdaan iyo dambi dhaaf.",
-        "ar": "أُمر المؤمنون بتقوى الله والإيمان برسوله، فيؤتيهم كفلين من رحمته، ويجعل لهم نورًا يمشون به، ويغفر لهم.",
-        "en": "Believers are commanded to fear Allah and believe in His Messenger; He will give them a double share of His mercy, a light to walk by, and forgiveness."
+        "so": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan oo Rasuulkiisa rumeeyaan; waxaa loo ballanqaaday laba qaybood oo abaal ah, nuur ay ku hanuunaan iyo dambi dhaaf.",
+        "ar": "أُمر المؤمنون بتقوى الله والإيمان برسوله، ووُعدوا بنصيبين من الأجر، ونور يهتدون به، ومغفرة لذنوبهم.",
+        "en": "Believers are commanded to fear Allah and believe in His Messenger; they are promised two shares of reward, a light to guide them, and forgiveness of their sins."
       },
       "verses": [
         {
@@ -393,7 +457,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit imperative. al-Sa'di says the address may be to the People of the Book who believed in earlier prophets; al-Mukhtasar and al-Muyassar read it as to the believers."
+        "notes": "AI research note (unreviewed): explicit imperative. al-Sa'di says the address may be to the People of the Book who believed in earlier prophets; al-Mukhtasar and al-Muyassar read it as to the believers. | Phase 11 AI audit 2026-12-18: explanation reworded to paraphrase the Tafsir instead of the verse wording; al-Sa'di prefers the general addressee."
       }
     },
     {
@@ -407,9 +471,9 @@
         "en": "Hearts humbled by the remembrance of Allah"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa la weydiiyey miyaanay waqtigu u gaadhin in qalbigoodu u jilco xusidda Alle iyo Qur'aanka. al-Muyassar: aayaddu waxay ku boorrinaysaa jilicsanaan iyo khushuuc; al-Sacdi: waa canaan Alle u jeediyey mu'miniinta.",
-        "ar": "سُئل المؤمنون ألم يأن أن تلين قلوبهم لذكر الله وما نزل من الحق، وقال الميسر: في الآية الحث على الرقة والخشوع، وقال السعدي: عاتب الله المؤمنين.",
-        "en": "Believers are asked whether the time has not come for their hearts to soften at the remembrance of Allah and the truth revealed. al-Muyassar: the verse urges tenderness and humility; al-Sa'di: it is a gentle rebuke to the believers."
+        "so": "Mu'miniinta waxaa lagu boorrinayaa in qalbigoodu jilco oo u khushuuco marka Alle la xuso oo Qur'aanka la maqlo. al-Muyassar: aayaddu waxay ku boorrinaysaa jilicsanaan iyo khushuuc; al-Sacdi: Alle wuxuu mu'miniinta ku canaantay la'aanta arrintaas.",
+        "ar": "يُستحثّ المؤمنون على أن تلين قلوبهم وتخشع عند ذكر الله وسماع القرآن، وقال الميسر: في الآية الحث على الرقة والخشوع، وقال السعدي: عاتب الله المؤمنين على عدم ذلك.",
+        "en": "Believers are urged to let their hearts soften and be humbled at the remembrance of Allah and on hearing the Qur'an. al-Muyassar: the verse urges tenderness and humility; al-Sa'di: Allah reproaches the believers for lacking this."
       },
       "verses": [
         {
@@ -470,7 +534,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — rhetorical question; the warning side is 057-p01."
+        "notes": "AI research note (unreviewed): derived — rhetorical question; the warning side is 057-p01. | Phase 11 AI audit 2026-12-18: explanation reworded to avoid verse wording; al-Sa'di's point stated as a reproach, as in his text."
       }
     },
     {
@@ -611,9 +675,9 @@
         "en": "Warning against hardness of heart"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa laga digay inay noqdaan sidii kuwii kitaabka la siiyey hortood, oo muddo dheer ka dib qalbigoodu adkaaday, badankoodna adeecidda ka baxay.",
-        "ar": "حُذّر المؤمنون أن يكونوا كالذين أوتوا الكتاب من قبل، فطال عليهم الأمد فقست قلوبهم، وكثير منهم فاسقون.",
-        "en": "Believers are warned not to be like those given scripture before them, whose hearts hardened over a long time, many of them disobedient."
+        "so": "Mu'miniinta waxaa laga digay inay u ekaadaan kuwii kitaabka la siiyey hortood (al-Mukhtasar iyo al-Muyassar: Yuhuudda iyo Nasaarada), kuwaas oo qalbigoodu adkaaday markii waqtigu ku dheeraaday, badankoodna ka baxay adeecidda Alle.",
+        "ar": "حُذّر المؤمنون من التشبه بمن أُعطوا الكتاب قبلهم (قال المختصر والميسر: اليهود والنصارى) في قسوة القلوب، إذ طال عليهم الزمن فقست قلوبهم وخرج كثير منهم عن طاعة الله.",
+        "en": "Believers are warned not to resemble those given scripture before them (al-Mukhtasar and al-Muyassar: the Jews and Christians), whose hearts hardened as time grew long and many of whom left obedience to Allah."
       },
       "verses": [
         {
@@ -673,8 +737,10 @@
       ],
       "verification": {
         "status": "draft",
-        "flags": [],
-        "notes": "AI research note (unreviewed): derived warning (negative clause inside a rhetorical question). Worded about the trait, not about any present group."
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): derived warning (negative clause inside a rhetorical question). Worded about the trait, not about any present group. | Phase 11 AI audit 2026-12-18: explanation reworded to paraphrase the Tafsir instead of the verse wording, with the identification given by al-Mukhtasar and al-Muyassar; context_sensitive flag added (other faiths)."
       }
     },
     {
@@ -683,14 +749,14 @@
       "type": "derived_warning",
       "nature": "warning",
       "title": {
-        "so": "Digniin: adduunku waa ciyaar iyo madadaalo",
-        "ar": "الدنيا لعب ولهو",
-        "en": "Warning: this world is play and amusement"
+        "so": "Digniin: ku khiyaanoobidda nolosha adduunka",
+        "ar": "التحذير من الاغترار بالحياة الدنيا",
+        "en": "Warning against being deceived by worldly life"
       },
       "explanation": {
-        "so": "Dadka waxaa la faray inay ogaadaan in nolosha adduunku tahay ciyaar, madadaalo, qurxin, isku faan iyo hanti iyo carruur isku badsasho, sida dalag soo baxa oo engega.",
-        "ar": "أُمر الناس أن يعلموا أن الحياة الدنيا لعب ولهو وزينة وتفاخر وتكاثر في الأموال والأولاد، كنبات يعجب ثم يصفرّ ويتحطم.",
-        "en": "People are told to know that worldly life is play, amusement, adornment, boasting and rivalry in wealth and children — like vegetation that flourishes, then yellows and crumbles."
+        "so": "Dadka waxaa la faray inay ogaadaan xaqiiqada adduunka: jidhku wuu ku ciyaaraa, qalbiguna wuu ku mashquulaa, waa la isku qurxiyaa, waa lagu isku faanaa, waana lagu tartamaa hanti iyo carruur badan; waa sida dalag beeralayda ka yaabiyey oo haddana engegay, huruuday oo burburay. al-Mukhtasar: qofkii ka doorta raaxadeeda dhammaanaysa Aakhirada waa khasaare.",
+        "ar": "أُمر الناس أن يعلموا حقيقة الدنيا: يلعب بها البدن ويلهو بها القلب، ويتزين الناس بها ويتفاخرون ويتباهون بكثرة الأموال والأولاد، ومثلها كزرع أعجب الزراع ثم يبس واصفرّ وصار فتاتًا، وقال المختصر: من آثر متاعها الزائل على الآخرة فهو خاسر.",
+        "en": "People are told to know the reality of this world: bodies play in it and hearts are distracted by it, people adorn themselves, boast and compete in wealth and children; it is like crops that delight the farmers, then dry, yellow and crumble. al-Mukhtasar: whoever prefers its passing enjoyment to the Hereafter is the loser."
       },
       "verses": [
         {
@@ -751,7 +817,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning — the verse commands knowing (\"know that\"); the warning against being deceived is drawn from it."
+        "notes": "AI research note (unreviewed): derived warning — the verse commands knowing (\"know that\"); the warning against being deceived is drawn from it. | Phase 11 AI audit 2026-12-18: title and explanation reworded to paraphrase the Tafsir instead of the verse wording, and to state the warning al-Mukhtasar draws (57:20)."
       }
     },
     {
@@ -765,9 +831,9 @@
         "en": "Warning against arrogance and boasting"
       },
       "explanation": {
-        "so": "Alle ma jecla qof kasta oo isla weyn oo ku faana waxa Alle siiyey.",
-        "ar": "لا يحب الله كل مختال فخور على الناس بما أعطاه الله.",
-        "en": "Allah does not love anyone arrogant and boastful over what Allah gave him."
+        "so": "Alle ma jecla qof kasta oo isla weyn oo dadka ugu faana waxa Alle siiyey.",
+        "ar": "لا يحب الله كل متكبر يفخر على الناس بما أعطاه الله.",
+        "en": "Allah does not love anyone who is arrogant and boasts to people of what Allah gave him."
       },
       "verses": [
         {
@@ -828,7 +894,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning."
+        "notes": "AI research note (unreviewed): derived warning. | Phase 11 AI audit 2026-12-18: Arabic explanation reworded to paraphrase al-Mukhtasar 57:23 instead of the verse wording."
       }
     },
     {
@@ -842,9 +908,9 @@
         "en": "Warning against miserliness and urging it on others"
       },
       "explanation": {
-        "so": "Kuwa bakhaylka ah ee dadkana ku amra bakhaylnimo waa khasaare; qofkii adeecidda Alle ka jeedsada naftiisa ayuu dhibaa. al-Sacdi: waxay isku darsadeen laba dabeecadood oo xun.",
-        "ar": "الذين يبخلون ويأمرون الناس بالبخل خاسرون، ومن يتولّ فإنما يضر نفسه، وقال السعدي: جمعوا بين الأمرين الذميمين.",
-        "en": "Those who are miserly and urge miserliness on others are losers; whoever turns from obedience harms only himself. al-Sa'di: they combine two blameworthy traits."
+        "so": "Kuwa bixin waaya waxa waajibka ku ah, dadka kalena ku amra bakhaylnimo waa khasaare; qofkii adeecidda Alle ka jeedsada naftiisa ayuu dhibaa. al-Sacdi: waxay isku darsadeen laba dabeecadood oo xun.",
+        "ar": "من بخلوا بما يجب عليهم بذله وأمروا غيرهم بالبخل خاسرون، ومن أعرض عن طاعة الله فإنما يضر نفسه، وقال السعدي: جمعوا بين الأمرين الذميمين.",
+        "en": "Those who withhold what they are obliged to give and urge others to be miserly are losers; whoever turns from obeying Allah harms only himself. al-Sa'di: they combine two blameworthy traits."
       },
       "verses": [
         {
@@ -905,7 +971,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning. al-Muyassar has no 57:24 header; its 57:23 block covers 23–24."
+        "notes": "AI research note (unreviewed): derived warning. al-Muyassar has no 57:24 header; its 57:23 block covers 23–24. | Phase 11 AI audit 2026-12-18: explanation reworded to paraphrase al-Mukhtasar and al-Sa'di 57:24 instead of the verse wording."
       }
     }
   ],

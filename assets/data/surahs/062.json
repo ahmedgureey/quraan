@@ -9,7 +9,7 @@
   },
   "revelation": "madani",
   "ayahCount": 11,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -411,9 +411,9 @@
         "en": "Leave trade when the Friday call is made"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa la faray inay iibka ka tagaan markii salaadda Jimcaha loo yeedho. al-Mukhtasar: si aanu adeecidda uga mashquulin; al-Muyassar: iibsiga iyo wax kasta oo ka mashquuliya.",
-        "ar": "أُمر المؤمنون بترك البيع إذا نودي لصلاة الجمعة، قال المختصر: لئلا يشغلهم عن الطاعة، وقال الميسر: وكذلك الشراء وجميع ما يشغلهم عنها.",
-        "en": "Believers are told to leave trade when the call to the Friday prayer is made. al-Mukhtasar: so that it does not distract them from obedience; al-Muyassar: buying too, and everything that distracts from it."
+        "so": "Mu'miniinta waxaa la faray inay iibka ka tagaan markii salaadda Jimcaha loo yeedho. al-Mukhtasar: si aanu adeecidda uga mashquulin; al-Muyassar: iibsiga iyo wax kasta oo ka mashquuliya. al-Sacdi: amarkan ah in iibka laga tago wuxuu ku eg yahay muddada salaadda.",
+        "ar": "أُمر المؤمنون بترك البيع إذا نودي لصلاة الجمعة، قال المختصر: لئلا يشغلهم عن الطاعة، وقال الميسر: وكذلك الشراء وجميع ما يشغلهم عنها، وقال السعدي: والأمر بترك البيع خاص بمدة الصلاة.",
+        "en": "Believers are told to leave trade when the call to the Friday prayer is made. al-Mukhtasar: so that it does not distract them from obedience; al-Muyassar: buying too, and everything that distracts from it. al-Sa'di: this command to leave trade is limited to the time of the prayer."
       },
       "verses": [
         {
@@ -476,7 +476,7 @@
         "flags": [
           "legal_ruling"
         ],
-        "notes": "AI research note (unreviewed): explicit prohibition (imperative \"leave\"); legal ruling. The validity of a sale made at that time is not addressed."
+        "notes": "AI research note (unreviewed): explicit prohibition (imperative \"leave\"); legal ruling. The validity of a sale made at that time is not addressed. | Phase 11 AI audit 2026-12-18: added al-Sa'di's statement that the command is limited to the time of the prayer."
       }
     },
     {
@@ -567,9 +567,9 @@
         "en": "Warning against preferring trade and amusement to worship"
       },
       "explanation": {
-        "so": "Qaar ka mid ah Muslimiinta ayaa markay arkeen ganacsi ama madadaalo u kala firdhay, Nebigana ﷺ ka tageen isagoo khudbaynaya. Waxa Alle agtiisa ah ayaa ka khayr badan ganacsiga iyo madadaalada.",
-        "ar": "لما رأى بعض المسلمين تجارة أو لهوًا انفضوا إليها وتركوا النبي ﷺ قائمًا يخطب، وما عند الله خير من اللهو ومن التجارة.",
-        "en": "When some Muslims saw trade or amusement they left for it, leaving the Prophet ﷺ standing in the sermon. What is with Allah is better than amusement and trade."
+        "so": "Qaar ka mid ah Muslimiinta ayaa markay arkeen ganacsi ama madadaalo u kala firdhay, Nebigana ﷺ ka tageen isagoo minbarka ka khudbaynaya. Abaalka Alle ee camalka wanaagsan ayaa ka tar badan ganacsiga iyo madadaalada ay u baxeen.",
+        "ar": "لما عاين بعض المسلمين تجارة أو لهوًا تفرقوا خارجين إليها، وتركوا النبي ﷺ قائمًا على المنبر يخطب، وما عند الله من الجزاء على العمل الصالح أنفع مما خرجوا إليه من تجارة ولهو.",
+        "en": "When some Muslims saw trade or amusement they dispersed to it, leaving the Prophet ﷺ standing on the pulpit giving the sermon. Allah's reward for good deeds is of more benefit than the trade and amusement they went out to."
       },
       "verses": [
         {
@@ -630,7 +630,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning from a historical event (al-Sa'di gives the report of a caravan arriving); no names drafted."
+        "notes": "AI research note (unreviewed): derived warning from a historical event (al-Sa'di gives the report of a caravan arriving); no names drafted. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13); Somali/English rephrased."
       }
     }
   ],

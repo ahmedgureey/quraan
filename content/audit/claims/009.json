@@ -1,0 +1,1021 @@
+{
+  "surah": 9,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "009-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة التوبة سورة مدنية لم تبدأ بالبسملة. تتناول عهود المشركين وأجلها، وغزوة تبوك، وصفات المنافقين وأعذارهم، وتبيّن مصارف الزكاة، وصفات المؤمنين، وتقديم محبة الله ورسوله، وقبول الله التوبة كتوبة الثلاثة الذين خُلّفوا. وكثير من أحكام القتال فيها مرتبط بأحوال خاصة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "At-Tawbah is a Madinan Surah that does not open with the basmalah. It deals with the treaties with the polytheists and their term, the Tabuk expedition, and the traits and excuses of the hypocrites. It sets out who may receive zakah, the qualities of the believers, putting the love of Allah and His Messenger first, and Allah's acceptance of repentance, as with the three who stayed behind. Many of its rulings on fighting are tied to particular circumstances. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:1-4",
+          "location": "QuranEnc arabic_mokhtasar, entries 9:1-4",
+          "result": "verified",
+          "evidence": "Declaration of disavowal ending treaties with polytheists; four months of safety; those who kept fixed-term treaties have them completed."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:42",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:42",
+          "result": "verified",
+          "evidence": "Rebukes hypocrites who sought leave to stay behind from Tabuk and swore false excuses."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:60",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:60",
+          "result": "verified",
+          "evidence": "Obligatory zakah is restricted to eight listed categories."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "9:71",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:71",
+          "result": "verified",
+          "evidence": "Believing men and women support one another, enjoin good, forbid evil, pray and obey."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "9:117-118",
+          "location": "Quran.com ar-tafsir-muyassar, entries 9:117-118",
+          "result": "verified",
+          "evidence": "Allah accepted the repentance of the Prophet, Emigrants and Helpers at Tabuk and of the three who stayed behind."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "ibn-kathir",
+          "entry": "9: introduction",
+          "finding": "States the Surah is Madinan and explains why no basmalah was written at its start (Uthman's report)."
+        },
+        {
+          "sourceId": "saadi",
+          "entry": "9:1",
+          "finding": "Explains that the four-month term applied to open-ended or short treaties; longer fixed treaties were to be completed if no treachery was feared."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "after": null,
+        "action": "none_insufficient_evidence",
+        "problem": "The sentence \"many of its rulings on fighting are tied to particular circumstances\" is not stated as such by any cited entry; the absence of the basmalah and putting love of Allah first are not in the overview's own references.",
+        "evidence": "Ibn Kathir's introduction supports Madinan and no basmalah; 9:24 support is in 009-c03's references; the circumstances sentence is a general framing, partly reflected in al-Sa'di/al-Mukhtasar on 9:1-4 (treaty types).",
+        "changedFields": []
+      },
+      "scholarQuestion": "Is the overview sentence that many of the Surah's rulings on fighting are tied to particular circumstances acceptable as worded, or should it be removed or replaced with wording from a named source?",
+      "notes": ""
+    },
+    {
+      "claimId": "009-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "4",
+        "title": {
+          "ar": "الوفاء بالعهد لمن وفى",
+          "en": "Keeping treaties with those who keep them"
+        },
+        "text": {
+          "ar": "أُمر المسلمون بإتمام العهد إلى مدته لمن عاهدوهم من المشركين فلم ينقصوهم شيئًا ولم يظاهروا عليهم أحدًا، إن الله يحب المتقين.",
+          "en": "Muslims are commanded to complete the treaty to its term with polytheists who kept it, neither reducing it nor helping any enemy against them; Allah loves the mindful."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:4",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:4",
+          "result": "verified",
+          "evidence": "Polytheists who kept their treaty are excepted; complete their treaty to its term; keeping covenants is part of taqwa."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:4",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:4",
+          "result": "verified",
+          "evidence": "Those with a fixed-term treaty who did not betray or help an enemy: complete it to its term."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:4",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:4",
+          "result": "verified",
+          "evidence": "Complete their treaty, short or long, because Islam commands keeping faith, not treachery."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Condition and exception kept."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 9:4).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "أُمر المسلمون بإتمام العهد إلى مدته لمن عاهدوهم من المشركين فلم ينقصوهم شيئًا ولم يظاهروا عليهم أحدًا، والله يحب من اتقاه.",
+            "en": "Muslims are commanded to complete the treaty to its term with polytheists who kept it, neither reducing it nor helping any enemy against them; Allah loves the mindful."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "009-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "18",
+        "title": {
+          "ar": "صفات عمار المساجد",
+          "en": "Qualities of those who tend the mosques"
+        },
+        "text": {
+          "ar": "إنما يعمر مساجد الله من آمن بالله واليوم الآخر، وأقام الصلاة، وآتى الزكاة، ولم يخش إلا الله.",
+          "en": "Allah's mosques are tended by those who believe in Allah and the Last Day, establish prayer, give zakah and fear none but Allah."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:18",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:18",
+          "result": "verified",
+          "evidence": "Only those who believe in Allah and the Last Day, pray, give zakah and fear only Allah deserve to tend the mosques."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:18",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:18",
+          "result": "verified",
+          "evidence": "Only believers who pray, give zakah and fear no blame tend Allah's houses."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:18",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:18",
+          "result": "verified",
+          "evidence": "These are the true tenders of the mosques; described by faith, prayer, zakah and fear of Allah."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (11 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 9:18).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "لا يستحق عمارة مساجد الله إلا من صدّق بالله وبيوم القيامة، وأدّى الصلاة، وأعطى الزكاة، ولم يخف أحدًا سوى الله.",
+            "en": "Only those are worthy of tending Allah's mosques who have faith in Allah and the Day of Judgement, perform the prayer, pay zakah and fear no one besides Allah."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "009-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "24",
+        "title": {
+          "ar": "تقديم محبة الله ورسوله",
+          "en": "Putting the love of Allah and His Messenger first"
+        },
+        "text": {
+          "ar": "تجب محبة الله ورسوله والجهاد في سبيله فوق محبة الأقارب والأموال والتجارة والمساكن، ومن قدّمها عليها فليتربص أمر الله.",
+          "en": "Love of Allah, His Messenger and striving in His way must come before love of family, wealth, trade and homes; those who put these first are told to await Allah's command."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:24",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:24",
+          "result": "verified",
+          "evidence": "Say, O Messenger: if family, wealth, trade and homes are dearer to you than Allah, His Messenger and jihad, await His punishment."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:24",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:24",
+          "result": "verified",
+          "evidence": "Same, addressed through the Messenger to the believers."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:24",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:24",
+          "result": "verified",
+          "evidence": "Love of Allah and His Messenger must be put before love of everything."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "A \"Say\" verse with a threat; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "009-c04",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "51",
+        "title": {
+          "ar": "التوكل على الله والرضا بقدره",
+          "en": "Relying on Allah and accepting His decree"
+        },
+        "text": {
+          "ar": "لن يصيب المؤمنين إلا ما كتب الله لهم، هو مولاهم، وعليه وحده فليتوكل المؤمنون.",
+          "en": "Nothing befalls the believers except what Allah has written for them; He is their protector, and on Him alone let the believers rely."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:51",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:51",
+          "result": "verified",
+          "evidence": "Say to the hypocrites: nothing befalls us except what Allah wrote; He is our protector; believers entrust their affairs to Him."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:51",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:51",
+          "result": "verified",
+          "evidence": "Nothing befalls us but what Allah decreed; let the believers rely on Him alone."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:51",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:51",
+          "result": "verified",
+          "evidence": "We must accept His decrees; believers rely on Him alone to obtain benefit and repel harm."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Jussive \"let the believers rely\" addressed to believers."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 9:51).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "لا يصيب المؤمنين إلا ما قدّره الله لهم، فهو ناصرهم ومتولي أمورهم، وعليه وحده يعتمد المؤمنون.",
+            "en": "Only what Allah has decreed for the believers befalls them; He is their helper and guardian, and on Him alone the believers should rely."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "The setting (a reply the Messenger is told to give the hypocrites) is not stated in the explanation; acceptable since the jussive addresses believers."
+    },
+    {
+      "claimId": "009-c05",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [
+          "legal_ruling"
+        ],
+        "verses": "60",
+        "title": {
+          "ar": "مصارف الزكاة",
+          "en": "Those entitled to zakah"
+        },
+        "text": {
+          "ar": "تُصرف الزكاة الواجبة لثمانية أصناف فقط: الفقراء والمساكين والعاملين عليها والمؤلفة قلوبهم وفي الرقاب والغارمين وفي سبيل الله وابن السبيل.",
+          "en": "Obligatory zakah goes only to eight groups: the poor, the needy, those who collect it, those whose hearts are to be reconciled, freeing slaves, debtors, the cause of Allah, and stranded travellers."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:60",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:60",
+          "result": "verified",
+          "evidence": "Obligatory zakah must go to the poor, needy, collectors, those reconciled, slaves, debtors, the cause of Allah and stranded travellers; a duty from Allah."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:60",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:60",
+          "result": "verified",
+          "evidence": "Same eight categories; a fixed division ordained by Allah."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:60",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:60",
+          "result": "verified",
+          "evidence": "Obligatory zakah is restricted to eight categories; defines poor vs needy."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Definitions of poor and needy differ between sources; the item names the categories without defining them."
+    },
+    {
+      "claimId": "009-c06",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "71",
+        "title": {
+          "ar": "المؤمنون بعضهم أولياء بعض",
+          "en": "Believers support one another"
+        },
+        "text": {
+          "ar": "المؤمنون والمؤمنات بعضهم أولياء بعض، يأمرون بالمعروف وينهون عن المنكر، ويقيمون الصلاة، ويطيعون الله ورسوله.",
+          "en": "Believing men and women support one another: they enjoin what is right, forbid what is wrong, establish prayer and obey Allah and His Messenger."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:71",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:71",
+          "result": "verified",
+          "evidence": "Believing men and women are helpers of one another; enjoin good, forbid evil, pray, obey Allah and His Messenger."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:71",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:71",
+          "result": "verified",
+          "evidence": "Same; also give zakah."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:71",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:71",
+          "result": "verified",
+          "evidence": "Contrasted with the hypocrites; they are allies in love and support."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "009-c07",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "104",
+        "title": {
+          "ar": "قبول الله التوبة والصدقة",
+          "en": "Allah accepts repentance and charity"
+        },
+        "text": {
+          "ar": "الله وحده يقبل التوبة عن عباده، ويأخذ الصدقات ويثيب عليها، وهو التواب الرحيم.",
+          "en": "Allah alone accepts His servants' repentance and takes charity and rewards it; He is the Accepter of repentance, the Merciful."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:104",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:104",
+          "result": "verified",
+          "evidence": "Let those who stayed behind and repented know Allah accepts repentance and charity and rewards it."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:104",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:104",
+          "result": "verified",
+          "evidence": "Allah alone accepts repentance and takes charity and rewards it."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:104",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:104",
+          "result": "verified",
+          "evidence": "Allah accepts repentance from any sin and accepts charity, multiplying it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 9:104).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "الله وحده يتقبل رجوع عباده إليه بالتوبة، ويأخذ الصدقات ويثيب عليها، وهو التواب الرحيم.",
+            "en": "Allah alone accepts His servants' repentance and takes charity and rewards it; He is the Accepter of repentance, the Merciful."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "009-c08",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "119",
+        "title": {
+          "ar": "تقوى الله والكون مع الصادقين",
+          "en": "Being mindful of Allah and staying with the truthful"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون بتقوى الله والكون مع الصادقين في إيمانهم وأقوالهم وأعمالهم.",
+          "en": "Believers are commanded to be mindful of Allah and to be with those who are truthful in their faith, words and deeds."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:119",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:119",
+          "result": "verified",
+          "evidence": "O believers, fear Allah and be with the truthful in faith, words and deeds."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:119",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:119",
+          "result": "verified",
+          "evidence": "Obey Allah and be with the truthful in their oaths and all affairs."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:119",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:119",
+          "result": "verified",
+          "evidence": "Fear Allah and be with those truthful in words, deeds and states."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "009-c09",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "122",
+        "title": {
+          "ar": "التفقه في الدين وإنذار القوم",
+          "en": "A group learning the religion and teaching their people"
+        },
+        "text": {
+          "ar": "لا ينبغي للمؤمنين أن ينفروا جميعًا، بل تنفر طائفة وتبقى طائفة تتفقه في الدين وتنذر قومها إذا رجعوا.",
+          "en": "Believers should not all go out at once; a group should remain to gain understanding of the religion and warn their people when they return."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:122",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:122",
+          "result": "verified",
+          "evidence": "Believers should not all go out to fight; a group stays with the Messenger to learn the religion and warn their people; concerned the expeditions."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:122",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:122",
+          "result": "verified",
+          "evidence": "Not all should go out nor all stay; those staying learn new rulings and warn their people."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:122",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:122",
+          "result": "verified",
+          "evidence": "Those remaining learn the religion and teach their people; shows the merit of knowledge."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "\"Why not\" exhortation; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Battle setting stated (not all go out at once)."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "009-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "23",
+        "title": {
+          "ar": "النهي عن موالاة الأقارب المؤثرين للكفر",
+          "en": "Do not take relatives who prefer disbelief as confidants"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون عن اتخاذ آبائهم وإخوانهم أولياء — إن استحبوا الكفر على الإيمان — يفشون إليهم أسرار المسلمين ويشاورونهم.",
+          "en": "Believers are forbidden to take their fathers and brothers — if they prefer disbelief to faith — as allies to whom they reveal Muslims' secrets and whom they consult."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:23",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:23",
+          "result": "verified",
+          "evidence": "Do not take relatives who prefer disbelief as confidants to whom you reveal Muslims' secrets and whom you consult."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:23",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:23",
+          "result": "verified",
+          "evidence": "Do not take relatives as allies to whom you reveal secrets, as long as they remain hostile disbelievers."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:23",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:23",
+          "result": "verified",
+          "evidence": "Do not take fathers and brothers as allies if they choose disbelief; wilayah is love and support."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Condition and the sources' explanation of wilayah kept."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "009-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [
+          "legal_ruling"
+        ],
+        "verses": "34",
+        "title": {
+          "ar": "التحذير من كنز الذهب والفضة ومنع حقها",
+          "en": "Warning against hoarding wealth without paying its due"
+        },
+        "text": {
+          "ar": "توعّد الله الذين يكنزون الذهب والفضة ولا ينفقونها في سبيله بعذاب أليم، وحذّر من الأحبار والرهبان الذين يأكلون أموال الناس بالباطل.",
+          "en": "Allah threatens painful punishment for those who hoard gold and silver and do not spend it in His way, and warns of scholars and devotees who consume people's wealth wrongfully."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:34",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:34",
+          "result": "verified",
+          "evidence": "Many Jewish scholars and Christian devotees take wealth wrongly; those who hoard gold and silver without paying zakah face painful punishment."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:34",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:34",
+          "result": "verified",
+          "evidence": "Same; those who withhold zakah and other due rights face punishment."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:34",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:34",
+          "result": "verified",
+          "evidence": "A warning to believers about scholars and devotees who take people's wealth wrongly; then those who hoard."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "al-Mukhtasar and al-Muyassar identify the scholars as of the People of the Book; the English/Somali say \"scholars and devotees\" generally, as al-Sa'di glosses the terms. Minor."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "009-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "65-66",
+        "title": {
+          "ar": "التحذير من الاستهزاء بالله وآياته ورسوله",
+          "en": "Warning against mocking Allah, His verses and His Messenger"
+        },
+        "text": {
+          "ar": "المنافقون الذين استهزؤوا بالله وآياته ورسوله وقالوا: كنا نخوض ونلعب، بيّن الله أن ذلك كفر لا ينفع فيه الاعتذار.",
+          "en": "The hypocrites who mocked Allah, His verses and His Messenger said they were only joking; Allah made clear this is disbelief and the excuse does not help."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:65",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:65",
+          "result": "verified",
+          "evidence": "When asked about their slander, the hypocrites say they were joking; Say: were you mocking Allah, His verses and His Messenger?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:65",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:65",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:65",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:65",
+          "result": "verified",
+          "evidence": "Narrates the hypocrites' words at Tabuk and their excuse of joking; Allah exposed their lie."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "9:66",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:66",
+          "result": "verified",
+          "evidence": "Do not make false excuses; you showed disbelief by mocking."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "9:66",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:66",
+          "result": "verified",
+          "evidence": "No use in excuses; you disbelieved by this mocking speech."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Narrative about hypocrites; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "009-p04",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [
+          "legal_ruling",
+          "context_sensitive"
+        ],
+        "verses": "113",
+        "title": {
+          "ar": "النهي عن الاستغفار للمشركين",
+          "en": "No seeking forgiveness for those who died associating partners"
+        },
+        "text": {
+          "ar": "ما كان للنبي ﷺ والمؤمنين أن يستغفروا للمشركين ولو كانوا أقرباء، من بعد ما تبيّن موتهم على الشرك.",
+          "en": "It is not for the Prophet ﷺ and the believers to ask forgiveness for polytheists, even relatives, once it is clear they died associating partners with Allah."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "9:113",
+          "location": "QuranEnc arabic_mokhtasar, entry 9:113",
+          "result": "verified",
+          "evidence": "It is not fitting for the Prophet and believers to seek forgiveness for polytheists, even relatives, after it is clear they died on shirk."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "9:113",
+          "location": "Quran.com ar-tafsir-muyassar, entry 9:113",
+          "result": "verified",
+          "evidence": "Same, with the condition of dying on shirk."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "9:113",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 9:113",
+          "result": "verified",
+          "evidence": "Not fitting once it is clear they are people of Hell by dying on shirk."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Condition kept."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 9:113).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "ما كان للنبي ﷺ والمؤمنين أن يستغفروا للمشركين ولو كانوا أقرباء، بعدما اتضح أنهم ماتوا على الشرك.",
+            "en": "It is not for the Prophet ﷺ and the believers to ask forgiveness for polytheists, even relatives, once it is clear they died associating partners with Allah."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "The overview does not mention the hypocrites' mosque (9:107-110) or the believers' bargain with Allah (9:111); minor.",
+    "sourceDifferences": [
+      {
+        "verses": "9:60",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "Definitions of \"poor\" and \"needy\" are reversed between al-Mukhtasar and al-Muyassar/al-Sa'di.",
+        "material": false
+      }
+    ],
+    "openQuestions": [
+      "009-overview: wording of the \"rulings on fighting tied to circumstances\" sentence."
+    ]
+  }
+}

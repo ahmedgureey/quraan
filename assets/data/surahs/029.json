@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 69,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -455,9 +455,9 @@
         "en": "Dialogue with the People of the Book in the best way"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa la faray inaanay Yuhuudda iyo Nasaarada la doodin si aan ahayn habka ugu wanaagsan, oo ay u sheegaan inay rumaysan yihiin waxa iyaga iyo kuwaasba loo soo dejiyey, iyo in Ilaahoodu mid yahay.",
-        "ar": "أُمر المؤمنون ألا يجادلوا اليهود والنصارى إلا بالأسلوب الأحسن، وأن يعلنوا إيمانهم بما أنزل إليهم وإلى أهل الكتاب، وأن معبودهم واحد.",
-        "en": "Believers are told to argue with Jews and Christians only in the best manner, and to declare their faith in what was revealed to them and to the People of the Book, and that their God is One."
+        "so": "Mu'miniinta waxaa la faray inaanay Yuhuudda iyo Nasaarada la doodin si aan ahayn habka ugu wanaagsan, marka laga reebo kuwa iyaga ka mid ah ee dulmiga sameeya, oo ay u sheegaan inay rumaysan yihiin waxa iyaga iyo kuwaasba loo soo dejiyey, iyo in Ilaahoodu mid yahay. Al-Mukhtasar iyo al-Muyassar waxay dulmiyayaasha ku fasireen kuwa cinaadka ah ee dagaal ku dhawaaqay mu'miniinta; al-Sacdi wuxuu ku fasiray kuwa u dooda inay guulaystaan ee aan xaqa raadin.",
+        "ar": "أُمر المؤمنون ألا يجادلوا اليهود والنصارى إلا بالأسلوب الأحسن، إلا الظالمين منهم، وأن يعلنوا إيمانهم بما أنزل إليهم وإلى أهل الكتاب، وأن معبودهم واحد. وفسّر المختصر والميسر الظالمين بالمعاندين الذين أعلنوا الحرب على المؤمنين، وفسّرهم السعدي بمن يجادل للمغالبة لا لطلب الحق.",
+        "en": "Believers are told to argue with Jews and Christians only in the best manner, except the wrongdoers among them, and to declare their faith in what was revealed to them and to the People of the Book, and that their God is One. Al-Mukhtasar and al-Muyassar explain the wrongdoers as the obstinate who declare war on the believers; al-Sa'di as those who argue only to prevail, not to seek the truth."
       },
       "verses": [
         {
@@ -518,9 +518,10 @@
       "verification": {
         "status": "draft",
         "flags": [
-          "context_sensitive"
+          "context_sensitive",
+          "disputed"
         ],
-        "notes": "AI research note (unreviewed): explicit prohibition/command to the believers. The verse excepts \"those who do wrong\"; al-Mukhtasar and al-Muyassar explain the exception with a fighting clause conditional on aggression — framing left to the scholar."
+        "notes": "AI research note (unreviewed): explicit prohibition/command to the believers. The verse excepts \"those who do wrong\"; al-Mukhtasar and al-Muyassar explain the exception with a fighting clause conditional on aggression — framing left to the scholar. | Phase 11 AI audit 2026-12-18: added the exception with both source explanations (Mukhtasar/Muyassar vs al-Sa'di 29:46); flag disputed added."
       }
     },
     {
@@ -691,9 +692,9 @@
         "en": "Those who strive for Allah are guided"
       },
       "explanation": {
-        "so": "Alle wuxuu ballanqaaday inuu jidka toosan ku hanuuniyo kuwa isaga raallinimadiisa u dadaala, wuxuuna la jiraa samafalayaasha.",
+        "so": "Alle wuxuu ballanqaaday inuu jidka toosan ku hanuuniyo kuwa isaga raallinimadiisa u dadaala, wuxuuna la jiraa samafalayaasha isagoo u gargaaraya oo taageeraya.",
         "ar": "وعد الله من بذلوا جهدهم ابتغاء مرضاته أن يوفقهم للطريق المستقيم، وأخبر أنه مع المحسنين بالنصر والتأييد.",
-        "en": "Allah promises to guide to the straight path those who strive to please Him, and states that He is with those who do good."
+        "en": "Allah promises to guide to the straight path those who strive to please Him, and states that He is with those who do good, supporting and helping them."
       },
       "verses": [
         {
@@ -754,7 +755,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — stated promise. Scope differs: al-Mukhtasar the self; al-Muyassar enemies, the self and Satan."
+        "notes": "AI research note (unreviewed): derived — stated promise. Scope differs: al-Mukhtasar the self; al-Muyassar enemies, the self and Satan. | Phase 11 AI audit 2026-12-18: en/so aligned with the Arabic master (with support and help), as in all three cited entries for 29:69."
       }
     }
   ],

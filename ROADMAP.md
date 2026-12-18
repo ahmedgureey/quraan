@@ -194,7 +194,7 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 | Methodology refined (supplication, addressee, long-Surah survey, digital references) | ✅ |
 | Device, offline and iOS testing | ❌ not performed (no device/emulator; no Mac) |
 
-## Phase 10 — Complete Quran Content Production (set up; no batch authorized yet)
+## Phase 10 — Complete Quran Content Production ✅ drafts for all 114 Surahs (batches 10.1–10.11; NOT religiously reviewed)
 **Depends on:** P9. Tracker: CONTENT_PRODUCTION_TRACKER.md (generated). Output: drafts only. Religious verification is Phase 11.
 
 ### Readiness check (2026-12-02)
@@ -222,7 +222,23 @@ The **Content Track (C)** runs in parallel with engineering once the schema is f
 
 Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch 10.1, Al-Baqarah gets the missing Ibn Kathir check, and any change is documented. The final deliverables are CONTENT_PRODUCTION_REPORT.md and 11 batch reports.
 
-## Phase 11 — Independent Religious Content Verification (not started; owner authorization required)
+## Phase 11 — Independent Religious Content Verification & Tafsir Audit ✅ AI-assisted audit done (2026-12-18); religious approval NOT done
+
+**Actual status:** see CONTENT_VERIFICATION_REPORT.md.
+- All 986 claims (114 overviews, 484 commands, 388 prohibitions) and 3,820 references were compared by AI with the cached digital Tafsir text.
+- 273 claims were corrected in 91 Surah files, 175 of them to remove Quranic wording. Nothing was removed.
+- There are 109 unresolved issues for the scholar.
+- Deliverables:
+  - CONTENT_VERIFICATION_MATRIX.md
+  - CONTENT_CLAIM_AUDIT.md
+  - CONTENT_CORRECTIONS_LOG.md
+  - SCHOLAR_REVIEW_PACKAGE.md
+  - CONTENT_RELEASE_READINESS.md
+  - `reports/audit/`
+- New tools: `tool/research/audit_packet.dart`, `tool/research/verse_overlap.dart` and `scripts/content_audit.dart`, plus a `DUPLICATE_CONTENT` warning.
+- **Not done:** human source check, scholar review and `under_review` (no reviewer, B-01); printed editions (B-03); systematic Ibn Kathir comparison (60 / 986 claims); CONTENT_PRODUCTION_REPORT.md (a Phase 10 deliverable that is still missing).
+
+## Phase 12 — Translation (NOT authorized; requires owner approval and approved Arabic content)
 
 ### Phase 5b — Full Search (owner: Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.

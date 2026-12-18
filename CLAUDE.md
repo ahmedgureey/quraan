@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 10 (content production) set up: tracker and research tools ready, NO batch authorized yet.** Process only the batch the owner names (10.1–10.11), one Surah at a time; drafts only. Pilot drafts are NOT reviewed or approved (see PILOT_CONTENT_REPORT.md). On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 11 (AI-assisted content audit) complete; awaiting owner approval. Phase 12 (translation) NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited claim by claim against the cached Tafsir text by AI (CONTENT_VERIFICATION_REPORT.md). Nothing is reviewed by a scholar; every Surah stays `draft`. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -213,3 +213,12 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Research tools: `tool/research/fetch_tafsir.dart` (downloads the four Tafsir texts into the git-ignored `tool/research/cache/`) and `tool/research/verses.dart`. Development only; `lib/` must never use them (guarded by `offline_guard_test.dart`). Never commit downloaded Tafsir text.
 - Per Surah: research document in `content/research/NNN-<name>.md`, JSON draft, validation, then `dart run scripts/content_tracker.dart`. CONTENT_PRODUCTION_TRACKER.md is generated; edit only `content/tracker_notes.json` by hand. A test fails if the tracker is stale.
 - Batch report: `reports/content/BATCH_10_XX_REPORT.md`. Report only research actually done and sources actually read.
+
+## 17. Audit rules (Phase 11)
+
+- Audit records live in `content/audit/claims/NNN.json` (outside `assets/`, never bundled). `dart run scripts/content_audit.dart` regenerates CONTENT_VERIFICATION_MATRIX.md, CONTENT_CLAIM_AUDIT.md, CONTENT_CORRECTIONS_LOG.md and `reports/audit/` (never edit those by hand). `--check` (also a test) fails if a claim has no record or a document is stale.
+- An AI audit result of `verified` means "supporting text was found in the cached copy". It never sets a status, never fills a review field, and is never a source check or approval. A test fails if any status is above `draft` or any history or approval field is filled.
+- Do not set `under_review`: the status must match a real reviewer's history entry (`R-NN`), and none exists (B-01).
+- Any later change to a Surah's teachings: update its audit record (keep `original`), raise `contentVersion` once, and re-run `content_audit.dart`.
+- Before writing Arabic content, run `dart run tool/research/verse_overlap.dart 4` (needs the cache): no run of 4+ words of Quranic wording. Keep drafting notes out of user-facing text (CONTENT_GUIDELINES §15).
+- Do not start Phase 12 (translation) before the owner approves it.

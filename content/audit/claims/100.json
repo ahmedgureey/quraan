@@ -1,0 +1,279 @@
+{
+  "surah": 100,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "100-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة العاديات سورة مكية. تقسم بالخيل العادية المغيرة صبحًا على أن الإنسان لربه منوع للخير، وأنه على ذلك شاهد، وأنه شديد الحب للمال، وتذكّره بيوم يُبعثر ما في القبور ويُبرز ما في الصدور، والله خبير بهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-'Adiyat is a Makkan Surah. It swears by the charging horses that raid at dawn that man withholds the good he owes his Lord, bears witness to this himself, and loves wealth intensely. It reminds him of the Day the graves are emptied and what is in hearts is laid bare, with Allah fully aware of them. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "100:6-8",
+          "location": "QuranEnc arabic_mokhtasar, entries 100:6-8",
+          "result": "verified",
+          "evidence": "Man withholds the good his Lord wants from him, witnesses this himself, and from excessive love of wealth is stingy."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "100:6",
+          "location": "Quran.com ar-tafsir-muyassar, entry 100:6",
+          "result": "verified",
+          "evidence": "Block covering 6-8: man is ungrateful for his Lord's favours, admits it, and loves wealth intensely."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "100:6-8",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 100:6-8",
+          "result": "verified",
+          "evidence": "Man withholds what he owes his Lord; he witnesses it (or Allah witnesses it); love of wealth made him abandon obligatory rights."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "100:10-11",
+          "location": "QuranEnc arabic_mokhtasar, entries 100:10-11",
+          "result": "verified",
+          "evidence": "Intentions and beliefs in hearts are brought out; their Lord is fully aware of them that Day and will repay them."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "100:10",
+          "location": "Quran.com ar-tafsir-muyassar, entry 100:10",
+          "result": "verified",
+          "evidence": "What was hidden in breasts of good or evil is brought out."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "100:10-11",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 100:10-11",
+          "result": "verified",
+          "evidence": "Hidden good and evil become manifest; secret becomes open; Allah is aware of all deeds and repays them."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "100:1-5, 100:9",
+          "finding": "Oaths by horses running, striking sparks, raiding at dawn; 100:9: Allah raises the dead from graves for reckoning."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "The Makkan/Madinan label is file metadata and was not checked against the cited entries."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "The oath by the charging horses (100:1-5) and the emptying of graves (100:9) had no cited entry.",
+        "evidence": "Read al-Mukhtasar 100:1-5 and 100:9.",
+        "changedFields": [
+          "overview.references"
+        ],
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة العاديات سورة مكية. تقسم بالخيل العادية المغيرة صبحًا على أن الإنسان لربه منوع للخير، وأنه على ذلك شاهد، وأنه شديد الحب للمال، وتذكّره بيوم يُبعثر ما في القبور ويُبرز ما في الصدور، والله خبير بهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-'Adiyat is a Makkan Surah. It swears by the charging horses that raid at dawn that man withholds the good he owes his Lord, bears witness to this himself, and loves wealth intensely. It reminds him of the Day the graves are emptied and what is in hearts is laid bare, with Allah fully aware of them. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Added al-Mukhtasar 100:1-5 and widened al-Mukhtasar 100:10-11 to 100:9-11."
+    },
+    {
+      "claimId": "100-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "belief",
+        "flags": [],
+        "verses": "9-11",
+        "title": {
+          "ar": "ما في الصدور يُبرز يوم القيامة",
+          "en": "What hearts conceal will be brought out"
+        },
+        "text": {
+          "ar": "إذا أخرج الله الأموات من القبور للحساب أُبرز ما في الصدور من النيات والاعتقادات من خير أو شر، وربهم بهم يومئذ خبير يجازيهم، وقال السعدي: فصار السر علانية والباطن ظاهرًا.",
+          "en": "When Allah brings the dead out of their graves for the reckoning, the intentions and beliefs in hearts, good or evil, will be brought out. Their Lord is fully aware of them that Day and will repay them. al-Sa'di: the secret becomes open and the hidden apparent."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "100:9-11",
+          "location": "QuranEnc arabic_mokhtasar, entries 100:9-11",
+          "result": "verified",
+          "evidence": "When Allah raises the dead from graves for reckoning, what is in hearts is exposed; their Lord is fully aware and will repay."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "100:9",
+          "location": "Quran.com ar-tafsir-muyassar, entry 100:9",
+          "result": "verified",
+          "evidence": "Does man not know what awaits when Allah brings the dead from graves for reckoning?"
+        },
+        {
+          "index": 2,
+          "sourceId": "muyassar",
+          "cited": "100:10",
+          "location": "Quran.com ar-tafsir-muyassar, entry 100:10",
+          "result": "verified",
+          "evidence": "What was hidden in breasts of good or evil is brought out."
+        },
+        {
+          "index": 3,
+          "sourceId": "muyassar",
+          "cited": "100:11",
+          "location": "Quran.com ar-tafsir-muyassar, entry 100:11",
+          "result": "verified",
+          "evidence": "Their Lord is fully aware of them and their deeds that Day; nothing is hidden from Him."
+        },
+        {
+          "index": 4,
+          "sourceId": "saadi",
+          "cited": "100:9-11",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 100:9-11",
+          "result": "verified",
+          "evidence": "Allah brings the dead out of graves; hidden things in breasts become open; He is aware and repays deeds."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived statement of belief."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "100-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "6-8",
+        "title": {
+          "ar": "التحذير من منع حقوق الله وشدة حب المال",
+          "en": "Warning against withholding Allah's rights and loving wealth intensely"
+        },
+        "text": {
+          "ar": "الإنسان منوع للخير الذي يريده منه ربه، وهو على ذلك شاهد، ولفرط حبه للمال يبخل به، وقال السعدي: حبه للمال أوجب له ترك الحقوق الواجبة، فقدّم شهوة نفسه على حق ربه لأنه قصر نظره على هذه الدار.",
+          "en": "Man withholds the good his Lord wants from him, is himself witness to it, and out of excessive love of wealth is stingy with it. al-Sa'di: love of wealth led him to abandon obligatory rights and put his desire before his Lord's right, because he looked only at this world."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "100:6-8",
+          "location": "QuranEnc arabic_mokhtasar, entries 100:6-8",
+          "result": "verified",
+          "evidence": "Man withholds the good his Lord wants from him, witnesses this himself, and from excessive love of wealth is stingy."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "100:6",
+          "location": "Quran.com ar-tafsir-muyassar, entry 100:6",
+          "result": "verified",
+          "evidence": "Block covering 6-8: man is ungrateful for his Lord's favours, admits it, and loves wealth intensely."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "100:6-8",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 100:6-8",
+          "result": "verified",
+          "evidence": "Man withholds what he owes his Lord; he witnesses it (or Allah witnesses it); love of wealth made him abandon obligatory rights."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived warning."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "",
+    "sourceDifferences": [
+      {
+        "verses": "100:6",
+        "sources": [
+          "muyassar",
+          "mukhtasar",
+          "saadi"
+        ],
+        "difference": "al-Muyassar: ingratitude for favours; al-Mukhtasar and al-Sa'di: withholding the good owed to the Lord.",
+        "material": false
+      },
+      {
+        "verses": "100:7",
+        "sources": [
+          "saadi",
+          "mukhtasar"
+        ],
+        "difference": "al-Sa'di allows the pronoun to refer to Allah (Allah witnesses); al-Mukhtasar gives only man as witness.",
+        "material": false
+      }
+    ],
+    "openQuestions": []
+  }
+}

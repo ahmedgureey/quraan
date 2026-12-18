@@ -9,13 +9,13 @@
   },
   "revelation": "makki",
   "ayahCount": 5,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
-      "so": "Suuradda Al-Masad waa suurad Makki ah. Waxay sheegaysaa khasaaraha Abuu Lahab, adeerkii Nebiga ﷺ, oo dhibi jiray, iyo inaanay hantidiisa iyo carruurtiisu waxba u tarin. Waxay sheegaysaa inuu isaga iyo xaaskiisa oo qodxanta dariiqa Nebiga ﷺ dhigi jirtay ay geli doonaan Naar holcaysa. Sheekada looma beddelin amar toos ah. Casharrada la doortay ma aha liis dhammaystiran.",
-      "ar": "سورة المسد سورة مكية. تخبر بخسران أبي لهب عم النبي ﷺ الذي كان يؤذيه، وأن ماله وولده لم يغنيا عنه شيئًا، وأنه سيصلى نارًا ذات لهب هو وامرأته التي كانت تلقي الشوك في طريق النبي ﷺ. ولم تُحوَّل القصة إلى أمر مباشر. والتعاليم المختارة ليست حصرًا لما في السورة.",
-      "en": "Al-Masad is a Makkan Surah. It declares the loss of Abu Lahab, the Prophet's ﷺ uncle who harmed him, and that his wealth and children did not help him. It says he and his wife, who laid thorns in the Prophet's ﷺ path, will enter a flaming Fire. The narrative is not turned into a direct command. The selected teachings are not a complete list."
+      "so": "Suuradda Al-Masad waa suurad Makki ah. Waxay sheegaysaa khasaaraha Abuu Lahab, adeerkii Nebiga ﷺ, oo dhibi jiray, iyo inaanay hantidiisa iyo carruurtiisu waxba u tarin. Waxay sheegaysaa inuu isaga iyo xaaskiisa oo qodxanta dariiqa Nebiga ﷺ dhigi jirtay ay geli doonaan Naar holcaysa. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة المسد سورة مكية. تخبر بخسران أبي لهب عم النبي ﷺ الذي كان يؤذيه، وأن ماله وولده لم يغنيا عنه شيئًا، وأنه سيدخل يوم القيامة نارًا ملتهبة هو وامرأته التي كانت تلقي الشوك في طريق النبي ﷺ. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Masad is a Makkan Surah. It declares the loss of Abu Lahab, the Prophet's ﷺ uncle who harmed him, and that his wealth and children did not help him. It says he and his wife, who laid thorns in the Prophet's ﷺ path, will enter a flaming Fire. The selected teachings are not a complete list."
     },
     "references": [
       {
@@ -113,6 +113,22 @@
         "edition": null,
         "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/111:2/tafsirs/ar-tafseer-al-saddi (verse 111:2; accessed 2026-12-18)",
         "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 111,
+        "verses": {
+          "from": 3,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/111 (verses 111:3-4; accessed 2026-12-18)",
+        "status": "draft"
       }
     ]
   },
@@ -124,9 +140,9 @@
       "type": "derived_warning",
       "nature": "warning",
       "title": {
-        "so": "Digniin: dhibaataynta Rasuulka ﷺ iyo cadaawadda xaqa",
-        "ar": "التحذير من إيذاء الرسول ﷺ ومعاداة الحق",
-        "en": "Warning against harming the Messenger ﷺ and opposing the truth"
+        "so": "Digniin: cadaawadda Rasuulka ﷺ iyo dhibaataynta",
+        "ar": "التحذير من معاداة الرسول ﷺ وإيذائه",
+        "en": "Warning against enmity toward the Messenger ﷺ and harming him"
       },
       "explanation": {
         "so": "Abuu Lahab wuu khasaaray oo camalkiisu wuu lumay, maxaa yeelay wuxuu dhibi jiray Nebiga ﷺ; hantidiisa iyo waxa uu kasbaday cadaab kama aysan celin. al-Sacdi: wuxuu ahaa cadaw aad u daran oo Nebiga ﷺ dhiba, diin iyo xigto ilaalin midna ma lahayn.",
@@ -192,7 +208,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning from a judgement on named individuals; it is not drafted as permission to condemn particular people today."
+        "notes": "AI research note (unreviewed): derived warning from a judgement on named individuals; it is not drafted as permission to condemn particular people today. | Phase 11 AI audit 2026-12-18: title reworded: 'opposing the truth' is not in the cited entries; al-Sa'di 111:1 speaks of fierce enmity and harm toward the Prophet ﷺ, al-Mukhtasar and al-Muyassar of harming him."
       }
     }
   ],

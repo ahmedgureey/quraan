@@ -1,0 +1,1023 @@
+{
+  "surah": 10,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "010-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة يونس سورة مكية. تقرر صدق القرآن وأن الله وحده الخالق المدبر، وتردّ شبهات المشركين في الوحي والبعث والشفاعة، وتصف حال الإنسان يدعو الله في الضر وينساه بعد كشفه، وسرعة زوال الدنيا، وتقص خبر نوح وموسى وفرعون، وقوم يونس الذين نفعهم إيمانهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Yunus is a Makkan Surah. It affirms that the Quran is true and that Allah alone creates and governs, answers the polytheists' doubts about revelation, resurrection and intercession, describes how people call on Allah in hardship and forget Him once relieved, and how quickly this world passes. It tells of Nuh, of Musa and Pharaoh, and of the people of Yunus whose faith benefited them. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:1-6",
+          "location": "QuranEnc arabic_mokhtasar, entries 10:1-6",
+          "result": "verified",
+          "evidence": "These are verses of the wise Quran; wonder at revelation to a man among them; Allah created and governs; no intercession without His leave; return to Him."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:15-18",
+          "location": "Quran.com ar-tafsir-muyassar, entries 10:15-18",
+          "result": "verified",
+          "evidence": "Polytheists ask for a different Quran; the Messenger follows only revelation; they worship what neither harms nor benefits, claiming intercessors."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:12",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 10:12",
+          "result": "verified",
+          "evidence": "Man in harm calls on Allah in every posture, then when relieved goes on as if he never called."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "10:71-92",
+          "location": "QuranEnc arabic_mokhtasar, entries 10:71-92",
+          "result": "verified",
+          "evidence": "Story of Nuh, then messengers after him, then Musa and Harun sent to Pharaoh and his chiefs (shown up to 10:83)."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "10:98",
+          "location": "Quran.com ar-tafsir-muyassar, entry 10:98",
+          "result": "verified",
+          "evidence": "No town benefited from belief at the sight of punishment except the people of Yunus, whose sincere repentance lifted it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "All statements supported except \"how quickly this world passes\" (10:24), which is supported by the entries cited in 010-p03 (read) but not by the overview's own references. No change made."
+    },
+    {
+      "claimId": "010-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "belief",
+        "flags": [],
+        "verses": "3",
+        "title": {
+          "ar": "عبادة الله وحده الخالق المدبر",
+          "en": "Worshipping Allah alone, the Creator and Disposer"
+        },
+        "text": {
+          "ar": "ربكم الله الذي خلق السماوات والأرض ويدبر الأمر، لا شفيع إلا من بعد إذنه، فاعبدوه وتذكّروا.",
+          "en": "Your Lord is Allah, who created the heavens and the earth and governs all affairs; there is no intercessor except by His permission — so worship Him and take heed."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:3",
+          "location": "QuranEnc arabic_mokhtasar, entry 10:3",
+          "result": "verified",
+          "evidence": "Your Lord created the heavens and earth, alone decrees, no intercession except after His leave; worship Him alone; will you not take heed?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:3",
+          "location": "Quran.com ar-tafsir-muyassar, entry 10:3",
+          "result": "verified",
+          "evidence": "Same; worship Allah your Lord and devote worship to Him."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:3",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 10:3",
+          "result": "verified",
+          "evidence": "Explains His lordship and governance of all affairs."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 10:3).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "إن معبودكم بحق هو الله الذي أوجد السماوات والأرض ويدبر شؤون الكون، ولا يشفع أحد عنده إلا بعد أن يأذن له، فأفردوه بالعبادة واتعظوا.",
+            "en": "Allah, who brought the heavens and the earth into being and governs the affairs of the universe, is your true Lord; no one intercedes with Him except after He permits — so worship Him alone and take heed."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "010-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "14",
+        "title": {
+          "ar": "الاستخلاف في الأرض ابتلاء للعمل",
+          "en": "Made successors on earth, to be tested by our deeds"
+        },
+        "text": {
+          "ar": "جعل الله الناس خلائف في الأرض بعد الأمم المهلكة لينظر كيف يعملون خيرًا أو شرًا فيجازيهم.",
+          "en": "Allah made people successors on earth after the destroyed nations to see how they act, good or evil, and to repay them."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:14",
+          "location": "QuranEnc arabic_mokhtasar, entry 10:14",
+          "result": "verified",
+          "evidence": "O people, We made you successors of the destroyed nations to see whether you do good or evil."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:14",
+          "location": "Quran.com ar-tafsir-muyassar, entry 10:14",
+          "result": "verified",
+          "evidence": "Same, to repay you according to your deeds."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:14",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 10:14",
+          "result": "verified",
+          "evidence": "If you take lessons from those before you, you are saved; otherwise what befell them befalls you."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "010-c03",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "57-58",
+        "title": {
+          "ar": "الفرح بفضل الله ورحمته: القرآن موعظة وشفاء وهدى",
+          "en": "Rejoicing in the Quran: admonition, healing, guidance and mercy"
+        },
+        "text": {
+          "ar": "القرآن موعظة وشفاء لما في الصدور وهدى ورحمة للمؤمنين، وأُمر الناس أن يفرحوا بفضل الله ورحمته، فهو خير مما يجمعون.",
+          "en": "The Quran is admonition, healing for what is in hearts, guidance and mercy for believers; people are told to rejoice in Allah's bounty and mercy, which is better than what they amass."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:57-58",
+          "location": "QuranEnc arabic_mokhtasar, entries 10:57-58",
+          "result": "verified",
+          "evidence": "The Quran is admonition, healing for doubt, guidance and mercy for believers; Say, O Messenger: rejoice in Allah's bounty and mercy, the Quran, better than worldly goods."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:57-58",
+          "location": "Quran.com ar-tafsir-muyassar, entries 10:57-58",
+          "result": "verified",
+          "evidence": "Same; Say to all people: bounty and mercy are Islam and the Quran; let them rejoice; better than what they amass."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:57-58",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 10:57-58",
+          "result": "verified",
+          "evidence": "The Quran heals hearts; Allah commanded rejoicing in His bounty (Quran) and mercy (religion); this joy is praiseworthy."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Jussive conveyed through \"Say\" to the Messenger; explicit is defensible."
+      },
+      "context": {
+        "result": "qualification_missing",
+        "note": "The command reaches people through the Messenger (\"Say\"); the explanation did not state this (CONTENT_GUIDELINES §5 rule 5)."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "after": {
+          "type": "explicit_command",
+          "verses": "57-58",
+          "title": {
+            "ar": "الفرح بفضل الله ورحمته: القرآن موعظة وشفاء وهدى",
+            "en": "Rejoicing in the Quran: admonition, healing, guidance and mercy"
+          },
+          "text": {
+            "ar": "القرآن موعظة، وشفاء لأمراض القلوب، وهدى ورحمة للمؤمنين، وأُمر الرسول ﷺ أن يدعو الناس إلى الفرح بفضل الله ورحمته، فذلك خير من متاع الدنيا الذي يجمعونه.",
+            "en": "The Quran is admonition, healing for the ailments of hearts, guidance and mercy for believers; the Messenger ﷺ is told to call people to rejoice in Allah's bounty and mercy, which is better than the worldly goods they amass."
+          }
+        },
+        "action": "edited",
+        "problem": "Explanation said \"people are told to rejoice\" without stating that the instruction is conveyed through the Messenger ﷺ; Somali also added \"of the Quran\" not present in the Arabic master. Also: Arabic text repeated Quranic wording (4 shared words); reworded.",
+        "evidence": "al-Mukhtasar and al-Muyassar 10:58: \"Say, O Messenger, to the people…\".",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ]
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "010-c04",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "62-63",
+        "title": {
+          "ar": "أولياء الله هم المؤمنون المتقون",
+          "en": "Allah's allies are those with faith and piety"
+        },
+        "text": {
+          "ar": "أولياء الله لا خوف عليهم ولا هم يحزنون، وهم الذين آمنوا وكانوا يتقون بامتثال الأوامر واجتناب النواهي.",
+          "en": "Allah's allies have no fear and no grief; they are those who believe and are mindful of Him, doing what He commands and avoiding what He forbids."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:62-63",
+          "location": "QuranEnc arabic_mokhtasar, entries 10:62-63",
+          "result": "verified",
+          "evidence": "Allah's allies have no fear of the Resurrection's terrors nor grief; they are those who believe and fear Allah."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:62-63",
+          "location": "Quran.com ar-tafsir-muyassar, entries 10:62-63",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:62-63",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 10:62-63",
+          "result": "verified",
+          "evidence": "Every believer who is God-fearing is an ally of Allah."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description with promise; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 10:62-63).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "أولياء الله لا يلحقهم خوف ولا حزن، وهم الذين صدّقوا واتقوا الله بامتثال أوامره واجتناب نواهيه.",
+            "en": "Allah's allies have no fear and no grief; they are those who believe and are mindful of Him, doing what He commands and avoiding what He forbids."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "010-c05",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "99",
+        "title": {
+          "ar": "لا إكراه على الإيمان",
+          "en": "Faith is not brought about by compulsion"
+        },
+        "text": {
+          "ar": "لو شاء الله لآمن من في الأرض كلهم، وليس في وسع الرسول ﷺ أن يكره الناس على الإيمان.",
+          "en": "Had Allah willed, all on earth would have believed; it is not within the Messenger's ﷺ power to compel people to believe."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:99",
+          "location": "QuranEnc arabic_mokhtasar, entry 10:99",
+          "result": "verified",
+          "evidence": "Had your Lord willed all on earth would believe; you cannot compel people to believe; guidance is in Allah's hand."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:99",
+          "location": "Quran.com ar-tafsir-muyassar, entry 10:99",
+          "result": "verified",
+          "evidence": "Same; it is not in your power to compel people to faith."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:99",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 10:99",
+          "result": "verified",
+          "evidence": "Allah could inspire all with faith but His wisdom decreed otherwise; the Messenger cannot compel."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement to the Messenger; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 10:99).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "لو أراد الله لآمن أهل الأرض جميعًا، وليس في قدرة الرسول ﷺ أن يُجبر الناس على الإيمان.",
+            "en": "Had Allah wished, every inhabitant of the earth would have come to faith; the Messenger ﷺ has no power to force people into belief."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "010-c06",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "105",
+        "title": {
+          "ar": "إقامة الوجه للدين حنيفًا",
+          "en": "Standing upright in the religion, sincerely"
+        },
+        "text": {
+          "ar": "أُمر الرسول ﷺ أن يقيم وجهه للدين حنيفًا مستقيمًا عليه، وفي الميسر أن الخطاب للأمة كلها.",
+          "en": "The Messenger ﷺ is commanded to set his face firmly to the religion, turning from all else; al-Muyassar: this is addressed to the whole community."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:105",
+          "location": "QuranEnc arabic_mokhtasar, entry 10:105",
+          "result": "verified",
+          "evidence": "The Messenger reports he was commanded to stand firm on the true religion, inclining to it, and forbidden to be a polytheist."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:105",
+          "location": "Quran.com ar-tafsir-muyassar, entry 10:105",
+          "result": "verified",
+          "evidence": "Set yourself, O Messenger, firmly on Islam; addressed to him but directed to the whole community."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:105",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 10:105",
+          "result": "verified",
+          "evidence": "Make all deeds sincerely for Allah, turning from all else."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Command to the Messenger; explanation says so."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "010-p06"
+        ],
+        "note": "Both cite 10:105."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "010-c07",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "109",
+        "title": {
+          "ar": "اتباع الوحي والصبر",
+          "en": "Following revelation with patience"
+        },
+        "text": {
+          "ar": "أُمر الرسول ﷺ باتباع الوحي والعمل به، والصبر على الطاعة وعن المعصية وعلى أذى الناس، حتى يحكم الله.",
+          "en": "The Messenger ﷺ is commanded to follow and act on what is revealed to him, and to be patient in obedience, in avoiding sin and with people's harm, until Allah judges."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:109",
+          "location": "QuranEnc arabic_mokhtasar, entry 10:109",
+          "result": "verified",
+          "evidence": "Follow, O Messenger, what is revealed and act on it; be patient with harm and in conveying until Allah judges."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:109",
+          "location": "Quran.com ar-tafsir-muyassar, entry 10:109",
+          "result": "verified",
+          "evidence": "Follow the revelation; be patient in obedience, away from sin and with people's harm."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:109",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 10:109",
+          "result": "verified",
+          "evidence": "Follow revelation in knowledge, action and call; be patient until Allah judges."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Command to the Messenger; explanation says so."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "010-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "12",
+        "title": {
+          "ar": "التحذير من نسيان الله بعد كشف الضر",
+          "en": "Warning against forgetting Allah once hardship is lifted"
+        },
+        "text": {
+          "ar": "إذا مسّ الإنسان الضر دعا الله في كل أحواله، فلما كشفه مضى كأن لم يدعه، وفي هذا تحذير من الجحود.",
+          "en": "When harm touches a person they call on Allah in every state, but once it is removed they carry on as if they had never called; this warns against ingratitude."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:12",
+          "location": "QuranEnc arabic_mokhtasar, entry 10:12",
+          "result": "verified",
+          "evidence": "When harm befalls a person he calls on Us in every posture; when relieved he continues as if he never called."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:12",
+          "location": "Quran.com ar-tafsir-muyassar, entry 10:12",
+          "result": "verified",
+          "evidence": "Same; he forgets and leaves gratitude."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:12",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 10:12",
+          "result": "verified",
+          "evidence": "This describes human nature; turning away after relief is great injustice."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "010-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "23",
+        "title": {
+          "ar": "التحذير من البغي فإنه على أنفسكم",
+          "en": "Warning: your transgression rebounds on yourselves"
+        },
+        "text": {
+          "ar": "بعد أن ينجيهم الله يبغون في الأرض بغير الحق، فقيل للناس: إنما بغيكم على أنفسكم.",
+          "en": "After Allah rescues them, some transgress on earth unjustly; people are told that their transgression is only against themselves."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:23",
+          "location": "QuranEnc arabic_mokhtasar, entry 10:23",
+          "result": "verified",
+          "evidence": "After rescue they corrupt the earth; O people, the evil outcome of your transgression is on yourselves."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:23",
+          "location": "Quran.com ar-tafsir-muyassar, entry 10:23",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:23",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 10:23",
+          "result": "verified",
+          "evidence": "They forget the hardship and associate partners; this transgression returns on them."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement/warning; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 10:23).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "بعد أن ينجيهم الله يفسدون في الأرض ظلمًا وعدوانًا، فقيل للناس: إن عاقبة عدوانكم راجعة عليكم وحدكم.",
+            "en": "After Allah rescues them, some transgress on earth unjustly; people are told that their transgression is only against themselves."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "010-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "24",
+        "title": {
+          "ar": "التحذير من الاغترار بالدنيا الزائلة",
+          "en": "Warning against being deceived by this fleeting world"
+        },
+        "text": {
+          "ar": "مثل الحياة الدنيا كنبات أخرجه المطر فازدان، ثم أتاه أمر الله فجأة فصار حصيدًا، فهكذا تزول.",
+          "en": "The life of this world is like plants brought out by rain that flourish and then are suddenly destroyed — so it passes away."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:24",
+          "location": "QuranEnc arabic_mokhtasar, entry 10:24",
+          "result": "verified",
+          "evidence": "This world in its quick passing is like rain-fed vegetation that flourishes and is suddenly harvested."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:24",
+          "location": "Quran.com ar-tafsir-muyassar, entry 10:24",
+          "result": "verified",
+          "evidence": "Same parable; so worldly adornment perishes."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:24",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 10:24",
+          "result": "verified",
+          "evidence": "This parable fits the world: its pleasures bloom briefly then vanish."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Parable; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "010-p04",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "36",
+        "title": {
+          "ar": "التحذير من اتباع الظن",
+          "en": "Warning against following conjecture instead of knowledge"
+        },
+        "text": {
+          "ar": "أكثر المشركين لا يتبعون إلا ظنًا، والظن لا يغني من الحق شيئًا.",
+          "en": "Most of the polytheists follow only conjecture, and conjecture is of no use in place of truth."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:36",
+          "location": "QuranEnc arabic_mokhtasar, entry 10:36",
+          "result": "verified",
+          "evidence": "Most polytheists follow only illusion and doubt, which cannot replace knowledge."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:36",
+          "location": "Quran.com ar-tafsir-muyassar, entry 10:36",
+          "result": "verified",
+          "evidence": "They follow conjecture in taking idols as gods; it does not replace certainty."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:36",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 10:36",
+          "result": "verified",
+          "evidence": "They follow only conjecture, which avails nothing against truth."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 10:36).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "أكثر المشركين لا يتبعون إلا ظنًا، والظن لا يقوم مقام العلم بالحق ولا ينفع شيئًا.",
+            "en": "Most of the polytheists follow only conjecture, and conjecture is of no use in place of truth."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "010-p05",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "59",
+        "title": {
+          "ar": "التحذير من التحليل والتحريم بغير إذن الله",
+          "en": "Warning against declaring things lawful or unlawful without Allah's leave"
+        },
+        "text": {
+          "ar": "أنكر الله على من حرّم بعض رزقه وأحلّ بعضه بهواه، وذلك افتراء على الله.",
+          "en": "Allah rebukes those who forbid some of His provision and permit some by their own desire; that is inventing lies about Allah."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:59",
+          "location": "QuranEnc arabic_mokhtasar, entry 10:59",
+          "result": "verified",
+          "evidence": "Say to the polytheists: you made some provision lawful and some unlawful by desire; did Allah permit it, or do you invent lies?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:59",
+          "location": "Quran.com ar-tafsir-muyassar, entry 10:59",
+          "result": "verified",
+          "evidence": "Same rebuke."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:59",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 10:59",
+          "result": "verified",
+          "evidence": "Rebuke of polytheists who innovated forbidding what Allah made lawful."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Rhetorical rebuke; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "010-p06",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "105-106",
+        "title": {
+          "ar": "النهي عن دعاء غير الله",
+          "en": "Do not call on anything besides Allah"
+        },
+        "text": {
+          "ar": "نُهي الرسول ﷺ أن يكون من المشركين أو يدعو من دون الله ما لا ينفعه ولا يضره، وفي الميسر أن الخطاب للأمة كلها.",
+          "en": "The Messenger ﷺ is forbidden to be among those who associate partners or to call on what neither benefits nor harms; al-Muyassar: addressed to the whole community."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "10:106",
+          "location": "QuranEnc arabic_mokhtasar, entry 10:106",
+          "result": "verified",
+          "evidence": "Do not call, O Messenger, besides Allah on idols that neither benefit nor harm; if you did you would be among the wrongdoers."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "10:106",
+          "location": "Quran.com ar-tafsir-muyassar, entry 10:106",
+          "result": "verified",
+          "evidence": "Same; addressed to the Messenger but directed to the whole community."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "10:106",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 10:106",
+          "result": "verified",
+          "evidence": "If even the best of creation would be a wrongdoer by doing so, then others more so."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "10:105",
+          "location": "QuranEnc arabic_mokhtasar, entry 10:105",
+          "result": "verified",
+          "evidence": "He was forbidden to be among the polytheists."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Prohibition addressed to the Messenger; explanation says so."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "010-c06"
+        ],
+        "note": "Both cite 10:105."
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 10:106).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "نُهي الرسول ﷺ أن يكون من المشركين أو يدعو سوى الله ممن لا يجلب له نفعًا ولا يدفع عنه ضرًّا، وفي الميسر أن الخطاب للأمة كلها.",
+            "en": "The Messenger ﷺ is forbidden to be among those who associate partners or to call on what neither benefits nor harms; al-Muyassar: addressed to the whole community."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "Overview does not mention the challenge to produce a Surah like it (10:38) or the Children of Israel's crossing; minor.",
+    "sourceDifferences": [
+      {
+        "verses": "10:58",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "Bounty and mercy: the Quran (al-Mukhtasar); Islam and the Quran (al-Muyassar); bounty = Quran, mercy = religion and faith (al-Sa'di). Item stays general.",
+        "material": false
+      }
+    ],
+    "openQuestions": []
+  }
+}

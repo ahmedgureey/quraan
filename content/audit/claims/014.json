@@ -1,0 +1,741 @@
+{
+  "surah": 14,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "014-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة إبراهيم تبيّن أن الكتاب أُنزل ليخرج الناس من الظلمات إلى النور، وتذكّر بموسى وقومه وأن الشكر سبب لزيادة النعم، وبصراع الرسل مع أقوامهم، وتضرب مثل الكلمة الطيبة (كلمة التوحيد) بالشجرة الطيبة، وتذكر خطبة الشيطان يوم القيامة ودعوات إبراهيم لمكة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Ibrahim explains that the Book was sent to bring people out of darkness into light. It recalls Musa and his people and that gratitude increases blessings, the struggle of the messengers with their nations, the parable of the good word (the word of tawhid) as a good tree, Satan's speech on the Day of Judgement, and Ibrahim's prayers for Makkah. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "14:1",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:1",
+          "result": "verified",
+          "evidence": "The Quran was sent so the Messenger may bring people from disbelief and ignorance to faith and guidance."
+        },
+        {
+          "index": 1,
+          "sourceId": "mukhtasar",
+          "cited": "14:7",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:7",
+          "result": "verified",
+          "evidence": "Musa reminds his people: thank Allah and He increases you; deny and His punishment is severe."
+        },
+        {
+          "index": 2,
+          "sourceId": "muyassar",
+          "cited": "14:7",
+          "location": "Quran.com ar-tafsir-muyassar, entry 14:7",
+          "result": "verified",
+          "evidence": "Same announcement of increase for gratitude."
+        },
+        {
+          "index": 3,
+          "sourceId": "saadi",
+          "cited": "14:7",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 14:7",
+          "result": "verified",
+          "evidence": "Same; defines gratitude."
+        },
+        {
+          "index": 4,
+          "sourceId": "mukhtasar",
+          "cited": "14:24",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:24",
+          "result": "verified",
+          "evidence": "Parable of the word of tawhid as a good tree, the date palm."
+        },
+        {
+          "index": 5,
+          "sourceId": "muyassar",
+          "cited": "14:24",
+          "location": "Quran.com ar-tafsir-muyassar, entry 14:24",
+          "result": "verified",
+          "evidence": "Same parable."
+        },
+        {
+          "index": 6,
+          "sourceId": "saadi",
+          "cited": "14:24",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 14:24",
+          "result": "verified",
+          "evidence": "Good word is the testimony of tawhid, like the date palm."
+        },
+        {
+          "index": 7,
+          "sourceId": "mukhtasar",
+          "cited": "14:35",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:35",
+          "result": "verified",
+          "evidence": "Ibrahim prayed for Makkah's safety and to be kept from idols."
+        },
+        {
+          "index": 8,
+          "sourceId": "muyassar",
+          "cited": "14:35",
+          "location": "Quran.com ar-tafsir-muyassar, entry 14:35",
+          "result": "verified",
+          "evidence": "Same prayer after settling Isma'il and Hajar in Makkah."
+        },
+        {
+          "index": 9,
+          "sourceId": "saadi",
+          "cited": "14:35",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 14:35",
+          "result": "verified",
+          "evidence": "Ibrahim prayed for the sanctuary's safety; Allah answered."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 14:1).",
+        "changedFields": [
+          "text.ar",
+          "text.en",
+          "text.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "سورة إبراهيم تبيّن أن الكتاب أُنزل ليخرج الناس من الكفر والجهل والضلالة إلى الإيمان والعلم والهداية، وتذكّر بموسى وقومه وأن الشكر سبب لزيادة النعم، وبصراع الرسل مع أقوامهم، وتضرب مثل الكلمة الطيبة (كلمة التوحيد) بالشجرة الطيبة، وتذكر خطبة الشيطان يوم القيامة ودعوات إبراهيم لمكة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Ibrahim explains that the Book was sent to bring people out of disbelief, ignorance and misguidance into faith, knowledge and guidance. It recalls Musa and his people and that gratitude increases blessings, the struggle of the messengers with their nations, the parable of the good word (the word of tawhid) as a good tree, Satan's speech on the Day of Judgement, and Ibrahim's prayers for Makkah. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Messengers' struggle (14:12) and Satan's speech (14:22) are supported by entries cited for 014-c02 and 014-p02, not by overview references. No change needed."
+    },
+    {
+      "claimId": "014-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "7",
+        "title": {
+          "ar": "الشكر سبب زيادة النعم",
+          "en": "Gratitude increases blessings"
+        },
+        "text": {
+          "ar": "أعلن الله أنه إن شُكر على نعمه زاد منها، وإن جُحدت فإن عذابه شديد.",
+          "en": "Allah declared that if He is thanked for His blessings He will increase them, and if they are denied His punishment is severe."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "14:7",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:7",
+          "result": "verified",
+          "evidence": "Musa told them: your Lord announced that gratitude brings increase and denial brings severe punishment."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "14:7",
+          "location": "Quran.com ar-tafsir-muyassar, entry 14:7",
+          "result": "verified",
+          "evidence": "Same announcement conveyed by Musa."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "14:7",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 14:7",
+          "result": "verified",
+          "evidence": "Musa urged gratitude; defines gratitude as acknowledgement, praise and using blessings in Allah's pleasure."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Divine announcement conveyed by Musa; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "The explanation omits that Musa conveyed this to his people, but it accurately reports Allah's announcement; al-Sa'di explains gratitude in general terms."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "014-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "12",
+        "title": {
+          "ar": "التوكل على الله والصبر على الأذى",
+          "en": "Relying on Allah and enduring harm with patience"
+        },
+        "text": {
+          "ar": "قال الرسل: وما لنا ألا نتوكل على الله وقد هدانا سبلنا، ولنصبرنّ على ما آذيتمونا، وعلى الله وحده فليتوكل المتوكلون.",
+          "en": "The messengers said: why should we not rely on Allah when He has guided us? We will be patient with your harm; and on Allah alone let those who rely, rely."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "14:12",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:12",
+          "result": "verified",
+          "evidence": "Nothing prevents reliance on Allah; they will be patient with harm; believers must rely on Allah in all affairs."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "14:12",
+          "location": "Quran.com ar-tafsir-muyassar, entry 14:12",
+          "result": "verified",
+          "evidence": "How not rely on Allah who guided us; we will bear your harm; believers must rely on Him for victory."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "14:12",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 14:12",
+          "result": "verified",
+          "evidence": "Being on guidance requires full reliance; the messengers challenged their peoples by relying on Allah."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Words of the messengers; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (9 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 14:12).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "قال الرسل: أيّ مانع يحول بيننا وبين الاعتماد على الله وقد أرشدنا إلى أقوم الطرق؟ وسنتحمّل إيذاءكم لنا صابرين، وعلى الله وحده يجب أن يعتمد المؤمنون في أمورهم.",
+            "en": "The messengers said: what could stop us from relying on Allah when He has guided us to the most upright ways? We will bear your harm with patience; and on Allah alone the believers must rely in their affairs."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the Arabic and English text (quotes the messengers' words) reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "014-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "belief",
+        "flags": [],
+        "verses": "24-25",
+        "title": {
+          "ar": "الكلمة الطيبة كالشجرة الطيبة",
+          "en": "The good word like a good tree"
+        },
+        "text": {
+          "ar": "كلمة التوحيد «لا إله إلا الله» كشجرة طيبة هي النخلة، أصلها ثابت في الأرض وفرعها في السماء، تؤتي ثمرها كل حين.",
+          "en": "The word of tawhid — \"there is no god but Allah\" — is like a good tree, the date palm, firmly rooted with branches reaching the sky, giving its fruit constantly."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "14:24",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:24",
+          "result": "verified",
+          "evidence": "Allah likened the word of tawhid to a good tree, the date palm, rooted deep with branches high."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "14:24",
+          "location": "Quran.com ar-tafsir-muyassar, entry 14:24",
+          "result": "verified",
+          "evidence": "Same: the date palm, root firm, top reaching the sky."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "14:24",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 14:24",
+          "result": "verified",
+          "evidence": "Testimony of tawhid like the date palm, constantly beneficial."
+        },
+        {
+          "index": 3,
+          "sourceId": "muyassar",
+          "cited": "14:25",
+          "location": "Quran.com ar-tafsir-muyassar, entry 14:25",
+          "result": "verified",
+          "evidence": "It gives fruit every season; the tree of faith is rooted in the heart, its branches good deeds."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the Arabic text reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "014-c04",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "31",
+        "title": {
+          "ar": "إقامة الصلاة والإنفاق",
+          "en": "Establishing prayer and giving"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون بإقامة الصلاة، والإنفاق مما رزقهم الله سرًّا وعلانية، من قبل يوم لا بيع فيه ولا خلال.",
+          "en": "Believers are commanded to establish prayer and give from what Allah has provided, in secret and openly, before a Day with no trading and no friendship."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "14:31",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:31",
+          "result": "verified",
+          "evidence": "Say to the believers: perform prayer and spend obligatory and voluntary charity, secretly and openly, before a day of no ransom or friendship."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "14:31",
+          "location": "Quran.com ar-tafsir-muyassar, entry 14:31",
+          "result": "verified",
+          "evidence": "Say to My believing servants: pray and spend in good causes, obligatory and recommended, privately and openly."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "14:31",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 14:31",
+          "result": "verified",
+          "evidence": "A command to believers through the Prophet: pray, spend obligatory and recommended, before the Day."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "The jussive is the command to the believers, conveyed through \"Say\"; the explanation says \"believers are commanded\". Spending covers obligatory and voluntary per all three."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (6 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar and al-Muyassar 14:31).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "أُمر المؤمنون بإقامة الصلاة، والإنفاق مما رزقهم الله سرًّا وعلانية، قبل حلول يوم القيامة الذي لا ينفع فيه فداء ولا صداقة.",
+            "en": "Believers are commanded to establish prayer and give from what Allah has provided, in secret and openly, before the Day of Resurrection comes, when neither ransom nor friendship will be of any use."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the closing Arabic clause reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "014-c05",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "35-41",
+        "title": {
+          "ar": "دعاء إبراهيم: اجتناب الأصنام وإقامة الصلاة في الذرية",
+          "en": "Ibrahim's prayer: kept from idols, and prayer in one's offspring"
+        },
+        "text": {
+          "ar": "دعا إبراهيم ربه أن يجعل مكة بلدًا آمنًا، وأن يجنّبه وبنيه عبادة الأصنام، وأن يجعله وذريته مقيمي الصلاة.",
+          "en": "Ibrahim asked his Lord to make Makkah a safe land, to keep him and his sons away from worshipping idols, and to make him and his offspring establish prayer."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "14:35",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:35",
+          "result": "verified",
+          "evidence": "Ibrahim prayed for Makkah's safety and to keep him and his children from idols."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "14:35",
+          "location": "Quran.com ar-tafsir-muyassar, entry 14:35",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "14:35",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 14:35",
+          "result": "verified",
+          "evidence": "Same; explains his fear for his sons."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "14:40",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:40",
+          "result": "verified",
+          "evidence": "Ibrahim asked to be made one who establishes prayer, and his offspring too."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Supplications; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "014-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "18",
+        "title": {
+          "ar": "التحذير من ضياع الأعمال بلا إيمان",
+          "en": "Warning: deeds without faith are lost"
+        },
+        "text": {
+          "ar": "أعمال الكفار من البر كرماد اشتدت به الريح في يوم عاصف، لا يقدرون منها على شيء.",
+          "en": "The good deeds of disbelievers are like ashes blown by a strong wind on a stormy day; they gain nothing from them."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "14:18",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:18",
+          "result": "verified",
+          "evidence": "Disbelievers' good deeds like ashes scattered by a stormy wind; deeds not founded on faith."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "14:18",
+          "location": "Quran.com ar-tafsir-muyassar, entry 14:18",
+          "result": "verified",
+          "evidence": "Their good deeds like ashes; disbelief erased them."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "14:18",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 14:18",
+          "result": "verified",
+          "evidence": "Gives two views: their deeds for Allah vanish, or their efforts against the truth fail."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the Arabic text reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "014-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "22",
+        "title": {
+          "ar": "التحذير من اتباع الشيطان فإنه يتبرأ",
+          "en": "Warning: Satan will disown those who follow him"
+        },
+        "text": {
+          "ar": "يقول الشيطان يوم القيامة: إن الله وعدكم وعد الحق ووعدتكم فأخلفتكم، وما كان لي عليكم من سلطان، فلوموا أنفسكم.",
+          "en": "On the Day of Judgement Satan will say: Allah made you a true promise and I broke mine; I had no authority over you, so blame yourselves."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "14:22",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:22",
+          "result": "verified",
+          "evidence": "After judgement Iblis says Allah's promise was true, his was false; he had no power, only invited; blame yourselves."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "14:22",
+          "location": "Quran.com ar-tafsir-muyassar, entry 14:22",
+          "result": "verified",
+          "evidence": "Same; he disowns their making him a partner."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "14:22",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 14:22",
+          "result": "verified",
+          "evidence": "Satan disowns the people of the Fire; he had no proof, only invitation."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (6 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Muyassar 14:22).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "يقول الشيطان يوم القيامة: وعدكم الله وعدًا صادقًا فوفّى لكم به، ووعدتكم وعدًا باطلًا فلم أفِ به، ولم تكن لي قوة أقهركم بها على اتباعي، فلوموا أنفسكم.",
+            "en": "On the Day of Judgement Satan will say: Allah promised you truly and fulfilled it, while I promised you falsely and did not keep it; I had no power to force you to follow me, so blame yourselves."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the Arabic and English text (Satan's speech) reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "014-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "42",
+        "title": {
+          "ar": "الله ليس غافلًا عما يعمل الظالمون",
+          "en": "Warning: Allah is not unaware of what wrongdoers do"
+        },
+        "text": {
+          "ar": "ليس الله غافلًا عما يعمل الظالمون، وإنما يؤخرهم ليوم تشخص فيه الأبصار.",
+          "en": "Allah is not unaware of what the wrongdoers do; He only delays them to a Day when eyes will stare in terror."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "14:42",
+          "location": "QuranEnc arabic_mokhtasar, entry 14:42",
+          "result": "verified",
+          "evidence": "Do not think Allah unaware of the wrongdoers; He delays them to the Day eyes stare in terror."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "14:42",
+          "location": "Quran.com ar-tafsir-muyassar, entry 14:42",
+          "result": "verified",
+          "evidence": "Same; consolation for the Messenger."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "14:42",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 14:42",
+          "result": "verified",
+          "evidence": "Severe threat to wrongdoers, consolation for the wronged; respite is not a sign of good standing."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 14:42).",
+        "changedFields": [
+          "title.ar",
+          "explanation.ar",
+          "explanation.en"
+        ],
+        "after": {
+          "title": {
+            "ar": "الله لا يغفل عن أعمال الظالمين",
+            "en": "Warning: Allah is not unaware of what wrongdoers do"
+          },
+          "text": {
+            "ar": "لا يغفل الله عن أعمال الظالمين، بل هو عالم بها، وإنما يؤخر عقابهم إلى يوم القيامة الذي ترتفع فيه العيون من هول ما تراه.",
+            "en": "Allah is not unaware of what the wrongdoers do — He knows it fully; He only delays their punishment to the Day of Resurrection, when eyes will stare up in terror."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the closing Arabic clause reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "None material.",
+    "sourceDifferences": [
+      {
+        "verses": "14:18",
+        "sources": [
+          "saadi",
+          "mukhtasar"
+        ],
+        "difference": "Al-Sa'di gives two possible meanings of the deeds (good deeds for Allah, or efforts against the truth); al-Mukhtasar and al-Muyassar take the first. Item follows the first.",
+        "material": false
+      },
+      {
+        "verses": "14:12",
+        "sources": [
+          "mukhtasar",
+          "muyassar"
+        ],
+        "difference": "Reliance \"in all affairs\" (al-Mukhtasar) vs \"for victory\" (al-Muyassar).",
+        "material": false
+      }
+    ],
+    "openQuestions": [
+      "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of 014-c02, c03, c04, p01, p02, p03 reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    ]
+  }
+}

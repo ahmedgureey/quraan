@@ -1,0 +1,742 @@
+{
+  "surah": 59,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "059-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الحشر سورة مدنية. تذكر إجلاء بني النضير والعبرة فيه لأولي الأبصار، وحكم الفيء، وصفات المهاجرين والأنصار ومن جاء بعدهم، ووعود المنافقين الكاذبة، وتختم بالأمر بالتقوى ومحاسبة النفس وأسماء الله الحسنى. ولم تُلخَّص أحكام قسمة الفيء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Hashr is a Madinan Surah. It tells of the expulsion of Banu al-Nadir and its lesson for people of insight, the ruling on fay' (wealth gained without fighting), the qualities of the Emigrants, the Ansar and those who came after them, and the hypocrites' false promises. It closes with the command to piety and self-examination and with Allah's names. The rules for dividing fay' are not summarised. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "59:2",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:2",
+          "result": "verified",
+          "evidence": "Allah expelled Banu al-Nadir after they broke their covenant; their forts did not protect them; people of insight should take heed."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "59:2",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:2",
+          "result": "verified",
+          "evidence": "Banu al-Nadir expelled from around Madinah to Sham; terror cast into their hearts; people of sound insight told to take heed."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "59:2",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:2",
+          "result": "verified",
+          "evidence": "Their expulsion was a first gathering-out; forts could not avail them against Allah's decree; terror was cast into their hearts."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "59:9",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:9",
+          "result": "verified",
+          "evidence": "The Ansar love the emigrants, feel no envy over fay' given to them, prefer them despite need; whoever is saved from greed for wealth succeeds."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "59:9",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:9",
+          "result": "verified",
+          "evidence": "The Ansar love and support the emigrants and prefer them despite need; whoever is safe from miserliness succeeds."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "59:9",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:9",
+          "result": "verified",
+          "evidence": "Praises the Ansar: their love for the emigrants, absence of envy, and preferring others over themselves."
+        },
+        {
+          "index": 6,
+          "sourceId": "mukhtasar",
+          "cited": "59:18",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:18",
+          "result": "verified",
+          "evidence": "Believers: fear Allah and let each soul consider what good it sent ahead for Resurrection; Allah is aware of deeds."
+        },
+        {
+          "index": 7,
+          "sourceId": "muyassar",
+          "cited": "59:18",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:18",
+          "result": "verified",
+          "evidence": "Fear Allah; let every soul ponder deeds sent ahead for Resurrection; fear Allah in all you do and leave."
+        },
+        {
+          "index": 8,
+          "sourceId": "saadi",
+          "cited": "59:18",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:18",
+          "result": "verified",
+          "evidence": "Allah commands piety in private and public in every state; the verse is a basis for self-accounting."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "59:22-24",
+          "finding": "Confirms the closing verses list Allah's names and attributes, supporting the overview statement."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "59:6, 59:8",
+          "finding": "Confirms fay' of Banu al-Nadir taken without fighting and a share for poor emigrants."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "059-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "obligation",
+        "flags": [],
+        "verses": "18",
+        "title": {
+          "ar": "التقوى ومحاسبة النفس",
+          "en": "Piety and examining what one has sent ahead"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون بتقوى الله، وأن تنظر كل نفس ما قدمت ليوم القيامة، وقال السعدي: لزوم تقواه سرًا وعلانية في جميع الأحوال.",
+          "en": "Believers are commanded to fear Allah and that every soul look at what it has sent ahead for the Day of Resurrection. al-Sa'di: holding to piety in private and in public, in every state."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "59:18",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:18",
+          "result": "verified",
+          "evidence": "Believers: fear Allah and let each soul consider what good it sent ahead for Resurrection; Allah is aware of deeds."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "59:18",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:18",
+          "result": "verified",
+          "evidence": "Fear Allah; let every soul ponder deeds sent ahead for Resurrection; fear Allah in all you do and leave."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "59:18",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:18",
+          "result": "verified",
+          "evidence": "Allah commands piety in private and public in every state; the verse is a basis for self-accounting."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "059-c02",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "obligation",
+        "flags": [],
+        "verses": "7",
+        "title": {
+          "ar": "الأخذ بما آتى الرسول والانتهاء عما نهى",
+          "en": "Taking what the Messenger gives and refraining from what he forbids"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون أن يأخذوا ما آتاهم الرسول وينتهوا عما نهاهم عنه ويتقوا الله، وخصه المختصر بأموال الفيء، وقال الميسر: الآية أصل في وجوب العمل بالسنة، وقال السعدي: هذا شامل لأصول الدين وفروعه.",
+          "en": "Believers are commanded to take what the Messenger gives them, refrain from what he forbids and fear Allah. al-Mukhtasar limits it to fay' wealth; al-Muyassar: the verse is a basis for the obligation to follow the Sunnah; al-Sa'di: it covers the foundations and branches of religion."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "59:7",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:7",
+          "result": "verified",
+          "evidence": "Fay' allotted to listed groups so wealth does not circulate only among the rich; take what the Messenger gives of fay' wealth, refrain from what he forbids."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "59:7",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:7",
+          "result": "verified",
+          "evidence": "Fay' allotment; take whatever wealth or law the Messenger gives and refrain from what he forbids; a basis for the obligation to follow the Sunnah."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "59:7",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:7",
+          "result": "verified",
+          "evidence": "Fay' divided into five shares; the command to take what the Messenger brings covers the foundations and branches of religion."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "saadi",
+          "entry": "59:7 (read to 6000 chars)",
+          "finding": "Confirms the key phrase that the command covers the foundations and branches of religion."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Scope difference (fay' wealth vs Sunnah in general) is attributed per source; not merged."
+    },
+    {
+      "claimId": "059-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "moral_lesson",
+        "flags": [],
+        "verses": "9",
+        "title": {
+          "ar": "الإيثار والوقاية من الشح",
+          "en": "Preferring others and being saved from greed"
+        },
+        "text": {
+          "ar": "مُدح الأنصار بمحبة المهاجرين وإيثارهم على أنفسهم ولو كان بهم حاجة، ومن يُوقَ شح نفسه فأولئك هم المفلحون، قال المختصر: الحرص على المال، وقال الميسر: البخل.",
+          "en": "The Ansar are praised for loving those who emigrated to them and preferring them over themselves even when in need; whoever is saved from his own greed is successful. al-Mukhtasar: greed for wealth; al-Muyassar: miserliness."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "59:9",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:9",
+          "result": "verified",
+          "evidence": "The Ansar love the emigrants, feel no envy over fay' given to them, prefer them despite need; whoever is saved from greed for wealth succeeds."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "59:9",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:9",
+          "result": "verified",
+          "evidence": "The Ansar love and support the emigrants and prefer them despite need; whoever is safe from miserliness succeeds."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "59:9",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:9",
+          "result": "verified",
+          "evidence": "Praises the Ansar: their love for the emigrants, absence of envy, and preferring others over themselves."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (7 and 5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar and al-Muyassar 59:9).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en"
+        ],
+        "after": {
+          "text": {
+            "ar": "مُدح الأنصار بمحبة المهاجرين وتقديمهم على أنفسهم مع ما بهم من فقر وحاجة، ومن سلّمه الله من شح نفسه فهو من الفائزين، قال المختصر: أي حرصها على المال، وقال الميسر: البخل.",
+            "en": "The Ansar are praised for loving those who emigrated to them and putting them before themselves despite their own poverty and need; whoever Allah protects from his soul's greed is among the successful. al-Mukhtasar: greed for wealth; al-Muyassar: miserliness."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "059-c04",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "10",
+        "title": {
+          "ar": "الدعاء للسابقين وسلامة القلب",
+          "en": "Praying for earlier believers and a heart free of rancour"
+        },
+        "text": {
+          "ar": "مُدح الذين جاؤوا من بعد المهاجرين والأنصار بأنهم يدعون الله أن يغفر لهم ولإخوانهم الذين سبقوهم بالإيمان، وألا يجعل في قلوبهم غلًّا لأحد من المؤمنين.",
+          "en": "Those who came after the Emigrants and the Ansar are praised for asking Allah to forgive them and their brothers who preceded them in faith, and not to put rancour in their hearts towards any believer."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "59:10",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:10",
+          "result": "verified",
+          "evidence": "Those who came after pray for forgiveness for themselves and earlier brothers in faith, and that no rancour be in their hearts toward believers."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "59:10",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:10",
+          "result": "verified",
+          "evidence": "Same supplication; the verse shows a Muslim should speak well of predecessors, pray for them and love the Companions."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "59:10",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:10",
+          "result": "verified",
+          "evidence": "Later believers follow the Emigrants and Ansar and pray for all believers; negating rancour implies love among believers."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "059-c05",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "21",
+        "title": {
+          "ar": "تدبر القرآن",
+          "en": "Reflecting on the Qur'an"
+        },
+        "text": {
+          "ar": "لو أُنزل القرآن على جبل لرأيته خاشعًا متصدعًا من خشية الله، وقال الميسر: في الآية حث على تدبر القرآن وتفهم معانيه.",
+          "en": "Had the Qur'an been sent down on a mountain, it would have humbled itself and split apart in awe of Allah. al-Muyassar: the verse urges reflection on the Qur'an and understanding its meanings."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "59:21",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:21",
+          "result": "verified",
+          "evidence": "Had the Qur'an been sent on a mountain it would be humbled and split from fear of Allah; parables given so people reflect."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "59:21",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:21",
+          "result": "verified",
+          "evidence": "Same image; the verse urges reflection on the Qur'an, understanding its meanings and acting on it."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "59:21",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:21",
+          "result": "verified",
+          "evidence": "The Qur'an's admonitions are the greatest; parables are given so people reflect on and ponder His verses."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "059-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": "prohibition",
+        "flags": [],
+        "verses": "19",
+        "title": {
+          "ar": "النهي عن نسيان الله",
+          "en": "Do not be like those who forgot Allah"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون أن يكونوا كالذين نسوا الله بترك أمره فأنساهم أنفسهم، أولئك هم الفاسقون.",
+          "en": "Believers are forbidden to be like those who forgot Allah by abandoning His command, so He made them forget themselves; they are the defiantly disobedient."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "59:19",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:19",
+          "result": "verified",
+          "evidence": "Do not be like those who forgot Allah by abandoning His command; He made them forget themselves; they are rebellious."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "59:19",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:19",
+          "result": "verified",
+          "evidence": "Believers: do not be like those who neglected Allah's right; He made them forget their own good; they are defiantly disobedient."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "59:19",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:19",
+          "result": "verified",
+          "evidence": "Deprivation is to resemble those who forgot Allah; He made them forget their own interests; they are the fasiqun."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "059-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "2-4",
+        "title": {
+          "ar": "التحذير من مشاقة الله ورسوله",
+          "en": "Warning against opposing Allah and His Messenger"
+        },
+        "text": {
+          "ar": "ما حل ببني النضير كان لمشاقتهم الله ورسوله، ومن يشاقّ الله فإن الله شديد العقاب، وأُمر أولو الأبصار بالاعتبار.",
+          "en": "What befell Banu al-Nadir came from their opposing Allah and His Messenger; whoever opposes Allah, Allah is severe in punishment. People of insight are told to take heed."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "59:2",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:2",
+          "result": "verified",
+          "evidence": "Allah expelled Banu al-Nadir after they broke their covenant; their forts did not protect them; people of insight should take heed."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "59:2",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:2",
+          "result": "verified",
+          "evidence": "Banu al-Nadir expelled from around Madinah to Sham; terror cast into their hearts; people of sound insight told to take heed."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "59:2",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:2",
+          "result": "verified",
+          "evidence": "Their expulsion was a first gathering-out; forts could not avail them against Allah's decree; terror was cast into their hearts."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "59:4",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:4",
+          "result": "verified",
+          "evidence": "This befell them because they opposed Allah and His Messenger through disbelief and breaking covenants; Allah is severe in punishment."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "59:4",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:4",
+          "result": "verified",
+          "evidence": "Because they opposed Allah's and His Messenger's command most severely and fought them; Allah is severe in punishment."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "59:4",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:4",
+          "result": "verified",
+          "evidence": "Because they opposed and fought Allah and His Messenger; this is His way with whoever opposes Him."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "qualification_missing",
+        "note": "context_sensitive item omitted the reason al-Mukhtasar gives (disbelief and breaking covenants) for what befell Banu al-Nadir."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Historical context required by the context_sensitive flag (covenant-breaking) was missing. Also: Arabic text repeated Quranic wording (7 shared words); reworded.",
+        "evidence": "al-Mukhtasar 59:2 and 59:4 state they were expelled after breaking their covenant and that the punishment came from disbelief and covenant-breaking.",
+        "changedFields": [
+          "explanation",
+          "explanation.ar",
+          "explanation.en"
+        ],
+        "after": {
+          "type": "derived_warning",
+          "verses": "2-4",
+          "title": {
+            "ar": "التحذير من مشاقة الله ورسوله",
+            "en": "Warning against opposing Allah and His Messenger"
+          },
+          "text": {
+            "ar": "ما حل ببني النضير كان لمشاقتهم الله ورسوله، وقال المختصر: بكفرهم ونقضهم للعهود، ومن يعادِ الله ويخالف أمره فعقوبة الله له شديدة، وأُمر أولو الأبصار بالاعتبار.",
+            "en": "What befell Banu al-Nadir came from their opposing Allah and His Messenger — al-Mukhtasar: through their disbelief and their breaking of covenants; Allah's punishment of whoever opposes Him is severe. People of insight are told to take heed."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "059-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "11-16",
+        "title": {
+          "ar": "التحذير من الوعود الكاذبة",
+          "en": "Warning against false promises"
+        },
+        "text": {
+          "ar": "وعد المنافقون إخوانهم وعودًا كاذبة، كمثل الشيطان يغري الإنسان بالكفر ثم يتبرأ منه.",
+          "en": "The hypocrites made false promises to their allies, like Satan who tempts a person to disbelieve and then disowns him."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "59:11",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:11",
+          "result": "verified",
+          "evidence": "Hypocrites promised the Jews to leave or fight with them; Allah testifies they are liars."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "59:11",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:11",
+          "result": "verified",
+          "evidence": "Hypocrites promised Banu al-Nadir support; Allah testifies they lie in what they promised."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "59:11",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:11",
+          "result": "verified",
+          "evidence": "Allah wonders at hypocrites who lured their allies among the People of the Book with false promises of support."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "59:16",
+          "location": "QuranEnc arabic_mokhtasar, entry 59:16",
+          "result": "partially_verified",
+          "evidence": "The Jews' likeness in listening to the hypocrites is Satan tempting man to disbelieve, then disowning him."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "59:16",
+          "location": "Quran.com ar-tafsir-muyassar, entry 59:16",
+          "result": "verified",
+          "evidence": "The hypocrites luring the Jews to fight are like Satan who adorned disbelief to man, then disowned him."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "59:16",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 59:16",
+          "result": "verified",
+          "evidence": "The hypocrites who deceived their allies are like Satan who invites to disbelief and then disowns his follower."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "al-Mukhtasar 59:16 applies the Satan parable to the Jews listening to the hypocrites, not to the hypocrites; the item's reading follows al-Muyassar and al-Sa'di. Difference already recorded in the item note."
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "None significant.",
+    "sourceDifferences": [
+      {
+        "verses": "59:7",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "al-Mukhtasar limits \"what the Messenger gives\" to fay' wealth; al-Muyassar and al-Sa'di extend it to the whole Sunnah/religion. Attributed separately in 059-c02.",
+        "material": false
+      },
+      {
+        "verses": "59:16",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "al-Mukhtasar likens the Jews (listening to hypocrites) to Satan's victim; al-Muyassar and al-Sa'di liken the hypocrites to Satan. Item names no group.",
+        "material": false
+      }
+    ],
+    "openQuestions": [
+      "Verse wording (§13): the Arabic of 059-c03 reuses Quranic phrases with small changes; not edited in this audit (only direct quotations and all-verse explanations were rewritten). Decide project-wide whether such phrasing is acceptable."
+    ]
+  }
+}

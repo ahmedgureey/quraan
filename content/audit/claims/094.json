@@ -1,0 +1,253 @@
+{
+  "surah": 94,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "094-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الشرح سورة مكية. تذكّر النبي ﷺ بنعم الله عليه من شرح صدره ووضع الحمل عنه ورفع ذكره، وتبشره بأن الفرج يصحب الضيق، وتأمره إذا فرغ من أعماله أن يجتهد في العبادة، ويجعل رغبته إلى الله وحده. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Ash-Sharh is a Makkan Surah. It reminds the Prophet ﷺ of Allah's favours: his breast opened, his burden removed and his mention raised. It promises that relief comes with hardship, and tells him that when he is free of his work he should strive in worship and turn to Allah alone. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "94:5-6",
+          "location": "QuranEnc arabic_mokhtasar, entries 94:5-6",
+          "result": "verified",
+          "evidence": "With hardship come ease and relief; knowing this, do not let your people's harm frighten you or stop your call to Allah."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "94:5",
+          "location": "Quran.com ar-tafsir-muyassar, entry 94:5",
+          "result": "verified",
+          "evidence": "Block covering 5-6: do not let enemies' harm turn you from conveying the message; with distress comes relief, repeated."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "94:5-6",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 94:5-6",
+          "result": "verified",
+          "evidence": "Great good news: whenever hardship exists ease accompanies it; one hardship cannot overcome two eases; applies to every hardship."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "94:7-8",
+          "location": "QuranEnc arabic_mokhtasar, entries 94:7-8",
+          "result": "verified",
+          "evidence": "When you finish your work, strive in worshipping your Lord, and direct your desire and aim to Allah alone."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "94:7",
+          "location": "Quran.com ar-tafsir-muyassar, entry 94:7",
+          "result": "verified",
+          "evidence": "Block covering 7-8: when free of worldly affairs, strive in worship and desire what is with your Lord alone."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "94:7-8",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 94:7-8",
+          "result": "verified",
+          "evidence": "Allah commanded His Messenger primarily and believers by extension to strive in worship and supplication when free; do not be among those who turn to play; second view mentioned."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "94:1-4",
+          "finding": "Breast opened to receive revelation, burden of past sins removed, his mention raised (adhan, iqamah)."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "The Makkan/Madinan label is file metadata and was not checked against the cited entries."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "Overview statements on the opened breast, removed burden and raised mention (94:1-4) were not covered by any cited entry.",
+        "evidence": "Read al-Mukhtasar 94:1-4; the entries state these points.",
+        "changedFields": [
+          "overview.references"
+        ],
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة الشرح سورة مكية. تذكّر النبي ﷺ بنعم الله عليه من شرح صدره ووضع الحمل عنه ورفع ذكره، وتبشره بأن الفرج يصحب الضيق، وتأمره إذا فرغ من أعماله أن يجتهد في العبادة، ويجعل رغبته إلى الله وحده. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Ash-Sharh is a Makkan Surah. It reminds the Prophet ﷺ of Allah's favours: his breast opened, his burden removed and his mention raised. It promises that relief comes with hardship, and tells him that when he is free of his work he should strive in worship and turn to Allah alone. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "The favours in 94:1-4 had no cited entry; reference added."
+    },
+    {
+      "claimId": "094-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "belief",
+        "flags": [],
+        "verses": "5-6",
+        "title": {
+          "ar": "الفرج يصحب الضيق",
+          "en": "Relief accompanies hardship"
+        },
+        "text": {
+          "ar": "مع الشدة والضيق سهولة وفرج، وقال المختصر: إذا علمت ذلك فلا يهولنك أذى قومك ولا يصدنك عن الدعوة، وقال السعدي: بشارة عظيمة أنه كلما وجد عسر فإن اليسر يقارنه ويصاحبه.",
+          "en": "With difficulty and distress come ease and relief. al-Mukhtasar: once you know this, do not let your people's harm frighten you or turn you from calling to Allah; al-Sa'di: great good news, for whenever there is hardship, ease accompanies it."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "94:5-6",
+          "location": "QuranEnc arabic_mokhtasar, entries 94:5-6",
+          "result": "verified",
+          "evidence": "With hardship come ease and relief; knowing this, do not let your people's harm frighten you or stop your call to Allah."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "94:5",
+          "location": "Quran.com ar-tafsir-muyassar, entry 94:5",
+          "result": "verified",
+          "evidence": "Block covering 5-6: do not let enemies' harm turn you from conveying the message; with distress comes relief, repeated."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "94:5-6",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 94:5-6",
+          "result": "verified",
+          "evidence": "Great good news: whenever hardship exists ease accompanies it; one hardship cannot overcome two eases; applies to every hardship."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived: a promise, addressed first to the Prophet ﷺ; nature belief acceptable."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "094-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "7-8",
+        "title": {
+          "ar": "الاجتهاد في العبادة والرغبة إلى الله وحده",
+          "en": "Striving in worship and turning to Allah alone"
+        },
+        "text": {
+          "ar": "أُمر النبي ﷺ إذا فرغ من أعماله أن يجتهد في عبادة ربه، ويجعل رغبته إلى الله وحده، وقال السعدي: أمر الله رسوله أصلًا والمؤمنين تبعًا، ولا تكن ممن إذا تفرغوا لعبوا وأعرضوا عن ذكر ربهم.",
+          "en": "The Prophet ﷺ is told that when he is free of his work he should strive in worshipping his Lord and turn his hopes to Allah alone. al-Sa'di: Allah commanded His Messenger first and the believers after him; do not be like those who, when free, turn to play and away from remembering their Lord."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "94:7-8",
+          "location": "QuranEnc arabic_mokhtasar, entries 94:7-8",
+          "result": "verified",
+          "evidence": "When you finish your work, strive in worshipping your Lord, and direct your desire and aim to Allah alone."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "94:7",
+          "location": "Quran.com ar-tafsir-muyassar, entry 94:7",
+          "result": "verified",
+          "evidence": "Block covering 7-8: when free of worldly affairs, strive in worship and desire what is with your Lord alone."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "94:7-8",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 94:7-8",
+          "result": "verified",
+          "evidence": "Allah commanded His Messenger primarily and believers by extension to strive in worship and supplication when free; do not be among those who turn to play; second view mentioned."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived; the explanation states it is addressed to the Prophet ﷺ and that al-Sa'di extends it to believers."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "al-Sa'di records a second view (strive in supplication after prayer); not drafted, acceptable."
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "None material once 94:1-4 is referenced.",
+    "sourceDifferences": [
+      {
+        "verses": "94:7",
+        "sources": [
+          "saadi",
+          "mukhtasar"
+        ],
+        "difference": "al-Sa'di also reports the view that it means supplication after finishing the prayer; al-Mukhtasar gives only the general meaning.",
+        "material": false
+      }
+    ],
+    "openQuestions": []
+  }
+}

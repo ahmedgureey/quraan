@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 60,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -169,7 +169,7 @@
       "id": "030-c01",
       "order": 1,
       "type": "explicit_command",
-      "nature": "recommendation",
+      "nature": null,
       "title": {
         "so": "Tasbiixa Alle subax iyo fiidba",
         "ar": "تسبيح الله في أطراف النهار",
@@ -273,7 +273,7 @@
         "flags": [
           "disputed"
         ],
-        "notes": "AI research note (unreviewed): explicit (al-Sa'di: \"a command to the servants\"). al-Mukhtasar links the four times to the five prayers; al-Muyassar reads it as general glorification. al-Muyassar has no 30:18 header. Grade left to the scholar."
+        "notes": "AI research note (unreviewed): explicit (al-Sa'di: \"a command to the servants\"). al-Mukhtasar links the four times to the five prayers; al-Muyassar reads it as general glorification. al-Muyassar has no 30:18 header. Grade left to the scholar. | Phase 11 AI audit 2026-12-18: nature changed from recommendation to null; al-Sa'di 30:17 says the command covers both the obligatory (five prayers) and the recommended."
       }
     },
     {
@@ -511,7 +511,7 @@
       "id": "030-c05",
       "order": 5,
       "type": "explicit_command",
-      "nature": "obligation",
+      "nature": null,
       "title": {
         "so": "Xaqa qaraabada, miskiinka iyo socotada",
         "ar": "إعطاء القريب والمسكين وابن السبيل حقهم",
@@ -583,7 +583,7 @@
         "flags": [
           "legal_ruling"
         ],
-        "notes": "AI research note (unreviewed): explicit. al-Sa'di: the due that the Law made obligatory or encouraged; al-Muyassar mentions zakat and charity. The legal extent is left to the scholar."
+        "notes": "AI research note (unreviewed): explicit. al-Sa'di: the due that the Law made obligatory or encouraged; al-Muyassar mentions zakat and charity. The legal extent is left to the scholar. | Phase 11 AI audit 2026-12-18: nature changed from obligation to null; al-Sa'di 30:38 says the due is partly obligatory and partly encouraged."
       }
     },
     {

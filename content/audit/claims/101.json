@@ -1,0 +1,275 @@
+{
+  "surah": 101,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "101-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة القارعة سورة مكية. تصف الساعة التي تقرع القلوب بأهوالها، حين يكون الناس كالفراش المتفرق والجبال كالصوف المنفوش، وتبين أن من رجحت حسناته في عيشة مرضية، ومن رجحت سيئاته فمأواه نار شديدة الحرارة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Qari'ah is a Makkan Surah. It describes the Hour that strikes hearts with its terror, when people are like scattered moths and mountains like carded wool. Whoever's good deeds outweigh his bad will have a pleasing life, and whoever's bad deeds outweigh his good will have an intensely hot Fire as his abode. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "101:6-7",
+          "location": "QuranEnc arabic_mokhtasar, entries 101:6-7",
+          "result": "verified",
+          "evidence": "Whoever's good deeds outweigh bad deeds has a pleasing life in Paradise."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "101:6",
+          "location": "Quran.com ar-tafsir-muyassar, entry 101:6",
+          "result": "verified",
+          "evidence": "Block covering 6-7: whoever's scales of good are heavy has a pleasing life in Paradise."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "101:6-7",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 101:6-7",
+          "result": "verified",
+          "evidence": "Good deeds outweigh bad; he is in a pleasing life in the Gardens of bliss."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "101:8-9",
+          "location": "QuranEnc arabic_mokhtasar, entries 101:8-9",
+          "result": "verified",
+          "evidence": "Whoever's bad deeds outweigh good deeds: his home and abode on the Day of Resurrection is Hell."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "101:8",
+          "location": "Quran.com ar-tafsir-muyassar, entry 101:8",
+          "result": "verified",
+          "evidence": "Block covering 8-9: whoever's good is light and evil heavy, his refuge is Hell."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "101:8-9",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 101:8-9",
+          "result": "verified",
+          "evidence": "He has no good deeds to stand against his bad; his abode is the Fire called al-Hawiyah; a second reading is mentioned."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "101:1-5, 101:10-11",
+          "finding": "The Hour striking hearts with terror; people like scattered moths, mountains like carded wool; 101:11: an intensely hot Fire."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "The Makkan/Madinan label is file metadata and was not checked against the cited entries."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "Overview statements on the Hour, moths and mountains (101:1-5) and the intensely hot Fire (101:11) were not covered by any cited entry.",
+        "evidence": "Read al-Mukhtasar 101:1-5 and 101:10-11; the entries state these points.",
+        "changedFields": [
+          "overview.references"
+        ],
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة القارعة سورة مكية. تصف الساعة التي تقرع القلوب بأهوالها، حين يكون الناس كالفراش المتفرق والجبال كالصوف المنفوش، وتبين أن من رجحت حسناته في عيشة مرضية، ومن رجحت سيئاته فمأواه نار شديدة الحرارة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-Qari'ah is a Makkan Surah. It describes the Hour that strikes hearts with its terror, when people are like scattered moths and mountains like carded wool. Whoever's good deeds outweigh his bad will have a pleasing life, and whoever's bad deeds outweigh his good will have an intensely hot Fire as his abode. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Added al-Mukhtasar 101:1-5 and widened al-Mukhtasar 101:8-9 to 101:8-11."
+    },
+    {
+      "claimId": "101-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "6-7",
+        "title": {
+          "ar": "ترجيح الحسنات في الميزان",
+          "en": "Good deeds that weigh heavy in the balance"
+        },
+        "text": {
+          "ar": "من رجحت أعماله الصالحة على أعماله السيئة فهو في عيشة مرضية في الجنة، وقال السعدي: رجحت حسناته على سيئاته.",
+          "en": "Whoever's good deeds outweigh his bad deeds will be in a pleasing life in Paradise. al-Sa'di: his good deeds outweigh his bad ones."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "101:6-7",
+          "location": "QuranEnc arabic_mokhtasar, entries 101:6-7",
+          "result": "verified",
+          "evidence": "Whoever's good deeds outweigh bad deeds has a pleasing life in Paradise."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "101:6",
+          "location": "Quran.com ar-tafsir-muyassar, entry 101:6",
+          "result": "verified",
+          "evidence": "Block covering 6-7: whoever's scales of good are heavy has a pleasing life in Paradise."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "101:6-7",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 101:6-7",
+          "result": "verified",
+          "evidence": "Good deeds outweigh bad; he is in a pleasing life in the Gardens of bliss."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived from a description of the Hereafter."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "101-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "8-9",
+        "title": {
+          "ar": "التحذير من رجحان السيئات",
+          "en": "Warning against bad deeds outweighing good"
+        },
+        "text": {
+          "ar": "من رجحت أعماله السيئة على الصالحة فمسكنه ومستقره جهنم، وهي نار شديدة الحرارة، وقال السعدي: من لم تكن له حسنات تقاوم سيئاته.",
+          "en": "Whoever's bad deeds outweigh his good deeds will have Hell as his home and resting place, an intensely hot Fire. al-Sa'di: one with no good deeds to stand against his bad ones."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "101:8-9",
+          "location": "QuranEnc arabic_mokhtasar, entries 101:8-9",
+          "result": "partially_verified",
+          "evidence": "States Hell as home for one whose bad outweighs good; \"intensely hot Fire\" is not in 101:8-9 but in al-Mukhtasar 101:11."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "101:8",
+          "location": "Quran.com ar-tafsir-muyassar, entry 101:8",
+          "result": "verified",
+          "evidence": "Block covering 8-9: whoever's good is light and evil heavy, his refuge is Hell."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "101:8-9",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 101:8-9",
+          "result": "verified",
+          "evidence": "He has no good deeds to stand against his bad; his abode is the Fire called al-Hawiyah; a second reading is mentioned."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "101:10-11",
+          "finding": "It is a Fire of intense heat."
+        },
+        {
+          "sourceId": "saadi",
+          "entry": "101:11",
+          "finding": "Intensely hot Fire, its heat exceeding worldly fire."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "incorrect_reference",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "\"An intensely hot Fire\" comes from 101:11, outside the cited verses 8-9.",
+        "evidence": "al-Mukhtasar 101:11 and al-Sa'di 101:11 describe a Fire of intense heat.",
+        "changedFields": [
+          "verses",
+          "references[0]",
+          "verification.notes"
+        ],
+        "after": {
+          "type": "derived_warning",
+          "verses": "8-11",
+          "title": {
+            "ar": "التحذير من رجحان السيئات",
+            "en": "Warning against bad deeds outweighing good"
+          },
+          "text": {
+            "ar": "من رجحت أعماله السيئة على الصالحة فمسكنه ومستقره جهنم، وهي نار شديدة الحرارة، وقال السعدي: من لم تكن له حسنات تقاوم سيئاته.",
+            "en": "Whoever's bad deeds outweigh his good deeds will have Hell as his home and resting place, an intensely hot Fire. al-Sa'di: one with no good deeds to stand against his bad ones."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "",
+    "sourceDifferences": [],
+    "openQuestions": []
+  }
+}

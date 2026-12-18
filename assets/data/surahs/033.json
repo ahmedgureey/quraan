@@ -9,7 +9,7 @@
   },
   "revelation": "madani",
   "ayahCount": 73,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -239,6 +239,38 @@
           "sourceId": "mukhtasar",
           "surah": 33,
           "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/33 (verse 33:2; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 33,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/33:2/tafsirs/ar-tafsir-muyassar (verse 33:2; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 33,
+          "verses": {
             "from": 3,
             "to": 3
           },
@@ -287,7 +319,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit; addressed to the Prophet ﷺ and extended to the believers by al-Mukhtasar and al-Muyassar (33:1)."
+        "notes": "AI research note (unreviewed): explicit; addressed to the Prophet ﷺ and extended to the believers by al-Mukhtasar and al-Muyassar (33:1). | Phase 11 AI audit 2026-12-18: added al-Mukhtasar and al-Muyassar 33:2 references (follow the revelation), which the explanation relies on but were not cited."
       }
     },
     {
@@ -378,9 +410,9 @@
         "en": "Keeping one's covenant with Allah"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa lagu ammaanay inay ka soo baxeen ballankii ay Alle la galeen oo aanay beddelin, iyagoo looga duwan yahay munaafiqiintii ballankooda jebiyey; ballanka Alle waa la weydiin doonaa.",
-        "ar": "أثنى الله على مؤمنين صدقوا ما عاهدوه عليه ولم يبدّلوا، بخلاف المنافقين الذين نقضوا عهودهم، وعهد الله مسؤول عنه.",
-        "en": "Allah praises believers who were true to their covenant with Him and did not change, unlike the hypocrites who broke theirs; a covenant with Allah will be asked about."
+        "so": "Mu'miniinta waxaa lagu ammaanay inay ka soo baxeen ballankii ay Alle la galeen ee ahaa inay ku adkaystaan oo ku samraan jihaadka, oo aanay beddelin, iyagoo looga duwan yahay munaafiqiintii ballankooda jebiyey; ballanka Alle waa la weydiin doonaa.",
+        "ar": "أثنى الله على مؤمنين صدقوا ما عاهدوه عليه من الثبات والصبر في الجهاد ولم يبدّلوا، بخلاف المنافقين الذين نقضوا عهودهم، وعهد الله مسؤول عنه.",
+        "en": "Allah praises believers who were true to their covenant with Him to stand firm and be patient in fighting, and did not change, unlike the hypocrites who broke theirs; a covenant with Allah will be asked about."
       },
       "verses": [
         {
@@ -461,7 +493,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — praise in the narrative of the Trench; al-Mukhtasar 33:15: the servant is answerable for what he pledged to Allah."
+        "notes": "AI research note (unreviewed): derived — praise in the narrative of the Trench; al-Mukhtasar 33:15: the servant is answerable for what he pledged to Allah. | Phase 11 AI audit 2026-12-18: explanation now states that the covenant was to stand firm and be patient in fighting (Mukhtasar and al-Sa'di 33:23)."
       }
     },
     {
@@ -1035,12 +1067,44 @@
           "edition": null,
           "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/33:70/tafsirs/ar-tafseer-al-saddi (verse 33:70; accessed 2026-12-18)",
           "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 33,
+          "verses": {
+            "from": 71,
+            "to": 71
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/33 (verse 33:71; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 33,
+          "verses": {
+            "from": 71,
+            "to": 71
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/33:71/tafsirs/ar-tafsir-muyassar (verse 33:71; accessed 2026-12-18)",
+          "status": "draft"
         }
       ],
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit plural imperative; the promise is in 33:71 (al-Mukhtasar 33:70 already states it)."
+        "notes": "AI research note (unreviewed): explicit plural imperative; the promise is in 33:71 (al-Mukhtasar 33:70 already states it). | Phase 11 AI audit 2026-12-18: added al-Mukhtasar and al-Muyassar 33:71 references for the promise; the 33:70 entries do not contain it (earlier note was mistaken)."
       }
     }
   ],
@@ -1134,7 +1198,7 @@
       },
       "explanation": {
         "so": "Kuwa Alle iyo Rasuulkiisa ku dhiba hadal ama ficil, Alle wuu ka fogeeyey naxariistiisa adduun iyo aakhiraba, wuxuuna u diyaariyey cadaab dulli ah. al-Muyassar: dhibidda Alle waxaa ka mid ah shirkiga iyo dembiyada.",
-        "ar": "أخبر الله أن الذين يؤذونه ويؤذون رسوله بالقول أو الفعل أبعدهم من رحمته في الدنيا والآخرة، وأعد لهم عذابًا مهينًا، وقال الميسر: من أذى الله الشرك والمعاصي.",
+        "ar": "أخبر الله أن من آذاه أو آذى رسوله بقول أو فعل طرده من رحمته في الدنيا والآخرة، وهيّأ له في الآخرة عقابًا مذلًّا، وقال الميسر: من أذى الله الشرك والمعاصي.",
         "en": "Allah states that those who offend Him and His Messenger in word or deed are distanced from His mercy in this world and the next and face a humiliating punishment. al-Muyassar: offending Allah includes shirk and sins."
       },
       "verses": [
@@ -1196,7 +1260,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning (statement of a threat)."
+        "notes": "AI research note (unreviewed): derived warning (statement of a threat). | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     },
     {
@@ -1474,7 +1538,7 @@
       },
       "explanation": {
         "so": "Munaafiqiintu waxay jebiyeen ballankii ay Alle la galeen; waxaa loo sheegay in ka cararku aanu ka celin doonin dhimasho, maadaama ajalladu go'an yihiin.",
-        "ar": "نقض المنافقون عهدهم مع الله، وأخبرهم الله أن الفرار لا ينفعهم من الموت أو القتل، لأن الآجال مقدرة.",
+        "ar": "نقض المنافقون عهدهم مع الله، وأخبرهم الله أن هروبهم من القتال خوفًا من أن يموتوا أو يُقتلوا لا ينفعهم، لأن الآجال مقدرة.",
         "en": "The hypocrites broke their pledge to Allah; they were told that fleeing would not save them from death or killing, since lifespans are decreed."
       },
       "verses": [
@@ -1584,7 +1648,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning from the narrative of the Trench."
+        "notes": "AI research note (unreviewed): derived warning from the narrative of the Trench. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     },
     {

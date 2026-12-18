@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 19,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -554,9 +554,9 @@
         "en": "Warning against obstructing prayer and worship"
       },
       "explanation": {
-        "so": "Waxaa la canaanay kan addoonka Alle ka reeba salaadda, isagoo ah mid hanuun ku jira oo dadka faraya cabsida Alle. Haddii uusan joojin dhibkiisa, waxaa lagu qaban doonaa foodda oo Naarta lagu tuuri doonaa. al-Sacdi: wuxuu ka reebay salaadda oo ah camalka ugu fiican ee iimaanka.",
-        "ar": "ذُمّ من ينهى عبد الله عن الصلاة وهو على هدى يأمر بالتقوى، ولئن لم يكفّ عن أذاه ليؤخذنّ بمقدم رأسه إلى النار، وقال السعدي: ينهى عن الصلاة التي هي أفضل أعمال الإيمان.",
-        "en": "The one who forbids Allah's servant to pray, while that servant is rightly guided and calls to piety, is censured; if he does not stop his harm he will be seized by the forelock into the Fire. al-Sa'di: he forbids prayer, the best of the deeds of faith."
+        "so": "Waxay ku soo degtay Abuu Jahal oo Nebiga ﷺ ka reebay inuu ku salaado Kacbada agteeda (al-Mukhtasar, al-Muyassar). Waxaa la canaanay kan addoonka Alle ka reeba salaadda, isagoo ah mid hanuun ku jira oo dadka faraya cabsida Alle. Haddii uusan joojin dhibkiisa, waxaa lagu qaban doonaa foodda oo Naarta lagu tuuri doonaa. al-Sacdi: wuxuu ka reebay salaadda oo ah camalka ugu fiican ee iimaanka.",
+        "ar": "نزلت في أبي جهل لما نهى النبي ﷺ عن الصلاة عند الكعبة، كما ذكر المختصر والميسر. ذُمّ من ينهى عبد الله عن الصلاة وهو على هدى يأمر بالتقوى، ولئن لم يكفّ عن أذاه ليؤخذنّ بمقدم رأسه إلى النار، وقال السعدي: ينهى عن الصلاة التي هي أفضل أعمال الإيمان.",
+        "en": "It was revealed about Abu Jahl, who forbade the Prophet ﷺ to pray at the Ka'bah (al-Mukhtasar, al-Muyassar). The one who forbids Allah's servant to pray, while that servant is rightly guided and calls to piety, is censured; if he does not stop his harm he will be seized by the forelock into the Fire. al-Sa'di: he forbids prayer, the best of the deeds of faith."
       },
       "verses": [
         {
@@ -648,8 +648,10 @@
       ],
       "verification": {
         "status": "draft",
-        "flags": [],
-        "notes": "AI research note (unreviewed): derived warning from a historical event (Abu Jahl and the Prophet ﷺ, per al-Mukhtasar and al-Muyassar). al-Saʿdi 96:10–13 and 96:15 were not read (96:10 has no entry)."
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): derived warning from a historical event (Abu Jahl and the Prophet ﷺ, per al-Mukhtasar and al-Muyassar). al-Saʿdi 96:10–13 and 96:15 were not read (96:10 has no entry). | Phase 11 AI audit 2026-12-18: added the historical occasion (Abu Jahl forbidding the Prophet ﷺ to pray at the Kaaba) stated by al-Mukhtasar 96:9-10 and al-Muyassar 96:9, so a specific event is not read as a free-standing ruling; flag context_sensitive added."
       }
     }
   ],

@@ -1,0 +1,200 @@
+{
+  "surah": 110,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "110-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة النصر سورة مدنية. تبشر النبي ﷺ بنصر الله وفتح مكة ودخول الناس في الإسلام جماعات، وتأمره عند ذلك بالتسبيح بحمد ربه والاستغفار، وذكر المختصر والسعدي أن فيها إشارة إلى قرب انتهاء مهمته. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "An-Nasr is a Madinan Surah. It gives the Prophet ﷺ the good news of Allah's help, the conquest of Makkah, and people entering Islam in crowds, and tells him then to glorify his Lord with praise and seek His forgiveness. al-Mukhtasar and al-Sa'di say it signals that his mission was nearing its end. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "110:1",
+          "location": "QuranEnc arabic_mokhtasar, entry 110:1",
+          "result": "verified",
+          "evidence": "When Allah's help for your religion comes, O Messenger, and the conquest of Makkah occurs."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "110:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 110:1",
+          "result": "verified",
+          "evidence": "When victory over the disbelievers of Quraysh and the conquest of Makkah are complete."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "110:1",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 110:1",
+          "result": "verified",
+          "evidence": "Good news of Allah's help and the conquest of Makkah, a command upon it, and an indication of what follows."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "110:3",
+          "location": "QuranEnc arabic_mokhtasar, entry 110:3",
+          "result": "verified",
+          "evidence": "A sign his mission is near its end; glorify your Lord with praise in thanks for victory and seek forgiveness; He accepts repentance."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "110:3",
+          "location": "Quran.com ar-tafsir-muyassar, entry 110:3",
+          "result": "verified",
+          "evidence": "Prepare to meet your Lord by much glorification with praise and seeking forgiveness; He accepts repentance."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "110:3",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 110:3",
+          "result": "partially_verified",
+          "evidence": "Supports the command and the end indication, but speaks of his life term (ajal), not his mission."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "110:2",
+          "finding": "People entering Islam delegation after delegation."
+        },
+        {
+          "sourceId": "saadi",
+          "entry": "110:3 (full entry)",
+          "finding": "Second indication: the Messenger's ﷺ life term had drawn near, so he should prepare to meet his Lord."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "misleading",
+        "note": "The Makkan/Madinan label is file metadata and was not checked against the cited entries. The overview said al-Sa'di speaks of his mission ending; al-Sa'di (read beyond the cap) says his life term had drawn near."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "People entering Islam in crowds (110:2) had no cited entry; the ending-of-mission statement was attributed to al-Sa'di, who speaks of his life term.",
+        "evidence": "al-Mukhtasar 110:2; al-Mukhtasar 110:3 (mission); al-Sa'di 110:3 (ajal).",
+        "changedFields": [
+          "overview.text",
+          "overview.references"
+        ],
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة النصر سورة مدنية. تبشر النبي ﷺ بنصر الله وفتح مكة ودخول الناس في الإسلام جماعات، وتأمره عند ذلك بالتسبيح بحمد ربه والاستغفار، وذكر المختصر أن فيها إشارة إلى قرب انتهاء مهمته، وذكر السعدي أن فيها إشارة إلى قرب أجله. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "An-Nasr is a Madinan Surah. It gives the Prophet ﷺ the good news of Allah's help, the conquest of Makkah, and people entering Islam in crowds, and tells him then to glorify his Lord with praise and seek His forgiveness. al-Mukhtasar says it signals that his mission was nearing its end; al-Sa'di says it signals that his life was nearing its end. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "110-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "3",
+        "title": {
+          "ar": "التسبيح بالحمد والاستغفار عند النعمة",
+          "en": "Glorifying with praise and seeking forgiveness when blessings come"
+        },
+        "text": {
+          "ar": "إذا جاء النصر والفتح أُمر النبي ﷺ أن يسبح بحمد ربه شكرًا ويستغفره، والله تواب، وقال السعدي: هذا من الشكر، وفيه إشارة إلى استمرار النصر وزيادته، وقال الميسر: تهيأ للقاء ربك بالإكثار من التسبيح والاستغفار.",
+          "en": "When help and victory come, the Prophet ﷺ is told to glorify his Lord with praise in thanks and seek His forgiveness; Allah accepts repentance. al-Sa'di: this is gratitude, which points to help continuing and increasing; al-Muyassar: prepare to meet your Lord by much glorification and seeking forgiveness."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "110:3",
+          "location": "QuranEnc arabic_mokhtasar, entry 110:3",
+          "result": "verified",
+          "evidence": "A sign his mission is near its end; glorify your Lord with praise in thanks for victory and seek forgiveness; He accepts repentance."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "110:3",
+          "location": "Quran.com ar-tafsir-muyassar, entry 110:3",
+          "result": "verified",
+          "evidence": "Prepare to meet your Lord by much glorification with praise and seeking forgiveness; He accepts repentance."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "110:3",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 110:3",
+          "result": "verified",
+          "evidence": "Commanded to thank, glorify and seek forgiveness; signs: help continues with gratitude, and his life term (ajal) has drawn near."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived; addressed to the Prophet ﷺ at a specific moment; context_sensitive set."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "",
+    "sourceDifferences": [
+      {
+        "verses": "110:3",
+        "sources": [
+          "mukhtasar",
+          "saadi",
+          "muyassar"
+        ],
+        "difference": "al-Mukhtasar: sign his mission is ending; al-Sa'di: his life term had drawn near; al-Muyassar: prepare to meet your Lord.",
+        "material": false
+      }
+    ],
+    "openQuestions": []
+  }
+}

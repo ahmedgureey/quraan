@@ -1,0 +1,632 @@
+{
+  "surah": 68,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "068-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة القلم سورة مكية. تقسم بالقلم، وتبرئ النبي ﷺ من الجنون، وتثني على خلقه العظيم، وتنهاه عن طاعة المكذبين ومن اتصف بصفات ذميمة، وتقص خبر أصحاب الجنة الذين تواطؤوا على منع المساكين، وتقرر أن المسلمين لا يُسوّى بينهم وبين المجرمين، وتختم بالأمر بالصبر. ولم تُحوَّل قصة الجنة إلى حكم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Qalam is a Makkan Surah. It swears by the pen, clears the Prophet ﷺ of the charge of madness and praises his great character. It tells him not to obey the deniers or a person described by blameworthy traits, and recounts the garden owners who agreed to keep the poor out. It states that the obedient and the criminals are not equal, and closes with a command to be patient. The garden story is not turned into a ruling. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "68:4",
+          "location": "QuranEnc arabic_mokhtasar, entry 68:4",
+          "result": "verified",
+          "evidence": "Describes the Prophet as having the great character the Qur'an brought, embodying it fully."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "68:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 68:1",
+          "result": "verified",
+          "evidence": "Oath by the pen; denies the Prophet is of weak mind; praises his character as Qur'anic morals."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "68:4",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 68:4",
+          "result": "verified",
+          "evidence": "Explains the great character via the report from 'A'ishah and related verses on his gentleness."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "68:17",
+          "location": "QuranEnc arabic_mokhtasar, entry 68:17",
+          "result": "verified",
+          "evidence": "Makkans tested with famine as the garden owners were, who swore to harvest early so no poor person ate."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "68:17",
+          "location": "Quran.com ar-tafsir-muyassar, entry 68:17",
+          "result": "verified",
+          "evidence": "Same test comparison; owners swore to harvest early so the needy would not eat, without saying in sha Allah."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "68:17",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 68:17",
+          "result": "verified",
+          "evidence": "Deniers given respite like the garden partners who swore to harvest without exception."
+        },
+        {
+          "index": 6,
+          "sourceId": "mukhtasar",
+          "cited": "68:48",
+          "location": "QuranEnc arabic_mokhtasar, entry 68:48",
+          "result": "verified",
+          "evidence": "Prophet told to be patient with the respite decreed and not be like Yunus in impatience."
+        },
+        {
+          "index": 7,
+          "sourceId": "muyassar",
+          "cited": "68:48",
+          "location": "Quran.com ar-tafsir-muyassar, entry 68:48",
+          "result": "verified",
+          "evidence": "Be patient with the decree including delay of victory; not like Yunus in anger and impatience."
+        },
+        {
+          "index": 8,
+          "sourceId": "saadi",
+          "cited": "68:48",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 68:48",
+          "result": "verified",
+          "evidence": "Patience with harm and with the decree and Law; do not resemble Yunus' state of impatience."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "68:2",
+          "finding": "Prophet is not mad, cleared of the madness the polytheists accused him of."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "68:8",
+          "finding": "Messenger told not to obey those who deny what he brought."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": "Overview, not a classified item."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Removed an internal drafting note (\"not turned into instructions/commands\") from the user-facing overview (CONTENT_GUIDELINES §15.7).",
+        "evidence": "Editorial sentence, not a claim from any source.",
+        "changedFields": [
+          "overview.text"
+        ],
+        "after": {
+          "text": {
+            "ar": "سورة القلم سورة مكية. تقسم بالقلم، وتبرئ النبي ﷺ من الجنون، وتثني على خلقه العظيم، وتنهاه عن طاعة المكذبين ومن اتصف بصفات ذميمة، وتقص خبر أصحاب الجنة الذين تواطؤوا على منع المساكين، وتقرر أن المسلمين لا يُسوّى بينهم وبين المجرمين، وتختم بالأمر بالصبر. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-Qalam is a Makkan Surah. It swears by the pen, clears the Prophet ﷺ of the charge of madness and praises his great character. It tells him not to obey the deniers or a person described by blameworthy traits, and recounts the garden owners who agreed to keep the poor out. It states that the obedient and the criminals are not equal, and closes with a command to be patient. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Themes (pen oath, character, not obeying deniers, garden story, non-equality, patience) are supported. The non-equality theme (68:35) is supported by entries cited under 068-c03."
+    },
+    {
+      "claimId": "068-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "moral_lesson",
+        "flags": [],
+        "verses": "4",
+        "title": {
+          "ar": "الخلق العظيم الذي جاء به القرآن",
+          "en": "Great character, as the Qur'an teaches"
+        },
+        "text": {
+          "ar": "أُثني على النبي ﷺ بأنه على خلق عظيم، قال المختصر والميسر: هو ما جاء به القرآن، وقال الميسر: كان امتثال القرآن سجية له، وذكر السعدي قول عائشة: كان خلقه القرآن.",
+          "en": "The Prophet ﷺ is praised for his great character. al-Mukhtasar and al-Muyassar: the character the Qur'an contains; al-Muyassar: acting on the Qur'an was his nature. al-Sa'di cites 'A'ishah: \"his character was the Qur'an\"."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "68:4",
+          "location": "QuranEnc arabic_mokhtasar, entry 68:4",
+          "result": "verified",
+          "evidence": "Great character is what the Qur'an brought; he embodied it most completely."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "68:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 68:1",
+          "result": "verified",
+          "evidence": "His character is the noble morals in the Qur'an; following it was his nature."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "68:4",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 68:4",
+          "result": "verified",
+          "evidence": "Cites 'A'ishah: \"his character was the Qur'an\", with verses showing his gentleness."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Praise of the Prophet; derived is right."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "068-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "48",
+        "title": {
+          "ar": "الصبر لحكم الله",
+          "en": "Patience with the Lord's decree"
+        },
+        "text": {
+          "ar": "أُمر النبي ﷺ بالصبر لحكم ربه، وألا يكون كصاحب الحوت في تضجره من قومه، وقال السعدي: الحكم القدري يُصبر عليه ولا يُتلقى بالسخط، والشرعي يُقابل بالقبول والتسليم.",
+          "en": "The Prophet ﷺ is told to be patient with his Lord's decree, and not to be like the companion of the whale (Yunus) in his distress with his people. al-Sa'di: decreed events are met with patience, not anger, and the Law with acceptance."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "68:48",
+          "location": "QuranEnc arabic_mokhtasar, entry 68:48",
+          "result": "verified",
+          "evidence": "Prophet told to be patient with Allah's decree of respite and not be like Yunus in his vexation with his people."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "68:48",
+          "location": "Quran.com ar-tafsir-muyassar, entry 68:48",
+          "result": "verified",
+          "evidence": "Patience with the decree, including delay of victory; Yunus' anger and impatience with his people."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "68:48",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 68:48",
+          "result": "verified",
+          "evidence": "Decreed matters met with patience, not anger; legislated matters with acceptance and submission."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative addressed to the Prophet; explanation states this; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "068-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "belief",
+        "flags": [],
+        "verses": "35",
+        "title": {
+          "ar": "لا يستوي المسلمون والمجرمون",
+          "en": "The obedient and the criminals are not equal"
+        },
+        "text": {
+          "ar": "أفنجعل المسلمين كالمجرمين؟ وقال السعدي: حكمته تعالى لا تقتضي أن يجعل المسلمين القانتين كالمجرمين.",
+          "en": "Allah asks: shall We treat those who submit like the criminals? al-Sa'di: His wisdom does not allow treating the devout like those who rush into sin."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "68:35",
+          "location": "QuranEnc arabic_mokhtasar, entry 68:35",
+          "result": "verified",
+          "evidence": "Rhetorical: Muslims are not made like disbelievers in recompense, as the Makkan idolaters claimed."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "68:35",
+          "location": "Quran.com ar-tafsir-muyassar, entry 68:35",
+          "result": "verified",
+          "evidence": "Those submitting in obedience are not like disbelievers; rebukes their unjust judgement of equality."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "68:35",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 68:35",
+          "result": "verified",
+          "evidence": "His wisdom does not allow making devout submitters like the criminals immersed in sin."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Rhetorical question; derived belief."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic explanation reproduced the verse wording (CONTENT_GUIDELINES §13 forbids Quranic verse text) (68:35 quoted in full).",
+        "evidence": "al-Mukhtasar and al-Muyassar 68:35 paraphrase it as not equating submitters with disbelievers in recompense, rebutting the idolaters' claim.",
+        "changedFields": [
+          "explanation"
+        ],
+        "after": {
+          "type": "derived_guidance",
+          "verses": "35",
+          "title": {
+            "ar": "لا يستوي المسلمون والمجرمون",
+            "en": "The obedient and the criminals are not equal"
+          },
+          "text": {
+            "ar": "لا يسوّي الله في الجزاء بين المسلمين والكفار كما زعم المشركون، وقال السعدي: حكمته تعالى لا تقتضي أن يجعل المسلمين القانتين كالمجرمين.",
+            "en": "Allah does not treat those who submit like the disbelievers in recompense, as the idolaters claimed. al-Sa'di: His wisdom does not allow treating the devout like those who rush into sin."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Substance verified; the Arabic explanation opened with the full verse 68:35 verbatim."
+    },
+    {
+      "claimId": "068-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "10-12",
+        "title": {
+          "ar": "التحذير من كثرة الحلف والغيبة والنميمة ومنع الخير",
+          "en": "Warning against frequent oaths, backbiting, tale-bearing and withholding good"
+        },
+        "text": {
+          "ar": "نُهي النبي ﷺ عن طاعة كل حلاف مهين، هماز مشاء بنميم، مناع للخير معتد أثيم، وقال الميسر: هذه الآيات وإن نزلت في بعض المشركين ففيها تحذير للمسلم من موافقة من اتصف بهذه الصفات الذميمة.",
+          "en": "The Prophet ﷺ is told not to obey anyone who swears much and is base, who backbites and spreads tales, withholds good, transgresses and sins much. al-Muyassar: though revealed about certain polytheists, the verses warn Muslims against sharing these blameworthy traits."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "68:10-12",
+          "location": "QuranEnc arabic_mokhtasar, entries 68:10-12",
+          "result": "verified",
+          "evidence": "Do not obey one swearing falsely and base, backbiting, tale-bearing, withholding good, aggressive and sinful."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "68:10",
+          "location": "Quran.com ar-tafsir-muyassar, entry 68:10",
+          "result": "verified",
+          "evidence": "Addressed to the Prophet; lists the traits; says though revealed about some polytheists it warns Muslims against them."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "68:10-12",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 68:10-12",
+          "result": "verified",
+          "evidence": "Explains each trait: frequent oaths imply lying; tale-bearing to sow enmity; withholding due obligations."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Prohibition addressed to the Prophet; derived warning for others via al-Muyassar."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic explanation reproduced the verse wording (CONTENT_GUIDELINES §13 forbids Quranic verse text) (68:10-12 epithets).",
+        "evidence": "al-Mukhtasar 68:10-12 paraphrases the traits as many false oaths, contemptible, much backbiting and tale-bearing, withholding good, aggression, many sins.",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "type": "derived_warning",
+          "verses": "10-12",
+          "title": {
+            "ar": "التحذير من كثرة الحلف والغيبة والنميمة ومنع الخير",
+            "en": "Warning against frequent oaths, backbiting, tale-bearing and withholding good"
+          },
+          "text": {
+            "ar": "نُهي النبي ﷺ عن طاعة كل كثير الحلف بالباطل حقير، كثير الاغتياب للناس والمشي بينهم بالنميمة، كثير المنع للخير، معتدٍ على الناس، كثير الآثام، وقال الميسر: هذه الآيات وإن نزلت في بعض المشركين ففيها تحذير للمسلم من موافقة من اتصف بهذه الصفات الذميمة.",
+            "en": "The Prophet ﷺ is told not to obey anyone who swears much and is base, who backbites and spreads tales, withholds good, transgresses and sins much. al-Muyassar: though revealed about certain polytheists, the verses warn Muslims against sharing these blameworthy traits."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Substance verified; the Arabic explanation listed the epithets of 68:10-12 in the verse's own wording."
+    },
+    {
+      "claimId": "068-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "17, 24",
+        "title": {
+          "ar": "التحذير من منع المساكين حقهم",
+          "en": "Warning against denying the needy their share"
+        },
+        "text": {
+          "ar": "أقسم أصحاب الجنة ليصرمنها مصبحين لئلا يطعم منها مسكين، وتواصوا ألا يدخلها عليهم مسكين، فأُهلكت جنتهم، وقال الميسر: مثل ذلك العقاب يكون في الدنيا لكل من خالف أمر الله وبخل بما آتاه الله.",
+          "en": "The garden owners swore to harvest early so that no poor person would eat from it, and told one another to let none in; their garden was destroyed. al-Muyassar: a similar punishment comes in this world to whoever opposes Allah's command and withholds what Allah gave him."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "68:17",
+          "location": "QuranEnc arabic_mokhtasar, entry 68:17",
+          "result": "verified",
+          "evidence": "Garden owners swore to cut the fruit early so no poor person would eat from it."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "68:17",
+          "location": "Quran.com ar-tafsir-muyassar, entry 68:17",
+          "result": "verified",
+          "evidence": "They swore to harvest early so the needy would not eat, and did not say in sha Allah."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "68:17",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 68:17",
+          "result": "verified",
+          "evidence": "Partners sure of their harvest swore without exception; punishment overtook the garden."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "68:24",
+          "location": "QuranEnc arabic_mokhtasar, entry 68:24",
+          "result": "verified",
+          "evidence": "They told one another that no poor person should enter the garden that day."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "68:23",
+          "location": "Quran.com ar-tafsir-muyassar, entry 68:23",
+          "result": "verified",
+          "evidence": "They hurried, whispering not to let any poor person enter (block covers 68:24)."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "68:24",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 68:24",
+          "result": "verified",
+          "evidence": "They set out early and agreed in whispers to keep out the poor, from greed and stinginess."
+        },
+        {
+          "index": 6,
+          "sourceId": "muyassar",
+          "cited": "68:26",
+          "location": "Quran.com ar-tafsir-muyassar, entry 68:26",
+          "result": "verified",
+          "evidence": "Garden burnt; they admitted wrongdoing in withholding the poor; similar worldly punishment for whoever opposes Allah's command and is stingy."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Narrative; derived warning with al-Muyassar's generalisation."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Generalisation attributed to al-Muyassar 68:26."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic explanation reproduced the verse wording (CONTENT_GUIDELINES §13 forbids Quranic verse text) (68:17, 68:24).",
+        "evidence": "al-Mukhtasar 68:17 and 68:24 paraphrase: they swore to cut its fruit early so no poor person eats; told one another no poor person should enter.",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "type": "derived_warning",
+          "verses": "17, 24",
+          "title": {
+            "ar": "التحذير من منع المساكين حقهم",
+            "en": "Warning against denying the needy their share"
+          },
+          "text": {
+            "ar": "حلف أصحاب الحديقة ليقطعُنّ ثمارها مبكرين حتى لا يطعم منها مسكين، وتواصوا ألا يمكّنوا مسكينًا من دخولها، فأُهلكت حديقتهم، وقال الميسر: مثل ذلك العقاب يكون في الدنيا لكل من خالف أمر الله وبخل بما آتاه الله.",
+            "en": "The garden owners swore to harvest early so that no poor person would eat from it, and told one another to let none in; their garden was destroyed. al-Muyassar: a similar punishment comes in this world to whoever opposes Allah's command and withholds what Allah gave him."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Substance verified; Arabic reproduced verse wording of 68:17 and close wording of 68:24."
+    },
+    {
+      "claimId": "068-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "14-15",
+        "title": {
+          "ar": "التحذير من الطغيان بالمال والبنين",
+          "en": "Warning against arrogance from wealth and children"
+        },
+        "text": {
+          "ar": "لأنه كان ذا مال وبنين تكبر عن الإيمان، وإذا تليت عليه الآيات قال: أساطير الأولين.",
+          "en": "Because he had wealth and sons, that man grew too proud for faith, and when the verses were recited he said: tales of the ancients."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "68:14-15",
+          "location": "QuranEnc arabic_mokhtasar, entries 68:14-15",
+          "result": "verified",
+          "evidence": "Because he had wealth and children he grew too proud for faith; called the verses fables of the ancients."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "68:10",
+          "location": "Quran.com ar-tafsir-muyassar, entry 68:10",
+          "result": "verified",
+          "evidence": "Wealth and sons made him transgress and reject the Qur'an as fables; verses warn Muslims against such traits."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "68:14-15",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 68:14-15",
+          "result": "verified",
+          "evidence": "Wealth and children made him arrogant; though revealed about a polytheist, it applies to all with that trait."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description of an individual; derived warning (al-Sa'di and al-Muyassar generalise)."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "068-p01"
+        ],
+        "note": "Same passage (68:10-15) as p01 but a distinct trait; acceptable."
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 68:14-15).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "لأنه كان صاحب مال وأولاد تكبّر عن الإيمان، وإذا قُرئت عليه الآيات قال: هذه خرافات الأولين.",
+            "en": "Because he had wealth and sons, that man grew too proud for faith, and when the verses were recited he said: tales of the ancients."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "The account of the deniers' arguments (68:36-47) and the Yunus lesson beyond patience are not drafted; acceptable.",
+    "sourceDifferences": [
+      {
+        "verses": "68:17",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "al-Mukhtasar/al-Muyassar: Makkans tested with famine; al-Sa'di: deniers tested with prosperity and respite.",
+        "material": false
+      }
+    ],
+    "openQuestions": []
+  }
+}

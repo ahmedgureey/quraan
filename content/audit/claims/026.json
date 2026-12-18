@@ -1,0 +1,1020 @@
+{
+  "surah": 26,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "026-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الشعراء سورة مكية. تبدأ بحزن النبي ﷺ على إعراض قومه، وتعرض قصص موسى وفرعون وإبراهيم ونوح وهود وصالح ولوط وشعيب، ويُختم كل منها بأن في ذلك لآية، وتقرر أن القرآن تنزيل رب العالمين، وتختم بأوامر للنبي ووصف الشعراء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Ash-Shu'ara' is a Makkan Surah. It opens with the Prophet's ﷺ grief at his people's refusal and recounts Musa and Pharaoh, Ibrahim, Nuh, Hud, Salih, Lut and Shu'ayb, each closing with \"in that is a sign\". It affirms that the Qur'an is sent down by the Lord of the worlds and ends with commands to the Prophet ﷺ and a description of the poets. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:1",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:1",
+          "result": "unsupported",
+          "evidence": "Only refers to the disjoined letters, explained at the start of al-Baqarah; says nothing about the Prophet's grief."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "26:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:1",
+          "result": "unsupported",
+          "evidence": "Only notes the disjoined letters were discussed at the start of al-Baqarah."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "26:1",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:1",
+          "result": "unsupported",
+          "evidence": "Safest to refrain from assigning meanings to the disjoined letters; nothing on the overview's content."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "26:192",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:192",
+          "result": "verified",
+          "evidence": "This Qur'an sent down to Muhammad is from the Lord of all creatures."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "26:192",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:192",
+          "result": "verified",
+          "evidence": "The Qur'an containing these true stories is sent down from the Creator, brought by Jibril."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "26:192",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:192",
+          "result": "verified",
+          "evidence": "After the stories of the prophets, affirms the Qur'an is revelation from the Lord of the worlds."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "26:3",
+          "finding": "The Messenger might destroy himself with grief out of eagerness for their guidance."
+        },
+        {
+          "sourceId": "muyassar",
+          "entry": "26:3",
+          "finding": "Messenger nearly destroying himself with eagerness because they did not believe; do not do so."
+        },
+        {
+          "sourceId": "saadi",
+          "entry": "26:3",
+          "finding": "Do not let yourself perish in grief over them; guidance is in Allah's hand."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "26:8",
+          "finding": "The recurring refrain is explained as a clear proof (sign) of Allah's power."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "The 26:1 references (disjoined letters) did not support the opening statement about the Prophet's grief, which is 26:3. The text also reproduced the verse refrain (Arabic) and its translation (§13).",
+        "evidence": "al-Mukhtasar, al-Muyassar and al-Sa'di 26:3 describe the Prophet's grief over his people's refusal.",
+        "changedFields": [
+          "overview.references[0-2] (26:1 -> 26:3)",
+          "overview.text.ar",
+          "overview.text.en",
+          "overview.text.so"
+        ],
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة الشعراء سورة مكية. تبدأ بحزن النبي ﷺ على إعراض قومه، وتعرض قصص موسى وفرعون وإبراهيم ونوح وهود وصالح ولوط وشعيب، ويُختم كل منها بالتنبيه على ما فيها من عبرة، وتقرر أن القرآن تنزيل رب العالمين، وتختم بأوامر للنبي ووصف الشعراء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Ash-Shu'ara' is a Makkan Surah. It opens with the Prophet's ﷺ grief at his people's refusal and recounts Musa and Pharaoh, Ibrahim, Nuh, Hud, Salih, Lut and Shu'ayb, each ending by pointing to the lesson in it. It affirms that the Qur'an is sent down by the Lord of the worlds and ends with commands to the Prophet ﷺ and a description of the poets. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Overview has no verification.notes field; change recorded here only."
+    },
+    {
+      "claimId": "026-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "belief",
+        "flags": [],
+        "verses": "88-89",
+        "title": {
+          "ar": "القلب السليم",
+          "en": "A sound heart"
+        },
+        "text": {
+          "ar": "لا ينفع يوم القيامة مال ولا ولد إلا من جاء ربه بقلب سالم، قال المختصر: سالم من الشرك والنفاق والرياء والعجب.",
+          "en": "On the Day of Resurrection neither wealth nor children will help, except whoever comes to Allah with a sound heart; al-Mukhtasar: free of shirk, hypocrisy, showing off and conceit."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:88-89",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:88-89",
+          "result": "verified",
+          "evidence": "88-89: neither wealth nor sons benefit except one who comes with a heart free of shirk, hypocrisy, showing off and conceit."
+        },
+        {
+          "index": 1,
+          "sourceId": "saadi",
+          "cited": "26:88-89",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:88-89",
+          "result": "verified",
+          "evidence": "88-89: only a sound heart benefits; it is free of shirk, doubt, love of evil, persistence in innovation and sins."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived; part of Ibrahim's supplication context, stated as a fact about the Day."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Item does not mention that the words occur in Ibrahim's supplication; the meaning is unaffected."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "026-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "150",
+        "title": {
+          "ar": "تقوى الله وطاعة الرسول",
+          "en": "Fearing Allah and obeying the messenger"
+        },
+        "text": {
+          "ar": "دعا كل رسول قومه إلى تقوى الله وطاعته فيما يبلغه عنه، قال المختصر: بامتثال أوامره واجتناب نواهيه.",
+          "en": "Each messenger told his people: fear Allah and obey me; al-Mukhtasar: by doing what He commands and avoiding what He forbids."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:150",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:150",
+          "result": "verified",
+          "evidence": "Fear Allah by obeying His commands and avoiding prohibitions, and obey me (Salih) in what I command and forbid."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "26:150",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:150",
+          "result": "verified",
+          "evidence": "Fear Allah's punishment, accept my advice, and do not obey the transgressors."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "26:150",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:150 (cached block contains only the verse)",
+          "result": "partially_verified",
+          "evidence": "The cached entry only restates the verse wording, with no commentary."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "26:108, 26:126, 26:144, 26:163, 26:179",
+          "finding": "Nuh, Hud, Salih, Lut and Shu'ayb each tell their people to fear Allah by obeying Him and to obey them."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": "Words of past prophets to their peoples: derived for us."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Explanation keeps the addressees (each messenger to his people)."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "The explanation says each messenger said this, but only 26:150 (Salih) was cited.",
+        "evidence": "al-Mukhtasar 26:108, 126, 144, 163, 179 contain the same call from Nuh, Hud, Salih, Lut and Shu'ayb.",
+        "changedFields": [
+          "verses (150 -> 108, 126, 144, 150, 163, 179)",
+          "references (added al-Mukhtasar 26:108, 26:126, 26:144, 26:163, 26:179)"
+        ],
+        "after": {
+          "type": "derived_guidance",
+          "verses": "108, 126, 144, 150, 163, 179",
+          "title": {
+            "ar": "تقوى الله وطاعة الرسول",
+            "en": "Fearing Allah and obeying the messenger"
+          },
+          "text": {
+            "ar": "دعا كل رسول قومه إلى تقوى الله وطاعته فيما يبلغه عنه، قال المختصر: بامتثال أوامره واجتناب نواهيه.",
+            "en": "Each messenger told his people: fear Allah and obey me; al-Mukhtasar: by doing what He commands and avoiding what He forbids."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "026-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "obligation",
+        "flags": [],
+        "verses": "181-182",
+        "title": {
+          "ar": "إيفاء الكيل والوزن",
+          "en": "Giving full measure and weight"
+        },
+        "text": {
+          "ar": "أمر شعيب قومه أن يوفوا الكيل ولا يكونوا من المخسرين، وأن يزنوا بالقسطاس المستقيم.",
+          "en": "Shu'ayb commanded his people to give full measure, not to be among those who cause loss, and to weigh with the straight balance."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:181",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:181",
+          "result": "verified",
+          "evidence": "Give full measure when selling and do not be among those who short the measure."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "26:181",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:181",
+          "result": "verified",
+          "evidence": "Shu'ayb told his people, who cheated, to give full measure and weigh with a just balance."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "26:181",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:181",
+          "result": "verified",
+          "evidence": "With their shirk they cheated in measure and weight; he told them to give full measure."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "26:182",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:182",
+          "result": "verified",
+          "evidence": "Weigh for others with the straight balance."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "26:182",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:182 (block shared with 26:181)",
+          "result": "verified",
+          "evidence": "Same combined block: Shu'ayb commands full measure and just weighing."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "26:182",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:182",
+          "result": "verified",
+          "evidence": "Weigh with the just balance that does not tilt."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Type derived is correct (prophet to his people). Nature \"obligation\" is not stated by any source for the community; the item's own note says so."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "nature \"obligation\" contradicted the item note and is not stated by the sources for the community.",
+        "evidence": "All cited entries report Shu'ayb's command to his people; none gives a ruling for believers.",
+        "changedFields": [
+          "nature (obligation -> null)"
+        ],
+        "after": {
+          "type": "derived_guidance",
+          "verses": "181-182",
+          "title": {
+            "ar": "إيفاء الكيل والوزن",
+            "en": "Giving full measure and weight"
+          },
+          "text": {
+            "ar": "أمر شعيب قومه أن يوفوا الكيل ولا يكونوا من المخسرين، وأن يزنوا بالقسطاس المستقيم.",
+            "en": "Shu'ayb commanded his people to give full measure, not to be among those who cause loss, and to weigh with the straight balance."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "026-c04",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "214",
+        "title": {
+          "ar": "إنذار العشيرة الأقربين",
+          "en": "Warning one's nearest kin"
+        },
+        "text": {
+          "ar": "أُمر النبي ﷺ أن ينذر عشيرته الأقربين، الأقرب فالأقرب.",
+          "en": "The Prophet ﷺ is commanded to warn his nearest kin, the closest first."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:214",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:214",
+          "result": "verified",
+          "evidence": "Warn, O Messenger, the nearest of your people first, lest punishment befall them."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "26:214",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:214",
+          "result": "verified",
+          "evidence": "Warn, O Messenger, the nearest of your people of Our punishment."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "26:214",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:214",
+          "result": "verified",
+          "evidence": "After perfecting himself he was told to warn his nearest kin; he did so with all clans of Quraysh."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative to the Prophet; explanation says so."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "026-c05",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "215",
+        "title": {
+          "ar": "خفض الجناح للمؤمنين",
+          "en": "Gentleness towards the believers"
+        },
+        "text": {
+          "ar": "أُمر النبي ﷺ أن يلين جانبه فعلًا وقولًا لمن اتبعه من المؤمنين رحمة بهم.",
+          "en": "The Prophet ﷺ is commanded to be gentle in deed and word to the believers who follow him, out of mercy."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:215",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:215",
+          "result": "verified",
+          "evidence": "Be gentle in deed and word to the believers who follow you, out of mercy."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "26:215",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:215",
+          "result": "verified",
+          "evidence": "Be gentle and humble in speech to those who show response to your call."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "26:215",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:215",
+          "result": "verified",
+          "evidence": "Gentleness, kind speech and good character toward the believers; the Prophet did so."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative to the Prophet."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "026-c06",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "217",
+        "title": {
+          "ar": "التوكل على العزيز الرحيم",
+          "en": "Relying on the Mighty, the Merciful"
+        },
+        "text": {
+          "ar": "أُمر النبي ﷺ بالاعتماد في أموره كلها على الله العزيز الرحيم، قال السعدي: أعظم مساعد للعبد على القيام بما أُمر به الاعتماد على ربه.",
+          "en": "The Prophet ﷺ is commanded to rely in all his affairs on the Mighty, the Merciful. al-Sa'di: the greatest help for a servant in doing what he is commanded is relying on his Lord."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:217",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:217",
+          "result": "verified",
+          "evidence": "Rely in all your affairs on the Mighty who punishes enemies, the Merciful to those who turn back."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "26:217",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:217",
+          "result": "verified",
+          "evidence": "Entrust your affair to Allah, the Mighty, the Merciful who sees you in prayer."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "26:217",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:217",
+          "result": "verified",
+          "evidence": "The greatest aid to doing what is commanded is reliance on one's Lord; hence the command to rely on Him."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative to the Prophet; general principle stated by al-Sa'di."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "026-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "213",
+        "title": {
+          "ar": "التحذير من دعاء غير الله",
+          "en": "Warning against calling on another god"
+        },
+        "text": {
+          "ar": "نُهي عن عبادة معبود آخر مع الله لئلا يكون من المعذبين، قال السعدي: ينهى رسوله أصلًا وأمته أسوة له.",
+          "en": "Worshipping another god alongside Allah is forbidden, lest one be among the punished. al-Sa'di: the prohibition is to the Messenger first, and to his community following him."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:213",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:213",
+          "result": "verified",
+          "evidence": "Do not worship another deity with Allah, lest you be among the punished."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "26:213",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:213",
+          "result": "verified",
+          "evidence": "Do not worship another with Allah, lest the punishment of others befall you."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "26:213",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:213",
+          "result": "verified",
+          "evidence": "Allah forbids His Messenger primarily, and his community following him, from calling on other than Allah."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Prohibition addressed to the Messenger; derived for the community via al-Sa'di."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "026-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "151-152",
+        "title": {
+          "ar": "التحذير من طاعة المسرفين",
+          "en": "Warning against obeying the transgressors"
+        },
+        "text": {
+          "ar": "نهى صالح قومه عن الانقياد لأمر المتجاوزين للحد، الذين ينشرون المعاصي ولا يصلحون أنفسهم.",
+          "en": "Salih forbade his people to follow the transgressors, who spread sin in the land and do not reform themselves."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:151",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:151",
+          "result": "verified",
+          "evidence": "Do not follow the command of those who transgress against themselves by sins."
+        },
+        {
+          "index": 1,
+          "sourceId": "saadi",
+          "cited": "26:151",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:151",
+          "result": "verified",
+          "evidence": "Do not obey the command of the transgressors."
+        },
+        {
+          "index": 2,
+          "sourceId": "mukhtasar",
+          "cited": "26:152",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:152",
+          "result": "verified",
+          "evidence": "Those who corrupt the land by spreading sins and do not reform themselves by obedience."
+        },
+        {
+          "index": 3,
+          "sourceId": "muyassar",
+          "cited": "26:150",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:150 (block covers 26:150-152)",
+          "result": "verified",
+          "evidence": "Do not follow the transgressors who persist in corruption without reform (block covers 151-152)."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Prophet's words to his people; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "026-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "128-130",
+        "title": {
+          "ar": "التحذير من العبث والتجبر",
+          "en": "Warning against vain building and tyranny"
+        },
+        "text": {
+          "ar": "أنكر هود على قومه بناءهم العبث، وبطشهم بالخلق جبارين بلا رأفة.",
+          "en": "Hud rebuked his people for pointless building and for striking at people as tyrants, without mercy."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:128",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:128",
+          "result": "verified",
+          "evidence": "Do you build a landmark on every height in vain, without benefit?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "26:128",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:128 (block covers 26:128-130)",
+          "result": "verified",
+          "evidence": "Building lofty structures to mock passers-by is vain; when you strike, you strike as tyrants (block covers 128-130)."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "26:128",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:128",
+          "result": "verified",
+          "evidence": "Building landmarks at every pass in vain, without benefit."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "26:130",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:130",
+          "result": "verified",
+          "evidence": "When you assault by killing or beating, you do so as tyrants without mercy."
+        },
+        {
+          "index": 4,
+          "sourceId": "saadi",
+          "cited": "26:130",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:130",
+          "result": "verified",
+          "evidence": "They used their strength in tyranny and frivolity; their prophet forbade it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Prophet's rebuke; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "026-p04",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "165-166",
+        "title": {
+          "ar": "التحذير من فاحشة قوم لوط",
+          "en": "Warning against the indecency of Lut's people"
+        },
+        "text": {
+          "ar": "أنكر لوط على قومه إتيان الذكران وترك ما خلق الله لهم من أزواجهم، وذلك عدوان.",
+          "en": "Lut rebuked his people for approaching men and leaving the spouses Allah created for them; this is transgression."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:165",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:165",
+          "result": "verified",
+          "evidence": "Do you approach males among people?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "26:165",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:165",
+          "result": "verified",
+          "evidence": "You approach males and leave the spouses Allah created for you; you transgress the lawful into the forbidden."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "26:165",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:165",
+          "result": "verified",
+          "evidence": "With their shirk they did an unprecedented indecency, choosing males and abandoning their wives out of excess and aggression."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "26:166",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:166",
+          "result": "verified",
+          "evidence": "You leave what Allah created for you in your wives; you transgress Allah's limits."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "26:166",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:166 (block shared with 26:165)",
+          "result": "verified",
+          "evidence": "Same block as 26:165: transgressing the lawful into the forbidden."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "26:166",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:166 (block shared with 26:165)",
+          "result": "verified",
+          "evidence": "Same block as 26:165."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Prophet's rebuke; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "026-p05",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "183",
+        "title": {
+          "ar": "التحذير من البخس والإفساد",
+          "en": "Warning against cheating and corruption"
+        },
+        "text": {
+          "ar": "نهى شعيب قومه عن إنقاص حقوق الناس وعن الإكثار من الفساد في الأرض.",
+          "en": "Shu'ayb forbade his people to cut short people's rights or to spread corruption in the land."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:183",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:183",
+          "result": "verified",
+          "evidence": "Do not diminish people's rights or spread corruption in the land by sins."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "26:181",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:181 (block covers 26:181-183)",
+          "result": "verified",
+          "evidence": "Do not cut short people's rights in measure or weight, nor spread corruption (block covers 181-183)."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Prophet's words; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "026-c03"
+        ],
+        "note": "Same passage as c03 (positive command vs prohibition); acceptable."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "026-p06",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "224-227",
+        "title": {
+          "ar": "التحذير من شعر الباطل",
+          "en": "Warning against poetry built on falsehood"
+        },
+        "text": {
+          "ar": "وصف الله الشعراء بأن الضالين يتبعونهم وأنهم يقولون ما لا يعملون، واستثنى المؤمنين منهم العاملين الصالحات الذاكرين الله كثيرًا.",
+          "en": "Poets are followed by those astray and say what they do not do, except those who believe, do good and remember Allah much."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "26:224",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:224",
+          "result": "verified",
+          "evidence": "The poets (whom they claimed Muhammad was among) are followed by those who deviate from guidance."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "26:224",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:224 (block covers 26:224-226)",
+          "result": "verified",
+          "evidence": "Poets' poetry rests on falsehood; the misguided follow them; they say what they do not do."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "26:224",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:224",
+          "result": "verified",
+          "evidence": "Allah frees the Prophet from poetry; poets are followed by the misguided."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "26:227",
+          "location": "QuranEnc arabic_mokhtasar, entry 26:227",
+          "result": "verified",
+          "evidence": "Except believing poets who do good, remember Allah much and retaliate after being wronged."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "26:227",
+          "location": "Quran.com ar-tafsir-muyassar, entry 26:227",
+          "result": "verified",
+          "evidence": "Exception: believing poets who do good, remember Allah, defend the Messenger and Islam."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "26:227",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 26:227",
+          "result": "verified",
+          "evidence": "Exception for those who believe, do good, remember Allah much and defend after being wronged."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description with exception; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Exception kept; the context (rejecting the claim that the Prophet was a poet, al-Mukhtasar, al-Sa'di) is not mentioned but the item does not overgeneralise."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "Musa and Pharaoh and Ibrahim are listed but have no items; acceptable. The overview's opening statement was unsupported by its references (fixed).",
+    "sourceDifferences": [
+      {
+        "verses": "26:224",
+        "sources": [
+          "mukhtasar",
+          "muyassar"
+        ],
+        "difference": "al-Mukhtasar ties the passage to the claim that the Prophet was a poet; al-Muyassar describes poetry built on falsehood generally.",
+        "material": false
+      }
+    ],
+    "openQuestions": [
+      "026-p04: whether a ruling for the community is drawn from Lut's rebuke (left to the scholar per item note)."
+    ]
+  }
+}

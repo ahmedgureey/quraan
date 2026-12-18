@@ -1,0 +1,671 @@
+{
+  "surah": 72,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "072-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الجن سورة مكية. تخبر عن نفر من الجن استمعوا القرآن فآمنوا، وما قالوه في التوحيد وأحوالهم، وتقرر أن المساجد لله، وأن النبي ﷺ لا يملك لأحد ضرًّا ولا رشدًا وإنما هو مبلّغ، وأن الله وحده عالم الغيب إلا ما يطلع عليه من ارتضى من رسول. ولم يُحوَّل كلام الجن إلى أوامر. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Jinn is a Makkan Surah. It tells of a group of jinn who listened to the Qur'an and believed, and what they said about Allah's oneness and their own condition. It states that places of worship belong to Allah, that the Prophet ﷺ controls neither harm nor guidance for anyone and only conveys, and that Allah alone knows the unseen except what He discloses to a messenger He chooses. The jinn's words are not turned into commands. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "72:18",
+          "location": "QuranEnc arabic_mokhtasar, entry 72:18",
+          "result": "verified",
+          "evidence": "Mosques belong to Him; call on none with Him in them."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "72:18",
+          "location": "Quran.com ar-tafsir-muyassar, entry 72:18",
+          "result": "verified",
+          "evidence": "Mosques are for worshipping Allah alone; devote supplication and worship there to Him."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "72:18",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 72:18",
+          "result": "verified",
+          "evidence": "Neither worship-prayer nor request-prayer to other than Him; mosques built on sincerity."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "72:21-22",
+          "location": "QuranEnc arabic_mokhtasar, entries 72:21-22",
+          "result": "verified",
+          "evidence": "The Prophet says he cannot repel harm or bring benefit; none protects him from Allah."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "72:21",
+          "location": "Quran.com ar-tafsir-muyassar, entry 72:21",
+          "result": "verified",
+          "evidence": "Cannot harm or benefit; can only convey the message."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "72:21-22",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 72:21-22",
+          "result": "verified",
+          "evidence": "He is a servant with no power; if he has none, others even less."
+        },
+        {
+          "index": 6,
+          "sourceId": "mukhtasar",
+          "cited": "72:26-27",
+          "location": "QuranEnc arabic_mokhtasar, entries 72:26-27",
+          "result": "verified",
+          "evidence": "Allah knows all the unseen; discloses to none except a chosen messenger, guarded by angels."
+        },
+        {
+          "index": 7,
+          "sourceId": "muyassar",
+          "cited": "72:25",
+          "location": "Quran.com ar-tafsir-muyassar, entry 72:25",
+          "result": "verified",
+          "evidence": "Knower of the unseen; reveals part of it to chosen messengers, guarded from the jinn."
+        },
+        {
+          "index": 8,
+          "sourceId": "saadi",
+          "cited": "72:26-27",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 72:26-27",
+          "result": "verified",
+          "evidence": "He alone knows the unseen; informs a messenger as His wisdom requires."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "72:1",
+          "finding": "A group of jinn listened to the Prophet's recitation and told their people they heard an admirable recitation."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": "Overview, not a classified item."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13). Also: Removed an internal drafting note (\"not turned into instructions/commands\") from the user-facing overview (CONTENT_GUIDELINES §15.7).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar and al-Muyassar 72:26-27).",
+        "changedFields": [
+          "overview.text.ar",
+          "overview.text"
+        ],
+        "after": {
+          "text": {
+            "ar": "سورة الجن سورة مكية. تخبر عن نفر من الجن استمعوا القرآن فآمنوا، وما قالوه في التوحيد وأحوالهم، وتقرر أن المساجد لله، وأن النبي ﷺ لا يملك لأحد ضرًّا ولا رشدًا وإنما هو مبلّغ، وأن الله وحده عالم الغيب إلا ما يُطلع عليه من يختاره ويرضاه من الرسل. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-Jinn is a Makkan Surah. It tells of a group of jinn who listened to the Qur'an and believed, and what they said about Allah's oneness and their own condition. It states that places of worship belong to Allah, that the Prophet ﷺ controls neither harm nor guidance for anyone and only conveys, and that Allah alone knows the unseen except what He discloses to a messenger He chooses. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "The jinn's listening (72:1) is not in a cited entry of the overview but is confirmed by al-Mukhtasar 72:1 (read)."
+    },
+    {
+      "claimId": "072-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "16",
+        "title": {
+          "ar": "الاستقامة على طريق الإسلام",
+          "en": "Steadfastness on the way of Islam"
+        },
+        "text": {
+          "ar": "لو استقام الجن والإنس على طريق الإسلام لسقاهم الله ماءً كثيرًا وأمدهم بالنعم ليختبرهم أيشكرون، وقال السعدي: لم يمنعهم ذلك إلا ظلمهم وعدوانهم.",
+          "en": "Had jinn and humans kept to the way of Islam, Allah would have given them abundant water and favours, to test whether they would be grateful. al-Sa'di: only their wrongdoing and transgression kept it from them."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "72:16",
+          "location": "QuranEnc arabic_mokhtasar, entry 72:16",
+          "result": "verified",
+          "evidence": "Had jinn and humans kept to Islam, Allah would give them abundant water and favours."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "72:16",
+          "location": "Quran.com ar-tafsir-muyassar, entry 72:16",
+          "result": "verified",
+          "evidence": "Had disbelievers kept to Islam, abundant water and provision, to test their gratitude."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "72:16",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 72:16",
+          "result": "verified",
+          "evidence": "Had they been upright, ample water; only wrongdoing and transgression prevented it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Conditional statement; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "072-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "belief",
+        "flags": [],
+        "verses": "26-27",
+        "title": {
+          "ar": "الله وحده عالم الغيب",
+          "en": "Allah alone knows the unseen"
+        },
+        "text": {
+          "ar": "الله وحده يعلم ما غاب، ولا يُطلع عليه أحدًا إلا من اختاره من الرسل، فيطلعه على ما شاء ويحفظه بالملائكة، وقال السعدي: انفرد بعلم الضمائر والأسرار والغيب.",
+          "en": "Allah is the Knower of the unseen and discloses it to no one except a messenger He approves, to whom He shows what He wills, guarded by angels. al-Sa'di: He alone knows what is in hearts, secrets and the unseen."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "72:26-27",
+          "location": "QuranEnc arabic_mokhtasar, entries 72:26-27",
+          "result": "verified",
+          "evidence": "He knows all the unseen; discloses it to none but an approved messenger, guarded by angels."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "72:25",
+          "location": "Quran.com ar-tafsir-muyassar, entry 72:25",
+          "result": "verified",
+          "evidence": "Reveals some of the unseen to chosen messengers, with guarding angels."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "72:26-27",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 72:26-27",
+          "result": "verified",
+          "evidence": "He alone knows hearts, secrets and the unseen; informs messengers as wisdom requires."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement of belief; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "072-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "belief",
+        "flags": [],
+        "verses": "21-22",
+        "title": {
+          "ar": "لا يملك أحد ضرًّا ولا نفعًا لغيره من دون الله",
+          "en": "No one, not even the Prophet, controls harm or benefit"
+        },
+        "text": {
+          "ar": "أُمر النبي ﷺ أن يخبرهم أنه لا يقدر على دفع ضر عنهم ولا جلب نفع لهم، وأنه لا ينقذه من الله أحد إن عصاه، وقال السعدي: إذا كان الرسول وهو أكمل الخلق لا يملك ذلك فغيره من باب أولى.",
+          "en": "The Prophet ﷺ is told to say: I have no power to harm you or guide you, and no one can protect me from Allah. al-Sa'di: if the Messenger, the most perfect of creation, has no such power, others have it even less."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "72:21-22",
+          "location": "QuranEnc arabic_mokhtasar, entries 72:21-22",
+          "result": "verified",
+          "evidence": "Say: I cannot repel harm or bring benefit; none will save me if I disobey."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "72:21",
+          "location": "Quran.com ar-tafsir-muyassar, entry 72:21",
+          "result": "verified",
+          "evidence": "Same, addressed to the Messenger; he can only convey."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "72:21-22",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 72:21-22",
+          "result": "verified",
+          "evidence": "If the most perfect of creation has no such power, others have even less."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Command to the Prophet to say it, stated; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "072-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": "prohibition",
+        "flags": [],
+        "verses": "18",
+        "title": {
+          "ar": "لا تدعوا مع الله أحدًا في المساجد",
+          "en": "Do not call upon anyone besides Allah in places of worship"
+        },
+        "text": {
+          "ar": "المساجد لعبادة الله وحده فلا يُعبد فيها غيره ولا يُدعى معه أحد، قال السعدي: لا دعاء عبادة ولا دعاء مسألة، وقال الميسر: وأخلصوا له الدعاء والعبادة فيها.",
+          "en": "Places of worship belong to Allah, so call upon no one besides Allah. al-Sa'di: neither in the prayer of worship nor in asking; al-Muyassar: devote supplication and worship in them to Him alone."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "72:18",
+          "location": "QuranEnc arabic_mokhtasar, entry 72:18",
+          "result": "verified",
+          "evidence": "Mosques are His; call on none with Allah in them."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "72:18",
+          "location": "Quran.com ar-tafsir-muyassar, entry 72:18",
+          "result": "verified",
+          "evidence": "Worship none but Him in mosques; devote supplication and worship there to Him."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "72:18",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 72:18",
+          "result": "verified",
+          "evidence": "No prayer of worship or of request to other than Allah; mosques built on sincerity."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "The verse wording itself prohibits; addressed generally (al-Mukhtasar/al-Muyassar address \"you\"). Explicit acceptable."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic title reproduced the verse wording of 72:18 (§13).",
+        "evidence": "al-Muyassar 72:18: worship none but Allah in mosques and devote supplication there to Him.",
+        "changedFields": [
+          "title.ar"
+        ],
+        "after": {
+          "type": "explicit_prohibition",
+          "verses": "18",
+          "title": {
+            "ar": "النهي عن دعاء غير الله في المساجد",
+            "en": "Do not call upon anyone besides Allah in places of worship"
+          },
+          "text": {
+            "ar": "المساجد لعبادة الله وحده فلا يُعبد فيها غيره ولا يُدعى معه أحد، قال السعدي: لا دعاء عبادة ولا دعاء مسألة، وقال الميسر: وأخلصوا له الدعاء والعبادة فيها.",
+            "en": "Places of worship belong to Allah, so call upon no one besides Allah. al-Sa'di: neither in the prayer of worship nor in asking; al-Muyassar: devote supplication and worship in them to Him alone."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Substance verified; the Arabic title reproduced the verse wording."
+    },
+    {
+      "claimId": "072-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "6",
+        "title": {
+          "ar": "التحذير من الاستعاذة بالجن",
+          "en": "Warning against seeking refuge with the jinn"
+        },
+        "text": {
+          "ar": "كان رجال من الإنس في الجاهلية يستجيرون برجال من الجن فازدادوا خوفًا وطغيانًا، وقال الميسر: هذه الاستعاذة بغير الله من الشرك الأكبر، وفي الآية تحذير شديد من اللجوء إلى السحرة والمشعوذين.",
+          "en": "Men among humans used to seek refuge with men among the jinn, which only increased them in fear and transgression. al-Muyassar: seeking refuge in other than Allah is major shirk, and the verse strongly warns against resorting to sorcerers and charlatans."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "72:6",
+          "location": "QuranEnc arabic_mokhtasar, entry 72:6",
+          "result": "verified",
+          "evidence": "In pre-Islamic times humans sought protection with jinn in fearful places; humans grew more afraid."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "72:6",
+          "location": "Quran.com ar-tafsir-muyassar, entry 72:6",
+          "result": "verified",
+          "evidence": "Jinn increased humans in fear; such refuge-seeking is major shirk; warns against sorcerers and charlatans."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "72:6",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 72:6",
+          "result": "partially_verified",
+          "evidence": "Humans worshipped jinn and sought refuge with them; two readings: humans increased jinn in arrogance, or jinn increased humans in fright."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "ibn-kathir",
+          "entry": "72:6",
+          "finding": "Reports several readings of the increase: fear and terror, sin, transgression, jinn growing bolder."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": "Narrative from the jinn; derived warning."
+      },
+      "context": {
+        "result": "misleading",
+        "note": "The draft merged differing readings (\"fear and transgression\") into one statement none of the sources makes."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Explanation merged differing readings of who was increased in what into a single statement; al-Sa'di gives two readings. Also: Arabic text repeated Quranic wording (4 shared words); reworded.",
+        "evidence": "al-Mukhtasar/al-Muyassar: humans increased in fear; al-Sa'di: humans increased jinn in arrogance, or jinn increased humans in fright; Ibn Kathir lists several views.",
+        "changedFields": [
+          "explanation",
+          "explanation.ar",
+          "explanation.so",
+          "explanation.en"
+        ],
+        "after": {
+          "type": "derived_warning",
+          "verses": "6",
+          "title": {
+            "ar": "التحذير من الاستعاذة بالجن",
+            "en": "Warning against seeking refuge with the jinn"
+          },
+          "text": {
+            "ar": "كان بعض الإنس في الجاهلية يستجيرون ببعض الجن، قال المختصر والميسر: فزاد ذلك الإنسَ خوفًا ورعبًا، وذكر السعدي وجهين: أن الإنس زادوا الجن طغيانًا وتكبرًا، أو أن الجن زادوا الإنس ذعرًا، وقال الميسر: هذه الاستعاذة بغير الله من الشرك الأكبر، وفي الآية تحذير شديد من اللجوء إلى السحرة والمشعوذين.",
+            "en": "In the pre-Islamic era some humans used to seek the protection of some of the jinn. al-Mukhtasar and al-Muyassar: this increased the humans in fear; al-Sa'di gives two readings: the humans increased the jinn in arrogance, or the jinn increased the humans in fright. al-Muyassar: seeking refuge in other than Allah is major shirk, and the verse strongly warns against resorting to sorcerers and charlatans."
+          }
+        }
+      },
+      "scholarQuestion": "The \"major shirk\" judgement is stated only by al-Muyassar (al-Sa'di implies worship of jinn). Should the item carry a legal_ruling/creed flag with a second source?",
+      "notes": ""
+    },
+    {
+      "claimId": "072-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "17",
+        "title": {
+          "ar": "التحذير من الإعراض عن ذكر الله",
+          "en": "Warning against turning away from the Lord's remembrance"
+        },
+        "text": {
+          "ar": "من أعرض عن القرآن ومواعظه أدخله ربه عذابًا شاقًّا، وقال السعدي: من أعرض عن ذكر الله الذي هو كتابه فلم يتبعه.",
+          "en": "Whoever turns away from his Lord's remembrance, He will make him enter a severe punishment. al-Sa'di: remembrance here is His Book; this is whoever does not follow it."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "72:17",
+          "location": "QuranEnc arabic_mokhtasar, entry 72:17",
+          "result": "verified",
+          "evidence": "Whoever turns from the Qur'an and its admonitions enters a hard punishment."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "72:16",
+          "location": "Quran.com ar-tafsir-muyassar, entry 72:16",
+          "result": "verified",
+          "evidence": "Whoever turns from obedience and the Qur'an enters severe punishment."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "72:17",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 72:17",
+          "result": "verified",
+          "evidence": "Remembrance is His Book; whoever does not follow it, severe punishment."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "072-p04",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "23",
+        "title": {
+          "ar": "التحذير من معصية الله ورسوله",
+          "en": "Warning against disobeying Allah and His Messenger"
+        },
+        "text": {
+          "ar": "ليس للنبي ﷺ إلا تبليغ رسالة الله، ومن عصى الله ورسوله فمصيره النار.",
+          "en": "The Prophet ﷺ has only to convey Allah's message; whoever disobeys Allah and His Messenger has the fire of Hell."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "72:23",
+          "location": "QuranEnc arabic_mokhtasar, entry 72:23",
+          "result": "verified",
+          "evidence": "He can only convey; whoever disobeys Allah and His Messenger enters Hell forever."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "72:21",
+          "location": "Quran.com ar-tafsir-muyassar, entry 72:21",
+          "result": "verified",
+          "evidence": "He can only convey; whoever disobeys and turns from the religion has Hell forever."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "72:23",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 72:23",
+          "result": "verified",
+          "evidence": "Only conveying distinguishes him; the eternity refers to disbelief-level disobedience, not mere sin."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "ibn-kathir",
+          "entry": "72:23",
+          "finding": "Whoever disobeys after the message is conveyed has Hell eternally; no explicit restriction stated in the part read."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": "Derived warning."
+      },
+      "context": {
+        "result": "qualification_missing",
+        "note": "al-Sa'di's restriction to disbelief was only in the note, not in the explanation."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Explanation omitted the qualification that the threat concerns disobedience amounting to disbelief, risking generalisation to every sin.",
+        "evidence": "al-Sa'di 72:23: the intended disobedience is that of disbelief; mere sin does not entail eternity in the Fire. al-Muyassar adds turning from the religion.",
+        "changedFields": [
+          "explanation"
+        ],
+        "after": {
+          "type": "derived_warning",
+          "verses": "23",
+          "title": {
+            "ar": "التحذير من معصية الله ورسوله",
+            "en": "Warning against disobeying Allah and His Messenger"
+          },
+          "text": {
+            "ar": "ليس للنبي ﷺ إلا تبليغ رسالة الله، ومن عصى الله ورسوله فمصيره النار، وقال السعدي: المراد المعصية الكفرية، وأما مجرد المعصية فلا يوجب الخلود في النار.",
+            "en": "The Prophet ﷺ has only to convey Allah's message; whoever disobeys Allah and His Messenger has the fire of Hell. al-Sa'di: this means disobedience that amounts to disbelief; mere sin does not bring eternity in the Fire."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "The jinn's statements on the heavens being guarded (72:8-10) are not drafted; acceptable.",
+    "sourceDifferences": [
+      {
+        "verses": "72:6",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi",
+          "ibn-kathir"
+        ],
+        "difference": "Who increased whom and in what: humans in fear (al-Mukhtasar, al-Muyassar); jinn in arrogance or humans in fright (al-Sa'di); several views (Ibn Kathir).",
+        "material": true
+      },
+      {
+        "verses": "72:23",
+        "sources": [
+          "saadi",
+          "muyassar",
+          "ibn-kathir"
+        ],
+        "difference": "al-Sa'di restricts eternal Fire to disbelief-level disobedience; al-Muyassar links it to turning from the religion; Ibn Kathir states it without restriction in the part read.",
+        "material": true
+      }
+    ],
+    "openQuestions": [
+      "072-p02: \"major shirk\" is attributed to al-Muyassar alone; flag needed?"
+    ]
+  }
+}

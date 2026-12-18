@@ -9,7 +9,7 @@
   },
   "revelation": "madani",
   "ayahCount": 200,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -112,9 +112,9 @@
         "en": "Loving Allah means following the Messenger"
       },
       "explanation": {
-        "so": "Qofka sheegta inuu Alle jecel yahay waa inuu raaco Rasuulka ﷺ si muuqata iyo si qarsoon; markaas ayuu Alle jeclaadaa oo dambiyadiisa u dhaafaa. Alle iyo Rasuulkana waa la adeecaa.",
-        "ar": "من ادعى محبة الله فعليه اتباع الرسول ﷺ ظاهرًا وباطنًا، فينال محبة الله ومغفرته، ويطيع الله ورسوله.",
-        "en": "Whoever claims to love Allah must follow the Messenger ﷺ outwardly and inwardly, and so gain Allah's love and forgiveness, obeying Allah and His Messenger."
+        "so": "Rasuulka ﷺ waxaa la faray inuu dadka u sheego in qofka sheegta inuu Alle jecel yahay uu waajib ku yahay inuu isaga raaco si muuqata iyo si qarsoon; markaas ayuu Alle jeclaadaa oo dambiyadiisa u dhaafaa. Waxaa kale oo la faray inuu dadka ku amro inay Alle iyo Rasuulkiisa adeecaan.",
+        "ar": "أُمر الرسول ﷺ أن يبلّغ الناس أن من ادعى محبة الله فعليه اتباعه ظاهرًا وباطنًا، فينال محبة الله ومغفرته، وأن يأمرهم بطاعة الله ورسوله.",
+        "en": "The Messenger ﷺ is commanded to tell people that whoever claims to love Allah must follow him outwardly and inwardly, and so gain Allah's love and forgiveness, and to command them to obey Allah and His Messenger."
       },
       "verses": [
         {
@@ -191,7 +191,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit — imperative conveyed through \"Say\" to people; al-Muyassar: the verse judges every claim of love for Allah."
+        "notes": "AI research note (unreviewed): explicit — imperative conveyed through \"Say\" to people; al-Muyassar: the verse judges every claim of love for Allah. | Phase 11 AI audit 2026-12-18: Explanation now states that the imperative is addressed to the Messenger ﷺ to convey (guideline §5 rule 5); al-Mukhtasar 3:31-32 and al-Muyassar 3:31 both read it as \"Say, O Messenger\". Meaning otherwise unchanged."
       }
     },
     {
@@ -749,7 +749,7 @@
       },
       "explanation": {
         "so": "Kuwa caqliga lihi Alle way xusaan xaalad kasta — taagnaan, fadhi iyo jiifba — waxayna ka fiirsadaan abuurta samooyinka iyo dhulka.",
-        "ar": "أولو الألباب يذكرون الله في كل أحوالهم قيامًا وقعودًا وعلى جنوبهم، ويتفكرون في خلق السماوات والأرض.",
+        "ar": "أولو الألباب يذكرون الله في كل أحوالهم: في حال القيام والجلوس والاضطجاع، ويتأملون كيف أوجد الله السماوات والأرض.",
         "en": "People of understanding remember Allah in every state — standing, sitting and lying down — and reflect on the creation of the heavens and earth."
       },
       "verses": [
@@ -811,7 +811,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — praise of a quality, not an imperative."
+        "notes": "AI research note (unreviewed): derived — praise of a quality, not an imperative. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     },
     {
@@ -1175,9 +1175,9 @@
         "en": "Do not consume riba"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa loo diiday inay cunaan ribada sida ay u laban-laabmayso, waxaana la faray inay Alle ka cabsadaan.",
-        "ar": "نُهي المؤمنون عن أكل الربا أضعافًا مضاعفة، وأُمروا بتقوى الله.",
-        "en": "Believers are forbidden to consume riba multiplying many times over, and are commanded to be mindful of Allah."
+        "so": "Mu'miniinta waxaa loo diiday inay cunaan ribada, taas oo jaahiliyadda deynta laban-laab uga dhigi jirtay, waxaana la faray inay Alle ka cabsadaan. Tafsiirradu waxay sheegaan in xusidda laban-laabku ay muujinayso xumaanta ribada, iyo in ribadu xaaraan tahay xataa haddii korodhku yar yahay.",
+        "ar": "نُهي المؤمنون عن أكل الربا الذي كان يتضاعف على المدين أضعافًا كثيرة كما في الجاهلية، وأُمروا بتقوى الله. وذِكرُ التضعيف تنبيه على شدة قبحه، والربا محرّم وإن قلّت الزيادة.",
+        "en": "Believers are forbidden to consume riba, which in pre-Islamic practice multiplied a debt many times over, and are commanded to be mindful of Allah. The commentaries explain that the mention of multiplying shows how grave it is, and that riba is forbidden even when the increase is small."
       },
       "verses": [
         {
@@ -1241,7 +1241,7 @@
           "legal_ruling",
           "disputed"
         ],
-        "notes": "AI research note (unreviewed): explicit (lā + jussive). Scope: al-Mukhtasar speaks of the doubled increase as in the pre-Islamic era; al-Muyassar: every kind of riba, even a small increase. See also 002-p09."
+        "notes": "AI research note (unreviewed): explicit (lā + jussive). Scope: al-Mukhtasar speaks of the doubled increase as in the pre-Islamic era; al-Muyassar: every kind of riba, even a small increase. See also 002-p09. | Phase 11 AI audit 2026-12-18: Text could be read as forbidding only multiplied riba. Al-Muyassar 3:130: every kind of riba, even a small increase; al-Sa'di 3:130: \"multiplied\" points to its severity and the pre-Islamic practice; Ibn Kathir 3:130 describes the same pre-Islamic practice. Added this qualification."
       }
     },
     {
@@ -1334,9 +1334,9 @@
         "en": "Do not be like those who deny Allah's decree"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa loo diiday inay la mid noqdaan kuwa yidhaahda \"hadday nala joogi lahaayeen ma dhimateen\", iyagoo diidaya in nolosha iyo dhimashadu Alle gacantiisa ku jirto.",
-        "ar": "نُهي المؤمنون عن مشابهة الكافرين الذين يقولون: لو كانوا عندنا ما ماتوا، منكرين أن الحياة والموت بيد الله.",
-        "en": "Believers are forbidden to be like the disbelievers who say \"had they stayed with us they would not have died\", denying that life and death are in Allah's hand."
+        "so": "Mu'miniinta waxaa loo diiday inay la mid noqdaan gaalada sheegta in walaalahood dhintay ay dhimasho ka badbaadi lahaayeen haddii ay la joogi lahaayeen, iyagoo diidaya in nolosha iyo dhimashadu Alle gacantiisa ku jirto.",
+        "ar": "نُهي المؤمنون عن التشبه بالكافرين الذين يزعمون أن من مات من إخوانهم لو بقي معهم لسلم من الموت، منكرين أن الحياة والموت بيد الله.",
+        "en": "Believers are forbidden to be like the disbelievers who claim that their brethren who died would have been spared death had they stayed with them, denying that life and death are in Allah's hand."
       },
       "verses": [
         {
@@ -1397,7 +1397,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit (lā + jussive)."
+        "notes": "AI research note (unreviewed): explicit (lā + jussive). | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13); Somali/English rephrased."
       }
     },
     {
@@ -1412,7 +1412,7 @@
       },
       "explanation": {
         "so": "Qofkii si qarsoodi ah wax uga qaata qaniimada wuxuu maalinta qiyaame iman doonaa isagoo sita, si loogu sharafdhaco hortooda dadka.",
-        "ar": "من غلّ من الغنيمة جاء بما غلّ يوم القيامة فيُفضح أمام الخلق.",
+        "ar": "من أخذ من الغنيمة شيئًا خفية جاء يوم القيامة يحمل ما أخذه فيُفضح أمام الخلق.",
         "en": "Whoever secretly takes from the spoils will bring it on the Day of Resurrection and be exposed before all creation."
       },
       "verses": [
@@ -1476,7 +1476,7 @@
         "flags": [
           "legal_ruling"
         ],
-        "notes": "AI research note (unreviewed): derived warning — the verse states what is not fitting for a prophet and threatens the one who does it; al-Sa'di: ghulul includes betrayal in any wealth one manages."
+        "notes": "AI research note (unreviewed): derived warning — the verse states what is not fitting for a prophet and threatens the one who does it; al-Sa'di: ghulul includes betrayal in any wealth one manages. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     },
     {
@@ -1645,7 +1645,7 @@
       },
       "explanation": {
         "so": "Kuwa ku farxa xumaha ay sameeyeen oo jecel in lagu ammaano khayr aanay samayn, ma badbaadi doonaan ciqaabta.",
-        "ar": "الذين يفرحون بما أتوا من القبائح ويحبون أن يُحمدوا بما لم يفعلوا ليسوا بمنجاة من العذاب.",
+        "ar": "من فرح بما ارتكبه من القبائح وأحب أن يُثنى عليه بخير لم يصنعه فليس بناجٍ من العذاب.",
         "en": "Those who rejoice in the wrong they have done and love to be praised for good they did not do will not escape punishment."
       },
       "verses": [
@@ -1707,7 +1707,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning; al-Muyassar names Jews and hypocrites as examples and calls it a warning to everyone who does so."
+        "notes": "AI research note (unreviewed): derived warning; al-Muyassar names Jews and hypocrites as examples and calls it a warning to everyone who does so. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     }
   ],

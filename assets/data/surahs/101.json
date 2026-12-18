@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 11,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -18,6 +18,22 @@
       "en": "Al-Qari'ah is a Makkan Surah. It describes the Hour that strikes hearts with its terror, when people are like scattered moths and mountains like carded wool. Whoever's good deeds outweigh his bad will have a pleasing life, and whoever's bad deeds outweigh his good will have an intensely hot Fire as his abode. The selected teachings are not a complete list."
     },
     "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 101,
+        "verses": {
+          "from": 1,
+          "to": 5
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/101 (verses 101:1-5; accessed 2026-12-18)",
+        "status": "draft"
+      },
       {
         "sourceId": "mukhtasar",
         "surah": 101,
@@ -71,7 +87,7 @@
         "surah": 101,
         "verses": {
           "from": 8,
-          "to": 9
+          "to": 11
         },
         "location": {
           "volume": null,
@@ -79,7 +95,7 @@
           "section": null
         },
         "edition": null,
-        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/101 (verses 101:8-9; accessed 2026-12-18)",
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/101 (verses 101:8-11; accessed 2026-12-18)",
         "status": "draft"
       },
       {
@@ -214,7 +230,7 @@
       "verses": [
         {
           "from": 8,
-          "to": 9
+          "to": 11
         }
       ],
       "references": [
@@ -223,7 +239,7 @@
           "surah": 101,
           "verses": {
             "from": 8,
-            "to": 9
+            "to": 11
           },
           "location": {
             "volume": null,
@@ -231,7 +247,7 @@
             "section": null
           },
           "edition": null,
-          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/101 (verses 101:8-9; accessed 2026-12-18)",
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/101 (verses 101:8-11; accessed 2026-12-18)",
           "status": "draft"
         },
         {
@@ -270,7 +286,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning. al-Muyassar's 101:8 block covers 8–9. al-Saʿdi's second reading of 101:9 is not drafted."
+        "notes": "AI research note (unreviewed): derived warning. al-Muyassar's 101:8 block covers 8–9. al-Saʿdi's second reading of 101:9 is not drafted. | Phase 11 AI audit 2026-12-18: verses widened from 8-9 to 8-11 and al-Mukhtasar reference to 101:8-11, because \"intensely hot Fire\" is al-Mukhtasar 101:11, not in the 101:8-9 entries."
       }
     }
   ],

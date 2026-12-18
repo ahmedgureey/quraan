@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 123,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -144,9 +144,9 @@
         "en": "Seeking forgiveness and repenting"
       },
       "explanation": {
-        "so": "Dadka waxaa la faray inay Rabbigood dambi-dhaaf weyddiistaan kana toobad keenaan; wuxuu ku raaxaynayaa raaxo wanaagsan ilaa muddo, qof kasta oo fadli leh fadligiisa ayuu siinayaa.",
-        "ar": "أُمر الناس أن يستغفروا ربهم ثم يتوبوا إليه، فيمتعهم متاعًا حسنًا إلى أجل مسمى، ويؤتي كل ذي فضل فضله.",
-        "en": "People are commanded to seek forgiveness from their Lord and then turn to Him in repentance; He will grant them good enjoyment for a set term and give every person of merit their due."
+        "so": "Dadka waxaa la faray inay Rabbigood dambi-dhaaf weyddiistaan kadibna toobad ugu laabtaan; wuxuu adduunka ku siinayaa nolol wanaagsan ilaa ajalkoodu ka dhammaado, qof kasta oo wanaag sameeyana abaalka camalkiisa ayuu siinayaa.",
+        "ar": "أُمر الناس أن يطلبوا المغفرة من ربهم ثم يرجعوا إليه بالتوبة، فيرزقهم في الدنيا عيشًا طيبًا إلى نهاية آجالهم، ويعطي كل صاحب عمل صالح جزاء عمله.",
+        "en": "People are commanded to seek forgiveness from their Lord and then turn back to Him in repentance; He will let them live well in this world until their appointed end and give every doer of good the reward of their deeds."
       },
       "verses": [
         {
@@ -207,7 +207,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit imperatives, addressed to people (al-Mukhtasar: \"O people\")."
+        "notes": "AI research note (unreviewed): explicit imperatives, addressed to people (al-Mukhtasar: \"O people\"). | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13); Somali/English rephrased."
       }
     },
     {
@@ -236,7 +236,7 @@
           "sourceId": "mukhtasar",
           "surah": 11,
           "verses": {
-            "from": 11,
+            "from": 9,
             "to": 11
           },
           "location": {
@@ -245,14 +245,14 @@
             "section": null
           },
           "edition": null,
-          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:11; accessed 2026-12-18)",
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verses 11:9-11; accessed 2026-12-18)",
           "status": "draft"
         },
         {
           "sourceId": "muyassar",
           "surah": 11,
           "verses": {
-            "from": 11,
+            "from": 9,
             "to": 11
           },
           "location": {
@@ -261,14 +261,14 @@
             "section": null
           },
           "edition": null,
-          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:11/tafsirs/ar-tafsir-muyassar (verse 11:11; accessed 2026-12-18)",
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:9/tafsirs/ar-tafsir-muyassar (verses 11:9-11; accessed 2026-12-18)",
           "status": "draft"
         },
         {
           "sourceId": "saadi",
           "surah": 11,
           "verses": {
-            "from": 11,
+            "from": 9,
             "to": 11
           },
           "location": {
@@ -277,14 +277,14 @@
             "section": null
           },
           "edition": null,
-          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:11/tafsirs/ar-tafseer-al-saddi (verse 11:11; accessed 2026-12-18)",
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:9/tafsirs/ar-tafseer-al-saddi (verses 11:9-11; accessed 2026-12-18)",
           "status": "draft"
         }
       ],
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — the exception in 11:11 praising the patient; the traits in 11:9–10 are the contrast (see 011-p02)."
+        "notes": "AI research note (unreviewed): derived — the exception in 11:11 praising the patient; the traits in 11:9–10 are the contrast (see 011-p02). | Phase 11 AI audit 2026-12-18: references widened from 11:11 to 11:9-11 to match the explanation (all three entries read). The cross-reference \"011-p02\" in the earlier note should read 011-p01."
       }
     },
     {
@@ -375,9 +375,9 @@
         "en": "Establishing prayer; good deeds erase bad ones"
       },
       "explanation": {
-        "so": "Rasuulka ﷺ waxaa la faray inuu salaadda ku oogo labada geesood ee maalinta iyo saacado habeenka; camallada wanaagsan waxay tirtiraan dambiyada.",
-        "ar": "أُمر الرسول ﷺ بإقامة الصلاة طرفي النهار وزلفًا من الليل، إن الحسنات يذهبن السيئات.",
-        "en": "The Messenger ﷺ is commanded to establish prayer at both ends of the day and in hours of the night; good deeds erase bad deeds."
+        "so": "Rasuulka ﷺ waxaa la faray inuu salaadda tukado bilowga iyo dhammaadka maalinta iyo saacado habeenka ah, maxaa yeelay camallada wanaagsan waxay masaxaan dambiyada.",
+        "ar": "أُمر الرسول ﷺ بأداء الصلاة في أول النهار وآخره وفي ساعات من الليل، فإن الأعمال الصالحة تمحو الذنوب.",
+        "en": "The Messenger ﷺ is commanded to perform the prayer at the beginning and end of the day and in hours of the night, for righteous deeds wipe out sins."
       },
       "verses": [
         {
@@ -440,7 +440,7 @@
         "flags": [
           "disputed"
         ],
-        "notes": "AI research note (unreviewed): explicit imperative to the Messenger ﷺ. Which sins are erased differs: minor sins (al-Mukhtasar); past sins (al-Muyassar). Scholar to word."
+        "notes": "AI research note (unreviewed): explicit imperative to the Messenger ﷺ. Which sins are erased differs: minor sins (al-Mukhtasar); past sins (al-Muyassar). Scholar to word. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13); Somali/English rephrased."
       }
     },
     {
@@ -449,14 +449,14 @@
       "type": "explicit_command",
       "nature": null,
       "title": {
-        "so": "Samirka; Alle ma lumiyo ajarka kuwa wanaagga sameeya",
-        "ar": "الصبر فإن الله لا يضيع أجر المحسنين",
-        "en": "Patience — Allah does not waste the reward of the good"
+        "so": "Samirka; ajarka kuwa wanaagga sameeya Alle agtiisa waa u dhawran yahay",
+        "ar": "الصبر، وثواب المحسنين محفوظ عند الله",
+        "en": "Patience — the reward of those who do good is safe with Allah"
       },
       "explanation": {
-        "so": "Rasuulka ﷺ waxaa la faray inuu ku samro adeecidda iyo ka fogaanshaha macsiyadda; Alle ma lumiyo ajarka kuwa wanaagga sameeya.",
-        "ar": "أُمر الرسول ﷺ بالصبر على الطاعة وعن المعصية، فإن الله لا يضيع أجر المحسنين.",
-        "en": "The Messenger ﷺ is commanded to be patient in obedience and in avoiding sin; Allah does not waste the reward of those who do good."
+        "so": "Rasuulka ﷺ waxaa la faray inuu ku samro adeecidda iyo ka fogaanshaha macsiyadda, maxaa yeelay Alle wuxuu kuwa wanaagga sameeya siiyaa ajarkooda oo dhammaystiran, waxna kama dhimo.",
+        "ar": "أُمر الرسول ﷺ بالصبر على الطاعة وعن المعصية، فإن الله يوفّي المحسنين ثوابهم كاملًا ولا يُنقص منه شيئًا.",
+        "en": "The Messenger ﷺ is commanded to be patient in obedience and in avoiding sin, for Allah gives those who do good their reward in full and lets none of it go to waste."
       },
       "verses": [
         {
@@ -517,7 +517,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit imperative to the Messenger ﷺ; the closing statement is general."
+        "notes": "AI research note (unreviewed): explicit imperative to the Messenger ﷺ; the closing statement is general. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13); Somali/English rephrased."
       }
     },
     {
@@ -625,7 +625,7 @@
           "sourceId": "mukhtasar",
           "surah": 11,
           "verses": {
-            "from": 10,
+            "from": 9,
             "to": 10
           },
           "location": {
@@ -634,14 +634,14 @@
             "section": null
           },
           "edition": null,
-          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:10; accessed 2026-12-18)",
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verses 11:9-10; accessed 2026-12-18)",
           "status": "draft"
         },
         {
           "sourceId": "muyassar",
           "surah": 11,
           "verses": {
-            "from": 10,
+            "from": 9,
             "to": 10
           },
           "location": {
@@ -650,14 +650,14 @@
             "section": null
           },
           "edition": null,
-          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:10/tafsirs/ar-tafsir-muyassar (verse 11:10; accessed 2026-12-18)",
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:9/tafsirs/ar-tafsir-muyassar (verses 11:9-10; accessed 2026-12-18)",
           "status": "draft"
         },
         {
           "sourceId": "saadi",
           "surah": 11,
           "verses": {
-            "from": 10,
+            "from": 9,
             "to": 10
           },
           "location": {
@@ -666,14 +666,14 @@
             "section": null
           },
           "edition": null,
-          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:10/tafsirs/ar-tafseer-al-saddi (verse 11:10; accessed 2026-12-18)",
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:9/tafsirs/ar-tafseer-al-saddi (verses 11:9-10; accessed 2026-12-18)",
           "status": "draft"
         }
       ],
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning from a description of human nature."
+        "notes": "AI research note (unreviewed): derived warning from a description of human nature. | Phase 11 AI audit 2026-12-18: references widened from 11:10 to 11:9-10 so the despair clause (11:9) is covered (all three entries read)."
       }
     },
     {
@@ -688,7 +688,7 @@
       },
       "explanation": {
         "so": "Qofkii camalkiisa ku doona adduunka iyo qurxintiisa oo keliya, abaalkiisa adduunka ayaa la siiyaa, aakhirana Naar mooyee wax uma sugna.",
-        "ar": "من أراد بعمله الحياة الدنيا وزينتها وُفّي جزاءه فيها، وليس له في الآخرة إلا النار.",
+        "ar": "من أراد بعمله الحياة الدنيا وزينتها وُفّي جزاءه فيها، ولا نصيب له في الآخرة سوى النار.",
         "en": "Whoever intends only this world and its adornment by their deeds is repaid in it, and in the Hereafter has nothing but the Fire."
       },
       "verses": [
@@ -703,7 +703,7 @@
           "surah": 11,
           "verses": {
             "from": 15,
-            "to": 15
+            "to": 16
           },
           "location": {
             "volume": null,
@@ -711,7 +711,7 @@
             "section": null
           },
           "edition": null,
-          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verse 11:15; accessed 2026-12-18)",
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/11 (verses 11:15-16; accessed 2026-12-18)",
           "status": "draft"
         },
         {
@@ -719,7 +719,7 @@
           "surah": 11,
           "verses": {
             "from": 15,
-            "to": 15
+            "to": 16
           },
           "location": {
             "volume": null,
@@ -727,7 +727,7 @@
             "section": null
           },
           "edition": null,
-          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:15/tafsirs/ar-tafsir-muyassar (verse 11:15; accessed 2026-12-18)",
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/11:15/tafsirs/ar-tafsir-muyassar (verses 11:15-16; accessed 2026-12-18)",
           "status": "draft"
         },
         {
@@ -735,7 +735,7 @@
           "surah": 11,
           "verses": {
             "from": 15,
-            "to": 15
+            "to": 16
           },
           "location": {
             "volume": null,
@@ -743,14 +743,14 @@
             "section": null
           },
           "edition": null,
-          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:15/tafsirs/ar-tafseer-al-saddi (verse 11:15; accessed 2026-12-18)",
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/11:15/tafsirs/ar-tafseer-al-saddi (verses 11:15-16; accessed 2026-12-18)",
           "status": "draft"
         }
       ],
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning (conditional statement)."
+        "notes": "AI research note (unreviewed): derived warning (conditional statement). | Phase 11 AI audit 2026-12-18: references widened from 11:15 to 11:15-16 to cover the Hereafter clause (all three entries read). | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     },
     {
@@ -765,7 +765,7 @@
       },
       "explanation": {
         "so": "Cidna kama dulmi badna qof Alle been u nisbeeya — sida inuu shariig ama ilmo leeyahay; maalinta qiyaame Rabbigood ayaa loo bandhigayaa.",
-        "ar": "لا أحد أظلم ممن افترى على الله كذبًا بنسبة الشريك أو الولد إليه، أولئك يُعرضون على ربهم.",
+        "ar": "لا أحد أشد ظلمًا ممن نسب إلى الله الكذب بادعاء الشريك أو الولد له، وهؤلاء يُوقفون بين يدي ربهم.",
         "en": "None is more unjust than one who invents lies about Allah — such as ascribing to Him a partner or a son; they will be brought before their Lord."
       },
       "verses": [
@@ -827,7 +827,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning (statement)."
+        "notes": "AI research note (unreviewed): derived warning (statement). | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     },
     {

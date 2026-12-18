@@ -1,0 +1,348 @@
+{
+  "surah": 112,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 1,
+  "claims": [
+    {
+      "claimId": "112-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الإخلاص سورة في توحيد الله. أمر الله فيها رسوله ﷺ أن يعلن أن الله واحد متفرد بالألوهية والكمال، وأنه الصمد الذي تقصده الخلائق كلها في حوائجها، وأنه ليس له ولد ولا والد، ولا مثيل له ولا نظير في أسمائه وصفاته وأفعاله. وهي مشتملة على توحيد الأسماء والصفات.",
+          "en": "Al-Ikhlas is a Surah about the oneness of Allah. In it Allah commands His Messenger ﷺ to declare that Allah is One, alone in divinity and perfection; that He is as-Samad, the One to whom all creation turns in its needs; that He has no child and no parent; and that nothing is equal or similar to Him in His names, attributes or actions. The Surah comprises the affirmation of Allah's oneness in His names and attributes."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "saadi",
+          "cited": "112:1-4",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 112:1-4",
+          "result": "verified",
+          "evidence": "Say it with conviction: He is the One unique in perfection; as-Samad sought in all needs; no child or parent from perfect self-sufficiency; no equal in names, attributes, actions."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "112:1-4",
+          "location": "Quran.com ar-tafsir-muyassar, entries 112:1-4",
+          "result": "verified",
+          "evidence": "Say, O Messenger: Allah alone in divinity, lordship, names and attributes; sought in needs; no child, parent or consort; nothing like Him."
+        },
+        {
+          "index": 2,
+          "sourceId": "mukhtasar",
+          "cited": "112:1-4",
+          "location": "QuranEnc arabic_mokhtasar, entries 112:1-4",
+          "result": "verified",
+          "evidence": "Say, O Messenger: Allah alone has divinity; the Master perfect in attributes to whom creatures turn; no child or parent; no equal."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Revelation place not stated in this overview."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "112-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "belief",
+        "flags": [],
+        "verses": "1",
+        "title": {
+          "ar": "إعلان توحيد الله عن يقين ومعرفة",
+          "en": "Declaring Allah's oneness with conviction"
+        },
+        "text": {
+          "ar": "بدأت السورة بأمر صريح للرسول ﷺ أن يعلن أن الله واحد، ويُقال ذلك قولًا جازمًا يعتقده القائل ويعرف معناه، فالله متفرد بالألوهية والربوبية والأسماء والصفات.",
+          "en": "The Surah opens with a direct command to the Messenger ﷺ to declare that Allah is One. This is said with certainty, believing it and knowing its meaning: Allah alone has divinity, lordship, and the perfect names and attributes."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "saadi",
+          "cited": "112:1",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 112:1",
+          "result": "verified",
+          "evidence": "Say it firmly, believing it and knowing its meaning: He is the One unique in perfection, with the best names and attributes."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "112:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 112:1",
+          "result": "verified",
+          "evidence": "Say, O Messenger: He is Allah, unique in divinity, lordship, names and attributes."
+        },
+        {
+          "index": 2,
+          "sourceId": "mukhtasar",
+          "cited": "112:1",
+          "location": "QuranEnc arabic_mokhtasar, entry 112:1",
+          "result": "partially_verified",
+          "evidence": "Supports the command to the Messenger and Allah alone in divinity; not the conviction wording or lordship/names."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "needs_scholar",
+        "note": "Explicit because 112:1 opens with an imperative; al-Mukhtasar and al-Muyassar address it to the Messenger ﷺ, which the explanation states. Brief rule: commands to the Messenger need scholar confirmation of scope."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": "Should 112-c01 stay explicit_command although the imperative \"Say\" is addressed to the Messenger ﷺ (al-Mukhtasar, al-Muyassar)? May it be presented as applying to every believer?",
+      "notes": ""
+    },
+    {
+      "claimId": "112-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "2",
+        "title": {
+          "ar": "اللجوء إلى الله وحده في الحوائج",
+          "en": "Turning to Allah alone in every need"
+        },
+        "text": {
+          "ar": "الله هو الصمد الذي تقصده الخلائق كلها في قضاء حوائجها لكمال صفاته، فالعبد مفتقر إليه في كل شيء ويسأله حاجاته.",
+          "en": "Allah is as-Samad: all creation turns to Him to fulfil its needs because His attributes are perfect. A servant therefore depends on Him in everything and asks Him for what they need."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "saadi",
+          "cited": "112:2",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 112:2",
+          "result": "verified",
+          "evidence": "As-Samad: the One sought in all needs; all worlds depend on Him because His attributes are perfect."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "112:2",
+          "location": "Quran.com ar-tafsir-muyassar, entry 112:2",
+          "result": "verified",
+          "evidence": "Perfect in honour and majesty; creatures turn to Him to fulfil needs and wishes."
+        },
+        {
+          "index": 2,
+          "sourceId": "mukhtasar",
+          "cited": "112:2",
+          "location": "QuranEnc arabic_mokhtasar, entry 112:2",
+          "result": "partially_verified",
+          "evidence": "Supports creatures turning to Him; not explicitly \"in every need\"."
+        },
+        {
+          "index": 3,
+          "sourceId": "ibn-kathir",
+          "cited": "112:2",
+          "location": "Quran.com ar-tafsir-ibn-kathir, entry 112:2",
+          "result": "verified",
+          "evidence": "Ibn Abbas: the One creatures turn to in their needs; also: the Master perfect in every attribute; other early views listed."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived from a description of Allah (pilot rule 2)."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "112-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "3-4",
+        "title": {
+          "ar": "التحذير من نسبة الولد أو الوالد إلى الله",
+          "en": "Warning against attributing a child or parent to Allah"
+        },
+        "text": {
+          "ar": "تنفي السورة أن يكون لله ولد أو والد أو صاحبة، وذلك لكمال غناه، ففيها تحذير من نسبة شيء من ذلك إليه.",
+          "en": "The Surah denies that Allah has a child, a parent or a consort; this follows from His complete self-sufficiency. Attributing any of these to Him is therefore warned against."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "muyassar",
+          "cited": "112:3",
+          "location": "Quran.com ar-tafsir-muyassar, entry 112:3",
+          "result": "verified",
+          "evidence": "He has no child, parent or consort."
+        },
+        {
+          "index": 1,
+          "sourceId": "mukhtasar",
+          "cited": "112:3",
+          "location": "QuranEnc arabic_mokhtasar, entry 112:3",
+          "result": "partially_verified",
+          "evidence": "Supports no child and no parent; not consort."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "112:3",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 112:3",
+          "result": "partially_verified",
+          "evidence": "Supports no child/parent from self-sufficiency; not consort."
+        },
+        {
+          "index": 3,
+          "sourceId": "ibn-kathir",
+          "cited": "112:3-4",
+          "location": "Quran.com ar-tafsir-ibn-kathir, entries 112:3-4",
+          "result": "verified",
+          "evidence": "He has no child, parent or consort; Mujahid on 112:4: no consort; nothing in creation is comparable to Him."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived warning (pilot rule 3)."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "112-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "4",
+        "title": {
+          "ar": "التحذير من جعل مثيل أو شبيه لله",
+          "en": "Warning against likening anyone to Allah"
+        },
+        "text": {
+          "ar": "ليس لله مثيل ولا نظير من خلقه، لا في أسمائه ولا في صفاته ولا في أفعاله، فلا يُجعل له كفء ولا شبيه.",
+          "en": "Nothing in creation is equal or similar to Allah — not in His names, His attributes or His actions — so no equal or likeness is to be ascribed to Him."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "saadi",
+          "cited": "112:4",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 112:4",
+          "result": "verified",
+          "evidence": "None is equal to Him in names, attributes or actions; the Surah contains tawhid of names and attributes."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "112:4",
+          "location": "Quran.com ar-tafsir-muyassar, entry 112:4",
+          "result": "verified",
+          "evidence": "No one of His creation is like or similar to Him in names, attributes or actions."
+        },
+        {
+          "index": 2,
+          "sourceId": "mukhtasar",
+          "cited": "112:4",
+          "location": "QuranEnc arabic_mokhtasar, entry 112:4",
+          "result": "partially_verified",
+          "evidence": "Supports no equal in creation; not the names/attributes/actions detail."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived warning from a negating statement of belief."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "",
+    "sourceDifferences": [
+      {
+        "verses": "112:2",
+        "sources": [
+          "saadi",
+          "mukhtasar",
+          "ibn-kathir"
+        ],
+        "difference": "As-Samad: the One sought in needs (al-Sa'di, al-Muyassar, Ibn Abbas) vs the Master perfect in attributes (al-Mukhtasar, Ibn Abbas, others); Ibn Kathir lists further views. Item uses the shared core.",
+        "material": false
+      }
+    ],
+    "openQuestions": []
+  }
+}

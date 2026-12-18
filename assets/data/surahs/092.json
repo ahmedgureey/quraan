@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 21,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -253,9 +253,9 @@
         "en": "Spending for Allah's sake alone"
       },
       "explanation": {
-        "so": "Kan Alle ka cabsada wuxuu hantidiisa u bixiyaa si uu naftiisa u daahiriyo, isagoon u bixin si uu ugu abaal gudo nimco qof kale u galay, wejiga Rabbigiis ee sare oo keliya ayuu doonayaa. al-Sacdi: haddii bixinta mustaxabka ahi keento ka tagidda waajib sida deyn ama nafaqo, lama sharciyeeyo.",
-        "ar": "الأتقى ينفق ماله ليتطهر من الذنوب، لا ليكافئ نعمة أسداها إليه أحد، وإنما يريد وجه ربه الأعلى، وقال السعدي: إذا تضمن الإنفاق المستحب ترك واجب كدين أو نفقة فإنه غير مشروع.",
-        "en": "The God-fearing person spends his wealth to purify himself, not to repay a favour someone did him; he seeks only the face of his Most High Lord. al-Sa'di: if voluntary spending means leaving a duty such as a debt or maintenance, it is not legislated."
+        "so": "Kan Alle ka cabsada wuxuu hantidiisa u bixiyaa si uu naftiisa u daahiriyo, isagoon u bixin si uu ugu abaal gudo nimco qof kale u galay, wejiga Rabbigiis ee sare oo keliya ayuu doonayaa.",
+        "ar": "الأتقى ينفق ماله ليتطهر من الذنوب، لا ليكافئ نعمة أسداها إليه أحد، وإنما يريد وجه ربه الأعلى.",
+        "en": "The God-fearing person spends his wealth to purify himself, not to repay a favour someone did him; he seeks only the face of his Most High Lord."
       },
       "verses": [
         {
@@ -316,7 +316,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — description of the God-fearing. al-Mukhtasar (92:17) and al-Saʿdi name Abu Bakr; this is not drafted. al-Muyassar's 92:17 block covers 17–21."
+        "notes": "AI research note (unreviewed): derived — description of the God-fearing. al-Mukhtasar (92:17) and al-Saʿdi name Abu Bakr; this is not drafted. al-Muyassar's 92:17 block covers 17–21. | Phase 11 AI audit 2026-12-18: removed al-Sa'di's fiqh point (voluntary spending that neglects a duty such as debt or maintenance is not legislated): single-source legal ruling without legal_ruling flag, and his \"many scholars\" qualification was dropped; scholar to decide whether to restore it with a flag and second source."
       }
     }
   ],

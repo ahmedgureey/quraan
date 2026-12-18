@@ -1,0 +1,1053 @@
+{
+  "surah": 11,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "011-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة هود سورة مكية. تأمر بعبادة الله وحده والاستغفار والتوبة، وتقرر أن القرآن من عند الله، وتقص أخبار نوح وهود وصالح وإبراهيم ولوط وشعيب وموسى وإهلاك الأمم المكذبة، وتُختم بالأمر بالاستقامة والصلاة والصبر والنهي عن الركون إلى الظالمين. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Hud is a Makkan Surah. It commands worship of Allah alone, seeking forgiveness and repentance, and affirms that the Quran is from Allah. It tells of Nuh, Hud, Salih, Ibrahim, Lut, Shu'ayb and Musa and the destruction of the nations that denied, and closes with the command to stand firm, pray and be patient, and the warning against inclining to wrongdoers. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:3",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:3",
+          "result": "verified",
+          "evidence": "O people, seek forgiveness from your Lord and turn to Him in repentance; He grants good enjoyment until your term."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:3",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:3",
+          "result": "verified",
+          "evidence": "Same call to seek forgiveness and repent."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:3",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:3",
+          "result": "verified",
+          "evidence": "Seek forgiveness for past sins and repent for the future; consequences explained."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "11:25-49",
+          "location": "QuranEnc arabic_mokhtasar, entries 11:25-49",
+          "result": "partially_verified",
+          "evidence": "Story of Nuh and his people (shown to 11:37); covers Nuh only, not the other prophets named."
+        },
+        {
+          "index": 4,
+          "sourceId": "mukhtasar",
+          "cited": "11:112",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:112",
+          "result": "verified",
+          "evidence": "Persist on the straight path, O Messenger, with those who repented with you."
+        },
+        {
+          "index": 5,
+          "sourceId": "muyassar",
+          "cited": "11:112",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:112",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 6,
+          "sourceId": "saadi",
+          "cited": "11:112",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:112",
+          "result": "verified",
+          "evidence": "Allah commanded the Prophet and the believers to stand firm as commanded."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Worship of Allah alone (11:2), the Quran being from Allah, the other prophets, prayer, patience and the warning against inclining to wrongdoers are not covered by the overview's own references; prayer, patience and inclining are supported by entries cited in 011-c04, 011-c05 and 011-p05 (read). No change made."
+    },
+    {
+      "claimId": "011-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "3",
+        "title": {
+          "ar": "الاستغفار والتوبة",
+          "en": "Seeking forgiveness and repenting"
+        },
+        "text": {
+          "ar": "أُمر الناس أن يستغفروا ربهم ثم يتوبوا إليه، فيمتعهم متاعًا حسنًا إلى أجل مسمى، ويؤتي كل ذي فضل فضله.",
+          "en": "People are commanded to seek forgiveness from their Lord and then turn to Him in repentance; He will grant them good enjoyment for a set term and give every person of merit their due."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:3",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:3",
+          "result": "verified",
+          "evidence": "O people, seek forgiveness and return in remorse; He grants good enjoyment until your term and gives every person of merit his due."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:3",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:3",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:3",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:3",
+          "result": "verified",
+          "evidence": "Seek forgiveness for past sins, repent for the future; rewards follow."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 11:3).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "أُمر الناس أن يطلبوا المغفرة من ربهم ثم يرجعوا إليه بالتوبة، فيرزقهم في الدنيا عيشًا طيبًا إلى نهاية آجالهم، ويعطي كل صاحب عمل صالح جزاء عمله.",
+            "en": "People are commanded to seek forgiveness from their Lord and then turn back to Him in repentance; He will let them live well in this world until their appointed end and give every doer of good the reward of their deeds."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "011-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "9-11",
+        "title": {
+          "ar": "الصبر والعمل الصالح في السراء والضراء",
+          "en": "Patience and good deeds in every state"
+        },
+        "text": {
+          "ar": "الإنسان ييأس إذا نُزعت منه النعمة ويبطر إذا أُعطيها، إلا الذين صبروا وعملوا الصالحات فلهم مغفرة وأجر كبير.",
+          "en": "People despair when a blessing is taken away and grow boastful when it returns — except those who are patient and do good deeds; for them are forgiveness and a great reward."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:11",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:11",
+          "result": "verified",
+          "evidence": "Except those patient in hardship, obedience and away from sin who do good; they have forgiveness and great reward."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:11",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:11",
+          "result": "verified",
+          "evidence": "Those patient in adversity and doing good in gratitude have forgiveness and great reward."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:11",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:11",
+          "result": "verified",
+          "evidence": "Human nature exults and boasts in ease, except those patient in hardship and not arrogant in ease who do good."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "011-p01"
+        ],
+        "note": "The first clause restates 11:9-10, which is 011-p01."
+      },
+      "result": "partially_verified",
+      "correction": {
+        "after": {
+          "type": "derived_guidance",
+          "verses": "9-11",
+          "title": {
+            "ar": "الصبر والعمل الصالح في السراء والضراء",
+            "en": "Patience and good deeds in every state"
+          },
+          "text": {
+            "ar": "الإنسان ييأس إذا نُزعت منه النعمة ويبطر إذا أُعطيها، إلا الذين صبروا وعملوا الصالحات فلهم مغفرة وأجر كبير.",
+            "en": "People despair when a blessing is taken away and grow boastful when it returns — except those who are patient and do good deeds; for them are forgiveness and a great reward."
+          }
+        },
+        "action": "reference_fixed",
+        "problem": "Explanation and verse range cover 11:9-11, but the references cited only 11:11.",
+        "evidence": "al-Mukhtasar, al-Muyassar and al-Sa'di 11:9-10 describe despair when a blessing is removed and boasting when it returns.",
+        "changedFields": [
+          "references[0]",
+          "references[1]",
+          "references[2]"
+        ]
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "011-c03",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "112",
+        "title": {
+          "ar": "الاستقامة كما أُمر",
+          "en": "Standing firm as commanded"
+        },
+        "text": {
+          "ar": "أُمر الرسول ﷺ ومن تاب معه من المؤمنين بالاستقامة كما أمرهم الله، بفعل الأوامر واجتناب النواهي.",
+          "en": "The Messenger ﷺ and the believers who repented with him are commanded to stand firm on the straight path as Allah commanded, doing what He commands and avoiding what He forbids."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:112",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:112",
+          "result": "verified",
+          "evidence": "Persist on the straight path, O Messenger, as commanded, and let the believers who repented with you do so."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:112",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:112",
+          "result": "verified",
+          "evidence": "Stand firm, O Prophet, you and those who repented with you."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:112",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:112",
+          "result": "verified",
+          "evidence": "Allah commanded the Prophet and the believers with him to stand firm as commanded."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "011-p04"
+        ],
+        "note": "Same verse 11:112."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "011-c04",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [
+          "disputed"
+        ],
+        "verses": "114",
+        "title": {
+          "ar": "إقامة الصلاة، والحسنات يذهبن السيئات",
+          "en": "Establishing prayer; good deeds erase bad ones"
+        },
+        "text": {
+          "ar": "أُمر الرسول ﷺ بإقامة الصلاة طرفي النهار وزلفًا من الليل، إن الحسنات يذهبن السيئات.",
+          "en": "The Messenger ﷺ is commanded to establish prayer at both ends of the day and in hours of the night; good deeds erase bad deeds."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:114",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:114",
+          "result": "verified",
+          "evidence": "Establish prayer, O Messenger, at both ends of the day and in hours of the night; good deeds erase minor sins."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:114",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:114",
+          "result": "verified",
+          "evidence": "Perform prayer morning, evening and night hours; good deeds expiate past sins."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:114",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:114",
+          "result": "verified",
+          "evidence": "Includes the five prayers and night prayer; good deeds erase minor sins, as restricted by hadith."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Command to the Messenger; explanation says so."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 11:114).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "أُمر الرسول ﷺ بأداء الصلاة في أول النهار وآخره وفي ساعات من الليل، فإن الأعمال الصالحة تمحو الذنوب.",
+            "en": "The Messenger ﷺ is commanded to perform the prayer at the beginning and end of the day and in hours of the night, for righteous deeds wipe out sins."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Difference on which sins are erased (minor vs. past sins) is recorded; the explanation stays neutral and the disputed flag is set."
+    },
+    {
+      "claimId": "011-c05",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "115",
+        "title": {
+          "ar": "الصبر فإن الله لا يضيع أجر المحسنين",
+          "en": "Patience — Allah does not waste the reward of the good"
+        },
+        "text": {
+          "ar": "أُمر الرسول ﷺ بالصبر على الطاعة وعن المعصية، فإن الله لا يضيع أجر المحسنين.",
+          "en": "The Messenger ﷺ is commanded to be patient in obedience and in avoiding sin; Allah does not waste the reward of those who do good."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:115",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:115",
+          "result": "verified",
+          "evidence": "Be patient in doing what you were commanded and in leaving what was forbidden; Allah does not waste the reward of those who do good."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:115",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:115",
+          "result": "partially_verified",
+          "evidence": "Be patient, O Prophet, on prayer and on the harm from the polytheists; supports patience and the reward, not \"avoiding sin\"."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:115",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:115",
+          "result": "verified",
+          "evidence": "Restrain yourself in obedience and away from sin; Allah does not waste the reward of the good."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Command to the Messenger; explanation says so."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (6 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 11:115).",
+        "changedFields": [
+          "title.ar",
+          "title.en",
+          "title.so",
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "title": {
+            "ar": "الصبر، وثواب المحسنين محفوظ عند الله",
+            "en": "Patience — the reward of those who do good is safe with Allah"
+          },
+          "text": {
+            "ar": "أُمر الرسول ﷺ بالصبر على الطاعة وعن المعصية، فإن الله يوفّي المحسنين ثوابهم كاملًا ولا يُنقص منه شيئًا.",
+            "en": "The Messenger ﷺ is commanded to be patient in obedience and in avoiding sin, for Allah gives those who do good their reward in full and lets none of it go to waste."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "011-c06",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "117",
+        "title": {
+          "ar": "الإصلاح أمان من الهلاك",
+          "en": "Those who set things right protect their towns"
+        },
+        "text": {
+          "ar": "لا يهلك الله قرية وأهلها مصلحون مجتنبون للفساد والظلم، وإنما يهلكها بفسادها.",
+          "en": "Allah does not destroy a town whose people set things right and avoid corruption and injustice; He destroys it for its corruption."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:117",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:117",
+          "result": "verified",
+          "evidence": "Your Lord would not destroy a town whose people are reformers; He destroys it only for disbelief, wrong and sin."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:117",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:117",
+          "result": "verified",
+          "evidence": "Same; He destroys them for their wrong and corruption."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:117",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:117",
+          "result": "verified",
+          "evidence": "Allah would not destroy them unjustly while they are righteous; another possible meaning: if they reform after wrong."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement of Allah's way; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "011-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "9-10",
+        "title": {
+          "ar": "التحذير من اليأس عند الضراء والبطر عند النعماء",
+          "en": "Warning against despair in hardship and boasting in ease"
+        },
+        "text": {
+          "ar": "الإنسان إذا نُزعت منه النعمة يئس وكفر، وإذا أصابته بعد الضراء فرح وفخر ولم يشكر الله.",
+          "en": "When a blessing is taken away a person despairs and is ungrateful, and when ease returns they exult and boast without thanking Allah."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:10",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:10",
+          "result": "partially_verified",
+          "evidence": "When given ease after hardship, he exults and boasts without thanking Allah; covers only the 11:10 half of the explanation."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:10",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:10",
+          "result": "partially_verified",
+          "evidence": "Same; covers only 11:10."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:10",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:10",
+          "result": "partially_verified",
+          "evidence": "Exults and boasts after hardship; the shown entry covers 11:10-11 only."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "11:9",
+          "finding": "When a blessing is taken away man is very despairing and ungrateful."
+        },
+        {
+          "sourceId": "muyassar",
+          "entry": "11:9",
+          "finding": "Despairs of Allah's mercy and denies His blessings."
+        },
+        {
+          "sourceId": "saadi",
+          "entry": "11:9",
+          "finding": "When a mercy is removed man surrenders to despair."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": "Description of human nature; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "011-c02"
+        ],
+        "note": "Same verses 11:9-10."
+      },
+      "result": "partially_verified",
+      "correction": {
+        "after": {
+          "type": "derived_warning",
+          "verses": "9-10",
+          "title": {
+            "ar": "التحذير من اليأس عند الضراء والبطر عند النعماء",
+            "en": "Warning against despair in hardship and boasting in ease"
+          },
+          "text": {
+            "ar": "الإنسان إذا نُزعت منه النعمة يئس وكفر، وإذا أصابته بعد الضراء فرح وفخر ولم يشكر الله.",
+            "en": "When a blessing is taken away a person despairs and is ungrateful, and when ease returns they exult and boast without thanking Allah."
+          }
+        },
+        "action": "reference_fixed",
+        "problem": "Item covers 11:9-10 but references cited only 11:10, which does not support the despair clause.",
+        "evidence": "All three sources at 11:9 describe despair and ingratitude when a blessing is removed.",
+        "changedFields": [
+          "references[0]",
+          "references[1]",
+          "references[2]"
+        ]
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "011-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "15-16",
+        "title": {
+          "ar": "التحذير من إرادة الدنيا وحدها بالعمل",
+          "en": "Warning against working only for this world"
+        },
+        "text": {
+          "ar": "من أراد بعمله الحياة الدنيا وزينتها وُفّي جزاءه فيها، وليس له في الآخرة إلا النار.",
+          "en": "Whoever intends only this world and its adornment by their deeds is repaid in it, and in the Hereafter has nothing but the Fire."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:15",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:15",
+          "result": "partially_verified",
+          "evidence": "Whoever wants only this world by his deeds is given his reward in it; does not cover \"nothing but the Fire\" (11:16)."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:15",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:15",
+          "result": "partially_verified",
+          "evidence": "Same; covers 11:15 only."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:15",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:15",
+          "result": "partially_verified",
+          "evidence": "One whose whole will is this world is given his share in it; covers 11:15 only."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "11:16",
+          "finding": "They have nothing on Resurrection Day but the Fire; their deeds are void."
+        },
+        {
+          "sourceId": "muyassar",
+          "entry": "11:16",
+          "finding": "Nothing in the Hereafter but Hell; their deeds void."
+        },
+        {
+          "sourceId": "saadi",
+          "entry": "11:16",
+          "finding": "Nothing in the Hereafter but the Fire; deeds without faith perish."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": "Conditional statement; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "after": {
+          "type": "derived_warning",
+          "verses": "15-16",
+          "title": {
+            "ar": "التحذير من إرادة الدنيا وحدها بالعمل",
+            "en": "Warning against working only for this world"
+          },
+          "text": {
+            "ar": "من أراد بعمله الحياة الدنيا وزينتها وُفّي جزاءه فيها، ولا نصيب له في الآخرة سوى النار.",
+            "en": "Whoever intends only this world and its adornment by their deeds is repaid in it, and in the Hereafter has nothing but the Fire."
+          }
+        },
+        "action": "reference_fixed",
+        "problem": "Explanation states the Hereafter outcome from 11:16, but references cited only 11:15. Also: Arabic text repeated Quranic wording (4 shared words); reworded.",
+        "evidence": "All three sources at 11:16 state they have nothing in the Hereafter but the Fire.",
+        "changedFields": [
+          "references[0]",
+          "references[1]",
+          "references[2]",
+          "explanation.ar"
+        ]
+      },
+      "scholarQuestion": null,
+      "notes": "al-Sa'di says one whose entire will is this world can only be a disbeliever; the explanation keeps the \"only this world\" qualifier."
+    },
+    {
+      "claimId": "011-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "18",
+        "title": {
+          "ar": "التحذير من الافتراء على الله",
+          "en": "Warning against inventing lies about Allah"
+        },
+        "text": {
+          "ar": "لا أحد أظلم ممن افترى على الله كذبًا بنسبة الشريك أو الولد إليه، أولئك يُعرضون على ربهم.",
+          "en": "None is more unjust than one who invents lies about Allah — such as ascribing to Him a partner or a son; they will be brought before their Lord."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:18",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:18",
+          "result": "verified",
+          "evidence": "None more unjust than one who invents lies about Allah by ascribing a partner or child; they are brought before their Lord."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:18",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:18",
+          "result": "verified",
+          "evidence": "Same; witnesses testify against them."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:18",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:18",
+          "result": "verified",
+          "evidence": "Includes every lie about Allah: partner, unfitting attributes, false claims of prophethood."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (6 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 11:18).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "لا أحد أشد ظلمًا ممن نسب إلى الله الكذب بادعاء الشريك أو الولد له، وهؤلاء يُوقفون بين يدي ربهم.",
+            "en": "None is more unjust than one who invents lies about Allah — such as ascribing to Him a partner or a son; they will be brought before their Lord."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "011-p04",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "112",
+        "title": {
+          "ar": "النهي عن الطغيان",
+          "en": "Do not transgress"
+        },
+        "text": {
+          "ar": "نُهي المأمورون بالاستقامة عن مجاوزة ما حدّه الله لهم.",
+          "en": "Those commanded to stand firm are forbidden to go beyond the limits Allah set for them."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:112",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:112",
+          "result": "verified",
+          "evidence": "Do not exceed the limit by committing sins."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:112",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:112",
+          "result": "verified",
+          "evidence": "Do not exceed what Allah set for you."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:112",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:112",
+          "result": "verified",
+          "evidence": "Do not transgress beyond the limits of uprightness Allah set."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "011-c03"
+        ],
+        "note": "Same verse 11:112, split into command and prohibition."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "011-p05",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "113",
+        "title": {
+          "ar": "النهي عن الركون إلى الظالمين",
+          "en": "Do not incline towards the wrongdoers"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون عن الميل إلى الظالمين بمداهنة أو مودة أو رضا بظلمهم، فتمسهم النار.",
+          "en": "Believers are forbidden to incline towards wrongdoers — through flattery, affection or approving their wrong — lest the Fire touch them."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:113",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:113",
+          "result": "verified",
+          "evidence": "Do not incline to the disbelieving wrongdoers through flattery or affection, lest the Fire touch you."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:113",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:113",
+          "result": "verified",
+          "evidence": "Do not incline to these disbelieving wrongdoers, lest the Fire touch you."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:113",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:113",
+          "result": "verified",
+          "evidence": "Inclining means joining, agreeing with or being pleased with their wrong; a warning about every wrongdoer."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "al-Mukhtasar and al-Muyassar specify disbelieving wrongdoers; al-Sa'di generalises to every wrongdoer; the explanation says \"wrongdoers\"."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "011-p06",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "116",
+        "title": {
+          "ar": "التحذير من ترك النهي عن الفساد",
+          "en": "Warning against silence in the face of corruption"
+        },
+        "text": {
+          "ar": "لم يكن في الأمم الماضية من أهل الصلاح من ينهى عن الفساد إلا قليل، واتبع الظالمون ما أُترفوا فيه فأُهلكوا.",
+          "en": "Among past nations only a few righteous people forbade corruption, while the wrongdoers pursued their luxury and were destroyed."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "11:116",
+          "location": "QuranEnc arabic_mokhtasar, entry 11:116",
+          "result": "verified",
+          "evidence": "Among punished nations only a few virtuous people forbade corruption and were saved; wrongdoers followed their luxury."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "11:116",
+          "location": "Quran.com ar-tafsir-muyassar, entry 11:116",
+          "result": "verified",
+          "evidence": "Same; a lesson for sinful Muslims."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "11:116",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 11:116",
+          "result": "verified",
+          "evidence": "Few remnants forbade corruption; urges this community to have such people."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Narrative lesson; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "Overview's own references cover only the opening call, Nuh and the closing command; other named prophets rest on no reference in the overview.",
+    "sourceDifferences": [
+      {
+        "verses": "11:114",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "Good deeds erase minor sins (al-Mukhtasar, al-Sa'di) vs. past sins generally (al-Muyassar).",
+        "material": true
+      },
+      {
+        "verses": "11:113",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "Wrongdoers = disbelievers (al-Mukhtasar, al-Muyassar) vs. every wrongdoer (al-Sa'di).",
+        "material": false
+      },
+      {
+        "verses": "11:115",
+        "sources": [
+          "muyassar",
+          "mukhtasar",
+          "saadi"
+        ],
+        "difference": "Patience on prayer and the polytheists' harm (al-Muyassar) vs. patience in obedience and away from sin (al-Mukhtasar, al-Sa'di).",
+        "material": false
+      }
+    ],
+    "openQuestions": []
+  }
+}

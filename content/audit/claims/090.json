@@ -1,0 +1,498 @@
+{
+  "surah": 90,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "090-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة البلد سورة مكية. تقسم بالبلد الحرام، وتخبر أن الإنسان خُلق في مكابدة، وتذم من يتباهى بإنفاق ماله ظانًّا أن الله لا يراه، وتذكّر بنعم العينين واللسان وبيان طريقي الخير والشر، وتبين العقبة: عتق الرقبة، والإطعام في المجاعة لليتيم القريب أو المسكين، والإيمان والتواصي بالصبر والرحمة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Balad is a Makkan Surah. It swears by the sacred city and states that man was created in toil. It censures the one who boasts of spending his wealth and thinks no one sees him, and recalls the gifts of eyes, tongue and the two paths. It describes the steep path: freeing a slave, feeding an orphaned relative or a destitute person in a time of hunger, and faith with mutual counsel to patience and mercy. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "90:7",
+          "location": "QuranEnc arabic_mokhtasar, entry 90:7",
+          "result": "verified",
+          "evidence": "Does this boaster of spending think Allah does not see him or will not ask where he earned and spent it?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "90:6",
+          "location": "Quran.com ar-tafsir-muyassar, entry 90:6",
+          "result": "verified",
+          "evidence": "He boasts of spending much; does he think Allah does not see him or will not account for small and great?"
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "90:7",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 90:7",
+          "result": "verified",
+          "evidence": "Threat to one boasting of spending on desires: Allah saw him and recorded his deeds."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "90:13",
+          "location": "QuranEnc arabic_mokhtasar, entry 90:13",
+          "result": "verified",
+          "evidence": "It is freeing a slave, male or female."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "90:13",
+          "location": "Quran.com ar-tafsir-muyassar, entry 90:13",
+          "result": "verified",
+          "evidence": "It is freeing a believing slave from bondage."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "90:13",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 90:13",
+          "result": "verified",
+          "evidence": "Freeing from slavery, by manumission or helping with a freedom contract; more so ransoming a Muslim captive."
+        },
+        {
+          "index": 6,
+          "sourceId": "mukhtasar",
+          "cited": "90:17",
+          "location": "QuranEnc arabic_mokhtasar, entry 90:17",
+          "result": "verified",
+          "evidence": "Then among the believers counselling patience in obedience, from sin and in trials, and mercy to Allah's servants."
+        },
+        {
+          "index": 7,
+          "sourceId": "muyassar",
+          "cited": "90:17",
+          "location": "Quran.com ar-tafsir-muyassar, entry 90:17",
+          "result": "verified",
+          "evidence": "Among the sincere believers counselling patience in obedience and from sin, and mercy to creation."
+        },
+        {
+          "index": 8,
+          "sourceId": "saadi",
+          "cited": "90:17",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 90:17",
+          "result": "verified",
+          "evidence": "Believed and did good; counselled patience and mercy: giving the needy, teaching the ignorant."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "90:1, 90:4",
+          "finding": "Oath by the sacred city, Makkah; man created in toil and hardship."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "90:8-10, 90:14-16",
+          "finding": "Eyes, tongue and lips, the paths of good and falsehood; feeding an orphan relative or the destitute in famine."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Statements on the oath by the city, man created in toil, the gifts of eyes and tongue and the feeding in famine rest on verses not cited in the overview's references; they were confirmed in the uncited al-Mukhtasar entries listed under additionalSourcesChecked. No content error found; adding references for those verses would make the overview fully sourced."
+    },
+    {
+      "claimId": "090-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "11-13",
+        "title": {
+          "ar": "فك الرقبة",
+          "en": "Freeing a slave"
+        },
+        "text": {
+          "ar": "من العقبة التي تفصل الإنسان عن الجنة إعتاق الرقبة، قال المختصر: ذكرًا كانت أو أنثى، وقال الميسر: رقبة مؤمنة، وقال السعدي: بعتقها أو مساعدتها على أداء كتابتها، ومن باب أولى فكاك الأسير المسلم.",
+          "en": "Part of the steep path that separates a person from Paradise is freeing a slave. al-Mukhtasar: male or female; al-Muyassar: a believer; al-Sa'di: by freeing them or helping them pay their freedom contract, and all the more by ransoming a Muslim captive."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "90:11-13",
+          "location": "QuranEnc arabic_mokhtasar, entries 90:11-13",
+          "result": "verified",
+          "evidence": "He must cross the steep path that separates him from Paradise; it is freeing a slave, male or female."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "90:11",
+          "location": "Quran.com ar-tafsir-muyassar, entry 90:11",
+          "result": "incorrect_reference",
+          "evidence": "Entry 90:11 only asks why he did not cross the hardship of the Hereafter by spending; the \"believing slave\" gloss the item attributes to al-Muyassar is in its 90:13 entry."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "90:11-13",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 90:11-13",
+          "result": "verified",
+          "evidence": "He did not cross it, following his desires; it is freeing from slavery or helping a freedom contract, more so ransoming a Muslim captive."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "muyassar",
+          "entry": "90:12-13",
+          "finding": "What the hardship is: freeing a believing slave from bondage."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": "Derived type matches a non-imperative or Tafsir-drawn lesson."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "context_sensitive flag present; no ruling for today drafted."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "incorrect_reference",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "The explanation attributes \"a believer\" to al-Muyassar, but the cited al-Muyassar entry was 90:11, which does not mention freeing a slave.",
+        "evidence": "al-Muyassar 90:13 glosses the verse as freeing a believing slave; 90:11-12 introduce the steep path.",
+        "changedFields": [
+          "references[1]"
+        ],
+        "after": {
+          "type": "derived_guidance",
+          "verses": "11-13",
+          "title": null,
+          "text": null
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "090-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "14-16",
+        "title": {
+          "ar": "إطعام اليتيم القريب والمسكين في المجاعة",
+          "en": "Feeding an orphaned relative or a destitute person in hunger"
+        },
+        "text": {
+          "ar": "من العقبة الإطعام في يوم مجاعة، يتيمًا له قرابة أو فقيرًا لا شيء له، وقال الميسر: يجتمع فيه فضل الصدقة وصلة الرحم، وقال السعدي: أن يطعم وقت الحاجة أشد الناس حاجة.",
+          "en": "Part of the steep path is feeding, on a day of hunger, an orphan who is a relative or a destitute person who owns nothing. al-Muyassar: it joins the merit of charity and of keeping family ties; al-Sa'di: feeding the neediest at the time of need."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "90:14-16",
+          "location": "QuranEnc arabic_mokhtasar, entries 90:14-16",
+          "result": "verified",
+          "evidence": "Or feeding on a day of famine an orphan who is a relative or a poor person owning nothing."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "90:14",
+          "location": "Quran.com ar-tafsir-muyassar, entry 90:14",
+          "result": "verified",
+          "evidence": "Block 14-16: feeding in severe famine an orphaned relative, joining charity and family ties, or a destitute person."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "90:14-16",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 90:14-16",
+          "result": "verified",
+          "evidence": "Feeding the neediest at the time of need: a poor orphan relative, or one clinging to dust from need."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived type matches a non-imperative or Tafsir-drawn lesson."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "090-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "17",
+        "title": {
+          "ar": "الإيمان والتواصي بالصبر والرحمة",
+          "en": "Faith, and counselling one another to patience and mercy"
+        },
+        "text": {
+          "ar": "ثم يكون من الذين آمنوا وأوصى بعضهم بعضًا بالصبر على الطاعات وعن المعاصي وعلى البلاء، وبالرحمة بعباد الله.",
+          "en": "With that, he is among those who believe and counsel one another to patience in obedience, in avoiding sin and in hardship, and to mercy towards Allah's servants."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "90:17",
+          "location": "QuranEnc arabic_mokhtasar, entry 90:17",
+          "result": "verified",
+          "evidence": "Then among the believers counselling patience in obedience, from sin and in trials, and mercy to Allah's servants."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "90:17",
+          "location": "Quran.com ar-tafsir-muyassar, entry 90:17",
+          "result": "verified",
+          "evidence": "With those good deeds, among sincere believers counselling patience in obedience and from sin, and mercy to creation."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "90:17",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 90:17",
+          "result": "verified",
+          "evidence": "Believed and did good; counselled patience in obedience, from sin and in trials, and mercy to creation."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived type matches a non-imperative or Tafsir-drawn lesson."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "090-c04",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "8-10",
+        "title": {
+          "ar": "شكر النعم واختيار طريق الخير",
+          "en": "Gratitude for one's faculties and choosing the path of good"
+        },
+        "text": {
+          "ar": "جعل الله للإنسان عينين يبصر بهما، وعرّفه طريق الخير وطريق الباطل، وقال السعدي: هذه المنن تقتضي أن يقوم العبد بحقوق الله ويشكره ولا يستعين بها على معاصيه.",
+          "en": "Allah gave man eyes to see with and showed him the path of good and the path of falsehood. al-Sa'di: these gifts require the servant to fulfil Allah's rights, thank Him, and not use them in disobeying Him."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "90:8",
+          "location": "QuranEnc arabic_mokhtasar, entry 90:8",
+          "result": "verified",
+          "evidence": "Did We not give him two eyes to see with?"
+        },
+        {
+          "index": 1,
+          "sourceId": "mukhtasar",
+          "cited": "90:10",
+          "location": "QuranEnc arabic_mokhtasar, entry 90:10",
+          "result": "verified",
+          "evidence": "And made known to him the path of good and the path of falsehood."
+        },
+        {
+          "index": 2,
+          "sourceId": "muyassar",
+          "cited": "90:8",
+          "location": "Quran.com ar-tafsir-muyassar, entry 90:8",
+          "result": "verified",
+          "evidence": "Block 8-10: eyes, tongue and lips, and the two ways of good and evil shown to him."
+        },
+        {
+          "index": 3,
+          "sourceId": "saadi",
+          "cited": "90:8",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 90:8",
+          "result": "verified",
+          "evidence": "Eyes, tongue and lips for beauty, sight and speech: worldly blessings."
+        },
+        {
+          "index": 4,
+          "sourceId": "saadi",
+          "cited": "90:10",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 90:10",
+          "result": "verified",
+          "evidence": "Shown the two paths; these gifts require fulfilling Allah's rights, thanking Him and not using them for sin."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived type matches a non-imperative or Tafsir-drawn lesson."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "090-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "5-7",
+        "title": {
+          "ar": "التحذير من التباهي بالإنفاق في الشهوات وظن أن الله لا يرى",
+          "en": "Warning against boasting of squandered wealth and thinking Allah does not see"
+        },
+        "text": {
+          "ar": "يتباهى الإنسان بمال كثير أنفقه، ظانًّا أن أحدًا لا يقدر عليه وأن الله لا يراه ولا يحاسبه من أين اكتسبه وفيم أنفقه، وقال السعدي: سمّى الله الإنفاق في الشهوات والمعاصي إهلاكًا لأنه لا ينتفع به المنفق.",
+          "en": "Man boasts of the great wealth he has spent, thinking no one has power over him and that Allah does not see him or ask where he earned it and on what he spent it. al-Sa'di: Allah calls spending on desires and sins \"destroying\" wealth, because the spender gains nothing from it."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "90:5-7",
+          "location": "QuranEnc arabic_mokhtasar, entries 90:5-7",
+          "result": "verified",
+          "evidence": "Does man think none has power over him when sinning? He boasts of heaps spent; does he think Allah does not see or ask him?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "90:5",
+          "location": "Quran.com ar-tafsir-muyassar, entry 90:5",
+          "result": "verified",
+          "evidence": "Does he think, because of what he amassed, that Allah has no power over him?"
+        },
+        {
+          "index": 2,
+          "sourceId": "muyassar",
+          "cited": "90:6",
+          "location": "Quran.com ar-tafsir-muyassar, entry 90:6",
+          "result": "verified",
+          "evidence": "He boasts of spending much; does he think Allah does not see him or account for small and great?"
+        },
+        {
+          "index": 3,
+          "sourceId": "saadi",
+          "cited": "90:5-7",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 90:5-7",
+          "result": "verified",
+          "evidence": "Boasts of wealth spent on desires; Allah calls such spending destroying since the spender gains only regret."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived type matches a non-imperative or Tafsir-drawn lesson."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "None material.",
+    "sourceDifferences": [
+      {
+        "verses": "90:13",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "Male or female slave (al-Mukhtasar), a believing slave (al-Muyassar), manumission or helping a freedom contract and ransoming captives (al-Sa'di).",
+        "material": false
+      }
+    ],
+    "openQuestions": []
+  }
+}

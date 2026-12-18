@@ -1,0 +1,543 @@
+{
+  "surah": 55,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "055-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الرحمن تبدأ بأن الله علّم القرآن وعلّم الإنسان البيان، وتعدد نعمه في السماء والأرض والبحار وخلق الإنس والجن، مع تكرار السؤال فبأي آلاء ربكما تكذبان، وتذكر فناء الخلق والحساب والنار وجنتي من خاف مقام ربه. ولم تُحوَّل أوصاف الجنة إلى توجيهات. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Ar-Rahman opens with Allah teaching the Qur'an and giving humans speech. It lists His favours in the sky, the earth, the seas and the creation of humans and jinn, repeating the question of which of the Lord's favours they deny. It speaks of everything perishing, the reckoning, the Fire, and the gardens for those who fear standing before their Lord. Descriptions of Paradise are not turned into instructions. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "55:13",
+          "location": "QuranEnc arabic_mokhtasar, entry 55:13",
+          "result": "partially_verified",
+          "evidence": "Which of Allah's many favours, jinn and humans, do you deny?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "55:13",
+          "location": "Quran.com ar-tafsir-muyassar, entry 55:13",
+          "result": "partially_verified",
+          "evidence": "Which favours, religious and worldly, do you deny? Reports the jinn's answer; so should a servant acknowledge, thank and praise."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "55:13",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 55:13",
+          "result": "partially_verified",
+          "evidence": "Allah makes both races acknowledge His favours; reports the jinn's answer; a servant should acknowledge, thank and praise Allah."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "55:8-9",
+          "location": "QuranEnc arabic_mokhtasar, entries 55:8-9",
+          "result": "unsupported",
+          "evidence": "Justice established so people do not cheat; keep the weight just and do not give short weight or measure to others. Weighing is not mentioned in the overview."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "55:8",
+          "location": "Quran.com ar-tafsir-muyassar, entry 55:8",
+          "result": "unsupported",
+          "evidence": "Single block 55:8-9: do not transgress and cheat; keep the weight just; do not give short weight to people. Not in the overview."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "55:8-9",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 55:8-9",
+          "result": "unsupported",
+          "evidence": "Do not exceed limits in the balance; keep weight just as far as you are able; do not diminish it. Not in the overview."
+        },
+        {
+          "index": 6,
+          "sourceId": "mukhtasar",
+          "cited": "55:46",
+          "location": "QuranEnc arabic_mokhtasar, entry 55:46",
+          "result": "partially_verified",
+          "evidence": "Whoever feared standing before his Lord in the Hereafter, believed and did good, has two gardens."
+        },
+        {
+          "index": 7,
+          "sourceId": "muyassar",
+          "cited": "55:46",
+          "location": "Quran.com ar-tafsir-muyassar, entry 55:46",
+          "result": "partially_verified",
+          "evidence": "Whoever feared standing before Allah, obeyed Him and left sins, has two gardens."
+        },
+        {
+          "index": 8,
+          "sourceId": "saadi",
+          "cited": "55:46",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 55:46",
+          "result": "partially_verified",
+          "evidence": "Whoever feared his Lord, left the forbidden and did the commanded has two gardens; one for each."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "55:2-4",
+          "finding": "Allah taught the Quran, created man and taught him to express himself in speech and writing."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "55:26-27",
+          "finding": "All on earth perish; your Lord's Face remains."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "55:43",
+          "finding": "Hell which the criminals denied is shown to them."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic overview contained verse wording (the refrain and the two-gardens clause) verbatim; the three 55:8-9 references support no overview statement; the opening and \"everything perishing\" had no cited entry. Also: Removed an internal drafting note (\"not turned into instructions/commands\") from the user-facing overview (CONTENT_GUIDELINES §15.7).",
+        "evidence": "al-Mukhtasar 55:2-4 and 55:26-27 cover the opening and perishing; al-Sa'di 55:13 describes the refrain as making both races acknowledge His favours.",
+        "changedFields": [
+          "text",
+          "references[3]",
+          "references[4]",
+          "references[5]",
+          "references (added 55:2-4, 55:26-27)",
+          "overview.text"
+        ],
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة الرحمن تبدأ بذكر تعليم الله القرآن، وتعليمه الإنسانَ الإفصاح عمّا في نفسه، وتعدد نعمه في السماء والأرض والبحار وخلق الإنس والجن، مع تكرار تقرير الثقلين بنعم ربهما، وتذكر فناء الخلق والحساب والنار، والجنتين لمن خاف القيام بين يدي ربه. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Ar-Rahman opens with Allah teaching the Qur'an and teaching humans to express themselves clearly. It lists His favours in the sky, the earth, the seas and the creation of humans and jinn, repeatedly confronting jinn and humans with their Lord's favours. It speaks of everything perishing, the reckoning, the Fire, and the two gardens for those who fear standing before their Lord. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "The file states no Makkan/Madinan classification in the overview; not changed. Overview has no verification.notes field."
+    },
+    {
+      "claimId": "055-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "obligation",
+        "flags": [],
+        "verses": "8-9",
+        "title": {
+          "ar": "إقامة الوزن بالقسط",
+          "en": "Weighing with justice"
+        },
+        "text": {
+          "ar": "أُمر الناس أن يقيموا الوزن بالعدل إذا وزنوا أو كالوا لغيرهم، وقال السعدي: بالعدل الذي تصل إليه مقدرتكم.",
+          "en": "People are commanded to keep the balance just when they weigh or measure for others. al-Sa'di: with as much justice as they are able."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "55:8-9",
+          "location": "QuranEnc arabic_mokhtasar, entries 55:8-9",
+          "result": "verified",
+          "evidence": "Justice established so people do not cheat; keep the weight just and do not give short weight or measure to others."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "55:8",
+          "location": "Quran.com ar-tafsir-muyassar, entry 55:8",
+          "result": "verified",
+          "evidence": "Single block 55:8-9: do not transgress and cheat; keep the weight just; do not give short weight to people."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "55:8-9",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 55:8-9",
+          "result": "verified",
+          "evidence": "Do not exceed limits in the balance; keep weight just as far as you are able; do not diminish it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Plural imperative to people."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "055-p01"
+        ],
+        "note": "Same verses: command side vs prohibition side."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "055-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "13",
+        "title": {
+          "ar": "الاعتراف بنعم الله وحمده",
+          "en": "Acknowledging Allah's favours and praising Him"
+        },
+        "text": {
+          "ar": "يُسأل الثقلان فبأي نعم ربكما تكذبان، وذكر الميسر والسعدي جواب الجن حين تلاها عليهم النبي ﷺ: ولا بشيء من آلائك ربنا نكذب فلك الحمد، وقال الميسر: وهكذا ينبغي للعبد.",
+          "en": "Jinn and humans are asked which of their Lord's favours they deny. al-Muyassar and al-Sa'di report that the jinn, when the Prophet ﷺ recited it to them, answered that they deny none of His favours and praise is His; al-Muyassar: this is how a servant should respond."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "55:13",
+          "location": "QuranEnc arabic_mokhtasar, entry 55:13",
+          "result": "verified",
+          "evidence": "Which of Allah's many favours, jinn and humans, do you deny?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "55:13",
+          "location": "Quran.com ar-tafsir-muyassar, entry 55:13",
+          "result": "verified",
+          "evidence": "Which favours, religious and worldly, do you deny? Reports the jinn's answer; so should a servant acknowledge, thank and praise."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "55:13",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 55:13",
+          "result": "verified",
+          "evidence": "Allah makes both races acknowledge His favours; reports the jinn's answer; a servant should acknowledge, thank and praise Allah."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Rhetorical question; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic explanation quoted the refrain verbatim and quoted the jinn's reported words (hadith wording) verbatim, against CONTENT_GUIDELINES §13.",
+        "evidence": "al-Muyassar and al-Sa'di 55:13 report the jinn's answer; paraphrased instead of quoted.",
+        "changedFields": [
+          "explanation"
+        ],
+        "after": {
+          "type": "derived_guidance",
+          "verses": "13",
+          "title": {
+            "ar": "الاعتراف بنعم الله وحمده",
+            "en": "Acknowledging Allah's favours and praising Him"
+          },
+          "text": {
+            "ar": "يُقرَّر الثقلان بنعم ربهما، وذكر الميسر والسعدي أن الجن لما تلاها عليهم النبي ﷺ أقرّوا بأنهم لا يكذبون بشيء من نعم ربهم وحمدوه، وقال الميسر: وهكذا ينبغي للعبد.",
+            "en": "Jinn and humans are confronted with their Lord's favours so that they acknowledge them. al-Muyassar and al-Sa'di report that the jinn, when the Prophet ﷺ recited it to them, affirmed that they deny none of His favours and praised Him; al-Muyassar: this is how a servant should respond."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "055-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "46",
+        "title": {
+          "ar": "الخوف من مقام الله",
+          "en": "Fearing to stand before one's Lord"
+        },
+        "text": {
+          "ar": "لمن خاف مقام ربه فأطاعه وترك معاصيه جنتان، وقال السعدي: إحداهما جزاء ترك المنهيات والأخرى فعل الطاعات.",
+          "en": "Whoever fears standing before his Lord, and so obeys Him and leaves sins, will have two gardens. al-Sa'di: one for leaving what is forbidden, the other for doing what is commanded."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "55:46",
+          "location": "QuranEnc arabic_mokhtasar, entry 55:46",
+          "result": "verified",
+          "evidence": "Whoever feared standing before his Lord in the Hereafter, believed and did good, has two gardens."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "55:46",
+          "location": "Quran.com ar-tafsir-muyassar, entry 55:46",
+          "result": "verified",
+          "evidence": "Whoever feared standing before Allah, obeyed Him and left sins, has two gardens."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "55:46",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 55:46",
+          "result": "verified",
+          "evidence": "Whoever feared his Lord, left the forbidden and did the commanded has two gardens; one for each."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Promise; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "055-overview"
+        ],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic explanation reproduced the verse wording nearly verbatim.",
+        "evidence": "Paraphrase from al-Mukhtasar and al-Muyassar 55:46.",
+        "changedFields": [
+          "explanation"
+        ],
+        "after": {
+          "type": "derived_guidance",
+          "verses": "46",
+          "title": {
+            "ar": "الخوف من مقام الله",
+            "en": "Fearing to stand before one's Lord"
+          },
+          "text": {
+            "ar": "من خاف القيام بين يدي ربه فأطاعه وترك معاصيه فله جنتان، وقال السعدي: إحداهما جزاء ترك المنهيات والأخرى فعل الطاعات.",
+            "en": "Whoever fears standing before his Lord, and so obeys Him and leaves sins, will have two gardens. al-Sa'di: one for leaving what is forbidden, the other for doing what is commanded."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "055-c04",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "belief",
+        "flags": [],
+        "verses": "60",
+        "title": {
+          "ar": "جزاء الإحسان الإحسان",
+          "en": "The reward of good is good"
+        },
+        "text": {
+          "ar": "ما جزاء من أحسن إلا أن يحسن الله إليه، وقال السعدي: من أحسن في عبادة الخالق ونفع عبيده.",
+          "en": "The reward of doing good is nothing but good. al-Sa'di: whoever worships the Creator well and benefits His servants."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "55:60",
+          "location": "QuranEnc arabic_mokhtasar, entry 55:60",
+          "result": "verified",
+          "evidence": "The reward of one who did good by obeying his Lord is that Allah rewards him well."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "55:60",
+          "location": "Quran.com ar-tafsir-muyassar, entry 55:60",
+          "result": "verified",
+          "evidence": "The reward of good deeds in this world is goodness with Paradise in the Hereafter."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "55:60",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 55:60",
+          "result": "verified",
+          "evidence": "The reward of one who worships well and benefits people is great reward and lasting bliss."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic title and the English/Somali explanation rendered the verse wording directly.",
+        "evidence": "Paraphrase from al-Mukhtasar and al-Sa'di 55:60.",
+        "changedFields": [
+          "title.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "type": "derived_guidance",
+          "verses": "60",
+          "title": {
+            "ar": "جزاء المحسن أن يُحسَن إليه",
+            "en": "The reward of good is good"
+          },
+          "text": {
+            "ar": "ما جزاء من أحسن إلا أن يحسن الله إليه، وقال السعدي: من أحسن في عبادة الخالق ونفع عبيده.",
+            "en": "Whoever does good, Allah repays him with good. al-Sa'di: whoever worships the Creator well and benefits His servants."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "055-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": "prohibition",
+        "flags": [],
+        "verses": "8-9",
+        "title": {
+          "ar": "النهي عن الطغيان في الميزان وإخساره",
+          "en": "Do not transgress in the balance or short it"
+        },
+        "text": {
+          "ar": "نُهي الناس عن الطغيان في الميزان، وعن إنقاص الوزن والكيل إذا وزنوا أو كالوا لغيرهم.",
+          "en": "People are forbidden to transgress in the balance, or to give short weight or measure when weighing or measuring for others."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "55:8-9",
+          "location": "QuranEnc arabic_mokhtasar, entries 55:8-9",
+          "result": "verified",
+          "evidence": "Justice established so people do not cheat; keep the weight just and do not give short weight or measure to others."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "55:8",
+          "location": "Quran.com ar-tafsir-muyassar, entry 55:8",
+          "result": "verified",
+          "evidence": "Single block 55:8-9: do not transgress and cheat; keep the weight just; do not give short weight to people."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "55:8-9",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 55:8-9",
+          "result": "verified",
+          "evidence": "Do not exceed limits in the balance; keep weight just as far as you are able; do not diminish it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Explicit prohibitions in the verses."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "055-c01"
+        ],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "Overview cited 55:8-9 (weighing), which it does not mention; replaced with 55:2-4 and 55:26-27.",
+    "sourceDifferences": [
+      {
+        "verses": "55:46",
+        "sources": [
+          "saadi",
+          "mukhtasar"
+        ],
+        "difference": "al-Sa'di assigns one garden to leaving sins and one to obedience; others do not divide them.",
+        "material": false
+      }
+    ],
+    "openQuestions": []
+  }
+}

@@ -1,0 +1,1437 @@
+{
+  "surah": 6,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "006-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الأنعام سورة مكية في تقرير التوحيد. تعرض آيات الله في الخلق، وتبطل الشرك وعقائد المشركين في تحريم الأنعام والحروث وقتل الأولاد، وتذكر حجاج إبراهيم وسلسلة الأنبياء، وتُختم بالوصايا العشر (151–153) وإخلاص العبادة لله وحده. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-An'am is a Makkan Surah affirming the oneness of Allah. It shows Allah's signs in creation, refutes associating partners with Him and the polytheists' beliefs about forbidden cattle and crops and the killing of children, recalls Ibrahim's argument and the line of prophets, and closes with the ten charges of 6:151–153 and devoting all worship to Allah alone. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:1-3",
+          "location": "QuranEnc arabic_mokhtasar, entries 6:1-3",
+          "result": "partially_verified",
+          "evidence": "Allah created the heavens, earth, night and day, yet disbelievers equate others with Him; supports creation signs and refuting shirk only."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:74-83",
+          "location": "Quran.com ar-tafsir-muyassar, entries 6:74-83",
+          "result": "partially_verified",
+          "evidence": "Ibrahim argues with his father and people over idols and stars and declares disavowal of shirk; covers Ibrahim only, not the line of prophets (84-90)."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:136",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:136",
+          "result": "partially_verified",
+          "evidence": "Polytheists allot Allah and their idols shares of crops and cattle; does not itself mention forbidding cattle or killing children (137-140)."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "6:151-153",
+          "location": "QuranEnc arabic_mokhtasar, entries 6:151-153",
+          "result": "verified",
+          "evidence": "Lists what Allah forbade and enjoined: shirk, undutifulness to parents, killing children, indecencies, orphan property, measures, covenant, straight path."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "6:162",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:162",
+          "result": "verified",
+          "evidence": "The Messenger declares his prayer, sacrifice, life and death are for Allah alone, against those who sacrifice to others."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "saadi",
+          "entry": "6:137-140",
+          "finding": "Describes the polytheists killing children at their partners' prompting and declaring lawful cattle and crops forbidden."
+        },
+        {
+          "sourceId": "muyassar",
+          "entry": "6:84-90",
+          "finding": "Names the prophets Allah guided (Ishaq, Ya'qub, Nuh, Dawud ... Yunus, Lut) and tells the Messenger to follow their guidance."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "6:84",
+          "finding": "Allah guided Ishaq, Ya'qub, Nuh and Nuh's descendants among the prophets."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة الأنعام سورة مكية في تقرير التوحيد. تعرض آيات الله في الخلق، وتبطل الشرك وعقائد المشركين في تحريم الأنعام والحروث وقتل الأولاد، وتذكر حجاج إبراهيم وسلسلة الأنبياء، وتُختم بالوصايا العشر (151–153) وإخلاص العبادة لله وحده. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-An'am is a Makkan Surah affirming the oneness of Allah. It shows Allah's signs in creation, refutes associating partners with Him and the polytheists' beliefs about forbidden cattle and crops and the killing of children, recalls Ibrahim's argument and the line of prophets, and closes with the ten charges of 6:151–153 and devoting all worship to Allah alone. The selected teachings are not a complete list."
+          }
+        },
+        "action": "reference_fixed",
+        "problem": "The al-Sa'di reference (6:136) covers only the crop/cattle shares, not the forbidden cattle or killing of children; the al-Muyassar range 74-83 does not cover the line of prophets.",
+        "evidence": "al-Sa'di 6:137-140 covers killing children and forbidding lawful cattle/crops; al-Muyassar 6:84-90 lists the prophets.",
+        "changedFields": [
+          "references[1]",
+          "references[2]"
+        ]
+      },
+      "scholarQuestion": null,
+      "notes": "\"Makkan\" is not stated in the cited entries; it follows the file's revelation metadata. The term \"ten charges\" is a common label, not wording from the cited al-Mukhtasar entry."
+    },
+    {
+      "claimId": "006-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "54",
+        "title": {
+          "ar": "التوبة بعد الذنب بجهالة",
+          "en": "Repentance after wrongdoing in ignorance"
+        },
+        "text": {
+          "ar": "كتب الله على نفسه الرحمة، فمن عمل سوءًا بجهالة ثم تاب وأصلح فإن الله غفور رحيم.",
+          "en": "Allah has prescribed mercy for Himself: whoever does wrong in ignorance, then repents and reforms, will find Allah forgiving and merciful."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:54",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:54",
+          "result": "verified",
+          "evidence": "Greet the believers and give them good news; Allah made mercy binding on Himself; whoever sins in ignorance, repents and reforms is forgiven."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:54",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:54",
+          "result": "verified",
+          "evidence": "Same promise; adds that every sinner is \"ignorant\" in this sense even if he knows the prohibition."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:54",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:54",
+          "result": "verified",
+          "evidence": "Allah ordered the Prophet to honour believers; repentance requires quitting sin, regret and reforming deeds."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "A promise within an instruction to the Prophet; derived is right."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 6:54).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "أوجب الله على نفسه الرحمة، فمن ارتكب معصية جاهلًا ثم رجع عنها وأصلح عمله غفر الله له ورحمه.",
+            "en": "Allah has made mercy binding upon Himself: whoever commits a sin out of ignorance, then turns back from it and mends his conduct, Allah forgives him and has mercy on him."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-c02",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "belief",
+        "flags": [],
+        "verses": "102",
+        "title": {
+          "ar": "عبادة الله وحده خالق كل شيء",
+          "en": "Worshipping Allah alone, Creator of all things"
+        },
+        "text": {
+          "ar": "ذلك المتصف بتلك الصفات هو ربكم، لا إله غيره، خالق كل شيء، فاعبدوه وحده.",
+          "en": "The One with these attributes is your Lord; there is no god but Him, the Creator of all things, so worship Him alone."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:102",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:102",
+          "result": "verified",
+          "evidence": "Addressed to people: this is your Lord, no true deity but He, Creator of everything, so worship Him alone."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:102",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:102",
+          "result": "verified",
+          "evidence": "Addressed to the polytheists: no deity worthy of worship but Him, so submit to Him in worship."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:102",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:102",
+          "result": "verified",
+          "evidence": "Since He alone is god, direct all kinds of worship sincerely to Him; this is the purpose of creation."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative addressed to people in general (al-Mukhtasar)."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 6:102).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "المتصف بهذه الصفات هو ربكم، لا معبود بحق سواه، أوجد كل شيء، فأفردوه بالعبادة.",
+            "en": "The One with these attributes is your Lord; there is no god but Him, the Creator of all things, so worship Him alone."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-c03",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [
+          "legal_ruling"
+        ],
+        "verses": "141",
+        "title": {
+          "ar": "إيتاء حق الزرع وترك الإسراف",
+          "en": "Giving the due of the harvest without excess"
+        },
+        "text": {
+          "ar": "خلق الله الجنات والزروع، وأمر بالأكل منها وإيتاء حقها يوم حصاده، ونهى عن الإسراف.",
+          "en": "Allah created the gardens and crops; people are told to eat of them, give their due on harvest day, and not be excessive."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:141",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:141",
+          "result": "verified",
+          "evidence": "Eat of the fruits, pay its zakah on harvest day, do not exceed lawful limits in eating and spending."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:141",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:141",
+          "result": "verified",
+          "evidence": "Eat, give its obligatory zakah on harvest day, do not exceed moderation."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:141",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:141",
+          "result": "verified",
+          "evidence": "Give the due of the crop, i.e. zakah, on harvest day; \"do not be excessive\" covers eating and over-giving."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "ibn-kathir",
+          "entry": "6:141",
+          "finding": "Reports differing views: obligatory zakah; a separate gift to the poor at harvest; or an early duty later detailed by fixed zakah rates."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": "Imperatives addressed to people."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Explanation says only \"their due\" and does not name zakah, so it stays neutral between the views Ibn Kathir records."
+    },
+    {
+      "claimId": "006-c04",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "151",
+        "title": {
+          "ar": "الإحسان إلى الوالدين",
+          "en": "Kindness to parents"
+        },
+        "text": {
+          "ar": "من وصايا الله الإحسان إلى الوالدين، وعقوقهما محرم.",
+          "en": "Among Allah's charges is kindness to parents; undutifulness to them is forbidden."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:151",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:151",
+          "result": "verified",
+          "evidence": "Allah forbade undutifulness to parents; kindness to them is obligatory."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:151",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:151",
+          "result": "verified",
+          "evidence": "Be good to parents through dutifulness, supplication and kindness."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:151",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:151",
+          "result": "verified",
+          "evidence": "After Allah's right, the most emphatic right is kindness to parents in word and deed."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-c05",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "152",
+        "title": {
+          "ar": "إيفاء الكيل والميزان والعدل في القول والوفاء بعهد الله",
+          "en": "Full measure, just speech and keeping Allah's covenant"
+        },
+        "text": {
+          "ar": "أُمر الناس بإيفاء الكيل والميزان بالقسط، والعدل في القول ولو على القريب، والوفاء بعهد الله، ولا تُكلّف نفس إلا وسعها.",
+          "en": "People are commanded to give full measure and weight with justice, to be just in speech even towards a relative, and to keep Allah's covenant; no soul is burdened beyond its capacity."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:152",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:152",
+          "result": "verified",
+          "evidence": "Forbids short measure, requires justice in trade; no soul burdened beyond capacity; just speech without favouring relatives; keep Allah's covenant."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:152",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:152",
+          "result": "verified",
+          "evidence": "Give full measure with justice; be just in speech even towards a relative; fulfil what Allah enjoined."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:152",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:152",
+          "result": "verified",
+          "evidence": "Full measure with justice within capacity; be just in speech towards friend and foe; keep covenants with Allah and people."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-c06",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "153, 155",
+        "title": {
+          "ar": "اتباع الصراط المستقيم والقرآن",
+          "en": "Following the straight path and the Quran"
+        },
+        "text": {
+          "ar": "أُمر الناس باتباع صراط الله المستقيم، واتباع هذا القرآن المبارك والحذر من مخالفته رجاء الرحمة.",
+          "en": "People are commanded to follow Allah's straight path and this blessed Quran, and to beware of opposing it, so that they may receive mercy."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:153",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:153",
+          "result": "verified",
+          "evidence": "Following Allah's straight path is obligatory; misguided paths cause division."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:153",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:153",
+          "result": "verified",
+          "evidence": "Islam is Allah's straight path; follow it and not the paths of misguidance."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:153",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:153",
+          "result": "verified",
+          "evidence": "These rulings are Allah's straight path; follow it to attain success."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "6:155",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:155",
+          "result": "verified",
+          "evidence": "The Quran is a blessed Book; follow it and beware of opposing it, hoping for mercy."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "6:155",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:155",
+          "result": "verified",
+          "evidence": "Follow the Quran in its commands and prohibitions, fear opposing it, hoping for mercy."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "6:155",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:155",
+          "result": "verified",
+          "evidence": "Follow the Quran in what it commands and forbids; it is the greatest means to Allah's mercy."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "006-p06"
+        ],
+        "note": "Both rest on 6:153 (command to follow the path vs. prohibition of other paths); acceptable as two sides, but close."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-c07",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "belief",
+        "flags": [],
+        "verses": "162-163",
+        "title": {
+          "ar": "إخلاص الصلاة والنسك والمحيا والممات لله",
+          "en": "Prayer, sacrifice, life and death all for Allah"
+        },
+        "text": {
+          "ar": "أُمر الرسول ﷺ أن يعلن أن صلاته ونسكه ومحياه ومماته لله رب العالمين لا شريك له.",
+          "en": "The Messenger ﷺ is commanded to declare that his prayer, sacrifice, life and death are for Allah, Lord of the worlds, who has no partner."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:162",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:162",
+          "result": "verified",
+          "evidence": "Say, O Messenger: my prayer, slaughter, life and death are for Allah alone."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:162",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:162",
+          "result": "verified",
+          "evidence": "Say to the polytheists: my prayer and sacrifice are for Allah alone, not idols, the dead or jinn."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:162",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:162",
+          "result": "verified",
+          "evidence": "Prayer and sacrifice are singled out for their merit; sincerity in them entails sincerity in all deeds."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "6:163",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:163",
+          "result": "verified",
+          "evidence": "He has no partner; the Messenger was commanded with this pure monotheism."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Command to the Messenger; the explanation says so."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-c08",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "160",
+        "title": {
+          "ar": "مضاعفة الحسنة عشر أمثالها",
+          "en": "A good deed is multiplied tenfold"
+        },
+        "text": {
+          "ar": "من جاء بالحسنة فله عشر أمثالها، ومن جاء بالسيئة فلا يُجزى إلا مثلها، وهم لا يُظلمون.",
+          "en": "Whoever brings a good deed receives ten like it, and whoever brings an evil deed is repaid only with its like; no one is wronged."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:160",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:160",
+          "result": "verified",
+          "evidence": "A good deed brought on Resurrection Day is multiplied tenfold; a bad deed is punished only with its like; no injustice."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:160",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:160",
+          "result": "verified",
+          "evidence": "Ten like it for a good deed, only its like for a bad deed; not wronged an atom's weight."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:160",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:160",
+          "result": "verified",
+          "evidence": "Tenfold is the minimum multiplication; repaying evil only with its like reflects His justice."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (7 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 6:160).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "من عمل حسنة ضوعفت له عشرة أضعاف، ومن عمل سيئة عوقب بقدرها فقط، ولا يُنقص أحد شيئًا من جزائه.",
+            "en": "A good deed is rewarded tenfold, while an evil deed is punished only in proportion to it; no one's recompense is unjustly reduced."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "151",
+        "title": {
+          "ar": "النهي عن الشرك بالله",
+          "en": "Do not associate anything with Allah"
+        },
+        "text": {
+          "ar": "أول ما حرّم الله الشرك به، فتُصرف العبادة كلها له وحده.",
+          "en": "The first thing Allah forbade is associating anything with Him; all worship is directed to Him alone."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:151",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:151",
+          "result": "verified",
+          "evidence": "First item forbidden: associating any created thing with Allah."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:151",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:151",
+          "result": "verified",
+          "evidence": "Do not associate anything in His worship; direct all worship to Him alone."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:151",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:151",
+          "result": "verified",
+          "evidence": "Defines shirk and says abandoning it makes the servant a sincere monotheist."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "151",
+        "title": {
+          "ar": "النهي عن قتل الأولاد خشية الفقر",
+          "en": "Do not kill your children for fear of poverty"
+        },
+        "text": {
+          "ar": "حرّم الله قتل الأولاد خشية الفقر، فهو يرزق الآباء والأبناء.",
+          "en": "Allah forbade killing children for fear of poverty, for He provides for both parents and children."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:151",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:151",
+          "result": "verified",
+          "evidence": "Forbids killing children because of poverty as in pre-Islamic times; Allah provides for both."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:151",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:151",
+          "result": "verified",
+          "evidence": "Do not kill children for poverty; Allah provides for you and them."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:151",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:151",
+          "result": "verified",
+          "evidence": "Forbids killing children of either sex because of poverty, as in harsh pre-Islamic times; Allah provides for all."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "151",
+        "title": {
+          "ar": "النهي عن قربان الفواحش",
+          "en": "Do not approach indecencies"
+        },
+        "text": {
+          "ar": "حرّم الله قربان الفواحش ما ظهر منها وما بطن.",
+          "en": "Allah forbade approaching indecencies, whether open or hidden."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:151",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:151",
+          "result": "verified",
+          "evidence": "Forbids approaching indecencies, open or secret."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:151",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:151",
+          "result": "verified",
+          "evidence": "Do not approach major sins, open or hidden."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:151",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:151",
+          "result": "verified",
+          "evidence": "Do not approach grave indecencies, open or hidden; the prohibition covers their means and preliminaries."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 6:151).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "حرّم الله الاقتراب من الفواحش، العلني منها والخفي.",
+            "en": "Allah forbade approaching indecencies, whether open or hidden."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-p04",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [
+          "legal_ruling"
+        ],
+        "verses": "151",
+        "title": {
+          "ar": "النهي عن قتل النفس التي حرم الله إلا بالحق",
+          "en": "Do not take a life Allah made sacred, except by right"
+        },
+        "text": {
+          "ar": "حرّم الله قتل النفس التي حرّمها إلا بالحق.",
+          "en": "Allah forbade killing a soul He made sacred, except by lawful right."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:151",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:151",
+          "result": "verified",
+          "evidence": "Forbids killing a soul Allah made sacred except by right, giving examples such as adultery after marriage and apostasy."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:151",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:151",
+          "result": "verified",
+          "evidence": "Except by right: retaliation, adultery after marriage, apostasy."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:151",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:151",
+          "result": "verified",
+          "evidence": "The protected soul includes Muslims and non-Muslims under covenant; \"by right\" e.g. married adulterer, life for life, apostate."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 6:151).",
+        "changedFields": [
+          "title.ar",
+          "title.en",
+          "explanation.ar"
+        ],
+        "after": {
+          "title": {
+            "ar": "النهي عن قتل النفس المعصومة بغير حق",
+            "en": "Do not kill a protected life without lawful right"
+          },
+          "text": {
+            "ar": "حرّم الله قتل النفس التي عصمها إلا بحق شرعي.",
+            "en": "Allah forbade killing a soul He made sacred, except by lawful right."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Explanation does not list the cases; kept minimal. legal_ruling flag already set."
+    },
+    {
+      "claimId": "006-p05",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "152",
+        "title": {
+          "ar": "النهي عن قربان مال اليتيم إلا بالتي هي أحسن",
+          "en": "Do not approach the orphan's property except to improve it"
+        },
+        "text": {
+          "ar": "نُهي الأوصياء عن قربان مال اليتيم إلا بما يصلحه، حتى يبلغ ويرشد.",
+          "en": "Guardians are forbidden to approach an orphan's property except in the way that improves it, until the orphan matures."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:152",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:152",
+          "result": "verified",
+          "evidence": "Forbids touching orphan property except for its benefit until puberty and maturity."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:152",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:152",
+          "result": "verified",
+          "evidence": "Guardians must not approach it except in the way that improves it until the orphan matures."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:152",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:152",
+          "result": "verified",
+          "evidence": "Only in the way that benefits the orphan; guardian manages it until maturity."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 6:152).",
+        "changedFields": [
+          "title.ar",
+          "title.en"
+        ],
+        "after": {
+          "title": {
+            "ar": "النهي عن التصرف في مال اليتيم إلا بما يصلحه",
+            "en": "Do not use an orphan's property except for its benefit"
+          },
+          "text": {
+            "ar": "نُهي الأوصياء عن قربان مال اليتيم إلا بما يصلحه، حتى يبلغ ويرشد.",
+            "en": "Guardians are forbidden to approach an orphan's property except in the way that improves it, until the orphan matures."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-p06",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "153",
+        "title": {
+          "ar": "النهي عن اتباع السبل المتفرقة",
+          "en": "Do not follow other paths that divide"
+        },
+        "text": {
+          "ar": "نُهي عن اتباع سبل الضلال فإنها تفرّق عن سبيل الله المستقيم.",
+          "en": "People are forbidden to follow the paths of misguidance, for they scatter them away from Allah's straight path."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:153",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:153",
+          "result": "verified",
+          "evidence": "Forbids following paths of misguidance; they lead to division away from the truth."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:153",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:153",
+          "result": "verified",
+          "evidence": "Do not take paths of misguidance; they divide you from Allah's path."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:153",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:153",
+          "result": "verified",
+          "evidence": "Do not follow paths opposing this way; they scatter you from it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "006-c06"
+        ],
+        "note": "Same verse 6:153."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-p07",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "108",
+        "title": {
+          "ar": "النهي عن سب آلهة المشركين",
+          "en": "Do not insult what others worship"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون عن سب آلهة المشركين لئلا يسبوا الله عدوًا بغير علم.",
+          "en": "Believers are forbidden to insult what the polytheists worship, lest they insult Allah in ignorance and hostility."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:108",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:108",
+          "result": "verified",
+          "evidence": "O believers, do not insult the idols lest the polytheists insult Allah out of ignorance."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:108",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:108",
+          "result": "verified",
+          "evidence": "Do not insult the idols, as a means of blocking harm, lest they insult Allah."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:108",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:108",
+          "result": "verified",
+          "evidence": "Insulting their gods was permissible in origin but forbidden because it leads to insulting Allah; means take the ruling of their ends."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Prohibition addressed to the believers."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-p08",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "120",
+        "title": {
+          "ar": "ترك الإثم ظاهره وباطنه",
+          "en": "Abandon sin, open and secret"
+        },
+        "text": {
+          "ar": "أُمر الناس بترك المعاصي ظاهرها وباطنها، ومن يكسبها سيُجزى بها.",
+          "en": "People are commanded to abandon all sin, open and secret; those who earn it will be repaid for it."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:120",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:120",
+          "result": "verified",
+          "evidence": "Leave committing sins openly and secretly; those who commit them will be repaid."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:120",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:120",
+          "result": "verified",
+          "evidence": "Leave all sins, open and secret; sinners will be punished."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:120",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:120",
+          "result": "verified",
+          "evidence": "Allah forbade His servants all open and hidden sin; they will be repaid by their earning."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative to abandon; al-Sa'di calls it a prohibition."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "006-p09",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [
+          "legal_ruling"
+        ],
+        "verses": "121",
+        "title": {
+          "ar": "النهي عن أكل ما لم يُذكر اسم الله عليه",
+          "en": "Do not eat what Allah's name was not mentioned over"
+        },
+        "text": {
+          "ar": "نُهي المسلمون عن أكل ما لم يُذكر اسم الله عليه عند ذبحه.",
+          "en": "Muslims are forbidden to eat what Allah's name was not mentioned over at slaughter."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:121",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:121",
+          "result": "verified",
+          "evidence": "Do not eat what Allah's name was not mentioned over, whether another name was mentioned or none."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:121",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:121",
+          "result": "verified",
+          "evidence": "Do not eat slaughtered animals over which Allah's name was not mentioned, such as carrion and those slaughtered to idols."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:121",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:121",
+          "result": "partially_verified",
+          "evidence": "Includes animals slaughtered to idols and carrion; deliberate omission of the name is included \"according to many scholars\"; one who forgets is excluded."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "ibn-kathir",
+          "entry": "6:121",
+          "finding": "Records three scholarly views on omitted tasmiyah (forbidden always; recommended only; forbidden if deliberate) and al-Shafi'i reading the verse as slaughter for other than Allah."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "qualification_missing",
+        "note": "The sources differ on scope (deliberate vs forgotten omission); the item states the rule without noting this."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "after": {
+          "type": "explicit_prohibition",
+          "verses": "121",
+          "title": {
+            "ar": "النهي عن أكل ما لم يُذكر اسم الله عليه",
+            "en": "Do not eat what Allah's name was not mentioned over"
+          },
+          "text": {
+            "ar": "نُهي المسلمون عن أكل ما لم يُذكر اسم الله عليه عند ذبحه.",
+            "en": "Muslims are forbidden to eat what Allah's name was not mentioned over at slaughter."
+          }
+        },
+        "action": "flag_added",
+        "problem": "Scope of the ruling is disputed among scholars, as al-Sa'di and Ibn Kathir record; item lacked the disputed flag.",
+        "evidence": "al-Sa'di: deliberate omission included per many scholars, forgetter excluded; Ibn Kathir 6:121: three views.",
+        "changedFields": [
+          "verification.flags"
+        ]
+      },
+      "scholarQuestion": "Should the explanation mention that scholars differ on forgotten or deliberately omitted tasmiyah, or stay at the general wording of the verse?",
+      "notes": ""
+    },
+    {
+      "claimId": "006-p10",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "159",
+        "title": {
+          "ar": "التحذير من تفريق الدين",
+          "en": "Warning against splitting the religion into sects"
+        },
+        "text": {
+          "ar": "الذين فرّقوا دينهم وكانوا شيعًا ليس الرسول ﷺ منهم في شيء، وأمرهم إلى الله.",
+          "en": "Those who split their religion into sects — the Messenger ﷺ has nothing to do with them; their judgement rests with Allah."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "6:159",
+          "location": "QuranEnc arabic_mokhtasar, entry 6:159",
+          "result": "verified",
+          "evidence": "Those who split their religion (Jews and Christians) into sects; the Messenger is free of them; their affair is with Allah."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "6:159",
+          "location": "Quran.com ar-tafsir-muyassar, entry 6:159",
+          "result": "verified",
+          "evidence": "Those who divided their religion into factions; the Messenger is free of them; judgement is Allah's."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "6:159",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 6:159",
+          "result": "verified",
+          "evidence": "A threat against those who split the religion; the religion commands unity and forbids division."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Threat/description; derived warning is right."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "al-Mukhtasar names Jews and Christians; al-Sa'di extends it to innovators; explanation does not name a group."
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "The overview does not mention the Surah's repeated answers to the polytheists' demands for signs, nor the Quran as a blessed Book (6:155), both minor.",
+    "sourceDifferences": [
+      {
+        "verses": "6:141",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi",
+          "ibn-kathir"
+        ],
+        "difference": "Three sources say the harvest \"due\" is zakah; Ibn Kathir records other views (a separate gift, or a duty later specified).",
+        "material": false
+      },
+      {
+        "verses": "6:121",
+        "sources": [
+          "mukhtasar",
+          "saadi",
+          "ibn-kathir"
+        ],
+        "difference": "Scope of meat over which Allah's name was not mentioned: al-Sa'di excludes forgetting; Ibn Kathir records three views.",
+        "material": true
+      },
+      {
+        "verses": "6:159",
+        "sources": [
+          "mukhtasar",
+          "saadi"
+        ],
+        "difference": "al-Mukhtasar identifies the sect-splitters as Jews and Christians; al-Sa'di also includes people of innovation.",
+        "material": false
+      }
+    ],
+    "openQuestions": [
+      "006-p09: whether to mention the scholarly difference on omitted tasmiyah."
+    ]
+  }
+}

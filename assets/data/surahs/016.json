@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 128,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -301,7 +301,7 @@
       },
       "explanation": {
         "so": "Qofkii camal wanaagsan sameeya — lab ama dhedig — isagoo mu'min ah, Alle wuxuu siinayaa nolol wanaagsan adduunka iyo ajarkiisa oo dhan aakhirada; iimaanku waa shardiga ansaxnimada camalka (al-Sacdi).",
-        "ar": "من عمل صالحًا من ذكر أو أنثى وهو مؤمن أحياه الله حياة طيبة وجزاه أجره، والإيمان شرط في صحة العمل (السعدي).",
+        "ar": "من عمل عملًا صالحًا، رجلًا كان أو امرأة، وهو مؤمن بالله، أحياه الله حياة طيبة وجزاه أجره، والإيمان شرط في صحة العمل (السعدي).",
         "en": "Whoever does good, male or female, as a believer, Allah grants a good life and their full reward; faith is the condition for deeds to be valid (al-Sa'di)."
       },
       "verses": [
@@ -363,7 +363,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — a promise (statement)."
+        "notes": "AI research note (unreviewed): derived — a promise (statement). | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     },
     {
@@ -377,9 +377,9 @@
         "en": "Seeking refuge in Allah before reciting the Quran"
       },
       "explanation": {
-        "so": "Marka mu'minku rabo inuu Qur'aanka akhriyo, waxaa la faray inuu Alle ka magan galo Shaydaanka la fogeeyey.",
-        "ar": "إذا أراد المؤمن قراءة القرآن أُمر أن يستعيذ بالله من الشيطان الرجيم.",
-        "en": "When a believer wants to recite the Quran, they are commanded to seek refuge in Allah from the accursed Satan."
+        "so": "Marka mu'minku rabo inuu Qur'aanka akhriyo, waxaa la faray inuu Alle weydiisto inuu ka magan geliyo waswaaska Shaydaanka laga fogeeyey naxariista Alle.",
+        "ar": "إذا أراد المؤمن قراءة القرآن أُمر أن يسأل الله أن يعيذه من وساوس الشيطان المطرود من رحمة الله.",
+        "en": "When a believer wants to recite the Quran, they are commanded to ask Allah to protect them from the whisperings of Satan, who is expelled from Allah's mercy."
       },
       "verses": [
         {
@@ -440,7 +440,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit imperative (\"O believer\" in al-Mukhtasar and al-Muyassar)."
+        "notes": "AI research note (unreviewed): explicit imperative (\"O believer\" in al-Mukhtasar and al-Muyassar). | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13); Somali/English rephrased."
       }
     },
     {
@@ -934,14 +934,14 @@
       "type": "explicit_prohibition",
       "nature": null,
       "title": {
-        "so": "Ha odhanina \"kani waa xalaal, kanina waa xaaraan\" been ahaan",
+        "so": "Ha ku tilmaamina wax xalaal ama xaaraan been ahaan",
         "ar": "النهي عن التحليل والتحريم بالكذب على الله",
         "en": "Do not falsely declare things lawful or forbidden"
       },
       "explanation": {
-        "so": "Waxaa la reebay in carrabka been lagu yidhaahdo \"kani waa xalaal, kanina waa xaaraan\" si Alle been loogu sheego; kuwa Alle been ku sheega ma liibaanaan.",
-        "ar": "نُهي عن قول: هذا حلال وهذا حرام كذبًا لافتراء الكذب على الله، إن الذين يفترون على الله الكذب لا يفلحون.",
-        "en": "It is forbidden to say falsely \"this is lawful, this is forbidden\", inventing lies about Allah; those who invent lies about Allah will not succeed."
+        "so": "Hadalkan waxaa loo jeediyay mushrikiinta: yeyan wax ku tilmaamin xalaal ama xaaraan been ay Alle u nisbeynayaan. As-Sacdi wuxuu ka dhigay mid guud: qofna yuusan iska xalaalayn ama iska xaaraamayn. Qofkii Alle been ku sheega khayr ma gaadho.",
+        "ar": "الخطاب للمشركين: ألا يصفوا شيئًا بالحِلّ أو الحرمة كذبًا ينسبونه إلى الله، وعمّمه السعدي: فلا يحلّل أحد ولا يحرّم من تلقاء نفسه. ومن اختلق الكذب على الله فلن يفوز بخير.",
+        "en": "Addressed to the polytheists: they must not call things lawful or forbidden by false words they attribute to Allah. Al-Sa'di states it generally: no one may declare things lawful or forbidden on their own. Whoever invents lies about Allah will not attain any good."
       },
       "verses": [
         {
@@ -1002,7 +1002,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit (lā + jussive); originally addressed to the polytheists (both summaries), with a general closing warning."
+        "notes": "AI research note (unreviewed): explicit (lā + jussive); originally addressed to the polytheists (both summaries), with a general closing warning. | Phase 11 AI audit 2026-12-18: explanation now states the original addressee (the polytheists, per al-Mukhtasar and al-Muyassar 16:116) and that al-Sa'di applies it generally; previously the addressee was omitted. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13); Somali/English rephrased."
       }
     }
   ],

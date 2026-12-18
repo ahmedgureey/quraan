@@ -1,0 +1,1140 @@
+{
+  "surah": 8,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "008-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الأنفال سورة مدنية نزل أكثرها في غزوة بدر. بيّنت أن الغنائم لله ورسوله، ووصفت المؤمنين حقًّا، وذكّرت بنصر الله يوم بدر، وأمرت بطاعة الله ورسوله وأداء الأمانة وتقوى الله. وتضمنت آداب لقاء العدو، وأحكام العهود والصلح، والأسرى، وموالاة المؤمنين بعضهم بعضًا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Anfal is a Madinan Surah, most of it revealed about the Battle of Badr. It explains that the spoils belong to Allah and His Messenger, describes the true believers, and recalls Allah's help at Badr. It commands obedience to Allah and His Messenger, fulfilling trusts and mindfulness of Allah, and sets out conduct when meeting the enemy, rules on treaties and peace, prisoners, and the mutual support of believers. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "saadi",
+          "cited": "8:1",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:1",
+          "result": "verified",
+          "evidence": "These verses came down about Badr, the first major spoils; the spoils belong to Allah and His Messenger; fear Allah and reconcile."
+        },
+        {
+          "index": 1,
+          "sourceId": "mukhtasar",
+          "cited": "8:1-4",
+          "location": "QuranEnc arabic_mokhtasar, entries 8:1-4",
+          "result": "verified",
+          "evidence": "Spoils belong to Allah and His Messenger; fear Allah, reconcile, obey; describes the true believers; the question came after Badr."
+        },
+        {
+          "index": 2,
+          "sourceId": "muyassar",
+          "cited": "8:41",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:41",
+          "result": "verified",
+          "evidence": "Division of spoils; recalls the day of criterion at Badr when the two armies met."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "8:61",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:61",
+          "result": "verified",
+          "evidence": "If they incline to peace, incline to it, O Messenger, and make a treaty, relying on Allah."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "8:72",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:72",
+          "result": "verified",
+          "evidence": "Believers who emigrated and those who sheltered them support one another; help non-emigrant believers except against a people with a treaty."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "8:67-70",
+          "finding": "On the captives of Badr: taking ransom before revelation permitted it; spoils made lawful; promise to captives with good intentions."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة الأنفال سورة مدنية نزل أكثرها في غزوة بدر. بيّنت أن الغنائم لله ورسوله، ووصفت المؤمنين حقًّا، وذكّرت بنصر الله يوم بدر، وأمرت بطاعة الله ورسوله وأداء الأمانة وتقوى الله. وتضمنت آداب لقاء العدو، وأحكام العهود والصلح، والأسرى، وموالاة المؤمنين بعضهم بعضًا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-Anfal is a Madinan Surah, most of it revealed about the Battle of Badr. It explains that the spoils belong to Allah and His Messenger, describes the true believers, and recalls Allah's help at Badr. It commands obedience to Allah and His Messenger, fulfilling trusts and mindfulness of Allah, and sets out conduct when meeting the enemy, rules on treaties and peace, prisoners, and the mutual support of believers. The selected teachings are not a complete list."
+          }
+        },
+        "action": "reference_fixed",
+        "problem": "The overview mentions prisoners, but none of its references covers the verses on captives.",
+        "evidence": "al-Mukhtasar 8:67-70 explains the ruling and promise concerning the captives of Badr.",
+        "changedFields": [
+          "references[4] (new al-Mukhtasar 8:67-70 inserted; former references[4] is now references[5])"
+        ]
+      },
+      "scholarQuestion": null,
+      "notes": "\"Madinan\" follows the file metadata. Allah's help at Badr is only touched on by the cited 8:41 entry; fulfilling trusts and conduct with the enemy rest on item references (008-p04, 008-c05)."
+    },
+    {
+      "claimId": "008-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "1",
+        "title": {
+          "ar": "تقوى الله وإصلاح ذات البين",
+          "en": "Fearing Allah and reconciling with one another"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون بتقوى الله، وإصلاح ما بينهم وترك التنازع، وطاعة الله ورسوله؛ ونزل ذلك حين تنازعوا في غنائم بدر.",
+          "en": "Believers are commanded to fear Allah, set right what is between them and stop quarrelling, and obey Allah and His Messenger. This came when they disputed over the spoils of Badr."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:1",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:1",
+          "result": "verified",
+          "evidence": "Spoils belong to Allah and His Messenger; fear Allah, reconcile, obey if you are believers; asked after Badr."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:1",
+          "result": "verified",
+          "evidence": "Asked about Badr spoils; fear Allah, stop disputing over them, reconcile, obey."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:1",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:1",
+          "result": "verified",
+          "evidence": "Revealed about the Badr spoils dispute; fear Allah and set right what is between you through affection."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Historical occasion stated."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "008-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "2-4",
+        "title": {
+          "ar": "صفات المؤمنين حقًّا",
+          "en": "Qualities of the true believers"
+        },
+        "text": {
+          "ar": "المؤمن حقًّا إذا ذُكر الله وجل قلبه، وزادته الآيات إيمانًا، وتوكل على ربه، وأقام الصلاة، وأنفق مما رزقه الله.",
+          "en": "True believers' hearts tremble when Allah is mentioned, His verses increase their faith, they rely on their Lord, establish prayer and spend from what He provides."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:2-4",
+          "location": "QuranEnc arabic_mokhtasar, entries 8:2-4",
+          "result": "verified",
+          "evidence": "True believers fear when Allah is mentioned, grow in faith by His verses, rely on Him, pray and spend."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:2-4",
+          "location": "Quran.com ar-tafsir-muyassar, entries 8:2-4",
+          "result": "verified",
+          "evidence": "Same qualities; their reward is high ranks, forgiveness and Paradise."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:2",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:2",
+          "result": "verified",
+          "evidence": "Describes complete faith: fear of Allah restrains from sins; reflection on verses increases faith."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "008-c03",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "20, 24",
+        "title": {
+          "ar": "طاعة الله ورسوله والاستجابة لهما",
+          "en": "Obeying and responding to Allah and the Messenger"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون بطاعة الله ورسوله، والاستجابة لهما إذا دعوهم لما فيه حياتهم، موقنين بأنهم إليه يُحشرون.",
+          "en": "Believers are commanded to obey Allah and His Messenger and to respond when called to what gives them life, knowing that they will be gathered to Him."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:20",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:20",
+          "result": "verified",
+          "evidence": "O believers, obey Allah and His Messenger and do not turn away while hearing the verses."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:20",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:20",
+          "result": "verified",
+          "evidence": "Obey Allah and His Messenger in what they command and forbid."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:20",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:20",
+          "result": "verified",
+          "evidence": "Obey by following commands and avoiding prohibitions."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "8:24",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:24",
+          "result": "verified",
+          "evidence": "Respond to Allah and His Messenger when called to what gives you life; you will be gathered to Him."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "8:24",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:24",
+          "result": "verified",
+          "evidence": "Respond when called to the truth that gives life; you will be gathered for a day of no doubt."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "8:24",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:24",
+          "result": "verified",
+          "evidence": "Allah commands the believers to respond; true life of the heart is in His worship."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "008-c04",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "29",
+        "title": {
+          "ar": "التقوى سبب الفرقان والمغفرة",
+          "en": "Mindfulness of Allah brings discernment and forgiveness"
+        },
+        "text": {
+          "ar": "من اتقى الله جعل له ما يفرّق به بين الحق والباطل، وكفّر عنه سيئاته وغفر له.",
+          "en": "Whoever is mindful of Allah is given the means to tell truth from falsehood, and has their sins erased and forgiven."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:29",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:29",
+          "result": "verified",
+          "evidence": "If you fear Allah He grants a criterion between truth and falsehood, removes sins and forgives."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:29",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:29",
+          "result": "verified",
+          "evidence": "Same promise to those who fear Allah."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:29",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:29",
+          "result": "verified",
+          "evidence": "Taqwa brings four things: criterion, expiation, forgiveness and great reward."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Conditional promise; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "008-c05",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "45-46",
+        "title": {
+          "ar": "الثبات وذكر الله والطاعة عند لقاء العدو",
+          "en": "Steadfastness, remembrance and unity when facing the enemy"
+        },
+        "text": {
+          "ar": "إذا لقي المؤمنون جماعة من الأعداء تقاتلهم أُمروا بالثبات، والإكثار من ذكر الله، وطاعة الله ورسوله، والصبر.",
+          "en": "When believers meet an enemy force that is fighting them, they are commanded to stand firm, remember Allah much, obey Allah and His Messenger, and be patient."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:45-46",
+          "location": "QuranEnc arabic_mokhtasar, entries 8:45-46",
+          "result": "verified",
+          "evidence": "When you face a group of disbelievers, stand firm, remember Allah much; obey Allah and His Messenger, do not dispute, be patient."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:45-46",
+          "location": "Quran.com ar-tafsir-muyassar, entries 8:45-46",
+          "result": "verified",
+          "evidence": "When you meet a disbelieving force prepared to fight, stand firm, remember Allah, obey, be patient."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:45",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:45",
+          "result": "verified",
+          "evidence": "A group of disbelievers fighting you: stand firm, be patient, remember Allah much."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Battle setting stated."
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "008-p06"
+        ],
+        "note": "Both from 8:46."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "008-c06",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "61",
+        "title": {
+          "ar": "الجنوح للسلم إذا جنح له العدو",
+          "en": "Accepting peace when the enemy inclines to it"
+        },
+        "text": {
+          "ar": "إن مال المحاربون إلى الصلح وترك القتال، أُمر الرسول ﷺ أن يجيبهم إليه متوكلًا على الله.",
+          "en": "If those at war incline to peace and an end to fighting, the Messenger ﷺ is commanded to accept it, relying on Allah."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:61",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:61",
+          "result": "verified",
+          "evidence": "If they incline to peace and leave fighting you, incline to it, O Messenger, make a treaty, rely on Allah."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:61",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:61",
+          "result": "verified",
+          "evidence": "If they incline to stop war, incline to it, O Prophet, and rely on Allah."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:61",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:61",
+          "result": "verified",
+          "evidence": "If the warring disbelievers incline to peace, accept, relying on Allah; lists benefits of peace."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "ibn-kathir",
+          "entry": "8:61",
+          "finding": "Reports that some early authorities held this verse abrogated by the sword verse; Ibn Kathir rejects that, saying truce is allowed when needed, as at al-Hudaybiyah."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": "Command to the Messenger; explanation says so."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": "Ibn Kathir records a view that 8:61 was abrogated (which he rejects). Should the item mention this difference, or does the context_sensitive wording suffice?",
+      "notes": ""
+    },
+    {
+      "claimId": "008-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [
+          "legal_ruling",
+          "context_sensitive"
+        ],
+        "verses": "15-16",
+        "title": {
+          "ar": "النهي عن الفرار من الزحف",
+          "en": "Do not flee from the battle line"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون عن تولية الأدبار عند التقاء الصفوف، إلا متحرّفًا لقتال أو متحيّزًا إلى جماعة من المسلمين.",
+          "en": "Believers are forbidden to turn their backs on the enemy when the ranks meet, except when manoeuvring to fight or joining a group of Muslims."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:15-16",
+          "location": "QuranEnc arabic_mokhtasar, entries 8:15-16",
+          "result": "verified",
+          "evidence": "O believers, when you meet the polytheists in battle do not flee; one who turns back, except to manoeuvre or join a Muslim group, earns Allah's anger."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:15-16",
+          "location": "Quran.com ar-tafsir-muyassar, entries 8:15-16",
+          "result": "verified",
+          "evidence": "Same prohibition with the same two exceptions."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:15",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:15",
+          "result": "verified",
+          "evidence": "Forbids fleeing when the two armies meet; stand firm."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "ibn-kathir",
+          "entry": "8:16",
+          "finding": "Explains both exceptions; reports Umar and Ibn Umar saying the verse concerned Badr specifically; says fleeing without these reasons is a major sin, citing hadith."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "qualification_missing",
+        "note": "Item does not note that some early authorities held the verse specific to Badr."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "after": {
+          "type": "explicit_prohibition",
+          "verses": "15-16",
+          "title": {
+            "ar": "النهي عن الفرار من الزحف",
+            "en": "Do not flee from the battle line"
+          },
+          "text": {
+            "ar": "نُهي المؤمنون عن تولية الأدبار عند التقاء الصفوف، إلا من انعطف لمكيدة حربية أو انضم إلى جماعة من المسلمين.",
+            "en": "Believers are forbidden to turn their backs on the enemy when the ranks meet, except when manoeuvring to fight or joining a group of Muslims."
+          }
+        },
+        "action": "flag_added",
+        "problem": "Ibn Kathir records a difference over whether the ruling was specific to Badr; item lacked the disputed flag. Also: Arabic text repeated Quranic wording (6 shared words); reworded.",
+        "evidence": "Ibn Kathir 8:16 reports the Badr-specific view from Umar and Ibn Umar alongside the general ruling.",
+        "changedFields": [
+          "verification.flags",
+          "explanation.ar"
+        ]
+      },
+      "scholarQuestion": "Should the item mention the view (reported by Ibn Kathir from Umar and Ibn Umar) that the verse was specific to Badr?",
+      "notes": ""
+    },
+    {
+      "claimId": "008-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "21",
+        "title": {
+          "ar": "النهي عن السماع بلا انتفاع",
+          "en": "Do not be like those who hear but do not heed"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون أن يكونوا كالذين قالوا سمعنا وهم لا يسمعون سماع تدبّر واتعاظ.",
+          "en": "Believers are forbidden to be like those who say \"we hear\" without reflecting or taking heed."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:21",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:21",
+          "result": "verified",
+          "evidence": "O believers, do not be like hypocrites and polytheists who say they hear but do not hear with reflection."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:21",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:21",
+          "result": "verified",
+          "evidence": "Do not be like those who say they heard but do not reflect."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Only two references; no al-Sa'di reference cited (not required)."
+    },
+    {
+      "claimId": "008-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "25",
+        "title": {
+          "ar": "التحذير من فتنة تعم الظالم وغيره",
+          "en": "Warning of a trial that reaches beyond wrongdoers"
+        },
+        "text": {
+          "ar": "تحذّر السورة من عقوبة لا تخص الظالمين إذا ظهر الظلم ولم يُغيَّر، وفي ذلك حث على إنكار المنكر.",
+          "en": "The Surah warns of a punishment that does not strike only the wrongdoers when wrong appears and is not changed; this urges forbidding evil."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:25",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:25",
+          "result": "verified",
+          "evidence": "Beware a punishment that reaches others besides the sinner when wrong appears and is not changed."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:25",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:25",
+          "result": "verified",
+          "evidence": "It strikes the righteous too if they could have opposed wrong and did not."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:25",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:25",
+          "result": "verified",
+          "evidence": "Punishment covers doer and others when wrong is not changed; guarded against by forbidding evil."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative to beware, not a prohibition; derived warning is right."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "008-p04",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "27",
+        "title": {
+          "ar": "النهي عن الخيانة",
+          "en": "Do not betray Allah, the Messenger or your trusts"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون عن خيانة الله والرسول بترك أوامرهما، وعن خيانة ما ائتُمنوا عليه.",
+          "en": "Believers are forbidden to betray Allah and the Messenger by abandoning their commands, and to betray what has been entrusted to them."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:27",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:27",
+          "result": "verified",
+          "evidence": "Do not betray Allah and the Messenger by leaving commands, nor betray what you were entrusted with."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:27",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:27",
+          "result": "verified",
+          "evidence": "Same; do not neglect what Allah entrusted to you."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:27",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:27",
+          "result": "verified",
+          "evidence": "Allah commands believers to fulfil the trust of His commands and prohibitions; betrayal is the vilest trait."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "008-p05",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "28",
+        "title": {
+          "ar": "التحذير من فتنة الأموال والأولاد",
+          "en": "Warning: wealth and children are a test"
+        },
+        "text": {
+          "ar": "الأموال والأولاد ابتلاء من الله، قد تصدّ عن العمل للآخرة أو تحمل على الخيانة.",
+          "en": "Wealth and children are a test from Allah; they may turn a person away from working for the Hereafter or lead to betrayal."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:28",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:28",
+          "result": "verified",
+          "evidence": "Wealth and children are a test that may turn you from the Hereafter and lead to betrayal."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:28",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:28",
+          "result": "verified",
+          "evidence": "They are a test of gratitude and obedience."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:28",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:28",
+          "result": "verified",
+          "evidence": "Love of them may lead one to put desire above the trust."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "008-p06",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "46",
+        "title": {
+          "ar": "النهي عن التنازع",
+          "en": "Do not dispute among yourselves"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون عن التنازع والاختلاف؛ لأنه سبب الضعف وذهاب القوة.",
+          "en": "Believers are forbidden to dispute and divide, because it leads to weakness and loss of strength."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:46",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:46",
+          "result": "verified",
+          "evidence": "Do not differ in opinion; it causes weakness, cowardice and loss of strength."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:46",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:46",
+          "result": "verified",
+          "evidence": "Do not differ, lest you weaken and lose strength."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:46",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:46",
+          "result": "verified",
+          "evidence": "Do not dispute in a way that splits hearts and causes cowardice."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "008-c05"
+        ],
+        "note": "Same verse 8:46."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "008-p07",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "47",
+        "title": {
+          "ar": "النهي عن البطر والرياء",
+          "en": "Do not act out of arrogance and show"
+        },
+        "text": {
+          "ar": "نُهي المؤمنون أن يكونوا كالمشركين الذين خرجوا بطرًا ورياءً يصدون عن سبيل الله.",
+          "en": "Believers are forbidden to be like the polytheists who marched out in arrogance and to be seen, blocking people from Allah's path."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:47",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:47",
+          "result": "verified",
+          "evidence": "Do not be like the polytheists who left Makkah in arrogance and for show, turning people from Allah's religion."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:47",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:47",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:47",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:47",
+          "result": "verified",
+          "evidence": "Allah warned believers not to resemble them; let your aim in going out be Allah's face."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Example of the Makkan army kept."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "008-p08",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "53",
+        "title": {
+          "ar": "التحذير من تغيير النعمة بالمعاصي",
+          "en": "Warning: blessings are removed when people change themselves"
+        },
+        "text": {
+          "ar": "لا يسلب الله نعمة أنعمها على قوم حتى يغيّروا ما بأنفسهم من الإيمان والشكر إلى الكفر والمعصية.",
+          "en": "Allah does not remove a blessing from a people until they change their own state from faith and gratitude to disbelief and disobedience."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:53",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:53",
+          "result": "verified",
+          "evidence": "Allah does not remove a blessing from a people until they change from faith and gratitude to disbelief and sin."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:53",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:53",
+          "result": "verified",
+          "evidence": "Until they change their good state to a bad one."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:53",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:53",
+          "result": "verified",
+          "evidence": "Until they change from obedience to disobedience and ingratitude."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Divine rule stated; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 8:53).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "لا يسلب الله نعمة أنعمها على قوم إلا إذا بدّلوا حالهم من الإيمان والشكر إلى الكفر والمعصية.",
+            "en": "Allah does not remove a blessing from a people until they change their own state from faith and gratitude to disbelief and disobedience."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "008-p09",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "58",
+        "title": {
+          "ar": "التحذير من الغدر بالعهود",
+          "en": "Warning against treachery in agreements"
+        },
+        "text": {
+          "ar": "إذا خيف من قوم معاهَدين خيانة أُمر الرسول ﷺ أن يعلمهم بنبذ عهدهم، فلا يباغتهم؛ فالمباغتة غدر، والله لا يحب الخائنين.",
+          "en": "If treachery is feared from a people under treaty, the Messenger ﷺ is told to openly end the treaty first; a surprise attack would be betrayal, and Allah does not love the treacherous."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "8:58",
+          "location": "QuranEnc arabic_mokhtasar, entry 8:58",
+          "result": "verified",
+          "evidence": "If you fear treachery from a treaty people, O Messenger, inform them the treaty is ended; attacking before informing is betrayal."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "8:58",
+          "location": "Quran.com ar-tafsir-muyassar, entry 8:58",
+          "result": "verified",
+          "evidence": "Throw back their treaty so both sides know equally."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "8:58",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 8:58",
+          "result": "verified",
+          "evidence": "It is not lawful to act against them before informing them; Allah hates traitors."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Addressee and condition kept."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "None major; the overview's claim about prisoners lacked a reference (added).",
+    "sourceDifferences": [
+      {
+        "verses": "8:15-16",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi",
+          "ibn-kathir"
+        ],
+        "difference": "Ibn Kathir reports a view that the prohibition was specific to Badr; the other sources state it generally.",
+        "material": true
+      },
+      {
+        "verses": "8:61",
+        "sources": [
+          "ibn-kathir"
+        ],
+        "difference": "Ibn Kathir reports (and rejects) a claim that the verse was abrogated by the sword verse.",
+        "material": false
+      }
+    ],
+    "openQuestions": [
+      "008-p01: mention the Badr-specific view?",
+      "008-c06: mention the reported abrogation view?"
+    ]
+  }
+}

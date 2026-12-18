@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 75,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -176,9 +176,9 @@
         "en": "Do not despair of Allah's mercy; turn back to Him"
       },
       "explanation": {
-        "so": "Addoomada naftooda ku xadgudbay waxaa loo sheegay inaanay ka quusan naxariista Alle, maadaama uu dhaafo dembiyada oo dhan qofkii toobad keena; waxaa la faray inay Alle ugu noqdaan toobad oo isu dhiibaan ka hor intaan cadaabku iman.",
-        "ar": "نادى الله عباده المسرفين على أنفسهم ألا ييأسوا من رحمته، فإنه يغفر الذنوب جميعًا لمن تاب، وأمرهم بالرجوع إليه بالتوبة والانقياد له قبل أن يأتيهم العذاب.",
-        "en": "Allah calls on His servants who have wronged themselves not to despair of His mercy, for He forgives all sins for whoever repents, and commands them to turn back to Him in repentance and submit to Him before the punishment comes."
+        "so": "Alle wuxuu Nabiga ﷺ faray inuu addoomada naftooda ku xadgudbay u sheego inaanay ka quusan naxariista Alle, maadaama uu dhaafo dembiyada oo dhan qofkii toobad keena; waxaana la faray inay Alle ugu noqdaan toobad oo isu dhiibaan ka hor intaan cadaabku iman.",
+        "ar": "أمر الله نبيه ﷺ أن يقول لعباده المسرفين على أنفسهم ألا ييأسوا من رحمته، فإنه يغفر الذنوب جميعًا لمن تاب، وأمرهم بالرجوع إليه بالتوبة والانقياد له قبل أن يأتيهم العذاب.",
+        "en": "Allah commands the Prophet ﷺ to tell His servants who have wronged themselves not to despair of His mercy, for He forgives all sins for whoever repents, and commands them to turn back to Him in repentance and submit to Him before the punishment comes."
       },
       "verses": [
         {
@@ -287,7 +287,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit; forgiveness of all sins is tied to repentance by all three tafsirs, and the wording keeps that condition."
+        "notes": "AI research note (unreviewed): explicit; forgiveness of all sins is tied to repentance by all three tafsirs, and the wording keeps that condition. | Phase 11 AI audit 2026-12-18: explanation now states that 39:53 is conveyed by the Prophet ﷺ (\"Say\", per al-Mukhtasar/al-Muyassar/al-Sa'di), as required by guideline §5 rule 5."
       }
     },
     {
@@ -430,9 +430,9 @@
         "en": "Piety, patience, and Allah's wide earth"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa la faray inay Rabbigood ka cabsadaan; kuwa wanaag sameeya waxaa u sugnaaday wanaag. Dhulka Alle waa ballaadhan yahay: al-Mukhtasar iyo al-Muyassar: u guura meel aad Alle ku caabudi kartaan. Samirayaasha ajarkooda tiro la'aan ayaa la siiyaa.",
-        "ar": "أُمر المؤمنون بتقوى ربهم، ووُعد المحسنون بالحسنى، وأرض الله واسعة، قال المختصر والميسر: فهاجروا إلى حيث تعبدون الله، وإنما يوفى الصابرون أجرهم بغير حساب.",
-        "en": "Believers are commanded to fear their Lord; those who do good will have good. Allah's earth is wide — al-Mukhtasar and al-Muyassar: so emigrate to where you can worship Him. The patient are given their reward without measure."
+        "so": "Alle wuxuu Nabiga ﷺ faray inuu mu'miniinta u sheego inay Rabbigood ka cabsadaan, kuwa wanaag samaynayana wanaag ayaa loo ballanqaaday. Dhulka Alle waa ballaadhan yahay: al-Mukhtasar iyo al-Muyassar: u guura meel aad Alle ku caabudi kartaan; al-Sacdi: marka laydinka hor istaago cibaadadiisa dhul ka mid ah. Samirayaasha ajarkooda waxaa la siiyaa tiro iyo qiyaas la'aan.",
+        "ar": "أمر الله نبيه ﷺ أن يأمر المؤمنين بتقوى ربهم، ووعد المحسنين بالحسنى، وأن أرض الله فسيحة؛ قال المختصر والميسر: فهاجروا إلى حيث تعبدون الله، وقال السعدي: إذا مُنعتم من عبادته في أرض. ويُعطى الصابرون ثوابهم بلا عدّ ولا مقدار.",
+        "en": "Allah commands the Prophet ﷺ to tell the believers to fear their Lord, and promises good to those who do good. Allah's earth is spacious — al-Mukhtasar and al-Muyassar: so emigrate to where you can worship Him; al-Sa'di: when prevented from worshipping Him in one land. The patient are given their reward without count or measure."
       },
       "verses": [
         {
@@ -495,7 +495,7 @@
         "flags": [
           "context_sensitive"
         ],
-        "notes": "AI research note (unreviewed): explicit (taqwa) to the believers through the Prophet ﷺ. Emigration is conditional on being unable to worship; its application today is left to the scholar (compare 029-c05)."
+        "notes": "AI research note (unreviewed): explicit (taqwa) to the believers through the Prophet ﷺ. Emigration is conditional on being unable to worship; its application today is left to the scholar (compare 029-c05). | Phase 11 AI audit 2026-12-18: explanation now names the Prophet ﷺ as conveyor (\"Say\"), adds al-Sa'di's condition for emigration (being prevented from worship), and replaces two phrases that reproduced verse wording in the Arabic with Tafsir paraphrase."
       }
     },
     {
@@ -688,7 +688,7 @@
       "id": "039-c06",
       "order": 6,
       "type": "derived_guidance",
-      "nature": "recommendation",
+      "nature": null,
       "title": {
         "so": "Cibaadada habeenka, cabsi iyo rajo",
         "ar": "القنوت آناء الليل خوفًا ورجاءً",
@@ -758,7 +758,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — a comparison praising night worship and knowledge."
+        "notes": "AI research note (unreviewed): derived — a comparison praising night worship and knowledge. | Phase 11 AI audit 2026-12-18: nature changed from \"recommendation\" to null: none of the cited entries (39:9) states a ruling (guideline §7)."
       }
     }
   ],
@@ -852,7 +852,7 @@
       },
       "explanation": {
         "so": "Cibaadada daahirka ah waa Alle tiisa; kuwa qabsada ilaalinayaal kale iyagoo leh waxaannu u caabudnaa inay Alle noo dhoweeyaan, waa beenaalayaal gaalo ah.",
-        "ar": "بيّن الله أن الدين الخالص له، وأن الذين اتخذوا من دونه أولياء يعبدونهم زاعمين أنهم يقربونهم إليه كاذبون كافرون.",
+        "ar": "بيّن الله أن الدين الخالص له، وأن الذين يعبدون غيره من الأوثان ويتولّونهم زاعمين أنهم يقربونهم إليه كاذبون كافرون.",
         "en": "Allah makes clear that pure devotion belongs to Him alone, and that those who take protectors besides Him, claiming they worship them only to be brought nearer to Allah, are lying disbelievers."
       },
       "verses": [
@@ -914,7 +914,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning (statement)."
+        "notes": "AI research note (unreviewed): derived warning (statement). | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     },
     {

@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 6,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -118,6 +118,22 @@
         "sourceId": "mukhtasar",
         "surah": 109,
         "verses": {
+          "from": 3,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/109 (verse 109:3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 109,
+        "verses": {
           "from": 6,
           "to": 6
         },
@@ -183,7 +199,7 @@
       "verses": [
         {
           "from": 1,
-          "to": 2
+          "to": 3
         },
         {
           "from": 6,
@@ -243,6 +259,22 @@
           "sourceId": "mukhtasar",
           "surah": 109,
           "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/109 (verse 109:3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 109,
+          "verses": {
             "from": 6,
             "to": 6
           },
@@ -293,7 +325,7 @@
         "flags": [
           "context_sensitive"
         ],
-        "notes": "AI research note (unreviewed): derived — the command \"Say\" is addressed to the Prophet ﷺ (al-Mukhtasar, al-Muyassar, al-Saʿdi). context_sensitive: 109:6 is a declaration of separation, not approval of other religions — al-Mukhtasar: \"your religion that you invented\"; al-Saʿdi: the two groups are set apart. al-Muyassar's remark that 109:5 concerns particular idolaters is not drafted. al-Saʿdi 109:3–5 were not read."
+        "notes": "AI research note (unreviewed): derived — the command \"Say\" is addressed to the Prophet ﷺ (al-Mukhtasar, al-Muyassar, al-Saʿdi). context_sensitive: 109:6 is a declaration of separation, not approval of other religions — al-Mukhtasar: \"your religion that you invented\"; al-Saʿdi: the two groups are set apart. al-Muyassar's remark that 109:5 concerns particular idolaters is not drafted. al-Saʿdi 109:3–5 were not read. | Phase 11 AI audit 2026-12-18: the statement that he worships Allah alone is al-Mukhtasar 109:3, not in the cited 109:1-2/6 entries; added that reference and verse 3."
       }
     }
   ],

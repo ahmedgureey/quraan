@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 45,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -866,9 +866,9 @@
       "type": "derived_warning",
       "nature": "warning",
       "title": {
-        "so": "Qofna dembi qof kale ma qaado",
-        "ar": "لا تزر وازرة وزر أخرى",
-        "en": "No soul bears another's burden"
+        "so": "Qof kastaa dembigiisa ayuu ka masuul yahay",
+        "ar": "لا تحمل نفس ذنب غيرها",
+        "en": "Each soul answers for its own sins"
       },
       "explanation": {
         "so": "Qof kasta dembigiisa ayuu qaadaa; qofka dembiyadu cuslaadeen haddii uu cid u yeedho inay wax ka qaaddo, waxba lagama qaado, xataa haddii uu qaraabo dhow yahay.",
@@ -934,7 +934,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning (principle of individual accountability)."
+        "notes": "AI research note (unreviewed): derived warning (principle of individual accountability). | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13); Somali/English rephrased."
       }
     },
     {
@@ -948,13 +948,13 @@
         "en": "Warning against evil scheming and arrogance"
       },
       "explanation": {
-        "so": "Dhaartii ay dhaarteen ujeeddo wanaagsan kama ahayn ee waxay ahayd kibir iyo khiyaano; dhagarta xun waxay ku dhacdaa kuwa sameeya.",
-        "ar": "بيّن الله أن إقسامهم لم يكن عن نية حسنة بل استكبارًا وخداعًا، وأن المكر السيئ لا يحيط إلا بأهله.",
-        "en": "Allah makes clear that their oaths came not from good intent but from arrogance and deception, and that evil scheming only engulfs those who devise it."
+        "so": "Gaaladii Quraysh waxay si adag ugu dhaarteen in haddii digniin-bixiye u yimaado ay ka toosnaan doonaan kana xaq raacsanaan doonaan umadaha kale, balse markuu u yimid xaqa ayay ka sii fogaadeen. Alle wuxuu caddeeyay in dhaartoodu aanay ka imaan ujeeddo wanaagsan ee ay ahayd kibir iyo khiyaano, dhagarta xunna ay ku dhacdo kuwa sameeya oo keliya.",
+        "ar": "أقسم كفار قريش أيمانًا مؤكدة لئن جاءهم رسول منذر ليكونن أكثر استقامة واتباعًا للحق من غيرهم، فلما جاءهم ازدادوا بعدًا عن الحق. وبيّن الله أن إقسامهم لم يكن عن نية حسنة بل استكبارًا وخداعًا، وأن المكر السيئ لا يحيط إلا بأهله.",
+        "en": "The disbelievers of Quraysh swore firm oaths that if a warner came to them they would be more upright than other nations, yet when he came they only turned further from the truth. Allah makes clear that their oaths came not from good intent but from arrogance and deception, and that evil scheming only engulfs those who devise it."
       },
       "verses": [
         {
-          "from": 43,
+          "from": 42,
           "to": 43
         }
       ],
@@ -963,7 +963,7 @@
           "sourceId": "mukhtasar",
           "surah": 35,
           "verses": {
-            "from": 43,
+            "from": 42,
             "to": 43
           },
           "location": {
@@ -972,14 +972,14 @@
             "section": null
           },
           "edition": null,
-          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/35 (verse 35:43; accessed 2026-12-18)",
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/35 (verses 35:42-43; accessed 2026-12-18)",
           "status": "draft"
         },
         {
           "sourceId": "muyassar",
           "surah": 35,
           "verses": {
-            "from": 43,
+            "from": 42,
             "to": 43
           },
           "location": {
@@ -988,7 +988,7 @@
             "section": null
           },
           "edition": null,
-          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/35:43/tafsirs/ar-tafsir-muyassar (verse 35:43; accessed 2026-12-18)",
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/35:42/tafsirs/ar-tafsir-muyassar (verses 35:42-43; accessed 2026-12-18)",
           "status": "draft"
         },
         {
@@ -1011,7 +1011,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning from a description of the Quraysh leaders."
+        "notes": "AI research note (unreviewed): derived warning from a description of the Quraysh leaders. | Phase 11 AI audit 2026-12-18: explanation now states who swore and what the oath was (35:42), since \"their oaths\" had no antecedent; verses and Mukhtasar/Muyassar references widened to 35:42-43 after reading those entries."
       }
     },
     {

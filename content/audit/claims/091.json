@@ -1,0 +1,325 @@
+{
+  "surah": 91,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "091-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الشمس سورة مكية. تقسم بالشمس والقمر والنهار والليل والسماء والأرض والنفس، على أن الله عرّف النفس طريق الخير والشر، وأن الفائز من طهّر نفسه، والخاسر من أخفاها في المعاصي، وتذكر تكذيب ثمود لنبيها صالح وهلاكها. ولم تُحوَّل القصة إلى أمر مباشر. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Ash-Shams is a Makkan Surah. It swears by the sun, moon, day, night, sky, earth and the soul that Allah made the soul know the paths of good and evil, that whoever purifies his soul succeeds, and whoever buries it in sin fails. It recalls how Thamud denied their prophet Salih and were destroyed. The narrative is not turned into a direct command. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "91:9-10",
+          "location": "QuranEnc arabic_mokhtasar, entries 91:9-10",
+          "result": "verified",
+          "evidence": "Successful is who purifies himself with virtues and clears vices; failed is who hides his soul in sins."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "91:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 91:1",
+          "result": "verified",
+          "evidence": "Block 1-10: oaths by sun, moon, day, night, sky, earth and soul; paths of evil and good shown; purifier succeeds, hider fails."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "91:9-10",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 91:9-10",
+          "result": "verified",
+          "evidence": "Purified himself from sins and raised it by obedience; failed who buried it in vices and sins."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "91:14",
+          "location": "QuranEnc arabic_mokhtasar, entry 91:14",
+          "result": "verified",
+          "evidence": "They denied their messenger regarding the she-camel; the most wretched killed it with their approval; all were destroyed."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "91:11",
+          "location": "Quran.com ar-tafsir-muyassar, entry 91:11",
+          "result": "verified",
+          "evidence": "Block 11-15: Thamud denied their prophet Salih through excess in sin; punishment covered them all."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "91:14",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 91:14",
+          "result": "verified",
+          "evidence": "They hamstrung it; their Lord destroyed them all and levelled them in punishment."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Overview contained an internal drafting note (that the narrative was not turned into a direct command), not content; removed.",
+        "evidence": "Editorial removal; no source claim affected.",
+        "changedFields": [
+          "overview.text.so",
+          "overview.text.ar",
+          "overview.text.en"
+        ],
+        "after": {
+          "text": {
+            "ar": "سورة الشمس سورة مكية. تقسم بالشمس والقمر والنهار والليل والسماء والأرض والنفس، على أن الله عرّف النفس طريق الخير والشر، وأن الفائز من طهّر نفسه، والخاسر من أخفاها في المعاصي، وتذكر تكذيب ثمود لنبيها صالح وهلاكها. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Ash-Shams is a Makkan Surah. It swears by the sun, moon, day, night, sky, earth and the soul that Allah made the soul know the paths of good and evil, that whoever purifies his soul succeeds, and whoever buries it in sin fails. It recalls how Thamud denied their prophet Salih and were destroyed. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "All substantive statements are in the cited entries. The sentence \"The narrative is not turned into a direct command\" is an editorial remark, not a source statement; left for owner review."
+    },
+    {
+      "claimId": "091-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "8-9",
+        "title": {
+          "ar": "تزكية النفس",
+          "en": "Purifying the soul"
+        },
+        "text": {
+          "ar": "عرّف الله النفس ما هو شر لتجتنبه وما هو خير لتأتيه، وفاز من طهّر نفسه بتحليتها بالفضائل وتخليتها عن الرذائل، وقال السعدي: طهّرها من الذنوب ورقّاها بطاعة الله وعلّاها بالعلم النافع والعمل الصالح.",
+          "en": "Allah made the soul understand what is evil, to avoid it, and what is good, to do it. Whoever purifies his soul, adorning it with virtues and clearing it of vices, succeeds. al-Sa'di: he cleanses it of sins and raises it through obedience to Allah, beneficial knowledge and good deeds."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "91:8-9",
+          "location": "QuranEnc arabic_mokhtasar, entries 91:8-9",
+          "result": "verified",
+          "evidence": "Allah made the soul understand evil to avoid and good to do; successful is who purifies it with virtues and clears vices."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "91:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 91:1",
+          "result": "verified",
+          "evidence": "Block 1-10: Allah showed the soul the paths of evil and good; whoever purifies it succeeds."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "91:9",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 91:9",
+          "result": "verified",
+          "evidence": "Purified himself from sins, raised it through obedience, beneficial knowledge and good deeds."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived type matches a non-imperative or Tafsir-drawn lesson."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "091-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "10",
+        "title": {
+          "ar": "التحذير من إخفاء النفس بالمعاصي",
+          "en": "Warning against burying the soul in sin"
+        },
+        "text": {
+          "ar": "خسر من أخفى نفسه في المعاصي والآثام، وقال السعدي: دنّسها بالرذائل واقترف الذنوب، وترك ما يكمّلها ويُنمّيها، واستعمل ما يشينها.",
+          "en": "Whoever hides his soul away in sins and wrongdoing fails. al-Sa'di: he stains it with vices, leaves what perfects it, and uses what disgraces it."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "91:10",
+          "location": "QuranEnc arabic_mokhtasar, entry 91:10",
+          "result": "verified",
+          "evidence": "Failed is who hides his soul in sins and wrongdoing."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "91:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 91:1",
+          "result": "verified",
+          "evidence": "Block 1-10: whoever hides his soul in sins fails."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "91:10",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 91:10",
+          "result": "verified",
+          "evidence": "Buried his soul by staining it with vices, leaving what perfects it and using what disgraces it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived type matches a non-imperative or Tafsir-drawn lesson."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "091-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "11, 14",
+        "title": {
+          "ar": "التحذير من الطغيان والرضا بالمنكر",
+          "en": "Warning against transgression and approving of wrongdoing"
+        },
+        "text": {
+          "ar": "كذبت ثمود نبيها بسبب تجاوزها الحد في المعاصي، فقتل أشقاهم الناقة مع رضاهم بفعله، فكانوا شركاء في الإثم، فعمّهم الله بالعقوبة، وقال السعدي: بسبب طغيانها وترفعها عن الحق.",
+          "en": "Thamud denied their prophet because of their excess in sin. The most wretched of them killed the she-camel with the others' approval, so they shared the sin and the punishment covered them all. al-Sa'di: because of their arrogance and rising above the truth."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "91:11",
+          "location": "QuranEnc arabic_mokhtasar, entry 91:11",
+          "result": "verified",
+          "evidence": "Thamud denied their prophet Salih because of excess in sins."
+        },
+        {
+          "index": 1,
+          "sourceId": "mukhtasar",
+          "cited": "91:14",
+          "location": "QuranEnc arabic_mokhtasar, entry 91:14",
+          "result": "verified",
+          "evidence": "The most wretched killed the she-camel with their approval, making them partners in the sin; punishment covered them all."
+        },
+        {
+          "index": 2,
+          "sourceId": "muyassar",
+          "cited": "91:11",
+          "location": "Quran.com ar-tafsir-muyassar, entry 91:11",
+          "result": "verified",
+          "evidence": "Block 11-15: Thamud denied Salih, slaughtered the camel; punishment covered them all equally."
+        },
+        {
+          "index": 3,
+          "sourceId": "saadi",
+          "cited": "91:11",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 91:11",
+          "result": "verified",
+          "evidence": "Because of their transgression, arrogance towards the truth and defiance of the messengers."
+        },
+        {
+          "index": 4,
+          "sourceId": "saadi",
+          "cited": "91:14",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 91:14",
+          "result": "verified",
+          "evidence": "Their Lord destroyed them all and made the punishment equal upon them."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived type matches a non-imperative or Tafsir-drawn lesson."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "The general lesson \"approving of wrongdoing\" rests on al-Mukhtasar 91:14 alone; the item note says so and no ruling is drafted."
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "None material.",
+    "sourceDifferences": [
+      {
+        "verses": "91:14",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "Only al-Mukhtasar says the others' approval made them partners in the sin; the other two say the punishment covered them all.",
+        "material": false
+      }
+    ],
+    "openQuestions": []
+  }
+}

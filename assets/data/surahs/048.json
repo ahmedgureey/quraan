@@ -9,7 +9,7 @@
   },
   "revelation": "madani",
   "ayahCount": 29,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -161,6 +161,38 @@
         "edition": null,
         "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/48:29/tafsirs/ar-tafseer-al-saddi (verse 48:29; accessed 2026-12-18)",
         "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 48,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/48 (verse 48:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 48,
+        "verses": {
+          "from": 11,
+          "to": 11
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/48 (verse 48:11; accessed 2026-12-18)",
+        "status": "draft"
       }
     ]
   },
@@ -301,9 +333,9 @@
         "en": "Keeping the pledge made to Allah"
       },
       "explanation": {
-        "so": "Kuwii Nebiga ﷺ ballan la galay waxay ballan la galeen Alle. Qofkii jebiya, naftiisa ayuu dhibkeeda ku celinayaa; qofkii oofiyana Alle ajar weyn ayuu siin doonaa.",
-        "ar": "الذين بايعوا النبي ﷺ إنما بايعوا الله، فمن نكث فإنما ينكث على نفسه، ومن أوفى بما عاهد عليه الله فسيؤتيه أجرًا عظيمًا.",
-        "en": "Those who pledged allegiance to the Prophet ﷺ pledged it to Allah. Whoever breaks it harms only himself, and whoever fulfils what he promised Allah will be given a great reward."
+        "so": "Kuwii Xudaybiyah Nebiga ﷺ ugu ballan qaaday inay dagaallamaan oo aanay carrarin (ballanta Ridwaanka), runtii waxay ballan la galeen Alle. Qofkii ballantiisa jebiya, dhibkeedu isaga ayuu ku soo noqonayaa; qofkii ballantiisa oofiyana Alle wuxuu siin doonaa abaal weyn oo ah Jannada.",
+        "ar": "الذين بايعوا النبي ﷺ في الحديبية على القتال وعدم الفرار (بيعة الرضوان) إنما عقدوا العهد مع الله، فمن نقض بيعته عاد ضرر نقضه عليه، ومن وفى بعهده أعطاه الله ثوابًا عظيمًا هو الجنة.",
+        "en": "Those who pledged allegiance to the Prophet ﷺ at al-Hudaybiyah to fight and not flee (the Pledge of Ridwan) were in reality making a covenant with Allah. Whoever breaks his pledge harms only himself, and whoever keeps it will be given a great reward, Paradise."
       },
       "verses": [
         {
@@ -366,7 +398,7 @@
         "flags": [
           "context_sensitive"
         ],
-        "notes": "AI research note (unreviewed): derived — the context is the Pledge of Ridwan. Statements about Allah's attributes in this verse are not drafted."
+        "notes": "AI research note (unreviewed): derived — the context is the Pledge of Ridwan. Statements about Allah's attributes in this verse are not drafted. | Phase 11 AI audit 2026-12-18: explanation reworded to paraphrase the Tafsir instead of the verse wording and to state the Pledge of Ridwan context (al-Mukhtasar, al-Muyassar, al-Sa'di 48:10)."
       }
     },
     {
@@ -380,9 +412,9 @@
         "en": "Tranquillity from Allah increases faith"
       },
       "explanation": {
-        "so": "Alle wuxuu xasillooni iyo sugnaan ku dejiyey qalbiyada mu'miniinta si iimaankoodu u kordho. al-Sacdi: tani waa nimco xilliyada imtixaanka adag.",
-        "ar": "أنزل الله السكينة والطمأنينة في قلوب المؤمنين ليزدادوا إيمانًا، وقال السعدي: هي نعمة عند نزول المحن.",
-        "en": "Allah sent down calm and steadiness into the believers' hearts so that their faith would increase. al-Sa'di: this is a favour in times of trial."
+        "so": "Xudaybiyah, Alle wuxuu qalbiyada mu'miniinta ku dejiyey xasillooni iyo sugnaan, iimaankoodiina wuu kordhay. al-Sacdi: tani waa nimco Alle siiyo addoonkiisa xilliyada imtixaanka adag.",
+        "ar": "أنزل الله الطمأنينة والثبات في قلوب المؤمنين يوم الحديبية فازداد تصديقهم وإيمانهم، وقال السعدي: هي من نعمة الله على عبده عند نزول المحن.",
+        "en": "At al-Hudaybiyah Allah sent calm and steadiness down into the believers' hearts, and their faith increased. al-Sa'di: this is one of Allah's favours to His servant in times of trial."
       },
       "verses": [
         {
@@ -443,7 +475,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — statement."
+        "notes": "AI research note (unreviewed): derived — statement. | Phase 11 AI audit 2026-12-18: explanation reworded to paraphrase the Tafsir rather than the verse wording; Hudaybiyah context from al-Muyassar 48:4."
       }
     },
     {
@@ -457,9 +489,9 @@
         "en": "Mercy among believers, prayer and seeking Allah's pleasure"
       },
       "explanation": {
-        "so": "Nebiga ﷺ iyo kuwa la jira waxaa lagu tilmaamay inay isu naxariis badan yihiin, rukuuc iyo sujuud badan yihiin, oo ay Alle ka raadinayaan fadli iyo raallinimo.",
-        "ar": "وُصف النبي ﷺ والذين معه بأنهم رحماء بينهم، ركع سجد، يبتغون فضلًا من الله ورضوانًا.",
-        "en": "The Prophet ﷺ and those with him are described as merciful to one another, often bowing and prostrating, seeking Allah's bounty and pleasure."
+        "so": "Nebiga ﷺ iyo saxaabadiisa waxaa lagu tilmaamay inay isu naxariistaan oo isu jilicsan yihiin, inay salaad badan tukadaan, iyo inay cibaadadooda kaga dan leeyihiin abaalka iyo raallinimada Alle.",
+        "ar": "وُصف النبي ﷺ وأصحابه بالتراحم والتعاطف فيما بينهم، وبكثرة الصلاة، وبأن مقصودهم بعبادتهم طلب ثواب الله ورضاه.",
+        "en": "The Prophet ﷺ and his Companions are described as compassionate and affectionate towards one another, praying much, and seeking Allah's reward and pleasure through their worship."
       },
       "verses": [
         {
@@ -522,7 +554,7 @@
         "flags": [
           "context_sensitive"
         ],
-        "notes": "AI research note (unreviewed): derived — praise of the Companions. The clause about their stance towards disbelievers is not drafted: al-Mukhtasar limits it to those at war, the others do not."
+        "notes": "AI research note (unreviewed): derived — praise of the Companions. The clause about their stance towards disbelievers is not drafted: al-Mukhtasar limits it to those at war, the others do not. | Phase 11 AI audit 2026-12-18: explanation reworded to paraphrase the Tafsir instead of verse phrases."
       }
     }
   ],
@@ -615,9 +647,9 @@
         "en": "Warning against saying what is not in the heart"
       },
       "explanation": {
-        "so": "Kuwii dib u dhacay waxay ku marmarsiyoodeen hantidooda iyo ehelkooda, waxayna Nebiga ﷺ ka codsadeen dambi dhaaf, iyagoo carrabkooda ku odhanaya wax aan qalbigooda ku jirin.",
-        "ar": "اعتذر المتخلفون بأموالهم وأهليهم وطلبوا الاستغفار، يقولون بألسنتهم ما ليس في قلوبهم.",
-        "en": "Those who stayed behind excused themselves by their wealth and families and asked the Prophet ﷺ to seek forgiveness for them, saying with their tongues what was not in their hearts."
+        "so": "Carabtii reer guuraaga ahayd ee ka hartay inay Nebiga ﷺ la baxaan waxay ku marmarsiyoodeen inay hantidooda iyo ehelkooda ku mashquuleen, waxayna ka codsadeen inuu dambi dhaaf u weydiiyo; hadalkoodaas se xaqiiqo kuma lahayn qalbiyadooda.",
+        "ar": "اعتذر المتخلفون من الأعراب عن الخروج مع النبي ﷺ بانشغالهم بأموالهم وأهليهم، وطلبوا أن يستغفر لهم، وكان كلامهم هذا لا حقيقة له في قلوبهم.",
+        "en": "The desert Arabs who stayed behind from going out with the Prophet ﷺ excused themselves by being busy with their wealth and families and asked him to seek forgiveness for them, but their words had no reality in their hearts."
       },
       "verses": [
         {
@@ -678,7 +710,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning from a narrative."
+        "notes": "AI research note (unreviewed): derived warning from a narrative. | Phase 11 AI audit 2026-12-18: explanation reworded to avoid verse wording and to name the desert Arabs (al-Mukhtasar, al-Muyassar 48:11)."
       }
     },
     {
@@ -692,9 +724,9 @@
         "en": "Warning against the zealotry of ignorance"
       },
       "explanation": {
-        "so": "Gaaladu waxay qalbiyadooda ku yeesheen cadho iyo kibir jaahiliyad ah oo ku salaysan hawo, ee aan ku salaysnayn xaq. Alle wuxuu xasillooni ku dejiyey Rasuulkiisa iyo mu'miniinta, wuxuuna ku xidhay ereyga taqwada.",
-        "ar": "جعل الذين كفروا في قلوبهم حمية الجاهلية المرتبطة بالهوى لا بالحق، فأنزل الله سكينته على رسوله والمؤمنين وألزمهم كلمة التقوى.",
-        "en": "The disbelievers harboured the zealotry of ignorance, driven by desire rather than truth, while Allah sent down His tranquillity on His Messenger and the believers and bound them to the word of piety."
+        "so": "Xudaybiyah, gaaladu waxay qalbiyadooda ku haysteen kibirka jaahiliyadda oo raaca hawada ee aan raacin xaqa. Alle wuxuu xasillooni ku dejiyey Rasuulkiisa iyo mu'miniinta, sidaas darteed kuma aanay jawaabin wax la mid ah falkoodii, wuxuuna ku xidhay kalimada tawxiidka.",
+        "ar": "امتلأت قلوب الكفار يوم الحديبية بأنفة الجاهلية التي تتبع الهوى لا الحق، فأنزل الله الطمأنينة على رسوله والمؤمنين فلم يقابلوهم بمثل فعلهم، وألزمهم كلمة التوحيد.",
+        "en": "At al-Hudaybiyah the disbelievers held the arrogant pride of ignorance, which follows desire rather than truth. Allah sent calm down on His Messenger and the believers, so they did not answer in kind, and He bound them to the word of tawhid."
       },
       "verses": [
         {
@@ -755,7 +787,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning; the contrast is drawn in the verse."
+        "notes": "AI research note (unreviewed): derived warning; the contrast is drawn in the verse. | Phase 11 AI audit 2026-12-18: explanation reworded to paraphrase the Tafsir instead of the verse wording."
       }
     }
   ],

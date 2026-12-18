@@ -9,7 +9,7 @@
   },
   "revelation": "madani",
   "ayahCount": 176,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -268,9 +268,9 @@
         "en": "Marriage and the condition of justice"
       },
       "explanation": {
-        "so": "Ninku wuxuu guursan karaa ilaa afar haween, laakiin haddii uu ka baqo inaanu caddaalad samayn karin, waa inuu mid keliya ku ekaado.",
-        "ar": "أبيح للرجل نكاح ما طاب له من النساء إلى أربع، فإن خاف ألا يعدل اقتصر على واحدة.",
-        "en": "A man may marry up to four wives, but if he fears he cannot be just, he must keep to one."
+        "so": "Aayaddu waxay ku saabsan tahay ragga ka baqay inaanay caddaalad u samayn gabdhaha agoonta ah ee ay mas'uulka ka yihiin, waxaana loo tilmaamay inay guursadaan haween kale. Ninku wuxuu guursan karaa ilaa afar haween, laakiin haddii uu ka baqo inaanu dhexdooda caddaalad ku samayn karin, waa inuu mid keliya ku ekaado.",
+        "ar": "نزلت الآية فيمن خاف ألا يعدل في اليتيمات اللاتي تحت ولايته، فأُرشد إلى نكاح غيرهن من النساء. وأبيح للرجل نكاح ما طاب له من النساء إلى أربع، فإن خاف ألا يعدل بينهن اقتصر على واحدة.",
+        "en": "The verse addresses men who feared they would not be fair to orphan girls in their care, directing them to marry other women instead. A man may marry up to four wives, but if he fears he cannot be just between them, he must keep to one."
       },
       "verses": [
         {
@@ -334,7 +334,7 @@
           "legal_ruling",
           "context_sensitive"
         ],
-        "notes": "AI research note (unreviewed): explicit (imperative with condition). Context of orphan girls under guardianship and slave women omitted from the short text; scholar review."
+        "notes": "AI research note (unreviewed): explicit (imperative with condition). Context of orphan girls under guardianship and slave women omitted from the short text; scholar review. | Phase 11 AI audit 2026-12-18: Added the context all three cited sources give (al-Mukhtasar, al-Muyassar, al-Sa'di 4:3: fear of injustice to orphan girls under one's guardianship), required for a context_sensitive item (guideline §9). The alternative of slave women mentioned in the sources is still omitted; scholar to decide."
       }
     },
     {
@@ -923,9 +923,9 @@
         "en": "Warning against consuming orphans' wealth unjustly"
       },
       "explanation": {
-        "so": "Kuwa si dulmi ah u cuna xoolaha agoonta waxay calooshooda ku shubayaan dab, Naarta ayayna geli doonaan.",
-        "ar": "الذين يأكلون أموال اليتامى ظلمًا إنما يأكلون في بطونهم نارًا، وسيصلون السعير.",
-        "en": "Those who consume orphans' wealth unjustly are filling their bellies with fire and will enter the Blaze."
+        "so": "Kuwa xaq darro ku qaata xoolaha agoonta waxay calooshooda gelinayaan dab, waxayna ku dambayn doonaan inay ku gubtaan Naarta.",
+        "ar": "من تناول مال اليتيم بغير حق فإنما يُدخل في جوفه نارًا، ومصيره أن يحترق بالنار الموقدة.",
+        "en": "Those who unjustly take orphans' wealth are taking fire into their bellies, and their end is to burn in the Blaze."
       },
       "verses": [
         {
@@ -986,7 +986,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning (threat). The explicit prohibitions on orphans' wealth are in 4:2 and 4:6."
+        "notes": "AI research note (unreviewed): derived warning (threat). The explicit prohibitions on orphans' wealth are in 4:2 and 4:6. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13); Somali/English rephrased."
       }
     },
     {
@@ -1000,9 +1000,9 @@
         "en": "Women may not be inherited or held to their harm"
       },
       "explanation": {
-        "so": "Ma bannaana in haweenka loo dhaxlo sida xoolaha, ama xaaska loo haysto si loogu dhibaateeyo inay meherka dib u celiso.",
-        "ar": "لا يحل أن تُورَث النساء كما يُورث المال، ولا أن تُمسك الزوجة إضرارًا لتفتدي بمهرها.",
-        "en": "It is not lawful to inherit women like property, or to hold on to a wife to pressure her into giving back her dowry."
+        "so": "Ma bannaana in haweenka loo dhaxlo sida xoolaha, ama xaaska loo haysto si loogu dhibaateeyo inay meherka dib u celiso, haddii aysan samayn xumaan cad sida sinada.",
+        "ar": "لا يحل أن تُورَث النساء كما يُورث المال، ولا أن تُمسك الزوجة إضرارًا لتفتدي بمهرها، إلا أن تأتي بفاحشة بيّنة كالزنى.",
+        "en": "It is not lawful to inherit women like property, or to hold on to a wife to pressure her into giving back her dowry, unless she has committed a clear indecency such as adultery."
       },
       "verses": [
         {
@@ -1066,7 +1066,7 @@
           "legal_ruling",
           "context_sensitive"
         ],
-        "notes": "AI research note (unreviewed): explicit (\"la yahillu\"); al-Sa'di describes the pre-Islamic practice being ended."
+        "notes": "AI research note (unreviewed): explicit (\"la yahillu\"); al-Sa'di describes the pre-Islamic practice being ended. | Phase 11 AI audit 2026-12-18: Restored the exception stated by al-Mukhtasar, al-Muyassar and al-Sa'di 4:19 (clear indecency such as zina); without it the item stated the ruling more broadly than the sources."
       }
     },
     {
@@ -1580,9 +1580,9 @@
         "en": "Do not deny faith to one who shows Islam"
       },
       "explanation": {
-        "so": "Mu'miniinta waxaa la faray inay hubiyaan, waxaana loo diiday inay ku yidhaahdaan qofka muujiya calaamado Islaam \"mu'min ma tihid\" iyagoo raadinaya dan adduun.",
-        "ar": "أُمر المؤمنون بالتثبت، ونُهوا أن يقولوا لمن أظهر علامات الإسلام: لست مؤمنًا، طلبًا لعرض الدنيا.",
-        "en": "Believers are commanded to verify, and forbidden to say \"you are not a believer\" to someone showing signs of Islam, seeking worldly gain."
+        "so": "Mu'miniinta marka ay u baxaan jihaad jidka Alle waxaa la faray inay hubiyaan, waxaana loo diiday inay ku yidhaahdaan qofka muujiya calaamado Islaam \"mu'min ma tihid\" iyagoo raadinaya dan adduun.",
+        "ar": "أُمر المؤمنون إذا خرجوا للجهاد في سبيل الله بالتثبت، ونُهوا أن يقولوا لمن أظهر علامات الإسلام: لست مؤمنًا، طلبًا لعرض الدنيا.",
+        "en": "Believers going out to fight in Allah's cause are commanded to verify, and forbidden to say \"you are not a believer\" to someone showing signs of Islam, seeking worldly gain."
       },
       "verses": [
         {
@@ -1645,7 +1645,7 @@
         "flags": [
           "context_sensitive"
         ],
-        "notes": "AI research note (unreviewed): explicit (lā + jussive) in the setting of going out to fight; al-Sa'di generalises the duty to verify unclear matters."
+        "notes": "AI research note (unreviewed): explicit (lā + jussive) in the setting of going out to fight; al-Sa'di generalises the duty to verify unclear matters. | Phase 11 AI audit 2026-12-18: Added the setting (going out for jihad) that al-Mukhtasar, al-Muyassar and al-Sa'di 4:94 all give; the item is context_sensitive and the text had dropped it."
       }
     },
     {
@@ -1660,7 +1660,7 @@
       },
       "explanation": {
         "so": "Marka la maqlo aayadaha Alle oo la dafirayo ama lagu jeesjeesayo, mu'miniinta waa inay ka tagaan majliska ilaa hadal kale loo wareego.",
-        "ar": "إذا سُمعت آيات الله يُكفر بها ويُستهزأ بها وجب على المؤمنين ترك المجلس حتى يخوضوا في حديث غيره.",
+        "ar": "إذا سمع المؤمنون من يجحد آيات الله ويسخر منها وجب عليهم مفارقة المجلس إلى أن ينتقل أهله إلى كلام آخر.",
         "en": "When Allah's verses are heard being denied or mocked, believers must leave the gathering until the talk turns to something else."
       },
       "verses": [
@@ -1722,7 +1722,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): explicit — al-Mukhtasar \"it is obligatory to leave\"; al-Muyassar \"do not sit with them\"."
+        "notes": "AI research note (unreviewed): explicit — al-Mukhtasar \"it is obligatory to leave\"; al-Muyassar \"do not sit with them\". | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     }
   ],

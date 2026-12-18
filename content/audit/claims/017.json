@@ -1,0 +1,1051 @@
+{
+  "surah": 17,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "017-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الإسراء سورة مكية. تبدأ بالإسراء بالنبي ﷺ من المسجد الحرام إلى المسجد الأقصى، وتذكر خبر بني إسرائيل، وأن القرآن يهدي للتي هي أقوم، وفيها مقطع جامع للأوامر والنواهي (١٧: ٢٢–٣٩): التوحيد، وبر الوالدين، وحق القرابة، واجتناب الفواحش، والاعتدال في الإنفاق. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Isra is a Makkan Surah. It opens with the Prophet's ﷺ night journey from al-Masjid al-Haram to al-Masjid al-Aqsa, recounts the history of the Children of Israel, and states that the Quran guides to what is most upright. It contains a comprehensive passage of commands and prohibitions (17:22–39): tawhid, kindness to parents, the rights of relatives, avoiding indecency and moderation in spending. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:1",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:1",
+          "result": "verified",
+          "evidence": "Allah took His servant Muhammad by night, body and soul, from al-Masjid al-Haram to Bayt al-Maqdis."
+        },
+        {
+          "index": 1,
+          "sourceId": "mukhtasar",
+          "cited": "17:9",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:9",
+          "result": "verified",
+          "evidence": "The Quran guides to the best way, Islam, and gives good news to believers."
+        },
+        {
+          "index": 2,
+          "sourceId": "mukhtasar",
+          "cited": "17:23",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:23",
+          "result": "verified",
+          "evidence": "Allah ordered that none but He be worshipped and kindness to parents."
+        },
+        {
+          "index": 3,
+          "sourceId": "muyassar",
+          "cited": "17:23",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:23",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 4,
+          "sourceId": "saadi",
+          "cited": "17:23",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:23",
+          "result": "verified",
+          "evidence": "Same; tawhid then parents' rights."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "17:4",
+          "finding": "Allah informed the Children of Israel in the Torah that they would twice spread corruption."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 17:9).",
+        "changedFields": [
+          "text.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "سورة الإسراء سورة مكية. تبدأ بالإسراء بالنبي ﷺ من المسجد الحرام إلى المسجد الأقصى، وتذكر خبر بني إسرائيل، وأن القرآن يرشد إلى أقوم الطرق، وفيها مقطع جامع للأوامر والنواهي (١٧: ٢٢–٣٩): التوحيد، وبر الوالدين، وحق القرابة، واجتناب الفواحش، والاعتدال في الإنفاق. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-Isra is a Makkan Surah. It opens with the Prophet's ﷺ night journey from al-Masjid al-Haram to al-Masjid al-Aqsa, recounts the history of the Children of Israel, and states that the Quran guides to what is most upright. It contains a comprehensive passage of commands and prohibitions (17:22–39): tawhid, kindness to parents, the rights of relatives, avoiding indecency and moderation in spending. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Cited entries support the central themes; the remaining narrative or list items are confirmed only by entries outside the overview references (listed in additionalSourcesChecked or cited for other claims). No change needed. Relatives, indecency and spending are supported by entries cited for 017-c03, p02-p05."
+    },
+    {
+      "claimId": "017-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "23",
+        "title": {
+          "ar": "توحيد العبادة والإحسان إلى الوالدين",
+          "en": "Worship Allah alone and be good to parents"
+        },
+        "text": {
+          "ar": "قضى الله وأوجب ألا يُعبد غيره، وأمر بالإحسان إلى الوالدين خاصة عند الكبر، وأن يقال لهما قول كريم.",
+          "en": "Allah has decreed and obligated that none be worshipped but Him, and that parents be treated with kindness, especially in old age, and spoken to with noble words."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:23",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:23",
+          "result": "verified",
+          "evidence": "Your Lord commanded and made obligatory worship of Him alone and kindness to parents, especially in old age, with gentle words."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:23",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:23",
+          "result": "verified",
+          "evidence": "Ordered and made binding; kindness to parents, especially in old age."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:23",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:23",
+          "result": "verified",
+          "evidence": "A religious decree to worship Allah alone; then parents' right; kindness in word and deed."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "017-p01"
+        ],
+        "note": "Same verse 17:23 split into command and prohibition; acceptable."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "017-c02",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "24",
+        "title": {
+          "ar": "خفض الجناح للوالدين والدعاء لهما",
+          "en": "Humility towards parents and praying for them"
+        },
+        "text": {
+          "ar": "أُمر بالتواضع للوالدين رحمة بهما، والدعاء لهما: رب ارحمهما كما ربياني صغيرًا، أحياءً وأمواتًا (الميسر).",
+          "en": "One is commanded to be humble towards parents out of mercy and to pray: \"My Lord, have mercy on them as they raised me when I was small\" — in life and after death (al-Muyassar)."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:24",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:24",
+          "result": "verified",
+          "evidence": "Be humble to them out of mercy and ask Allah to have mercy on them for raising you."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:24",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:24",
+          "result": "verified",
+          "evidence": "Be humble to them and ask Allah's mercy for them, living and dead."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:24",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:24",
+          "result": "verified",
+          "evidence": "Humility for reward's sake; pray for their mercy living and dead."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the quoted supplication (Arabic and English) reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "017-c03",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "26",
+        "title": {
+          "ar": "إيتاء ذي القربى والمسكين وابن السبيل",
+          "en": "Give to relatives, the needy and the traveller"
+        },
+        "text": {
+          "ar": "أُمر بإيتاء ذي القربى حقه من الصلة والبر، وإعطاء المسكين وابن السبيل.",
+          "en": "One is commanded to give relatives their due of ties and kindness, and to give to the needy and the stranded traveller."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:26",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:26",
+          "result": "verified",
+          "evidence": "Give, O believer, the relative his right of ties, the poor and the stranded traveller."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:26",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:26",
+          "result": "verified",
+          "evidence": "Be good to relatives, give the needy and the stranded traveller."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:26",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:26",
+          "result": "verified",
+          "evidence": "Relatives' right varies; the needy from zakat and else; the traveller."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "017-c04",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "34",
+        "title": {
+          "ar": "الوفاء بالعهد",
+          "en": "Fulfilling covenants"
+        },
+        "text": {
+          "ar": "أُمر بالوفاء بالعهد، إن العهد كان مسؤولًا عنه يوم القيامة.",
+          "en": "Covenants must be fulfilled, for every covenant will be asked about on the Day of Judgement."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:34",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:34",
+          "result": "verified",
+          "evidence": "Fulfil covenants with Allah and people; Allah will ask about them on the Day."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:34",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:34",
+          "result": "verified",
+          "evidence": "Complete every covenant; Allah will ask about it."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:34",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:34",
+          "result": "verified",
+          "evidence": "Fulfil covenants with Allah and creation; you will be questioned."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "016-c02"
+        ],
+        "note": "Cross-Surah parallel noted in the item."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the closing Arabic clause reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "017-c05",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "53",
+        "title": {
+          "ar": "قول التي هي أحسن",
+          "en": "Speak the best words"
+        },
+        "text": {
+          "ar": "أُمر الرسول ﷺ أن يقول للمؤمنين: قولوا التي هي أحسن، فإن الشيطان ينزغ بينهم.",
+          "en": "The Messenger ﷺ is told to tell the believers to say what is best to one another, for Satan sows discord among them."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:53",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:53",
+          "result": "verified",
+          "evidence": "Say to My believing servants to say the good word in discussion; Satan exploits bad words."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:53",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:53",
+          "result": "verified",
+          "evidence": "Same; otherwise Satan sows enmity."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:53",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:53",
+          "result": "verified",
+          "evidence": "A command to every speech that brings one closer to Allah; Satan sows discord."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Conveyed through \"Say\"; explanation states it."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "017-c06",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "78",
+        "title": {
+          "ar": "إقامة الصلاة في أوقاتها",
+          "en": "Establishing prayer at its times"
+        },
+        "text": {
+          "ar": "أُمر بإقامة الصلاة تامة من زوال الشمس إلى ظلمة الليل (الظهر والعصر والمغرب والعشاء) وصلاة الفجر.",
+          "en": "Prayer is to be established fully from the sun's decline until the dark of night (Dhuhr, 'Asr, Maghrib, 'Isha) and the dawn prayer."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:78",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:78",
+          "result": "verified",
+          "evidence": "Perform prayer fully at its times: Dhuhr and 'Asr, Maghrib and 'Isha, and Fajr."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:78",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:78",
+          "result": "verified",
+          "evidence": "Same times."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:78",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:78",
+          "result": "verified",
+          "evidence": "Allah commands His Prophet to establish prayer; five times; prayers in these times are obligatory."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Explicit imperative. Al-Sa'di names the Prophet as addressee; al-Sa'di also treats the times as the five obligatory prayers, so it applies to all."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Addressee not mentioned in the explanation; al-Mukhtasar and al-Muyassar do not name one."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "017-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "23",
+        "title": {
+          "ar": "النهي عن التأفف من الوالدين ونهرهما",
+          "en": "Do not say \"uff\" to parents or rebuke them"
+        },
+        "text": {
+          "ar": "نُهي عند كبر الوالدين أو أحدهما عن قول «أفّ» لهما، وعن نهرهما.",
+          "en": "When one or both parents reach old age, it is forbidden to say even \"uff\" to them, rebuke them or speak harshly."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:23",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:23",
+          "result": "verified",
+          "evidence": "Do not express irritation or rebuke them, speak gently."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:23",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:23",
+          "result": "verified",
+          "evidence": "Not even \"uff\", no harsh word or ugly deed."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:23",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:23",
+          "result": "partially_verified",
+          "evidence": "Read portion (cap 2500) reaches the old-age clause but is cut before the explanation of \"uff\"."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "017-c01"
+        ],
+        "note": "Same verse."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "017-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "26-27",
+        "title": {
+          "ar": "النهي عن التبذير",
+          "en": "Do not squander wealth"
+        },
+        "text": {
+          "ar": "نُهي عن إنفاق المال في المعصية أو على وجه الإسراف، إن المبذرين كانوا إخوان الشياطين.",
+          "en": "Spending wealth on sin or wastefully is forbidden; squanderers are brothers of the devils."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:26",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:26",
+          "result": "verified",
+          "evidence": "Do not spend your wealth in sin or extravagantly."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:26",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:26",
+          "result": "verified",
+          "evidence": "Do not spend in other than obedience or wastefully."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:26",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:26",
+          "result": "verified",
+          "evidence": "Give in a way that does not harm the giver or exceed due measure; that is squandering, forbidden."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "17:27",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:27",
+          "result": "verified",
+          "evidence": "Those spending in sin and extravagance are brothers of the devils."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "017-p03"
+        ],
+        "note": "Related spending theme; distinct verse and point."
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 17:26-27).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "نُهي عن إنفاق المال في المعصية أو على وجه الإسراف، والمنفقون أموالهم في المعاصي والمسرفون هم إخوان الشياطين في طاعتهم.",
+            "en": "Spending wealth on sin or wastefully is forbidden; those who spend on sin and squander are brothers of the devils, obeying them."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the closing Arabic clause reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "017-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "29",
+        "title": {
+          "ar": "النهي عن البخل والإسراف",
+          "en": "Neither stinginess nor extravagance"
+        },
+        "text": {
+          "ar": "نُهي عن إمساك اليد عن الإنفاق وعن الإسراف فيه، فيصير المرء ملومًا محسورًا.",
+          "en": "It is forbidden to hold back from spending and to overspend, lest one be blamed and left destitute."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:29",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:29",
+          "result": "verified",
+          "evidence": "Do not withhold spending nor overspend, or be blamed and left with nothing."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:29",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:29",
+          "result": "verified",
+          "evidence": "Do not withhold from good nor overspend beyond means."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:29",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:29",
+          "result": "verified",
+          "evidence": "Metaphor for stinginess and extravagance; blamed and empty-handed."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "017-p04",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "31",
+        "title": {
+          "ar": "النهي عن قتل الأولاد خشية الفقر",
+          "en": "Do not kill your children for fear of poverty"
+        },
+        "text": {
+          "ar": "نُهي عن قتل الأولاد خشية الفقر، فالله يرزقهم وإياكم، إن قتلهم كان خطأً كبيرًا.",
+          "en": "Killing children for fear of poverty is forbidden; Allah provides for them and for you, and killing them is a great sin."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:31",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:31",
+          "result": "verified",
+          "evidence": "Do not kill your children for fear of poverty; Allah provides for them and you; a great sin."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:31",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:31",
+          "result": "verified",
+          "evidence": "Same; a grave sin."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:31",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:31",
+          "result": "verified",
+          "evidence": "Among the greatest of major sins."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "017-p05",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "32",
+        "title": {
+          "ar": "النهي عن قربان الزنا",
+          "en": "Do not come near adultery"
+        },
+        "text": {
+          "ar": "نُهي عن قربان الزنا ودواعيه، إنه كان فاحشة وساء سبيلًا.",
+          "en": "Coming near adultery and what leads to it is forbidden; it is an indecency and an evil path."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:32",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:32",
+          "result": "verified",
+          "evidence": "Beware of adultery and what encourages it; extremely vile."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:32",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:32",
+          "result": "verified",
+          "evidence": "Do not approach adultery and its inducements."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:32",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:32",
+          "result": "verified",
+          "evidence": "Forbidding nearness covers all its preliminaries."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "017-p06",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [
+          "legal_ruling"
+        ],
+        "verses": "34",
+        "title": {
+          "ar": "النهي عن قربان مال اليتيم إلا بالتي هي أحسن",
+          "en": "Do not touch an orphan's wealth except to improve it"
+        },
+        "text": {
+          "ar": "نُهي عن التصرف في مال اليتيم إلا بما هو أصلح له من تنمية وحفظ حتى يبلغ أشده.",
+          "en": "It is forbidden to deal with an orphan's wealth except in the way that is best for them — growing and protecting it — until they reach maturity."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:34",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:34",
+          "result": "verified",
+          "evidence": "Do not handle an orphan's wealth except in what is best: growing and protecting it until maturity."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:34",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:34",
+          "result": "verified",
+          "evidence": "Only in the best way, investment, until puberty and sound judgement."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:34",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:34",
+          "result": "verified",
+          "evidence": "Guardians must protect and grow it until maturity, then hand it over."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "legal_ruling flag present with three sources."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 17:34).",
+        "changedFields": [
+          "title.ar"
+        ],
+        "after": {
+          "title": {
+            "ar": "النهي عن التصرف في مال اليتيم إلا بما هو أصلح له",
+            "en": "Do not touch an orphan's wealth except to improve it"
+          },
+          "text": {
+            "ar": "نُهي عن التصرف في مال اليتيم إلا بما هو أصلح له من تنمية وحفظ حتى يبلغ أشده.",
+            "en": "It is forbidden to deal with an orphan's wealth except in the way that is best for them — growing and protecting it — until they reach maturity."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "017-p07",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "36",
+        "title": {
+          "ar": "النهي عن اتباع ما ليس به علم",
+          "en": "Do not follow what you have no knowledge of"
+        },
+        "text": {
+          "ar": "نُهي عن اتباع ما لا علم للمرء به من الظنون، بل يتثبت، إن السمع والبصر والفؤاد كل أولئك كان عنه مسؤولًا.",
+          "en": "Following conjecture without knowledge is forbidden — verify instead. Hearing, sight and the heart will all be questioned."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:36",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:36",
+          "result": "verified",
+          "evidence": "Do not follow what you do not know; you are accountable for hearing, sight and heart."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:36",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:36",
+          "result": "verified",
+          "evidence": "Do not follow what you do not know; verify."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:36",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:36",
+          "result": "verified",
+          "evidence": "Verify everything you say and do; you will be questioned."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (8 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar and al-Muyassar 17:36).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "نُهي عن اتباع ما لا علم للمرء به من الظنون، بل يتثبت، والإنسان مسؤول عما استعمل فيه سمعه وبصره وفؤاده.",
+            "en": "Following conjecture without knowledge is forbidden — verify instead. Hearing, sight and the heart will all be questioned."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the closing Arabic clause reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "017-p08",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "37",
+        "title": {
+          "ar": "النهي عن المشي في الأرض مرحًا",
+          "en": "Do not walk the earth in arrogance"
+        },
+        "text": {
+          "ar": "نُهي عن المشي في الأرض تكبرًا واختيالًا، فلن يخرق الأرض ولن يبلغ الجبال طولًا.",
+          "en": "Walking the earth in arrogance and conceit is forbidden; you cannot tear the earth apart or match the mountains in height."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "17:37",
+          "location": "QuranEnc arabic_mokhtasar, entry 17:37",
+          "result": "verified",
+          "evidence": "Do not walk arrogantly; you cannot cut the earth or reach the mountains' height."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "17:37",
+          "location": "Quran.com ar-tafsir-muyassar, entry 17:37",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "17:37",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 17:37",
+          "result": "verified",
+          "evidence": "Arrogance makes one contemptible to Allah and people."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "None material.",
+    "sourceDifferences": [
+      {
+        "verses": "17:78",
+        "sources": [
+          "saadi",
+          "mukhtasar"
+        ],
+        "difference": "Al-Sa'di names the Prophet as addressee and derives that the times are conditions; al-Mukhtasar and al-Muyassar give the times only.",
+        "material": false
+      }
+    ],
+    "openQuestions": [
+      "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of 017-c02, c04, p02, p07 reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    ]
+  }
+}

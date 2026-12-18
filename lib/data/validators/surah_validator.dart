@@ -112,6 +112,10 @@ final class ContentValidator {
 
   late List<ValidationIssue> _issues;
 
+  /// Normalised explanation text (per language) → first location, for the
+  /// DUPLICATE_CONTENT heuristic.
+  late Map<String, String> _explanations;
+
   void _error(String code, String location, String message) => _issues.add(
     ValidationIssue(IssueSeverity.error, code, location, message),
   );
@@ -127,6 +131,7 @@ final class ContentValidator {
 
   ValidationReport validate(ContentFiles files) {
     _issues = [];
+    _explanations = {};
     final metadata = _parse(
       'metadata.json',
       files.metadata,
@@ -740,6 +745,47 @@ final class ContentValidator {
     }
   }
 
+  static String _normalise(String text) => text
+      .toLowerCase()
+      .replaceAll(RegExp(r'[\s\p{P}]+', unicode: true), ' ')
+      .trim();
+
+  /// Detectable repetition only: the same title twice in one Surah, or the
+  /// same explanation anywhere. Whether two differently worded items repeat
+  /// one teaching is a reviewer's judgement (Phase 11).
+  void _checkDuplicateContent(Teaching t, String at, Surah surah) {
+    for (final language in AppLanguage.values) {
+      final title = t.title.of(language);
+      if (title != null && title.trim().isNotEmpty) {
+        final key = _normalise(title);
+        for (final other in [...surah.commands, ...surah.prohibitions]) {
+          if (identical(other, t)) break;
+          final o = other.title.of(language);
+          if (o != null && _normalise(o) == key) {
+            _warn(
+              'DUPLICATE_CONTENT',
+              '$at.title.${language.name}',
+              'same title as ${other.id}',
+            );
+          }
+        }
+      }
+      final text = t.explanation.of(language);
+      if (text == null || text.trim().isEmpty) continue;
+      final key = '${language.name}|${_normalise(text)}';
+      final first = _explanations[key];
+      if (first != null) {
+        _warn(
+          'DUPLICATE_CONTENT',
+          '$at.explanation.${language.name}',
+          'same explanation as $first',
+        );
+      } else {
+        _explanations[key] = '$at (${t.id})';
+      }
+    }
+  }
+
   void _checkTeaching(
     Teaching t,
     String at,
@@ -769,6 +815,8 @@ final class ContentValidator {
     } else {
       teachingIds[t.id] = at;
     }
+
+    _checkDuplicateContent(t, at, surah);
 
     if (t.verses.isEmpty) {
       _error(

@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 98,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -475,7 +475,7 @@
       },
       "explanation": {
         "so": "Sheegashada in Raxmaanku ilmo yeeshay waa wax aad u xun oo samooyinka iyo dhulku u dhowaanayaan inay ka dillaacaan; Raxmaanka uma qalanto inuu ilmo yeesho.",
-        "ar": "القول بأن الرحمن اتخذ ولدًا قول شنيع تكاد السماوات تتفطر منه، وما ينبغي للرحمن أن يتخذ ولدًا.",
+        "ar": "نسبة الولد إلى الرحمن قول منكر شنيع تكاد السماوات تتشقق منه، ولا يليق اتخاذ الولد بالرحمن.",
         "en": "Saying that the Most Merciful has taken a son is a monstrous claim at which the heavens almost burst; it does not befit the Most Merciful to take a son."
       },
       "verses": [
@@ -537,6 +537,22 @@
           "sourceId": "mukhtasar",
           "surah": 19,
           "verses": {
+            "from": 90,
+            "to": 90
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/19 (verse 19:90; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 19,
+          "verses": {
             "from": 92,
             "to": 92
           },
@@ -553,7 +569,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning (refutation)."
+        "notes": "AI research note (unreviewed): derived warning (refutation). | Phase 11 AI audit 2026-12-18: added al-Mukhtasar 19:90 reference; the statement that the heavens almost burst is from 19:90, which no reference covered. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     }
   ],

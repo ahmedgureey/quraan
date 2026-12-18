@@ -1,0 +1,667 @@
+{
+  "surah": 53,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "053-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة النجم سورة مكية. تثبت صدق الوحي إلى النبي ﷺ، وتبطل الأصنام وتسمية الملائكة تسمية الأنثى، وتصف المحسنين المجتنبين للكبائر، وتقرر أنه ليس للإنسان إلا ما سعى، وتذكر الأمم المهلكة، وتختم بالأمر بالسجود والعبادة لله وحده. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "An-Najm is a Makkan Surah. It affirms that the revelation to the Prophet ﷺ is true, refutes the idols and the naming of the angels as female, describes the doers of good who avoid major sins, states that a person has only what he strove for, and recalls destroyed nations. It closes with the command to prostrate and worship Allah alone. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "53:29",
+          "location": "QuranEnc arabic_mokhtasar, entry 53:29",
+          "result": "unsupported",
+          "evidence": "Messenger told to turn from whoever turns from Allah's remembrance and wants only this world. Not among the overview's statements."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "53:29",
+          "location": "Quran.com ar-tafsir-muyassar, entry 53:29",
+          "result": "unsupported",
+          "evidence": "Turn away from whoever turns from the Quran and wants only this world; a severe warning to those neglecting the Book and Sunnah. Not among the overview's statements."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "53:29",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 53:29",
+          "result": "unsupported",
+          "evidence": "Allah ordered His Messenger to turn away from those who turned from the Quran and want only this world. Not among the overview's statements."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "53:32",
+          "location": "QuranEnc arabic_mokhtasar, entry 53:32",
+          "result": "partially_verified",
+          "evidence": "Those who avoid major sins except minor ones, which are forgiven by avoiding major sins and doing much good; do not praise yourselves as pious."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "53:32",
+          "location": "Quran.com ar-tafsir-muyassar, entry 53:32",
+          "result": "partially_verified",
+          "evidence": "The doers of good avoid major sins except minor ones not persisted in; Allah's forgiveness is vast; do not claim purity."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "53:32",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 53:32",
+          "result": "partially_verified",
+          "evidence": "They fulfil obligations and avoid great sins; minor lapses are covered by Allah's vast forgiveness; do not praise yourselves; piety is in the heart."
+        },
+        {
+          "index": 6,
+          "sourceId": "mukhtasar",
+          "cited": "53:62",
+          "location": "QuranEnc arabic_mokhtasar, entry 53:62",
+          "result": "partially_verified",
+          "evidence": "Prostrate to Allah alone and devote worship to Him."
+        },
+        {
+          "index": 7,
+          "sourceId": "muyassar",
+          "cited": "53:59",
+          "location": "Quran.com ar-tafsir-muyassar, entry 53:59",
+          "result": "partially_verified",
+          "evidence": "Single block 53:59-62: rebuke of the mocking polytheists; prostrate and worship Allah alone."
+        },
+        {
+          "index": 8,
+          "sourceId": "saadi",
+          "cited": "53:62",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 53:62",
+          "result": "partially_verified",
+          "evidence": "Command to prostrate specifically, then to worship generally."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "53:4",
+          "finding": "The Quran is only revelation given through Jibril."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "53:19",
+          "finding": "The idols al-Lat and al-Uzza addressed."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "53:39",
+          "finding": "A person has only the reward of his own deeds."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "53:50-52",
+          "finding": "Allah destroyed Aad, Thamud and the people of Nuh."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "The three 53:29 references support none of the overview's statements; revelation, idols, the \"only what he strove for\" principle and destroyed nations had no cited entry. Also: Arabic text repeated Quranic wording (5 shared words); reworded.",
+        "evidence": "53:29 entries concern turning from those who turn from the Quran. al-Mukhtasar 53:4, 53:19, 53:39 and 53:50-52 support the uncited statements.",
+        "changedFields": [
+          "references[0]",
+          "references[1]",
+          "references[2]",
+          "references (added 53:4, 53:19, 53:39, 53:50-52)",
+          "text.ar",
+          "text.en",
+          "text.so"
+        ],
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة النجم سورة مكية. تثبت صدق الوحي إلى النبي ﷺ، وتبطل الأصنام وتسمية الملائكة تسمية الأنثى، وتصف المحسنين المجتنبين للكبائر، وتقرر أن الإنسان لا ينال إلا ثواب عمله، وتذكر الأمم المهلكة، وتختم بالأمر بالسجود والعبادة لله وحده. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "An-Najm is a Makkan Surah. It affirms that the revelation to the Prophet ﷺ is true, refutes the idols and the naming of the angels as female, describes the doers of good who avoid major sins, states that a person is rewarded only for his own deeds, and recalls destroyed nations. It closes with the command to prostrate and worship Allah alone. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Overview has no verification.notes field."
+    },
+    {
+      "claimId": "053-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "obligation",
+        "flags": [],
+        "verses": "62",
+        "title": {
+          "ar": "السجود والعبادة لله وحده",
+          "en": "Prostrating to and worshipping Allah alone"
+        },
+        "text": {
+          "ar": "أُمر الناس بالسجود لله وحده وإخلاص العبادة له، وقال السعدي: خُص السجود بالذكر لأنه أعظم حالة يخضع بها العبد.",
+          "en": "People are commanded to prostrate to Allah alone and devote their worship to Him. al-Sa'di: prostration is named specifically because it is the greatest state of a servant's humility."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "53:62",
+          "location": "QuranEnc arabic_mokhtasar, entry 53:62",
+          "result": "verified",
+          "evidence": "Prostrate to Allah alone and devote worship to Him."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "53:59",
+          "location": "Quran.com ar-tafsir-muyassar, entry 53:59",
+          "result": "verified",
+          "evidence": "Block covers 53:59-62; addressed to the mocking polytheists; prostrate and worship Allah alone."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "53:62",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 53:62",
+          "result": "verified",
+          "evidence": "Prostration singled out as the core of worship and greatest state of humility; then worship in general."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Plural imperative; al-Muyassar sets it in an address to the polytheists, the others give it generally."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "No prostration-of-recitation ruling drafted."
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "053-overview"
+        ],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "053-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "32",
+        "title": {
+          "ar": "اجتناب كبائر الإثم والفواحش",
+          "en": "Avoiding major sins and indecencies"
+        },
+        "text": {
+          "ar": "وُصف المحسنون بأنهم يجتنبون كبائر الإثم والفواحش إلا اللمم، وإن ربك واسع المغفرة، قال المختصر: الصغائر تغفر بترك الكبائر والإكثار من الطاعات، وقال الميسر: هي الصغائر التي لا يصر عليها صاحبها.",
+          "en": "The doers of good are described as avoiding major sins and indecencies, except minor faults; your Lord is vast in forgiveness. al-Mukhtasar: minor sins are forgiven by avoiding major ones and doing much good; al-Muyassar: they are minor sins not persisted in."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "53:32",
+          "location": "QuranEnc arabic_mokhtasar, entry 53:32",
+          "result": "verified",
+          "evidence": "Those who avoid major sins except minor ones, which are forgiven by avoiding major sins and doing much good; do not praise yourselves as pious."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "53:32",
+          "location": "Quran.com ar-tafsir-muyassar, entry 53:32",
+          "result": "verified",
+          "evidence": "The doers of good avoid major sins except minor ones not persisted in; Allah's forgiveness is vast; do not claim purity."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "53:32",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 53:32",
+          "result": "verified",
+          "evidence": "They fulfil obligations and avoid great sins; minor lapses are covered by Allah's vast forgiveness; do not praise yourselves; piety is in the heart."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic title and explanation reproduced the verse wording verbatim.",
+        "evidence": "Paraphrase from al-Mukhtasar and al-Muyassar 53:32.",
+        "changedFields": [
+          "title.ar",
+          "explanation"
+        ],
+        "after": {
+          "type": "derived_guidance",
+          "verses": "32",
+          "title": {
+            "ar": "اجتناب كبائر الذنوب والفواحش",
+            "en": "Avoiding major sins and indecencies"
+          },
+          "text": {
+            "ar": "وُصف المحسنون بأنهم يبتعدون عن كبائر الذنوب وقبائح المعاصي إلا صغائر الذنوب، ومغفرة الله واسعة، قال المختصر: الصغائر تغفر بترك الكبائر والإكثار من الطاعات، وقال الميسر: هي الصغائر التي لا يصر عليها صاحبها.",
+            "en": "The doers of good are described as keeping away from major sins and shameful deeds, apart from minor faults, and Allah's forgiveness is vast. al-Mukhtasar: minor sins are forgiven by avoiding major ones and doing much good; al-Muyassar: they are minor sins not persisted in."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "053-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "belief",
+        "flags": [],
+        "verses": "38-39",
+        "title": {
+          "ar": "ليس للإنسان إلا ما سعى",
+          "en": "A person has only what he strove for"
+        },
+        "text": {
+          "ar": "لا تحمل نفس وزر أخرى، وليس للإنسان إلا ثواب عمله، وقال السعدي: كل عامل له عمله الحسن والسيئ.",
+          "en": "No soul bears another's burden, and a person has only the reward of what he did. al-Sa'di: every doer has his own good and bad deeds."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "53:38-39",
+          "location": "QuranEnc arabic_mokhtasar, entries 53:38-39",
+          "result": "verified",
+          "evidence": "No one bears another's sin; a person has only the reward of his own deeds."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "53:38",
+          "location": "Quran.com ar-tafsir-muyassar, entry 53:38",
+          "result": "verified",
+          "evidence": "Block covers 53:38-39: no soul punished for another's sin; reward only from one's own striving."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "53:39",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 53:39",
+          "result": "verified",
+          "evidence": "Every doer has his own good and bad deeds; nothing from others' deeds; none bears another's sin."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "ibn-kathir",
+          "entry": "53:39",
+          "finding": "As one bears no other's sin, one gains only one's own reward; reports al-Shafi'i's inference about recitation for the dead; supplication and charity reach by consensus."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": "Principle; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Item avoids the question of deeds reaching the deceased."
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "053-overview"
+        ],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic and English titles reproduced the verse wording.",
+        "evidence": "al-Mukhtasar 53:39 paraphrases it as the reward of one's own deeds.",
+        "changedFields": [
+          "title"
+        ],
+        "after": {
+          "type": "derived_guidance",
+          "verses": "38-39",
+          "title": {
+            "ar": "لا يملك الإنسان إلا ثواب عمله",
+            "en": "A person has only the reward of his own deeds"
+          },
+          "text": {
+            "ar": "لا تحمل نفس وزر أخرى، وليس للإنسان إلا ثواب عمله، وقال السعدي: كل عامل له عمله الحسن والسيئ.",
+            "en": "No soul bears another's burden, and a person has only the reward of what he did. al-Sa'di: every doer has his own good and bad deeds."
+          }
+        }
+      },
+      "scholarQuestion": "Ibn Kathir (53:39) reports that al-Shafi'i and his followers derived from this verse that the reward of recitation does not reach the dead, while supplication and charity do by consensus. Should the item mention that the question of deeds benefiting the deceased is discussed by scholars?",
+      "notes": ""
+    },
+    {
+      "claimId": "053-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": "prohibition",
+        "flags": [],
+        "verses": "32",
+        "title": {
+          "ar": "النهي عن تزكية النفس",
+          "en": "Do not claim purity for yourselves"
+        },
+        "text": {
+          "ar": "نُهي الناس أن يزكوا أنفسهم فيمدحوها بالتقوى، فالله أعلم بمن اتقى، وقال السعدي: التقوى محلها القلب والله هو المطلع عليه.",
+          "en": "People are forbidden to praise themselves as pious; Allah knows best who is God-fearing. al-Sa'di: piety lies in the heart, and Allah alone sees it."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "53:32",
+          "location": "QuranEnc arabic_mokhtasar, entry 53:32",
+          "result": "verified",
+          "evidence": "Those who avoid major sins except minor ones, which are forgiven by avoiding major sins and doing much good; do not praise yourselves as pious."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "53:32",
+          "location": "Quran.com ar-tafsir-muyassar, entry 53:32",
+          "result": "verified",
+          "evidence": "The doers of good avoid major sins except minor ones not persisted in; Allah's forgiveness is vast; do not claim purity."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "53:32",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 53:32",
+          "result": "verified",
+          "evidence": "Do not tell people of your purity by way of praise; piety lies in the heart and Allah alone sees it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Plural prohibition."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "053-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "23, 28",
+        "title": {
+          "ar": "التحذير من اتباع الظن والهوى",
+          "en": "Warning against following conjecture and desire"
+        },
+        "text": {
+          "ar": "اتبع المشركون في أصنامهم وتسمية الملائكة الظن وما تهوى الأنفس، وقد جاءهم الهدى، وإن الظن لا يغني من الحق شيئًا.",
+          "en": "The polytheists followed conjecture and desire in their idols and in naming the angels, though guidance had come to them; conjecture avails nothing against the truth."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "53:23",
+          "location": "QuranEnc arabic_mokhtasar, entry 53:23",
+          "result": "verified",
+          "evidence": "Idols are empty names; the polytheists follow only conjecture and desire though guidance came to them."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "53:21",
+          "location": "Quran.com ar-tafsir-muyassar, entry 53:21",
+          "result": "verified",
+          "evidence": "Block covers 53:21-23: names without proof; they follow conjecture and desire; guidance came and they did not benefit."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "53:23",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 53:23",
+          "result": "verified",
+          "evidence": "No proof for their way; they follow corrupt conjecture and desire although guidance came."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "53:28",
+          "location": "QuranEnc arabic_mokhtasar, entry 53:28",
+          "result": "verified",
+          "evidence": "No knowledge for calling angels female; conjecture never takes the place of truth."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "53:27",
+          "location": "Quran.com ar-tafsir-muyassar, entry 53:27",
+          "result": "verified",
+          "evidence": "Block covers 53:27-28: deniers of the Hereafter call angels female, following useless conjecture."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "53:28",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 53:28",
+          "result": "verified",
+          "evidence": "They have no knowledge; conjecture avails nothing against truth, which needs certainty."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic explanation stitched together verse clauses from 53:23 and 53:28 verbatim.",
+        "evidence": "Paraphrase from al-Mukhtasar 53:23 and 53:28 and al-Muyassar 53:27.",
+        "changedFields": [
+          "explanation"
+        ],
+        "after": {
+          "type": "derived_warning",
+          "verses": "23, 28",
+          "title": {
+            "ar": "التحذير من اتباع الظن والهوى",
+            "en": "Warning against following conjecture and desire"
+          },
+          "text": {
+            "ar": "لم يتبع المشركون في عبادة أصنامهم وتسمية الملائكة إناثًا إلا التخمين وأهواء نفوسهم، مع أن الهدى جاءهم من ربهم على لسان نبيه ﷺ، والظن لا يقوم مقام الحق أبدًا.",
+            "en": "In worshipping their idols and calling the angels female, the polytheists followed only guesswork and their own desires, although guidance had come to them from their Lord through His Prophet ﷺ; conjecture can never take the place of truth."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "053-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "29",
+        "title": {
+          "ar": "التحذير من الإعراض عن الذكر وإرادة الدنيا وحدها",
+          "en": "Warning against turning from the Qur'an and wanting only this world"
+        },
+        "text": {
+          "ar": "أُمر النبي ﷺ بالإعراض عمن تولى عن ذكر الله ولم يرد إلا الحياة الدنيا، وقال الميسر: في هذا إنذار شديد للمعرضين عن العمل بكتاب الله وسنة رسوله.",
+          "en": "The Prophet ﷺ is told to turn away from whoever turns from Allah's remembrance and wants only this worldly life. al-Muyassar: this is a severe warning to those who turn from acting on Allah's Book and His Messenger's Sunnah."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "53:29",
+          "location": "QuranEnc arabic_mokhtasar, entry 53:29",
+          "result": "verified",
+          "evidence": "Messenger told to turn from whoever turns from Allah's remembrance and wants only this world."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "53:29",
+          "location": "Quran.com ar-tafsir-muyassar, entry 53:29",
+          "result": "verified",
+          "evidence": "Turn away from whoever turns from the Quran and wants only this world; a severe warning to those neglecting the Book and Sunnah."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "53:29",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 53:29",
+          "result": "verified",
+          "evidence": "Allah ordered His Messenger to turn away from those who turned from the Quran and want only this world."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Command to the Prophet; stated; warning derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic explanation reproduced the verse clause nearly verbatim.",
+        "evidence": "Paraphrase from al-Mukhtasar 53:29.",
+        "changedFields": [
+          "explanation"
+        ],
+        "after": {
+          "type": "derived_warning",
+          "verses": "29",
+          "title": {
+            "ar": "التحذير من الإعراض عن الذكر وإرادة الدنيا وحدها",
+            "en": "Warning against turning from the Qur'an and wanting only this world"
+          },
+          "text": {
+            "ar": "أُمر النبي ﷺ بالإعراض عمن أدبر عن ذكر الله ولم يكن له مراد إلا الدنيا، وقال الميسر: في هذا إنذار شديد للمعرضين عن العمل بكتاب الله وسنة رسوله.",
+            "en": "The Prophet ﷺ is told to turn away from whoever turns his back on Allah's remembrance and wants nothing but this world. al-Muyassar: this is a severe warning to those who turn from acting on Allah's Book and His Messenger's Sunnah."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "Overview cited 53:29, which matches none of its statements; replaced with entries for revelation, idols, the striving principle and destroyed nations.",
+    "sourceDifferences": [
+      {
+        "verses": "53:32",
+        "sources": [
+          "mukhtasar",
+          "muyassar"
+        ],
+        "difference": "Minor sins forgiven by avoiding major sins and doing much good (al-Mukhtasar) vs minor sins not persisted in, with duties done (al-Muyassar, al-Sa'di).",
+        "material": false
+      },
+      {
+        "verses": "53:39",
+        "sources": [
+          "ibn-kathir"
+        ],
+        "difference": "Ibn Kathir reports al-Shafi'i's inference that recitation reward does not reach the dead; supplication and charity do by consensus. Not reflected in the item.",
+        "material": true
+      }
+    ],
+    "openQuestions": [
+      "053-c03: whether to mention the scholarly discussion on deeds benefiting the deceased (Ibn Kathir 53:39)."
+    ]
+  }
+}

@@ -1,0 +1,1055 @@
+{
+  "surah": 22,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "022-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "تبدأ سورة الحج بأمر الناس بتقوى ربهم وبهول الساعة، وتسوق أدلة البعث، وتذكر إبراهيم والبيت، والأذان بالحج ومناسكه، والهدي ومقصده، والإذن بالقتال للمظلومين، وتختم بأمر المؤمنين بالركوع والسجود وعبادة ربهم وفعل الخير. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Hajj opens by commanding people to fear their Lord and describing the terror of the Hour. It gives proofs of resurrection, tells of Ibrahim and the House, the call to Hajj and its rites, the sacrifice and its purpose, and the permission to fight for those who were wronged, and closes by commanding the believers to bow, prostrate, worship their Lord and do good. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:1",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:1",
+          "result": "verified",
+          "evidence": "Addresses all people: fear your Lord by obeying commands and avoiding prohibitions; the quaking of the Hour is tremendous."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:1",
+          "result": "verified",
+          "evidence": "All people told to guard against Allah's punishment; the terrors and violent shaking at the Hour are immense."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:1",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:1",
+          "result": "verified",
+          "evidence": "Allah addresses all people to fear their Lord, then describes the terrors of the Hour to help them toward piety."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "22:27",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:27",
+          "result": "verified",
+          "evidence": "Ibrahim told to call people to pilgrimage to the House he was commanded to build."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "22:27",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:27",
+          "result": "verified",
+          "evidence": "Ibrahim to inform people that Hajj is obligatory; describes pilgrims arriving and the sacrifice on set days."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "22:27",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:27",
+          "result": "verified",
+          "evidence": "Ibrahim to announce Hajj and its obligation and merit; he and later Muhammad called people to it."
+        },
+        {
+          "index": 6,
+          "sourceId": "mukhtasar",
+          "cited": "22:77",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:77",
+          "result": "verified",
+          "evidence": "Believers commanded to bow and prostrate in prayer and do good, hoping for success."
+        },
+        {
+          "index": 7,
+          "sourceId": "muyassar",
+          "cited": "22:77",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:77",
+          "result": "verified",
+          "evidence": "Believers commanded to bow, prostrate, worship their Lord alone and do good (combined 77-78 block)."
+        },
+        {
+          "index": 8,
+          "sourceId": "saadi",
+          "cited": "22:77",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:77",
+          "result": "verified",
+          "evidence": "Allah commands the believers to pray (bowing, prostration), worship Him and do good generally."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "22:5",
+          "finding": "Proof of resurrection from human creation stages and reviving dead earth; supports \"proofs of resurrection\"."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "22:26",
+          "finding": "Allah showed Ibrahim the site of the House and told him to purify it; supports \"Ibrahim and the House\"."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "22:36",
+          "finding": "Sacrificial camels and cattle made among the rites; supports the sacrifice theme (purpose is in 22:37, cited by c05)."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "22:39",
+          "finding": "Allah permitted fighting to believers whom the polytheists fought, because they were wronged."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "The overview states the permission to fight for the wronged, a context-sensitive statement, but no cited entry covered it.",
+        "evidence": "al-Mukhtasar 22:39: permission to fight given to believers attacked by the polytheists because they were wronged.",
+        "changedFields": [
+          "overview.references[6] (added al-Mukhtasar 22:39)"
+        ],
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "تبدأ سورة الحج بأمر الناس بتقوى ربهم وبهول الساعة، وتسوق أدلة البعث، وتذكر إبراهيم والبيت، والأذان بالحج ومناسكه، والهدي ومقصده، والإذن بالقتال للمظلومين، وتختم بأمر المؤمنين بالركوع والسجود وعبادة ربهم وفعل الخير. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-Hajj opens by commanding people to fear their Lord and describing the terror of the Hour. It gives proofs of resurrection, tells of Ibrahim and the House, the call to Hajj and its rites, the sacrifice and its purpose, and the permission to fight for those who were wronged, and closes by commanding the believers to bow, prostrate, worship their Lord and do good. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Resurrection proofs (22:5), Ibrahim and the House (22:26) and the sacrifice (22:36-37) are supported by entries read but not cited in the overview; 22:37 is cited by 022-c05. Overview has no verification.notes field, so the change is recorded here only."
+    },
+    {
+      "claimId": "022-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "obligation",
+        "flags": [],
+        "verses": "1",
+        "title": {
+          "ar": "تقوى الرب",
+          "en": "Fearing your Lord"
+        },
+        "text": {
+          "ar": "أُمر الناس جميعًا بتقوى ربهم بامتثال أوامره واجتناب نواهيه، لعظم ما يصاحب قيام الساعة من أهوال.",
+          "en": "All people are commanded to fear their Lord by doing what He commands and avoiding what He forbids, because of the great terror of the Hour."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:1",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:1",
+          "result": "verified",
+          "evidence": "Imperative to all people: fear your Lord by obeying and refraining; quaking of the Hour is great, prepare for it."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:1",
+          "result": "verified",
+          "evidence": "All people: guard against Allah's punishment by obeying commands, avoiding prohibitions; terrors of the Hour immense."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:1",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:1",
+          "result": "verified",
+          "evidence": "Allah addresses all people to fear their Lord by leaving shirk and sin; warns with the terrors of the Hour."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative addressed to all people."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "al-Mukhtasar says preparing for the Hour is required; \"obligation\" is consistent with the sources."
+    },
+    {
+      "claimId": "022-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "obligation",
+        "flags": [
+          "legal_ruling",
+          "context_sensitive"
+        ],
+        "verses": "27-29",
+        "title": {
+          "ar": "الحج وإتمام مناسكه",
+          "en": "Hajj and completing its rites"
+        },
+        "text": {
+          "ar": "أُمر إبراهيم أن يدعو الناس إلى حج البيت، وقال الميسر: أن يعلمهم بوجوبه، ثم يُتم الحجاج ما بقي من مناسكهم ويوفون بما أوجبوه على أنفسهم ويطوفون بالكعبة.",
+          "en": "Ibrahim was commanded to call people to Hajj to the House; al-Muyassar: to inform them that it is obligatory. Pilgrims then complete their remaining rites, fulfil their vows and circle the Ka'ba."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:27",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:27",
+          "result": "verified",
+          "evidence": "Ibrahim told to call people to pilgrimage to the House; they come on foot and riding."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:27",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:27",
+          "result": "verified",
+          "evidence": "Ibrahim to inform people that Hajj is obligatory on them; they come from every distant route."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:27",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:27",
+          "result": "verified",
+          "evidence": "Ibrahim to announce Hajj, conveying its obligation and merit; he and later Muhammad did so."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "22:29",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:29",
+          "result": "verified",
+          "evidence": "Pilgrims complete remaining rites, leave ihram, fulfil vows of hajj, umrah or offerings, circle the House."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "22:29",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:29",
+          "result": "verified",
+          "evidence": "Pilgrims complete rites, exit ihram, fulfil what they obligated on themselves, circle the ancient House (the Ka'ba)."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "22:29",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:29",
+          "result": "verified",
+          "evidence": "Complete rites and remove dishevelment, fulfil vows, circle the House; tawaf singled out for its merit."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived: 22:27 is addressed to Ibrahim; 22:29 is a third-person imperative within the Hajj narrative."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Two sources (al-Muyassar, al-Sa'di) state the obligation of Hajj; legal_ruling flag present with three sources."
+    },
+    {
+      "claimId": "022-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "30, 32",
+        "title": {
+          "ar": "تعظيم حرمات الله وشعائره",
+          "en": "Honouring Allah's sacred things and rites"
+        },
+        "text": {
+          "ar": "بيّن الله أن تعظيم ما حرّمه خير لصاحبه عند ربه، وأن تعظيم معالم الدين الظاهرة ناشئ عن تقوى القلوب.",
+          "en": "Honouring what Allah has made sacred is better for a person with their Lord, and honouring the visible rites of the religion comes from piety of the heart."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:30",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:30",
+          "result": "verified",
+          "evidence": "Whoever avoids what is forbidden in ihram, honouring Allah's limits and sanctities, it is better for him with his Lord."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:30",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:30",
+          "result": "verified",
+          "evidence": "Whoever honours Allah's sanctities, including the rites, it is better for him in this world and the next."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:30",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:30",
+          "result": "verified",
+          "evidence": "Honouring Allah's sanctities is beloved to Him and better for the person; sanctities include rites, sanctuary, offerings."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "22:32",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:32",
+          "result": "verified",
+          "evidence": "Whoever honours the landmarks of the religion, including offerings and Hajj rites, it comes from piety of hearts."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "22:32",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:32",
+          "result": "verified",
+          "evidence": "Honouring the landmarks of the religion, including Hajj acts and offerings, is a deed of those with God-fearing hearts."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "22:32",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:32",
+          "result": "verified",
+          "evidence": "Sha'a'ir are visible landmarks of the religion; honouring them stems from piety of hearts."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Stated principle, no imperative in the cited wording."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "022-c04",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "obligation",
+        "flags": [],
+        "verses": "31",
+        "title": {
+          "ar": "الإقبال على الله دون شرك",
+          "en": "Turning to Allah alone without associating partners"
+        },
+        "text": {
+          "ar": "أُمروا أن يكونوا مقبلين على الله معرضين عما سواه غير مشركين به، وضُرب للمشرك مثل الساقط من السماء.",
+          "en": "They are commanded to turn to Allah alone, away from all else, without associating anything with Him; the one who associates partners is likened to someone who has fallen from the sky."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:31",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:31",
+          "result": "verified",
+          "evidence": "Avoid that, inclining away from every religion but His, not associating anyone with Him; the one who does is like one fallen from the sky."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:31",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:31",
+          "result": "verified",
+          "evidence": "Upright for Allah, turning to Him alone, rejecting shirk; the associator is like one who fell from the sky."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:31",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:31",
+          "result": "verified",
+          "evidence": "He commanded them to be devoted to Him, turning from all else; the associator likened to one falling from the sky."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "22:31 is a circumstantial clause of the imperative in 22:30; al-Sa'di explicitly reads it as a command. Addressee is the same \"you\" of 22:30."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "022-c05",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "moral_lesson",
+        "flags": [],
+        "verses": "37",
+        "title": {
+          "ar": "مقصود الهدي التقوى",
+          "en": "The aim of the sacrifice is piety"
+        },
+        "text": {
+          "ar": "بيّن الله أن المقصود من الهدي ليس لحمه ودمه، وإنما الإخلاص والتقوى فيه.",
+          "en": "Allah makes clear that the purpose of the sacrifice is not its meat or blood but the sincerity and piety in it."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:37",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:37",
+          "result": "verified",
+          "evidence": "Neither the meat nor blood of offerings reaches Allah; what reaches Him is your piety and sincerity in them."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:37",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:37",
+          "result": "verified",
+          "evidence": "Nothing of their meat or blood reaches Allah, but the sincerity in them does."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:37",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:37",
+          "result": "verified",
+          "evidence": "Not the slaughter itself; what reaches Allah is sincerity and good intention; urges sincerity in sacrifice."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Stated principle."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "022-c06",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "41",
+        "title": {
+          "ar": "صفات الموعودين بالنصر",
+          "en": "Qualities of those promised help"
+        },
+        "text": {
+          "ar": "وصف الله الموعودين بنصره بأنهم إذا مُكّنوا أدّوا الصلاة والزكاة، وأمروا بما أمر الله به، ونهوا عما نهى عنه.",
+          "en": "Those promised Allah's help are described as people who, once given power, keep up prayer and zakat, enjoin what Allah commands and forbid what He forbids."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:41",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:41",
+          "result": "verified",
+          "evidence": "Those promised help: if given power they perform prayer, give zakat, enjoin what the Shari'a commands and forbid what it forbids."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:41",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:41",
+          "result": "verified",
+          "evidence": "Those promised help: when established they keep prayer, pay zakat, enjoin all Allah commands, forbid all He forbids."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:41",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:41",
+          "result": "verified",
+          "evidence": "The sign of those who support Allah: when empowered they keep prayer, give zakat, enjoin good, forbid evil."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description of praised people."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "022-c07",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "obligation",
+        "flags": [],
+        "verses": "77",
+        "title": {
+          "ar": "الركوع والسجود والعبادة وفعل الخير",
+          "en": "Bowing, prostrating, worship and doing good"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون بالركوع والسجود في صلاتهم، وبعبادة ربهم وحده، وبفعل الخير رجاء الفلاح.",
+          "en": "The believers are commanded to bow and prostrate in their prayer, to worship their Lord alone and to do good, hoping for success."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:77",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:77",
+          "result": "verified",
+          "evidence": "Believers: bow and prostrate in prayer for Allah alone and do good (charity, kinship), hoping to succeed."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:77",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:77",
+          "result": "verified",
+          "evidence": "Believers: bow and prostrate in prayer, worship your Lord alone, do good, to succeed."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:77",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:77",
+          "result": "verified",
+          "evidence": "Allah commands believers to pray (bowing, prostration), worship Him sincerely and do good generally; success tied to these."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Direct imperative to the believers. Nature \"obligation\": the sources do not grade \"doing good\" in general as obligatory; prayer and worship are. Not changed (nature is not shown to users); flagged for review."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "022-c08",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "obligation",
+        "flags": [
+          "context_sensitive"
+        ],
+        "verses": "78",
+        "title": {
+          "ar": "الجهاد في الله والاعتصام به",
+          "en": "Striving for Allah and holding fast to Him"
+        },
+        "text": {
+          "ar": "أُمر المؤمنون بالجهاد في الله خالصًا لوجهه، وقد اختارهم وجعل دينهم سمحًا لا حرج فيه، ملة إبراهيم، وأُمروا بإقامة الصلاة وإيتاء الزكاة والاعتصام بالله.",
+          "en": "The believers are commanded to strive sincerely for Allah; He chose them and made their religion free of hardship, the way of Ibrahim. They are also commanded to keep up prayer, give zakat and hold fast to Allah."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:78",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:78",
+          "result": "verified",
+          "evidence": "Strive in Allah's way sincerely; He chose you and made the religion easy, the way of Ibrahim; pray, give zakat, hold to Allah."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:78",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:78 (block shared with 22:77)",
+          "result": "verified",
+          "evidence": "Combined 77-78 block: strive with self, wealth and tongue, call people to His way; religion made easy; way of Ibrahim."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:78",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:78",
+          "result": "verified",
+          "evidence": "Striving is exerting one's utmost: full obedience and calling people by every means including fighting; no hardship in the religion."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Direct imperative to the believers."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Item does not define the scope of striving; context_sensitive flag present."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": "Should the explanation state any scope for \"striving for Allah\" (al-Muyassar: self, da'wa, wealth, tongue; al-Sa'di includes fighting among means), or keep the general wording?",
+      "notes": ""
+    },
+    {
+      "claimId": "022-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "3, 8",
+        "title": {
+          "ar": "التحذير من المجادلة في الله بغير علم",
+          "en": "Warning against arguing about Allah without knowledge"
+        },
+        "text": {
+          "ar": "ذمّ الله من يخاصم في قدرته وتوحيده بلا علم ولا هدى ولا كتاب، متبعًا الشياطين وأئمة الضلال.",
+          "en": "Allah condemns those who dispute about His power and oneness without knowledge, guidance or scripture, following devils and leaders of misguidance."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:3",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:3",
+          "result": "verified",
+          "evidence": "Some dispute Allah's power to resurrect without knowledge, following every rebellious devil and leader of misguidance."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:3",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:3",
+          "result": "verified",
+          "evidence": "Leaders of disbelief dispute Allah's power to resurrect out of ignorance, following misguided leaders and devils."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:3",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:3",
+          "result": "verified",
+          "evidence": "A group argues falsehood against truth in utter ignorance, imitating leaders of misguidance and rebellious devils."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "22:8",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:8",
+          "result": "verified",
+          "evidence": "Some disbelievers dispute Allah's oneness without knowledge, a guide, or an illuminating revealed book."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "22:8",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:8",
+          "result": "verified",
+          "evidence": "Disbelievers who dispute about Allah and His oneness without knowledge, proof or scripture, arrogantly."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "22:8",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:8",
+          "result": "verified",
+          "evidence": "The arguer with no sound knowledge, guidance or clear book; only doubts inspired by devils."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description of censured people; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "022-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "11",
+        "title": {
+          "ar": "التحذير من العبادة على شك",
+          "en": "Warning against worshipping Allah in doubt"
+        },
+        "text": {
+          "ar": "وصف الله من يعبده على شك، يثبت إن أصابه خير وينقلب إن أصابه بلاء، فيخسر دنياه وآخرته.",
+          "en": "Allah describes someone who worships Him in doubt, staying when good comes and turning back when a trial comes, and so losing both this world and the next."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:11",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:11",
+          "result": "verified",
+          "evidence": "Some worship Allah in doubt: stay when good comes, apostatise when tested; lose this world and the next."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:11",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:11",
+          "result": "verified",
+          "evidence": "Some enter Islam weakly, tie faith to worldly fortune, turn back in hardship; lose both worlds."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:11",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:11",
+          "result": "verified",
+          "evidence": "Weak faith: content with good, apostatises when trial comes; loses this world and the hereafter."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "022-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "25",
+        "title": {
+          "ar": "التحذير من الصد عن المسجد الحرام والظلم فيه",
+          "en": "Warning against barring from the Sacred Mosque and wrongdoing there"
+        },
+        "text": {
+          "ar": "توعّد الله من يصد الناس عن سبيله وعن المسجد الحرام، ومن يقصد فيه معصية متعمدًا، بعذاب أليم.",
+          "en": "Allah threatens with a painful punishment those who bar people from His path and from the Sacred Mosque, and anyone who deliberately intends wrongdoing there."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:25",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:25",
+          "result": "verified",
+          "evidence": "Those who disbelieve and bar from Islam and the Sacred Mosque (as at Hudaybiyah) face painful punishment; also whoever deliberately intends sin there."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:25",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:25",
+          "result": "verified",
+          "evidence": "Disbelievers who barred the Prophet and believers at Hudaybiyah; whoever intends wrongful deviation there will taste painful punishment."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:25",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:25",
+          "result": "verified",
+          "evidence": "Polytheists barred from the Sacred Mosque; mere intention of wrongdoing in the sanctuary incurs punishment; obligation to revere it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "A threat, no imperative; derived_warning with nature \"warning\" is appropriate."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Historical occasion (Hudaybiyah, al-Mukhtasar and al-Muyassar) not mentioned; the threat itself is general in all three, so the omission does not mislead."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "022-p04",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "30",
+        "title": {
+          "ar": "اجتناب عبادة الأوثان وقول الكذب",
+          "en": "Avoiding idol worship and false speech"
+        },
+        "text": {
+          "ar": "أُمروا باجتناب نجس الأوثان، وباجتناب كل قول كاذب.",
+          "en": "They are commanded to keep away from the impurity of idols and from all false speech."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:30",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:30",
+          "result": "verified",
+          "evidence": "Keep away from the filth that is idols and from every false statement, a lie against Allah or His creation."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:30",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:30",
+          "result": "verified",
+          "evidence": "Keep away from the filth that is idols and from lying, i.e. fabrication against Allah."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:30",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:30 (read in full with a 5000-character cap)",
+          "result": "verified",
+          "evidence": "Avoid idols, the greatest filth, and all impure forbidden things; avoid every false statement, including false testimony."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Explicit imperative to avoid, in the address of 22:30."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "022-p05",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "38",
+        "title": {
+          "ar": "التحذير من الخيانة والكفران",
+          "en": "Warning against treachery and ingratitude"
+        },
+        "text": {
+          "ar": "أخبر الله أنه يدفع عن المؤمنين، وأنه لا يحب من يخون الأمانة ويجحد النعم.",
+          "en": "Allah states that He defends the believers and does not love anyone who betrays trusts and denies His favours."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "22:38",
+          "location": "QuranEnc arabic_mokhtasar, entry 22:38",
+          "result": "verified",
+          "evidence": "Allah defends the believers from enemies; He does not love anyone treacherous with trusts and ungrateful for His favours."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "22:38",
+          "location": "Quran.com ar-tafsir-muyassar, entry 22:38",
+          "result": "verified",
+          "evidence": "Allah repels disbelievers' aggression from believers; He does not love the betrayer of trust and denier of favour."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "22:38",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 22:38",
+          "result": "verified",
+          "evidence": "Promise that Allah defends believers; He does not love the betrayer of trusts and the ungrateful, but detests him."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "The permission to fight (22:39-40) is mentioned in the overview but no teaching item covers it; that is acceptable (not a complete list). No major omission found.",
+    "sourceDifferences": [
+      {
+        "verses": "22:78",
+        "sources": [
+          "mukhtasar",
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "Scope of striving: al-Mukhtasar general and sincere; al-Muyassar the self, da'wa, wealth and tongue; al-Sa'di full obedience and calling by every means including fighting.",
+        "material": false
+      }
+    ],
+    "openQuestions": [
+      "022-c08: scope of \"striving\" in the explanation.",
+      "022-c07: nature \"obligation\" covers \"doing good\", which the sources do not grade as obligatory."
+    ]
+  }
+}

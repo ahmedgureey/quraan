@@ -188,11 +188,19 @@ void main() {
         for (final r in refs) {
           expect(approved, contains(r.sourceId));
           expect(r.surah, n);
-          // Tafsir copies were downloaded per batch: 10.2–10.11 (11–114) on 12-18.
-          final accessed = n >= 11 && n != 103 && n != 112
-              ? '2026-12-18'
-              : '2026-12-02';
-          expect(r.digitalReference, contains('accessed $accessed'));
+          // Tafsir copies were downloaded per batch: 10.2–10.11 (11–114) on
+          // 12-18; pilot and 10.1 references on 12-02, except references the
+          // Phase 11 audit added (12-18).
+          final batch = n >= 11 && n != 103 && n != 112;
+          expect(
+            r.digitalReference,
+            batch
+                ? contains('accessed 2026-12-18')
+                : anyOf(
+                    contains('accessed 2026-12-02'),
+                    contains('accessed 2026-12-18'),
+                  ),
+          );
           // Never a guessed printed location.
           expect(r.location?.isEmpty ?? true, isTrue);
         }

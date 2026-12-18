@@ -1,0 +1,932 @@
+{
+  "surah": 36,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "036-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة يس سورة مكية. تقرر رسالة النبي ﷺ وأن الإنذار ينفع من اتبع القرآن، وتذكر قصة أصحاب القرية والرسل والرجل الذي جاء من أقصى المدينة ناصحًا قومه، وآيات الله في الأرض والسماء والبحر، والبعث والحساب، وعهد الله إلى بني آدم ألا يطيعوا الشيطان، وأدلة البعث. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Ya-Sin is a Makkan Surah. It affirms the mission of the Prophet ﷺ and that warning benefits those who follow the Qur'an. It tells of the town, its messengers and the man who came from the far end of the city to counsel his people, presents Allah's signs on land, in the sky and at sea, the resurrection and reckoning, Allah's covenant with the children of Adam not to obey Satan, and proofs of resurrection. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "36:11",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:11",
+          "result": "verified",
+          "evidence": "The warning truly benefits whoever believes in and follows the Quran and fears his Lord in private."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "36:11",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:11",
+          "result": "verified",
+          "evidence": "Warning benefits those who believe in and follow the Quran and fear the Most Merciful unseen."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "36:11",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:11",
+          "result": "verified",
+          "evidence": "Those who accept the warning: seeking truth and fearing Allah."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "36:60",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:60",
+          "result": "verified",
+          "evidence": "Allah enjoined the children of Adam through messengers not to obey Satan, an open enemy."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "36:60",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:60",
+          "result": "verified",
+          "evidence": "Allah reproaches them: did I not enjoin you through messengers not to worship or obey Satan?"
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "36:60",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:60",
+          "result": "verified",
+          "evidence": "Allah commanded through messengers not to obey Satan; covers all disbelief and sin."
+        },
+        {
+          "index": 6,
+          "sourceId": "mukhtasar",
+          "cited": "36:82",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:82",
+          "result": "partially_verified",
+          "evidence": "When Allah wills a thing He says Be and it is, including resurrection; supports only the resurrection proof."
+        },
+        {
+          "index": 7,
+          "sourceId": "muyassar",
+          "cited": "36:82",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:82",
+          "result": "partially_verified",
+          "evidence": "Same; includes death, life and resurrection."
+        },
+        {
+          "index": 8,
+          "sourceId": "saadi",
+          "cited": "36:82",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:82",
+          "result": "partially_verified",
+          "evidence": "Bringing back the dead is one instance of His creative command."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "36:3",
+          "finding": "Affirms the Prophet is one of the messengers. Supports \"affirms the mission\"."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "36:13",
+          "finding": "Introduces the story of the town and its messengers."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Prophet's mission, town story and signs are supported by 36:3, 36:13-20, 36:33-44 (items/extra reads) but not by the cited entries. \"resurrection and reckoning\" and \"proofs of resurrection\" partly repeat each other. Themes not covered by the cited entries were checked against entries cited by the items or read in addition (see additionalSourcesChecked)."
+    },
+    {
+      "claimId": "036-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "obligation",
+        "flags": [],
+        "verses": "60-61",
+        "title": {
+          "ar": "عهد الله: عبادته وحده ومعصية الشيطان",
+          "en": "Allah's covenant: worship Him alone and do not obey Satan"
+        },
+        "text": {
+          "ar": "يذكّر الله بني آدم بأنه عهد إليهم على ألسنة رسله ألا يطيعوا الشيطان لأنه عدو مبين، وأن يعبدوه وحده، وأن ذلك هو الصراط المستقيم.",
+          "en": "Allah reminds the children of Adam that through His messengers He enjoined them not to obey Satan, an open enemy, and to worship Him alone — and that this is the straight path."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "36:60",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:60",
+          "result": "verified",
+          "evidence": "Allah enjoined the children of Adam through His messengers not to obey Satan, a clear enemy."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "36:60",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:60",
+          "result": "verified",
+          "evidence": "Did I not enjoin you not to worship or obey Satan, an open enemy?"
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "36:60",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:60",
+          "result": "verified",
+          "evidence": "Command through messengers not to obey Satan; warned of him strongly."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "36:61",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:61",
+          "result": "verified",
+          "evidence": "I commanded you to worship Me alone; that is a straight path to My pleasure."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "36:61",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:61",
+          "result": "verified",
+          "evidence": "Worshipping Me alone and disobeying Satan is the upright religion."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "36:61",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:61",
+          "result": "verified",
+          "evidence": "Worship and obedience to Allah and disobedience to Satan are the straight path."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Recalled covenant in a Day-of-Judgement reproach; derived is right."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "036-overview"
+        ],
+        "note": "Overview cites 36:60."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "036-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "11",
+        "title": {
+          "ar": "اتباع القرآن وخشية الرحمن بالغيب",
+          "en": "Following the Qur'an and fearing the Most Merciful unseen"
+        },
+        "text": {
+          "ar": "بيّن الله أن الإنذار ينفع من صدّق بالقرآن واتبعه، وخاف ربه في الخلوة حيث لا يراه أحد، وبشّره بالمغفرة والأجر الكريم.",
+          "en": "Allah makes clear that warning benefits those who believe in and follow the Qur'an and fear their Lord in private when no one sees them, and gives them good news of forgiveness and a noble reward."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "36:11",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:11",
+          "result": "verified",
+          "evidence": "Warning benefits whoever believes in and follows the Quran and fears Allah in private; give them good news of forgiveness."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "36:11",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:11",
+          "result": "verified",
+          "evidence": "Same; good news of forgiveness and reward of Paradise."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "36:11",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:11",
+          "result": "verified",
+          "evidence": "Those with good intent and fear of Allah benefit; give them good news."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "036-overview"
+        ],
+        "note": "Overview cites 36:11."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "036-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "belief",
+        "flags": [],
+        "verses": "12",
+        "title": {
+          "ar": "كتابة الأعمال وآثارها",
+          "en": "Deeds and their lasting effects are recorded"
+        },
+        "text": {
+          "ar": "أخبر الله أنه يكتب أعمال العباد وآثارهم الباقية بعد موتهم من خير كالصدقة الجارية والعلم النافع والولد الصالح، أو من شر، وقال الميسر: فعلى العاقل محاسبة نفسه ليكون قدوة في الخير في حياته وبعد مماته.",
+          "en": "Allah states that He records people's deeds and the effects they leave after death — good ones such as ongoing charity, beneficial knowledge and a righteous child, or bad ones. al-Muyassar: so the wise should hold themselves to account, to be an example of good in life and after death."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "36:12",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:12",
+          "result": "verified",
+          "evidence": "Allah records deeds and the lasting effects after death, good like ongoing charity or bad."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "36:12",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:12",
+          "result": "verified",
+          "evidence": "Records deeds and effects: righteous child, beneficial knowledge, ongoing charity; the wise should hold himself to account."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "36:12",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:12",
+          "result": "verified",
+          "evidence": "Effects of good and evil that a person caused are recorded, such as teaching and charity others imitate."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Self-accountability lesson correctly attributed to al-Muyassar."
+    },
+    {
+      "claimId": "036-c04",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "moral_lesson",
+        "flags": [],
+        "verses": "35, 73",
+        "title": {
+          "ar": "شكر نعمة الرزق والأنعام",
+          "en": "Gratitude for provision and livestock"
+        },
+        "text": {
+          "ar": "ذكّر الله الناس بما خلق لهم من الثمار التي لم تعملها أيديهم، ومن الأنعام ومنافعها، وعاب عليهم ترك الشكر، وقال المختصر: شكره بعبادته وحده.",
+          "en": "Allah reminds people of the fruits He created that their hands did not make and of livestock and their benefits, and reproaches them for not giving thanks. al-Mukhtasar: thanking Him by worshipping Him alone."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "36:35",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:35",
+          "result": "verified",
+          "evidence": "People eat fruits they did not labour for; will they not thank Allah by worshipping Him alone?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "36:35",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:35",
+          "result": "verified",
+          "evidence": "Fruits are from Allah's mercy, not their effort; will they not thank Him?"
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "36:35",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:35",
+          "result": "verified",
+          "evidence": "Fruits not made by their hands; will they not thank the One who provided them?"
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "36:73",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:73",
+          "result": "verified",
+          "evidence": "Livestock give many benefits and drink; will they not thank Allah?"
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "36:73",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:73",
+          "result": "verified",
+          "evidence": "Other benefits of livestock; will they not thank Allah and worship Him sincerely?"
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "36:73",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:73",
+          "result": "verified",
+          "evidence": "Allah tells servants to consider the livestock subjected to them; will they not thank Him?"
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "036-c05",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "moral_lesson",
+        "flags": [],
+        "verses": "20",
+        "title": {
+          "ar": "نصرة الحق ونصح القوم",
+          "en": "Standing for the truth and counselling one's people"
+        },
+        "text": {
+          "ar": "جاء رجل من أقصى المدينة يسعى ناصحًا قومه باتباع المرسلين، وقال الميسر: في هذا بيان فضل من سعى إلى الأمر بالمعروف والنهي عن المنكر.",
+          "en": "A man came hurrying from the far end of the city to urge his people to follow the messengers. al-Muyassar: this shows the virtue of whoever strives to enjoin good and forbid evil."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "36:20",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:20",
+          "result": "verified",
+          "evidence": "A man came hurrying from afar fearing for his people and told them to follow the messengers."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "36:20",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:20",
+          "result": "verified",
+          "evidence": "Same; adds this shows the virtue of striving to enjoin good and forbid evil."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "36:20",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:20",
+          "result": "verified",
+          "evidence": "He came eager to counsel his people, told them to follow the messengers and testified to them."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Narrative; derived with the general lesson attributed to al-Muyassar."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "036-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "30",
+        "title": {
+          "ar": "التحذير من الاستهزاء بالرسل",
+          "en": "Warning against mocking the messengers"
+        },
+        "text": {
+          "ar": "أخبر الله بحسرة العباد يوم القيامة، إذ ما أتاهم رسول إلا استهزؤوا به.",
+          "en": "Allah tells of the regret of those people on the Day of Resurrection, since every messenger who came to them was mocked."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "36:30",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:30",
+          "result": "verified",
+          "evidence": "Regret of the denying servants on the Day, since they mocked every messenger who came."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "36:30",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:30",
+          "result": "verified",
+          "evidence": "Regret of the servants when they see the punishment; they mocked every messenger."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "36:30",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:30",
+          "result": "verified",
+          "evidence": "Allah laments the servants; mocking messengers is a cause of every misery."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "036-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "19",
+        "title": {
+          "ar": "التحذير من التشاؤم بالمذكّرين",
+          "en": "Warning against treating reminders as a bad omen"
+        },
+        "text": {
+          "ar": "ردّ الرسل على قومهم بأن شؤمهم معهم بسبب شركهم ومعاصيهم، لا بسبب من ذكّرهم بالله.",
+          "en": "The messengers told their people that their ill fortune came from their own shirk and sins, not from those who reminded them of Allah."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "36:19",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:19",
+          "result": "verified",
+          "evidence": "The messengers said their ill omen stays with them because of disbelief; do they take reminders as bad omens?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "36:19",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:19",
+          "result": "verified",
+          "evidence": "Your ill fortune and deeds of shirk are with you; you are excessive in sin."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "36:19",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:19",
+          "result": "verified",
+          "evidence": "Their omen is the shirk and evil they carry."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "036-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "47",
+        "title": {
+          "ar": "التحذير من منع الإنفاق احتجاجًا بالقدر",
+          "en": "Warning against refusing to spend with fate as an excuse"
+        },
+        "text": {
+          "ar": "لما قيل للكفار أنفقوا مما رزقكم الله، احتجوا بأن الله لو شاء لأطعم الفقير.",
+          "en": "When the disbelievers were told to spend from what Allah had provided, they argued that Allah could feed the poor Himself if He wished."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "36:47",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:47",
+          "result": "verified",
+          "evidence": "Told to help the poor, the obstinate replied Allah could feed them if He willed."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "36:47",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:47",
+          "result": "verified",
+          "evidence": "Told to spend, disbelievers argued Allah could feed the poor if He willed."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "36:47",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:47",
+          "result": "verified",
+          "evidence": "They argued by divine will; al-Sa'di says the divine will is never an excuse for a sinner."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 36:47).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "لما دُعي الكفار إلى الإنفاق على الفقراء من المال الذي أعطاهم الله، احتجوا بأن الله لو شاء لأطعم الفقير.",
+            "en": "When the disbelievers were urged to spend on the poor from the wealth Allah had given them, they argued that Allah could feed the poor Himself if He wished."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "036-p04",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "46",
+        "title": {
+          "ar": "التحذير من الإعراض عن آيات الله",
+          "en": "Warning against turning away from Allah's signs"
+        },
+        "text": {
+          "ar": "أخبر الله أن المشركين كلما جاءتهم آية من ربهم أعرضوا عنها ولم يعتبروا بها.",
+          "en": "Allah states that whenever a sign came to the polytheists from their Lord, they turned away from it and took no lesson."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "36:46",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:46",
+          "result": "verified",
+          "evidence": "Whenever signs came to the obstinate polytheists they turned away without taking a lesson."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "36:46",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:46",
+          "result": "verified",
+          "evidence": "Whenever a clear sign came they turned away and did not benefit."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "36:46",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:46",
+          "result": "verified",
+          "evidence": "Whatever sign of their Lord came, they turned away."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "036-p05",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "65",
+        "title": {
+          "ar": "شهادة الجوارح يوم القيامة",
+          "en": "Warning: the limbs will testify"
+        },
+        "text": {
+          "ar": "أخبر الله أنه يوم القيامة يُختم على أفواه المجرمين، وتتكلم أيديهم وتشهد أرجلهم بما عملوا في الدنيا.",
+          "en": "Allah states that on the Day of Resurrection the mouths of the guilty will be sealed, and their hands and feet will bear witness to what they did in the world."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "36:65",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:65",
+          "result": "verified",
+          "evidence": "Their mouths are sealed; hands speak and feet testify to their sins."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "36:65",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:65",
+          "result": "verified",
+          "evidence": "Mouths of the polytheists sealed; hands and feet testify."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "36:65",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:65",
+          "result": "verified",
+          "evidence": "They are made mute; their limbs testify to what they did."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar 36:65).",
+        "changedFields": [
+          "explanation.ar"
+        ],
+        "after": {
+          "text": {
+            "ar": "أخبر الله أنه يوم القيامة يُختم على أفواه المجرمين فلا ينطقون، وتتكلم الأيدي وتشهد الأرجل على ما اقترفوه في الدنيا.",
+            "en": "Allah states that on the Day of Resurrection the mouths of the guilty will be sealed, and their hands and feet will bear witness to what they did in the world."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "036-p06",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "74",
+        "title": {
+          "ar": "التحذير من اتخاذ آلهة من دون الله",
+          "en": "Warning against taking gods besides Allah"
+        },
+        "text": {
+          "ar": "اتخذ المشركون آلهة من دون الله رجاء نصرها، وهي عاجزة لا تنصرهم ولا تنصر أنفسها.",
+          "en": "The polytheists took gods besides Allah hoping for their help, though these cannot help them or even themselves."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "36:74",
+          "location": "QuranEnc arabic_mokhtasar, entry 36:74",
+          "result": "partially_verified",
+          "evidence": "Polytheists took gods hoping for help; the inability to help is in 36:75, not this entry."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "36:74",
+          "location": "Quran.com ar-tafsir-muyassar, entry 36:74",
+          "result": "partially_verified",
+          "evidence": "Same; the helplessness is stated in the next verse."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "36:74",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 36:74",
+          "result": "verified",
+          "evidence": "Explains the gods' utter inability to help their worshippers or themselves (block covers 36:74-75)."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "36:75",
+          "finding": "Those gods cannot help themselves or their worshippers."
+        },
+        {
+          "sourceId": "muyassar",
+          "entry": "36:75",
+          "finding": "Same."
+        },
+        {
+          "sourceId": "saadi",
+          "entry": "36:75",
+          "finding": "Same text as the 36:74 block."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "The second half of the explanation (the gods cannot help) comes from 36:75, which was not in the verse range or in the Mukhtasar/Muyassar references.",
+        "evidence": "al-Mukhtasar and al-Muyassar 36:75 state the gods cannot help themselves or their worshippers; al-Sa'di's block covers 74-75.",
+        "changedFields": [
+          "verses",
+          "references[0]",
+          "references[1]",
+          "references[2]"
+        ],
+        "after": {
+          "type": "derived_warning",
+          "verses": "74-75",
+          "title": {
+            "ar": "التحذير من اتخاذ آلهة من دون الله",
+            "en": "Warning against taking gods besides Allah"
+          },
+          "text": {
+            "ar": "اتخذ المشركون آلهة من دون الله رجاء نصرها، وهي عاجزة لا تنصرهم ولا تنصر أنفسها.",
+            "en": "The polytheists took gods besides Allah hoping for their help, though these cannot help them or even themselves."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "Overview cites only 36:11, 36:60, 36:82; mission, town story and signs rest on other verses.",
+    "sourceDifferences": [],
+    "openQuestions": []
+  }
+}

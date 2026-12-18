@@ -108,6 +108,35 @@ void main() {
   });
 
   group('teachings', () {
+    test('duplicate content: same explanation anywhere is a warning', () {
+      final a = surah(
+        commands: [
+          teaching('001-c01', 1, 'explicit_command', text: 'PLACEHOLDER A'),
+        ],
+        prohibitions: [
+          teaching('001-p01', 1, 'derived_warning', text: 'PLACEHOLDER A'),
+        ],
+      );
+      final r = check([a]);
+      expectCode(r, 'DUPLICATE_CONTENT', error: false);
+      expect(r.errors.where((i) => i.code == 'DUPLICATE_CONTENT'), isEmpty);
+    });
+
+    test('duplicate content: distinct items give no warning', () {
+      final a = surah(
+        commands: [
+          teaching('001-c01', 1, 'explicit_command', text: 'PLACEHOLDER A'),
+        ],
+        prohibitions: [
+          teaching('001-p01', 1, 'derived_warning', text: 'PLACEHOLDER B'),
+        ],
+      );
+      expect(
+        check([a]).issues.where((i) => i.code == 'DUPLICATE_CONTENT'),
+        isEmpty,
+      );
+    });
+
     test('invalid classification', () {
       final s = surah(commands: [teaching('001-c01', 1, 'derived_warning')]);
       expectCode(check([s]), 'INVALID_CLASSIFICATION');

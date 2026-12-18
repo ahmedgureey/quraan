@@ -1,0 +1,375 @@
+{
+  "surah": 98,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "098-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة البينة سورة مدنية. تخبر أن الكفار من أهل الكتاب والمشركين جاءتهم حجة واضحة، هي رسول من الله يتلو صحفًا مطهرة، وتقرر أن الشرائع كلها أمرت بعبادة الله وحده مخلصين له، وإقامة الصلاة وإيتاء الزكاة، وتبين جزاء الكافرين وجزاء المؤمنين. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Bayyinah is a Madinan Surah. It states that the disbelievers among the People of the Book and the idolaters were given clear proof: a messenger from Allah reciting purified pages. It affirms that every revealed law commanded worshipping Allah alone with sincerity, establishing prayer and giving zakat, and contrasts the fate of the disbelievers with that of the believers. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "98:5",
+          "location": "QuranEnc arabic_mokhtasar, entry 98:5",
+          "result": "verified",
+          "evidence": "Jews and Christians were commanded in the Qur'an only what their books commanded: worship Allah alone, avoid shirk, pray, give zakat; the upright religion."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "98:5",
+          "location": "Quran.com ar-tafsir-muyassar, entry 98:5",
+          "result": "verified",
+          "evidence": "In all revealed laws they were commanded only to worship Allah alone sincerely, turning from shirk, to pray and give zakat; that is Islam."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "98:5",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 98:5",
+          "result": "verified",
+          "evidence": "All laws commanded sincere worship and turning from other religions; prayer and zakat named for their merit; upholding them upholds all the laws."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "98:6-7",
+          "location": "QuranEnc arabic_mokhtasar, entries 98:6-7",
+          "result": "verified",
+          "evidence": "Disbelievers among Jews, Christians and idolaters abide in Hell, worst of creation; believers doing good are the best of creation."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "98:6-7",
+          "location": "Quran.com ar-tafsir-muyassar, entries 98:6-7",
+          "result": "verified",
+          "evidence": "Disbelieving Jews, Christians and idolaters are in Hell forever, worst of creation; those who believe and follow the Messenger are the best."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "98:6-7",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 98:6-7",
+          "result": "verified",
+          "evidence": "Disbelievers are in Hell, worst of creation because they knew the truth and left it; believers are the best of creation."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "98:1-3",
+          "finding": "Disbelievers would not leave disbelief until a clear proof came: a messenger from Allah reciting purified pages with true reports and just rulings."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "The Makkan/Madinan label is file metadata and was not checked against the cited entries."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "Overview statements on the clear proof and the messenger reciting purified pages (98:1-2) were not covered by any cited entry. Also: Arabic text repeated Quranic wording (4 shared words); reworded.",
+        "evidence": "Read al-Mukhtasar 98:1-2; the entries state these points.",
+        "changedFields": [
+          "overview.references",
+          "overview.text.ar"
+        ],
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة البينة سورة مدنية. تخبر أن الكافرين من اليهود والنصارى ومن المشركين جاءتهم حجة واضحة، هي رسول من الله يتلو صحفًا مطهرة، وتقرر أن الشرائع كلها أمرت بعبادة الله وحده مخلصين له، وإقامة الصلاة وإيتاء الزكاة، وتبين جزاء الكافرين وجزاء المؤمنين. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-Bayyinah is a Madinan Surah. It states that the disbelievers among the People of the Book and the idolaters were given clear proof: a messenger from Allah reciting purified pages. It affirms that every revealed law commanded worshipping Allah alone with sincerity, establishing prayer and giving zakat, and contrasts the fate of the disbelievers with that of the believers. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "098-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "5",
+        "title": {
+          "ar": "عبادة الله مخلصين، وإقامة الصلاة، وإيتاء الزكاة",
+          "en": "Worshipping Allah alone sincerely, establishing prayer and giving zakat"
+        },
+        "text": {
+          "ar": "ما أُمر أهل الكتاب، كسائر الشرائع، إلا أن يعبدوا الله وحده قاصدين وجهه، مائلين عن الشرك، ويقيموا الصلاة ويؤتوا الزكاة، وذلك هو الدين المستقيم، وقال السعدي: خصّ الصلاة والزكاة لفضلهما، ومن قام بهما قام بجميع شرائع الدين.",
+          "en": "The People of the Book were commanded, as in every revealed law, only to worship Allah alone seeking His face, turning away from shirk, to establish prayer and give zakat; that is the upright religion. al-Sa'di: prayer and zakat are named for their merit; whoever upholds them upholds all the laws of the religion."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "98:5",
+          "location": "QuranEnc arabic_mokhtasar, entry 98:5",
+          "result": "verified",
+          "evidence": "Jews and Christians were commanded in the Qur'an only what their books commanded: worship Allah alone, avoid shirk, pray, give zakat; the upright religion."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "98:5",
+          "location": "Quran.com ar-tafsir-muyassar, entry 98:5",
+          "result": "verified",
+          "evidence": "In all revealed laws they were commanded only to worship Allah alone sincerely, turning from shirk, to pray and give zakat; that is Islam."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "98:5",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 98:5",
+          "result": "verified",
+          "evidence": "All laws commanded sincere worship and turning from other religions; prayer and zakat named for their merit; upholding them upholds all the laws."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "needs_scholar",
+        "note": "Derived is defensible (a report of what the People of the Book were commanded); al-Mukhtasar says the same is commanded in the Qur'an. Whether it may be explicit for this audience is for the scholar."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": "Should 98:5 (worship Allah sincerely, pray, give zakat) stay derived_guidance, given it reports what the People of the Book were commanded, or be classed as an explicit command for believers?",
+      "notes": ""
+    },
+    {
+      "claimId": "098-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "7-8",
+        "title": {
+          "ar": "الإيمان والعمل الصالح وخشية الله",
+          "en": "Faith, good deeds and fear of Allah"
+        },
+        "text": {
+          "ar": "الذين آمنوا وعملوا الصالحات خير الخليقة، جزاؤهم جنات إقامة خالدين فيها، رضي الله عنهم ورضوا عنه، وذلك لمن خاف ربه فامتثل أمره واجتنب نهيه.",
+          "en": "Those who believe and do good deeds are the best of creation. Their reward is Gardens of permanence; Allah is pleased with them and they with Him. That is for whoever fears his Lord, obeys His commands and avoids what He forbids."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "98:7-8",
+          "location": "QuranEnc arabic_mokhtasar, entries 98:7-8",
+          "result": "verified",
+          "evidence": "Believers doing good are the best of creation; their reward is Gardens forever; mutual pleasure; this is for whoever fears his Lord, obeys and avoids His prohibitions."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "98:7-8",
+          "location": "Quran.com ar-tafsir-muyassar, entries 98:7-8",
+          "result": "verified",
+          "evidence": "Believers following the Messenger are the best; reward is Gardens of permanence; mutual pleasure; for whoever fears Allah and avoids sins."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "98:7-8",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 98:7-8",
+          "result": "verified",
+          "evidence": "Gardens of permanent residence; Allah pleased with them and they with Him; for whoever fears Allah, refrains from sins and does his duties."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived; descriptions of reward not turned into commands."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 and 4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Mukhtasar and al-Muyassar 98:7-8).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en"
+        ],
+        "after": {
+          "text": {
+            "ar": "من صدّقوا الله واتبعوا رسوله وعملوا الأعمال الصالحة هم خير الخلق، وثوابهم جنات إقامة يمكثون فيها أبدًا، والله راضٍ عنهم وهم راضون عنه، وذلك لمن خاف ربه فامتثل أمره واجتنب نهيه.",
+            "en": "Those who believe and do righteous deeds are the best of creatures. Their reward is Gardens of lasting residence where they remain for ever, with Allah pleased with them and they pleased with Him. That is for whoever fears his Lord, obeys His commands and avoids what He forbids."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "098-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "4, 6",
+        "title": {
+          "ar": "التحذير من التفرق والكفر بعد البينة",
+          "en": "Warning against division and disbelief after clear proof"
+        },
+        "text": {
+          "ar": "ما تفرق أهل الكتاب إلا من بعد ما جاءتهم البينة، فمنهم من آمن، ومنهم من تمادى في كفره مع علمه بصدق النبي، والكافرون في نار جهنم خالدين وهم شر الخليقة، وقال السعدي: لأنهم عرفوا الحق وتركوه.",
+          "en": "The People of the Book divided only after clear proof came to them: some believed, and some persisted in disbelief while knowing the Prophet was truthful. The disbelievers will be in Hell forever and are the worst of creation. al-Sa'di: because they knew the truth and left it."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "98:4",
+          "location": "QuranEnc arabic_mokhtasar, entry 98:4",
+          "result": "verified",
+          "evidence": "Jews and Christians differed only after Allah sent His Prophet; some accepted Islam, some persisted in disbelief knowing he was truthful."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "98:4",
+          "location": "Quran.com ar-tafsir-muyassar, entry 98:4",
+          "result": "verified",
+          "evidence": "People of the Book agreed on his coming from their books, then divided once he was sent: some believed, some denied from envy."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "98:4",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 98:4",
+          "result": "verified",
+          "evidence": "They divided only after the clear proof came, which should have united them; all scriptures came with one religion."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "98:6",
+          "location": "QuranEnc arabic_mokhtasar, entry 98:6",
+          "result": "verified",
+          "evidence": "Disbelievers among Jews, Christians and idolaters enter Hell forever; they are the worst of creation for disbelieving."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "98:6",
+          "location": "Quran.com ar-tafsir-muyassar, entry 98:6",
+          "result": "verified",
+          "evidence": "Disbelieving Jews, Christians and idolaters are punished in Hell forever; the worst of creation."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "98:6",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 98:6",
+          "result": "verified",
+          "evidence": "Disbelievers abide in Hell; worst of creation because they knew the truth and abandoned it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Explanation keeps the sources' reason (they knew the truth and left it)."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "flag_added",
+        "problem": "Judgement on disbelievers among the People of the Book and idolaters (relations with other faiths) lacked the context_sensitive flag. Also: Arabic text repeated Quranic wording (6 shared words); reworded.",
+        "evidence": "CONTENT_GUIDELINES §9; content of 98:4 and 98:6 entries.",
+        "changedFields": [
+          "verification.flags",
+          "verification.notes",
+          "explanation.ar"
+        ],
+        "after": {
+          "type": "derived_warning",
+          "verses": "4, 6",
+          "title": {
+            "ar": "التحذير من التفرق والكفر بعد البينة",
+            "en": "Warning against division and disbelief after clear proof"
+          },
+          "text": {
+            "ar": "لم يتفرق أهل الكتاب إلا بعد أن جاءتهم الحجة الواضحة، فمنهم من آمن، ومنهم من تمادى في كفره مع علمه بصدق النبي، والكافرون ماكثون في جهنم أبدًا وهم شر الخلق، وقال السعدي: لأنهم عرفوا الحق وتركوه.",
+            "en": "The People of the Book divided only after clear proof came to them: some believed, and some persisted in disbelief while knowing the Prophet was truthful. The disbelievers will be in Hell forever and are the worst of creation. al-Sa'di: because they knew the truth and left it."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "",
+    "sourceDifferences": [
+      {
+        "verses": "98:4",
+        "sources": [
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "al-Muyassar: they differed over Muhammad's ﷺ prophethood out of envy; al-Sa'di: they divided after the proof that should have united them. Compatible.",
+        "material": false
+      }
+    ],
+    "openQuestions": []
+  }
+}

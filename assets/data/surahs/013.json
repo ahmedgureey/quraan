@@ -9,12 +9,12 @@
   },
   "revelation": "madani",
   "ayahCount": 43,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
       "so": "Suuradda Ar-Racd waxay caddaynaysaa in Kitaabku xaq yahay, waxayna muujinaysaa calaamadaha Alle ee samooyinka, dhulka, dhirta iyo onkodka. Waxay ku sifaynaysaa xaqa iyo baadilka masaal xumbo iyo bir ah, waxayna tilmaamaysaa sifooyinka kuwa caqliga leh: oofinta ballanka, xidhiidhka qaraabada, samirka, salaadda iyo bixinta. Waxay sheegaysaa in qalbiyadu ku degaan xusidda Alle, iyo in Alle aanu beddelin xaalka qoom ilaa ay iyagu is beddelaan. Casharrada la doortay ma aha liis dhammaystiran.",
-      "ar": "سورة الرعد تقرر أن الكتاب حق، وتعرض آيات الله في السماوات والأرض والنبات والرعد، وتضرب مثل الحق والباطل بالزبد والمعدن، وتصف أولي الألباب: الوفاء بالعهد، وصلة الرحم، والصبر، والصلاة، والإنفاق، وتبيّن أن القلوب تطمئن بذكر الله، وأن الله لا يغيّر ما بقوم حتى يغيّروا ما بأنفسهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "ar": "سورة الرعد تقرر أن الكتاب حق، وتعرض آيات الله في السماوات والأرض والنبات والرعد، وتضرب مثل الحق والباطل بالزبد والمعدن، وتصف أولي الألباب: الوفاء بالعهد، وصلة الرحم، والصبر، والصلاة، والإنفاق، وتبيّن أن القلوب تسكن وتأنس بذكر الله، وأن الله لا يحوّل قومًا عن نعمة هم فيها حتى يتحوّلوا هم عمّا كانوا عليه من الشكر والطاعة. والتعاليم المختارة ليست حصرًا لما في السورة.",
       "en": "Ar-Ra'd affirms that the Book is the truth and shows Allah's signs in the heavens, the earth, plants and thunder. It likens truth and falsehood to metal and foam, describes people of understanding — who keep their covenant, join ties, are patient, pray and give — and states that hearts find rest in the remembrance of Allah, and that Allah does not change a people's condition until they change themselves. The selected teachings are not a complete list."
     },
     "references": [
@@ -249,12 +249,12 @@
       "nature": null,
       "title": {
         "so": "Oofinta ballanka iyo xidhiidhka qaraabada",
-        "ar": "الوفاء بالعهد وصلة ما أمر الله به أن يوصل",
+        "ar": "الوفاء بالعهد وصلة ما أمر الله بوصله",
         "en": "Keeping covenants and joining the ties Allah commanded"
       },
       "explanation": {
         "so": "Kuwa caqliga lihi way oofiyaan ballanka Alle, waxay xidhaan waxa Alle amray in la xidho sida qaraabada, wayna ka cabsadaan xisaabta.",
-        "ar": "أولو الألباب يوفون بعهد الله، ويصلون ما أمر الله به أن يوصل كالأرحام، ويخافون سوء الحساب.",
+        "ar": "أولو الألباب يوفون بما عاهدوا الله عليه، ويصلون كل ما أمر الله بوصله كالأرحام، ويخافون أن يحاسبهم الله على ما اكتسبوا.",
         "en": "People of understanding fulfil Allah's covenant, join what Allah commanded to be joined such as ties of kinship, and fear the reckoning."
       },
       "verses": [
@@ -332,7 +332,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — description of praised people. al-Muyassar has no separate 13:20 block (it is under 13:19); al-Muyassar adds the needy to those whose ties are joined."
+        "notes": "AI research note (unreviewed): derived — description of praised people. al-Muyassar has no separate 13:20 block (it is under 13:19); al-Muyassar adds the needy to those whose ties are joined. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     },
     {
@@ -424,8 +424,8 @@
       },
       "explanation": {
         "so": "Mu'miniinta qalbigoodu wuxuu ku degaa xusidda Alle — tasbiix, xamdi, akhrinta iyo dhegaysiga Qur'aanka; xusidda Alle ayaa qalbiyadu ku xasilaan.",
-        "ar": "المؤمنون تطمئن قلوبهم بذكر الله من تسبيح وتحميد وتلاوة للقرآن وسماع له، ألا بذكر الله تطمئن القلوب.",
-        "en": "Believers' hearts find rest in remembering Allah — glorifying and praising Him, reciting and hearing the Quran; it is in His remembrance that hearts find peace."
+        "ar": "المؤمنون تأنس قلوبهم وتسكن بذكر الله من تسبيح وتحميد وتلاوة للقرآن وسماع له، فبذكر الله وحده تستأنس القلوب وتسكن.",
+        "en": "Believers' hearts find rest in remembering Allah — glorifying and praising Him, reciting and hearing the Quran; it is in His remembrance alone that hearts find peace."
       },
       "verses": [
         {
@@ -486,7 +486,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived — a statement and description, not an imperative."
+        "notes": "AI research note (unreviewed): derived — a statement and description, not an imperative. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13); English rephrased."
       }
     }
   ],
@@ -503,7 +503,7 @@
       },
       "explanation": {
         "so": "Alle ma beddelo nicmada qoom ilaa ay iyagu ka beddelaan adeecidda iyo shukriga una beddelaan macsiyad.",
-        "ar": "لا يغيّر الله نعمة قوم حتى يغيّروا ما بأنفسهم من الطاعة والشكر إلى المعصية.",
+        "ar": "لا يحوّل الله قومًا عن نعمة هم فيها حتى يتحوّلوا هم عمّا كانوا عليه من الطاعة والشكر إلى المعصية.",
         "en": "Allah does not change a people's blessing until they change their own state from obedience and gratitude to disobedience."
       },
       "verses": [
@@ -565,7 +565,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning from a stated rule; see also 008-p08."
+        "notes": "AI research note (unreviewed): derived warning from a stated rule; see also 008-p08. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     },
     {
@@ -579,9 +579,9 @@
         "en": "Warning against breaking covenants, cutting ties and corruption"
       },
       "explanation": {
-        "so": "Kuwa jebiya ballanka Alle kadib markii la xoojiyey, gooya waxa Alle amray in la xidho, dhulkana ku fasaadiya macsiyad, waxaa u sugnaatay lacnad iyo hoy xun.",
-        "ar": "الذين ينقضون عهد الله من بعد ميثاقه، ويقطعون ما أمر الله به أن يوصل، ويفسدون في الأرض بالمعاصي، لهم اللعنة وسوء الدار.",
-        "en": "Those who break Allah's covenant after confirming it, cut what Allah commanded to be joined and spread corruption through sin, have the curse and an evil home."
+        "so": "Kuwa jebiya ballanka Alle kadib markii la xoojiyey, gooya waxa la faray in la xidho sida qaraabada, dhulkana ku fasaadiya macsiyad, waxaa u sugnaatay ka fogaynta naxariista Alle iyo cawaaqib xun oo aakhirada ah.",
+        "ar": "الذين ينكثون عهد الله بعد توكيده، ويقطعون ما أُمروا بوصله كالأرحام، ويفسدون في الأرض بالمعاصي، لهم الطرد من رحمة الله وسوء العاقبة في الآخرة.",
+        "en": "Those who break Allah's covenant after confirming it, cut the ties they were commanded to keep, such as kinship, and spread corruption through sin, are expelled from Allah's mercy and have an evil end in the Hereafter."
       },
       "verses": [
         {
@@ -642,7 +642,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning from a description (the opposite of 13:20–22)."
+        "notes": "AI research note (unreviewed): derived warning from a description (the opposite of 13:20–22). | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13); Somali/English rephrased."
       }
     },
     {
@@ -657,7 +657,7 @@
       },
       "explanation": {
         "so": "Alle ayaa risiqa ballaadhiya oo cidhiidhiya cidduu doono; gaaladu waxay ku farxeen nolosha adduunka, iyadoo aakhirada marka la barbar dhigo ay tahay raaxo yar.",
-        "ar": "الله يبسط الرزق ويقدره لمن يشاء، وفرح الكفار بالحياة الدنيا، وما هي في الآخرة إلا متاع قليل.",
+        "ar": "يوسّع الله الرزق لمن يشاء ويضيّقه على من يشاء، وفرح الكفار بالحياة الدنيا، وليست الدنيا إذا قيست بالآخرة إلا متاعًا قليلًا زائلًا.",
         "en": "Allah widens and narrows provision for whom He wills; the disbelievers rejoiced in the life of this world, which next to the Hereafter is only brief enjoyment."
       },
       "verses": [
@@ -719,7 +719,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning; al-Mukhtasar adds that wide provision is not a sign of Allah's love nor narrow provision a sign of misery."
+        "notes": "AI research note (unreviewed): derived warning; al-Mukhtasar adds that wide provision is not a sign of Allah's love nor narrow provision a sign of misery. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     }
   ],

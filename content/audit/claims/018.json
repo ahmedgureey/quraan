@@ -1,0 +1,804 @@
+{
+  "surah": 18,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "018-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الكهف سورة مكية. تحمد الله على إنزال الكتاب القيم، وتقص أربع قصص: أصحاب الكهف، وصاحب الجنتين، وموسى والخضر، وذا القرنين، وتبيّن أن زينة الأرض ابتلاء، وأن الباقيات الصالحات خير، وأن من يرجو لقاء ربه فليعمل عملًا صالحًا ولا يشرك بعبادة ربه أحدًا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Kahf is a Makkan Surah. It praises Allah for sending down an upright Book and tells four stories: the youths of the cave, the owner of the two gardens, Musa and al-Khadir, and Dhul-Qarnayn. It shows that the adornment of the earth is a test, that lasting good deeds are better, and that whoever hopes to meet their Lord should do good deeds and associate no one in His worship. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "18:1",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:1",
+          "result": "verified",
+          "evidence": "Praise to Allah who sent the Quran to His servant without crookedness."
+        },
+        {
+          "index": 1,
+          "sourceId": "mukhtasar",
+          "cited": "18:7",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:7",
+          "result": "verified",
+          "evidence": "What is on earth is adornment to test who is best in deeds."
+        },
+        {
+          "index": 2,
+          "sourceId": "muyassar",
+          "cited": "18:7",
+          "location": "Quran.com ar-tafsir-muyassar, entry 18:7",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 3,
+          "sourceId": "saadi",
+          "cited": "18:7",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 18:7",
+          "result": "verified",
+          "evidence": "All adornments are a trial and test."
+        },
+        {
+          "index": 4,
+          "sourceId": "mukhtasar",
+          "cited": "18:110",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:110",
+          "result": "verified",
+          "evidence": "Whoever fears meeting his Lord should do deeds per the Shari'a, sincerely, associating none."
+        },
+        {
+          "index": 5,
+          "sourceId": "muyassar",
+          "cited": "18:110",
+          "location": "Quran.com ar-tafsir-muyassar, entry 18:110",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 6,
+          "sourceId": "saadi",
+          "cited": "18:110",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 18:110",
+          "result": "verified",
+          "evidence": "Good deeds per the Shari'a, without showing off."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "18:9",
+          "finding": "The story of the people of the cave."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "18:32",
+          "finding": "Parable of two men; the disbeliever had two gardens."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "18:65",
+          "finding": "Musa met a righteous servant, named as al-Khadir."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "18:83",
+          "finding": "Questions about Dhul-Qarnayn answered."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Muyassar 18:110).",
+        "changedFields": [
+          "text.ar",
+          "text.en",
+          "text.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "سورة الكهف سورة مكية. تحمد الله على إنزال الكتاب القيم، وتقص أربع قصص: أصحاب الكهف، وصاحب الجنتين، وموسى والخضر، وذا القرنين، وتبيّن أن زينة الأرض ابتلاء، وأن الباقيات الصالحات خير، وأن من يرجو ثواب ربه يوم لقائه فعليه بالعمل الموافق لشرعه، وإخلاص العبادة لله وحده دون شريك. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-Kahf is a Makkan Surah. It praises Allah for sending down an upright Book and tells four stories: the youths of the cave, the owner of the two gardens, Musa and al-Khadir, and Dhul-Qarnayn. It shows that the adornment of the earth is a test, that lasting good deeds are better, and that whoever hopes for their Lord's reward on meeting Him should do deeds that accord with His law and worship Him alone without partners. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Cited entries support the central themes; the remaining narrative or list items are confirmed only by entries outside the overview references (listed in additionalSourcesChecked or cited for other claims). No change needed. \"Lasting good deeds are better\" is supported by entries cited for 018-c04."
+    },
+    {
+      "claimId": "018-c01",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": "obligation",
+        "flags": [],
+        "verses": "110",
+        "title": {
+          "ar": "العمل الصالح وإخلاص العبادة لله",
+          "en": "Good deeds and worship free of partners"
+        },
+        "text": {
+          "ar": "من كان يرجو لقاء ربه فليعمل عملًا صالحًا موافقًا للشرع، ولا يشرك بعبادة ربه أحدًا.",
+          "en": "Whoever hopes to meet their Lord should do good deeds in accordance with the Shari'a and associate no one in the worship of their Lord."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "18:110",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:110",
+          "result": "verified",
+          "evidence": "Say: I am a man; whoever fears meeting his Lord should act per the Shari'a sincerely and associate none."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "18:110",
+          "location": "Quran.com ar-tafsir-muyassar, entry 18:110",
+          "result": "verified",
+          "evidence": "Say to these polytheists ...; whoever fears punishment and hopes reward should do good per the Shari'a, no partner in worship."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "18:110",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 18:110",
+          "result": "verified",
+          "evidence": "Say to the disbelievers and others ...; good deeds per the Shari'a, done sincerely without showing off."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Third-person jussive within \"Say\"; the command's content is general (al-Sa'di: to the disbelievers and others)."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Muyassar 18:110).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "من كان يرجو ثواب ربه يوم لقائه فعليه أن يعمل عملًا موافقًا لشرعه، وأن يخلص العبادة لله وحده فلا يجعل معه فيها شريكًا.",
+            "en": "Whoever hopes for their Lord's reward on meeting Him should do deeds in accordance with the Shari'a and devote worship to Allah alone, associating no partner with Him."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Explanation does not mention the \"Say\" frame; content is accurately a general command. Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the Arabic text reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "018-c02",
+      "section": "commands",
+      "original": {
+        "type": "explicit_command",
+        "nature": null,
+        "flags": [],
+        "verses": "23-24",
+        "title": {
+          "ar": "تعليق الأمر المستقبل بمشيئة الله",
+          "en": "Tie future plans to Allah's will"
+        },
+        "text": {
+          "ar": "نُهي أن يقول المرء لشيء: إني فاعل ذلك غدًا إلا أن يعلّقه بمشيئة الله، وقال السعدي: الخطاب عام للمكلفين.",
+          "en": "One should not say \"I will do this tomorrow\" without tying it to Allah's will — \"in sha' Allah\". al-Sa'di: though addressed to the Prophet ﷺ, the address is general."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "18:23",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:23",
+          "result": "verified",
+          "evidence": "Do not say, O Prophet, you will do it tomorrow; guidance for every Muslim."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "18:23",
+          "location": "Quran.com ar-tafsir-muyassar, entry 18:23",
+          "result": "verified",
+          "evidence": "Do not say it without tying it to Allah's will by saying in sha' Allah."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "18:23",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 18:23",
+          "result": "verified",
+          "evidence": "Though addressed to the Prophet for a specific reason, the address is general to the accountable."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "18:24",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:24",
+          "result": "verified",
+          "evidence": "Except tying it to Allah's will; remember Allah if you forget."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "An explicit prohibition with exception and an imperative (18:24); placed in commands as \"tie to Allah's will\". Acceptable."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "018-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "28",
+        "title": {
+          "ar": "ملازمة الذين يدعون ربهم",
+          "en": "Keeping company with those who call on their Lord"
+        },
+        "text": {
+          "ar": "أُمر النبي ﷺ أن يصبر نفسه مع الذين يدعون ربهم بالغداة والعشي يريدون وجهه، وذكر السعدي أن غيره أسوته في ذلك.",
+          "en": "The Prophet ﷺ is commanded to keep himself patiently with those who call on their Lord morning and evening seeking His face; al-Sa'di says others follow his example in this."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "18:28",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:28",
+          "result": "verified",
+          "evidence": "Keep yourself with those who call their Lord morning and evening sincerely."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "18:28",
+          "location": "Quran.com ar-tafsir-muyassar, entry 18:28",
+          "result": "verified",
+          "evidence": "Keep yourself, O Prophet, with the poor believers; sit with them."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "18:28",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 18:28",
+          "result": "verified",
+          "evidence": "Commands the Prophet, others follow his example; a command to keep good company."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived for the community; explanation names the Prophet and al-Sa'di's extension."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "018-p02"
+        ],
+        "note": "Same verse 18:28 split into command and prohibition."
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (5 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Muyassar 18:28).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "أُمر النبي ﷺ أن يحبس نفسه صابرًا على صحبة الذين يعبدون ربهم ويدعونه في الصباح والمساء مخلصين له، وذكر السعدي أن غيره أسوته في ذلك.",
+            "en": "The Prophet ﷺ is commanded to keep patiently to the company of those who worship and call on their Lord in the morning and evening, sincerely for Him; al-Sa'di says others follow his example in this."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "018-c04",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "46",
+        "title": {
+          "ar": "الباقيات الصالحات خير",
+          "en": "Lasting good deeds are better"
+        },
+        "text": {
+          "ar": "المال والبنون زينة الحياة الدنيا، والباقيات الصالحات خير ثوابًا وخير أملًا.",
+          "en": "Wealth and children are the adornment of worldly life, but lasting good deeds are better in reward and better in hope."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "18:46",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:46",
+          "result": "verified",
+          "evidence": "Wealth and children are worldly adornment; deeds and words pleasing to Allah are better in reward and hope."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "18:46",
+          "location": "Quran.com ar-tafsir-muyassar, entry 18:46",
+          "result": "verified",
+          "evidence": "Good deeds, especially glorification, praise, takbir and tahlil, are better."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "18:46",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 18:46",
+          "result": "verified",
+          "evidence": "Lasting good deeds include all obligatory and recommended acts; better in reward and hope."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the Arabic text reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "018-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "7",
+        "title": {
+          "ar": "التحذير من الاغترار بزينة الأرض",
+          "en": "Warning: the earth's adornment is a test"
+        },
+        "text": {
+          "ar": "جعل الله ما على الأرض زينة لها ليبلو الناس أيهم أحسن عملًا.",
+          "en": "Allah made what is on the earth an adornment to test who is best in deeds."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "18:7",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:7",
+          "result": "verified",
+          "evidence": "Earth's creatures are made its beauty to test who is best in deeds."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "18:7",
+          "location": "Quran.com ar-tafsir-muyassar, entry 18:7",
+          "result": "verified",
+          "evidence": "Same; to test by obedience or sin."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "18:7",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 18:7",
+          "result": "verified",
+          "evidence": "All adornments are a trial and test."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "018-overview"
+        ],
+        "note": "Overview theme."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "018-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "explicit_prohibition",
+        "nature": null,
+        "flags": [],
+        "verses": "28",
+        "title": {
+          "ar": "النهي عن طاعة من أغفل الله قلبه",
+          "en": "Do not obey one whose heart is heedless"
+        },
+        "text": {
+          "ar": "نُهي النبي ﷺ عن طاعة من أغفل الله قلبه عن ذكره واتبع هواه.",
+          "en": "The Prophet ﷺ is forbidden to obey one whose heart has been made heedless of Allah's remembrance and who follows his desires."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "18:28",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:28",
+          "result": "verified",
+          "evidence": "Do not obey one whose heart We made heedless, who follows his desires."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "18:28",
+          "location": "Quran.com ar-tafsir-muyassar, entry 18:28",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "18:28",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 18:28",
+          "result": "partially_verified",
+          "evidence": "Read portion establishes others follow the Prophet in commands and prohibitions; is cut before the clause on obeying the heedless."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Explicit prohibition to the Prophet; explanation says so."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "018-c03"
+        ],
+        "note": "Same verse."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "018-p03",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "50",
+        "title": {
+          "ar": "التحذير من اتخاذ إبليس وذريته أولياء",
+          "en": "Warning against taking Iblis and his offspring as allies"
+        },
+        "text": {
+          "ar": "فسق إبليس عن أمر ربه، أفتتخذونه وذريته أولياء من دون الله وهم لكم عدو؟",
+          "en": "Iblis defied his Lord's command; will you then take him and his offspring as allies instead of Allah, when they are your enemies?"
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "18:50",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:50",
+          "result": "verified",
+          "evidence": "Iblis, of the jinn, refused and left obedience; will you take him and his offspring as allies though enemies?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "18:50",
+          "location": "Quran.com ar-tafsir-muyassar, entry 18:50",
+          "result": "verified",
+          "evidence": "Same; ugly is the wrongdoers' obedience to Satan."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "18:50",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 18:50",
+          "result": "verified",
+          "evidence": "Urges taking Satan as an enemy."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Arabic text repeated Quranic wording (4 shared words; CONTENT_GUIDELINES §13).",
+        "evidence": "Reworded from the Tafsir paraphrase (al-Muyassar 18:50).",
+        "changedFields": [
+          "explanation.ar",
+          "explanation.en",
+          "explanation.so"
+        ],
+        "after": {
+          "text": {
+            "ar": "خرج إبليس عن طاعة ربه، فكيف يتخذه الناس هو وأولاده أولياء يطيعونهم بدل طاعة الله وهم أعداء لهم؟",
+            "en": "Iblis departed from obedience to his Lord; how then can people take him and his offspring as allies, obeying them instead of Allah, when they are their enemies?"
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the Arabic text reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    },
+    {
+      "claimId": "018-p04",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "57",
+        "title": {
+          "ar": "التحذير من الإعراض عن آيات الله",
+          "en": "Warning against turning away from Allah's signs"
+        },
+        "text": {
+          "ar": "لا أحد أظلم ممن ذُكّر بآيات ربه فأعرض عنها ونسي ما قدمت يداه.",
+          "en": "None is more unjust than one reminded of the signs of their Lord who turns away and forgets what their hands have sent ahead."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "18:57",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:57",
+          "result": "verified",
+          "evidence": "None more unjust than one reminded who turns away and forgets his past sins without repenting."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "18:57",
+          "location": "Quran.com ar-tafsir-muyassar, entry 18:57",
+          "result": "verified",
+          "evidence": "Same."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "18:57",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 18:57",
+          "result": "verified",
+          "evidence": "Greater wrong than one never reminded."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "018-p05",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "103-105",
+        "title": {
+          "ar": "التحذير من الأخسرين أعمالًا",
+          "en": "Warning about those whose deeds are the greatest loss"
+        },
+        "text": {
+          "ar": "الأخسرون أعمالًا الذين ضل سعيهم في الحياة الدنيا وهم يحسبون أنهم يحسنون صنعًا، كفروا بآيات ربهم ولقائه.",
+          "en": "Those with the greatest loss in deeds are those whose effort in this life went astray while they thought they were doing good — who disbelieved in their Lord's signs and the meeting with Him."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "18:103",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:103",
+          "result": "partially_verified",
+          "evidence": "Only the question: shall we tell you of the greatest losers in deeds?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "18:103",
+          "location": "Quran.com ar-tafsir-muyassar, entry 18:103",
+          "result": "partially_verified",
+          "evidence": "The question, framed as a warning."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "18:103",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 18:103",
+          "result": "partially_verified",
+          "evidence": "The question, by way of warning."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "18:104",
+          "location": "QuranEnc arabic_mokhtasar, entry 18:104",
+          "result": "verified",
+          "evidence": "Those who find their effort lost while thinking they did well."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "18:105",
+          "finding": "They disbelieved in their Lord's signs and the meeting with Him, so their deeds were void."
+        },
+        {
+          "sourceId": "muyassar",
+          "entry": "18:105",
+          "finding": "Same: denied the signs and the meeting; deeds void."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "The clause on disbelieving in the signs and the meeting with Allah comes from 18:105, which no reference covered. Also: Arabic text repeated Quranic wording (6 shared words); reworded.",
+        "evidence": "Al-Mukhtasar 18:105 states it directly.",
+        "changedFields": [
+          "references[4]",
+          "explanation.ar",
+          "explanation.en"
+        ],
+        "after": {
+          "text": {
+            "ar": "أعظم الناس خسرانًا لأعمالهم من ضاع سعيهم في الدنيا وهم يظنون أنهم محسنون، وهم الذين كفروا بالآيات الدالة على توحيد ربهم، وكفروا بلقائه.",
+            "en": "Those who lose most in their deeds are those whose effort in this life is wasted while they think they are doing well — those who disbelieved in the signs of their Lord's oneness and in meeting Him."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of the Arabic text reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "None material.",
+    "sourceDifferences": [
+      {
+        "verses": "18:110",
+        "sources": [
+          "muyassar",
+          "saadi"
+        ],
+        "difference": "Al-Muyassar addresses \"Say\" to the polytheists; al-Sa'di to the disbelievers and others. The command content is general in both.",
+        "material": false
+      }
+    ],
+    "openQuestions": [
+      "Verse wording (CONTENT_GUIDELINES §13): the Arabic (and its English rendering) of 018-c01, c04, p03, p05 reproduces Quranic wording almost verbatim rather than paraphrasing the Tafsir. Not changed in this audit (not a source-accuracy error); owner/scholar to decide whether to paraphrase."
+    ]
+  }
+}

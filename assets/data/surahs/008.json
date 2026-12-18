@@ -9,7 +9,7 @@
   },
   "revelation": "madani",
   "ayahCount": 75,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -80,6 +80,22 @@
         },
         "edition": null,
         "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/8 (verse 8:61; accessed 2026-12-02)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 8,
+        "verses": {
+          "from": 67,
+          "to": 70
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/8 (verses 8:67-70; accessed 2026-12-18)",
         "status": "draft"
       },
       {
@@ -633,7 +649,7 @@
       },
       "explanation": {
         "so": "Mu'miniinta waxaa loo diiday inay dhabarka u jeediyaan cadowga marka saffadu isu dhowaadaan, marka laga reebo qof u leexanaya xeelad dagaal ama ku biiraya koox Muslimiin ah.",
-        "ar": "نُهي المؤمنون عن تولية الأدبار عند التقاء الصفوف، إلا متحرّفًا لقتال أو متحيّزًا إلى جماعة من المسلمين.",
+        "ar": "نُهي المؤمنون عن تولية الأدبار عند التقاء الصفوف، إلا من انعطف لمكيدة حربية أو انضم إلى جماعة من المسلمين.",
         "en": "Believers are forbidden to turn their backs on the enemy when the ranks meet, except when manoeuvring to fight or joining a group of Muslims."
       },
       "verses": [
@@ -696,9 +712,10 @@
         "status": "draft",
         "flags": [
           "legal_ruling",
-          "context_sensitive"
+          "context_sensitive",
+          "disputed"
         ],
-        "notes": "AI research note (unreviewed): explicit prohibition; both exceptions kept. Battle ruling: scholar review."
+        "notes": "AI research note (unreviewed): explicit prohibition; both exceptions kept. Battle ruling: scholar review. | Phase 11 AI audit 2026-12-18: added disputed flag; Ibn Kathir 8:16 records a view that the verse was specific to Badr alongside the general ruling. | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     },
     {
@@ -1161,7 +1178,7 @@
       },
       "explanation": {
         "so": "Alle ma qaado nicmo uu qoom siiyey ilaa ay iyagu ka beddelaan xaaladdooda wanaagsan oo iimaan iyo shukri ah, una beddelaan gaalnimo iyo macsiyad.",
-        "ar": "لا يسلب الله نعمة أنعمها على قوم حتى يغيّروا ما بأنفسهم من الإيمان والشكر إلى الكفر والمعصية.",
+        "ar": "لا يسلب الله نعمة أنعمها على قوم إلا إذا بدّلوا حالهم من الإيمان والشكر إلى الكفر والمعصية.",
         "en": "Allah does not remove a blessing from a people until they change their own state from faith and gratitude to disbelief and disobedience."
       },
       "verses": [
@@ -1223,7 +1240,7 @@
       "verification": {
         "status": "draft",
         "flags": [],
-        "notes": "AI research note (unreviewed): derived warning from a stated divine rule (sunnah)."
+        "notes": "AI research note (unreviewed): derived warning from a stated divine rule (sunnah). | Phase 11 AI audit 2026-12-18: Arabic reworded to remove Quranic wording (§13)."
       }
     },
     {

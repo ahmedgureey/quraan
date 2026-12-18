@@ -1,0 +1,331 @@
+{
+  "surah": 99,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "099-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الزلزلة سورة مدنية. تصف زلزلة الأرض يوم القيامة وإخراجها ما في بطنها، وإخبارها بما عُمل عليها بأمر الله، وصدور الناس فرقًا ليروا أعمالهم، وأن كل عامل يرى ما عمل من خير أو شر وإن كان أصغر شيء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Az-Zalzalah is a Madinan Surah. It describes the earth shaken violently on the Day of Resurrection, bringing out what it holds and reporting what was done on it, by Allah's command. People emerge in groups to be shown their deeds, and each will see the good and evil he did, even the smallest. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "99:4-5",
+          "location": "QuranEnc arabic_mokhtasar, entries 99:4-5",
+          "result": "verified",
+          "evidence": "On that Day the earth reports the good and evil done on it, because Allah informed and commanded it."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "99:4",
+          "location": "Quran.com ar-tafsir-muyassar, entry 99:4",
+          "result": "verified",
+          "evidence": "Block covering 4-5: the earth reports good or evil done on it, as Allah commanded it."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "99:4-5",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 99:4-5",
+          "result": "verified",
+          "evidence": "The earth testifies about deeds done on it; it is among the witnesses; Allah commanded it."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "99:7-8",
+          "location": "QuranEnc arabic_mokhtasar, entries 99:7-8",
+          "result": "verified",
+          "evidence": "Whoever does a tiny ant's weight of good sees it; likewise of evil."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "99:7",
+          "location": "Quran.com ar-tafsir-muyassar, entry 99:7",
+          "result": "verified",
+          "evidence": "Block covering 7-8: an ant's weight of good brings reward in the Hereafter; of evil, punishment."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "99:7-8",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 99:7-8",
+          "result": "verified",
+          "evidence": "Covers all good and evil; if the smallest is repaid, greater more so; strongest encouragement to small good and warning from small evil."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "99:1-2, 99:6",
+          "finding": "Earth shaken severely on the Day of Resurrection and brings out the dead; people leave the reckoning in groups to see their deeds."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "The Makkan/Madinan label is file metadata and was not checked against the cited entries."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "Overview statements on the shaking, the earth bringing out what it holds, and people emerging in groups (99:1-2, 6) were not covered by any cited entry.",
+        "evidence": "Read al-Mukhtasar 99:1-2 and 99:6; the entries state these points.",
+        "changedFields": [
+          "overview.references"
+        ],
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة الزلزلة سورة مدنية. تصف زلزلة الأرض يوم القيامة وإخراجها ما في بطنها، وإخبارها بما عُمل عليها بأمر الله، وصدور الناس فرقًا ليروا أعمالهم، وأن كل عامل يرى ما عمل من خير أو شر وإن كان أصغر شيء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Az-Zalzalah is a Madinan Surah. It describes the earth shaken violently on the Day of Resurrection, bringing out what it holds and reporting what was done on it, by Allah's command. People emerge in groups to be shown their deeds, and each will see the good and evil he did, even the smallest. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "099-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "7",
+        "title": {
+          "ar": "كل خير وإن صغر يُرى جزاؤه",
+          "en": "Every good deed, however small, will be seen"
+        },
+        "text": {
+          "ar": "من يعمل من الخير وزن نملة صغيرة يرى ثوابه في الآخرة، وقال السعدي: إذا رأى أحقر الأشياء وجوزي عليها فما فوقها من باب أولى، وهي شاملة للخير كله.",
+          "en": "Whoever does good the weight of a tiny ant will see its reward in the Hereafter. al-Sa'di: if the smallest thing is seen and repaid, anything greater is even more so; this covers all good."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "99:7",
+          "location": "QuranEnc arabic_mokhtasar, entry 99:7",
+          "result": "verified",
+          "evidence": "Whoever does a tiny ant's weight of good deeds will see it before him."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "99:7",
+          "location": "Quran.com ar-tafsir-muyassar, entry 99:7",
+          "result": "verified",
+          "evidence": "Block covering 7-8: an ant's weight of good brings reward in the Hereafter; of evil, punishment."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "99:7",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 99:7",
+          "result": "verified",
+          "evidence": "Covers all good and evil; if the smallest is seen and repaid, anything greater is more so."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived from a statement about recompense."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "099-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": "belief",
+        "flags": [],
+        "verses": "4-5",
+        "title": {
+          "ar": "الأرض تشهد بما عُمل عليها",
+          "en": "The earth will bear witness to what was done on it"
+        },
+        "text": {
+          "ar": "يوم القيامة تخبر الأرض بما عُمل عليها من خير وشر لأن الله أمرها بذلك، وقال السعدي: الأرض من جملة الشهود الذين يشهدون على العباد بأعمالهم.",
+          "en": "On the Day of Resurrection the earth will report the good and evil done on it, because Allah commanded it. al-Sa'di: the earth is among the witnesses that testify about people's deeds."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "99:4-5",
+          "location": "QuranEnc arabic_mokhtasar, entries 99:4-5",
+          "result": "verified",
+          "evidence": "On that Day the earth reports the good and evil done on it, because Allah informed and commanded it."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "99:4",
+          "location": "Quran.com ar-tafsir-muyassar, entry 99:4",
+          "result": "verified",
+          "evidence": "Block covering 4-5: the earth reports good or evil done on it, as Allah commanded it."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "99:4-5",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 99:4-5",
+          "result": "verified",
+          "evidence": "The earth testifies about deeds done on it; it is among the witnesses; Allah commanded it."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived statement of belief."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "099-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "6, 8",
+        "title": {
+          "ar": "التحذير: كل شر وإن صغر يُرى جزاؤه",
+          "en": "Warning: every evil deed, however small, will be seen"
+        },
+        "text": {
+          "ar": "من يعمل من الشر وزن نملة صغيرة يرى عقابه في الآخرة، ويصدر الناس من موقف الحساب فرقًا ليريهم الله ما عملوا من الحسنات والسيئات.",
+          "en": "Whoever does evil the weight of a tiny ant will see its punishment in the Hereafter. People leave the place of reckoning in separate groups, so that Allah shows them the good and bad deeds they did."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "99:6",
+          "location": "QuranEnc arabic_mokhtasar, entry 99:6",
+          "result": "verified",
+          "evidence": "People leave the place of reckoning in groups to see the deeds they did."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "99:6",
+          "location": "Quran.com ar-tafsir-muyassar, entry 99:6",
+          "result": "verified",
+          "evidence": "People return from the reckoning in separate groups so Allah shows them their bad and good deeds and repays them."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "99:6",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 99:6",
+          "result": "verified",
+          "evidence": "People leave the standing in differing groups so Allah shows them their good and bad deeds and full recompense."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "99:8",
+          "location": "QuranEnc arabic_mokhtasar, entry 99:8",
+          "result": "verified",
+          "evidence": "Whoever does a tiny ant's weight of evil deeds will likewise see it."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "99:7",
+          "location": "Quran.com ar-tafsir-muyassar, entry 99:7",
+          "result": "verified",
+          "evidence": "Block covering 7-8: an ant's weight of evil brings punishment in the Hereafter."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "99:8",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 99:8",
+          "result": "verified",
+          "evidence": "Same entry as 99:7: smallest evil is repaid; strong warning from evil even if trivial."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [
+          "099-c01"
+        ],
+        "note": "Counterpart of 099-c01 (evil vs good); not a duplicate."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "",
+    "sourceDifferences": [],
+    "openQuestions": []
+  }
+}

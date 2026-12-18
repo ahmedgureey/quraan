@@ -1,0 +1,204 @@
+{
+  "surah": 111,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "111-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة المسد سورة مكية. تخبر بخسران أبي لهب عم النبي ﷺ الذي كان يؤذيه، وأن ماله وولده لم يغنيا عنه شيئًا، وأنه سيصلى نارًا ذات لهب هو وامرأته التي كانت تلقي الشوك في طريق النبي ﷺ. ولم تُحوَّل القصة إلى أمر مباشر. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Masad is a Makkan Surah. It declares the loss of Abu Lahab, the Prophet's ﷺ uncle who harmed him, and that his wealth and children did not help him. It says he and his wife, who laid thorns in the Prophet's ﷺ path, will enter a flaming Fire. The narrative is not turned into a direct command. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "111:1",
+          "location": "QuranEnc arabic_mokhtasar, entry 111:1",
+          "result": "verified",
+          "evidence": "Abu Lahab, the Prophet's ﷺ uncle, lost his deeds and failed because he harmed the Prophet ﷺ."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "111:1",
+          "location": "Quran.com ar-tafsir-muyassar, entry 111:1",
+          "result": "verified",
+          "evidence": "Abu Lahab lost and was wretched for harming the Messenger ﷺ; his loss came true."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "111:1",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 111:1",
+          "result": "verified",
+          "evidence": "Abu Lahab, the Prophet's ﷺ uncle, was a fierce enemy who harmed him, with no religion or regard for kinship."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "111:2",
+          "location": "QuranEnc arabic_mokhtasar, entry 111:2",
+          "result": "verified",
+          "evidence": "His wealth and children did not repel punishment from him or bring him mercy."
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "111:2",
+          "location": "Quran.com ar-tafsir-muyassar, entry 111:2",
+          "result": "verified",
+          "evidence": "His wealth and children will not repel anything of Allah's punishment."
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "111:2",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 111:2",
+          "result": "verified",
+          "evidence": "His wealth and earnings did not repel Allah's punishment from him."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "111:3-5",
+          "finding": "He will enter a flaming Fire; his wife Umm Jamil, who harmed the Prophet ﷺ by throwing thorns in his path, will too."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": "The Makkan/Madinan label is file metadata and was not checked against the cited entries."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "Overview statements on the flaming Fire and his wife laying thorns (111:3-4) were not covered by any cited entry. Also: Arabic text repeated Quranic wording (4 shared words); reworded. Also: overview contained an internal drafting note (that the narrative was not turned into a direct command), not content; removed.",
+        "evidence": "Read al-Mukhtasar 111:3-4; the entries state these points.",
+        "changedFields": [
+          "overview.references",
+          "overview.text.ar",
+          "overview.text.so",
+          "overview.text.en"
+        ],
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة المسد سورة مكية. تخبر بخسران أبي لهب عم النبي ﷺ الذي كان يؤذيه، وأن ماله وولده لم يغنيا عنه شيئًا، وأنه سيدخل يوم القيامة نارًا ملتهبة هو وامرأته التي كانت تلقي الشوك في طريق النبي ﷺ. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-Masad is a Makkan Surah. It declares the loss of Abu Lahab, the Prophet's ﷺ uncle who harmed him, and that his wealth and children did not help him. It says he and his wife, who laid thorns in the Prophet's ﷺ path, will enter a flaming Fire. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "111-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "1-2",
+        "title": {
+          "ar": "التحذير من إيذاء الرسول ﷺ ومعاداة الحق",
+          "en": "Warning against harming the Messenger ﷺ and opposing the truth"
+        },
+        "text": {
+          "ar": "خسر أبو لهب وخاب سعيه إذ كان يؤذي النبي ﷺ، ولم يدفع عنه ماله وما كسب شيئًا من العذاب، وقال السعدي: كان شديد العداوة والأذية للنبي ﷺ، فلا فيه دين ولا حمية للقرابة.",
+          "en": "Abu Lahab lost and his efforts failed because he harmed the Prophet ﷺ; his wealth and earnings did not keep the punishment from him. al-Sa'di: he was a fierce enemy who harmed the Prophet ﷺ, with neither religion nor regard for kinship."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "111:1-2",
+          "location": "QuranEnc arabic_mokhtasar, entries 111:1-2",
+          "result": "verified",
+          "evidence": "Abu Lahab lost because he harmed the Prophet ﷺ; his wealth and children did not repel punishment."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "111:1-2",
+          "location": "Quran.com ar-tafsir-muyassar, entries 111:1-2",
+          "result": "verified",
+          "evidence": "Abu Lahab lost for harming the Messenger ﷺ; wealth and children will not repel punishment."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "111:1-2",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 111:1-2",
+          "result": "verified",
+          "evidence": "Fierce enemy of the Prophet ﷺ with no religion or kinship regard; his wealth and earnings did not help him."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived warning from a judgement on a named individual."
+      },
+      "context": {
+        "result": "overgeneralised",
+        "note": "Title added \"opposing the truth\", which the cited entries do not state."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "Title phrase \"opposing the truth\" not in the cited entries.",
+        "evidence": "al-Sa'di 111:1: fierce enmity and harm toward the Prophet ﷺ; al-Mukhtasar/al-Muyassar 111:1: harming him.",
+        "changedFields": [
+          "title",
+          "verification.notes"
+        ],
+        "after": {
+          "type": "derived_warning",
+          "verses": "1-2",
+          "title": {
+            "ar": "التحذير من معاداة الرسول ﷺ وإيذائه",
+            "en": "Warning against enmity toward the Messenger ﷺ and harming him"
+          },
+          "text": {
+            "ar": "خسر أبو لهب وخاب سعيه إذ كان يؤذي النبي ﷺ، ولم يدفع عنه ماله وما كسب شيئًا من العذاب، وقال السعدي: كان شديد العداوة والأذية للنبي ﷺ، فلا فيه دين ولا حمية للقرابة.",
+            "en": "Abu Lahab lost and his efforts failed because he harmed the Prophet ﷺ; his wealth and earnings did not keep the punishment from him. al-Sa'di: he was a fierce enemy who harmed the Prophet ﷺ, with neither religion nor regard for kinship."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "",
+    "sourceDifferences": [],
+    "openQuestions": []
+  }
+}

@@ -1,6 +1,6 @@
 # CONTENT_GUIDELINES — Hanuunka Quraanka
 
-Status: **Phase 8 methodology, draft for owner and scholar approval.** These rules govern every piece of religious content in the app. No Surah content has been written under them yet. The four-Surah pilot is Phase 9 and has not started.
+Status: **Phase 8 methodology, draft for owner and scholar approval** (lessons from the Phase 11 audit in §15). These rules govern every piece of religious content in the app. All 114 Surahs now hold AI-assisted drafts written under them (Phases 9–10), audited by AI in Phase 11; none is reviewed by a scholar.
 
 Related documents: TAFSIR_SOURCES.md (approved sources), SURAH_CONTENT_TEMPLATE.md/.json (file format), CONTENT_VERIFICATION_WORKFLOW.md (who approves what), CONTENT_REVIEW_CHECKLIST.md (what reviewers tick), ISLAMIC_TERMINOLOGY_GLOSSARY.md (fixed terms), DATA_MODEL.md (schema).
 
@@ -207,3 +207,15 @@ Any change to approved text, verses, references, classification, nature, flags, 
 3. goes through the review again.
 
 The validator detects edits that skipped this (`APPROVAL_INVALIDATED`, `APPROVAL_OUTDATED`, `STALE_APPROVAL`). See CONTENT_VERIFICATION_WORKFLOW.md §9.
+
+## 15. Lessons from the Phase 11 audit (2026-12-18)
+
+The AI-assisted audit of all 114 drafts (CONTENT_VERIFICATION_REPORT.md) found recurring problems. Authors and reviewers check these specifically:
+
+1. **Verse wording in the text.** Many Arabic explanations repeated Quranic wording, sometimes a whole clause, and some English and Somali texts translated the verse word for word. This breaks rule §13 and the app's no-verse-text rule. Explain the meaning in the Tafsir's own words. Check with `dart run tool/research/verse_overlap.dart 4` (a heuristic: it finds 4+ shared consecutive words, not every echo).
+2. **Overview statements without a reference.** Overviews often named themes, stories or the place of revelation that no cited entry covered. Every statement in an overview needs a cited entry that states it.
+3. **Lost qualifications.** Exceptions and conditions the sources give (an exception in the same verse, the addressee, the occasion, "only during the prayer") were sometimes dropped. Keep them, or say in the notes that they were left out on purpose.
+4. **Wrong attribution.** A view of one source was sometimes credited to another, or two different readings were merged into one statement. Attribute each view to the source that states it.
+5. **`nature` without a basis.** `obligation` or `recommendation` was set where no cited source gave a ruling. Leave `nature` `null` unless a source settles it (§7).
+6. **Commands to the Messenger ﷺ.** Classification was inconsistent ("Say" items were explicit in some Surahs and derived in others). Until the scholar decides, the explanation must say who is addressed, and the item carries a question for the scholar.
+7. **No drafting notes in user-facing text.** Sentences such as "the narrative is not turned into a command" are notes for reviewers. They belong in `verification.notes` or the research document, never in `overview.text` or an explanation.

@@ -1,6 +1,6 @@
 # CONTENT_VERIFICATION_WORKFLOW — Hanuunka Quraanka
 
-Status: **Phase 8 draft for owner approval.** This defines how a Surah's content moves from empty to approved, who signs each step, and how the app proves an approval still matches the content. No content has gone through it yet. The pilot (Phase 9) will test it.
+Status: **Phase 8 draft for owner approval** (Phase 11 audit added in §13). This defines how a Surah's content moves from empty to approved, who signs each step, and how the app proves an approval still matches the content. **No content has gone through the human steps yet** (no reviewer appointed, B-01). All 114 Surahs are AI-assisted drafts with an AI-assisted source audit (Phase 11).
 
 ---
 
@@ -171,3 +171,26 @@ The validator checks structure and consistency only. **It cannot judge whether a
 - Owner and scholar confirm the editions (TAFSIR_SOURCES.md §3, blocker B-03), the honorifics and the glossary.
 - Owner approves CONTENT_GUIDELINES.md, this workflow and the checklist.
 - The pilot Surahs are chosen by the owner. This document does not choose them.
+
+## 13. Phase 11: AI-assisted source audit (2026-12-18)
+
+Phase 11 compared every drafted claim with the cached digital Tafsir text it cites. It is a **preparation step for the human reviewers**, not one of the review steps above. Three things stay separate:
+
+| Concept | Question it answers | Who can complete it | Where it is recorded |
+|---------|---------------------|---------------------|----------------------|
+| **A. Source verification** | Does the cited Tafsir passage support the claim? | Phase 11 did an **AI-assisted** check against the cached digital copies. The workflow still needs a human source checker (§4 step 2) working from the selected edition | AI audit: `content/audit/claims/NNN.json`, `reports/audit/NNN.md`. Human check: `verification.history` (`source_checker`) |
+| **B. Technical validation** | Is the data structurally sound? | Automated: `validate_content.dart`, `content_audit.dart --check`, `verse_overlap.dart` | Script output, tests |
+| **C. Religious approval** | Is the interpretation correct and fit to publish? | **Only a qualified human scholar** | `verification.history` (`scholar`), approval fields |
+
+Rules:
+- An AI audit result of `verified` means "supporting text was found in the cached copy". It never sets a status, never fills a review field and never counts as the source-check step.
+- **No Surah was moved to `under_review`.** That state must match the latest `verification.history` entry (`STATUS_HISTORY_MISMATCH`), and a history entry needs a real reviewer ID. No reviewer is appointed (B-01), so writing one would fabricate a review. A Surah moves to `under_review` when the scholar or source checker actually starts, with their own history entry.
+- Corrections made during the audit are logged with the original text (`CONTENT_CORRECTIONS_LOG.md`, git history), and `contentVersion` was raised once per changed Surah.
+- The reviewer starts from `SCHOLAR_REVIEW_PACKAGE.md`, then for each Surah reads `reports/audit/NNN.md` next to the actual book. AI evidence notes are pointers, not proof.
+
+Commands:
+```
+dart run tool/research/audit_packet.dart <surah> 700 2500   # claims next to the cited Tafsir text (needs the cache)
+dart run tool/research/verse_overlap.dart 4 [surah…]        # Arabic text that repeats Quranic wording (needs the cache)
+dart run scripts/content_audit.dart [--check|--stats]       # audit records → matrix, claim audit, corrections log
+```

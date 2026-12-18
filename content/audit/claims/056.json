@@ -1,0 +1,586 @@
+{
+  "surah": 56,
+  "auditDate": "2026-12-18",
+  "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
+  "contentVersionAudited": 1,
+  "contentVersionAfter": 2,
+  "claims": [
+    {
+      "claimId": "056-overview",
+      "section": "overview",
+      "original": {
+        "type": null,
+        "nature": null,
+        "flags": [],
+        "verses": null,
+        "title": null,
+        "text": {
+          "ar": "سورة الواقعة سورة مكية. تذكر الواقعة وأصناف الناس الثلاثة: السابقين وأصحاب اليمين وأصحاب الشمال، وتستدل بخلق الإنسان والزرع والماء والنار، وتقسم على كرم القرآن، وتختم بحال المحتضر والأمر بالتسبيح. ولم تُحوَّل أوصاف الجنة إلى توجيهات. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "en": "Al-Waqi'ah is a Makkan Surah. It describes the Event and the three groups of people: the foremost, the companions of the right and the companions of the left. It argues from the creation of humans, crops, water and fire, swears to the nobility of the Qur'an, and closes with the dying soul and the command to glorify Allah. Descriptions of Paradise are not turned into instructions. The selected teachings are not a complete list."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "56:10",
+          "location": "QuranEnc arabic_mokhtasar, entry 56:10",
+          "result": "partially_verified",
+          "evidence": "Those foremost in good deeds in this world are foremost in entering Paradise."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "56:10",
+          "location": "Quran.com ar-tafsir-muyassar, entry 56:10",
+          "result": "partially_verified",
+          "evidence": "Foremost to good deeds here, foremost to ranks there; they are the near ones in gardens of bliss."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "56:10",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 56:10",
+          "result": "partially_verified",
+          "evidence": "Foremost in this world to good deeds are foremost in the Hereafter to enter the gardens."
+        },
+        {
+          "index": 3,
+          "sourceId": "mukhtasar",
+          "cited": "56:62",
+          "location": "QuranEnc arabic_mokhtasar, entry 56:62",
+          "result": "partially_verified",
+          "evidence": "You know how We first created you; will you not reflect that He can resurrect you?"
+        },
+        {
+          "index": 4,
+          "sourceId": "muyassar",
+          "cited": "56:62",
+          "location": "Quran.com ar-tafsir-muyassar, entry 56:62",
+          "result": "partially_verified",
+          "evidence": "You know Allah created you from nothing; why not remember His power to create you again?"
+        },
+        {
+          "index": 5,
+          "sourceId": "saadi",
+          "cited": "56:62",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 56:62",
+          "result": "partially_verified",
+          "evidence": "Allah refers them to the first creation as proof of the second."
+        },
+        {
+          "index": 6,
+          "sourceId": "mukhtasar",
+          "cited": "56:74",
+          "location": "QuranEnc arabic_mokhtasar, entry 56:74",
+          "result": "partially_verified",
+          "evidence": "Declare your Lord, the Most Great, above what does not befit Him, O Messenger."
+        },
+        {
+          "index": 7,
+          "sourceId": "muyassar",
+          "cited": "56:74",
+          "location": "Quran.com ar-tafsir-muyassar, entry 56:74",
+          "result": "partially_verified",
+          "evidence": "Declare your Lord transcendent, perfect in names and attributes."
+        },
+        {
+          "index": 8,
+          "sourceId": "saadi",
+          "cited": "56:74",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 56:74",
+          "result": "partially_verified",
+          "evidence": "Command to glorify and praise Him with heart, tongue and limbs; He deserves thanks, remembrance and obedience."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "56:1",
+          "finding": "When the Resurrection occurs."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "56:7-9",
+          "finding": "Three groups that Day: companions of the right and of the left."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "56:63-64",
+          "finding": "Who makes the sown seed grow?"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "56:71-72",
+          "finding": "The fire you kindle and the tree it comes from."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "56:77",
+          "finding": "The recited Quran is noble."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "56:83",
+          "finding": "When the soul reaches the throat."
+        },
+        {
+          "sourceId": "mukhtasar",
+          "entry": "56:96",
+          "finding": "Glorify the name of your Lord, the Most Great."
+        }
+      ],
+      "classification": {
+        "result": "not_applicable",
+        "note": ""
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "reference_fixed",
+        "problem": "The Event, the companions of the right and left, crops, fire, the oath on the Quran and the dying soul had no cited entry. Also: Removed an internal drafting note (\"not turned into instructions/commands\") from the user-facing overview (CONTENT_GUIDELINES §15.7).",
+        "evidence": "al-Mukhtasar 56:1, 56:7-9, 56:63-64, 56:71-72, 56:77, 56:83 cover them.",
+        "changedFields": [
+          "references (added 56:1, 56:7-9, 56:63-64, 56:71-72, 56:77, 56:83)",
+          "overview.text"
+        ],
+        "after": {
+          "type": null,
+          "verses": null,
+          "title": null,
+          "text": {
+            "ar": "سورة الواقعة سورة مكية. تذكر الواقعة وأصناف الناس الثلاثة: السابقين وأصحاب اليمين وأصحاب الشمال، وتستدل بخلق الإنسان والزرع والماء والنار، وتقسم على كرم القرآن، وتختم بحال المحتضر والأمر بالتسبيح. والتعاليم المختارة ليست حصرًا لما في السورة.",
+            "en": "Al-Waqi'ah is a Makkan Surah. It describes the Event and the three groups of people: the foremost, the companions of the right and the companions of the left. It argues from the creation of humans, crops, water and fire, swears to the nobility of the Qur'an, and closes with the dying soul and the command to glorify Allah. The selected teachings are not a complete list."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": "Water is supported by 56:70 entries cited in 056-c02. Overview has no verification.notes field."
+    },
+    {
+      "claimId": "056-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "74",
+        "title": {
+          "ar": "تسبيح الرب العظيم",
+          "en": "Glorifying one's Lord, the Most Great"
+        },
+        "text": {
+          "ar": "أُمر النبي ﷺ أن ينزه ربه العظيم عما لا يليق به، وقال السعدي: واحمده بقلبك ولسانك وجوارحك.",
+          "en": "The Prophet ﷺ is commanded to declare his Lord, the Most Great, above all that is unfitting. al-Sa'di: and to praise Him with heart, tongue and limbs."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "56:74",
+          "location": "QuranEnc arabic_mokhtasar, entry 56:74",
+          "result": "verified",
+          "evidence": "Declare your Lord, the Most Great, above what does not befit Him, O Messenger."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "56:74",
+          "location": "Quran.com ar-tafsir-muyassar, entry 56:74",
+          "result": "verified",
+          "evidence": "Declare your Lord transcendent, perfect in names and attributes."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "56:74",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 56:74",
+          "result": "verified",
+          "evidence": "Command to glorify and praise Him with heart, tongue and limbs; He deserves thanks, remembrance and obedience."
+        }
+      ],
+      "additionalSourcesChecked": [
+        {
+          "sourceId": "mukhtasar",
+          "entry": "56:96",
+          "finding": "Same command repeated at the end of the Surah."
+        }
+      ],
+      "classification": {
+        "result": "correct",
+        "note": "Imperative to the Prophet; stated; derived for others."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "056-overview"
+        ],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "056-c02",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "70",
+        "title": {
+          "ar": "شكر الله على الماء العذب",
+          "en": "Thanking Allah for fresh water"
+        },
+        "text": {
+          "ar": "لو شاء الله لجعل الماء ملحًا لا يُنتفع به، وعوتب الناس على ترك شكره على إنزاله عذبًا.",
+          "en": "Had Allah willed, He would have made the water too salty to use; people are rebuked for not thanking Him for sending it down fresh."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "56:70",
+          "location": "QuranEnc arabic_mokhtasar, entry 56:70",
+          "result": "verified",
+          "evidence": "Had We willed We would make the water very salty; why do you not thank Allah for sending it fresh?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "56:70",
+          "location": "Quran.com ar-tafsir-muyassar, entry 56:70",
+          "result": "verified",
+          "evidence": "Very salty water useless for drinking and farming; why do you not thank your Lord?"
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "56:70",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 56:70",
+          "result": "verified",
+          "evidence": "He could have made it salty and useless; why not thank Allah for His favour?"
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Rhetorical question; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "056-c03",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "10",
+        "title": {
+          "ar": "المسابقة إلى الخيرات",
+          "en": "Racing to good deeds"
+        },
+        "text": {
+          "ar": "السابقون إلى الخيرات في الدنيا هم السابقون إلى الجنة في الآخرة.",
+          "en": "Those foremost in good deeds in this world are foremost in entering Paradise in the next."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "56:10",
+          "location": "QuranEnc arabic_mokhtasar, entry 56:10",
+          "result": "verified",
+          "evidence": "Those foremost in good deeds in this world are foremost in entering Paradise."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "56:10",
+          "location": "Quran.com ar-tafsir-muyassar, entry 56:10",
+          "result": "verified",
+          "evidence": "Foremost to good deeds here, foremost to ranks there; they are the near ones in gardens of bliss."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "56:10",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 56:10",
+          "result": "verified",
+          "evidence": "Foremost in this world to good deeds are foremost in the Hereafter to enter the gardens."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Statement; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "overlap",
+        "with": [
+          "056-overview"
+        ],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "056-c04",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "62",
+        "title": {
+          "ar": "الاعتبار بالنشأة الأولى",
+          "en": "Reflecting on the first creation"
+        },
+        "text": {
+          "ar": "علم الناس النشأة الأولى، وعوتبوا على ترك الاعتبار بأن القادر على ابتداء خلقهم قادر على إعادتهم.",
+          "en": "People know how they were first created; they are rebuked for not reflecting that the One who began their creation can bring them back."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "56:62",
+          "location": "QuranEnc arabic_mokhtasar, entry 56:62",
+          "result": "verified",
+          "evidence": "You know how We first created you; will you not reflect that He can resurrect you?"
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "56:62",
+          "location": "Quran.com ar-tafsir-muyassar, entry 56:62",
+          "result": "verified",
+          "evidence": "You know Allah created you from nothing; why not remember His power to create you again?"
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "56:62",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 56:62",
+          "result": "verified",
+          "evidence": "Allah refers them to the first creation as proof of the second."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Rhetorical question; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "056-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": null,
+        "flags": [],
+        "verses": "82",
+        "title": {
+          "ar": "التحذير من نسبة النعمة إلى غير الله",
+          "en": "Warning against attributing Allah's favour to others"
+        },
+        "text": {
+          "ar": "عوتب الناس على جعل شكرهم للنعمة تكذيبًا، قال المختصر والسعدي: ينسبون المطر إلى الأنواء، وقال الميسر: فيه إنكار على من يتهاون بأمر القرآن.",
+          "en": "People are rebuked for making denial their thanks for His provision. al-Mukhtasar and al-Sa'di: they attribute rain to the stars; al-Muyassar: it rebukes those who take the Qur'an lightly."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "56:82",
+          "location": "QuranEnc arabic_mokhtasar, entry 56:82",
+          "result": "verified",
+          "evidence": "You make your thanks for provision denial, attributing rain to the stars."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "56:82",
+          "location": "Quran.com ar-tafsir-muyassar, entry 56:82",
+          "result": "verified",
+          "evidence": "You make your thanks denial and disbelief; a rebuke of those who take the Quran lightly."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "56:82",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 56:82",
+          "result": "verified",
+          "evidence": "Meeting Allah's provision with denial, saying rain came from such a star, attributing the favour to other than its Giver."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Rebuke; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": "Differing readings attributed."
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": ""
+    },
+    {
+      "claimId": "056-p02",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "46",
+        "title": {
+          "ar": "التحذير من الإصرار على الذنوب العظيمة",
+          "en": "Warning against persisting in grave sins without repentance"
+        },
+        "text": {
+          "ar": "وُصف أصحاب الشمال بالإصرار على الكفر والحنث العظيم، وقال الميسر والسعدي: ولا ينوون التوبة ولا يندمون.",
+          "en": "The companions of the left are described as persisting in disbelief and grave sin. al-Muyassar and al-Sa'di: with no intention of repenting and no remorse."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "56:46",
+          "location": "QuranEnc arabic_mokhtasar, entry 56:46",
+          "result": "verified",
+          "evidence": "They persisted in disbelief and idol worship."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "56:46",
+          "location": "Quran.com ar-tafsir-muyassar, entry 56:46",
+          "result": "partially_verified",
+          "evidence": "Persisted in disbelief, shirk and sin with no intention to repent; says nothing about remorse."
+        },
+        {
+          "index": 2,
+          "sourceId": "saadi",
+          "cited": "56:46",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 56:46",
+          "result": "verified",
+          "evidence": "They committed major sins without repenting or feeling remorse."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Description; derived."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "partially_verified",
+      "correction": {
+        "action": "edited",
+        "problem": "\"No remorse\" was attributed to al-Muyassar as well, but only al-Sa'di says it.",
+        "evidence": "al-Muyassar 56:46: no intention of repenting; al-Sa'di 56:46: no repentance and no remorse.",
+        "changedFields": [
+          "explanation"
+        ],
+        "after": {
+          "type": "derived_warning",
+          "verses": "46",
+          "title": {
+            "ar": "التحذير من الإصرار على الذنوب العظيمة",
+            "en": "Warning against persisting in grave sins without repentance"
+          },
+          "text": {
+            "ar": "وُصف أصحاب الشمال بالإصرار على الكفر والذنب العظيم، وقال الميسر: ولا ينوون التوبة، وقال السعدي: لا يتوبون ولا يندمون.",
+            "en": "The companions of the left are described as persisting in disbelief and grave sin. al-Muyassar: with no intention of repenting; al-Sa'di: without repenting or feeling remorse."
+          }
+        }
+      },
+      "scholarQuestion": null,
+      "notes": ""
+    }
+  ],
+  "surahFindings": {
+    "overviewOmissions": "Most overview themes were uncited; references added.",
+    "sourceDifferences": [
+      {
+        "verses": "56:82",
+        "sources": [
+          "mukhtasar",
+          "saadi",
+          "muyassar"
+        ],
+        "difference": "Attributing rain to the stars (al-Mukhtasar, al-Sa'di) vs taking the Quran lightly (al-Muyassar).",
+        "material": false
+      }
+    ],
+    "openQuestions": []
+  }
+}
