@@ -200,3 +200,22 @@ Map<String, Object?> metadata({
 };
 
 String enc(Object? json) => jsonEncode(json);
+
+/// A pending Surah: index metadata only, no religious text (Phase 6 rule).
+/// Since Batch 10.11 no bundled Surah is pending, so tests use this fixture.
+Map<String, Object?> pendingSurah({int number = 1}) =>
+    surah(number: number, status: 'placeholder', commands: [], prohibitions: [])
+      ..['contentStatus'] = 'pending'
+      ..['overview'] = {
+        'text': {'so': null, 'ar': null, 'en': null},
+        'references': <Object>[],
+      };
+
+/// Index fixture that also carries `contentStatus`.
+Map<String, Object?> indexWithStatus(List<Map<String, Object?>> surahs) => {
+  'schemaVersion': 1,
+  'surahs': [
+    for (final s in surahs)
+      {...indexEntry(s), 'contentStatus': s['contentStatus'] ?? 'available'},
+  ],
+};

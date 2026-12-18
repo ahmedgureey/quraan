@@ -10,26 +10,626 @@
   "revelation": "makki",
   "ayahCount": 7,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Maacuun waa suurad Makki ah. Waxay sharraxaysaa kan beeniya abaalgudka: kan agoonta si qallafsan uga riixa xaqiisa, oo aan ku boorrin quudinta miskiinka. Waxay digniin u jeedinaysaa tukadayaasha salaaddooda ka halmaama, kuwa is-tusaya, iyo kuwa diida inay dadka ku caawiyaan alaab yar oo aan dhib lahayn. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الماعون سورة مكية. تصف المكذب بالجزاء الذي يدفع اليتيم بعنف ولا يحض على إطعام المسكين، وتتوعد المصلين الساهين عن صلاتهم، والذين يراؤون، ويمنعون إعانة الناس بما لا ضرر في بذله. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Ma'un is a Makkan Surah. It describes the one who denies the Recompense: he roughly pushes the orphan away and does not urge feeding the poor. It threatens those who pray yet are heedless of their prayer, those who show off, and those who refuse people small help that costs them nothing. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 107,
+        "verses": {
+          "from": 1,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/107 (verses 107:1-3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 107,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/107:1/tafsirs/ar-tafsir-muyassar (verse 107:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 107,
+        "verses": {
+          "from": 1,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/107:1/tafsirs/ar-tafseer-al-saddi (verses 107:1-3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 107,
+        "verses": {
+          "from": 4,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/107 (verses 107:4-7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 107,
+        "verses": {
+          "from": 4,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/107:4/tafsirs/ar-tafsir-muyassar (verse 107:4; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 107,
+        "verses": {
+          "from": 4,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/107:4/tafsirs/ar-tafseer-al-saddi (verses 107:4-7; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "107-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ilaalinta salaadda iyo ikhlaaska camallada oo dhan",
+        "ar": "المحافظة على الصلاة والإخلاص في الأعمال",
+        "en": "Guarding the prayer and sincerity in all deeds"
+      },
+      "explanation": {
+        "so": "Marka laga soo qaado digniinta, al-Sacdi wuxuu sheegay in suuraddu ku boorrinayso ilaalinta salaadda iyo ikhlaaska dhammaan camallada. al-Muyassar: kuwa la canaanay cibaadada Rabbigood si wanaagsan uma aysan gudan, abuurkiisana uma samafalin.",
+        "ar": "قال السعدي: في هذه السورة الحث على مراعاة الصلاة والمحافظة عليها، وعلى الإخلاص في جميع الأعمال، وقال الميسر: المذمومون لا هم أحسنوا عبادة ربهم، ولا هم أحسنوا إلى خلقه.",
+        "en": "From the warnings, al-Sa'di says the Surah urges guarding the prayer and sincerity in all deeds. al-Muyassar: those censured neither worshipped their Lord well nor did good to His creation."
+      },
+      "verses": [
+        {
+          "from": 4,
+          "to": 7
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 107,
+          "verses": {
+            "from": 4,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/107 (verses 107:4-6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 107,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/107:7/tafsirs/ar-tafsir-muyassar (verse 107:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 107,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/107:7/tafsirs/ar-tafseer-al-saddi (verse 107:7; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — al-Saʿdi's summary of the Surah's lessons (107:7 entry)."
+      }
+    },
+    {
+      "id": "107-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Sharfidda agoonta, quudinta miskiinka iyo amaahinta alaabta yar",
+        "ar": "إكرام اليتيم وإطعام المسكين وبذل الماعون",
+        "en": "Honouring the orphan, feeding the poor and lending small things"
+      },
+      "explanation": {
+        "so": "al-Sacdi: suuraddu waxay ku boorrinaysaa sharfidda agoonta iyo miskiinka, isu boorrinta quudintooda, iyo samafalka iyo bixinta waxyaabaha fudud sida amaahinta weelka, baaldiga iyo kitaabka.",
+        "ar": "قال السعدي: في السورة الحث على إكرام اليتيم والمساكين والتحضيض على ذلك، والحث على فعل المعروف وبذل الأموال الخفيفة كعارية الإناء والدلو والكتاب.",
+        "en": "al-Sa'di: the Surah urges honouring the orphan and the poor and encouraging others to do so, and doing kindness by giving light things, such as lending a vessel, a bucket or a book."
+      },
+      "verses": [
+        {
+          "from": 2,
+          "to": 3
+        },
+        {
+          "from": 7,
+          "to": 7
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 107,
+          "verses": {
+            "from": 2,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/107 (verses 107:2-3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 107,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/107 (verse 107:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 107,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/107:2/tafsirs/ar-tafsir-muyassar (verse 107:2; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 107,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/107:7/tafsirs/ar-tafsir-muyassar (verse 107:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 107,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/107:7/tafsirs/ar-tafseer-al-saddi (verse 107:7; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — al-Saʿdi's summary (107:7 entry)."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "107-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: riixidda agoonta iyo ka tagidda quudinta miskiinka",
+        "ar": "التحذير من دعّ اليتيم وترك الحض على إطعام المسكين",
+        "en": "Warning against pushing away the orphan and neglecting the poor"
+      },
+      "explanation": {
+        "so": "Kan beeniya abaalgudka wuxuu agoonta si qallafsan uga riixaa xaqiisa qalbi adayg darteed, kuma boorriyo quudinta miskiinka, sidaas darteedna naftiisu ma quudiso. al-Sacdi: ma naxariisto, maxaa yeelay ajar ma rajeeyo, ciqaabna kama cabsado.",
+        "ar": "المكذب بالجزاء يدفع اليتيم بعنف عن حقه لقسوة قلبه، ولا يحض على إطعام المسكين، فمن باب أولى لا يطعمه بنفسه، وقال السعدي: لا يرحمه لأنه لا يرجو ثوابًا ولا يخشى عقابًا.",
+        "en": "The one who denies the Recompense roughly pushes the orphan from his right out of hardness of heart, and does not urge feeding the poor, let alone feed them himself. al-Sa'di: he shows no mercy because he neither hopes for reward nor fears punishment."
+      },
+      "verses": [
+        {
+          "from": 1,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 107,
+          "verses": {
+            "from": 1,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/107 (verses 107:1-3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 107,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/107:1/tafsirs/ar-tafsir-muyassar (verse 107:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 107,
+          "verses": {
+            "from": 1,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/107:1/tafsirs/ar-tafseer-al-saddi (verses 107:1-3; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning."
+      }
+    },
+    {
+      "id": "107-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: ka halmaanka salaadda iyo dayacaadda waqtigeeda",
+        "ar": "التحذير من السهو عن الصلاة وتضييعها",
+        "en": "Warning against heedlessness of the prayer and neglecting it"
+      },
+      "explanation": {
+        "so": "Halaag iyo cadaab ayaa u sugan tukadayaasha salaaddooda ka halmaama, oo aan dan ka lahayn ilaa waqtigeedu ka dhaafo. al-Sacdi: waa kuwa dayaca, waqtigeeda ka taga, rukunnadeedana dhaafa; tani way ka duwan tahay halmaanka salaadda dhexdeeda, kaas oo qof walba ku dhaca.",
+        "ar": "الوعيد للمصلين الذين هم عن صلاتهم لاهون لا يبالون بها حتى يخرج وقتها، وقال السعدي: مضيعون لها تاركون لوقتها مفوتون لأركانها، وأما السهو في الصلاة فيقع من كل أحد.",
+        "en": "A threat is made against those who pray yet are heedless of their prayer, not caring about it until its time passes. al-Sa'di: they neglect it, miss its time and skip its pillars; this differs from forgetfulness within the prayer, which happens to everyone."
+      },
+      "verses": [
+        {
+          "from": 4,
+          "to": 5
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 107,
+          "verses": {
+            "from": 4,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/107 (verses 107:4-5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 107,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/107:4/tafsirs/ar-tafsir-muyassar (verse 107:4; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 107,
+          "verses": {
+            "from": 4,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/107:4/tafsirs/ar-tafseer-al-saddi (verses 107:4-5; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. No ruling on delaying or missing a prayer is drafted. al-Muyassar's 107:4 block covers 4–5."
+      }
+    },
+    {
+      "id": "107-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: is-tusidda (riyaa') ee camallada",
+        "ar": "التحذير من الرياء",
+        "en": "Warning against doing deeds for show"
+      },
+      "explanation": {
+        "so": "Waxaa la canaanay kuwa salaaddooda iyo camalladooda u sameeya inay dadka tusaan, oo aan ikhlaas Alle ugu samayn.",
+        "ar": "ذُمّ الذين يراؤون بصلاتهم وأعمالهم، لا يخلصون العمل لله.",
+        "en": "Those who pray and do their deeds to be seen by people, not sincerely for Allah, are censured."
+      },
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 107,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/107 (verse 107:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 107,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/107:6/tafsirs/ar-tafsir-muyassar (verse 107:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 107,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/107:6/tafsirs/ar-tafseer-al-saddi (verse 107:6; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning."
+      }
+    },
+    {
+      "id": "107-p04",
+      "order": 4,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: diidmada caawimaad yar oo aan dhib lahayn",
+        "ar": "التحذير من منع الماعون",
+        "en": "Warning against refusing small, harmless help"
+      },
+      "explanation": {
+        "so": "Waxaa la canaanay kuwa diida inay dadka ku caawiyaan wax aan dhib ku keenayn, sida amaahinta weelka. al-Sacdi: haddii ay wax yar diidaan xirsi darteed, sidee bay wax ka badan u bixin lahaayeen?",
+        "ar": "ذُمّ الذين يمنعون إعانة غيرهم بما لا ضرر في بذله كإعارة الآنية، وقال السعدي: لشدة حرصهم يمنعون الماعون، فكيف بما هو أكثر منه؟",
+        "en": "Those who refuse others help that costs them nothing, such as lending a vessel, are censured. al-Sa'di: in their greed they refuse even this; how much more what is greater?"
+      },
+      "verses": [
+        {
+          "from": 7,
+          "to": 7
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 107,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/107 (verse 107:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 107,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/107:7/tafsirs/ar-tafsir-muyassar (verse 107:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 107,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/107:7/tafsirs/ar-tafseer-al-saddi (verse 107:7; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

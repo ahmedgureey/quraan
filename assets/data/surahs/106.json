@@ -10,26 +10,204 @@
   "revelation": "makki",
   "ayahCount": 4,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Quraysh waa suurad Makki ah. Waxay xusaysaa nimcada Alle ee Quraysh: amnigooda iyo socdaalladooda ganacsi ee jiilaalka iyo xagaaga, waxayna ugu baaqaysaa inay caabudaan Rabbiga Gurigan oo keliya, kan gaajada ka quudiyey, cabsidana ka nabadgeliyey. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة قريش سورة مكية. تذكر نعمة الله على قريش في أمنهم وانتظام رحلتيهم في الشتاء والصيف، وتدعوهم إلى عبادة رب هذا البيت وحده، الذي أطعمهم من جوع وآمنهم من خوف. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Quraysh is a Makkan Surah. It recalls Allah's favour to Quraysh in their security and their regular winter and summer trade journeys, and calls them to worship the Lord of this House alone, who fed them against hunger and made them safe from fear. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 106,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/106 (verse 106:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 106,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/106:1/tafsirs/ar-tafsir-muyassar (verse 106:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 106,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/106:1/tafsirs/ar-tafseer-al-saddi (verse 106:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 106,
+        "verses": {
+          "from": 3,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/106 (verses 106:3-4; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 106,
+        "verses": {
+          "from": 3,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/106:3/tafsirs/ar-tafsir-muyassar (verses 106:3-4; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 106,
+        "verses": {
+          "from": 3,
+          "to": 4
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/106:3/tafsirs/ar-tafseer-al-saddi (verses 106:3-4; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
+  "commands": [
+    {
+      "id": "106-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ku mahadnaqidda nimcada rizqiga iyo amniga adigoo Alle keligiis caabudaya",
+        "ar": "شكر نعمة الرزق والأمن بعبادة الله وحده",
+        "en": "Thanking Allah for provision and security by worshipping Him alone"
+      },
+      "explanation": {
+        "so": "Quraysh waxaa lagu amray inay caabudaan Alle keligiis, Rabbiga Gurigan xurmaysan, oo aanay cidna la wadaajin, maxaa yeelay wuxuu ka quudiyey gaajo, kana nabadgeliyey cabsi. al-Sacdi: rizqi ballaadhan iyo amni waa nimcooyinka adduunka ugu waaweyn ee waajibiya shukriga Alle.",
+        "ar": "أُمرت قريش أن تعبد الله وحده رب هذا البيت ولا تشرك به أحدًا، لأنه أطعمهم من جوع وآمنهم من خوف، وقال السعدي: رغد الرزق والأمن من المخاوف من أكبر النعم الدنيوية الموجبة لشكر الله.",
+        "en": "Quraysh are told to worship Allah alone, the Lord of this sacred House, without partners, because He fed them against hunger and made them safe from fear. al-Sa'di: ample provision and safety are among the greatest worldly favours, and they call for gratitude to Allah."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 4
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 106,
+          "verses": {
+            "from": 3,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/106 (verses 106:3-4; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 106,
+          "verses": {
+            "from": 3,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/106:3/tafsirs/ar-tafsir-muyassar (verses 106:3-4; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 106,
+          "verses": {
+            "from": 3,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/106:3/tafsirs/ar-tafseer-al-saddi (verses 106:3-4; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — the imperative (jussive) is addressed to Quraysh; the lesson of gratitude for provision and security is al-Saʿdi's."
+      }
+    }
+  ],
   "prohibitions": [],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

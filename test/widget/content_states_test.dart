@@ -53,11 +53,26 @@ void main() {
     tester,
   ) async {
     // Pending files hold no religious text, so even release gating opens them.
-    await launchApp(tester, prefs: _en, allowsUnverified: false);
-    await openSurah(tester, 101); // Al-Qari'ah: still pending after Batch 10.10
+    // No bundled Surah is pending since Batch 10.11, so use a fixture.
+    final p = pendingSurah();
+    await launchApp(
+      tester,
+      prefs: _en,
+      allowsUnverified: false,
+      repository: JsonSurahRepository(
+        service: LocalJsonService(
+          bundle: FakeBundle({
+            'assets/data/metadata.json': enc(metadata()),
+            'assets/data/surah_index.json': enc(indexWithStatus([p])),
+            'assets/data/surahs/001.json': enc(p),
+          }),
+        ),
+        allowsUnverified: false,
+      ),
+    );
+    await openSurah(tester, 1);
     expect(find.byType(ErrorView), findsNothing);
-    expect(find.text("Al-Qari'ah"), findsWidgets);
-    expect(find.text('القارعة'), findsOneWidget);
+    expect(find.text('Name 1'), findsWidgets);
     expect(find.textContaining('is being prepared'), findsOneWidget);
     // Each of the three sections says "In preparation", never "no items".
     for (final key in ['overview', 'commands', 'prohibitions']) {

@@ -8,11 +8,11 @@
 
 | Measure | Value |
 |---------|-------|
-| Surahs with drafted content | 102 / 114 |
+| Surahs with drafted content | 114 / 114 |
 | Surahs religiously verified | 0 / 114 |
-| Drafted Surahs with a research document | 102 / 102 |
-| Commands and guidance (drafted) | 472 |
-| Prohibitions and warnings (drafted) | 375 |
+| Drafted Surahs with a research document | 114 / 114 |
+| Commands and guidance (drafted) | 484 |
+| Prohibitions and warnings (drafted) | 388 |
 | Files failing development validation | 0 |
 
 ## Batches (Phase 10)
@@ -29,7 +29,7 @@
 | 10.8 | 071–080 | 10/10 | drafted, not reviewed |
 | 10.9 | 081–090 | 10/10 | drafted, not reviewed |
 | 10.10 | 091–100 | 10/10 | drafted, not reviewed |
-| 10.11 | 101–114 | 2/14 | pilot Surahs only / partial |
+| 10.11 | 101–114 | 14/14 | drafted, not reviewed |
 
 Batches are processed only when the owner authorizes them, one Surah at a time.
 
@@ -139,17 +139,17 @@ Columns: Research · Overview (status, languages) · Cmd = commands and guidance
 | 98 | Al-Bayyinah / Al-Bayyinah | 10.10 | Draft research | draft (3 lang.) | 2 | 1 | 18 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; 1 open scholar question (content/research/098-al-bayyinah.md §6) | 1 |
 | 99 | Az-Zalzalah / Az-Zalzalah | 10.10 | Draft research | draft (3 lang.) | 2 | 1 | 18 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 4 headers missing; al-Saʿdi 7–8 same text | 1 |
 | 100 | Al-Caadiyaat / Al-'Adiyat | 10.10 | Draft research | draft (3 lang.) | 1 | 1 | 14 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 2 headers missing | 1 |
-| 101 | Al-Qaaricah / Al-Qari'ah | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 102 | At-Takaathur / At-Takathur | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 101 | Al-Qaaricah / Al-Qari'ah | 10.11 | Draft research | draft (3 lang.) | 1 | 1 | 12 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 2 headers missing | 1 |
+| 102 | At-Takaathur / At-Takathur | 10.11 | Draft research | draft (3 lang.) | 1 | 1 | 14 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 3 headers missing; al-Saʿdi 3–5 one entry | 1 |
 | 103 | Al-Casr / Al-'Asr | 10.11 | Draft research | draft (3 lang.) | 4 | 1 | 19 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Phase 9 pilot: 4 open scholar questions (content/pilot/103-al-asr.md §5) | 1 |
-| 104 | Al-Humazah / Al-Humazah | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 105 | Al-Fiil / Al-Fil | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 106 | Quraysh / Quraysh | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 107 | Al-Maacuun / Al-Ma'un | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 108 | Al-Kawthar / Al-Kawthar | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 109 | Al-Kaafiruun / Al-Kafirun | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 110 | An-Nasr / An-Nasr | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 111 | Al-Masad / Al-Masad | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 104 | Al-Humazah / Al-Humazah | 10.11 | Draft research | draft (3 lang.) | 0 | 2 | 12 traceable, not source-checked | ✅ (1 warn.) | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; commands empty, not declared (EMPTY_SECTION_UNDECLARED); 1 open scholar question (content/research/104-al-humazah.md §6) | 1 |
+| 105 | Al-Fiil / Al-Fil | 10.11 | Draft research | draft (3 lang.) | 1 | 1 | 18 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; narrative not turned into a command; 1 open scholar question (content/research/105-al-fil.md §6) | 1 |
+| 106 | Quraysh / Quraysh | 10.11 | Draft research | draft (3 lang.) | 1 | 0 | 9 traceable, not source-checked | ✅ (1 warn.) | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; prohibitions empty, not declared (EMPTY_SECTION_UNDECLARED); 1 open scholar question (content/research/106-quraysh.md §6) | 1 |
+| 107 | Al-Maacuun / Al-Ma'un | 10.11 | Draft research | draft (3 lang.) | 2 | 4 | 26 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; c01, c02 from al-Saʿdi's summary of the Surah; 1 open scholar question (content/research/107-al-maun.md §6) | 1 |
+| 108 | Al-Kawthar / Al-Kawthar | 10.11 | Draft research | draft (3 lang.) | 1 | 1 | 15 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; c01 addressed to the Prophet ﷺ; no ruling on sacrifice; 1 open scholar question (content/research/108-al-kawthar.md §6) | 1 |
+| 109 | Al-Kaafiruun / Al-Kafirun | 10.11 | Draft research | draft (3 lang.) | 1 | 0 | 15 traceable, not source-checked | ✅ (1 warn.) | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; c01 context_sensitive (109:6); prohibitions empty, not declared (EMPTY_SECTION_UNDECLARED); 2 open scholar questions (content/research/109-al-kafirun.md §6); 1 flagged item(s) | 1 |
+| 110 | An-Nasr / An-Nasr | 10.11 | Draft research | draft (3 lang.) | 1 | 0 | 9 traceable, not source-checked | ✅ (1 warn.) | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; c01 context_sensitive (end of the Prophet's ﷺ mission); prohibitions empty, not declared (EMPTY_SECTION_UNDECLARED); 1 open scholar question (content/research/110-an-nasr.md §6); 1 flagged item(s) | 1 |
+| 111 | Al-Masad / Al-Masad | 10.11 | Draft research | draft (3 lang.) | 0 | 1 | 9 traceable, not source-checked | ✅ (1 warn.) | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; commands empty, not declared (EMPTY_SECTION_UNDECLARED); 1 open scholar question (content/research/111-al-masad.md §6) | 1 |
 | 112 | Al-Ikhlaas / Al-Ikhlas | 10.11 | Draft research | draft (3 lang.) | 2 | 2 | 17 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Phase 9 pilot: 4 open scholar questions (content/pilot/112-al-ikhlas.md §5) | 1 |
-| 113 | Al-Falaq / Al-Falaq | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 114 | An-Naas / An-Nas | 10.11 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 113 | Al-Falaq / Al-Falaq | 10.11 | Draft research | draft (3 lang.) | 1 | 1 | 12 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; c01 explicit, following pilot 112-c01 (open question); 2 open scholar questions (content/research/113-al-falaq.md §6) | 1 |
+| 114 | An-Naas / An-Nas | 10.11 | Draft research | draft (3 lang.) | 2 | 1 | 15 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Saʿdi one entry for the whole Surah; c01 explicit, following pilot 112-c01 (open question) | 1 |

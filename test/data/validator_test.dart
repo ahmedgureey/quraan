@@ -304,14 +304,12 @@ void main() {
       expect(r.surahCount, 114);
     });
 
-    test('fail production validation (pending and unverified drafts)', () {
+    test('fail production validation (unverified drafts)', () {
       final r = ContentValidator(prod).validate(load());
       expect(r.passed, isFalse);
-      for (final code in [
-        'CONTENT_PENDING',
-        'NOT_VERIFIED',
-        'SOURCE_EDITION',
-      ]) {
+      // Batch 10.11: every Surah is drafted, so none is pending any more.
+      expect(r.has('CONTENT_PENDING'), isFalse);
+      for (final code in ['NOT_VERIFIED', 'SOURCE_EDITION']) {
         expect(r.has(code), isTrue, reason: code);
       }
       // Phase 9: the four pilot drafts replaced all sample text.

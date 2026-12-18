@@ -10,26 +10,314 @@
   "revelation": "makki",
   "ayahCount": 8,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda At-Takaathur waa suurad Makki ah. Waxay canaanaysaa dadka uu ka mashquuliyey adeecidda Alle isku faanka hantida iyo carruurta ilaa ay qabuuraha gaadhaan, waxayna u sheegaysaa inay ogaan doonaan cawaaqibta, inay Naarta arki doonaan, iyo in Maalintaas la weydiin doono nimcooyinkii la siiyey. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة التكاثر سورة مكية. توبخ الناس على انشغالهم بالتفاخر بالأموال والأولاد عن طاعة الله حتى الموت، وتخبرهم أنهم سيعلمون العاقبة، وسيرون النار، ثم يُسألون عن النعيم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "At-Takathur is a Makkan Surah. It rebukes people for being distracted from obeying Allah by boasting of wealth and children until death, and tells them they will know the outcome, will see the Fire, and will be asked about the blessings they enjoyed. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 102,
+        "verses": {
+          "from": 1,
+          "to": 2
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/102 (verses 102:1-2; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 102,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/102:1/tafsirs/ar-tafsir-muyassar (verse 102:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 102,
+        "verses": {
+          "from": 1,
+          "to": 2
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/102:1/tafsirs/ar-tafseer-al-saddi (verses 102:1-2; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 102,
+        "verses": {
+          "from": 8,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/102 (verse 102:8; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 102,
+        "verses": {
+          "from": 5,
+          "to": 5
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/102:5/tafsirs/ar-tafsir-muyassar (verse 102:5; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 102,
+        "verses": {
+          "from": 8,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/102:8/tafsirs/ar-tafseer-al-saddi (verse 102:8; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "102-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Nimcooyinka waa lagu weydiin doonaa; ku shukri",
+        "ar": "السؤال عن النعيم وشكره",
+        "en": "Blessings will be asked about; be grateful for them"
+      },
+      "explanation": {
+        "so": "Maalinta Qiyaamaha Alle wuxuu dadka weydiin doonaa nimcooyinkii uu siiyey sida caafimaadka iyo hodantinimada. al-Sacdi: ma ku shukrideen oo xaqa Alle ma ku guteen, mise way ku kibreen oo dembi ayay ku kaashadeen?",
+        "ar": "يسأل الله الناس يوم القيامة عما أنعم به عليهم من الصحة والغنى وغيرهما، وقال السعدي: هل قاموا بشكره وأدوا حق الله فيه، أم اغتروا به واستعانوا به على معاصيه؟",
+        "en": "On the Day of Resurrection Allah will ask people about the blessings He gave them, such as health and wealth. al-Sa'di: did they thank Him and fulfil His right in them, or were they deluded and use them to disobey Him?"
+      },
+      "verses": [
+        {
+          "from": 8,
+          "to": 8
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 102,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/102 (verse 102:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 102,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/102:5/tafsirs/ar-tafsir-muyassar (verse 102:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 102,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/102:8/tafsirs/ar-tafseer-al-saddi (verse 102:8; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement about the Hereafter. al-Muyassar's 102:5 block covers 5–8."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "102-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: isku faanka hantida iyo carruurta oo laga mashquulo adeecidda Alle",
+        "ar": "التحذير من الانشغال بالتكاثر عن طاعة الله",
+        "en": "Warning against rivalry in wealth and children distracting from Allah"
+      },
+      "explanation": {
+        "so": "Isku faanka hantida iyo carruurta ayaa dadka ka mashquuliyey adeecidda Alle ilaa ay dhinteen oo qabuuraha galeen. Haddii ay hubaal u ogaan lahaayeen in loo soo bixin doono Alle oo lagu abaal marin doono, kuma mashquuleen. al-Sacdi: waxaa ku jira wax kasta oo lagu tartamo: hanti, carruur, taageerayaal, sharaf iyo kuwo kale.",
+        "ar": "شغل التفاخر بالأموال والأولاد الناس عن طاعة الله حتى ماتوا، ولو علموا يقينًا أنهم مبعوثون مجزيون لما انشغلوا به، وقال السعدي: يشمل كل ما يتكاثر به المتكاثرون من مال وولد وأنصار وجاه وغير ذلك.",
+        "en": "Boasting of wealth and children kept people from obeying Allah until they died; had they known with certainty that they would be raised and repaid, they would not have been distracted. al-Sa'di: it includes every kind of rivalry: wealth, children, supporters, status and more."
+      },
+      "verses": [
+        {
+          "from": 1,
+          "to": 5
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 102,
+          "verses": {
+            "from": 1,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/102 (verses 102:1-5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 102,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/102:1/tafsirs/ar-tafsir-muyassar (verse 102:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 102,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/102:5/tafsirs/ar-tafsir-muyassar (verse 102:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 102,
+          "verses": {
+            "from": 1,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/102:1/tafsirs/ar-tafseer-al-saddi (verses 102:1-3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 102,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/102:5/tafsirs/ar-tafseer-al-saddi (verse 102:5; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. al-Saʿdi 102:3–5 are one entry (102:4 not read separately). al-Saʿdi's point about the barzakh (102:2) is not drafted."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

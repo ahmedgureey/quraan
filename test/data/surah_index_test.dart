@@ -7,6 +7,7 @@ import 'package:hanuunkaquraanka/data/repositories/surah_repository.dart';
 import 'package:hanuunkaquraanka/data/services/local_json_service.dart';
 import 'package:hanuunkaquraanka/data/validators/surah_validator.dart';
 
+import 'fake_bundle.dart';
 import 'fixtures.dart';
 
 /// The complete 114-Surah index (Phase 6). Expected values below come from
@@ -147,54 +148,51 @@ void main() {
             expect(surah.prohibitions, isEmpty);
           }
         }
-        expect(
-          pending,
-          12,
-        ); // 114 minus 102 drafted (pilot + batches 10.1–10.10)
+        // Batch 10.11: all 114 drafted (pilot + batches 10.1–10.11).
+        expect(pending, 0);
       },
     );
 
-    test(
-      'only the drafted Surahs have content (pilot + batches 10.1–10.2)',
-      () {
-        final available = [
-          for (final s in index)
-            if (!s.isPending) s.number,
-        ];
-        expect(available, [for (var n = 1; n <= 100; n++) n, 103, 112]);
-      },
-    );
+    test('every Surah has draft content (pilot + batches 10.1–10.11)', () {
+      final available = [
+        for (final s in index)
+          if (!s.isPending) s.number,
+      ];
+      expect(available, [for (var n = 1; n <= 114; n++) n]);
+    });
 
     test('pending Surahs open even with release gating', () async {
+      // No bundled Surah is pending since Batch 10.11, so use a fixture.
+      final p = pendingSurah();
       final strict = JsonSurahRepository(
+        service: LocalJsonService(
+          bundle: FakeBundle({
+            'assets/data/metadata.json': enc(metadata()),
+            'assets/data/surah_index.json': enc(indexWithStatus([p])),
+            'assets/data/surahs/001.json': enc(p),
+          }),
+        ),
+        allowsUnverified: false,
+      );
+      expect((await strict.surah(1)).isPending, isTrue);
+      expect(await strict.isAvailable(1), isTrue);
+      final bundled = JsonSurahRepository(
         service: LocalJsonService(),
         allowsUnverified: false,
       );
-      expect((await strict.surah(114)).isPending, isTrue);
-      expect(await strict.isAvailable(114), isTrue);
-      expect(await strict.isAvailable(1), isFalse); // draft text is gated
+      expect(await bundled.isAvailable(114), isFalse); // draft text is gated
     });
   });
 
   group('validator rules for pending content', () {
     Map<String, Object?> pending({int number = 1}) =>
-        surah(
-            number: number,
-            status: 'placeholder',
-            commands: [],
-            prohibitions: [],
-          )
-          ..['contentStatus'] = 'pending'
-          ..['overview'] = {
-            'text': {'so': null, 'ar': null, 'en': null},
-            'references': <Object>[],
-          };
+        pendingSurah(number: number);
 
     ValidationReport run(
       List<Map<String, Object?>> surahs, {
       bool prod = false,
     }) {
-      final idx = index_(surahs);
+      final idx = indexWithStatus(surahs);
       return ContentValidator(
         prod ? ValidationMode.production : ValidationMode.development,
       ).validate(
@@ -227,7 +225,7 @@ void main() {
 
     test('index and file content status must match', () {
       final s = pending();
-      final idx = index_([s]);
+      final idx = indexWithStatus([s]);
       ((idx['surahs']! as List).first as Map)['contentStatus'] = 'available';
       final r = ContentValidator(ValidationMode.development).validate(
         ContentFiles(
@@ -244,12 +242,3 @@ void main() {
     });
   });
 }
-
-/// Index fixture that also carries `contentStatus`.
-Map<String, Object?> index_(List<Map<String, Object?>> surahs) => {
-  'schemaVersion': 1,
-  'surahs': [
-    for (final s in surahs)
-      {...indexEntry(s), 'contentStatus': s['contentStatus'] ?? 'available'},
-  ],
-};

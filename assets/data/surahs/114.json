@@ -10,26 +10,359 @@
   "revelation": "makki",
   "ayahCount": 6,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda An-Naas waa suurad Makki ah. Waxay faraysaa in laga magan galo Rabbiga dadka, Boqorka dadka iyo Ilaaha dadka sharka waswaasiyaha dhuunta, kan qalbiyada dadka ku waswaasa, oo ka mid ah jinniga iyo dadka. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الناس سورة مكية. تأمر بالاعتصام برب الناس وملكهم وإلههم من شر الموسوس الذي يختفي عند ذكر الله، ويلقي وسوسته في صدور الناس، وهو من الجن والإنس. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "An-Nas is a Makkan Surah. It commands seeking refuge with the Lord of mankind, the King of mankind and the God of mankind from the evil of the whisperer who withdraws when Allah is remembered, who whispers into people's hearts, and who is from among jinn and humans. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 114,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/114 (verse 114:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 114,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/114:1/tafsirs/ar-tafsir-muyassar (verse 114:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 114,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/114:1/tafsirs/ar-tafseer-al-saddi (verse 114:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 114,
+        "verses": {
+          "from": 4,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/114 (verses 114:4-6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 114,
+        "verses": {
+          "from": 4,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/114:4/tafsirs/ar-tafsir-muyassar (verses 114:4-6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 114,
+        "verses": {
+          "from": 4,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/114:4/tafsirs/ar-tafseer-al-saddi (verses 114:4-6; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "114-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": null,
+      "title": {
+        "so": "Ka magangelidda Rabbiga, Boqorka iyo Ilaaha dadka",
+        "ar": "الاستعاذة برب الناس وملكهم وإلههم",
+        "en": "Seeking refuge with the Lord, King and God of mankind"
+      },
+      "explanation": {
+        "so": "Aayadda kowaad waxay ku bilaabanaysaa amar ah in la yidhaahdo: waxaan magan galayaa Rabbiga dadka, Boqorka ku tasarrufa arrimahooda, iyo Ilaaha keliya ee xaqa loo caabudo. al-Mukhtasar iyo al-Muyassar: khitaabku waa Rasuulka; al-Sacdi: waa in addoonku ka kaalmaysto oo ka magan galo rabbinimada Alle ee dadka oo dhan.",
+        "ar": "تفتتح الآية الأولى بالأمر بالقول متعوذًا برب الناس، المتصرف في شؤونهم، ومعبودهم بحق لا معبود سواه، وقال المختصر والميسر: الخطاب للرسول، وقال السعدي: فينبغي للعبد أن يستعين ويستعيذ ويعتصم بربوبية الله للناس كلهم.",
+        "en": "The first verse opens with a command to say that one seeks refuge with the Lord of mankind, the King who governs their affairs, and their only true God. al-Mukhtasar and al-Muyassar: addressed to the Messenger; al-Sa'di: the servant should seek help and refuge in Allah's lordship over all people."
+      },
+      "verses": [
+        {
+          "from": 1,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 114,
+          "verses": {
+            "from": 1,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/114 (verses 114:1-3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 114,
+          "verses": {
+            "from": 1,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/114:1/tafsirs/ar-tafsir-muyassar (verses 114:1-3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 114,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/114:1/tafsirs/ar-tafseer-al-saddi (verse 114:1; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit — follows the pilot classification of 112-c01 (an opening \"Say\"). Open question as for 113-c01. al-Saʿdi's single entry for the Surah is cited at 114:1."
+      }
+    },
+    {
+      "id": "114-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Xuska Alle wuxuu celiyaa waswaasta shaydaanka",
+        "ar": "ذكر الله يطرد وسوسة الشيطان",
+        "en": "Remembering Allah drives away the devil's whispering"
+      },
+      "explanation": {
+        "so": "Shaydaanku wuxuu waswaasta ku tuuraa bini-aadamka marka uu halmaamo xuska Alle, wuuna dib u gurtaa marka uu Alle xuso. al-Sacdi: wuxuu u qurxiyaa sharka oo khayrka u fooleeyaa, wuxuuna dib u gurtaa marka addoonku Rabbigiis xuso oo ka kaalmaysto.",
+        "ar": "يلقي الشيطان وسوسته إلى الإنسان إذا غفل عن ذكر الله، ويتأخر عنه إذا ذكره، وقال السعدي: يحسّن لهم الشر ويقبّح لهم الخير، ويخنس إذا ذكر العبد ربه واستعان على دفعه.",
+        "en": "The devil casts his whispers into a person when he forgets to remember Allah, and withdraws when he remembers Him. al-Sa'di: he makes evil look good and good look ugly, and withdraws when the servant remembers his Lord and seeks His help against him."
+      },
+      "verses": [
+        {
+          "from": 4,
+          "to": 4
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 114,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/114 (verse 114:4; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 114,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/114:4/tafsirs/ar-tafsir-muyassar (verse 114:4; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 114,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/114:4/tafsirs/ar-tafseer-al-saddi (verse 114:4; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "114-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: waswaasta shaydaannada jinniga iyo dadka",
+        "ar": "التحذير من وسوسة شياطين الجن والإنس",
+        "en": "Warning against the whispering of devils among jinn and humans"
+      },
+      "explanation": {
+        "so": "Waswaasiyuhu wuxuu sharka iyo shakiga ku faafiyaa laabaha dadka, wuxuuna ka mid yahay jinniga iyo dadka labadaba. al-Sacdi: shaydaanku waa asalka sharka oo dhan.",
+        "ar": "الموسوس يبث الشر والشكوك في صدور الناس، ويكون من الجن كما يكون من الإنس، وقال السعدي: الشيطان أصل الشرور كلها ومادتها.",
+        "en": "The whisperer spreads evil and doubt in people's hearts, and is found among jinn as among humans. al-Sa'di: the devil is the root and source of all evil."
+      },
+      "verses": [
+        {
+          "from": 5,
+          "to": 6
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 114,
+          "verses": {
+            "from": 5,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/114 (verses 114:5-6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 114,
+          "verses": {
+            "from": 5,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/114:5/tafsirs/ar-tafsir-muyassar (verses 114:5-6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 114,
+          "verses": {
+            "from": 5,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/114:5/tafsirs/ar-tafseer-al-saddi (verses 114:5-6; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning; the verses describe what refuge is sought from."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }
