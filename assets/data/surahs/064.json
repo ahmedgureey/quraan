@@ -10,26 +10,909 @@
   "revelation": "madani",
   "ayahCount": 18,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda At-Taghaabun waa suurad Madani ah. Waxay xusaysaa abuurka, ogaalka Alle iyo ummadihii hore ee rasuullada beeniyey. Waxay u yeedhaysaa iimaan, waxayna sheegaysaa Maalinta isu-imaatinka. Waxay caddaynaysaa in musiibo walba ay ku dhacdo idanka Alle, waxayna faraysaa adeecidda Alle iyo Rasuulka iyo talo saarashada Alle. Waxay ka digaysaa in xaaska iyo carruurta qaarkood ka leexiyaan jidka Alle, iyadoo cafis lagu boorrinayo, waxayna ku dhammaanaysaa taqwo, adeec iyo bixin. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة التغابن سورة مدنية. تذكر الخلق وعلم الله والأمم المكذبة، وتدعو إلى الإيمان، وتذكر يوم الجمع، وتقرر أن كل مصيبة بإذن الله، وتأمر بطاعة الله ورسوله والتوكل عليه، وتحذر من أن بعض الأزواج والأولاد يصدون عن سبيل الله مع الحث على العفو، وتختم بالتقوى والسمع والطاعة والإنفاق. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "At-Taghabun is a Madinan Surah. It speaks of creation, Allah's knowledge and past nations who denied their messengers; it calls to faith and describes the Day of Gathering. It states that every calamity is by Allah's leave, commands obedience to Allah and the Messenger and reliance on Allah, warns that some spouses and children may turn one from Allah's way while urging forgiveness, and closes with piety, listening, obedience and spending. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 64,
+        "verses": {
+          "from": 11,
+          "to": 11
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:11; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 64,
+        "verses": {
+          "from": 11,
+          "to": 11
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:11/tafsirs/ar-tafsir-muyassar (verse 64:11; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 64,
+        "verses": {
+          "from": 11,
+          "to": 11
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/64:11/tafsirs/ar-tafseer-al-saddi (verse 64:11; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 64,
+        "verses": {
+          "from": 12,
+          "to": 12
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:12; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 64,
+        "verses": {
+          "from": 12,
+          "to": 12
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:12/tafsirs/ar-tafsir-muyassar (verse 64:12; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 64,
+        "verses": {
+          "from": 12,
+          "to": 12
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/64:12/tafsirs/ar-tafseer-al-saddi (verse 64:12; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 64,
+        "verses": {
+          "from": 16,
+          "to": 16
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:16; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 64,
+        "verses": {
+          "from": 16,
+          "to": 16
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:16/tafsirs/ar-tafsir-muyassar (verse 64:16; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 64,
+        "verses": {
+          "from": 16,
+          "to": 16
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/64:16/tafsirs/ar-tafseer-al-saddi (verse 64:16; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "064-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": "obligation",
+      "title": {
+        "so": "Adeeca Alle, adeecana Rasuulka",
+        "ar": "طاعة الله وطاعة الرسول",
+        "en": "Obeying Allah and obeying the Messenger"
+      },
+      "explanation": {
+        "so": "Dadka waxaa la faray inay adeecaan Alle iyo Rasuulka; haddii ay ka jeedsadaan, Rasuulka waxaa saaran gaadhsiin cad oo keliya. al-Muyassar: Rasuulka waxa uu Rabbigiis ka soo gaadhsiiyey; al-Sacdi: adeecidda Alle iyo Rasuulkiisa ayaa ah udub dhexaadka farxadda.",
+        "ar": "أُمر الناس بطاعة الله وطاعة الرسول، فإن تولوا فإنما على الرسول البلاغ المبين، قال الميسر: فيما بلغكم به عن ربه، وقال السعدي: طاعة الله ورسوله مدار السعادة.",
+        "en": "People are commanded to obey Allah and the Messenger; if they turn away, the Messenger's duty is only clear conveyance. al-Muyassar: in what he conveyed from his Lord; al-Sa'di: obeying Allah and His Messenger is the axis of happiness."
+      },
+      "verses": [
+        {
+          "from": 12,
+          "to": 12
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 64,
+          "verses": {
+            "from": 12,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:12; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 64,
+          "verses": {
+            "from": 12,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:12/tafsirs/ar-tafsir-muyassar (verse 64:12; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 64,
+          "verses": {
+            "from": 12,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/64:12/tafsirs/ar-tafseer-al-saddi (verse 64:12; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative."
+      }
+    },
+    {
+      "id": "064-c02",
+      "order": 2,
+      "type": "explicit_command",
+      "nature": "obligation",
+      "title": {
+        "so": "Ka cabsada Alle intaad kartaan, dhegaysta oo adeeca, oo bixiya",
+        "ar": "تقوى الله بالاستطاعة والسمع والطاعة والإنفاق",
+        "en": "Fear Allah as far as you can, listen, obey and spend"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa la faray inay Alle ka cabsadaan intii ay karaan, dhegaystaan, adeecaan oo bixiyaan. al-Sacdi: waajibka uu addoonku ka awood waayo waa ka dhacayaa, kii qayb karana waa sameeyaa inta uu karo. al-Muyassar: dhegaysi fiirsasho leh.",
+        "ar": "أُمر المؤمنون بتقوى الله ما استطاعوا، والسمع والطاعة والإنفاق، وقال السعدي: كل واجب عجز عنه العبد يسقط عنه، ويأتي بما يقدر عليه، وقال الميسر: سماع تدبر وتفكر.",
+        "en": "Believers are commanded to fear Allah as far as they are able, and to listen, obey and spend. al-Sa'di: a duty one cannot do falls away, and one does what one can of it. al-Muyassar: listening with reflection."
+      },
+      "verses": [
+        {
+          "from": 16,
+          "to": 16
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 64,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:16; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 64,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:16/tafsirs/ar-tafsir-muyassar (verse 64:16; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 64,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/64:16/tafsirs/ar-tafseer-al-saddi (verse 64:16; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperatives."
+      }
+    },
+    {
+      "id": "064-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Talo saarashada Alle",
+        "ar": "التوكل على الله",
+        "en": "Relying on Allah"
+      },
+      "explanation": {
+        "so": "Alle mooyee ilaah xaq ah ma jiro, mu'miniintuna Alle keligiis ha isku halleeyaan. al-Sacdi: arrin kasta oo ku dhaca iyo mid kasta oo ay doonayaan inay qabtaan.",
+        "ar": "لا إله إلا الله، وعلى الله وحده فليتوكل المؤمنون، وقال السعدي: في كل أمر نابهم وفيما يريدون القيام به.",
+        "en": "There is no god but Allah, so let the believers rely on Allah alone. al-Sa'di: in every matter that befalls them and everything they set out to do."
+      },
+      "verses": [
+        {
+          "from": 13,
+          "to": 13
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 64,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:13; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 64,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:13/tafsirs/ar-tafsir-muyassar (verse 64:13; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 64,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/64:13/tafsirs/ar-tafseer-al-saddi (verse 64:13; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — third-person directive, classed as in 058-c04 for consistency; the scholar may reclassify it as explicit."
+      }
+    },
+    {
+      "id": "064-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Musiibo walba waa idanka Alle",
+        "ar": "كل مصيبة بإذن الله",
+        "en": "Every calamity is by Allah's leave"
+      },
+      "explanation": {
+        "so": "Musiibo ma dhacdo idanka Alle mooyee; qofkii Alle rumeeya, Alle qalbigiisa ayuu hanuuniyaa. al-Mukhtasar iyo al-Muyassar: u hoggaansamida amarkiisa iyo ku raalli ahaanshaha qadarkiisa; al-Muyassar: hanuunku asalkiisu waa qalbiga.",
+        "ar": "ما أصاب من مصيبة إلا بإذن الله، ومن يؤمن بالله يهد قلبه، قال المختصر والميسر: للتسليم لأمره والرضا بقضائه، وزاد الميسر: لأن أصل الهداية للقلب.",
+        "en": "No calamity strikes except by Allah's leave; whoever believes in Allah, He guides his heart. al-Mukhtasar and al-Muyassar: to submit to His command and accept His decree; al-Muyassar: guidance begins in the heart."
+      },
+      "verses": [
+        {
+          "from": 11,
+          "to": 11
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 64,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 64,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:11/tafsirs/ar-tafsir-muyassar (verse 64:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 64,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/64:11/tafsirs/ar-tafseer-al-saddi (verse 64:11; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement of decree."
+      }
+    },
+    {
+      "id": "064-c05",
+      "order": 5,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Amaahinta Alle amaah wanaagsan",
+        "ar": "إقراض الله قرضًا حسنًا",
+        "en": "Lending Allah a goodly loan"
+      },
+      "explanation": {
+        "so": "Qofkii Alle amaahiya amaah wanaagsan, Alle wuu u laablaabayaa, dambigiisana wuu dhaafayaa. al-Muyassar: bixin daacadnimo iyo naf wanaag leh; al-Sacdi: bixin kasta oo xalaal ah oo wajiga Alle lagu doonayo.",
+        "ar": "من يقرض الله قرضًا حسنًا يضاعفه له ويغفر له، قال الميسر: بإخلاص وطيب نفس، وقال السعدي: كل نفقة من الحلال قصد بها وجه الله.",
+        "en": "Whoever lends Allah a goodly loan, He multiplies it and forgives him. al-Muyassar: spent sincerely and willingly; al-Sa'di: any lawful spending made for Allah's sake."
+      },
+      "verses": [
+        {
+          "from": 17,
+          "to": 17
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 64,
+          "verses": {
+            "from": 17,
+            "to": 17
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:17; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 64,
+          "verses": {
+            "from": 17,
+            "to": 17
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:17/tafsirs/ar-tafsir-muyassar (verse 64:17; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 64,
+          "verses": {
+            "from": 17,
+            "to": 17
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/64:17/tafsirs/ar-tafseer-al-saddi (verse 64:17; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — conditional promise."
+      }
+    },
+    {
+      "id": "064-c06",
+      "order": 6,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Cafiska iyo dhaafidda qoyska",
+        "ar": "العفو والصفح عن الأهل",
+        "en": "Pardoning and overlooking within the family"
+      },
+      "explanation": {
+        "so": "Haddii mu'miniintu cafiyaan, iska dhaafaan oo u dedaan qaladaadka xaaskooda iyo carruurtooda, Alle waa dambi dhaafe naxariis badan. al-Mukhtasar: abaalku waa nooca camalka.",
+        "ar": "إن عفا المؤمنون وصفحوا وستروا زلات أزواجهم وأولادهم فإن الله غفور رحيم، قال المختصر: والجزاء من جنس العمل.",
+        "en": "If believers pardon, overlook and cover the faults of their spouses and children, Allah is forgiving and merciful. al-Mukhtasar: the reward matches the deed."
+      },
+      "verses": [
+        {
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 64,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 64,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:14/tafsirs/ar-tafsir-muyassar (verse 64:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 64,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/64:14/tafsirs/ar-tafseer-al-saddi (verse 64:14; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): derived — conditional promise; presented together with 064-p01 so the warning is not read as hostility to family."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "064-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: qoyska iyo hantida oo ka leexiya jidka Alle",
+        "ar": "الحذر من أن يصد الأهل والمال عن سبيل الله",
+        "en": "Caution lest family and wealth turn one from Allah's way"
+      },
+      "explanation": {
+        "so": "Xaaska iyo carruurta qaarkood waxay noqon karaan cadow, waayo waxay ka mashquulin karaan xuska Alle; mu'miniinta waxaa la faray inay ka digtoonaadaan. Hantida iyo carruurtu waa imtixaan. al-Sacdi: jacaylkoodu yuusan horseedin raacidda dalabaad xaaraan ah. al-Muyassar wuxuu ku daray: ha adeecina.",
+        "ar": "من الأزواج والأولاد من يكون عدوًّا لأنه يشغل عن ذكر الله، فأُمر المؤمنون بالحذر، والأموال والأولاد فتنة، قال السعدي: لئلا توجب محبتهم الانقياد لمطالبهم المحرمة، وزاد الميسر: ولا تطيعوهم.",
+        "en": "Some spouses and children may be enemies, because they distract from remembering Allah; believers are told to beware. Wealth and children are a trial. al-Sa'di: lest love for them leads to following their unlawful wishes. al-Muyassar adds: do not obey them."
+      },
+      "verses": [
+        {
+          "from": 14,
+          "to": 14
+        },
+        {
+          "from": 15,
+          "to": 15
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 64,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 64,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:14/tafsirs/ar-tafsir-muyassar (verse 64:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 64,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/64:14/tafsirs/ar-tafseer-al-saddi (verse 64:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 64,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:15; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 64,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:15/tafsirs/ar-tafsir-muyassar (verse 64:15; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): derived warning (\"beware\" is explicit, but it concerns \"some of\" them and is paired with 064-c06). al-Sa'di has no 64:15 header, so that verse cites two sources."
+      }
+    },
+    {
+      "id": "064-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: bakhaylnimada nafta",
+        "ar": "التحذير من شح النفس",
+        "en": "Warning against greed of the self"
+      },
+      "explanation": {
+        "so": "Kuwa laga badbaadiyo bakhaylnimada naftooda ayaa guulaysta. al-Muyassar: kii ka nabadgala bakhaylka iyo celinta hantida dheeraadka ah.",
+        "ar": "من يوق شح نفسه فأولئك هم المفلحون، قال الميسر: من سلم من البخل ومنع الفضل من المال.",
+        "en": "Those saved from the greed of their own selves are the successful. al-Muyassar: whoever is free of miserliness and of withholding surplus wealth."
+      },
+      "verses": [
+        {
+          "from": 16,
+          "to": 16
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 64,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:16; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 64,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:16/tafsirs/ar-tafsir-muyassar (verse 64:16; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 64,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/64:16/tafsirs/ar-tafseer-al-saddi (verse 64:16; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a promise."
+      }
+    },
+    {
+      "id": "064-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: diidmada rasuullada maxaa yeelay waa bini-aadam",
+        "ar": "التحذير من رد الرسالة لبشرية الرسول",
+        "en": "Warning against rejecting messengers for being human"
+      },
+      "explanation": {
+        "so": "Ummadihii hore waxaa la ciqaabay maxaa yeelay rasuulladoodu waxay u yimaadeen caddaymo, iyaguna waxay yidhaahdeen: ma bini-aadam ayaa na hanuunin? markaasay gaaloobeen. Alle wax kama dhibin.",
+        "ar": "عوقبت الأمم السابقة لأن رسلهم جاءتهم بالبينات فقالوا: أبشر يهدوننا؟ فكفروا، والله غني عنهم.",
+        "en": "Earlier nations were punished because their messengers brought clear proofs and they said: shall humans guide us? So they disbelieved; Allah has no need of them."
+      },
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 64,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/64 (verse 64:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 64,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/64:6/tafsirs/ar-tafsir-muyassar (verse 64:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 64,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/64:6/tafsirs/ar-tafseer-al-saddi (verse 64:6; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from a narrative."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

@@ -8,11 +8,11 @@
 
 | Measure | Value |
 |---------|-------|
-| Surahs with drafted content | 62 / 114 |
+| Surahs with drafted content | 72 / 114 |
 | Surahs religiously verified | 0 / 114 |
-| Drafted Surahs with a research document | 62 / 62 |
-| Commands and guidance (drafted) | 359 |
-| Prohibitions and warnings (drafted) | 303 |
+| Drafted Surahs with a research document | 72 / 72 |
+| Commands and guidance (drafted) | 398 |
+| Prohibitions and warnings (drafted) | 329 |
 | Files failing development validation | 0 |
 
 ## Batches (Phase 10)
@@ -25,7 +25,7 @@
 | 10.4 | 031–040 | 10/10 | drafted, not reviewed |
 | 10.5 | 041–050 | 10/10 | drafted, not reviewed |
 | 10.6 | 051–060 | 10/10 | drafted, not reviewed |
-| 10.7 | 061–070 | 0/10 | not started (awaiting authorization) |
+| 10.7 | 061–070 | 10/10 | drafted, not reviewed |
 | 10.8 | 071–080 | 0/10 | not started (awaiting authorization) |
 | 10.9 | 081–090 | 0/10 | not started (awaiting authorization) |
 | 10.10 | 091–100 | 0/10 | not started (awaiting authorization) |
@@ -99,16 +99,16 @@ Columns: Research · Overview (status, languages) · Cmd = commands and guidance
 | 58 | Al-Mujaadilah / Al-Mujadila | 10.6 | Draft research | draft (3 lang.) | 5 | 5 | 42 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; p02 flagged legal_ruling (zihar); p05 context_sensitive; 3 open scholar questions (content/research/058-al-mujadila.md §6); 2 flagged item(s) | 1 |
 | 59 | Al-Xashr / Al-Hashr | 10.6 | Draft research | draft (3 lang.) | 5 | 3 | 39 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Mukhtasar 22=23; p02 context_sensitive; fay' rulings held back; 2 open scholar questions (content/research/059-al-hashr.md §6); 1 flagged item(s) | 1 |
 | 60 | Al-Mumtaxanah / Al-Mumtahanah | 10.6 | Draft research | draft (3 lang.) | 3 | 4 | 30 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; c01, p01, p02 context_sensitive; 60:10–12 held back; 2 open scholar questions (content/research/060-al-mumtahanah.md §6); 3 flagged item(s) | 1 |
-| 61 | As-Saf / As-Saf | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 62 | Al-Jumucah / Al-Jumu'ah | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 63 | Al-Munaafiquun / Al-Munafiqun | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 64 | At-Taghaabun / At-Taghabun | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 65 | At-Talaaq / At-Talaq | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 66 | At-Taxriim / At-Tahrim | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 67 | Al-Mulk / Al-Mulk | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 68 | Al-Qalam / Al-Qalam | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 69 | Al-Xaaqqah / Al-Haqqah | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 70 | Al-Macaarij / Al-Ma'arij | 10.7 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 61 | As-Saf / As-Saf | 10.7 | Draft research | draft (3 lang.) | 3 | 3 | 33 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 12=13; c02, c03 context_sensitive; 2 open scholar questions (content/research/061-as-saf.md §6); 2 flagged item(s) | 1 |
+| 62 | Al-Jumucah / Al-Jumu'ah | 10.7 | Draft research | draft (3 lang.) | 3 | 3 | 27 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 2=3; c01, p01 flagged legal_ruling (Friday prayer); 2 open scholar questions (content/research/062-al-jumuah.md §6); 2 flagged item(s) | 1 |
+| 63 | Al-Munaafiquun / Al-Munafiqun | 10.7 | Draft research | draft (3 lang.) | 2 | 3 | 30 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 63:3 missing; 1 open scholar question (content/research/063-al-munafiqun.md §6) | 1 |
+| 64 | At-Taghaabun / At-Taghabun | 10.7 | Draft research | draft (3 lang.) | 6 | 3 | 38 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Saʿdi 64:15 missing; c06, p01 context_sensitive; 2 open scholar questions (content/research/064-at-taghabun.md §6); 2 flagged item(s) | 1 |
+| 65 | At-Talaaq / At-Talaq | 10.7 | Draft research | draft (3 lang.) | 4 | 3 | 33 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 65:9 missing; al-Saʿdi 8=9; 5 items flagged legal_ruling (divorce); details held back; 2 open scholar questions (content/research/065-at-talaq.md §6); 5 flagged item(s) | 1 |
+| 66 | At-Taxriim / At-Tahrim | 10.7 | Draft research | draft (3 lang.) | 3 | 1 | 24 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; 66:1–5 and 66:2 held back; 2 open scholar questions (content/research/066-at-tahrim.md §6) | 1 |
+| 67 | Al-Mulk / Al-Mulk | 10.7 | Draft research | draft (3 lang.) | 5 | 2 | 33 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 21/26 missing; al-Saʿdi 25=26; 1 open scholar question (content/research/067-al-mulk.md §6) | 1 |
+| 68 | Al-Qalam / Al-Qalam | 10.7 | Draft research | draft (3 lang.) | 3 | 3 | 31 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 20 headers missing; al-Saʿdi 4 joins; 2 open scholar questions (content/research/068-al-qalam.md §6) | 1 |
+| 69 | Al-Xaaqqah / Al-Haqqah | 10.7 | Draft research | draft (3 lang.) | 3 | 3 | 27 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 36 headers missing; al-Saʿdi 15 missing, 6 joins; 1 open scholar question (content/research/069-al-haqqah.md §6) | 1 |
+| 70 | Al-Macaarij / Al-Ma'arij | 10.7 | Draft research | draft (3 lang.) | 7 | 2 | 39 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 29 headers missing; al-Saʿdi 2 joins; c04 context_sensitive; 70:30–31 held back; 2 open scholar questions (content/research/070-al-maarij.md §6); 1 flagged item(s) | 1 |
 | 71 | Nuux / Nuh | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
 | 72 | Al-Jinn / Al-Jinn | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
 | 73 | Al-Muzzammil / Al-Muzzammil | 10.8 | Not started | — | — | — | — | ✅ | — | — |  | 1 |

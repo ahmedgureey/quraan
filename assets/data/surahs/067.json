@@ -10,26 +10,763 @@
   "revelation": "makki",
   "ayahCount": 30,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Mulk waa suurad Makki ah. Waxay caddaynaysaa in boqortooyadu Alle gacantiisa ku jirto, oo uu abuuray geerida iyo nolosha si uu u imtixaamo cidda camal wanaagsan. Waxay ugu yeedhaysaa ka fiirsashada samooyinka aan dillaac lahayn, waxayna sharraxaysaa Naarta iyo qirashada gaalada, abaalka kuwa Alle qarsoodi uga cabsada, ogaalka Alle ee qarsoodiga, iyo nimcooyinka dhulka, shimbiraha iyo dareemada. Inteeda badan waxaa loo jeediyey mushrikiinta. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الملك سورة مكية. تقرر أن الملك بيد الله، وأنه خلق الموت والحياة ليبلو الناس أيهم أحسن عملًا، وتدعو إلى النظر في السماوات التي لا فطور فيها، وتصف النار واعتراف الكفار، وجزاء من يخشى ربه بالغيب، وعلم الله بالسر، ونعمه في الأرض والطير والسمع والأبصار. وأكثرها خطاب للمشركين. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Mulk is a Makkan Surah. It affirms that dominion is in Allah's hand and that He created death and life to test who is best in deeds. It invites looking at the flawless heavens, describes the Fire and the disbelievers' admission, the reward of those who fear their Lord unseen, Allah's knowledge of secrets, and His favours in the earth, the birds, hearing and sight. Much of it addresses the polytheists. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 67,
+        "verses": {
+          "from": 2,
+          "to": 2
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/67 (verse 67:2; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 67,
+        "verses": {
+          "from": 2,
+          "to": 2
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/67:2/tafsirs/ar-tafsir-muyassar (verse 67:2; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 67,
+        "verses": {
+          "from": 2,
+          "to": 2
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/67:2/tafsirs/ar-tafseer-al-saddi (verse 67:2; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 67,
+        "verses": {
+          "from": 12,
+          "to": 12
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/67 (verse 67:12; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 67,
+        "verses": {
+          "from": 12,
+          "to": 12
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/67:12/tafsirs/ar-tafsir-muyassar (verse 67:12; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 67,
+        "verses": {
+          "from": 12,
+          "to": 12
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/67:12/tafsirs/ar-tafseer-al-saddi (verse 67:12; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 67,
+        "verses": {
+          "from": 15,
+          "to": 15
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/67 (verse 67:15; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 67,
+        "verses": {
+          "from": 15,
+          "to": 15
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/67:15/tafsirs/ar-tafsir-muyassar (verse 67:15; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 67,
+        "verses": {
+          "from": 15,
+          "to": 15
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/67:15/tafsirs/ar-tafseer-al-saddi (verse 67:15; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "067-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Nolosha waa imtixaan: ugu camal wanaagsan",
+        "ar": "الحياة ابتلاء: أحسن العمل",
+        "en": "Life is a test: who is best in deeds"
+      },
+      "explanation": {
+        "so": "Alle wuxuu abuuray geerida iyo nolosha si uu dadka u imtixaamo kooda camal wanaagsan. al-Muyassar iyo al-Sacdi: kan ugu daacadsan; al-Sacdi: ugu saxsan. al-Muyassar: aayaddu waxay ku boorrinaysaa adeecaadka, kana celinaysaa dembiyada.",
+        "ar": "خلق الله الموت والحياة ليبلو الناس أيهم أحسن عملًا، قال الميسر والسعدي: أخلصه، وزاد السعدي: وأصوبه، وقال الميسر: في الآية ترغيب في الطاعات وزجر عن المعاصي.",
+        "en": "Allah created death and life to test people as to who is best in deeds. al-Muyassar and al-Sa'di: the most sincere; al-Sa'di adds: the most correct. al-Muyassar: the verse encourages obedience and deters from sin."
+      },
+      "verses": [
+        {
+          "from": 2,
+          "to": 2
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 67,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/67 (verse 67:2; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 67,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/67:2/tafsirs/ar-tafsir-muyassar (verse 67:2; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 67,
+          "verses": {
+            "from": 2,
+            "to": 2
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/67:2/tafsirs/ar-tafseer-al-saddi (verse 67:2; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement of purpose."
+      }
+    },
+    {
+      "id": "067-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Alle oo laga cabsado qarsoodiga",
+        "ar": "خشية الله بالغيب",
+        "en": "Fearing Allah in private"
+      },
+      "explanation": {
+        "so": "Kuwa Rabbigood ka cabsada iyagoo aan la arkayn waxay leeyihiin dambi dhaaf iyo ajar weyn. al-Muyassar: ma caasiyaan isagoo dadka indhahooda ka maqan; al-Sacdi: xaaladahooda oo dhan.",
+        "ar": "الذين يخشون ربهم بالغيب لهم مغفرة وأجر كبير، قال الميسر: لا يعصونه وهم غائبون عن أعين الناس، وقال السعدي: في جميع أحوالهم.",
+        "en": "Those who fear their Lord unseen have forgiveness and a great reward. al-Muyassar: they do not disobey Him when hidden from people's eyes; al-Sa'di: in all their states."
+      },
+      "verses": [
+        {
+          "from": 12,
+          "to": 12
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 67,
+          "verses": {
+            "from": 12,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/67 (verse 67:12; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 67,
+          "verses": {
+            "from": 12,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/67:12/tafsirs/ar-tafsir-muyassar (verse 67:12; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 67,
+          "verses": {
+            "from": 12,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/67:12/tafsirs/ar-tafseer-al-saddi (verse 67:12; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — praise and promise."
+      }
+    },
+    {
+      "id": "067-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Alle wuu og yahay qarsoodiga iyo muuqda",
+        "ar": "علم الله بالسر والجهر",
+        "en": "Allah knows the secret and the open"
+      },
+      "explanation": {
+        "so": "Dadku hadalkooda ha qariyeen ama ha muujiyeen, Alle wuu og yahay; wuxuu og yahay waxa laabaha ku jira. Kan abuuray miyaanu ogayn? al-Sacdi: waa caddayn caqli ah oo ogaalkiisa ku saabsan.",
+        "ar": "أسروا قولكم أو اجهروا به فالله عليم بذات الصدور، ألا يعلم من خلق؟ وقال السعدي: هذا استدلال بدليل عقلي على علمه.",
+        "en": "Whether people hide their words or speak them openly, Allah knows what is in the hearts. Does He who created not know? al-Sa'di: a rational proof of His knowledge."
+      },
+      "verses": [
+        {
+          "from": 13,
+          "to": 14
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 67,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/67 (verse 67:13; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 67,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/67:13/tafsirs/ar-tafsir-muyassar (verse 67:13; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 67,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/67:13/tafsirs/ar-tafseer-al-saddi (verse 67:13; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 67,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/67 (verse 67:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 67,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/67:14/tafsirs/ar-tafsir-muyassar (verse 67:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 67,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/67:14/tafsirs/ar-tafseer-al-saddi (verse 67:14; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — the imperative form in 67:13 conveys that both are equal to Allah (al-Muyassar, al-Sa'di), not an instruction."
+      }
+    },
+    {
+      "id": "067-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ku socodka dhulka iyo raadinta rizqiga",
+        "ar": "المشي في الأرض وطلب الرزق",
+        "en": "Walking the earth and seeking provision"
+      },
+      "explanation": {
+        "so": "Alle wuxuu dhulka ka dhigay mid sahlan; dadka waxaa lagu yidhi ku socda dhinacyadiisa oo ka cuna rizqigiisa, isaga ayaana loo soo bixi doonaa. al-Muyassar iyo al-Sacdi: waxay tilmaamaysaa raadinta rizqiga iyo kasbiga.",
+        "ar": "جعل الله الأرض ذلولًا، فقيل للناس: امشوا في مناكبها وكلوا من رزقه وإليه النشور، وقال الميسر والسعدي: فيه طلب الرزق والمكاسب.",
+        "en": "Allah made the earth tractable; people are told to walk its paths and eat of His provision, and to Him is the resurrection. al-Muyassar and al-Sa'di: it points to seeking provision and earning."
+      },
+      "verses": [
+        {
+          "from": 15,
+          "to": 15
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 67,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/67 (verse 67:15; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 67,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/67:15/tafsirs/ar-tafsir-muyassar (verse 67:15; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 67,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/67:15/tafsirs/ar-tafseer-al-saddi (verse 67:15; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — the imperatives here express a favour and permission, not a duty."
+      }
+    },
+    {
+      "id": "067-c05",
+      "order": 5,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ka fiirsashada abuurka samooyinka",
+        "ar": "التفكر في خلق السماوات",
+        "en": "Reflecting on the creation of the heavens"
+      },
+      "explanation": {
+        "so": "Alle wuxuu abuuray toddoba samo oo isdul saaran; abuurka Raxmaanka kama arkaysid kala duwanaansho. Aragga dib u celi: ma aragtaa dillaac?",
+        "ar": "خلق الله سبع سماوات طباقًا، ما ترى في خلق الرحمن من تفاوت، فارجع البصر هل ترى من فطور؟",
+        "en": "Allah created seven heavens in layers; you see no flaw in the creation of the Most Merciful. Look again: do you see any rift?"
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 67,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/67 (verse 67:3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 67,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/67:3/tafsirs/ar-tafsir-muyassar (verse 67:3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 67,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/67:3/tafsirs/ar-tafseer-al-saddi (verse 67:3; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — an invitation addressed to any viewer."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "067-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: ka nabad dareemidda ciqaabta Alle",
+        "ar": "التحذير من الأمن من عقوبة الله",
+        "en": "Warning against feeling safe from Allah's punishment"
+      },
+      "explanation": {
+        "so": "Gaalada waxaa la weydiiyey ma ka aamin yihiin in Alle dhulka la liqsiiyo. al-Sacdi: waa hanjabaad u socota kuwa ku sii socda xadgudubkooda iyo caasinimadooda.",
+        "ar": "سُئل الكفار: أأمنتم أن يخسف الله بكم الأرض؟ وقال السعدي: هذا تهديد ووعيد لمن استمر في طغيانه وعصيانه.",
+        "en": "The disbelievers are asked whether they feel safe from Allah making the earth swallow them. al-Sa'di: a threat to those who persist in transgression and disobedience."
+      },
+      "verses": [
+        {
+          "from": 16,
+          "to": 16
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 67,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/67 (verse 67:16; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 67,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/67:16/tafsirs/ar-tafsir-muyassar (verse 67:16; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 67,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/67:16/tafsirs/ar-tafseer-al-saddi (verse 67:16; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning (rhetorical question). The highness of Allah noted by al-Sa'di is not drafted as a separate item."
+      }
+    },
+    {
+      "id": "067-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: shukri yarida nimcooyinka",
+        "ar": "التحذير من قلة الشكر",
+        "en": "Warning against little gratitude"
+      },
+      "explanation": {
+        "so": "Alle wuxuu dadka siiyey maqal, arag iyo qalbi, laakiin wax yar ayay ku shukriyaan. al-Sacdi: wuxuu addoomadiisa ugu yeedhayaa shukrigiisa iyo cibaadadiisa keligiis.",
+        "ar": "جعل الله للناس السمع والأبصار والأفئدة، قليلًا ما يشكرون، وقال السعدي: داعيًا عباده إلى شكره وإفراده بالعبادة.",
+        "en": "Allah gave people hearing, sight and hearts, yet they are seldom grateful. al-Sa'di: He calls His servants to thank Him and worship Him alone."
+      },
+      "verses": [
+        {
+          "from": 23,
+          "to": 23
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 67,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/67 (verse 67:23; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 67,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/67:23/tafsirs/ar-tafsir-muyassar (verse 67:23; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 67,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/67:23/tafsirs/ar-tafseer-al-saddi (verse 67:23; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning; the Prophet ﷺ is told to say it to the polytheists."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

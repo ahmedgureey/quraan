@@ -10,26 +10,536 @@
   "revelation": "madani",
   "ayahCount": 12,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda At-Taxriim waa suurad Madani ah. Waxay ku bilaabanaysaa dhacdo ku saabsan reerka Nebiga ﷺ, oo ay tafsiirradu ku kala duwan yihiin faahfaahinteeda, iyo in Alle sharciyey kafaaradda dhaarta. Waxay mu'miniinta faraysaa inay naftooda iyo qoysaskooda ka ilaaliyaan Naarta, oo ay toobad daacad ah keenaan. Waxay ku dhammaanaysaa tusaalooyin: haweenkii Nuux iyo Luud, haweeneydii Fircoon iyo Maryan. Dhacdada reerka Nebiga looma beddelin tilmaamo guud. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة التحريم سورة مدنية. تبدأ بحادثة في بيت النبي ﷺ تختلف التفاسير في تفصيلها، وأن الله شرع تحلة الأيمان، وتأمر المؤمنين بوقاية أنفسهم وأهليهم من النار وبالتوبة النصوح، وتختم بأمثلة: امرأتي نوح ولوط، وامرأة فرعون، ومريم. ولم تُحوَّل حادثة بيت النبي إلى توجيهات عامة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "At-Tahrim is a Madinan Surah. It opens with an event in the Prophet's ﷺ household, whose details the tafsirs explain differently, and states that Allah has prescribed expiation for oaths. It commands believers to protect themselves and their families from the Fire and to repent sincerely, and closes with examples: the wives of Nuh and Lut, Pharaoh's wife, and Maryam. The household event is not turned into general instructions. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 66,
+        "verses": {
+          "from": 6,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/66 (verse 66:6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 66,
+        "verses": {
+          "from": 6,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/66:6/tafsirs/ar-tafsir-muyassar (verse 66:6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 66,
+        "verses": {
+          "from": 6,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/66:6/tafsirs/ar-tafseer-al-saddi (verse 66:6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 66,
+        "verses": {
+          "from": 8,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/66 (verse 66:8; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 66,
+        "verses": {
+          "from": 8,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/66:8/tafsirs/ar-tafsir-muyassar (verse 66:8; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 66,
+        "verses": {
+          "from": 8,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/66:8/tafsirs/ar-tafseer-al-saddi (verse 66:8; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 66,
+        "verses": {
+          "from": 10,
+          "to": 10
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/66 (verse 66:10; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 66,
+        "verses": {
+          "from": 10,
+          "to": 10
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/66:10/tafsirs/ar-tafsir-muyassar (verse 66:10; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 66,
+        "verses": {
+          "from": 10,
+          "to": 10
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/66:10/tafsirs/ar-tafseer-al-saddi (verse 66:10; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "066-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": "obligation",
+      "title": {
+        "so": "Naftiinna iyo qoysaskiinna ka ilaaliya Naarta",
+        "ar": "وقاية النفس والأهل من النار",
+        "en": "Protecting oneself and one's family from the Fire"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa la faray inay naftooda iyo qoysaskooda ka ilaaliyaan Naar dadka iyo dhagxaanta lagu shido. al-Muyassar iyo al-Sacdi: in la fuliyo amarka Alle laguna dhowro reebabkiisa, qoyskana lagu ilaaliyo wixii naftu ku ilaalisay.",
+        "ar": "أُمر المؤمنون أن يقوا أنفسهم وأهليهم نارًا وقودها الناس والحجارة، قال الميسر والسعدي: بامتثال أمر الله واجتناب نهيه، وحفظ الأهل بما تُحفظ به النفس.",
+        "en": "Believers are commanded to protect themselves and their families from a Fire fuelled by people and stones. al-Muyassar and al-Sa'di: by obeying Allah's commands and avoiding what He forbids, and guarding the family the same way."
+      },
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 66,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/66 (verse 66:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 66,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/66:6/tafsirs/ar-tafsir-muyassar (verse 66:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 66,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/66:6/tafsirs/ar-tafseer-al-saddi (verse 66:6; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative."
+      }
+    },
+    {
+      "id": "066-c02",
+      "order": 2,
+      "type": "explicit_command",
+      "nature": "obligation",
+      "title": {
+        "so": "Toobad daacad ah",
+        "ar": "التوبة النصوح",
+        "en": "Sincere repentance"
+      },
+      "explanation": {
+        "so": "Mu'miniinta waxaa la faray inay Alle ugu toobad keenaan toobad daacad ah, iyadoo la rajaynayo in xumaatooda la tirtiro oo Jannada la geliyo. al-Muyassar: ku noqosho adeec oo aan dembi ka dambayn.",
+        "ar": "أُمر المؤمنون بالتوبة إلى الله توبة نصوحًا، عسى أن تُكفّر سيئاتهم ويدخلوا الجنة، وقال الميسر: رجوعًا لا معصية بعده.",
+        "en": "Believers are commanded to turn to Allah in sincere repentance, in hope that their misdeeds are removed and they enter Paradise. al-Muyassar: a return to obedience with no sin after it."
+      },
+      "verses": [
+        {
+          "from": 8,
+          "to": 8
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 66,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/66 (verse 66:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 66,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/66:8/tafsirs/ar-tafsir-muyassar (verse 66:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 66,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/66:8/tafsirs/ar-tafseer-al-saddi (verse 66:8; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit imperative."
+      }
+    },
+    {
+      "id": "066-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Tusaalaha haweeneydii Fircoon iyo Maryan",
+        "ar": "الاقتداء بامرأة فرعون ومريم",
+        "en": "The example of Pharaoh's wife and Maryam"
+      },
+      "explanation": {
+        "so": "Alle wuxuu mu'miniinta tusaale ugu soo qaatay haweeneydii Fircoon, oo weydiisatay guri Jannada ah iyo inay ka badbaado Fircoon iyo camalkiisa, iyo Maryan oo xifdisay sharafteeda, rumaysay ereyada Rabbigeed, adeecdayna. al-Mukhtasar iyo al-Muyassar: la noolaanshaha gaalada wax ma yeelo haddii mu'minku xaqa ku adkaado.",
+        "ar": "ضرب الله مثلًا للمؤمنين امرأة فرعون التي سألت بيتًا في الجنة والنجاة من فرعون وعمله، ومريم التي أحصنت فرجها وصدقت بكلمات ربها وكانت من القانتين، قال المختصر والميسر: صلتهم بالكافرين لا تضرهم ما داموا مستقيمين.",
+        "en": "Allah gives believers the example of Pharaoh's wife, who asked for a house in Paradise and rescue from Pharaoh and his deeds, and of Maryam, who guarded her chastity, believed her Lord's words and was devout. al-Mukhtasar and al-Muyassar: living among disbelievers does not harm believers who stay upright."
+      },
+      "verses": [
+        {
+          "from": 11,
+          "to": 11
+        },
+        {
+          "from": 12,
+          "to": 12
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 66,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/66 (verse 66:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 66,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/66:11/tafsirs/ar-tafsir-muyassar (verse 66:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 66,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/66:11/tafsirs/ar-tafseer-al-saddi (verse 66:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 66,
+          "verses": {
+            "from": 12,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/66 (verse 66:12; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 66,
+          "verses": {
+            "from": 12,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/66:12/tafsirs/ar-tafsir-muyassar (verse 66:12; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 66,
+          "verses": {
+            "from": 12,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/66:12/tafsirs/ar-tafseer-al-saddi (verse 66:12; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — examples."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "066-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: u dhowaanshaha dadka wanaagsan iimaan la'aan waxba ma tarto",
+        "ar": "القرب من الصالحين لا ينفع مع الكفر",
+        "en": "Closeness to the righteous avails nothing without faith"
+      },
+      "explanation": {
+        "so": "Haweenkii Nuux iyo Luud waxay ahaayeen xaasaska laba addoon oo wanaagsan, laakiin diinta ayay ku khiyaameen, xidhiidhkaasina waxba uma tarin. al-Sacdi: xidhiidhka gaalka iyo mu'minku gaalka waxba uma taro.",
+        "ar": "كانت امرأتا نوح ولوط تحت عبدين صالحين فخانتاهما في الدين، فلم تنفعهما تلك الصلة، وقال السعدي: اتصال الكافر بالمؤمن لا يفيده شيئًا.",
+        "en": "The wives of Nuh and Lut were married to two righteous servants but betrayed them in religion, and that bond did not help them. al-Sa'di: a disbeliever's tie to a believer brings him no benefit."
+      },
+      "verses": [
+        {
+          "from": 10,
+          "to": 10
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 66,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/66 (verse 66:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 66,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/66:10/tafsirs/ar-tafsir-muyassar (verse 66:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 66,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/66:10/tafsirs/ar-tafseer-al-saddi (verse 66:10; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning from an example. \"Betrayal\" is in religion per al-Mukhtasar and al-Muyassar."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

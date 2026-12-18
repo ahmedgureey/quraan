@@ -10,26 +10,923 @@
   "revelation": "makki",
   "ayahCount": 44,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Macaarij waa suurad Makki ah. Waxay ku bilaabanaysaa qof cadaab weydiistay, waxayna sharraxaysaa Maalinta Qiyaamaha iyo Naarta. Waxay sheegaysaa in aadanaha lagu abuuray welwel: dhibka wuu ka jibaadaa, khayrkana wuu ka celiyaa, marka laga reebo kuwa salaadda tukada ee leh dabeecado la ammaanay, sida xaqa hantida, rumaynta Maalinta Xisaabta, ilaalinta sharafta, ammaanada, ballamada iyo markhaatiga. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة المعارج سورة مكية. تبدأ بسائل سأل العذاب، وتصف يوم القيامة والنار، وتقرر أن الإنسان خُلق هلوعًا: يجزع في الشر ويمنع في الخير، إلا المصلين المتصفين بصفات ممدوحة: الحق المعلوم في الأموال، والتصديق بيوم الدين، وحفظ الفروج، والأمانات والعهود، والشهادات. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Ma'arij is a Makkan Surah. It opens with someone who asked for the punishment, and describes the Day of Resurrection and the Fire. It states that humans were created anxious, despairing in hardship and withholding in good, except those who pray and have praised traits: a known right in their wealth, belief in the Day of Judgement, guarding chastity, trusts, covenants and testimony. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 70,
+        "verses": {
+          "from": 19,
+          "to": 21
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verses 70:19-21; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 70,
+        "verses": {
+          "from": 19,
+          "to": 19
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:19/tafsirs/ar-tafsir-muyassar (verse 70:19; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 70,
+        "verses": {
+          "from": 19,
+          "to": 21
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:19/tafsirs/ar-tafseer-al-saddi (verses 70:19-21; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 70,
+        "verses": {
+          "from": 23,
+          "to": 23
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verse 70:23; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 70,
+        "verses": {
+          "from": 19,
+          "to": 19
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:19/tafsirs/ar-tafsir-muyassar (verse 70:19; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 70,
+        "verses": {
+          "from": 23,
+          "to": 23
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:23/tafsirs/ar-tafseer-al-saddi (verse 70:23; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 70,
+        "verses": {
+          "from": 32,
+          "to": 32
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verse 70:32; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 70,
+        "verses": {
+          "from": 31,
+          "to": 31
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:31/tafsirs/ar-tafsir-muyassar (verse 70:31; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 70,
+        "verses": {
+          "from": 32,
+          "to": 32
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:32/tafsirs/ar-tafseer-al-saddi (verse 70:32; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "070-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ku joogtaynta iyo ilaalinta salaadda",
+        "ar": "المداومة على الصلاة والمحافظة عليها",
+        "en": "Constancy in prayer and guarding it"
+      },
+      "explanation": {
+        "so": "Kuwa laga reebay dabeecadda welwelka waa kuwa salaadda ku joogteeya oo ilaaliya. al-Mukhtasar: waqtigeeda ayay tukadaan, daahirnimo iyo xasilloonina way ku tukadaan; al-Sacdi: waqtigeeda, shuruudaheeda iyo dhammaystirkeeda.",
+        "ar": "استُثني من الهلع المصلون الذين هم على صلاتهم دائمون وعليها يحافظون، قال المختصر: يؤدونها في وقتها بطهارة وطمأنينة، وقال السعدي: في أوقاتها بشروطها ومكملاتها.",
+        "en": "Those exempted from human anxiety are those constant in their prayer and who guard it. al-Mukhtasar: they pray on time, with purity and calm; al-Sa'di: on time, with its conditions and completions."
+      },
+      "verses": [
+        {
+          "from": 23,
+          "to": 23
+        },
+        {
+          "from": 34,
+          "to": 34
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 70,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verse 70:23; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 70,
+          "verses": {
+            "from": 19,
+            "to": 19
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:19/tafsirs/ar-tafsir-muyassar (verse 70:19; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 70,
+          "verses": {
+            "from": 23,
+            "to": 23
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:23/tafsirs/ar-tafseer-al-saddi (verse 70:23; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 70,
+          "verses": {
+            "from": 34,
+            "to": 34
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verse 70:34; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 70,
+          "verses": {
+            "from": 31,
+            "to": 31
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:31/tafsirs/ar-tafsir-muyassar (verse 70:31; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 70,
+          "verses": {
+            "from": 34,
+            "to": 34
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:34/tafsirs/ar-tafseer-al-saddi (verse 70:34; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — praise of traits. al-Muyassar has no 70:23 or 70:34 headers; its 70:19 and 70:31 blocks cover them."
+      }
+    },
+    {
+      "id": "070-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Xaq la yaqaan oo hantida ku jira",
+        "ar": "الحق المعلوم في المال للسائل والمحروم",
+        "en": "A known right in one's wealth for those who ask and the deprived"
+      },
+      "explanation": {
+        "so": "Kuwa la ammaanay hantidooda waxaa ku jira xaq la yaqaan oo ay siiyaan kan weydiista iyo kan aan weydiisan ee rizqiga laga reebay. al-Mukhtasar: qayb go'an oo waajib ah; al-Muyassar: waa sakada; al-Sacdi: sako iyo sadaqo.",
+        "ar": "من صفات الممدوحين أن في أموالهم حقًّا معلومًا للسائل والمحروم، قال المختصر: نصيب محدد مفروض، وقال الميسر: وهو الزكاة، وقال السعدي: من زكاة وصدقة.",
+        "en": "Among the praised traits: a known right in their wealth for the one who asks and the one deprived. al-Mukhtasar: a fixed, obligatory share; al-Muyassar: it is zakat; al-Sa'di: zakat and charity."
+      },
+      "verses": [
+        {
+          "from": 24,
+          "to": 25
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 70,
+          "verses": {
+            "from": 24,
+            "to": 25
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verses 70:24-25; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 70,
+          "verses": {
+            "from": 19,
+            "to": 19
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:19/tafsirs/ar-tafsir-muyassar (verse 70:19; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 70,
+          "verses": {
+            "from": 24,
+            "to": 25
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:24/tafsirs/ar-tafseer-al-saddi (verses 70:24-25; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — praise. The three summaries define the right differently (attributed); no zakat ruling is drafted."
+      }
+    },
+    {
+      "id": "070-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Rumaynta Maalinta Xisaabta iyo ka cabsiga cadaabka",
+        "ar": "التصديق بيوم الدين والإشفاق من العذاب",
+        "en": "Believing in the Day of Judgement and fearing punishment"
+      },
+      "explanation": {
+        "so": "Kuwa la ammaanay waxay rumeeyaan Maalinta Abaalgudka, wayna ka cabsadaan cadaabka Rabbigood. al-Muyassar: cadaabka Rabbigood qofna kama aamin noqon karo; al-Sacdi: wuxuu ka tagaa wax kasta oo cadaab ugu dhowaysiinaya.",
+        "ar": "من صفات الممدوحين التصديق بيوم الدين والإشفاق من عذاب ربهم، قال الميسر: عذاب ربهم لا ينبغي أن يأمنه أحد، وقال السعدي: فيتركون كل ما يقربهم من عذاب الله.",
+        "en": "The praised believe in the Day of Judgement and fear their Lord's punishment. al-Muyassar: no one should feel safe from it; al-Sa'di: so they leave all that brings them near it."
+      },
+      "verses": [
+        {
+          "from": 26,
+          "to": 27
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 70,
+          "verses": {
+            "from": 26,
+            "to": 27
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verses 70:26-27; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 70,
+          "verses": {
+            "from": 19,
+            "to": 19
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:19/tafsirs/ar-tafsir-muyassar (verse 70:19; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 70,
+          "verses": {
+            "from": 26,
+            "to": 27
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:26/tafsirs/ar-tafseer-al-saddi (verses 70:26-27; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — praise."
+      }
+    },
+    {
+      "id": "070-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ilaalinta sharafta (cawrada)",
+        "ar": "حفظ الفروج",
+        "en": "Guarding one's chastity"
+      },
+      "explanation": {
+        "so": "Kuwa la ammaanay waxay ilaashadaan cawradooda. al-Mukhtasar: way qariyaan oo ka fogeeyaan xumaanta; al-Sacdi: kama gutaan wax xaaraan ah, wayna ka ilaaliyaan eegid iyo taabasho aan bannaanayn.",
+        "ar": "من صفات الممدوحين حفظ الفروج، قال المختصر: بسترها وإبعادها عن الفواحش، وقال السعدي: يحفظونها من الوطء المحرم ومن النظر والمس ممن لا يجوز له.",
+        "en": "The praised guard their chastity. al-Mukhtasar: by covering and keeping away from indecency; al-Sa'di: from unlawful relations, and from being seen or touched by those not permitted."
+      },
+      "verses": [
+        {
+          "from": 29,
+          "to": 29
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 70,
+          "verses": {
+            "from": 29,
+            "to": 29
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verse 70:29; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 70,
+          "verses": {
+            "from": 19,
+            "to": 19
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:19/tafsirs/ar-tafsir-muyassar (verse 70:19; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 70,
+          "verses": {
+            "from": 29,
+            "to": 29
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:29/tafsirs/ar-tafseer-al-saddi (verse 70:29; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [
+          "context_sensitive"
+        ],
+        "notes": "AI research note (unreviewed): derived — praise. The exceptions in 70:30–31 (spouses and \"those their right hands possess\") are a legal matter and are NOT drafted — refer to scholars."
+      }
+    },
+    {
+      "id": "070-c05",
+      "order": 5,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ilaalinta ammaanada iyo ballamada",
+        "ar": "رعاية الأمانات والعهود",
+        "en": "Keeping trusts and covenants"
+      },
+      "explanation": {
+        "so": "Kuwa la ammaanay waxay ilaaliyaan ammaanadooda iyo ballamadooda. al-Mukhtasar: hanti iyo sir, ammaanada ma khiyaamaan, ballamana ma jebiyaan; al-Muyassar: ammaanada Alle iyo tan addoomada.",
+        "ar": "من صفات الممدوحين رعاية الأمانات والعهود، قال المختصر: من الأموال والأسرار، لا يخونون ولا ينقضون، وقال الميسر: أمانات الله وأمانات العباد.",
+        "en": "The praised keep their trusts and covenants. al-Mukhtasar: wealth, secrets and the like; they neither betray nor break promises; al-Muyassar: trusts owed to Allah and to people."
+      },
+      "verses": [
+        {
+          "from": 32,
+          "to": 32
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 70,
+          "verses": {
+            "from": 32,
+            "to": 32
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verse 70:32; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 70,
+          "verses": {
+            "from": 31,
+            "to": 31
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:31/tafsirs/ar-tafsir-muyassar (verse 70:31; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 70,
+          "verses": {
+            "from": 32,
+            "to": 32
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:32/tafsirs/ar-tafseer-al-saddi (verse 70:32; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — praise."
+      }
+    },
+    {
+      "id": "070-c06",
+      "order": 6,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Markhaatiga oo si xaq ah loo oogo",
+        "ar": "القيام بالشهادة",
+        "en": "Upholding testimony"
+      },
+      "explanation": {
+        "so": "Kuwa la ammaanay markhaatigooda way oogaan. al-Mukhtasar: qaraabo iyo cadownimo midna saamayn kuma yeeshaan; al-Muyassar: xaq ah, beddel iyo qarin la'aan.",
+        "ar": "من صفات الممدوحين القيام بالشهادات، قال المختصر: لا تؤثر فيها قرابة ولا عداوة، وقال الميسر: بالحق دون تغيير أو كتمان.",
+        "en": "The praised uphold their testimony. al-Mukhtasar: neither kinship nor enmity affects it; al-Muyassar: truthfully, without altering or concealing it."
+      },
+      "verses": [
+        {
+          "from": 33,
+          "to": 33
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 70,
+          "verses": {
+            "from": 33,
+            "to": 33
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verse 70:33; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 70,
+          "verses": {
+            "from": 31,
+            "to": 31
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:31/tafsirs/ar-tafsir-muyassar (verse 70:31; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 70,
+          "verses": {
+            "from": 33,
+            "to": 33
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:33/tafsirs/ar-tafseer-al-saddi (verse 70:33; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — praise."
+      }
+    },
+    {
+      "id": "070-c07",
+      "order": 7,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Samir qurxoon",
+        "ar": "الصبر الجميل",
+        "en": "Beautiful patience"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray samir qurxoon. al-Mukhtasar iyo al-Muyassar: samir aan jibaad iyo cabasho lahayn; al-Muyassar: cabasho aan Alle mooyee cid kale loo gudbin; al-Sacdi: dacwada oo lagu sii socdo iyadoo aan la caajisin.",
+        "ar": "أُمر النبي ﷺ بالصبر الجميل، قال المختصر والميسر: لا جزع فيه ولا شكوى، وزاد الميسر: لغير الله، وقال السعدي: الاستمرار على الدعوة بلا ضجر ولا ملل.",
+        "en": "The Prophet ﷺ is commanded to show beautiful patience. al-Mukhtasar and al-Muyassar: without despair or complaint; al-Muyassar: no complaint to anyone but Allah; al-Sa'di: continuing the call without weariness."
+      },
+      "verses": [
+        {
+          "from": 5,
+          "to": 5
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 70,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verse 70:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 70,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:5/tafsirs/ar-tafsir-muyassar (verse 70:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 70,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:5/tafsirs/ar-tafseer-al-saddi (verse 70:5; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "070-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: jibaadka dhibka iyo celinta khayrka",
+        "ar": "التحذير من الجزع في الشر والمنع في الخير",
+        "en": "Warning against despair in hardship and withholding in prosperity"
+      },
+      "explanation": {
+        "so": "Aadanaha waxaa lagu abuuray welwel: markuu dhib taabto wuu jibaadaa, markuu khayr taabtona wuu celiyaa. al-Sacdi: ma adeegsado samir iyo raalli ahaansho, mana ku shukriyo nimcada.",
+        "ar": "خُلق الإنسان هلوعًا: إذا مسه الشر جزوعًا، وإذا مسه الخير منوعًا، وقال السعدي: لا يستعمل الصبر والرضا، ولا يشكر الله على نعمه.",
+        "en": "Humans were created anxious: despairing when hardship touches them, withholding when good touches them. al-Sa'di: not using patience and contentment, nor thanking Allah for His favours."
+      },
+      "verses": [
+        {
+          "from": 19,
+          "to": 21
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 70,
+          "verses": {
+            "from": 19,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verses 70:19-21; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 70,
+          "verses": {
+            "from": 19,
+            "to": 19
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:19/tafsirs/ar-tafsir-muyassar (verse 70:19; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 70,
+          "verses": {
+            "from": 19,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:19/tafsirs/ar-tafseer-al-saddi (verses 70:19-21; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning — a description of human nature with the praised exception (70:22–35)."
+      }
+    },
+    {
+      "id": "070-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: hanti uruurin oo aan xaqeeda la bixin",
+        "ar": "التحذير من جمع المال ومنع حقه",
+        "en": "Warning against hoarding wealth and withholding its due"
+      },
+      "explanation": {
+        "so": "Naartu waxay u yeedhaysaa qofkii xaqa ka jeedsaday, hantina uruuriyey oo kaydiyey. al-Muyassar: ma bixin xaqii Alle ee ku jiray; al-Mukhtasar: wuu ku bakhaylay bixinta jidka Alle.",
+        "ar": "تدعو النار من أدبر وتولى وجمع فأوعى، قال الميسر: ولم يؤد حق الله فيه، وقال المختصر: وضن بالإنفاق منه في سبيل الله.",
+        "en": "The Fire calls whoever turned away, and amassed and hoarded wealth. al-Muyassar: without paying Allah's due in it; al-Mukhtasar: withholding spending in Allah's way."
+      },
+      "verses": [
+        {
+          "from": 18,
+          "to": 18
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 70,
+          "verses": {
+            "from": 18,
+            "to": 18
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/70 (verse 70:18; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 70,
+          "verses": {
+            "from": 15,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/70:15/tafsirs/ar-tafsir-muyassar (verse 70:15; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 70,
+          "verses": {
+            "from": 18,
+            "to": 18
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/70:18/tafsirs/ar-tafseer-al-saddi (verse 70:18; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. al-Muyassar has no 70:18 header; its 70:15 block covers 15–18."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

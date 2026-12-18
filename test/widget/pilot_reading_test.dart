@@ -53,7 +53,7 @@ void main() {
   }
 
   // Batches 10.1–10.2: long drafts in Arabic RTL, smallest phone, 2.0x text.
-  for (final n in [3, 4, 7, 9, 16, 17, 22, 24, 33, 49, 58]) {
+  for (final n in [3, 4, 7, 9, 16, 17, 22, 24, 33, 49, 58, 65]) {
     testWidgets('Surah $n draft reads to the end: ar, 320dp, 2.0x', (
       tester,
     ) async {
