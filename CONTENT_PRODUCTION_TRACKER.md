@@ -8,11 +8,11 @@
 
 | Measure | Value |
 |---------|-------|
-| Surahs with drafted content | 32 / 114 |
+| Surahs with drafted content | 42 / 114 |
 | Surahs religiously verified | 0 / 114 |
-| Drafted Surahs with a research document | 32 / 32 |
-| Commands and guidance (drafted) | 206 |
-| Prohibitions and warnings (drafted) | 172 |
+| Drafted Surahs with a research document | 42 / 42 |
+| Commands and guidance (drafted) | 267 |
+| Prohibitions and warnings (drafted) | 227 |
 | Files failing development validation | 0 |
 
 ## Batches (Phase 10)
@@ -22,7 +22,7 @@
 | 10.1 | 001–010 | 10/10 | drafted, not reviewed |
 | 10.2 | 011–020 | 10/10 | drafted, not reviewed |
 | 10.3 | 021–030 | 10/10 | drafted, not reviewed |
-| 10.4 | 031–040 | 0/10 | not started (awaiting authorization) |
+| 10.4 | 031–040 | 10/10 | drafted, not reviewed |
 | 10.5 | 041–050 | 0/10 | not started (awaiting authorization) |
 | 10.6 | 051–060 | 0/10 | not started (awaiting authorization) |
 | 10.7 | 061–070 | 0/10 | not started (awaiting authorization) |
@@ -69,16 +69,16 @@ Columns: Research · Overview (status, languages) · Cmd = commands and guidance
 | 28 | Al-Qasas / Al-Qasas | 10.3 | Draft research | draft (3 lang.) | 6 | 5 | 45 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 28:34 missing, 3 duplicated blocks, 28:47 fragment; 2 open scholar questions (content/research/028-al-qasas.md §6) | 1 |
 | 29 | Al-Cankabuut / Al-'Ankabut | 10.3 | Draft research | draft (3 lang.) | 7 | 5 | 51 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; 29:46 exception (fighting clause) left to the scholar; al-Muyassar 29:29 missing, 65=66 duplicated; 3 open scholar questions (content/research/029-al-ankabut.md §6); 2 flagged item(s) | 1 |
 | 30 | Ar-Ruum / Ar-Rum | 10.3 | Draft research | draft (3 lang.) | 6 | 5 | 47 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 30:4/5/15/18 missing, 2=3 and 6=7 duplicated; 3 open scholar questions (content/research/030-ar-rum.md §6); 3 flagged item(s) | 1 |
-| 31 | Luqmaan / Luqman | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 32 | As-Sajdah / As-Sajdah | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 33 | Al-Axzaab / Al-Ahzab | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 34 | Saba / Saba | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 35 | Faatir / Fatir | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 36 | Yaa-Siin / Ya-Sin | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 37 | As-Saaffaat / As-Saffat | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 38 | Saad / Sad | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 39 | Az-Zumar / Az-Zumar | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
-| 40 | Ghaafir / Ghafir | 10.4 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
+| 31 | Luqmaan / Luqman | 10.4 | Draft research | draft (3 lang.) | 8 | 6 | 51 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; 2 open scholar questions (content/research/031-luqman.md §6) | 1 |
+| 32 | As-Sajdah / As-Sajdah | 10.4 | Draft research | draft (3 lang.) | 4 | 5 | 37 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; 2 open scholar questions (content/research/032-as-sajdah.md §6) | 1 |
+| 33 | Al-Axzaab / Al-Ahzab | 10.4 | Draft research | draft (3 lang.) | 10 | 7 | 71 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 33:42/46/61/65/66/68 missing; al-Saʿdi 9=10; c09 flagged legal_ruling+disputed+context_sensitive (face covering differs); 4 open scholar questions (content/research/033-al-ahzab.md §6); 3 flagged item(s) | 1 |
+| 34 | Saba / Saba | 10.4 | Draft research | draft (3 lang.) | 5 | 6 | 48 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 34:17 missing, 3=4 duplicated; 2 open scholar questions (content/research/034-saba.md §6) | 1 |
+| 35 | Faatir / Fatir | 10.4 | Draft research | draft (3 lang.) | 7 | 5 | 45 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 35:6, 20–24, 30, 35 missing; al-Saʿdi 20=21; 2 open scholar questions (content/research/035-fatir.md §6) | 1 |
+| 36 | Yaa-Siin / Ya-Sin | 10.4 | Draft research | draft (3 lang.) | 5 | 6 | 48 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Mukhtasar 4=5, 26=27; al-Muyassar 3/4/17/24/25 missing, 20=21; al-Saʿdi 71–73, 74=75 duplicated; 2 open scholar questions (content/research/036-ya-sin.md §6) | 1 |
+| 37 | As-Saaffaat / As-Saffat | 10.4 | Draft research | draft (3 lang.) | 6 | 4 | 47 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar ~50 headers missing; al-Mukhtasar and al-Saʿdi duplicated blocks; al-Saʿdi 82/96/176/179 missing; 2 open scholar questions (content/research/037-as-saffat.md §6) | 1 |
+| 38 | Saad / Sad | 10.4 | Draft research | draft (3 lang.) | 4 | 5 | 42 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 18 headers missing; al-Saʿdi 85 missing, 35–38 duplicated; 2 open scholar questions (content/research/038-sad.md §6) | 1 |
+| 39 | Az-Zumar / Az-Zumar | 10.4 | Draft research | draft (3 lang.) | 6 | 6 | 53 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 39:12/18/26 missing; c03 flagged context_sensitive (emigration); 3 open scholar questions (content/research/039-az-zumar.md §6); 1 flagged item(s) | 1 |
+| 40 | Ghaafir / Ghafir | 10.4 | Draft research | draft (3 lang.) | 6 | 5 | 48 traceable, not source-checked | ✅ | draft · AI-assisted · not reviewed | so: draft, ar: draft, en: draft | Ibn Kathir not consulted; al-Muyassar 40:54/71/72/74 missing; al-Saʿdi 73=74; 2 open scholar questions (content/research/040-ghafir.md §6) | 1 |
 | 41 | Fussilat / Fussilat | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
 | 42 | Ash-Shuuraa / Ash-Shuraa | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
 | 43 | Az-Zukhruf / Az-Zukhruf | 10.5 | Not started | — | — | — | — | ✅ | — | — |  | 1 |
