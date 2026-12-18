@@ -10,26 +10,484 @@
   "revelation": "makki",
   "ayahCount": 25,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Inshiqaaq waa suurad Makki ah. Waxay sharraxaysaa samada oo dillaacda iyo dhulka oo la fidiyo, iyagoo Rabbigood adeecaya. Waxay sheegaysaa in bini-aadamku u socdo oo la kulmi doono Rabbigiis, kan diiwaankiisa midig lagu siiyo iyo kan gadaal laga siiyo, waxayna canaanaysaa kuwa aan rumaynin oo aan u hoggaansamin marka Qur'aanka loo akhriyo. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الانشقاق سورة مكية. تصف انشقاق السماء ومدّ الأرض وطاعتهما لربهما، وتخبر أن الإنسان عامل وملاقٍ ربه، وتذكر من يؤتى كتابه بيمينه ومن يؤتاه وراء ظهره، وتنكر على من لا يؤمن ولا يخضع إذا قرئ عليه القرآن. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Inshiqaq is a Makkan Surah. It describes the sky splitting and the earth stretched out, both obeying their Lord. It states that man is labouring towards his Lord and will meet Him, contrasts the one given his record in the right hand with the one given it behind his back, and reproaches those who neither believe nor submit when the Qur'an is recited. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 84,
+        "verses": {
+          "from": 6,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/84 (verse 84:6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 84,
+        "verses": {
+          "from": 6,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/84:6/tafsirs/ar-tafsir-muyassar (verse 84:6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 84,
+        "verses": {
+          "from": 6,
+          "to": 6
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/84:6/tafsirs/ar-tafseer-al-saddi (verse 84:6; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 84,
+        "verses": {
+          "from": 7,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/84 (verses 84:7-8; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 84,
+        "verses": {
+          "from": 7,
+          "to": 7
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/84:7/tafsirs/ar-tafsir-muyassar (verse 84:7; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 84,
+        "verses": {
+          "from": 7,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/84:7/tafsirs/ar-tafseer-al-saddi (verses 84:7-8; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 84,
+        "verses": {
+          "from": 20,
+          "to": 21
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/84 (verses 84:20-21; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 84,
+        "verses": {
+          "from": 21,
+          "to": 21
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/84:21/tafsirs/ar-tafsir-muyassar (verse 84:21; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 84,
+        "verses": {
+          "from": 20,
+          "to": 21
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/84:20/tafsirs/ar-tafseer-al-saddi (verses 84:20-21; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "084-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Qof kastaa camal ayuu falaa, Rabbigiisna wuu la kulmi doonaa",
+        "ar": "كل إنسان عامل وملاقٍ ربه",
+        "en": "Every person is labouring and will meet his Lord"
+      },
+      "explanation": {
+        "so": "Bini-aadamow, khayr ama shar ayaad camal falaysaa, Maalinta Qiyaamahana Alle ayaad la kulmi doontaa si uu kuugu abaal mariyo. al-Sacdi: abaalgud ayaad ka heli doontaa, fadligiisa haddaad nasiib leedahay ama caddaaladdiisa.",
+        "ar": "الإنسان عامل إما خيرًا وإما شرًّا، وملاقٍ ربه يوم القيامة ليجازيه، وقال السعدي: فلا تعدم منه جزاء بالفضل إن كنت سعيدًا أو بالعدل.",
+        "en": "Man is doing either good or evil and will meet his Lord on the Day of Resurrection to be recompensed. al-Sa'di: he will not miss his recompense, by His grace if blessed or by His justice."
+      },
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 84,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/84 (verse 84:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 84,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/84:6/tafsirs/ar-tafsir-muyassar (verse 84:6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 84,
+          "verses": {
+            "from": 6,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/84:6/tafsirs/ar-tafseer-al-saddi (verse 84:6; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement addressed to man."
+      }
+    },
+    {
+      "id": "084-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Xisaab fudud ayaa u ah kan diiwaankiisa midig lagu siiyo",
+        "ar": "الحساب اليسير لمن أوتي كتابه بيمينه",
+        "en": "An easy reckoning for whoever is given his record in his right hand"
+      },
+      "explanation": {
+        "so": "Kan diiwaanka camalkiisa midigtiisa lagu siiyo, xisaab fudud ayaa loo samayn doonaa: camalkiisa ayaa loo bandhigaa iyadoon lagu qabanayn. al-Muyassar: isagoo Rabbigiis rumeeyey; al-Sacdi: Alle wuu u qiraa dembiyadiisa kadibna wuu u asturaa.",
+        "ar": "من أُعطي صحيفة أعماله بيمينه يحاسب حسابًا سهلًا، يعرض عليه عمله دون مؤاخذة، وقال الميسر: وهو مؤمن بربه، وقال السعدي: يقرره الله بذنوبه ثم يسترها عليه.",
+        "en": "Whoever is given his record in his right hand will have an easy reckoning: his deeds are shown to him without his being held to account. al-Muyassar: he believed in his Lord; al-Sa'di: Allah makes him acknowledge his sins and then covers them."
+      },
+      "verses": [
+        {
+          "from": 7,
+          "to": 8
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 84,
+          "verses": {
+            "from": 7,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/84 (verses 84:7-8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 84,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/84:7/tafsirs/ar-tafsir-muyassar (verse 84:7; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 84,
+          "verses": {
+            "from": 7,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/84:7/tafsirs/ar-tafseer-al-saddi (verses 84:7-8; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — description of the Hereafter. al-Muyassar's 84:7 block covers 7–9."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "084-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: farxad halmaan leh iyo malaynta inaan loo noqonayn Alle",
+        "ar": "التحذير من الغفلة والظن بعدم الرجوع إلى الله",
+        "en": "Warning against heedless joy and thinking there is no return to Allah"
+      },
+      "explanation": {
+        "so": "Kan diiwaankiisa gadaal laga siiyo, adduunka wuxuu ku dhex jiray qoyskiisa isagoo ku faraxsan gaalnimadiisa iyo dembiyadiisa, wuxuuna u maleeyey inaanu Rabbigiis u noqonayn. al-Muyassar: isagoo kibirsan oo aan cawaaqibta ka fikirin.",
+        "ar": "من أوتي كتابه وراء ظهره كان في أهله فرحًا بما هو عليه من الكفر والمعاصي، وظن أنه لن يرجع إلى ربه، وقال الميسر: مسرورًا مغرورًا لا يفكر في العواقب.",
+        "en": "The one given his record behind his back lived among his family pleased with his disbelief and sins, and thought he would never return to his Lord. al-Muyassar: self-satisfied and deluded, not thinking of the consequences."
+      },
+      "verses": [
+        {
+          "from": 13,
+          "to": 14
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 84,
+          "verses": {
+            "from": 13,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/84 (verses 84:13-14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 84,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/84:10/tafsirs/ar-tafsir-muyassar (verse 84:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 84,
+          "verses": {
+            "from": 13,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/84:13/tafsirs/ar-tafseer-al-saddi (verses 84:13-14; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. al-Muyassar's 84:10 block covers 10–15."
+      }
+    },
+    {
+      "id": "084-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: rumayn la'aan iyo u hoggaansami la'aanta Qur'aanka",
+        "ar": "التحذير من عدم الإيمان وعدم الخضوع للقرآن",
+        "en": "Warning against unbelief and not submitting to the Qur'an"
+      },
+      "explanation": {
+        "so": "Gaaladu ma rumeeyaan Alle iyo Maalinta Aakhiro, marka Qur'aanka loo akhriyana uma sujuudaan Rabbigood. al-Muyassar iyo al-Sacdi: uma hoggaansamaan Qur'aanka iyo amarradiisa iyo reebabkiisa.",
+        "ar": "الكفار لا يؤمنون بالله واليوم الآخر، وإذا قرئ عليهم القرآن لا يسجدون لربهم، وقال الميسر والسعدي: لا يسلّمون بما جاء فيه ولا ينقادون لأوامره ونواهيه.",
+        "en": "The disbelievers do not believe in Allah and the Last Day, and when the Qur'an is recited to them they do not prostrate to their Lord. al-Muyassar and al-Sa'di: they do not submit to it or follow its commands and prohibitions."
+      },
+      "verses": [
+        {
+          "from": 20,
+          "to": 21
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 84,
+          "verses": {
+            "from": 20,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/84 (verses 84:20-21; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 84,
+          "verses": {
+            "from": 21,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/84:21/tafsirs/ar-tafsir-muyassar (verse 84:21; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 84,
+          "verses": {
+            "from": 20,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/84:20/tafsirs/ar-tafseer-al-saddi (verses 84:20-21; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning. Whether 84:21 is a verse of prostration is not stated in the sources read and is not drafted. al-Muyassar's 84:20 and 84:21 blocks are near-duplicates covering 20–24."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

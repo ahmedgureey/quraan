@@ -10,26 +10,561 @@
   "revelation": "makki",
   "ayahCount": 19,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Aclaa waa suurad Makki ah. Waxay ku bilaabanaysaa amar ah in la nasahiyo magaca Rabbiga Sare ee abuuray, qaddaray oo hanuuniyey. Waxay Nebiga ﷺ u ballanqaadaysaa inuu Qur'aanka akhrin doono, waxayna faraysaa waanada; qofka Alle ka cabsada ayaa ka faa'iidaysta. Waxay sheegaysaa in uu guulaystay kan naftiisa daahiriya, Rabbigiis xusa oo tukada, waxayna ka digaysaa doorbidka adduunka, iyadoo aakhiro ka khayr badan tahay oo ka waarid badan tahay. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الأعلى سورة مكية. تبدأ بالأمر بتنزيه اسم الرب الأعلى الذي خلق وقدّر وهدى، وتعد النبي ﷺ بإقرائه القرآن، وتأمره بالتذكير، وأن من يخشى الله يتعظ، وتخبر بفلاح من تطهّر وذكر ربه وصلّى، وتحذر من إيثار الدنيا والآخرة خير وأبقى. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-A'la is a Makkan Surah. It opens by commanding the glorification of the name of the Most High Lord who created, ordained and guided. It promises the Prophet ﷺ that he will be taught the Qur'an, commands him to remind, and says the one who fears Allah takes heed. It declares successful the one who purifies himself, remembers his Lord and prays, and warns against preferring this world when the Hereafter is better and more lasting. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 87,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/87 (verse 87:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 87,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/87:1/tafsirs/ar-tafsir-muyassar (verse 87:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 87,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/87:1/tafsirs/ar-tafseer-al-saddi (verse 87:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 87,
+        "verses": {
+          "from": 9,
+          "to": 9
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/87 (verse 87:9; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 87,
+        "verses": {
+          "from": 9,
+          "to": 9
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/87:9/tafsirs/ar-tafsir-muyassar (verse 87:9; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 87,
+        "verses": {
+          "from": 9,
+          "to": 9
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/87:9/tafsirs/ar-tafseer-al-saddi (verse 87:9; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 87,
+        "verses": {
+          "from": 14,
+          "to": 15
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/87 (verses 87:14-15; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 87,
+        "verses": {
+          "from": 14,
+          "to": 14
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/87:14/tafsirs/ar-tafsir-muyassar (verse 87:14; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 87,
+        "verses": {
+          "from": 14,
+          "to": 15
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/87:14/tafsirs/ar-tafseer-al-saddi (verses 87:14-15; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "087-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Nasahinta iyo weynaynta Rabbiga Sare",
+        "ar": "تنزيه الرب الأعلى",
+        "en": "Glorifying the Most High Lord"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu nasahiyo Rabbigiisa sare, isagoo magaciisa ku dhawaaqaya marka uu xusayo. al-Muyassar: in laga nasahiyo shariig iyo nuqsaan; al-Sacdi: Alle wuxuu amrayaa tasbiixdiisa oo ka kooban xuskiisa, cibaadadiisa iyo u khushuucidda weynidiisa.",
+        "ar": "أُمر النبي ﷺ بتنزيه ربه الأعلى ناطقًا باسمه عند ذكره، وقال الميسر: عن الشريك والنقائص، وقال السعدي: يأمر تعالى بتسبيحه المتضمن لذكره وعبادته والخضوع لجلاله.",
+        "en": "The Prophet ﷺ is told to glorify his Most High Lord, uttering His name when remembering Him. al-Muyassar: above any partner or flaw; al-Sa'di: Allah commands His glorification, which includes remembering and worshipping Him and humbling oneself before His majesty."
+      },
+      "verses": [
+        {
+          "from": 1,
+          "to": 1
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 87,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/87 (verse 87:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 87,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/87:1/tafsirs/ar-tafsir-muyassar (verse 87:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 87,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/87:1/tafsirs/ar-tafseer-al-saddi (verse 87:1; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ; al-Sa'di words it as a general command to glorify. al-Muyassar's 87:1 block covers 1–5."
+      }
+    },
+    {
+      "id": "087-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Daahirinta nafta, xuska Alle iyo salaadda",
+        "ar": "تزكية النفس وذكر الله والصلاة",
+        "en": "Purifying the self, remembering Allah and praying"
+      },
+      "explanation": {
+        "so": "Waa guulaystay kan naftiisa ka daahiriya shirkiga iyo dembiyada, Rabbigiisna ku xusa xusyada la sharciyeeyey, salaaddana u tukada sida loo baahan yahay. al-Muyassar: kan naftiisa ka daahiriya akhlaaqda xun, oo salaadda waqtigeeda ku ooga; al-Sacdi: salaaddu waa miisaanka iimaanka.",
+        "ar": "فاز من تطهّر من الشرك والمعاصي، وذكر ربه بما شرع، وأدى الصلاة بصفتها المطلوبة، وقال الميسر: طهر نفسه من الأخلاق السيئة وأقام الصلاة في أوقاتها، وقال السعدي: الصلاة ميزان الإيمان.",
+        "en": "Successful is the one who purifies himself from shirk and sins, remembers his Lord in the ways prescribed, and performs the prayer as required. al-Muyassar: purifies himself of bad character and establishes prayer at its times; al-Sa'di: prayer is the measure of faith."
+      },
+      "verses": [
+        {
+          "from": 14,
+          "to": 15
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 87,
+          "verses": {
+            "from": 14,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/87 (verses 87:14-15; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 87,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/87:14/tafsirs/ar-tafsir-muyassar (verse 87:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 87,
+          "verses": {
+            "from": 14,
+            "to": 15
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/87:14/tafsirs/ar-tafseer-al-saddi (verses 87:14-15; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement of success, not an imperative. al-Sa'di rejects reading 87:14 as zakat al-fitr; that discussion is not drafted. al-Muyassar's 87:11 and 87:14 blocks carry the same text."
+      }
+    },
+    {
+      "id": "087-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Waanada iyo xusuusinta meesha ay wax ka tarto",
+        "ar": "التذكير حيث تنفع الذكرى",
+        "en": "Reminding where the reminder benefits"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu dadka ku waaniyo waxyiga, inta waanadu la maqlayo. al-Muyassar: u gaar yeel xusuusinta kan laga rajaynayo; al-Sacdi: mafhuumkeedu waa haddii xusuusintu xumaan kordhinayso ama khayr dhimayso, lama amro.",
+        "ar": "أُمر النبي ﷺ أن يعظ الناس بالقرآن ما دامت الذكرى مسموعة، وقال الميسر: خُصّ بالتذكير من يرجى منه التذكر، وقال السعدي: مفهومه أنه إن كان التذكير يزيد في الشر أو ينقص من الخير لم يؤمر به.",
+        "en": "The Prophet ﷺ is told to admonish people with the revelation as long as the reminder is heard. al-Muyassar: direct reminders to those expected to take heed; al-Sa'di: by implication, if reminding increases evil or reduces good, it is not commanded."
+      },
+      "verses": [
+        {
+          "from": 9,
+          "to": 9
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 87,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/87 (verse 87:9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 87,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/87:9/tafsirs/ar-tafsir-muyassar (verse 87:9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 87,
+          "verses": {
+            "from": 9,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/87:9/tafsirs/ar-tafseer-al-saddi (verse 87:9; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ."
+      }
+    },
+    {
+      "id": "087-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ka cabsiga Alle ayaa keena waantoobidda",
+        "ar": "خشية الله سبب الانتفاع بالموعظة",
+        "en": "Fear of Allah leads to taking heed"
+      },
+      "explanation": {
+        "so": "Qofka Alle ka cabsada ayaa waanada ka faa'iidaysta. al-Sacdi: ka cabsiga Alle iyo ogaanshaha inuu ku abaal marin doono camalkiisa ayaa addoonka ka celiya dembiyada oo ku dadaaliya khayrka.",
+        "ar": "يتعظ بالموعظة من يخاف الله لأنه المنتفع بها، وقال السعدي: خشية الله وعلم العبد بأنه سيجازيه توجب الانكفاف عن المعاصي والسعي في الخيرات.",
+        "en": "The one who fears Allah takes heed of the reminder, for he is the one who benefits. al-Sa'di: fearing Allah and knowing He will recompense one's deeds keeps the servant from sin and drives him to good."
+      },
+      "verses": [
+        {
+          "from": 10,
+          "to": 10
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 87,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/87 (verse 87:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 87,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/87:10/tafsirs/ar-tafsir-muyassar (verse 87:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 87,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/87:10/tafsirs/ar-tafseer-al-saddi (verse 87:10; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "087-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: doorbidka adduunka iyo aakhiro oo laga tago",
+        "ar": "التحذير من إيثار الدنيا على الآخرة",
+        "en": "Warning against preferring this world over the Hereafter"
+      },
+      "explanation": {
+        "so": "Dadku waxay ka hormariyaan nolosha adduunka aakhiro, iyadoo aakhiro ka khayr badan oo ka waarid badan tahay. al-Sacdi: mu'minka caqliga lihi ma doorto wax liita oo ka dhaafo wax wanaagsan, kumana iibsado raaxo saacad ah murug weligeed ah.",
+        "ar": "يقدّم الناس الحياة الدنيا على الآخرة، والآخرة أفضل وأدوم، وقال السعدي: المؤمن العاقل لا يختار الأردأ على الأجود، ولا يبيع لذة ساعة بترحة الأبد.",
+        "en": "People put the life of this world before the Hereafter, though the Hereafter is better and more lasting. al-Sa'di: the sensible believer does not choose the worse over the better, nor sell an hour's pleasure for lasting grief."
+      },
+      "verses": [
+        {
+          "from": 16,
+          "to": 17
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 87,
+          "verses": {
+            "from": 16,
+            "to": 17
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/87 (verses 87:16-17; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 87,
+          "verses": {
+            "from": 16,
+            "to": 16
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/87:16/tafsirs/ar-tafsir-muyassar (verse 87:16; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 87,
+          "verses": {
+            "from": 16,
+            "to": 17
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/87:16/tafsirs/ar-tafseer-al-saddi (verses 87:16-17; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

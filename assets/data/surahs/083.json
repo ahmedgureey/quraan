@@ -10,26 +10,484 @@
   "revelation": "makki",
   "ayahCount": 36,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Al-Mutaffifiin waa suurad Makki ah. Waxay ku bilaabanaysaa digniin culus oo ku socota kuwa miisaanka iyo kaylka nuqsaama: naftooda si buuxda u qaata, dadkana u nuqsaama. Waxay sharraxaysaa diiwaanka kuwa xun iyo kuwa wanaagsan, sida dembiyadu qalbiga u daboolaan, nimcada kuwa wanaagsan, iyo sidii dembiilayaashu ugu jees-jeesi jireen mu'miniinta. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة المطففين سورة مكية. تبدأ بالوعيد الشديد لمن ينقصون الكيل والميزان، يستوفون لأنفسهم وينقصون للناس، وتذكر كتاب الفجار وكتاب الأبرار، وتغطية المعاصي للقلوب، ونعيم الأبرار، وسخرية المجرمين من المؤمنين في الدنيا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Al-Mutaffifin is a Makkan Surah. It opens with a severe threat against those who cheat in measure and weight, taking in full for themselves and giving short to others. It speaks of the records of the wicked and the righteous, how sins cover the heart, the bliss of the righteous, and how the guilty used to mock the believers. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 83,
+        "verses": {
+          "from": 1,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/83 (verses 83:1-3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 83,
+        "verses": {
+          "from": 1,
+          "to": 1
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/83:1/tafsirs/ar-tafsir-muyassar (verse 83:1; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 83,
+        "verses": {
+          "from": 1,
+          "to": 3
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/83:1/tafsirs/ar-tafseer-al-saddi (verses 83:1-3; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 83,
+        "verses": {
+          "from": 14,
+          "to": 14
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/83 (verse 83:14; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 83,
+        "verses": {
+          "from": 10,
+          "to": 10
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/83:10/tafsirs/ar-tafsir-muyassar (verse 83:10; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 83,
+        "verses": {
+          "from": 14,
+          "to": 14
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/83:14/tafsirs/ar-tafseer-al-saddi (verse 83:14; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 83,
+        "verses": {
+          "from": 29,
+          "to": 30
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/83 (verses 83:29-30; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 83,
+        "verses": {
+          "from": 29,
+          "to": 29
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/83:29/tafsirs/ar-tafsir-muyassar (verse 83:29; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 83,
+        "verses": {
+          "from": 29,
+          "to": 30
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/83:29/tafsirs/ar-tafseer-al-saddi (verses 83:29-30; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "083-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "U tartanka camallada Jannada gaadhsiiya",
+        "ar": "التنافس في الأعمال الموصلة إلى نعيم الجنة",
+        "en": "Competing in the deeds that lead to Paradise"
+      },
+      "explanation": {
+        "so": "Nimcada kuwa wanaagsan dartiis, tartamayaashu ha u tartameen. al-Mukhtasar: waa in lagu tartamo ku camal falidda waxa Alle raalli geliya iyo ka tagidda waxa ka cadhaysiiya; al-Sacdi: ha u degdegaan camallada gaadhsiiya.",
+        "ar": "في نعيم الأبرار فليتسابق المتسابقون، قال المختصر: يجب أن يتسابقوا بالعمل بما يرضي الله وترك ما يسخطه، وقال السعدي: يتسابقوا في المبادرة إليه بالأعمال الموصلة إليه.",
+        "en": "For the bliss of the righteous, let those who compete, compete. al-Mukhtasar: they must race by doing what pleases Allah and leaving what angers Him; al-Sa'di: hasten towards it with the deeds that lead to it."
+      },
+      "verses": [
+        {
+          "from": 26,
+          "to": 26
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 83,
+          "verses": {
+            "from": 26,
+            "to": 26
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/83 (verse 83:26; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 83,
+          "verses": {
+            "from": 22,
+            "to": 22
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/83:22/tafsirs/ar-tafsir-muyassar (verse 83:22; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 83,
+          "verses": {
+            "from": 26,
+            "to": 26
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/83:26/tafsirs/ar-tafseer-al-saddi (verse 83:26; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — the imperative form is a general call inside a description of Paradise; al-Mukhtasar words it as an obligation (\"must\"). The description of the drink is not drafted. al-Muyassar's 83:22 block covers 22–28."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "083-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: nuqsaaminta miisaanka iyo kaylka",
+        "ar": "التحذير من تطفيف الكيل والميزان",
+        "en": "Warning against cheating in measure and weight"
+      },
+      "explanation": {
+        "so": "Halaag iyo cadaab culus ayaa u sugan kuwa marka ay dadka wax ka qaadanayaan si buuxda u qaata, marka ay wax siinayaanna kaylka iyo miisaanka u nuqsaama. Ma ogyihiin in loo soo bixin doono xisaab? al-Sacdi: tani waa xatooyo hantida dadka; waxa ku dhiirri geliyey waa iimaan la'aanta Maalinta Aakhiro; al-Muyassar: qofka xada kaylka iyo miisaanka ayaa ka mudan digniinta.",
+        "ar": "الوعيد الشديد لمن يستوفون حقهم من الناس كاملًا، وإذا كالوا لهم أو وزنوا نقصوهم، ألا يوقنون أنهم مبعوثون للحساب؟ قال السعدي: هذا سرقة لأموال الناس، والذي جرأهم عدم إيمانهم باليوم الآخر، وقال الميسر: من يسرقهما ويختلسهما أولى بالوعيد.",
+        "en": "A severe threat is made against those who take full measure from others but give short measure and weight when they give. Do they not expect to be raised for the reckoning? al-Sa'di: this is theft of people's property, and their lack of faith in the Last Day made them bold; al-Muyassar: whoever steals through measures deserves the threat even more."
+      },
+      "verses": [
+        {
+          "from": 1,
+          "to": 6
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 83,
+          "verses": {
+            "from": 1,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/83 (verses 83:1-6; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 83,
+          "verses": {
+            "from": 1,
+            "to": 1
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/83:1/tafsirs/ar-tafsir-muyassar (verse 83:1; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 83,
+          "verses": {
+            "from": 1,
+            "to": 6
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/83:1/tafsirs/ar-tafseer-al-saddi (verses 83:1-6; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning; a moral and commercial point, no legal ruling or penalty is drafted. al-Mukhtasar's remark on the people of Madinah at the Hijrah is not drafted. al-Muyassar's 83:1 block covers 1–6; al-Sa'di 4–6 are one block."
+      }
+    },
+    {
+      "id": "083-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: dembiyada oo qalbiga dabool ku noqda",
+        "ar": "التحذير من المعاصي التي تغطي القلوب",
+        "en": "Warning against sins that cover the heart"
+      },
+      "explanation": {
+        "so": "Waxa ay kasbadeen ee dembiyo ah ayaa qabsaday oo daboolay qalbiyadooda, sidaas darteed ma arkaan xaqa. al-Muyassar: dembiyada badan ayaa qalbiyadooda ka xijaabay rumaynta.",
+        "ar": "غطّى قلوبهم ما كانوا يكسبون من المعاصي فلم يبصروا الحق، وقال الميسر: حجب قلوبهم عن التصديق ما غشاها من كثرة الذنوب.",
+        "en": "The sins they earned overcame and covered their hearts, so they do not see the truth. al-Muyassar: the many sins they commit veiled their hearts from believing."
+      },
+      "verses": [
+        {
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 83,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/83 (verse 83:14; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 83,
+          "verses": {
+            "from": 10,
+            "to": 10
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/83:10/tafsirs/ar-tafsir-muyassar (verse 83:10; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 83,
+          "verses": {
+            "from": 14,
+            "to": 14
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/83:14/tafsirs/ar-tafseer-al-saddi (verse 83:14; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning; described of the deniers. al-Muyassar's 83:10 block covers 10–17."
+      }
+    },
+    {
+      "id": "083-p03",
+      "order": 3,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: ku jees-jeesidda mu'miniinta",
+        "ar": "التحذير من السخرية بالمؤمنين",
+        "en": "Warning against mocking the believers"
+      },
+      "explanation": {
+        "so": "Dembiilayaashu adduunka waxay ku qosli jireen mu'miniinta, isu il-jabin jireen markay ag maraan, kuna faraxsanaan jireen, waxayna odhan jireen kuwani waa lumeen. al-Sacdi: waxay isku darsadeen xumaan iyo nabadgelyo, iyagoo Alle been ka sheegaya.",
+        "ar": "كان المجرمون في الدنيا يضحكون من المؤمنين استهزاءً، ويتغامزون إذا مروا بهم، ويرجعون إلى أهلهم فرحين، ويرمونهم بالضلال، وقال السعدي: جمعوا بين غاية الإساءة والأمن في الدنيا.",
+        "en": "In this world the guilty laughed at the believers, winked at each other as they passed, went home pleased, and called them misguided. al-Sa'di: they combined the worst conduct with feeling safe."
+      },
+      "verses": [
+        {
+          "from": 29,
+          "to": 32
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 83,
+          "verses": {
+            "from": 29,
+            "to": 32
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/83 (verses 83:29-32; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 83,
+          "verses": {
+            "from": 29,
+            "to": 29
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/83:29/tafsirs/ar-tafsir-muyassar (verse 83:29; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 83,
+          "verses": {
+            "from": 29,
+            "to": 32
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/83:29/tafsirs/ar-tafseer-al-saddi (verses 83:29-32; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning; described of the disbelievers. Applying it to mockery among Muslims is an inference not drafted. al-Muyassar's 83:29 block covers 29–33."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

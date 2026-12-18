@@ -54,10 +54,10 @@ void main() {
   ) async {
     // Pending files hold no religious text, so even release gating opens them.
     await launchApp(tester, prefs: _en, allowsUnverified: false);
-    await openSurah(tester, 81); // At-Takwir: still pending after Batch 10.8
+    await openSurah(tester, 91); // Ash-Shams: still pending after Batch 10.9
     expect(find.byType(ErrorView), findsNothing);
-    expect(find.text('At-Takwir'), findsWidgets);
-    expect(find.text('التكوير'), findsOneWidget);
+    expect(find.text('Ash-Shams'), findsWidgets);
+    expect(find.text('الشمس'), findsOneWidget);
     expect(find.textContaining('is being prepared'), findsOneWidget);
     // Each of the three sections says "In preparation", never "no items".
     for (final key in ['overview', 'commands', 'prohibitions']) {
