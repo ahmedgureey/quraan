@@ -10,26 +10,561 @@
   "revelation": "makki",
   "ayahCount": 49,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda At-Tuur waa suurad Makki ah. Waxay ku dhaaranaysaa in cadaabka Alle dhici doono, waxayna sheegaysaa Maalinta Qiyaamaha iyo beenaalayaasha Naarta ku jira, iyo nimcada kuwa Alle ka cabsada iyo carruurtooda. Waxay Nebiga ﷺ ka difaacaysaa eedaymaha, waxayna mushrikiinta weydiinaysaa su'aalo caddayn ah. Waxay ku dhammaanaysaa samir iyo tasbiix. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الطور سورة مكية. تقسم على وقوع العذاب، وتذكر يوم القيامة والمكذبين في النار، ونعيم المتقين وذرياتهم، وتبرئ النبي ﷺ مما رموه به، وتسأل المشركين أسئلة إلزام، وتختم بالصبر والتسبيح. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "At-Tur is a Makkan Surah. It swears that Allah's punishment will come, describes the Day of Resurrection, the deniers in the Fire and the bliss of the God-fearing and their offspring. It clears the Prophet ﷺ of the charges against him and puts searching questions to the polytheists. It closes with patience and glorification. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 52,
+        "verses": {
+          "from": 11,
+          "to": 11
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/52 (verse 52:11; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 52,
+        "verses": {
+          "from": 11,
+          "to": 11
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/52:11/tafsirs/ar-tafsir-muyassar (verse 52:11; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 52,
+        "verses": {
+          "from": 11,
+          "to": 11
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/52:11/tafsirs/ar-tafseer-al-saddi (verse 52:11; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 52,
+        "verses": {
+          "from": 21,
+          "to": 21
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/52 (verse 52:21; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 52,
+        "verses": {
+          "from": 21,
+          "to": 21
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/52:21/tafsirs/ar-tafsir-muyassar (verse 52:21; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 52,
+        "verses": {
+          "from": 21,
+          "to": 21
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/52:21/tafsirs/ar-tafseer-al-saddi (verse 52:21; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 52,
+        "verses": {
+          "from": 48,
+          "to": 48
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/52 (verse 52:48; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 52,
+        "verses": {
+          "from": 48,
+          "to": 48
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/52:48/tafsirs/ar-tafsir-muyassar (verse 52:48; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 52,
+        "verses": {
+          "from": 48,
+          "to": 48
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/52:48/tafsirs/ar-tafseer-al-saddi (verse 52:48; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "052-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Samirka xukunka Alle iyo tasbiixda",
+        "ar": "الصبر لحكم الله والتسبيح",
+        "en": "Patience with Allah's decree and glorifying Him"
+      },
+      "explanation": {
+        "so": "Nebiga ﷺ waxaa la faray inuu ku samro xukunka Rabbigiis, maadaama uu Alle ilaalintiisa ku jiro, iyo inuu Rabbigiis tasbiixsado oo ammaano marka uu kaco. al-Sacdi: xukunka qadarka iyo kan sharciga labadaba.",
+        "ar": "أُمر النبي ﷺ بالصبر لحكم ربه فإنه بمرأى من الله وحفظه، وبالتسبيح بحمده حين يقوم، وقال السعدي: حكمه القدري والشرعي.",
+        "en": "The Prophet ﷺ is commanded to be patient with his Lord's decree, being under Allah's watch and care, and to glorify and praise his Lord when he rises. al-Sa'di: both the decreed and the legislated."
+      },
+      "verses": [
+        {
+          "from": 48,
+          "to": 48
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 52,
+          "verses": {
+            "from": 48,
+            "to": 48
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/52 (verse 52:48; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 52,
+          "verses": {
+            "from": 48,
+            "to": 48
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/52:48/tafsirs/ar-tafsir-muyassar (verse 52:48; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 52,
+          "verses": {
+            "from": 48,
+            "to": 48
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/52:48/tafsirs/ar-tafseer-al-saddi (verse 52:48; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — addressed to the Prophet ﷺ. The specific times in the tafsirs are not drafted as a ruling."
+      }
+    },
+    {
+      "id": "052-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ka cabsashada Alle xataa ehelka dhexdiisa",
+        "ar": "خشية الله في الأهل",
+        "en": "Fearing Allah even among one's family"
+      },
+      "explanation": {
+        "so": "Ehlu-jannada waxay sheegaan inay adduunka, iyagoo ehelkooda dhex jooga, ka cabsan jireen cadaabka Alle. al-Sacdi: cabsidaas ayaa ka dhigtay inay dembiyada ka tagaan.",
+        "ar": "يذكر أهل الجنة أنهم كانوا في الدنيا بين أهليهم خائفين من عذاب الله، وقال السعدي: فتركوا من خوفه الذنوب.",
+        "en": "The people of Paradise recall that in the world, among their families, they feared Allah's punishment. al-Sa'di: that fear made them abandon sins."
+      },
+      "verses": [
+        {
+          "from": 26,
+          "to": 26
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 52,
+          "verses": {
+            "from": 26,
+            "to": 26
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/52 (verse 52:26; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 52,
+          "verses": {
+            "from": 26,
+            "to": 26
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/52:26/tafsirs/ar-tafsir-muyassar (verse 52:26; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 52,
+          "verses": {
+            "from": 26,
+            "to": 26
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/52:26/tafsirs/ar-tafseer-al-saddi (verse 52:26; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — words of the people of Paradise."
+      }
+    },
+    {
+      "id": "052-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Carruurta mu'miniinta ah waa lagu darayaa waalidkood; qof kastana camalkiisa ayaa loo haystaa",
+        "ar": "إلحاق الذرية المؤمنة وكل امرئ بما كسب",
+        "en": "Believing offspring joined with their parents; each held by his deeds"
+      },
+      "explanation": {
+        "so": "Mu'miniinta ay carruurtoodu iimaanka ku raacday, Alle wuxuu carruurta ku darayaa darajadooda Jannada, iyadoo aan ajarkooda waxba laga dhimin; qof kastana wuxuu ku xidhan yahay waxa uu kasbaday.",
+        "ar": "المؤمنون الذين اتبعتهم ذريتهم بإيمان يلحق الله بهم ذريتهم في منازلهم، ولا ينقصهم من أعمالهم شيئًا، وكل امرئ بما كسب رهين.",
+        "en": "Believers whose offspring followed them in faith will have their offspring joined with them in Paradise, without any loss to their own reward; every person is held by what he earned."
+      },
+      "verses": [
+        {
+          "from": 21,
+          "to": 21
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 52,
+          "verses": {
+            "from": 21,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/52 (verse 52:21; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 52,
+          "verses": {
+            "from": 21,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/52:21/tafsirs/ar-tafsir-muyassar (verse 52:21; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 52,
+          "verses": {
+            "from": 21,
+            "to": 21
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/52:21/tafsirs/ar-tafseer-al-saddi (verse 52:21; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — promise and principle."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "052-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: beeninta iyo diinta oo ciyaar laga dhigto",
+        "ar": "التحذير من التكذيب واتخاذ الدين لعبًا",
+        "en": "Warning against denial and treating religion as play"
+      },
+      "explanation": {
+        "so": "Maalintaas halaag ayaa u sugaya beenaalayaasha. al-Muyassar: kuwa baadilka ku ciyaara oo diintooda jees jees iyo ciyaar ka dhiga.",
+        "ar": "الويل يومئذ للمكذبين، وقال الميسر: الذين يخوضون في الباطل ويتخذون دينهم هزوًا ولعبًا.",
+        "en": "Woe that Day to the deniers. al-Muyassar: those who play in falsehood and take their religion as mockery and play."
+      },
+      "verses": [
+        {
+          "from": 11,
+          "to": 12
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 52,
+          "verses": {
+            "from": 11,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/52 (verses 52:11-12; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 52,
+          "verses": {
+            "from": 11,
+            "to": 11
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/52:11/tafsirs/ar-tafsir-muyassar (verse 52:11; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 52,
+          "verses": {
+            "from": 11,
+            "to": 12
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/52:11/tafsirs/ar-tafseer-al-saddi (verses 52:11-12; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning."
+      }
+    },
+    {
+      "id": "052-p02",
+      "order": 2,
+      "type": "derived_warning",
+      "nature": null,
+      "title": {
+        "so": "Digniin: sheegashada in Qur'aanka la hindisay",
+        "ar": "التحذير من دعوى اختلاق القرآن",
+        "en": "Warning against claiming the Qur'an was invented"
+      },
+      "explanation": {
+        "so": "Mushrikiintu waxay sheegeen in Nebiga ﷺ uu Qur'aanka iska hindisay. al-Mukhtasar: kibir ayaa ka celiyey iimaanka; al-Muyassar iyo al-Sacdi: haddii ay rumayn lahaayeen, ma odhan lahaayeen.",
+        "ar": "زعم المشركون أن النبي ﷺ اختلق القرآن، قال المختصر: بل هم يستكبرون عن الإيمان، وقال الميسر والسعدي: لو آمنوا لم يقولوا ما قالوا.",
+        "en": "The polytheists claimed the Prophet ﷺ invented the Qur'an. al-Mukhtasar: their arrogance kept them from faith; al-Muyassar and al-Sa'di: had they believed, they would not have said it."
+      },
+      "verses": [
+        {
+          "from": 33,
+          "to": 33
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 52,
+          "verses": {
+            "from": 33,
+            "to": 33
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/52 (verse 52:33; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 52,
+          "verses": {
+            "from": 33,
+            "to": 33
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/52:33/tafsirs/ar-tafsir-muyassar (verse 52:33; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 52,
+          "verses": {
+            "from": 33,
+            "to": 33
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/52:33/tafsirs/ar-tafseer-al-saddi (verse 52:33; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived warning."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }

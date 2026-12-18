@@ -10,26 +10,561 @@
   "revelation": "madani",
   "ayahCount": 78,
   "contentVersion": 1,
-  "contentStatus": "pending",
+  "contentStatus": "available",
   "overview": {
     "text": {
-      "so": null,
-      "ar": null,
-      "en": null
+      "so": "Suuradda Ar-Raxmaan waxay ku bilaabanaysaa Alle oo Qur'aanka baray oo aadanaha hadalka baray. Waxay tirinaysaa nimcooyinkiisa samada, dhulka, badaha iyo abuurka insiga iyo jinniga, iyadoo ku celcelinaysa su'aasha ah nimcadee Rabbigiin ah ayaad beeninaysaan. Waxay xusaysaa in wax walba dhammaan doonaan, xisaabta, Naarta, iyo Jannooyinka kuwa ka cabsada istaagga Rabbigood hortiisa. Sharaxaadda Jannada looma beddelin tilmaamo. Casharrada la doortay ma aha liis dhammaystiran.",
+      "ar": "سورة الرحمن تبدأ بأن الله علّم القرآن وعلّم الإنسان البيان، وتعدد نعمه في السماء والأرض والبحار وخلق الإنس والجن، مع تكرار السؤال فبأي آلاء ربكما تكذبان، وتذكر فناء الخلق والحساب والنار وجنتي من خاف مقام ربه. ولم تُحوَّل أوصاف الجنة إلى توجيهات. والتعاليم المختارة ليست حصرًا لما في السورة.",
+      "en": "Ar-Rahman opens with Allah teaching the Qur'an and giving humans speech. It lists His favours in the sky, the earth, the seas and the creation of humans and jinn, repeating the question of which of the Lord's favours they deny. It speaks of everything perishing, the reckoning, the Fire, and the gardens for those who fear standing before their Lord. Descriptions of Paradise are not turned into instructions. The selected teachings are not a complete list."
     },
-    "references": []
+    "references": [
+      {
+        "sourceId": "mukhtasar",
+        "surah": 55,
+        "verses": {
+          "from": 13,
+          "to": 13
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/55 (verse 55:13; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 55,
+        "verses": {
+          "from": 13,
+          "to": 13
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/55:13/tafsirs/ar-tafsir-muyassar (verse 55:13; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 55,
+        "verses": {
+          "from": 13,
+          "to": 13
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/55:13/tafsirs/ar-tafseer-al-saddi (verse 55:13; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 55,
+        "verses": {
+          "from": 8,
+          "to": 9
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/55 (verses 55:8-9; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 55,
+        "verses": {
+          "from": 8,
+          "to": 8
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/55:8/tafsirs/ar-tafsir-muyassar (verse 55:8; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 55,
+        "verses": {
+          "from": 8,
+          "to": 9
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/55:8/tafsirs/ar-tafseer-al-saddi (verses 55:8-9; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "mukhtasar",
+        "surah": 55,
+        "verses": {
+          "from": 46,
+          "to": 46
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/55 (verse 55:46; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "muyassar",
+        "surah": 55,
+        "verses": {
+          "from": 46,
+          "to": 46
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/55:46/tafsirs/ar-tafsir-muyassar (verse 55:46; accessed 2026-12-18)",
+        "status": "draft"
+      },
+      {
+        "sourceId": "saadi",
+        "surah": 55,
+        "verses": {
+          "from": 46,
+          "to": 46
+        },
+        "location": {
+          "volume": null,
+          "page": null,
+          "section": null
+        },
+        "edition": null,
+        "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/55:46/tafsirs/ar-tafseer-al-saddi (verse 55:46; accessed 2026-12-18)",
+        "status": "draft"
+      }
+    ]
   },
-  "commands": [],
-  "prohibitions": [],
+  "commands": [
+    {
+      "id": "055-c01",
+      "order": 1,
+      "type": "explicit_command",
+      "nature": "obligation",
+      "title": {
+        "so": "Miisaanka caddaalad ku oog",
+        "ar": "إقامة الوزن بالقسط",
+        "en": "Weighing with justice"
+      },
+      "explanation": {
+        "so": "Dadka waxaa la faray inay miisaanka caddaalad ku oogaan markay dadka kale wax u miisaamaan ama u qiyaasaan. al-Sacdi: caddaaladda ilaa inta awooddooda gaadho.",
+        "ar": "أُمر الناس أن يقيموا الوزن بالعدل إذا وزنوا أو كالوا لغيرهم، وقال السعدي: بالعدل الذي تصل إليه مقدرتكم.",
+        "en": "People are commanded to keep the balance just when they weigh or measure for others. al-Sa'di: with as much justice as they are able."
+      },
+      "verses": [
+        {
+          "from": 8,
+          "to": 9
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 55,
+          "verses": {
+            "from": 8,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/55 (verses 55:8-9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 55,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/55:8/tafsirs/ar-tafsir-muyassar (verse 55:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 55,
+          "verses": {
+            "from": 8,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/55:8/tafsirs/ar-tafseer-al-saddi (verses 55:8-9; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit plural imperative to people. al-Muyassar has no 55:9 header; its 55:8 block covers 8–9."
+      }
+    },
+    {
+      "id": "055-c02",
+      "order": 2,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Qirashada nimcooyinka Alle iyo ammaantiisa",
+        "ar": "الاعتراف بنعم الله وحمده",
+        "en": "Acknowledging Allah's favours and praising Him"
+      },
+      "explanation": {
+        "so": "Jinniga iyo insiga waxaa la weydiinayaa nimcadee Rabbigood ah ay beeninayaan. al-Muyassar iyo al-Sacdi waxay sheegaan in jinnigu, markii Nebiga ﷺ u akhriyey, ku jawaabeen inaanay nimcadiisa waxba beenin oo mahad isaga leeyahay; al-Muyassar: sidaas ayaa ku habboon addoonka.",
+        "ar": "يُسأل الثقلان فبأي نعم ربكما تكذبان، وذكر الميسر والسعدي جواب الجن حين تلاها عليهم النبي ﷺ: ولا بشيء من آلائك ربنا نكذب فلك الحمد، وقال الميسر: وهكذا ينبغي للعبد.",
+        "en": "Jinn and humans are asked which of their Lord's favours they deny. al-Muyassar and al-Sa'di report that the jinn, when the Prophet ﷺ recited it to them, answered that they deny none of His favours and praise is His; al-Muyassar: this is how a servant should respond."
+      },
+      "verses": [
+        {
+          "from": 13,
+          "to": 13
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 55,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/55 (verse 55:13; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 55,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/55:13/tafsirs/ar-tafsir-muyassar (verse 55:13; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 55,
+          "verses": {
+            "from": 13,
+            "to": 13
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/55:13/tafsirs/ar-tafseer-al-saddi (verse 55:13; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — rhetorical question repeated through the Surah; the reported answer is given by al-Muyassar and al-Sa'di (no chain given; not presented as a hadith text)."
+      }
+    },
+    {
+      "id": "055-c03",
+      "order": 3,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Ka cabsashada istaagga Rabbiga hortiisa",
+        "ar": "الخوف من مقام الله",
+        "en": "Fearing to stand before one's Lord"
+      },
+      "explanation": {
+        "so": "Qofkii ka cabsada istaagga Rabbigiis hortiisa, oo sidaas ku adeeca oo dembiyada ka taga, laba Jannadood ayuu leeyahay. al-Sacdi: mid waa abaalka ka tagidda reebabka, midna fulinta adeecaadka.",
+        "ar": "لمن خاف مقام ربه فأطاعه وترك معاصيه جنتان، وقال السعدي: إحداهما جزاء ترك المنهيات والأخرى فعل الطاعات.",
+        "en": "Whoever fears standing before his Lord, and so obeys Him and leaves sins, will have two gardens. al-Sa'di: one for leaving what is forbidden, the other for doing what is commanded."
+      },
+      "verses": [
+        {
+          "from": 46,
+          "to": 46
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 55,
+          "verses": {
+            "from": 46,
+            "to": 46
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/55 (verse 55:46; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 55,
+          "verses": {
+            "from": 46,
+            "to": 46
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/55:46/tafsirs/ar-tafsir-muyassar (verse 55:46; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 55,
+          "verses": {
+            "from": 46,
+            "to": 46
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/55:46/tafsirs/ar-tafseer-al-saddi (verse 55:46; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — promise."
+      }
+    },
+    {
+      "id": "055-c04",
+      "order": 4,
+      "type": "derived_guidance",
+      "nature": "belief",
+      "title": {
+        "so": "Wanaagga abaalkiisu waa wanaag",
+        "ar": "جزاء الإحسان الإحسان",
+        "en": "The reward of good is good"
+      },
+      "explanation": {
+        "so": "Abaalka qofkii wanaag falay ma aha wax aan ahayn in wanaag loo galo. al-Sacdi: qofkii cibaadada Abuuraha wanaajiyey oo addoomadiisa anfacay.",
+        "ar": "ما جزاء من أحسن إلا أن يحسن الله إليه، وقال السعدي: من أحسن في عبادة الخالق ونفع عبيده.",
+        "en": "The reward of doing good is nothing but good. al-Sa'di: whoever worships the Creator well and benefits His servants."
+      },
+      "verses": [
+        {
+          "from": 60,
+          "to": 60
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 55,
+          "verses": {
+            "from": 60,
+            "to": 60
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/55 (verse 55:60; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 55,
+          "verses": {
+            "from": 60,
+            "to": 60
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/55:60/tafsirs/ar-tafsir-muyassar (verse 55:60; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 55,
+          "verses": {
+            "from": 60,
+            "to": 60
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/55:60/tafsirs/ar-tafseer-al-saddi (verse 55:60; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): derived — statement."
+      }
+    }
+  ],
+  "prohibitions": [
+    {
+      "id": "055-p01",
+      "order": 1,
+      "type": "explicit_prohibition",
+      "nature": "prohibition",
+      "title": {
+        "so": "Miisaanka ha ku xadgudbina, hana dhimina",
+        "ar": "النهي عن الطغيان في الميزان وإخساره",
+        "en": "Do not transgress in the balance or short it"
+      },
+      "explanation": {
+        "so": "Dadka waxaa laga reebay inay miisaanka ku xadgudbaan, ama ay dhimaan markay dadka wax u miisaamaan ama u qiyaasaan.",
+        "ar": "نُهي الناس عن الطغيان في الميزان، وعن إنقاص الوزن والكيل إذا وزنوا أو كالوا لغيرهم.",
+        "en": "People are forbidden to transgress in the balance, or to give short weight or measure when weighing or measuring for others."
+      },
+      "verses": [
+        {
+          "from": 8,
+          "to": 9
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 55,
+          "verses": {
+            "from": 8,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/55 (verses 55:8-9; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 55,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/55:8/tafsirs/ar-tafsir-muyassar (verse 55:8; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "saadi",
+          "surah": 55,
+          "verses": {
+            "from": 8,
+            "to": 9
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/55:8/tafsirs/ar-tafseer-al-saddi (verses 55:8-9; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed): explicit prohibition; the command side is 055-c01."
+      }
+    }
+  ],
   "verification": {
-    "status": "placeholder",
-    "aiAssisted": false,
+    "status": "draft",
+    "aiAssisted": true,
     "reviewedBy": null,
     "reviewedAt": null,
+    "approvedContentVersion": null,
+    "approvedContentHash": null,
     "translations": {
-      "so": "placeholder",
-      "ar": "placeholder",
-      "en": "placeholder"
-    }
+      "so": "draft",
+      "ar": "draft",
+      "en": "draft"
+    },
+    "history": []
   }
 }
