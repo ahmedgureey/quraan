@@ -233,11 +233,8 @@ class _Feature extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
-                    title,
-                    style: type.surahName.copyWith(fontWeight: FontWeight.w600),
-                  ),
-                  const SizedBox(height: 2),
+                  Text(title, style: type.surahName),
+                  const SizedBox(height: AppSpacing.xxs),
                   Text(body, style: type.supporting),
                 ],
               ),

@@ -79,13 +79,12 @@ class SettingsRow extends StatelessWidget {
                     children: [
                       Text(
                         title,
-                        style: type.surahName.copyWith(
-                          fontWeight: FontWeight.w500,
+                        style: type.rowTitle.copyWith(
                           color: enabled ? colors.textPrimary : colors.disabled,
                         ),
                       ),
                       if (value != null) ...[
-                        const SizedBox(height: 2),
+                        const SizedBox(height: AppSpacing.xxs),
                         Text(value!, style: type.supporting),
                       ],
                     ],

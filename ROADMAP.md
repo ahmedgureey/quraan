@@ -283,7 +283,16 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Deliverables: SETTINGS_IMPLEMENTATION_REPORT.md, PREFERENCES_STORAGE_REPORT.md, SETTINGS_TEST_REPORT.md.
 - **Not done:** on-device run, real screen-reader check.
 
-## Phase 17 — NOT authorized (requires owner approval)
+## Phase 17 — UI/UX Polish ✅ done (2026-12-21)
+
+**Actual status:** see UI_UX_AUDIT_REPORT.md and DESIGN_SYSTEM_REFINEMENT_REPORT.md.
+- Fixed: Arabic teaching numbers floating above the title (baseline alignment), duplicate Surah name in Details, Somali search hint wrapping, two selected styles in Settings, hand-built Next button, typography overrides (new tokens).
+- Screenshot tool `tool/screenshots/capture_screens_test.dart` → 36 PNGs in `docs/screenshots/phase17/` (real fonts, light and dark).
+- Tests: `ui_polish_test.dart` (baseline in so/ar/en, title on scroll, Next button in LTR/RTL).
+- Deliverables: UI_UX_AUDIT_REPORT.md, DESIGN_SYSTEM_REFINEMENT_REPORT.md, UI_UX_TEST_REPORT.md.
+- **Not done:** on-device visual check; detailed accessibility and responsive validation (Phase 18).
+
+## Phase 18 — NOT authorized (requires owner approval)
 
 ### Phase 5b — Full Search (teaching text; Surah search done in Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.

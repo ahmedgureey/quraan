@@ -57,4 +57,13 @@ abstract final class AppLayout {
   static const double minSupportedWidth = 320;
 
   static const double surahBadgeSize = 44;
+
+  /// Surah number badge in the Surah Details header.
+  static const double surahHeaderBadgeSize = 56;
+
+  /// Column for a teaching's index ("10.") so all titles line up.
+  static const double teachingIndexWidth = 28;
+
+  /// Short accent rule under section headings.
+  static const Size headingRule = Size(32, 2);
 }

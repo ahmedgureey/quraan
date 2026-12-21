@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/app/routes.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
+import 'package:hanuunkaquraanka/core/theme/app_spacing.dart';
 import 'package:hanuunkaquraanka/core/widgets/state_views.dart';
 import 'package:hanuunkaquraanka/core/widgets/surah_number_badge.dart';
 import 'package:hanuunkaquraanka/data/services/local_json_service.dart';
@@ -111,5 +112,8 @@ void unawaitedPush(NavigatorState navigator, int number) {
 /// The details header badge for Surah [number] (the list underneath is
 /// offstage, so only the visible details page matches).
 Finder badge(int number) => find.byWidgetPredicate(
-  (w) => w is SurahNumberBadge && w.number == number && w.size == 56,
+  (w) =>
+      w is SurahNumberBadge &&
+      w.number == number &&
+      w.size == AppLayout.surahHeaderBadgeSize,
 );

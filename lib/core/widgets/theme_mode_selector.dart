@@ -63,35 +63,43 @@ class _ThemeOption extends StatelessWidget {
       inMutuallyExclusiveGroup: true,
       selected: selected,
       button: true,
-      child: InkWell(
-        onTap: onTap,
+      // Same selected fill as the language options above it, so every
+      // "pick one" control in Settings shows its choice the same way.
+      child: Material(
+        color: selected ? colors.selected : Colors.transparent,
         borderRadius: AppRadius.mdAll,
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(
-            minHeight: AppLayout.minTouchTarget,
-          ),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: AppSpacing.xs,
-              vertical: AppSpacing.xs,
+        child: InkWell(
+          onTap: onTap,
+          borderRadius: AppRadius.mdAll,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(
+              minHeight: AppLayout.minTouchTarget,
             ),
-            child: Row(
-              children: [
-                Icon(icon, color: selected ? scheme.primary : colors.icon),
-                const SizedBox(width: AppSpacing.md),
-                Expanded(
-                  child: Text(
-                    label,
-                    style: context.typography.surahName.copyWith(
-                      fontWeight: selected ? FontWeight.w600 : FontWeight.w400,
+            child: Padding(
+              padding: const EdgeInsetsDirectional.symmetric(
+                horizontal: AppSpacing.md,
+                vertical: AppSpacing.xs,
+              ),
+              child: Row(
+                children: [
+                  Icon(icon, color: selected ? colors.onSelected : colors.icon),
+                  const SizedBox(width: AppSpacing.md),
+                  Expanded(
+                    child: Text(
+                      label,
+                      style: selected
+                          ? context.typography.surahName.copyWith(
+                              color: colors.onSelected,
+                            )
+                          : context.typography.rowTitle,
                     ),
                   ),
-                ),
-                Icon(
-                  selected ? AppIcons.selected : AppIcons.unselected,
-                  color: selected ? scheme.primary : colors.border,
-                ),
-              ],
+                  Icon(
+                    selected ? AppIcons.selected : AppIcons.unselected,
+                    color: selected ? scheme.primary : colors.border,
+                  ),
+                ],
+              ),
             ),
           ),
         ),

@@ -23,8 +23,11 @@ class AppTypography extends ThemeExtension<AppTypography> {
     required this.sectionHeading,
     required this.surahName,
     required this.surahNameArabic,
+    required this.surahTitleArabic,
+    required this.rowTitle,
     required this.body,
     required this.teaching,
+    required this.teachingTitle,
     required this.supporting,
     required this.reference,
     required this.label,
@@ -41,11 +44,21 @@ class AppTypography extends ThemeExtension<AppTypography> {
   /// Arabic Surah name, always Naskh, in any UI language.
   final TextStyle surahNameArabic;
 
+  /// Arabic Surah name under the title of the Surah Details header.
+  final TextStyle surahTitleArabic;
+
+  /// Title of a tappable row (settings rows, app-bar titles): medium weight,
+  /// so it does not compete with Surah names and section headings.
+  final TextStyle rowTitle;
+
   /// Long-form reading paragraphs (overview).
   final TextStyle body;
 
   /// Numbered command/prohibition text.
   final TextStyle teaching;
+
+  /// Title line of a command or prohibition, in the reading font.
+  final TextStyle teachingTitle;
 
   /// Secondary descriptions, metadata, hints.
   final TextStyle supporting;
@@ -99,20 +112,26 @@ class AppTypography extends ThemeExtension<AppTypography> {
       color: primary,
     );
 
+    TextStyle arabicName(double size) => TextStyle(
+      fontFamily: AppFonts.arabicReading,
+      fontFamilyFallback: const [AppFonts.arabicUi],
+      fontSize: size,
+      fontWeight: FontWeight.w600,
+      height: 1.4,
+      color: primary,
+    );
+
+    final teaching = reading(17, 1.55);
     return AppTypography(
       pageTitle: ui(24, FontWeight.w600, 1.25),
       sectionHeading: ui(19, FontWeight.w600, 1.3),
       surahName: ui(17, FontWeight.w600, 1.3),
-      surahNameArabic: TextStyle(
-        fontFamily: AppFonts.arabicReading,
-        fontFamilyFallback: const [AppFonts.arabicUi],
-        fontSize: 20,
-        fontWeight: FontWeight.w600,
-        height: 1.4,
-        color: primary,
-      ),
+      surahNameArabic: arabicName(20),
+      surahTitleArabic: arabicName(26),
+      rowTitle: ui(17, FontWeight.w500, 1.3),
       body: reading(17, 1.6),
-      teaching: reading(17, 1.55),
+      teaching: teaching,
+      teachingTitle: teaching.copyWith(fontWeight: FontWeight.w600),
       supporting: ui(14, FontWeight.w400, 1.45, color: secondary),
       reference: ui(13, FontWeight.w500, 1.35, color: secondary),
       label: ui(13, FontWeight.w500, 1.3),
@@ -148,8 +167,11 @@ class AppTypography extends ThemeExtension<AppTypography> {
     TextStyle? sectionHeading,
     TextStyle? surahName,
     TextStyle? surahNameArabic,
+    TextStyle? surahTitleArabic,
+    TextStyle? rowTitle,
     TextStyle? body,
     TextStyle? teaching,
+    TextStyle? teachingTitle,
     TextStyle? supporting,
     TextStyle? reference,
     TextStyle? label,
@@ -161,8 +183,11 @@ class AppTypography extends ThemeExtension<AppTypography> {
       sectionHeading: sectionHeading ?? this.sectionHeading,
       surahName: surahName ?? this.surahName,
       surahNameArabic: surahNameArabic ?? this.surahNameArabic,
+      surahTitleArabic: surahTitleArabic ?? this.surahTitleArabic,
+      rowTitle: rowTitle ?? this.rowTitle,
       body: body ?? this.body,
       teaching: teaching ?? this.teaching,
+      teachingTitle: teachingTitle ?? this.teachingTitle,
       supporting: supporting ?? this.supporting,
       reference: reference ?? this.reference,
       label: label ?? this.label,
@@ -180,8 +205,11 @@ class AppTypography extends ThemeExtension<AppTypography> {
       sectionHeading: s(sectionHeading, other.sectionHeading),
       surahName: s(surahName, other.surahName),
       surahNameArabic: s(surahNameArabic, other.surahNameArabic),
+      surahTitleArabic: s(surahTitleArabic, other.surahTitleArabic),
+      rowTitle: s(rowTitle, other.rowTitle),
       body: s(body, other.body),
       teaching: s(teaching, other.teaching),
+      teachingTitle: s(teachingTitle, other.teachingTitle),
       supporting: s(supporting, other.supporting),
       reference: s(reference, other.reference),
       label: s(label, other.label),

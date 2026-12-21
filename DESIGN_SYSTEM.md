@@ -1,6 +1,6 @@
 # DESIGN_SYSTEM — Hanuunka Quraanka
 
-> Status: **Phase 3: implemented, awaiting owner approval.** Last updated: 2026-12-01.
+> Status: **Phase 3: implemented; refined in Phase 17 (DESIGN_SYSTEM_REFINEMENT_REPORT.md).** Last updated: 2026-12-21.
 > Source of truth in code: `lib/core/theme/` (tokens and themes) and `lib/core/widgets/` (components).
 > Live preview: **Settings → "Design system (DEV ONLY)"** in debug/profile builds.
 
@@ -78,8 +78,11 @@ Sizes are logical px before the user's text scale. **Arabic** adds +1 size and +
 | `sectionHeading` | 19 / 600 / 1.30 | Noto Sans Arabic | titleMedium |
 | `surahName` | 17 / 600 / 1.30 | Noto Sans Arabic | titleSmall |
 | `surahNameArabic` | 20 / 600 / 1.40 (Naskh, always) | Noto Naskh | — |
+| `surahTitleArabic` | 26 / 600 / 1.40 (Naskh, always): Details header | Noto Naskh | — |
+| `rowTitle` | 17 / 500 / 1.30: settings rows, app-bar titles | Noto Sans Arabic | — |
 | `body` (reading) | 17 / 400 / 1.60 | **Noto Naskh** 19 / 1.90 | bodyLarge |
 | `teaching` | 17 / 400 / 1.55 | **Noto Naskh** 19 / 1.85 | — |
+| `teachingTitle` | `teaching` at 600 | **Noto Naskh** 600 | — |
 | `supporting` | 14 / 400 / 1.45, textSecondary | Noto Sans Arabic | bodySmall |
 | `reference` | 13 / 500 / 1.35, textSecondary | Noto Sans Arabic | labelSmall |
 | `label` | 13 / 500 / 1.30 | Noto Sans Arabic | labelMedium |
@@ -108,8 +111,14 @@ Usage: `context.typography.body`, never ad-hoc `TextStyle(fontSize: …)`.
 | `AppLayout.minTouchTarget` | 48 (Android 48dp, exceeds iOS 44pt) |
 | `AppLayout.minSupportedWidth` | 320 (overflow tests run at this width) |
 | `AppLayout.surahBadgeSize` | 44 |
+| `AppLayout.surahHeaderBadgeSize` | 56 (Surah Details header) |
+| `AppLayout.teachingIndexWidth` | 28 (teaching number column) |
+| `AppLayout.headingRule` | 32 × 2 (gold rule under section headings) |
 
 Rules:
+- Align elements next to text on the **alphabetic baseline**, never with pixel offsets: Arabic Naskh lines are much taller than Latin ones (Phase 17).
+- **One selected style** for every pick-one control: `selected` fill, `onSelected` text and a check icon (language tiles, theme options).
+- A screen shows its title once; Surah Details brings it into the app bar only after the header scrolls away.
 - Only directional geometry: `EdgeInsetsDirectional`, `AlignmentDirectional`, `TextAlign.start/end`.
 - Wrap scrollable page content in `ReadableWidth` (centred, max 640, gutter included).
 - Respect safe areas (`SafeArea`) on every screen.

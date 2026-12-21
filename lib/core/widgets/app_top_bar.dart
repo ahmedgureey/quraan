@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../theme/app_spacing.dart';
+
 /// Flat app bar on the page background. Uses a direction-aware back arrow
 /// and keeps long titles on one line with an ellipsis (full title remains
 /// available to screen readers).
@@ -24,14 +26,20 @@ class AppTopBar extends StatelessWidget implements PreferredSizeWidget {
   Widget build(BuildContext context) {
     final canPop = ModalRoute.of(context)?.canPop ?? false;
     return AppBar(
-      title: Semantics(
-        header: true,
-        child: Text(title, maxLines: 1, overflow: TextOverflow.ellipsis),
-      ),
+      // No empty header node for screen readers when there is no title.
+      title: title.isEmpty
+          ? null
+          : Semantics(
+              header: true,
+              child: Text(title, maxLines: 1, overflow: TextOverflow.ellipsis),
+            ),
       automaticallyImplyLeading: false,
       // BackButton is platform-adaptive, localized and mirrors in RTL.
       leading: canPop ? const BackButton() : null,
-      actions: [...actions, const SizedBox(width: 4)],
+      actions: [
+        ...actions,
+        const SizedBox(width: AppSpacing.xxs),
+      ],
       shape: showDivider
           ? Border(bottom: BorderSide(color: Theme.of(context).dividerColor))
           : null,

@@ -125,7 +125,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get hideSources => 'Qari tixraacyada';
 
   @override
-  String get searchHint => 'Ku raadi magaca ama lambarka suuradda';
+  String get searchHint => 'Magaca ama lambarka suuradda';
 
   @override
   String get clearSearch => 'Tirtir raadinta';

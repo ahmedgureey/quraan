@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
+import 'package:hanuunkaquraanka/core/theme/app_spacing.dart';
 import 'package:hanuunkaquraanka/core/widgets/surah_number_badge.dart';
 import 'package:hanuunkaquraanka/features/search/search_screen.dart';
 import 'package:hanuunkaquraanka/features/surah_details/surah_details_screen.dart';
@@ -13,7 +14,10 @@ import '../helpers/test_app.dart';
 void main() {
   Finder result(int n) => find.byKey(ValueKey('result-$n'));
   Finder detailsBadge(int n) => find.byWidgetPredicate(
-    (w) => w is SurahNumberBadge && w.number == n && w.size == 56,
+    (w) =>
+        w is SurahNumberBadge &&
+        w.number == n &&
+        w.size == AppLayout.surahHeaderBadgeSize,
   );
 
   Future<void> openSearch(WidgetTester tester, String lang) async {

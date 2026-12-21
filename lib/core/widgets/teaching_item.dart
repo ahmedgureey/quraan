@@ -60,21 +60,22 @@ class TeachingItem extends StatelessWidget {
         color: highlighted ? colors.selected : null,
         borderRadius: AppRadius.mdAll,
       ),
+      // Baseline alignment keeps the index on the first line of the title
+      // in every script; Arabic Naskh lines are much taller than Latin ones,
+      // so a fixed top offset left the number floating above the text.
       child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.baseline,
+        textBaseline: TextBaseline.alphabetic,
         children: [
           SizedBox(
-            width: 28,
-            child: Padding(
-              padding: const EdgeInsetsDirectional.only(top: 3),
-              child: Text(
-                '$index.',
-                // Keep "3." from rendering as ".3" in RTL.
-                textDirection: TextDirection.ltr,
-                style: type.number.copyWith(color: colors.accent),
-                textScaler: MediaQuery.textScalerOf(context)
-                    .clamp(maxScaleFactor: 1.5),
-              ),
+            width: AppLayout.teachingIndexWidth,
+            child: Text(
+              '$index.',
+              // Keep "3." from rendering as ".3" in RTL.
+              textDirection: TextDirection.ltr,
+              style: type.number.copyWith(color: colors.accent),
+              textScaler: MediaQuery.textScalerOf(context)
+                  .clamp(maxScaleFactor: 1.5),
             ),
           ),
           const SizedBox(width: AppSpacing.xs),
@@ -83,10 +84,7 @@ class TeachingItem extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 if (title != null) ...[
-                  Text(
-                    title!,
-                    style: type.teaching.copyWith(fontWeight: FontWeight.w600),
-                  ),
+                  Text(title!, style: type.teachingTitle),
                   const SizedBox(height: AppSpacing.xxs),
                 ],
                 Text(

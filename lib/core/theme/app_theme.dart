@@ -106,7 +106,7 @@ abstract final class AppTheme {
         selectedColor: scheme.primary,
         selectedTileColor: colors.selected,
         shape: shapeMd,
-        titleTextStyle: type.surahName.copyWith(fontWeight: FontWeight.w500),
+        titleTextStyle: type.rowTitle,
         subtitleTextStyle: type.supporting,
       ),
       inputDecorationTheme: InputDecorationTheme(

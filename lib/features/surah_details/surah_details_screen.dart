@@ -146,8 +146,8 @@ class _DetailsView extends StatelessWidget {
             VerificationStatus.verified => null,
           };
 
-    return Scaffold(
-      appBar: AppTopBar(title: name, showDivider: true),
+    return _TitleOnScroll(
+      title: name,
       body: SafeArea(
         top: false,
         child: ListView(
@@ -256,6 +256,48 @@ class _DetailsView extends StatelessWidget {
   }
 }
 
+/// Shows [title] in the app bar (with its hairline) only after the page
+/// header, which already shows the Surah name, has scrolled away, so the
+/// name is never on screen twice.
+class _TitleOnScroll extends StatefulWidget {
+  const _TitleOnScroll({required this.title, required this.body});
+
+  final String title;
+  final Widget body;
+
+  @override
+  State<_TitleOnScroll> createState() => _TitleOnScrollState();
+}
+
+class _TitleOnScrollState extends State<_TitleOnScroll> {
+  /// About where the header's Surah name ends (top padding, badge, gap and
+  /// the title line).
+  static const double _threshold =
+      AppSpacing.lg + AppLayout.surahHeaderBadgeSize + AppSpacing.md * 3;
+
+  bool _scrolled = false;
+
+  bool _onScroll(ScrollNotification n) {
+    if (n.depth == 0) {
+      final scrolled = n.metrics.pixels > _threshold;
+      if (scrolled != _scrolled) setState(() => _scrolled = scrolled);
+    }
+    return false;
+  }
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppTopBar(
+      title: _scrolled ? widget.title : '',
+      showDivider: _scrolled,
+    ),
+    body: NotificationListener<ScrollNotification>(
+      onNotification: _onScroll,
+      child: widget.body,
+    ),
+  );
+}
+
 class _Header extends StatelessWidget {
   const _Header({
     required this.surah,
@@ -276,7 +318,10 @@ class _Header extends StatelessWidget {
     final arabic = surah.names.ar;
     return Column(
       children: [
-        SurahNumberBadge(number: surah.number, size: 56),
+        SurahNumberBadge(
+          number: surah.number,
+          size: AppLayout.surahHeaderBadgeSize,
+        ),
         const SizedBox(height: AppSpacing.md),
         Semantics(
           header: true,
@@ -286,7 +331,7 @@ class _Header extends StatelessWidget {
           const SizedBox(height: AppSpacing.xxs),
           Text(
             arabic,
-            style: type.surahNameArabic.copyWith(fontSize: 26),
+            style: type.surahTitleArabic,
             textDirection: TextDirection.rtl,
             textAlign: TextAlign.center,
           ),
@@ -432,23 +477,13 @@ class _PrevNext extends StatelessWidget {
           );
     final nextButton = next == null
         ? null
-        // Icon after the label (end side); arrow mirrors in RTL.
-        : OutlinedButton(
+        // Icon after the label (end side); the arrow mirrors in RTL.
+        : AppSecondaryButton(
             key: const ValueKey('surah-next'),
+            icon: AppIcons.next,
+            iconAtEnd: true,
+            label: [l10n.nextSurah, surahName(next!, language)].join('\n'),
             onPressed: () => _open(context, next!),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Flexible(
-                  child: Text(
-                    '${l10n.nextSurah}\n${surahName(next!, language)}',
-                    textAlign: TextAlign.center,
-                  ),
-                ),
-                const SizedBox(width: AppSpacing.xs),
-                const Icon(AppIcons.next, size: AppIconSize.md),
-              ],
-            ),
           );
     return LayoutBuilder(
       builder: (context, constraints) {

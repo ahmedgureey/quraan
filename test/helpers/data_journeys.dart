@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/app/app.dart';
 import 'package:hanuunkaquraanka/app/routes.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
+import 'package:hanuunkaquraanka/core/theme/app_spacing.dart';
 import 'package:hanuunkaquraanka/core/widgets/state_views.dart';
 import 'package:hanuunkaquraanka/core/widgets/surah_number_badge.dart';
 import 'package:hanuunkaquraanka/data/models/surah.dart';
@@ -160,7 +161,10 @@ Future<void> searchEverySurah(WidgetTester tester, AppLanguage language) async {
     await settle(tester);
     expect(
       find.byWidgetPredicate(
-        (w) => w is SurahNumberBadge && w.number == number && w.size == 56,
+        (w) =>
+            w is SurahNumberBadge &&
+            w.number == number &&
+            w.size == AppLayout.surahHeaderBadgeSize,
       ),
       findsOneWidget,
     );

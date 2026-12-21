@@ -63,9 +63,12 @@ class SectionHeader extends StatelessWidget {
             const SizedBox(height: AppSpacing.xs),
             // Short accent rule anchors the heading without a container.
             Container(
-              width: 32,
-              height: 2,
-              margin: const EdgeInsetsDirectional.only(start: 36),
+              width: AppLayout.headingRule.width,
+              height: AppLayout.headingRule.height,
+              // Starts under the title, after the icon.
+              margin: const EdgeInsetsDirectional.only(
+                start: AppIconSize.lg + AppSpacing.sm,
+              ),
               color: colors.accentDecorative,
             ),
           ],

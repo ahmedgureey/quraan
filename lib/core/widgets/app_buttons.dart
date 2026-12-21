@@ -39,12 +39,16 @@ class AppSecondaryButton extends StatelessWidget {
     required this.label,
     required this.onPressed,
     this.icon,
+    this.iconAtEnd = false,
     this.expand = false,
   });
 
   final String label;
   final VoidCallback? onPressed;
   final IconData? icon;
+
+  /// Puts the icon after the label (e.g. a "Next" arrow on the end side).
+  final bool iconAtEnd;
   final bool expand;
 
   @override
@@ -54,6 +58,7 @@ class AppSecondaryButton extends StatelessWidget {
         : OutlinedButton.icon(
             onPressed: onPressed,
             icon: Icon(icon, size: AppIconSize.md),
+            iconAlignment: iconAtEnd ? IconAlignment.end : IconAlignment.start,
             label: _Label(label),
           );
     return expand ? SizedBox(width: double.infinity, child: child) : child;

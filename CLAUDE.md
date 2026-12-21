@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 16 (settings and reading experience) complete; awaiting owner approval. Phase 17 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 17 (UI/UX polish) complete; awaiting owner approval. Phase 18 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -256,4 +256,10 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Preferences: `SettingsRepository` over `shared_preferences` only (PREFERENCES_STORAGE_REPORT.md). Read values with the type-checked `_read<T>`; a missing, unknown or wrong-type value falls back to the default and must never throw.
 - The app-wide text scale follows the OS only. The in-app reading size applies through `ReadingTextScale` (`lib/core/widgets/reading_text_scale.dart`) to reading content (Surah Details content, the Settings preview), never to navigation.
 - Reset (D-09) restores theme and text size and keeps the language.
-- Do not start Phase 17 before the owner approves it.
+
+## 23. UI polish rules (Phase 17)
+
+- Use typography tokens, not `copyWith(fontSize/fontWeight)`: `rowTitle`, `surahTitleArabic`, `teachingTitle` were added for the old overrides. `copyWith` is for state only (selected, disabled).
+- Align elements beside text on the alphabetic baseline; one selected style for pick-one controls; one button component per role (`AppSecondaryButton(iconAtEnd: true)` for "Next").
+- Screenshots for visual review: `flutter test tool/screenshots/capture_screens_test.dart --update-goldens` (real fonts, output in `docs/screenshots/phase17/`). Regenerate after visual changes; it is not part of `flutter test`.
+- Do not start Phase 18 before the owner approves it.
