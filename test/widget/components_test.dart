@@ -314,7 +314,9 @@ void main() {
       expect(value, kTextScaleSteps[1]);
     });
 
-    testWidgets('LanguageOptionTile exposes selected state', (tester) async {
+    testWidgets('LanguageOptionTile is a radio option (checked state)', (
+      tester,
+    ) async {
       final handle = tester.ensureSemantics();
       await pumpComponent(
         tester,
@@ -326,7 +328,13 @@ void main() {
       );
       expect(
         tester.getSemantics(find.byType(LanguageOptionTile)),
-        isSemantics(isSelected: true),
+        isSemantics(
+          isButton: true,
+          hasCheckedState: true,
+          isChecked: true,
+          isInMutuallyExclusiveGroup: true,
+          label: 'Af-Soomaali',
+        ),
       );
       expect(find.text('Af-Soomaali'), findsOneWidget);
       handle.dispose();

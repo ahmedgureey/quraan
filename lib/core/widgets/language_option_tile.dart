@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import '../constants/app_constants.dart';
-import '../localization/generated/app_localizations.dart';
 import '../theme/app_icons.dart';
 import '../theme/app_spacing.dart';
 import '../theme/app_theme.dart';
@@ -28,10 +27,12 @@ class LanguageOptionTile extends StatelessWidget {
     final type = context.typography;
     final isUiRtl = Directionality.of(context) == TextDirection.rtl;
 
+    // Radio semantics ("checked" / "not checked" in a group), the same as
+    // the theme options; no extra "Selected" hint, which was read twice.
     return Semantics(
       inMutuallyExclusiveGroup: true,
-      selected: selected,
-      hint: selected ? AppLocalizations.of(context).selectedLabel : null,
+      checked: selected,
+      button: true,
       child: Material(
         color: selected ? colors.selected : Colors.transparent,
         shape: RoundedRectangleBorder(

@@ -157,9 +157,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get textSizePreview => 'هكذا سيظهر نص القراءة.';
 
   @override
-  String get selectedLabel => 'محدد';
-
-  @override
   String get splashTagline => 'أبرز تعاليم السور المئة والأربع عشرة';
 
   @override

@@ -118,6 +118,7 @@ Usage: `context.typography.body`, never ad-hoc `TextStyle(fontSize: …)`.
 Rules:
 - Align elements next to text on the **alphabetic baseline**, never with pixel offsets: Arabic Naskh lines are much taller than Latin ones (Phase 17).
 - **One selected style** for every pick-one control: `selected` fill, `onSelected` text and a check icon (language tiles, theme options).
+- Screen-reader structure (Phase 18): one node per reading block and per teaching; buttons inside text are their own nodes; pick-one options use radio (`checked`) semantics.
 - A screen shows its title once; Surah Details brings it into the app bar only after the header scrolls away.
 - Only directional geometry: `EdgeInsetsDirectional`, `AlignmentDirectional`, `TextAlign.start/end`.
 - Wrap scrollable page content in `ReadableWidth` (centred, max 640, gutter included).
@@ -164,7 +165,7 @@ There is a single style, the **Material outlined** set, bundled with Flutter (no
 | `ReadingBlock` | `reading_block.dart` | Paragraphs in `body` style on the page background, optional footer (sources). |
 | `TeachingItem` + `TeachingKindBadge` | `teaching_item.dart` | Gold index, `teaching` text, kind badge (explicit = filled + document icon; derived = outlined + lightbulb icon; text in both), verse numbers, collapsible sources. `highlighted` state for search jumps. |
 | `VerseRange`, `VerseReferenceLabel`, `SourcesDisclosure` | `reference_label.dart` | **Numbers only** ("Āyah 4 · Āyāt 10–12"). Sources collapsed by default, 48dp toggle, `expanded` semantics. |
-| `LanguageOptionTile` | `language_option_tile.dart` | Native name in its own script and direction. Selected: container fill + 2px primary border + check icon, plus `selected` semantics. |
+| `LanguageOptionTile` | `language_option_tile.dart` | Native name in its own script and direction. Selected: container fill + 2px primary border + check icon, plus radio semantics (`checked` in a mutually exclusive group, Phase 18). |
 | `SettingsGroupLabel`, `SettingsRow` | `settings_row.dart` | Group label is a header. Row: icon, title, wrapped value, chevron or custom trailing. A row without an action is an information row; disabled styling only with `enabled: false`. |
 | `ThemeModeSelector` | `theme_mode_selector.dart` | Three radio rows (icon + label + radio icon). Chosen over a segmented control so long Somali labels never truncate. |
 | `TextSizeControl` | `text_size_control.dart` | Smaller/larger buttons (disabled at limits), stepped slider (percentage announced), live preview. |

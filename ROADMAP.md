@@ -292,7 +292,14 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Deliverables: UI_UX_AUDIT_REPORT.md, DESIGN_SYSTEM_REFINEMENT_REPORT.md, UI_UX_TEST_REPORT.md.
 - **Not done:** on-device visual check; detailed accessibility and responsive validation (Phase 18).
 
-## Phase 18 — NOT authorized (requires owner approval)
+## Phase 18 — Responsive Design & Accessibility ✅ done (2026-12-21)
+
+**Actual status:** see RESPONSIVE_DESIGN_REPORT.md, ACCESSIBILITY_AUDIT_REPORT.md, DEVICE_COMPATIBILITY_REPORT.md and PHASE_18_TEST_REPORT.md.
+- Fixed: reset dialog overflow in landscape at 2.0×; screen-reader tree (reading order, one node per teaching, references button, labelled slider, radio options, row buttons, duplicate title header).
+- Tested: Flutter accessibility guidelines on every screen (so/ar/en × light/dark), landscape and tablet sizes, notch/cutout insets, keyboard, focus order, mixed-direction text.
+- **Not done:** any device or emulator; real TalkBack/VoiceOver.
+
+## Phase 19 — NOT authorized (requires owner approval)
 
 ### Phase 5b — Full Search (teaching text; Surah search done in Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.

@@ -16,9 +16,12 @@ Future<bool> showAppConfirmDialog(
     context: context,
     builder: (context) {
       final scheme = Theme.of(context).colorScheme;
+      // scrollable: title, message and buttons scroll together, so the
+      // dialog fits a landscape phone at 2x text (it overflowed before).
       return AlertDialog(
+        scrollable: true,
         title: Text(title),
-        content: SingleChildScrollView(child: Text(message)),
+        content: Text(message),
         actions: [
           TextButton(
             onPressed: () => Navigator.of(context).pop(false),

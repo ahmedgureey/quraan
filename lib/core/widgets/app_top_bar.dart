@@ -26,13 +26,11 @@ class AppTopBar extends StatelessWidget implements PreferredSizeWidget {
   Widget build(BuildContext context) {
     final canPop = ModalRoute.of(context)?.canPop ?? false;
     return AppBar(
-      // No empty header node for screen readers when there is no title.
+      // AppBar itself marks the title as a header (a second Semantics
+      // header here made two nested header nodes). No title, no node.
       title: title.isEmpty
           ? null
-          : Semantics(
-              header: true,
-              child: Text(title, maxLines: 1, overflow: TextOverflow.ellipsis),
-            ),
+          : Text(title, maxLines: 1, overflow: TextOverflow.ellipsis),
       automaticallyImplyLeading: false,
       // BackButton is platform-adaptive, localized and mirrors in RTL.
       leading: canPop ? const BackButton() : null,

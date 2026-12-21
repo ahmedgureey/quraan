@@ -50,64 +50,70 @@ class TeachingItem extends StatelessWidget {
     final type = context.typography;
     final colors = context.colors;
 
-    return AnimatedContainer(
-      duration: const Duration(milliseconds: 300),
-      padding: const EdgeInsetsDirectional.symmetric(
-        vertical: AppSpacing.sm,
-        horizontal: AppSpacing.xs,
-      ),
-      decoration: BoxDecoration(
-        color: highlighted ? colors.selected : null,
-        borderRadius: AppRadius.mdAll,
-      ),
-      // Baseline alignment keeps the index on the first line of the title
-      // in every script; Arabic Naskh lines are much taller than Latin ones,
-      // so a fixed top offset left the number floating above the text.
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.baseline,
-        textBaseline: TextBaseline.alphabetic,
-        children: [
-          SizedBox(
-            width: AppLayout.teachingIndexWidth,
-            child: Text(
-              '$index.',
-              // Keep "3." from rendering as ".3" in RTL.
-              textDirection: TextDirection.ltr,
-              style: type.number.copyWith(color: colors.accent),
-              textScaler: MediaQuery.textScalerOf(context)
-                  .clamp(maxScaleFactor: 1.5),
+    // One screen-reader node per teaching (number, title, text, kind and
+    // verses), with "Show references" as its own button inside it.
+    return Semantics(
+      container: true,
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 300),
+        padding: const EdgeInsetsDirectional.symmetric(
+          vertical: AppSpacing.sm,
+          horizontal: AppSpacing.xs,
+        ),
+        decoration: BoxDecoration(
+          color: highlighted ? colors.selected : null,
+          borderRadius: AppRadius.mdAll,
+        ),
+        // Baseline alignment keeps the index on the first line of the title
+        // in every script; Arabic Naskh lines are much taller than Latin ones,
+        // so a fixed top offset left the number floating above the text.
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.baseline,
+          textBaseline: TextBaseline.alphabetic,
+          children: [
+            SizedBox(
+              width: AppLayout.teachingIndexWidth,
+              child: Text(
+                '$index.',
+                // Keep "3." from rendering as ".3" in RTL.
+                textDirection: TextDirection.ltr,
+                style: type.number.copyWith(color: colors.accent),
+                textScaler: MediaQuery.textScalerOf(context)
+                    .clamp(maxScaleFactor: 1.5),
+              ),
             ),
-          ),
-          const SizedBox(width: AppSpacing.xs),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                if (title != null) ...[
-                  Text(title!, style: type.teachingTitle),
-                  const SizedBox(height: AppSpacing.xxs),
-                ],
-                Text(
-                  text,
-                  style: textIsNotice
-                      ? type.supporting.copyWith(fontStyle: FontStyle.italic)
-                      : type.teaching,
-                ),
-                const SizedBox(height: AppSpacing.xs),
-                Wrap(
-                  spacing: AppSpacing.sm,
-                  runSpacing: AppSpacing.xxs,
-                  crossAxisAlignment: WrapCrossAlignment.center,
-                  children: [
-                    TeachingKindBadge(kind: kind),
-                    if (verses.isNotEmpty) VerseReferenceLabel(ranges: verses),
+            const SizedBox(width: AppSpacing.xs),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (title != null) ...[
+                    Text(title!, style: type.teachingTitle),
+                    const SizedBox(height: AppSpacing.xxs),
                   ],
-                ),
-                if (sources.isNotEmpty) SourcesDisclosure(sources: sources),
-              ],
+                  Text(
+                    text,
+                    style: textIsNotice
+                        ? type.supporting.copyWith(fontStyle: FontStyle.italic)
+                        : type.teaching,
+                  ),
+                  const SizedBox(height: AppSpacing.xs),
+                  Wrap(
+                    spacing: AppSpacing.sm,
+                    runSpacing: AppSpacing.xxs,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    children: [
+                      TeachingKindBadge(kind: kind),
+                      if (verses.isNotEmpty)
+                        VerseReferenceLabel(ranges: verses),
+                    ],
+                  ),
+                  if (sources.isNotEmpty) SourcesDisclosure(sources: sources),
+                ],
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }

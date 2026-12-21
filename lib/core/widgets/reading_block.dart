@@ -16,15 +16,24 @@ class ReadingBlock extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final style = context.typography.body;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        for (var i = 0; i < paragraphs.length; i++) ...[
-          if (i > 0) const SizedBox(height: AppSpacing.sm),
-          Text(paragraphs[i], style: style),
+    // Its own semantics node: without it the paragraphs merge into the
+    // surrounding page node and a screen reader reads them out of order
+    // (before the Surah title and section headings).
+    return Semantics(
+      container: true,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (var i = 0; i < paragraphs.length; i++) ...[
+            if (i > 0) const SizedBox(height: AppSpacing.sm),
+            Text(paragraphs[i], style: style),
+          ],
+          if (footer != null) ...[
+            const SizedBox(height: AppSpacing.sm),
+            footer!,
+          ],
         ],
-        if (footer != null) ...[const SizedBox(height: AppSpacing.sm), footer!],
-      ],
+      ),
     );
   }
 }

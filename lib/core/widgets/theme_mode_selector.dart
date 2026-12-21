@@ -61,7 +61,7 @@ class _ThemeOption extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
     return Semantics(
       inMutuallyExclusiveGroup: true,
-      selected: selected,
+      checked: selected,
       button: true,
       // Same selected fill as the language options above it, so every
       // "pick one" control in Settings shows its choice the same way.

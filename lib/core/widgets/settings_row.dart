@@ -59,46 +59,51 @@ class SettingsRow extends StatelessWidget {
     final onTap = enabled ? this.onTap : null;
 
     return MergeSemantics(
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: AppRadius.mdAll,
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 56),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: AppSpacing.xs,
-              vertical: AppSpacing.sm,
-            ),
-            child: Row(
-              children: [
-                Icon(icon, color: enabled ? colors.icon : colors.disabled),
-                const SizedBox(width: AppSpacing.md),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        title,
-                        style: type.rowTitle.copyWith(
-                          color: enabled ? colors.textPrimary : colors.disabled,
+      child: Semantics(
+        button: onTap != null,
+        child: InkWell(
+          onTap: onTap,
+          borderRadius: AppRadius.mdAll,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 56),
+            child: Padding(
+              padding: const EdgeInsetsDirectional.symmetric(
+                horizontal: AppSpacing.xs,
+                vertical: AppSpacing.sm,
+              ),
+              child: Row(
+                children: [
+                  Icon(icon, color: enabled ? colors.icon : colors.disabled),
+                  const SizedBox(width: AppSpacing.md),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          title,
+                          style: type.rowTitle.copyWith(
+                            color: enabled
+                                ? colors.textPrimary
+                                : colors.disabled,
+                          ),
                         ),
-                      ),
-                      if (value != null) ...[
-                        const SizedBox(height: AppSpacing.xxs),
-                        Text(value!, style: type.supporting),
+                        if (value != null) ...[
+                          const SizedBox(height: AppSpacing.xxs),
+                          Text(value!, style: type.supporting),
+                        ],
                       ],
-                    ],
+                    ),
                   ),
-                ),
-                if (trailing != null)
-                  trailing!
-                else if (onTap != null)
-                  Icon(
-                    AppIcons.chevron,
-                    size: AppIconSize.md,
-                    color: colors.icon,
-                  ),
-              ],
+                  if (trailing != null)
+                    trailing!
+                  else if (onTap != null)
+                    Icon(
+                      AppIcons.chevron,
+                      size: AppIconSize.md,
+                      color: colors.icon,
+                    ),
+                ],
+              ),
             ),
           ),
         ),

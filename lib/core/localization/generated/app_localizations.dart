@@ -334,12 +334,6 @@ abstract class AppLocalizations {
   /// **'This is how reading text will look.'**
   String get textSizePreview;
 
-  /// Screen-reader hint for the selected option.
-  ///
-  /// In en, this message translates to:
-  /// **'Selected'**
-  String get selectedLabel;
-
   /// Splash subtitle under the app name.
   ///
   /// In en, this message translates to:

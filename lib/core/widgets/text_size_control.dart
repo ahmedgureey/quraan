@@ -41,13 +41,20 @@ class TextSizeControl extends StatelessWidget {
               onPressed: index > 0 ? () => go(index - 1) : null,
             ),
             Expanded(
-              child: Slider(
-                value: index.toDouble(),
-                max: (steps.length - 1).toDouble(),
-                divisions: steps.length - 1,
-                label: percent,
-                semanticFormatterCallback: (_) => percent,
-                onChanged: (v) => go(v.round()),
+              // Read as "Text size, 115%, slider". Slider uses its label as
+              // the spoken label; the value bubble is off so the label is
+              // never drawn (the size is shown above and in the preview).
+              child: SliderTheme(
+                data: SliderTheme.of(context)
+                    .copyWith(showValueIndicator: ShowValueIndicator.never),
+                child: Slider(
+                  value: index.toDouble(),
+                  max: (steps.length - 1).toDouble(),
+                  divisions: steps.length - 1,
+                  label: l10n.settingsTextSize,
+                  semanticFormatterCallback: (_) => percent,
+                  onChanged: (v) => go(v.round()),
+                ),
               ),
             ),
             IconButton(
@@ -63,10 +70,14 @@ class TextSizeControl extends StatelessWidget {
             horizontal: AppSpacing.xs,
           ),
           // Rendered at the chosen reading size, like Surah Details content.
+          // Own node, so it is read here and not before the whole screen.
           child: ReadingTextScale(
             key: const ValueKey('text-size-preview'),
             scale: steps[index],
-            child: Text(l10n.textSizePreview, style: context.typography.body),
+            child: Semantics(
+              container: true,
+              child: Text(l10n.textSizePreview, style: context.typography.body),
+            ),
           ),
         ),
       ],

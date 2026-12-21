@@ -42,94 +42,97 @@ class SurahListItem extends StatelessWidget {
     final isUiRtl = Directionality.of(context) == TextDirection.rtl;
 
     return MergeSemantics(
-      child: InkWell(
-        onTap: onTap,
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 72),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: AppSpacing.pageGutter,
-              vertical: AppSpacing.sm,
-            ),
-            child: Row(
-              children: [
-                SurahNumberBadge(number: number),
-                const SizedBox(width: AppSpacing.md),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      // Arabic name shares the title line when both fit, so
-                      // metadata gets the full width and chevrons stay
-                      // aligned. On narrow screens or large text it moves to
-                      // its own line: an Arabic word must never be broken
-                      // between lines (the letters would lose their joins).
-                      LayoutBuilder(
-                        builder: (context, constraints) {
-                          final nameText = Text(name, style: type.surahName);
-                          if (!showArabic) return nameText;
-                          final arabic = LocaleTagged(
-                            text: arabicName,
-                            locale: const Locale('ar'),
-                            child: Text(
-                              arabicName,
-                              style: type.surahNameArabic,
-                              textDirection: TextDirection.rtl,
-                              textAlign: isUiRtl
-                                  ? TextAlign.left
-                                  : TextAlign.right,
-                            ),
-                          );
-                          final oneLine =
-                              _width(context, name, type.surahName, null) +
-                                  AppSpacing.sm +
-                                  _width(
-                                    context,
-                                    arabicName,
-                                    type.surahNameArabic,
-                                    TextDirection.rtl,
-                                  ) <=
-                              constraints.maxWidth;
-                          if (!oneLine) {
-                            return Column(
-                              crossAxisAlignment: CrossAxisAlignment.stretch,
-                              children: [nameText, arabic],
+      child: Semantics(
+        button: onTap != null,
+        child: InkWell(
+          onTap: onTap,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 72),
+            child: Padding(
+              padding: const EdgeInsetsDirectional.symmetric(
+                horizontal: AppSpacing.pageGutter,
+                vertical: AppSpacing.sm,
+              ),
+              child: Row(
+                children: [
+                  SurahNumberBadge(number: number),
+                  const SizedBox(width: AppSpacing.md),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        // Arabic name shares the title line when both fit, so
+                        // metadata gets the full width and chevrons stay
+                        // aligned. On narrow screens or large text it moves to
+                        // its own line: an Arabic word must never be broken
+                        // between lines (the letters would lose their joins).
+                        LayoutBuilder(
+                          builder: (context, constraints) {
+                            final nameText = Text(name, style: type.surahName);
+                            if (!showArabic) return nameText;
+                            final arabic = LocaleTagged(
+                              text: arabicName,
+                              locale: const Locale('ar'),
+                              child: Text(
+                                arabicName,
+                                style: type.surahNameArabic,
+                                textDirection: TextDirection.rtl,
+                                textAlign: isUiRtl
+                                    ? TextAlign.left
+                                    : TextAlign.right,
+                              ),
                             );
-                          }
-                          return Row(
-                            // Name at the start, Arabic name at the end.
-                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                            crossAxisAlignment: CrossAxisAlignment.center,
-                            children: [
-                              Flexible(child: nameText),
-                              const SizedBox(width: AppSpacing.sm),
-                              // Measured to fit above, so it keeps its full width.
-                              arabic,
-                            ],
-                          );
-                        },
-                      ),
-                      if (metadata != null) ...[
-                        const SizedBox(height: AppSpacing.xxs),
-                        Text(metadata!, style: type.supporting),
-                      ],
-                      if (trailingNote != null) ...[
-                        const SizedBox(height: AppSpacing.xxs),
-                        Text(
-                          trailingNote!,
-                          style: type.label.copyWith(color: colors.warning),
+                            final oneLine =
+                                _width(context, name, type.surahName, null) +
+                                    AppSpacing.sm +
+                                    _width(
+                                      context,
+                                      arabicName,
+                                      type.surahNameArabic,
+                                      TextDirection.rtl,
+                                    ) <=
+                                constraints.maxWidth;
+                            if (!oneLine) {
+                              return Column(
+                                crossAxisAlignment: CrossAxisAlignment.stretch,
+                                children: [nameText, arabic],
+                              );
+                            }
+                            return Row(
+                              // Name at the start, Arabic name at the end.
+                              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                              crossAxisAlignment: CrossAxisAlignment.center,
+                              children: [
+                                Flexible(child: nameText),
+                                const SizedBox(width: AppSpacing.sm),
+                                // Measured to fit above, so it keeps its full width.
+                                arabic,
+                              ],
+                            );
+                          },
                         ),
+                        if (metadata != null) ...[
+                          const SizedBox(height: AppSpacing.xxs),
+                          Text(metadata!, style: type.supporting),
+                        ],
+                        if (trailingNote != null) ...[
+                          const SizedBox(height: AppSpacing.xxs),
+                          Text(
+                            trailingNote!,
+                            style: type.label.copyWith(color: colors.warning),
+                          ),
+                        ],
                       ],
-                    ],
+                    ),
                   ),
-                ),
-                const SizedBox(width: AppSpacing.sm),
-                Icon(
-                  AppIcons.chevron,
-                  size: AppIconSize.md,
-                  color: colors.icon,
-                ),
-              ],
+                  const SizedBox(width: AppSpacing.sm),
+                  Icon(
+                    AppIcons.chevron,
+                    size: AppIconSize.md,
+                    color: colors.icon,
+                  ),
+                ],
+              ),
             ),
           ),
         ),

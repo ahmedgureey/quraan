@@ -152,9 +152,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get textSizePreview => 'This is how reading text will look.';
 
   @override
-  String get selectedLabel => 'Selected';
-
-  @override
   String get splashTagline => 'Key teachings of the 114 Surahs';
 
   @override

@@ -152,9 +152,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get textSizePreview => 'Sidan ayuu u muuqan doonaa qoraalka akhriska.';
 
   @override
-  String get selectedLabel => 'La doortay';
-
-  @override
   String get splashTagline => 'Casharrada muhiimka ah ee 114-ka suuradood';
 
   @override

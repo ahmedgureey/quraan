@@ -61,7 +61,10 @@ class _SourcesDisclosureState extends State<SourcesDisclosure> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        // container: its own button node; otherwise it merges into the
+        // paragraph or teaching above and turns that text into a button.
         Semantics(
+          container: true,
           button: true,
           expanded: _expanded,
           child: InkWell(

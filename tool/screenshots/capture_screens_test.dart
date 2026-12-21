@@ -6,61 +6,16 @@
 // Output: docs/screenshots/phase17/<language>_<theme>_<screen>.png (393×852 logical
 // px, 1.5× pixels). Shadows are off in Flutter tests; the design is flat, so
 // this changes nothing visible.
-import 'dart:io';
-
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
 
 import '../../test/helpers/test_app.dart';
-
-Future<void> _loadFont(String family, List<String> paths) async {
-  final loader = FontLoader(family);
-  for (final path in paths) {
-    final bytes = File(path).readAsBytesSync();
-    loader.addFont(Future.value(ByteData.sublistView(bytes)));
-  }
-  await loader.load();
-}
-
-/// Material icon font from the Flutter SDK (the test runner does not load it).
-String _materialIconsPath() {
-  final candidates = [
-    Platform.environment['FLUTTER_ROOT'],
-    // Same SDK as the `dart` running this test: <sdk>/bin/cache/dart-sdk/bin.
-    File(Platform.resolvedExecutable).parent.parent.parent.parent.parent.path,
-  ];
-  for (final root in candidates.whereType<String>()) {
-    final f = File(
-      '$root/bin/cache/artifacts/material_fonts/'
-      'materialicons-regular.otf',
-    );
-    if (f.existsSync()) return f.path;
-  }
-  throw StateError('MaterialIcons font not found; set FLUTTER_ROOT.');
-}
+import 'real_fonts.dart';
 
 void main() {
-  setUpAll(() async {
-    const fonts = 'assets/fonts';
-    await _loadFont('Inter', [
-      '$fonts/Inter-Regular.ttf',
-      '$fonts/Inter-Medium.ttf',
-      '$fonts/Inter-SemiBold.ttf',
-    ]);
-    await _loadFont('NotoSansArabic', [
-      '$fonts/NotoSansArabic-Regular.ttf',
-      '$fonts/NotoSansArabic-Medium.ttf',
-      '$fonts/NotoSansArabic-SemiBold.ttf',
-    ]);
-    await _loadFont('NotoNaskhArabic', [
-      '$fonts/NotoNaskhArabic-Regular.ttf',
-      '$fonts/NotoNaskhArabic-SemiBold.ttf',
-    ]);
-    await _loadFont('MaterialIcons', [_materialIconsPath()]);
-  });
+  setUpAll(loadRealFonts);
 
   Future<void> shot(WidgetTester tester, String name) async {
     await tester.pumpAndSettle();

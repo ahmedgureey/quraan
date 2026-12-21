@@ -316,35 +316,42 @@ class _Header extends StatelessWidget {
     final type = context.typography;
     final l10n = AppLocalizations.of(context);
     final arabic = surah.names.ar;
-    return Column(
-      children: [
-        SurahNumberBadge(
-          number: surah.number,
-          size: AppLayout.surahHeaderBadgeSize,
-        ),
-        const SizedBox(height: AppSpacing.md),
-        Semantics(
-          header: true,
-          child: Text(name, style: type.pageTitle, textAlign: TextAlign.center),
-        ),
-        if (showArabic && arabic != null) ...[
-          const SizedBox(height: AppSpacing.xxs),
-          Text(
-            arabic,
-            style: type.surahTitleArabic,
-            textDirection: TextDirection.rtl,
-            textAlign: TextAlign.center,
+    // Read as one heading: "Surah 2, Al-Baqarah, البقرة, Madani · 286 āyāt".
+    return MergeSemantics(
+      child: Column(
+        children: [
+          SurahNumberBadge(
+            number: surah.number,
+            size: AppLayout.surahHeaderBadgeSize,
           ),
-        ],
-        if (summary != null) ...[
-          const SizedBox(height: AppSpacing.xs),
-          Text(
-            surahMetadata(l10n, summary!),
-            style: type.supporting,
-            textAlign: TextAlign.center,
+          const SizedBox(height: AppSpacing.md),
+          Semantics(
+            header: true,
+            child: Text(
+              name,
+              style: type.pageTitle,
+              textAlign: TextAlign.center,
+            ),
           ),
+          if (showArabic && arabic != null) ...[
+            const SizedBox(height: AppSpacing.xxs),
+            Text(
+              arabic,
+              style: type.surahTitleArabic,
+              textDirection: TextDirection.rtl,
+              textAlign: TextAlign.center,
+            ),
+          ],
+          if (summary != null) ...[
+            const SizedBox(height: AppSpacing.xs),
+            Text(
+              surahMetadata(l10n, summary!),
+              style: type.supporting,
+              textAlign: TextAlign.center,
+            ),
+          ],
         ],
-      ],
+      ),
     );
   }
 }
@@ -429,9 +436,12 @@ class _Notice extends StatelessWidget {
   final String text;
 
   @override
-  Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsetsDirectional.symmetric(horizontal: AppSpacing.xs),
-    child: Text(text, style: context.typography.supporting),
+  Widget build(BuildContext context) => Semantics(
+    container: true,
+    child: Padding(
+      padding: const EdgeInsetsDirectional.symmetric(horizontal: AppSpacing.xs),
+      child: Text(text, style: context.typography.supporting),
+    ),
   );
 }
 
