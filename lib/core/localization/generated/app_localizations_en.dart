@@ -125,7 +125,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get hideSources => 'Hide references';
 
   @override
-  String get searchHint => 'Search by Surah name, number or topic';
+  String get searchHint => 'Search by Surah name or number';
 
   @override
   String get clearSearch => 'Clear search';

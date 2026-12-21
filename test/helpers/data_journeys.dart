@@ -128,3 +128,49 @@ Future<void> switchLanguageOnSurah(WidgetTester tester, int number) async {
     expect(tester.takeException(), isNull);
   }
 }
+
+/// Search journey (Phase 15): in [language], every Surah is found by its
+/// number and by its name in that language; a few results are opened and
+/// Back returns to the search screen with the query kept.
+Future<void> searchEverySurah(WidgetTester tester, AppLanguage language) async {
+  final List<SurahSummary> entries = (await _io(
+    tester,
+    LocalJsonService().loadIndex,
+  )).surahs;
+  await launchApp(tester, prefs: {PrefKeys.languageCode: language.code});
+  final navigator = Navigator.of(tester.element(find.byType(SurahListScreen)));
+  navigator.pushNamed(AppRoutes.search).ignore();
+  await settle(tester);
+  final field = find.byType(TextField);
+  Finder result(int n) => find.byKey(ValueKey('result-$n'));
+
+  for (final entry in entries) {
+    for (final query in ['${entry.number}', entry.names.of(language)!]) {
+      await tester.enterText(field, query);
+      await tester.pump();
+      expect(result(entry.number), findsOneWidget, reason: query);
+    }
+  }
+
+  for (final number in [1, 36, 114]) {
+    final query = entries[number - 1].names.of(language)!;
+    await tester.enterText(field, query);
+    await tester.pump();
+    await tester.tap(result(number));
+    await settle(tester);
+    expect(
+      find.byWidgetPredicate(
+        (w) => w is SurahNumberBadge && w.number == number && w.size == 56,
+      ),
+      findsOneWidget,
+    );
+    expect(
+      Directionality.of(tester.element(find.byType(SurahDetailsScreen))),
+      _direction(language),
+    );
+    navigator.pop();
+    await tester.pumpAndSettle();
+    expect(find.text(query), findsWidgets); // query kept in the field
+  }
+  expect(tester.takeException(), isNull);
+}

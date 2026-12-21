@@ -32,6 +32,13 @@ void main() {
     );
   }
 
+  for (final language in AppLanguage.values) {
+    testWidgets(
+      'search finds every Surah and opens it in ${language.code}',
+      (tester) => searchEverySurah(tester, language),
+    );
+  }
+
   testWidgets(
     'changing language on a Surah keeps it and switches its text',
     (tester) => switchLanguageOnSurah(tester, 36),

@@ -264,9 +264,18 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Deliverables: DATA_INTEGRATION_REPORT.md, OFFLINE_DATA_ARCHITECTURE.md, JSON_VALIDATION_REPORT.md, DATA_TEST_REPORT.md.
 - **Not done:** 0 Surahs approved (B-01), so a release build shows no religious text; on-device integration run (no device; Windows desktop needs Developer Mode).
 
-## Phase 15 — NOT authorized (requires owner approval)
+## Phase 15 — Search & Navigation ✅ done (2026-12-21)
 
-### Phase 5b — Full Search (owner: Phase 15)
+**Actual status:** see SEARCH_IMPLEMENTATION_REPORT.md.
+- In-memory `SurahSearchIndex`: number and so/ar/en names, partial, Arabic diacritics and letter variants, Somali/English spelling variants, ranking.
+- Search hint no longer promises topic search; error state with Retry; `openSurah` helper for list and results.
+- Tests: `surah_search_test.dart`, `search_navigation_test.dart` (Back, Android back, query kept, RTL), search journeys over all 114 Surahs in three languages.
+- Deliverables: SEARCH_IMPLEMENTATION_REPORT.md, SEARCH_TEST_REPORT.md, NAVIGATION_TEST_REPORT.md.
+- **Not done:** teaching-text search (Phase 5b below), on-device run.
+
+## Phase 16 — NOT authorized (requires owner approval)
+
+### Phase 5b — Full Search (teaching text; Surah search done in Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.
 - Text normalizer (Arabic diacritics/letter variants; Latin case/diacritic folding for Somali and English).
 - In-memory index built on an isolate after start-up; name/number search available immediately from `index.json` and `surah_meta.json`.

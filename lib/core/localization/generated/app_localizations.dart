@@ -283,7 +283,7 @@ abstract class AppLocalizations {
   /// Search field placeholder.
   ///
   /// In en, this message translates to:
-  /// **'Search by Surah name, number or topic'**
+  /// **'Search by Surah name or number'**
   String get searchHint;
 
   /// Tooltip for the clear button in the search field.

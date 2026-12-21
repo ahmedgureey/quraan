@@ -125,10 +125,7 @@ class _SurahListScreenState extends State<SurahListScreen> {
                                 surah.status.isVerified)
                         ? l10n.contentInPreparation
                         : null,
-                    onTap: () => Navigator.of(context).pushNamed(
-                      AppRoutes.surah,
-                      arguments: SurahRouteArgs(number: surah.number),
-                    ),
+                    onTap: () => openSurah(context, surah.number),
                   ),
                 );
               },

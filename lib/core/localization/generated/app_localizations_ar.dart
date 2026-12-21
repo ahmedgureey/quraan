@@ -130,7 +130,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get hideSources => 'إخفاء المراجع';
 
   @override
-  String get searchHint => 'ابحث باسم السورة أو رقمها أو موضوع';
+  String get searchHint => 'ابحث باسم السورة أو رقمها';
 
   @override
   String get clearSearch => 'مسح البحث';

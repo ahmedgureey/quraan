@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 14 (offline JSON data integration) complete; awaiting owner approval. Phase 15 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 15 (Surah search and navigation) complete; awaiting owner approval. Phase 16 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -244,4 +244,10 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Two approval gates, both in `JsonSurahRepository`: `surah(n)` refuses an unverified Surah unless `allowsUnverified`, and `languageApproved(surah, language)` hides a language whose translation record is not `approved`. Never weaken either, and never fall back to another language.
 - The integration journeys live in `test/helpers/data_journeys.dart`, shared by `test/widget/data_journeys_test.dart` (runs in `flutter test`) and `integration_test/app_test.dart` (device). Change them in one place.
 - Windows desktop cannot run `integration_test` here until Developer Mode is on (plugin symlinks).
-- Do not start Phase 15 before the owner approves it.
+
+## 21. Search and navigation rules (Phase 15)
+
+- Surah search is `SurahSearchIndex` (`lib/data/repositories/surah_repository.dart`): built once from the cached index, matching numbers and so/ar/en names through `normalizeForSearch` and `looseLatinKey` (`lib/core/utils/text_normalizer.dart`). Never read Surah files while searching.
+- Open a Surah from a list with `openSurah(context, number)` (`lib/app/routes.dart`); prev/next keeps `pushReplacementNamed`.
+- Teaching-text search (SCREEN_FLOW.md §2.5) is not built; never let UI text promise it until it is.
+- Do not start Phase 16 before the owner approves it.

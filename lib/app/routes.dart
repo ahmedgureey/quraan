@@ -70,3 +70,13 @@ Route<void> fadeRouteTo(String name) => PageRouteBuilder<void>(
   transitionsBuilder: (context, animation, _, child) =>
       FadeTransition(opacity: animation, child: child),
 );
+
+/// Opens Surah [number] from a list (Surah list, search results). Does
+/// nothing if the calling screen is no longer on top: Navigator already
+/// cancels pointers on push, and this also covers non-pointer activation
+/// (keyboard, accessibility) so one Surah is never stacked twice.
+void openSurah(BuildContext context, int number) {
+  if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
+  Navigator.of(context)
+      .pushNamed(AppRoutes.surah, arguments: SurahRouteArgs(number: number));
+}

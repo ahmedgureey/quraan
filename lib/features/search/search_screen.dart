@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
+import '../../app/content_error_message.dart';
 import '../../app/routes.dart';
 import '../../core/localization/app_locales.dart';
 import '../../core/localization/generated/app_localizations.dart';
@@ -12,12 +13,12 @@ import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/state_views.dart';
 import '../../core/widgets/surah_list_item.dart';
-import '../../data/models/surah_summary.dart';
 import '../../data/repositories/surah_repository.dart';
 import '../surah_list/surah_formatting.dart';
 
-/// Search by Surah number or name (so/ar/en) over sample data
-/// (SCREEN_FLOW.md §2.5). Teaching-text search comes in the search phase.
+/// Search by Surah number or name in so/ar/en (SCREEN_FLOW.md §2.5), over
+/// the in-memory index built once from surah_index.json (offline). Results
+/// update on every keystroke; the query stays when returning from a Surah.
 class SearchScreen extends StatefulWidget {
   const SearchScreen({super.key});
 
@@ -26,13 +27,15 @@ class SearchScreen extends StatefulWidget {
 }
 
 class _SearchScreenState extends State<SearchScreen> {
-  Future<List<SurahSummary>>? _surahs;
+  Future<SurahSearchIndex>? _index;
   String _query = '';
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    _surahs ??= AppScope.of(context).surahRepository.listSurahs();
+    _index ??= AppScope.of(context).surahRepository
+        .listSurahs()
+        .then(SurahSearchIndex.new);
   }
 
   @override
@@ -57,12 +60,24 @@ class _SearchScreenState extends State<SearchScreen> {
               ),
             ),
             Expanded(
-              child: FutureBuilder<List<SurahSummary>>(
-                future: _surahs,
+              child: FutureBuilder<SurahSearchIndex>(
+                future: _index,
                 builder: (context, snapshot) {
-                  final surahs = snapshot.data;
-                  if (surahs == null) return const LoadingView();
-                  return _Results(query: _query, surahs: surahs);
+                  if (snapshot.hasError) {
+                    return ErrorView(
+                      message: contentErrorMessage(
+                        AppLocalizations.of(context),
+                        snapshot.error!,
+                      ),
+                      onRetry: () => setState(() {
+                        _index = null;
+                        didChangeDependencies();
+                      }),
+                    );
+                  }
+                  final index = snapshot.data;
+                  if (index == null) return const LoadingView();
+                  return _Results(query: _query, index: index);
                 },
               ),
             ),
@@ -74,10 +89,10 @@ class _SearchScreenState extends State<SearchScreen> {
 }
 
 class _Results extends StatelessWidget {
-  const _Results({required this.query, required this.surahs});
+  const _Results({required this.query, required this.index});
 
   final String query;
-  final List<SurahSummary> surahs;
+  final SurahSearchIndex index;
 
   @override
   Widget build(BuildContext context) {
@@ -89,7 +104,7 @@ class _Results extends StatelessWidget {
         message: l10n.searchInitialMessage,
       );
     }
-    final results = searchSurahs(surahs, query);
+    final results = index.search(query);
     if (results.isEmpty) {
       return EmptyView(
         icon: AppIcons.search,
@@ -138,10 +153,7 @@ class _Results extends StatelessWidget {
             name: surahName(surah, language),
             arabicName: surah.names.ar ?? '',
             metadata: surahMetadata(l10n, surah),
-            onTap: () => Navigator.of(context).pushNamed(
-              AppRoutes.surah,
-              arguments: SurahRouteArgs(number: surah.number),
-            ),
+            onTap: () => openSurah(context, surah.number),
           ),
         );
       },

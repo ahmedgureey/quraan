@@ -14,6 +14,13 @@ void main() {
     );
   }
 
+  for (final language in AppLanguage.values) {
+    testWidgets(
+      'search finds all 114 Surahs by number and name in ${language.code}',
+      (tester) => searchEverySurah(tester, language),
+    );
+  }
+
   testWidgets(
     'switching language keeps the open Surah and replaces all its text',
     (tester) => switchLanguageOnSurah(tester, 36),
