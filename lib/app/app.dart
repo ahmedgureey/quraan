@@ -7,6 +7,7 @@ import '../core/localization/generated/app_localizations.dart';
 import '../core/localization/somali_fallback_localizations.dart';
 import '../core/theme/app_theme.dart';
 import '../core/utils/text_scale.dart';
+import '../core/widgets/reading_text_scale.dart';
 import '../data/repositories/surah_repository.dart';
 import '../features/settings/settings_controller.dart';
 import 'app_scope.dart';
@@ -61,14 +62,13 @@ class HanuunkaApp extends StatelessWidget {
                 AppLocales.resolve(deviceLocales).locale,
             builder: (context, child) {
               final mediaQuery = MediaQuery.of(context);
+              // UI text follows the OS scale (clamped); the in-app reading
+              // size applies only to reading content (ReadingTextScale).
               return MediaQuery(
                 data: mediaQuery.copyWith(
-                  textScaler: effectiveTextScaler(
-                    mediaQuery.textScaler,
-                    settings.textScale,
-                  ),
+                  textScaler: effectiveTextScaler(mediaQuery.textScaler, 1.0),
                 ),
-                child: child!,
+                child: ReadingScale(scale: settings.textScale, child: child!),
               );
             },
             initialRoute: AppRoutes.splash,

@@ -621,6 +621,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The summary of this Surah is being prepared. It will appear here after it has been checked against its sources and reviewed.'**
   String get contentPendingNotice;
+
+  /// Settings row that resets appearance and text size to their defaults (D-09).
+  ///
+  /// In en, this message translates to:
+  /// **'Reset settings'**
+  String get settingsReset;
+
+  /// Title of the reset-settings confirmation dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset settings?'**
+  String get resetSettingsTitle;
+
+  /// Body of the reset-settings confirmation dialog: what is reset and that the language is kept.
+  ///
+  /// In en, this message translates to:
+  /// **'Appearance and text size will return to their defaults. Your language stays the same.'**
+  String get resetSettingsMessage;
+
+  /// Confirm button of the reset-settings dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset'**
+  String get resetAction;
 }
 
 class _AppLocalizationsDelegate

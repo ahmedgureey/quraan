@@ -89,7 +89,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 ### 4.5 Settings
 - **FR-T1** Language: Somali, Arabic or English.
 - **FR-T2** Theme: System (default), Light or Dark.
-- **FR-T3** Text size: at least 5 steps (e.g. 85 %–160 %), with a live preview. It combines with the OS text scale, with a clamp so layouts never break.
+- **FR-T3** Text size: at least 5 steps (e.g. 85 %–160 %), with a live preview. It applies to reading content and combines with the OS text scale, with a clamp so layouts never break.
 - **FR-T4** All settings persist locally and apply immediately.
 - **FR-T5** "Reset settings" restores the defaults (decision D-09).
 - **FR-T6** A link to the About screen.

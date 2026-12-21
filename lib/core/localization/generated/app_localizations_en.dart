@@ -328,4 +328,17 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get contentPendingNotice =>
       'The summary of this Surah is being prepared. It will appear here after it has been checked against its sources and reviewed.';
+
+  @override
+  String get settingsReset => 'Reset settings';
+
+  @override
+  String get resetSettingsTitle => 'Reset settings?';
+
+  @override
+  String get resetSettingsMessage =>
+      'Appearance and text size will return to their defaults. Your language stays the same.';
+
+  @override
+  String get resetAction => 'Reset';
 }

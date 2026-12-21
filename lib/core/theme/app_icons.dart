@@ -21,6 +21,7 @@ abstract final class AppIcons {
   static const IconData textSize = Icons.format_size;
   static const IconData textSmaller = Icons.text_decrease;
   static const IconData textLarger = Icons.text_increase;
+  static const IconData reset = Icons.restart_alt;
 
   /// Mirrors automatically in RTL (`matchTextDirection`).
   static const IconData back = Icons.arrow_back;

@@ -33,6 +33,12 @@ class SettingsController extends ChangeNotifier {
     () => _repository.saveTextScale(scale),
   );
 
+  /// Restores the default theme and text size; keeps the language (D-09).
+  Future<void> resetToDefaults() => _update(
+    AppSettings(language: _settings.language),
+    _repository.resetDisplaySettings,
+  );
+
   Future<void> _update(AppSettings next, Future<bool> Function() save) async {
     _settings = next;
     notifyListeners();

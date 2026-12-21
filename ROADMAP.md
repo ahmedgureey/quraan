@@ -273,7 +273,17 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Deliverables: SEARCH_IMPLEMENTATION_REPORT.md, SEARCH_TEST_REPORT.md, NAVIGATION_TEST_REPORT.md.
 - **Not done:** teaching-text search (Phase 5b below), on-device run.
 
-## Phase 16 — NOT authorized (requires owner approval)
+## Phase 16 — Settings & Reading Experience ✅ done (2026-12-21)
+
+**Actual status:** see SETTINGS_IMPLEMENTATION_REPORT.md.
+- Reading size now applies only to reading content (`ReadingTextScale`); UI text follows the OS scale.
+- Type-safe preference reads (a wrong-type value no longer stops the app from starting).
+- Reset settings (D-09): theme and text size, language kept.
+- Tests: `preferences_storage_test.dart`, `settings_reading_test.dart` (language, theme, System default, size, restart persistence, reset, RTL, 320dp at 2.0×).
+- Deliverables: SETTINGS_IMPLEMENTATION_REPORT.md, PREFERENCES_STORAGE_REPORT.md, SETTINGS_TEST_REPORT.md.
+- **Not done:** on-device run, real screen-reader check.
+
+## Phase 17 — NOT authorized (requires owner approval)
 
 ### Phase 5b — Full Search (teaching text; Surah search done in Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.

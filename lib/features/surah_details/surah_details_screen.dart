@@ -15,6 +15,7 @@ import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/content_notice.dart';
 import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/reading_block.dart';
+import '../../core/widgets/reading_text_scale.dart';
 import '../../core/widgets/reference_label.dart';
 import '../../core/widgets/section_header.dart';
 import '../../core/widgets/state_views.dart';
@@ -159,71 +160,82 @@ class _DetailsView extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  _Header(
-                    surah: surah,
-                    summary: summary,
-                    name: name,
-                    showArabic: language != AppLanguage.ar,
-                  ),
-                  if (notice != null) ...[
-                    const SizedBox(height: AppSpacing.lg),
-                    ContentNotice(
-                      key: const ValueKey('content-status-notice'),
-                      message: notice,
-                    ),
-                  ],
-                  const SizedBox(height: AppSpacing.xl),
+                  // The reading text size applies to the content only.
+                  ReadingTextScale(
+                    key: const ValueKey('reading-content'),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        _Header(
+                          surah: surah,
+                          summary: summary,
+                          name: name,
+                          showArabic: language != AppLanguage.ar,
+                        ),
+                        if (notice != null) ...[
+                          const SizedBox(height: AppSpacing.lg),
+                          ContentNotice(
+                            key: const ValueKey('content-status-notice'),
+                            message: notice,
+                          ),
+                        ],
+                        const SizedBox(height: AppSpacing.xl),
 
-                  // 1 — General overview
-                  SectionHeader(
-                    key: const ValueKey('section-overview'),
-                    icon: AppIcons.overview,
-                    title: l10n.sectionOverview,
-                  ),
-                  if (pending)
-                    _Notice(l10n.contentInPreparation)
-                  else if (overviewText == null)
-                    _Notice(l10n.translationUnavailable)
-                  else
-                    ReadingBlock(
-                      paragraphs: overviewText.split('\n\n'),
-                      footer: surah.overview.references.isEmpty
-                          ? null
-                          : SourcesDisclosure(
-                              sources: sourceLabels(surah.overview.references),
-                            ),
-                    ),
-                  const _SectionDivider(),
+                        // 1 — General overview
+                        SectionHeader(
+                          key: const ValueKey('section-overview'),
+                          icon: AppIcons.overview,
+                          title: l10n.sectionOverview,
+                        ),
+                        if (pending)
+                          _Notice(l10n.contentInPreparation)
+                        else if (overviewText == null)
+                          _Notice(l10n.translationUnavailable)
+                        else
+                          ReadingBlock(
+                            paragraphs: overviewText.split('\n\n'),
+                            footer: surah.overview.references.isEmpty
+                                ? null
+                                : SourcesDisclosure(
+                                    sources: sourceLabels(
+                                      surah.overview.references,
+                                    ),
+                                  ),
+                          ),
+                        const _SectionDivider(),
 
-                  // 2 — Commands and guidance
-                  _TeachingSection(
-                    sectionKey: const ValueKey('section-commands'),
-                    icon: AppIcons.commands,
-                    title: l10n.sectionCommands,
-                    items: surah.commands,
-                    pending: pending,
-                    reviewedEmpty: surah.reviewedEmptySections.contains(
-                      'commands',
-                    ),
-                    language: language,
-                    languageApproved: approved,
-                    sourceLabels: sourceLabels,
-                  ),
-                  const _SectionDivider(),
+                        // 2 — Commands and guidance
+                        _TeachingSection(
+                          sectionKey: const ValueKey('section-commands'),
+                          icon: AppIcons.commands,
+                          title: l10n.sectionCommands,
+                          items: surah.commands,
+                          pending: pending,
+                          reviewedEmpty: surah.reviewedEmptySections.contains(
+                            'commands',
+                          ),
+                          language: language,
+                          languageApproved: approved,
+                          sourceLabels: sourceLabels,
+                        ),
+                        const _SectionDivider(),
 
-                  // 3 — Prohibitions and warnings
-                  _TeachingSection(
-                    sectionKey: const ValueKey('section-prohibitions'),
-                    icon: AppIcons.prohibitions,
-                    title: l10n.sectionProhibitions,
-                    items: surah.prohibitions,
-                    pending: pending,
-                    reviewedEmpty: surah.reviewedEmptySections.contains(
-                      'prohibitions',
+                        // 3 — Prohibitions and warnings
+                        _TeachingSection(
+                          sectionKey: const ValueKey('section-prohibitions'),
+                          icon: AppIcons.prohibitions,
+                          title: l10n.sectionProhibitions,
+                          items: surah.prohibitions,
+                          pending: pending,
+                          reviewedEmpty: surah.reviewedEmptySections.contains(
+                            'prohibitions',
+                          ),
+                          language: language,
+                          languageApproved: approved,
+                          sourceLabels: sourceLabels,
+                        ),
+                      ],
                     ),
-                    language: language,
-                    languageApproved: approved,
-                    sourceLabels: sourceLabels,
                   ),
 
                   if (previous != null || next != null) ...[

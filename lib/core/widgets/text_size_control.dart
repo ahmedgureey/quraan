@@ -5,6 +5,7 @@ import '../localization/generated/app_localizations.dart';
 import '../theme/app_icons.dart';
 import '../theme/app_spacing.dart';
 import '../theme/app_theme.dart';
+import 'reading_text_scale.dart';
 
 /// Discrete text-size control: smaller/larger buttons, a stepped slider and a
 /// live preview sentence rendered at the chosen size.
@@ -61,9 +62,12 @@ class TextSizeControl extends StatelessWidget {
           padding: const EdgeInsetsDirectional.symmetric(
             horizontal: AppSpacing.xs,
           ),
-          // The app applies the chosen size globally, so the preview simply
-          // inherits the ambient text scaler and updates live.
-          child: Text(l10n.textSizePreview, style: context.typography.body),
+          // Rendered at the chosen reading size, like Surah Details content.
+          child: ReadingTextScale(
+            key: const ValueKey('text-size-preview'),
+            scale: steps[index],
+            child: Text(l10n.textSizePreview, style: context.typography.body),
+          ),
         ),
       ],
     );

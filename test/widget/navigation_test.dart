@@ -217,6 +217,9 @@ void main() {
       find.byKey(const ValueKey('settings-about')),
       200,
     );
+    // Bring the whole row on screen, not just its top edge.
+    await tester.ensureVisible(find.byKey(const ValueKey('settings-about')));
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('settings-about')));
     await tester.pumpAndSettle();
     expect(

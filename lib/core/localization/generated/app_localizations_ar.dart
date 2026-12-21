@@ -334,4 +334,17 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get contentPendingNotice =>
       'ملخص هذه السورة قيد الإعداد، وسيظهر هنا بعد مطابقته بمصادره ومراجعته.';
+
+  @override
+  String get settingsReset => 'إعادة ضبط الإعدادات';
+
+  @override
+  String get resetSettingsTitle => 'إعادة ضبط الإعدادات؟';
+
+  @override
+  String get resetSettingsMessage =>
+      'سيعود المظهر وحجم الخط إلى الوضع الافتراضي، وتبقى اللغة كما هي.';
+
+  @override
+  String get resetAction => 'إعادة الضبط';
 }

@@ -134,6 +134,7 @@ There is a single style, the **Material outlined** set, bundled with Flutter (no
 | Derived teaching | `derived` | `lightbulb_outline` |
 | Theme system / light / dark | `themeSystem` / `themeLight` / `themeDark` | `brightness_auto_outlined` / `light_mode_outlined` / `dark_mode_outlined` |
 | Text size | `textSize`, `textSmaller`, `textLarger` | `format_size`, `text_decrease`, `text_increase` |
+| Reset settings | `reset` | `restart_alt` |
 | Back | Flutter `BackButton` (platform-adaptive) / `back` | `arrow_back` |
 | Row chevron | `chevron` | `chevron_right` |
 

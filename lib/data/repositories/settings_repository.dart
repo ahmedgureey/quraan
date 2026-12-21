@@ -14,10 +14,18 @@ class SettingsRepository {
 
   AppSettings load() {
     return AppSettings(
-      language: AppLanguage.fromCode(_prefs.getString(PrefKeys.languageCode)),
-      themeMode: _parseThemeMode(_prefs.getString(PrefKeys.themeMode)),
-      textScale: _parseTextScale(_prefs.getDouble(PrefKeys.textScale)),
+      language: AppLanguage.fromCode(_read<String>(PrefKeys.languageCode)),
+      themeMode: _parseThemeMode(_read<String>(PrefKeys.themeMode)),
+      textScale: _parseTextScale(_read<num>(PrefKeys.textScale)?.toDouble()),
     );
+  }
+
+  /// The stored value, or `null` if it is missing or of another type.
+  /// (`getString`/`getDouble` throw on a wrong type, which would stop the
+  /// app from starting.)
+  T? _read<T>(String key) {
+    final value = _prefs.get(key);
+    return value is T ? value : null;
   }
 
   /// Returns `false` if the platform failed to persist the value.
@@ -29,6 +37,14 @@ class SettingsRepository {
 
   Future<bool> saveTextScale(double scale) =>
       _prefs.setDouble(PrefKeys.textScale, scale);
+
+  /// Removes the saved theme and text size so they fall back to defaults.
+  /// The language is kept (resetting it would reopen first-run selection).
+  Future<bool> resetDisplaySettings() async {
+    final theme = await _prefs.remove(PrefKeys.themeMode);
+    final scale = await _prefs.remove(PrefKeys.textScale);
+    return theme && scale;
+  }
 
   static ThemeMode _parseThemeMode(String? value) {
     for (final mode in ThemeMode.values) {

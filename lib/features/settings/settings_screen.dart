@@ -10,6 +10,7 @@ import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/widgets/app_dialog.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/language_option_tile.dart';
 import '../../core/widgets/readable_width.dart';
@@ -90,6 +91,23 @@ class SettingsScreen extends StatelessWidget {
                         value: settings.textScale,
                         onChanged: (scale) =>
                             unawaited(controller.setTextScale(scale)),
+                      ),
+
+                      SettingsRow(
+                        key: const ValueKey('settings-reset'),
+                        icon: AppIcons.reset,
+                        title: l10n.settingsReset,
+                        onTap: () async {
+                          final confirmed = await showAppConfirmDialog(
+                            context,
+                            title: l10n.resetSettingsTitle,
+                            message: l10n.resetSettingsMessage,
+                            confirmLabel: l10n.resetAction,
+                          );
+                          if (confirmed) {
+                            unawaited(controller.resetToDefaults());
+                          }
+                        },
                       ),
 
                       SettingsGroupLabel(l10n.settingsAppInfo),

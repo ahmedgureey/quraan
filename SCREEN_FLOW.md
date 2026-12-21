@@ -117,7 +117,7 @@
 - Language (opens `/language?mode=change`, or a bottom sheet — Phase 4 UI decision).
 - Theme: segmented control or radio — System, Light, Dark.
 - Text size: a slider with discrete steps and a live preview paragraph rendered in the current language.
-- Reset to defaults (with confirmation dialog) (D-09).
+- Reset to defaults (with confirmation dialog) (D-09): theme and text size; the language is kept.
 - About → `/about`.
 - **Error state:** if saving fails, keep the in-memory value and show a SnackBar warning.
 
@@ -162,7 +162,7 @@
 - Badges and icons have text labels. Decorative images are excluded from semantics.
 - Focus order follows reading order and mirrors in RTL.
 - Minimum 48 dp targets. Visible focus indicators for keyboard/switch access.
-- Text scale: the app multiplies the system `TextScaler` by the user's in-app factor, clamped to [0.85, 2.0] overall. Layouts must be tested at the clamp limits.
+- Text scale: UI text follows the system `TextScaler`, clamped to [0.85, 2.0]. Reading content (Surah Details content, the Settings preview) multiplies it by the user's in-app factor, clamped to 2.0 overall (Phase 16). Layouts must be tested at the clamp limits.
 - Contrast: AA (4.5:1 body, 3:1 large text and UI components) in both themes.
 - No information is conveyed by colour alone. No auto-playing motion. Animations respect `MediaQuery.disableAnimations`.
 

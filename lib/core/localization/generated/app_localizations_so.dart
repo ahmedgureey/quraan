@@ -327,4 +327,17 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String get contentPendingNotice =>
       'Soo koobidda suuraddan waa la diyaarinayaa. Halkan ayay ka soo muuqan doontaa marka la barbardhigo tixraacyadeeda oo dib loo eego.';
+
+  @override
+  String get settingsReset => 'Dib u celi dejinta';
+
+  @override
+  String get resetSettingsTitle => 'Dib ma u celinaysaa dejinta?';
+
+  @override
+  String get resetSettingsMessage =>
+      'Muuqaalka iyo cabbirka qoraalka waxay ku noqonayaan qaabkooda caadiga ah. Luqaddaadu sidaa ayay ahaanaysaa.';
+
+  @override
+  String get resetAction => 'Dib u celi';
 }

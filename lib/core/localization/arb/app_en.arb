@@ -403,5 +403,21 @@
   "contentPendingNotice": "The summary of this Surah is being prepared. It will appear here after it has been checked against its sources and reviewed.",
   "@contentPendingNotice": {
     "description": "Notice on a Surah whose teachings have not been written yet."
+  },
+  "settingsReset": "Reset settings",
+  "@settingsReset": {
+    "description": "Settings row that resets appearance and text size to their defaults (D-09)."
+  },
+  "resetSettingsTitle": "Reset settings?",
+  "@resetSettingsTitle": {
+    "description": "Title of the reset-settings confirmation dialog."
+  },
+  "resetSettingsMessage": "Appearance and text size will return to their defaults. Your language stays the same.",
+  "@resetSettingsMessage": {
+    "description": "Body of the reset-settings confirmation dialog: what is reset and that the language is kept."
+  },
+  "resetAction": "Reset",
+  "@resetAction": {
+    "description": "Confirm button of the reset-settings dialog."
   }
 }
