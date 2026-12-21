@@ -255,7 +255,16 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Deliverables: LANGUAGE_QUALITY_REPORT.md, SOMALI/ARABIC/ENGLISH_PROOFREADING_REPORT.md, CROSS_LANGUAGE_CONSISTENCY_REPORT.md, LANGUAGE_CORRECTIONS_LOG.md, `reports/proofreading/`.
 - **Not done:** qualified native-speaker and Arabic editor review, scholar meaning review (B-01), on-device tests.
 
-## Phase 14 — NOT authorized (requires owner approval)
+## Phase 14 — Offline JSON Data Integration ✅ done (2026-12-21); content approval NOT done
+
+**Actual status:** see DATA_INTEGRATION_REPORT.md.
+- All 114 Surah files (so/ar/en) connected through the existing `LocalJsonService` → `JsonSurahRepository` → screens; structure kept (OFFLINE_DATA_ARCHITECTURE.md).
+- New per-language approval gate (`languageApproved`): a release build shows a language only when its translation is `approved`.
+- Journeys over the real JSON: every Surah in all three languages and language switching on an open Surah (`data_journeys_test.dart`, also in `integration_test/`). New offline guards (release manifest has no INTERNET; no orphan files).
+- Deliverables: DATA_INTEGRATION_REPORT.md, OFFLINE_DATA_ARCHITECTURE.md, JSON_VALIDATION_REPORT.md, DATA_TEST_REPORT.md.
+- **Not done:** 0 Surahs approved (B-01), so a release build shows no religious text; on-device integration run (no device; Windows desktop needs Developer Mode).
+
+## Phase 15 — NOT authorized (requires owner approval)
 
 ### Phase 5b — Full Search (owner: Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.

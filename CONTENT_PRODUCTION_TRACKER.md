@@ -14,6 +14,7 @@
 | Commands and guidance (drafted) | 484 |
 | Prohibitions and warnings (drafted) | 388 |
 | Files failing development validation | 0 |
+| Shown in a release build (Phase 14 gates: verified Surah and approved language) | so 0 · ar 0 · en 0 (of 114) |
 
 ## Batches (Phase 10)
 

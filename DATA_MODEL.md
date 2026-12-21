@@ -205,6 +205,7 @@ Each language has its own record, separate from the Surah's religious status (§
   - A Somali or English edit does not touch the canonical hash, but it changes the content fingerprint and `contentVersion`, so an approval of that language for the old version becomes `APPROVAL_OUTDATED`.
   - `dart run scripts/translation_link.dart --list` lists stale links.
 - The cross-language review of Phase 12 is recorded outside the app data (§7.2).
+- **App gate (Phase 14):** in a build that shows only verified content (release, without `ALLOW_UNVERIFIED`), the app opens a Surah only when its `status` is `verified`, and then shows each language only when that language's record is `approved` (`SurahRepository.languageApproved`). An unapproved language shows "Not yet available in this language" in every section; it is never replaced by another language. Surah names are index metadata and stay visible.
 
 ## 6. Verification lifecycle
 
@@ -393,6 +394,8 @@ These records never change a translation status.
 | `content_metadata.dart` | `ContentMetadata`, `TafsirSource`, `kContentSchemaVersion`, `checkSchemaVersion` |
 | `json_reader.dart` | internal typed, path-aware JSON accessor |
 | `../content_exception.dart` | `ContentNotFoundException`, `ContentFormatException`, `UnsupportedSchemaException`, `ContentUnverifiedException` |
+
+Data access (Phase 14, see OFFLINE_DATA_ARCHITECTURE.md): `LocalJsonService` (asset bundle → `jsonDecode` → models) → `JsonSurahRepository` (index and metadata cached once, up to 8 parsed Surahs in an LRU cache, approval gates) → screens. `surah_index.json` is the content manifest (path, status, contentStatus per Surah); no separate `content_manifest.json` is needed.
 
 Hand-written `fromJson` (no code generation). Parsing is strict and reports the exact field path, e.g. `surahs/002.json.commands[3].type`.
 

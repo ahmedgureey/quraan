@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:collection';
 
+import '../../core/constants/app_language.dart';
 import '../../core/utils/text_normalizer.dart';
 import '../content_exception.dart';
 import '../models/content_metadata.dart';
@@ -30,6 +31,13 @@ abstract interface class SurahRepository {
 
   /// Tafsir sources from metadata.json, by ID.
   Future<TafsirSource?> source(String id);
+
+  /// Whether [surah]'s text may be shown in [language]. A verified Surah is
+  /// approved as a whole, but each language is approved separately
+  /// (DATA_MODEL.md §5.3): in a build that shows only verified content, a
+  /// language whose translation is not `approved` is shown as unavailable,
+  /// never replaced by another language.
+  bool languageApproved(Surah surah, AppLanguage language);
 }
 
 /// [SurahRepository] backed by bundled JSON assets.
@@ -96,6 +104,12 @@ class JsonSurahRepository implements SurahRepository {
   @override
   Future<TafsirSource?> source(String id) async =>
       (await _loadMetadata()).source(id);
+
+  @override
+  bool languageApproved(Surah surah, AppLanguage language) =>
+      allowsUnverified ||
+      surah.isPending ||
+      (surah.verification.translations[language]?.status.isApproved ?? false);
 
   @override
   Future<Surah> surah(int number) async {

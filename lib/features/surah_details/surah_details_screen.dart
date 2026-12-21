@@ -129,7 +129,11 @@ class _DetailsView extends StatelessWidget {
         referenceLabel(l10n, r, data.sources[r.sourceId], language),
     ];
 
-    final overviewText = surah.overview.text.of(language);
+    // Production builds show a language only once its translation is
+    // approved; otherwise every text is reported as unavailable.
+    final approved = AppScope.of(context).surahRepository
+        .languageApproved(surah, language);
+    final overviewText = approved ? surah.overview.text.of(language) : null;
     final pending = surah.isPending;
     final notice = pending
         ? l10n.contentPendingNotice
@@ -202,6 +206,7 @@ class _DetailsView extends StatelessWidget {
                       'commands',
                     ),
                     language: language,
+                    languageApproved: approved,
                     sourceLabels: sourceLabels,
                   ),
                   const _SectionDivider(),
@@ -217,6 +222,7 @@ class _DetailsView extends StatelessWidget {
                       'prohibitions',
                     ),
                     language: language,
+                    languageApproved: approved,
                     sourceLabels: sourceLabels,
                   ),
 
@@ -293,6 +299,7 @@ class _TeachingSection extends StatelessWidget {
     required this.title,
     required this.items,
     required this.language,
+    required this.languageApproved,
     required this.sourceLabels,
     required this.pending,
     required this.reviewedEmpty,
@@ -303,6 +310,10 @@ class _TeachingSection extends StatelessWidget {
   final String title;
   final List<Teaching> items;
   final AppLanguage language;
+
+  /// False when this build may not show [language] (translation not
+  /// approved): items are listed as unavailable, never in another language.
+  final bool languageApproved;
   final List<String> Function(Iterable<TafsirReference>) sourceLabels;
 
   /// Teachings not written yet: say so instead of "no items".
@@ -327,6 +338,8 @@ class _TeachingSection extends StatelessWidget {
         ),
         if (unfinished)
           _Notice(l10n.contentInPreparation)
+        else if (!languageApproved && items.isNotEmpty)
+          _Notice(l10n.translationUnavailable)
         else if (items.isEmpty)
           _Notice(l10n.emptySection)
         else

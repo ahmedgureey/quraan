@@ -1,10 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/main.dart' as app;
 import 'package:integration_test/integration_test.dart';
 
-/// Launches the real app on a device or emulator (no network required).
-/// Run: flutter test integration_test
+import '../test/helpers/data_journeys.dart';
+
+/// Runs the real app with the real bundled JSON on a device or emulator
+/// (no network). Run: `flutter test integration_test -d <device>`.
+/// The same journeys run in flutter_tester via
+/// test/widget/data_journeys_test.dart.
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
 
@@ -19,4 +24,16 @@ void main() {
       isTrue,
     );
   });
+
+  for (final language in AppLanguage.values) {
+    testWidgets(
+      'every Surah opens its own file in ${language.code}',
+      (tester) => openEverySurah(tester, language),
+    );
+  }
+
+  testWidgets(
+    'changing language on a Surah keeps it and switches its text',
+    (tester) => switchLanguageOnSurah(tester, 36),
+  );
 }

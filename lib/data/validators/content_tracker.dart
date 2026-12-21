@@ -46,6 +46,8 @@ String buildProductionTracker({
   final rows = <String>[];
   var drafted = 0;
   var verified = 0;
+  // Release-build visibility (Phase 14 gates): language -> Surahs shown.
+  final releaseLanguages = {for (final l in AppLanguage.values) l: 0};
   var withNotes = 0;
   var commands = 0;
   var prohibitions = 0;
@@ -85,7 +87,14 @@ String buildProductionTracker({
 
     drafted++;
     final status = surah.status;
-    if (status.isVerified) verified++;
+    if (status.isVerified) {
+      verified++;
+      for (final l in AppLanguage.values) {
+        if (surah.verification.translations[l]?.status.isApproved ?? false) {
+          releaseLanguages[l] = releaseLanguages[l]! + 1;
+        }
+      }
+    }
     final hasNote = researchNotes.contains(n);
     if (hasNote) withNotes++;
     commands += surah.commands.length;
@@ -169,6 +178,7 @@ String buildProductionTracker({
 | Commands and guidance (drafted) | $commands |
 | Prohibitions and warnings (drafted) | $prohibitions |
 | Files failing development validation | $jsonFailing |
+| Shown in a release build (Phase 14 gates: verified Surah and approved language) | ${[for (final l in AppLanguage.values) '${l.code} ${releaseLanguages[l]}'].join(' · ')} (of ${index.surahs.length}) |
 
 ## Batches (Phase 10)
 

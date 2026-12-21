@@ -70,6 +70,27 @@ void main() {
     expect(pubspec, contains('- assets/data/surahs/'));
   });
 
+  test('release Android builds do not request network access', () {
+    // Debug/profile manifests keep INTERNET for hot reload only (Flutter
+    // template); the main manifest is what store builds use.
+    final manifest = File('android/app/src/main/AndroidManifest.xml')
+        .readAsStringSync();
+    expect(manifest.contains('android.permission.INTERNET'), isFalse);
+  });
+
+  test('every bundled Surah file is listed in the index (no orphans)', () {
+    final files = Directory('assets/data/surahs')
+        .listSync()
+        .whereType<File>()
+        .map((f) => f.uri.pathSegments.last)
+        .toSet();
+    final index = File('assets/data/surah_index.json').readAsStringSync();
+    expect(files.length, 114);
+    for (final f in files) {
+      expect(index, contains('"surahs/$f"'), reason: f);
+    }
+  });
+
   test('kAppVersion matches pubspec.yaml', () {
     final pubspec = File('pubspec.yaml').readAsStringSync();
     expect(pubspec, contains('version: $kAppVersion+$kAppBuildNumber'));

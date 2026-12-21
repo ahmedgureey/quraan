@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 13 (AI-assisted multilingual proofreading) complete; awaiting owner approval. Phase 14 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited claim by claim by AI (Phase 11), translation-reviewed against the Arabic master by AI (Phase 12, TRANSLATION_REPORT.md) and proofread in so/ar/en by AI (Phase 13, LANGUAGE_QUALITY_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, and every proofreading track at most `corrected`. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 14 (offline JSON data integration) complete; awaiting owner approval. Phase 15 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -73,7 +73,7 @@ Layer rules:
 - `data/` never builds widgets. It may import `foundation.dart` and `services.dart`, and `material.dart` only for value types such as `ThemeMode`.
 - Asset loading uses `LocalJsonService`: `bundle.load` + `utf8.decode` (not `loadString`, which moves strings over 50 KB to an isolate and hangs widget tests; found in Phase 9 with the 65 KB Al-Baqarah file). `JsonSurahRepository` caches the index and up to 8 parsed Surahs (LRU).
 - Business logic lives in controllers/repositories, not in `build()` methods.
-- Surah files are parsed on the main isolate (largest is ~31 KB). Move parsing to an isolate (`Isolate.run`) only if real files exceed ~200 KB.
+- Surah files are parsed on the main isolate (largest is ~76 KB, `002.json`). Move parsing to an isolate (`Isolate.run`) only if real files exceed ~200 KB.
 
 ## 4. Dependencies
 
@@ -136,7 +136,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
   flutter analyze
   flutter test
   dart run scripts/validate_content.dart          # add --production for the release gate
-  flutter test integration_test   # needs a device/emulator
+  flutter test integration_test -d <device>   # needs a device/emulator; the same journeys run in test/widget/data_journeys_test.dart
   ```
 - When a test can't be run in the current environment (e.g. iOS on Windows), state it explicitly in the report.
 
@@ -237,4 +237,11 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Religious doubts are findings (`kind: religious`), never edits. Never change classification, references or the strength of a ruling while proofreading.
 - After any text change: raise `contentVersion` once, re-link translations only after so/en were re-checked against the Arabic, then run `dart run scripts/proofreading.dart` (and `--check`, also a test), `translation_review.dart`, `content_audit.dart` and `content_tracker.dart`.
 - Arabic: verse references in 0–9; Arabic punctuation (، ؛ ؟); diacritics only where needed. Write a verse range as «الآيات من 22 إلى 39», not «22–39»: in RTL the dash range can break badly. Run `verse_overlap.dart 4`, and remember it cannot see verses the cached Tafsir does not quote.
-- Do not start Phase 14 before the owner approves it.
+
+## 20. Data integration rules (Phase 14)
+
+- Data flow and asset structure: OFFLINE_DATA_ARCHITECTURE.md. `surah_index.json` is the content manifest; do not add a second one.
+- Two approval gates, both in `JsonSurahRepository`: `surah(n)` refuses an unverified Surah unless `allowsUnverified`, and `languageApproved(surah, language)` hides a language whose translation record is not `approved`. Never weaken either, and never fall back to another language.
+- The integration journeys live in `test/helpers/data_journeys.dart`, shared by `test/widget/data_journeys_test.dart` (runs in `flutter test`) and `integration_test/app_test.dart` (device). Change them in one place.
+- Windows desktop cannot run `integration_test` here until Developer Mode is on (plugin symlinks).
+- Do not start Phase 15 before the owner approves it.
