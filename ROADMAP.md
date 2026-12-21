@@ -299,7 +299,15 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Tested: Flutter accessibility guidelines on every screen (so/ar/en × light/dark), landscape and tablet sizes, notch/cutout insets, keyboard, focus order, mixed-direction text.
 - **Not done:** any device or emulator; real TalkBack/VoiceOver.
 
-## Phase 19 — NOT authorized (requires owner approval)
+## Phase 19 — Complete Offline Testing ✅ done (2026-12-21)
+
+**Actual status:** see OFFLINE_AUDIT_REPORT.md, NETWORK_DEPENDENCY_REPORT.md, DEPENDENCY_AUDIT_REPORT.md and OFFLINE_TEST_REPORT.md.
+- Audit: all resources bundled; no network code, package, permission (release) or iOS capability; 4 direct dependencies, all needed.
+- Tests: app journey with HTTP, sockets and DNS blocked (0 attempts); new static guards for imports, Android manifests and iOS config.
+- Finding: the web build (not a target) loads CanvasKit and Roboto from Google's CDN.
+- **Not done:** device or emulator with networking off; real restart and reboot; rebuilt release manifest.
+
+## Phase 20 — NOT authorized (requires owner approval)
 
 ### Phase 5b — Full Search (teaching text; Surah search done in Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.

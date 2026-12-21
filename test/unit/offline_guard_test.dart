@@ -29,6 +29,23 @@ void main() {
     }
   });
 
+  test('app code imports no I/O or web-request library', () {
+    // dart:io holds HttpClient, Socket and DNS lookup; dart:html,
+    // package:web and dart:js_interop could fetch on the web. The app
+    // needs none of them: assets come from rootBundle and settings from
+    // shared_preferences (Phase 19 audit).
+    final banned = RegExp(
+      r"import '(dart:io|dart:html|dart:js_interop|package:web/)",
+    );
+    for (final f in dartFiles) {
+      expect(
+        banned.hasMatch(f.readAsStringSync()),
+        isFalse,
+        reason: '${f.path} imports an I/O or web library',
+      );
+    }
+  });
+
   test('app code never uses the development research tools', () {
     // tool/research/ downloads Tafsir texts during research (Phase 10);
     // it must never become part of the app.
@@ -76,6 +93,44 @@ void main() {
     final manifest = File('android/app/src/main/AndroidManifest.xml')
         .readAsStringSync();
     expect(manifest.contains('android.permission.INTERNET'), isFalse);
+  });
+
+  test('only debug and profile Android builds may use the network', () {
+    // Flutter's tooling (hot reload, DevTools) needs INTERNET in debug and
+    // profile. Any other manifest, or cleartext / network-security config,
+    // would be a release-visible change.
+    final manifests = Directory('android/app/src')
+        .listSync(recursive: true)
+        .whereType<File>()
+        .where((f) => f.path.endsWith('AndroidManifest.xml'));
+    for (final f in manifests) {
+      final xml = f.readAsStringSync();
+      final variant = f.parent.uri.pathSegments.reversed.elementAt(1);
+      if (xml.contains('android.permission.INTERNET')) {
+        expect(['debug', 'profile'], contains(variant), reason: f.path);
+      }
+      expect(xml.contains('ACCESS_NETWORK_STATE'), isFalse, reason: f.path);
+      expect(xml.contains('usesCleartextTraffic'), isFalse, reason: f.path);
+      expect(xml.contains('networkSecurityConfig'), isFalse, reason: f.path);
+    }
+  });
+
+  test('iOS has no network exceptions, entitlements or background modes', () {
+    final plist = File('ios/Runner/Info.plist').readAsStringSync();
+    for (final key in [
+      'NSAppTransportSecurity',
+      'NSAllowsArbitraryLoads',
+      'NSLocalNetworkUsageDescription',
+      'NSBonjourServices',
+      'UIBackgroundModes',
+    ]) {
+      expect(plist.contains(key), isFalse, reason: key);
+    }
+    final entitlements = Directory('ios')
+        .listSync(recursive: true)
+        .whereType<File>()
+        .where((f) => f.path.endsWith('.entitlements'));
+    expect(entitlements, isEmpty);
   });
 
   test('every bundled Surah file is listed in the index (no orphans)', () {

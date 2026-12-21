@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 18 (responsive design and accessibility) complete; awaiting owner approval. Phase 19 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md); Phase 18 covered responsive layout and accessibility (ACCESSIBILITY_AUDIT_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 19 (offline testing) complete; awaiting owner approval. Phase 20 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md); Phase 18 covered responsive layout and accessibility (ACCESSIBILITY_AUDIT_REPORT.md); Phase 19 audited and tested offline operation (OFFLINE_AUDIT_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -269,4 +269,11 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Screen-reader structure: one node per reading block and per teaching (`Semantics(container: true)`); a button inside a text block is its own node; pick-one options are radio semantics (`checked` + `inMutuallyExclusiveGroup`); tappable rows say `button: true`; AppBar already marks the title as a header.
 - New screens or controls get a case in `test/widget/responsive_a11y_test.dart` (Flutter guidelines, sizes, semantics).
 - Visual check at other sizes: `flutter test tool/screenshots/capture_responsive_test.dart --update-goldens` (output in `docs/screenshots/phase18/`).
-- Do not start Phase 19 before the owner approves it.
+
+## 25. Offline rules (Phase 19)
+
+- `lib/` must not import `dart:io`, `dart:html`, `dart:js_interop` or `package:web` (guarded). Assets come from `rootBundle`; settings from `shared_preferences`.
+- `INTERNET` stays in the debug and profile Android manifests only. No cleartext, network-security config or network-state permission; no iOS ATS keys, entitlements or background modes (guarded).
+- New features must pass `test/widget/offline_mode_test.dart` (HTTP, sockets and DNS blocked). Add the feature to its journey.
+- The web build uses Flutter's CDN (OFFLINE_AUDIT_REPORT.md W1); web is not a supported target.
+- Do not start Phase 20 before the owner approves it.
