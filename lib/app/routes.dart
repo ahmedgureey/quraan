@@ -4,6 +4,8 @@ import '../core/constants/build_flags.dart';
 import '../features/about/about_screen.dart';
 import '../features/dev_showcase/design_showcase_screen.dart';
 import '../features/language/language_screen.dart';
+import '../features/library/library_screen.dart';
+import '../features/library/note_screen.dart';
 import '../features/search/search_screen.dart';
 import '../features/settings/settings_screen.dart';
 import '../features/splash/splash_screen.dart';
@@ -20,6 +22,12 @@ abstract final class AppRoutes {
   static const String search = '/search';
   static const String settings = '/settings';
   static const String about = '/about';
+
+  /// Favorites, bookmarks, recently viewed and notes (Phase 24).
+  static const String library = '/library';
+
+  /// The note editor of one Surah ([SurahRouteArgs]).
+  static const String note = '/note';
 
   /// Development only (see [kDesignShowcaseEnabled]).
   static const String designShowcase = '/dev/design-system';
@@ -42,6 +50,10 @@ Widget _pageFor(RouteSettings settings) => switch (settings.name) {
   AppRoutes.surah when settings.arguments is SurahRouteArgs =>
     SurahDetailsScreen(args: settings.arguments! as SurahRouteArgs),
   AppRoutes.search => const SearchScreen(),
+  AppRoutes.library => const LibraryScreen(),
+  AppRoutes.note when settings.arguments is SurahRouteArgs => NoteScreen(
+    number: (settings.arguments! as SurahRouteArgs).number,
+  ),
   AppRoutes.settings => const SettingsScreen(),
   AppRoutes.about => AboutScreen(
     initialSection: settings.arguments is AboutSection
@@ -70,6 +82,13 @@ Route<void> fadeRouteTo(String name) => PageRouteBuilder<void>(
   transitionsBuilder: (context, animation, _, child) =>
       FadeTransition(opacity: animation, child: child),
 );
+
+/// Opens the note editor of Surah [number].
+void openNote(BuildContext context, int number) {
+  if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
+  Navigator.of(context)
+      .pushNamed(AppRoutes.note, arguments: SurahRouteArgs(number: number));
+}
 
 /// Opens Surah [number] from a list (Surah list, search results). Does
 /// nothing if the calling screen is no longer on top: Navigator already

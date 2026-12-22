@@ -277,7 +277,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get aboutOfflineBody =>
-      'App-ku si buuxda ayuu u shaqeeyaa internet la\'aan. Uma baahna isdiiwaangelin, ma laha xayeysiis, raadraac ama falanqayn, mana ururiyo xog shakhsi ah. Dejintaadu waxay ku jirtaa qalabkaaga.';
+      'App-ku si buuxda ayuu u shaqeeyaa internet la\'aan. Uma baahna isdiiwaangelin, ma laha xayeysiis, raadraac ama falanqayn, mana ururiyo xog shakhsi ah. Dejintaada, liisaskaaga iyo qoraalladaadu waxay ku jiraan qalabkaaga.';
 
   @override
   String get aboutDisclaimerTitle => 'Muhiim';
@@ -349,4 +349,144 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get searchTeachingsLoading => 'Casharrada ayaa la raadinayaa…';
+
+  @override
+  String get libraryTitle => 'Kaydkayga';
+
+  @override
+  String get favoritesTitle => 'La jecel yahay';
+
+  @override
+  String get bookmarksTitle => 'Calaamadaysan';
+
+  @override
+  String get recentsTitle => 'Dhawaan la furay';
+
+  @override
+  String get notesTitle => 'Qoraalladayda';
+
+  @override
+  String get favoritesEmpty =>
+      'Taabo wadnaha suuradda si aad halkan ugu darto.';
+
+  @override
+  String get bookmarksEmpty =>
+      'Taabo calaamadda suuradda si aad halkan ugu darto.';
+
+  @override
+  String get recentsEmpty =>
+      'Suuradaha aad furto halkan ayay ka soo muuqan doonaan.';
+
+  @override
+  String get notesEmpty =>
+      'Fur suurad oo qoraal ku samee si aad halkan ugu aragto.';
+
+  @override
+  String get addFavorite => 'Ku dar kuwa la jecel yahay';
+
+  @override
+  String get removeFavorite => 'Ka saar kuwa la jecel yahay';
+
+  @override
+  String get addBookmark => 'Calaamadee';
+
+  @override
+  String get removeBookmark => 'Ka saar calaamadda';
+
+  @override
+  String get removedMessage => 'Waa laga saaray';
+
+  @override
+  String get undoAction => 'Soo celi';
+
+  @override
+  String get clearHistory => 'Tirtir taariikhda';
+
+  @override
+  String get clearHistoryMessage =>
+      'Liiska suuradaha dhawaan la furay waa la tirtiri doonaa.';
+
+  @override
+  String get moreActions => 'Dookhyo dheeraad ah';
+
+  @override
+  String get noteTitle => 'Qoraalkayga';
+
+  @override
+  String get addNote => 'Ku dar qoraal';
+
+  @override
+  String get editNote => 'Wax ka beddel qoraalka';
+
+  @override
+  String get noteHint => 'Ku qor halkan qoraalkaaga ku saabsan suuraddan…';
+
+  @override
+  String get noteStorageInfo =>
+      'Waxaa lagu kaydiyaa qalabkan oo keliya. Haddii app-ka la tirtiro, qoraalladuna way tirtirmayaan.';
+
+  @override
+  String get saveAction => 'Kaydi';
+
+  @override
+  String get noteSaved => 'Qoraalka waa la kaydiyay';
+
+  @override
+  String get noteDeleted => 'Qoraalka waa la tirtiray';
+
+  @override
+  String get deleteAction => 'Tirtir';
+
+  @override
+  String get deleteNote => 'Tirtir qoraalka';
+
+  @override
+  String get deleteNoteMessage =>
+      'Qoraalkan waa la tirtiri doonaa, dibna looma soo celin karo.';
+
+  @override
+  String get discardNoteTitle => 'Ma ka tagaysaa isbeddelka?';
+
+  @override
+  String get discardNoteMessage =>
+      'Isbeddelka aad ku samaysay qoraalkan lama kaydin.';
+
+  @override
+  String get discardAction => 'Ka tag';
+
+  @override
+  String get userDataSaveFailed => 'Tan laguma kaydin karin qalabkaaga.';
+
+  @override
+  String get randomSurah => 'Fur suurad kedis ah';
+
+  @override
+  String get resetProgress => 'Dib u bilow horumarka akhriska';
+
+  @override
+  String get resetProgressMessage =>
+      '“Sii wad akhriska” iyo meesha aad ka joogtay suurad kasta waa la tirtiri doonaa. Kuwa la jecel yahay, calaamadaha iyo qoraallada way iska jirayaan.';
+
+  @override
+  String get shareSurah => 'La wadaag suuradda';
+
+  @override
+  String get shareAction => 'La wadaag';
+
+  @override
+  String get shareChoose => 'Dooro waxa aad la wadaagayso:';
+
+  @override
+  String get shareNotApproved =>
+      'Soo koobiddan weli lama wadaagi karo. Waxaa la wadaagi karaa oo keliya waxyaabaha uu ansixiyay caalim u qalma.';
+
+  @override
+  String get shareCopied =>
+      'Wadaagistu halkan kama shaqayso, sidaa darteed qoraalka waa la koobiyeeyay.';
+
+  @override
+  String get shareFailed => 'Qoraalka lama wadaagi karin.';
+
+  @override
+  String get closeAction => 'Xir';
 }

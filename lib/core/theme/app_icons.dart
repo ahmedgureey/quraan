@@ -42,5 +42,16 @@ abstract final class AppIcons {
   static const IconData next = Icons.arrow_forward;
   static const IconData error = Icons.error_outline;
   static const IconData empty = Icons.inbox_outlined;
+  static const IconData library = Icons.collections_bookmark_outlined;
+  static const IconData favorite = Icons.favorite;
+  static const IconData favoriteAdd = Icons.favorite_border;
+  static const IconData bookmark = Icons.bookmark;
+  static const IconData bookmarkAdd = Icons.bookmark_border;
+  static const IconData recent = Icons.history;
+  static const IconData note = Icons.edit_note;
+  static const IconData share = Icons.share_outlined;
+  static const IconData random = Icons.shuffle;
+  static const IconData delete = Icons.delete_outline;
+  static const IconData more = Icons.more_vert;
   static const IconData warning = Icons.warning_amber_outlined;
 }

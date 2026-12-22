@@ -278,7 +278,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutOfflineBody =>
-      'The app works fully without an internet connection. It has no accounts, ads, tracking or analytics, and it collects no personal data. Your settings stay on your device.';
+      'The app works fully without an internet connection. It has no accounts, ads, tracking or analytics, and it collects no personal data. Your settings, lists and notes stay on your device.';
 
   @override
   String get aboutDisclaimerTitle => 'Important';
@@ -350,4 +350,140 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get searchTeachingsLoading => 'Searching the teachings…';
+
+  @override
+  String get libraryTitle => 'My library';
+
+  @override
+  String get favoritesTitle => 'Favorites';
+
+  @override
+  String get bookmarksTitle => 'Bookmarks';
+
+  @override
+  String get recentsTitle => 'Recently viewed';
+
+  @override
+  String get notesTitle => 'Notes';
+
+  @override
+  String get favoritesEmpty => 'Tap the heart on a Surah to add it here.';
+
+  @override
+  String get bookmarksEmpty => 'Tap the bookmark on a Surah to add it here.';
+
+  @override
+  String get recentsEmpty => 'Surahs you open will appear here.';
+
+  @override
+  String get notesEmpty => 'Open a Surah and write a note to see it here.';
+
+  @override
+  String get addFavorite => 'Add to favorites';
+
+  @override
+  String get removeFavorite => 'Remove from favorites';
+
+  @override
+  String get addBookmark => 'Add bookmark';
+
+  @override
+  String get removeBookmark => 'Remove bookmark';
+
+  @override
+  String get removedMessage => 'Removed';
+
+  @override
+  String get undoAction => 'Undo';
+
+  @override
+  String get clearHistory => 'Clear history';
+
+  @override
+  String get clearHistoryMessage =>
+      'The list of recently viewed Surahs will be emptied.';
+
+  @override
+  String get moreActions => 'More options';
+
+  @override
+  String get noteTitle => 'My note';
+
+  @override
+  String get addNote => 'Add a note';
+
+  @override
+  String get editNote => 'Edit note';
+
+  @override
+  String get noteHint => 'Write your own note about this Surah…';
+
+  @override
+  String get noteStorageInfo =>
+      'Saved only on this device. Removing the app deletes your notes.';
+
+  @override
+  String get saveAction => 'Save';
+
+  @override
+  String get noteSaved => 'Note saved';
+
+  @override
+  String get noteDeleted => 'Note deleted';
+
+  @override
+  String get deleteAction => 'Delete';
+
+  @override
+  String get deleteNote => 'Delete note';
+
+  @override
+  String get deleteNoteMessage =>
+      'This note will be deleted and cannot be recovered.';
+
+  @override
+  String get discardNoteTitle => 'Discard changes?';
+
+  @override
+  String get discardNoteMessage =>
+      'Your changes to this note have not been saved.';
+
+  @override
+  String get discardAction => 'Discard';
+
+  @override
+  String get userDataSaveFailed => 'This could not be saved on your device.';
+
+  @override
+  String get randomSurah => 'Open a random Surah';
+
+  @override
+  String get resetProgress => 'Reset reading progress';
+
+  @override
+  String get resetProgressMessage =>
+      '“Continue reading” and your place in every Surah will be forgotten. Favorites, bookmarks and notes are kept.';
+
+  @override
+  String get shareSurah => 'Share Surah';
+
+  @override
+  String get shareAction => 'Share';
+
+  @override
+  String get shareChoose => 'Choose what to share:';
+
+  @override
+  String get shareNotApproved =>
+      'This summary cannot be shared yet. Only content approved by a qualified scholar can be shared.';
+
+  @override
+  String get shareCopied =>
+      'Sharing is not available here, so the text was copied.';
+
+  @override
+  String get shareFailed => 'The text could not be shared.';
+
+  @override
+  String get closeAction => 'Close';
 }

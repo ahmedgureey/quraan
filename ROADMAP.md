@@ -334,6 +334,14 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - **Teaching text search:** Search also finds overviews and teachings by their text in the current language (only content the build may show), with the match highlighted; a result opens the Surah scrolled to that teaching.
 - **Continue reading:** the Surah list shows the last opened Surah (stored on the device; PRIVACY_POLICY.md updated).
 
+## Phase 24 — User Features & Personalization ✅ done (2026-12-22)
+
+**Actual status:** USER_FEATURES_REPORT.md, LOCAL_USER_DATA_REPORT.md, USER_FEATURES_TEST_REPORT.md. The owner authorized Phase 24 directly; Phase 23 was not done.
+- Favorites, bookmarks, recently viewed, reading position, notes, Surah sharing (approved content only), numbered previous/next, random Surah.
+- **Not done:** any check on a phone; iOS code not compiled (no Mac); new Somali and Arabic interface text needs a native reader.
+
+## Phase 25 — NOT authorized (requires owner approval)
+
 ## Phase 23 — NOT authorized (requires owner approval)
 
 ### Phase 5b — Full Search (teaching text; Surah search done in Phase 15)

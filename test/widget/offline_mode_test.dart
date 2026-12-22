@@ -206,6 +206,44 @@ void main() {
     });
   });
 
+  testWidgets('favorites, notes, share dialog and random, with no network', (
+    t,
+  ) async {
+    await offline(() async {
+      await launchApp(t, prefs: {PrefKeys.languageCode: 'so'});
+      await openSurah(t, 112);
+      Future<void> tap(String key) async {
+        await t.tap(find.byKey(ValueKey(key)));
+        await t.pumpAndSettle();
+      }
+
+      await tap('toggle-favorite');
+      await tap('toggle-bookmark');
+      await tap('surah-menu');
+      await tap('menu-note');
+      await t.enterText(find.byKey(const ValueKey('note-field')), 'tijaabo');
+      await t.pump();
+      await tap('note-save');
+      await tap('surah-menu');
+      await tap('menu-share');
+      expect(find.byKey(const ValueKey('share-not-approved')), findsOneWidget);
+      await systemBack(t);
+      await systemBack(t);
+      await tap('open-library');
+      expect(find.byKey(const ValueKey('favorites-112')), findsOneWidget);
+      await systemBack(t);
+      t
+          .state<ScrollableState>(find.byType(Scrollable).first)
+          .position
+          .jumpTo(0);
+      await t.pumpAndSettle();
+      await tap('random-surah');
+      await settle(t);
+      expect(find.byType(SurahDetailsScreen), findsOneWidget);
+      expect(t.takeException(), isNull);
+    });
+  });
+
   testWidgets('all 114 Surahs listed in all three languages, offline', (
     t,
   ) async {

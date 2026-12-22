@@ -47,6 +47,8 @@
 | `/search` | — | List | — |
 | `/settings` | — | List | — |
 | `/about` | — | Settings | — |
+| `/library` | — | List | — |
+| `/note` | `number: int` | Details, Library (Notes) | — |
 
 ## 2. Screens
 
@@ -68,7 +70,7 @@
 
 ### 2.3 Surah List (Home)
 **Responsibility:** browse all 114 Surahs and act as the main hub.
-- App bar: title, Search action, Settings action.
+- App bar: title, My library, Search and Settings actions. Header: "Continue reading" and "Open a random Surah".
 - A `ListView.builder` (lazy) with 114 rows. Each row shows the number badge, localized name, Arabic name (always shown, in the Arabic font), and a secondary line with revelation type and ayah count (D-07).
 - Tap → `/surah?number=n`.
 - Scroll position is kept when returning from details.
@@ -83,7 +85,10 @@
 3. **Commands** section: a heading with a count ("Commands · 6"), then a numbered list of items.
 4. **Prohibitions** section: same structure as Commands.
 5. **Sources & review** footer: the Tafsir sources used for this Surah and its review status. In production that is always "Reviewed"; the review date is optional (decision).
-6. **Prev / Next** Surah controls (D-08). At Surah 1 and 114 the missing direction is hidden.
+6. **My note** (Phase 24): the reader's own note, labelled as theirs, or "Add a note".
+7. **Prev / Next** Surah controls (D-08) with number and name. At Surah 1 and 114 the missing direction is hidden.
+
+App bar: favorite, bookmark, and a menu with Note and Share. The page opens where the reader stopped, unless a search result asks for a teaching.
 
 **Item anatomy (command or prohibition):**
 ```
@@ -118,6 +123,7 @@
 - Theme: segmented control or radio — System, Light, Dark.
 - Text size: a slider with discrete steps and a live preview paragraph rendered in the current language.
 - Reset to defaults (with confirmation dialog) (D-09): theme and text size; the language is kept.
+- Reset reading progress (with confirmation): last opened Surah and place in every Surah.
 - About → `/about`.
 - **Error state:** if saving fails, keep the in-memory value and show a SnackBar warning.
 
@@ -130,6 +136,12 @@
 - **Privacy**: "This app works entirely offline and collects no data."
 - Versions: app `x.y.z+b`, content `contentVersion`, schema `schemaVersion`.
 - Open-source licenses → `showLicensePage`.
+
+### 2.8 My library (Phase 24)
+Four tabs: Favorites (Surah order), Bookmarks and Recently viewed (newest first), Notes. A row opens the Surah (a note row opens the note). Remove buttons offer Undo; clearing the history asks first. Every tab has an empty state.
+
+### 2.9 Note editor (Phase 24)
+Plain text, any language, direction follows the text, up to 5,000 characters. Save, delete (confirmed), and a warning before leaving with unsaved text. If saving fails the text stays on screen.
 
 ## 3. User journeys
 

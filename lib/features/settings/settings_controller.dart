@@ -35,6 +35,16 @@ class SettingsController extends ChangeNotifier {
     }
   }
 
+  /// Forgets the last opened Surah ("Reset reading progress").
+  Future<bool> clearLastRead() async {
+    lastReadSurah.value = null;
+    try {
+      return await _repository.clearLastReadSurah();
+    } on Exception {
+      return false;
+    }
+  }
+
   @override
   void dispose() {
     lastReadSurah.dispose();

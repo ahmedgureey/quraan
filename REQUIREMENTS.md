@@ -18,7 +18,8 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 ### 2.1 In scope
 - An Android and iOS app built with Flutter/Dart.
 - 114 Surah entries, each with an overview, commands, prohibitions, verse-number references and Tafsir source references.
-- Seven screens: Splash, Language Selection, Surah List, Surah Details, Search, Settings, About.
+- Nine screens: Splash, Language Selection, Surah List, Surah Details, Search, Settings, About, and (Phase 24) My library and the note editor.
+- Personal features stored on the device only (Phase 24): favorites, bookmarks, recently viewed, reading position and notes; sharing of approved Surah content through the system share sheet; random Surah.
 - A three-language interface and content, with full Arabic RTL.
 - Light, Dark and System themes, plus adjustable text size.
 - Local search over Surah names, numbers and teaching text.
@@ -33,7 +34,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 - Any database (SQLite, Hive, Isar, ObjectBox and similar).
 - Firebase, Supabase or any third-party SDK that makes network calls.
 - Ads, analytics, crash reporting that sends data off-device, or tracking.
-- Bookmarks, notes, sharing, prayer times, Qibla direction, a Hijri calendar.
+- Prayer times, Qibla direction, a Hijri calendar.
 - Web, Windows, macOS and Linux as supported targets. The template generated web/windows folders; whether to remove them is decision D-02.
 
 ## 3. Constraints

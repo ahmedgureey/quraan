@@ -39,6 +39,8 @@ class SettingsRepository {
   Future<bool> saveLastReadSurah(int number) =>
       _prefs.setInt(PrefKeys.lastReadSurah, number);
 
+  Future<bool> clearLastReadSurah() => _prefs.remove(PrefKeys.lastReadSurah);
+
   /// Returns `false` if the platform failed to persist the value.
   Future<bool> saveLanguage(AppLanguage language) =>
       _prefs.setString(PrefKeys.languageCode, language.code);

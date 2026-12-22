@@ -541,7 +541,7 @@ abstract class AppLocalizations {
   /// About: offline and privacy text.
   ///
   /// In en, this message translates to:
-  /// **'The app works fully without an internet connection. It has no accounts, ads, tracking or analytics, and it collects no personal data. Your settings stay on your device.'**
+  /// **'The app works fully without an internet connection. It has no accounts, ads, tracking or analytics, and it collects no personal data. Your settings, lists and notes stay on your device.'**
   String get aboutOfflineBody;
 
   /// About: heading.
@@ -663,6 +663,264 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Searching the teachings…'**
   String get searchTeachingsLoading;
+
+  /// Title of the screen with favorites, bookmarks, recently viewed Surahs and notes, and tooltip of its button.
+  ///
+  /// In en, this message translates to:
+  /// **'My library'**
+  String get libraryTitle;
+
+  /// Library tab: Surahs the reader marked as favorites.
+  ///
+  /// In en, this message translates to:
+  /// **'Favorites'**
+  String get favoritesTitle;
+
+  /// Library tab: Surahs the reader bookmarked to return to.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookmarks'**
+  String get bookmarksTitle;
+
+  /// Library tab: Surahs opened recently, newest first.
+  ///
+  /// In en, this message translates to:
+  /// **'Recently viewed'**
+  String get recentsTitle;
+
+  /// Library tab: Surahs with a personal note.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes'**
+  String get notesTitle;
+
+  /// Empty state of the Favorites tab.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the heart on a Surah to add it here.'**
+  String get favoritesEmpty;
+
+  /// Empty state of the Bookmarks tab.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the bookmark on a Surah to add it here.'**
+  String get bookmarksEmpty;
+
+  /// Empty state of the Recently viewed tab.
+  ///
+  /// In en, this message translates to:
+  /// **'Surahs you open will appear here.'**
+  String get recentsEmpty;
+
+  /// Empty state of the Notes tab.
+  ///
+  /// In en, this message translates to:
+  /// **'Open a Surah and write a note to see it here.'**
+  String get notesEmpty;
+
+  /// Button on a Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to favorites'**
+  String get addFavorite;
+
+  /// Button on a favorite Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove from favorites'**
+  String get removeFavorite;
+
+  /// Button on a Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Add bookmark'**
+  String get addBookmark;
+
+  /// Button on a bookmarked Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove bookmark'**
+  String get removeBookmark;
+
+  /// Short message after removing a Surah from favorites or bookmarks, next to Undo.
+  ///
+  /// In en, this message translates to:
+  /// **'Removed'**
+  String get removedMessage;
+
+  /// Button that restores what was just removed.
+  ///
+  /// In en, this message translates to:
+  /// **'Undo'**
+  String get undoAction;
+
+  /// Button that empties the Recently viewed list.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear history'**
+  String get clearHistory;
+
+  /// Body of the clear-history confirmation dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'The list of recently viewed Surahs will be emptied.'**
+  String get clearHistoryMessage;
+
+  /// Tooltip of the overflow menu on a Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'More options'**
+  String get moreActions;
+
+  /// Title of the note editor and label of the note under a Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'My note'**
+  String get noteTitle;
+
+  /// Button that opens an empty note editor for a Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a note'**
+  String get addNote;
+
+  /// Button that opens the note editor when a note exists.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit note'**
+  String get editNote;
+
+  /// Placeholder in the empty note field.
+  ///
+  /// In en, this message translates to:
+  /// **'Write your own note about this Surah…'**
+  String get noteHint;
+
+  /// Under the note field: where the note is stored.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved only on this device. Removing the app deletes your notes.'**
+  String get noteStorageInfo;
+
+  /// Button that saves the note.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get saveAction;
+
+  /// Short message after saving a note.
+  ///
+  /// In en, this message translates to:
+  /// **'Note saved'**
+  String get noteSaved;
+
+  /// Short message after deleting a note.
+  ///
+  /// In en, this message translates to:
+  /// **'Note deleted'**
+  String get noteDeleted;
+
+  /// Confirm button when deleting a note.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get deleteAction;
+
+  /// Tooltip of the delete button in the note editor and title of its confirmation dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete note'**
+  String get deleteNote;
+
+  /// Body of the delete-note confirmation dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'This note will be deleted and cannot be recovered.'**
+  String get deleteNoteMessage;
+
+  /// Title of the dialog when leaving the note editor with unsaved text.
+  ///
+  /// In en, this message translates to:
+  /// **'Discard changes?'**
+  String get discardNoteTitle;
+
+  /// Body of the unsaved-note dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Your changes to this note have not been saved.'**
+  String get discardNoteMessage;
+
+  /// Confirm button of the unsaved-note dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Discard'**
+  String get discardAction;
+
+  /// Message when a favorite, bookmark or note could not be stored.
+  ///
+  /// In en, this message translates to:
+  /// **'This could not be saved on your device.'**
+  String get userDataSaveFailed;
+
+  /// Button on the Surah list that opens a Surah chosen at random.
+  ///
+  /// In en, this message translates to:
+  /// **'Open a random Surah'**
+  String get randomSurah;
+
+  /// Settings row and title of its confirmation dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset reading progress'**
+  String get resetProgress;
+
+  /// Body of the reset-reading-progress dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'“Continue reading” and your place in every Surah will be forgotten. Favorites, bookmarks and notes are kept.'**
+  String get resetProgressMessage;
+
+  /// Menu item and title of the share dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Share Surah'**
+  String get shareSurah;
+
+  /// Confirm button of the share dialog; opens the system share sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Share'**
+  String get shareAction;
+
+  /// Share dialog: above the section checkboxes.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose what to share:'**
+  String get shareChoose;
+
+  /// Shown instead of the share options while the Surah, or its translation in this language, is not approved.
+  ///
+  /// In en, this message translates to:
+  /// **'This summary cannot be shared yet. Only content approved by a qualified scholar can be shared.'**
+  String get shareNotApproved;
+
+  /// Message when the system share sheet is missing and the text went to the clipboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Sharing is not available here, so the text was copied.'**
+  String get shareCopied;
+
+  /// Message when sharing and copying both failed.
+  ///
+  /// In en, this message translates to:
+  /// **'The text could not be shared.'**
+  String get shareFailed;
+
+  /// Button that closes an information dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get closeAction;
 }
 
 class _AppLocalizationsDelegate

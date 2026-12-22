@@ -3,7 +3,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/app/app.dart';
 import 'package:hanuunkaquraanka/data/repositories/settings_repository.dart';
 import 'package:hanuunkaquraanka/data/repositories/surah_repository.dart';
+import 'package:hanuunkaquraanka/data/repositories/user_data_repository.dart';
 import 'package:hanuunkaquraanka/data/services/local_json_service.dart';
+import 'package:hanuunkaquraanka/features/library/user_data_controller.dart';
 import 'package:hanuunkaquraanka/features/settings/settings_controller.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -19,6 +21,7 @@ Future<HanuunkaApp> buildTestApp({
   final instance = await SharedPreferences.getInstance();
   return HanuunkaApp(
     settingsController: SettingsController(SettingsRepository(instance)),
+    userData: UserDataController(UserDataRepository(instance)),
     surahRepository:
         repository ??
         JsonSurahRepository(

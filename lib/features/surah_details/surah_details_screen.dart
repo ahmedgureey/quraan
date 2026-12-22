@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/content_error_message.dart';
@@ -13,6 +14,7 @@ import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/utils/text_direction.dart';
 import '../../core/widgets/app_buttons.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/content_notice.dart';
@@ -30,7 +32,10 @@ import '../../data/models/surah.dart';
 import '../../data/models/surah_summary.dart';
 import '../../data/models/teaching.dart';
 import '../../data/models/verification.dart';
+import '../../data/repositories/user_data_repository.dart';
+import '../library/user_data_messages.dart';
 import '../surah_list/surah_formatting.dart';
+import 'surah_share.dart';
 
 /// The main reading screen (SCREEN_FLOW.md §2.4): header, then Overview,
 /// Commands and Prohibitions as one continuous scroll. Never shows verse text.
@@ -66,6 +71,7 @@ class _SurahDetailsScreenState extends State<SurahDetailsScreen> {
     final surah = await repository.surah(widget.args.number);
     // "Continue reading" on the Surah list (saved on the device only).
     unawaited(scope.settingsController.rememberLastRead(surah.number));
+    unawaited(scope.userData.addRecent(surah.number));
     final all = await repository.listSurahs();
     final ids = {
       for (final r in surah.overview.references) r.sourceId,
@@ -128,34 +134,110 @@ class _DetailsView extends StatefulWidget {
 
 class _DetailsViewState extends State<_DetailsView> {
   final _controller = ScrollController();
-  final _focusKey = GlobalKey(debugLabel: 'focused-teaching');
+
+  /// The blocks of the page that have an ID (sections, overview text, each
+  /// teaching), to find a teaching or the reader's place again.
+  final _anchors = <String, GlobalKey>{};
+
+  /// True while the app itself scrolls to a place: not the reader's moves.
+  bool _moving = false;
 
   @override
   void initState() {
     super.initState();
-    if (widget.focusItemId != null) {
-      WidgetsBinding.instance.addPostFrameCallback((_) => _scrollToFocus());
+    WidgetsBinding.instance.addPostFrameCallback((_) => _openAtPlace());
+  }
+
+  /// A teaching from a search result comes first; otherwise the page opens
+  /// where the reader stopped.
+  Future<void> _openAtPlace() async {
+    if (!mounted) return;
+    final focus = widget.focusItemId;
+    final place = AppScope.of(context).userData
+        .position(widget.data.surah.number);
+    if (focus == null && place == null) return;
+    _moving = true;
+    try {
+      if (focus != null) {
+        final target = await _build(focus);
+        if (target != null && target.mounted) {
+          await Scrollable.ensureVisible(target, alignment: 0.05);
+        }
+        return;
+      }
+      if (await _build(place!.anchor) == null) return;
+      // Twice: the first jump lays out blocks whose height was estimated.
+      for (var i = 0; i < 2; i++) {
+        final box = _box(place.anchor);
+        if (!mounted || box == null) return;
+        final p = _controller.position;
+        _controller.jumpTo(
+          math.min(
+            _top(box) + place.fraction * box.size.height,
+            p.maxScrollExtent,
+          ),
+        );
+        await WidgetsBinding.instance.endOfFrame;
+      }
+    } finally {
+      _moving = false;
     }
   }
 
-  /// The page builds its blocks lazily, so the teaching may not exist yet:
-  /// move down a screen at a time until it is built, then show it.
-  Future<void> _scrollToFocus() async {
-    for (var i = 0; i < 100; i++) {
-      if (!mounted) return;
-      final target = _focusKey.currentContext;
-      if (target != null && target.mounted) {
-        await Scrollable.ensureVisible(target, alignment: 0.05);
-        return;
+  RenderBox? _box(String anchor) {
+    final box = _anchors[anchor]?.currentContext?.findRenderObject();
+    return box is RenderBox && box.attached && box.hasSize ? box : null;
+  }
+
+  /// Scroll offset at which [box] is at the top of the screen.
+  static double _top(RenderBox box) =>
+      RenderAbstractViewport.of(box).getOffsetToReveal(box, 0).offset;
+
+  /// Remembers the place at the top of the screen each time scrolling
+  /// stops. The start of the page and its very end (the Surah has been read)
+  /// are not kept: next time it opens at the start.
+  void _rememberPlace() {
+    if (_moving || !mounted || !_controller.hasClients) return;
+    final p = _controller.position;
+    ReadingPosition? place;
+    if (p.pixels > AppSpacing.xxl && p.extentAfter > 1) {
+      var best = double.negativeInfinity;
+      for (final id in _anchors.keys) {
+        final box = _box(id);
+        if (box == null) continue;
+        final top = _top(box);
+        if (top <= p.pixels && top > best && box.size.height > 0) {
+          best = top;
+          place = (
+            anchor: id,
+            fraction: ((p.pixels - top) / box.size.height).clamp(0.0, 1.0),
+          );
+        }
       }
-      if (!_controller.hasClients) return;
+      if (place == null) return;
+    }
+    unawaited(
+      AppScope.of(context).userData
+          .setPosition(widget.data.surah.number, place),
+    );
+  }
+
+  /// The page builds its blocks lazily, so a block may not exist yet: move
+  /// down a screen at a time until [anchor] is built.
+  Future<BuildContext?> _build(String anchor) async {
+    for (var i = 0; i < 100; i++) {
+      if (!mounted) return null;
+      final target = _anchors[anchor]?.currentContext;
+      if (target != null && target.mounted) return target;
+      if (!_controller.hasClients) return null;
       final p = _controller.position;
-      if (p.pixels >= p.maxScrollExtent) return;
+      if (p.pixels >= p.maxScrollExtent) return null;
       _controller.jumpTo(
         math.min(p.pixels + p.viewportDimension * 0.8, p.maxScrollExtent),
       );
       await WidgetsBinding.instance.endOfFrame;
     }
+    return null;
   }
 
   @override
@@ -200,6 +282,18 @@ class _DetailsViewState extends State<_DetailsView> {
 
     return _TitleOnScroll(
       title: name,
+      onScrollEnd: _rememberPlace,
+      actions: [
+        _SurahActions(
+          number: surah.number,
+          onShare: () => showShareDialog(
+            context,
+            surah: surah,
+            language: language,
+            sourceLabels: sourceLabels,
+          ),
+        ),
+      ],
       body: SafeArea(
         top: false,
         // One list item per block (header, overview, each teaching …), so
@@ -241,6 +335,7 @@ class _DetailsViewState extends State<_DetailsView> {
                 _Notice(l10n.translationUnavailable)
               else
                 ReadingBlock(
+                  key: const ValueKey('overview-text'),
                   paragraphs: overviewText.split('\n\n'),
                   footer: surah.overview.references.isEmpty
                       ? null
@@ -261,8 +356,6 @@ class _DetailsViewState extends State<_DetailsView> {
                 language: language,
                 languageApproved: approved,
                 sourceLabels: sourceLabels,
-                focusItemId: widget.focusItemId,
-                focusKey: _focusKey,
               ).blocks(l10n),
               const _SectionDivider(),
 
@@ -279,17 +372,25 @@ class _DetailsViewState extends State<_DetailsView> {
                 language: language,
                 languageApproved: approved,
                 sourceLabels: sourceLabels,
-                focusItemId: widget.focusItemId,
-                focusKey: _focusKey,
               ).blocks(l10n),
             ].indexed)
               ReadableWidth(
+                key: switch (block.key) {
+                  ValueKey<String>(:final value) => _anchors.putIfAbsent(
+                    value,
+                    () => GlobalKey(debugLabel: value),
+                  ),
+                  _ => null,
+                },
                 // The reading text size applies to the content only.
                 child: ReadingTextScale(
                   key: i == 0 ? const ValueKey('reading-content') : null,
                   child: block,
                 ),
               ),
+
+            const ReadableWidth(child: _SectionDivider()),
+            ReadableWidth(child: _NoteBlock(number: surah.number)),
 
             if (previous != null || next != null) ...[
               const ReadableWidth(child: _SectionDivider()),
@@ -312,9 +413,16 @@ class _DetailsViewState extends State<_DetailsView> {
 /// header, which already shows the Surah name, has scrolled away, so the
 /// name is never on screen twice.
 class _TitleOnScroll extends StatefulWidget {
-  const _TitleOnScroll({required this.title, required this.body});
+  const _TitleOnScroll({
+    required this.title,
+    required this.body,
+    required this.actions,
+    required this.onScrollEnd,
+  });
 
   final String title;
+  final List<Widget> actions;
+  final VoidCallback onScrollEnd;
   final Widget body;
 
   @override
@@ -333,6 +441,7 @@ class _TitleOnScrollState extends State<_TitleOnScroll> {
     if (n.depth == 0) {
       final scrolled = n.metrics.pixels > _threshold;
       if (scrolled != _scrolled) setState(() => _scrolled = scrolled);
+      if (n is ScrollEndNotification) widget.onScrollEnd();
     }
     return false;
   }
@@ -342,6 +451,7 @@ class _TitleOnScrollState extends State<_TitleOnScroll> {
     appBar: AppTopBar(
       title: _scrolled ? widget.title : '',
       showDivider: _scrolled,
+      actions: widget.actions,
     ),
     body: NotificationListener<ScrollNotification>(
       onNotification: _onScroll,
@@ -421,12 +531,7 @@ class _TeachingSection {
     required this.sourceLabels,
     required this.pending,
     required this.reviewedEmpty,
-    required this.focusItemId,
-    required this.focusKey,
   });
-
-  final String? focusItemId;
-  final GlobalKey focusKey;
 
   final Key sectionKey;
   final IconData icon;
@@ -468,7 +573,7 @@ class _TeachingSection {
 
   Widget _teaching(AppLocalizations l10n, int i, Teaching t) {
     final explanation = t.explanation.of(language);
-    final item = TeachingItem(
+    return TeachingItem(
       key: ValueKey(t.id),
       index: i + 1,
       title: t.title.of(language),
@@ -480,9 +585,6 @@ class _TeachingSection {
       verses: t.verses,
       sources: sourceLabels(t.references),
     );
-    return t.id == focusItemId
-        ? KeyedSubtree(key: focusKey, child: item)
-        : item;
   }
 }
 
@@ -538,7 +640,7 @@ class _PrevNext extends StatelessWidget {
             icon: AppIcons.previous,
             label: [
               l10n.previousSurah,
-              surahName(previous!, language),
+              numberedSurahName(previous!, language),
             ].join('\n'),
             onPressed: () => _open(context, previous!),
           );
@@ -549,7 +651,10 @@ class _PrevNext extends StatelessWidget {
             key: const ValueKey('surah-next'),
             icon: AppIcons.next,
             iconAtEnd: true,
-            label: [l10n.nextSurah, surahName(next!, language)].join('\n'),
+            label: [
+              l10n.nextSurah,
+              numberedSurahName(next!, language),
+            ].join('\n'),
             onPressed: () => _open(context, next!),
           );
     return LayoutBuilder(
@@ -575,6 +680,141 @@ class _PrevNext extends StatelessWidget {
             Expanded(child: previousButton ?? const SizedBox.shrink()),
             const SizedBox(width: AppSpacing.sm),
             Expanded(child: nextButton ?? const SizedBox.shrink()),
+          ],
+        );
+      },
+    );
+  }
+}
+
+/// App-bar actions of a Surah: favorite, bookmark, and a menu with the note
+/// and sharing. Listens to the reader's data, so only these rebuild.
+class _SurahActions extends StatelessWidget {
+  const _SurahActions({required this.number, required this.onShare});
+
+  final int number;
+  final VoidCallback onShare;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final userData = AppScope.of(context).userData;
+    return ListenableBuilder(
+      listenable: userData,
+      builder: (context, _) {
+        final favorite = userData.isFavorite(number);
+        final bookmarked = userData.isBookmarked(number);
+        return Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            AppIconButton(
+              key: const ValueKey('toggle-favorite'),
+              icon: favorite ? AppIcons.favorite : AppIcons.favoriteAdd,
+              tooltip: favorite ? l10n.removeFavorite : l10n.addFavorite,
+              isSelected: favorite,
+              onPressed: () => unawaited(
+                reportIfNotSaved(
+                  context,
+                  userData.setFavorite(number, on: !favorite),
+                ),
+              ),
+            ),
+            AppIconButton(
+              key: const ValueKey('toggle-bookmark'),
+              icon: bookmarked ? AppIcons.bookmark : AppIcons.bookmarkAdd,
+              tooltip: bookmarked ? l10n.removeBookmark : l10n.addBookmark,
+              isSelected: bookmarked,
+              onPressed: () => unawaited(
+                reportIfNotSaved(
+                  context,
+                  userData.setBookmark(number, on: !bookmarked),
+                ),
+              ),
+            ),
+            PopupMenuButton<VoidCallback>(
+              key: const ValueKey('surah-menu'),
+              icon: const Icon(AppIcons.more),
+              tooltip: l10n.moreActions,
+              onSelected: (action) => action(),
+              itemBuilder: (menuContext) => [
+                _menuItem(
+                  'menu-note',
+                  AppIcons.note,
+                  userData.note(number) == null ? l10n.addNote : l10n.editNote,
+                  () => openNote(context, number),
+                ),
+                _menuItem(
+                  'menu-share',
+                  AppIcons.share,
+                  l10n.shareSurah,
+                  onShare,
+                ),
+              ],
+            ),
+          ],
+        );
+      },
+    );
+  }
+
+  static PopupMenuItem<VoidCallback> _menuItem(
+    String key,
+    IconData icon,
+    String label,
+    VoidCallback action,
+  ) => PopupMenuItem(
+    key: ValueKey(key),
+    value: action,
+    child: Row(
+      children: [
+        Icon(icon, size: AppIconSize.md),
+        const SizedBox(width: AppSpacing.sm),
+        Expanded(child: Text(label)),
+      ],
+    ),
+  );
+}
+
+/// The reader's own note, after the content and clearly labelled as theirs,
+/// so it is never taken for part of the Surah's summary.
+class _NoteBlock extends StatelessWidget {
+  const _NoteBlock({required this.number});
+
+  final int number;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final userData = AppScope.of(context).userData;
+    return ListenableBuilder(
+      listenable: userData,
+      builder: (context, _) {
+        final note = userData.note(number);
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (note != null) ...[
+              SectionHeader(icon: AppIcons.note, title: l10n.noteTitle),
+              Semantics(
+                container: true,
+                child: Text(
+                  note,
+                  key: const ValueKey('surah-note'),
+                  style: context.typography.body,
+                  textDirection: directionOfText(
+                    note,
+                    Directionality.of(context),
+                  ),
+                ),
+              ),
+              const SizedBox(height: AppSpacing.sm),
+            ],
+            AppSecondaryButton(
+              key: const ValueKey('surah-note-edit'),
+              icon: AppIcons.note,
+              label: note == null ? l10n.addNote : l10n.editNote,
+              onPressed: () => openNote(context, number),
+            ),
           ],
         );
       },

@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 22 (complete testing and bug fixing) complete; awaiting owner approval. Phase 23 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md); Phase 18 covered responsive layout and accessibility (ACCESSIBILITY_AUDIT_REPORT.md); Phase 19 audited and tested offline operation (OFFLINE_AUDIT_REPORT.md); Phase 20 optimised theme rebuilds and Surah Details rendering (PERFORMANCE_OPTIMIZATION_REPORT.md); Phase 21 audited security and privacy (SECURITY_REPORT.md, PRIVACY_POLICY.md); Phase 22 tested the whole app and fixed 4 bugs (TEST_REPORT.md, BUG_TRACKING_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 24 (user features and personalization) complete; awaiting owner approval. Phase 23 was skipped by the owner; Phases 23 and 25 are NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md); Phase 18 covered responsive layout and accessibility (ACCESSIBILITY_AUDIT_REPORT.md); Phase 19 audited and tested offline operation (OFFLINE_AUDIT_REPORT.md); Phase 20 optimised theme rebuilds and Surah Details rendering (PERFORMANCE_OPTIMIZATION_REPORT.md); Phase 21 audited security and privacy (SECURITY_REPORT.md, PRIVACY_POLICY.md); Phase 22 tested the whole app and fixed 4 bugs (TEST_REPORT.md, BUG_TRACKING_REPORT.md); Phase 24 added favorites, bookmarks, history, reading position, notes, sharing and random Surah (USER_FEATURES_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -15,7 +15,7 @@ Current phase: **Phase 22 (complete testing and bug fixing) complete; awaiting o
 4. **Never change a verification status** or edit `verification.history` to claim a review happened. Never fill `approvedContentVersion`/`approvedContentHash`, never recompute a hash to silence `APPROVAL_INVALIDATED`, and never invent reviewer IDs (`R-NN`) or dates.
 5. **Unverified content never ships.** Do not weaken `scripts/validate_content.dart --production`, the `kAllowUnverifiedContent` gate (`ALLOW_UNVERIFIED` dart-define) or the release-script guard. Store builds must never pass `--dart-define=ALLOW_UNVERIFIED=true`.
 6. **Offline only.** No network calls, no backend, no Firebase/Supabase, no remote APIs, no analytics, ads or tracking, no crash reporters that send data. No `google_fonts` (it fetches at runtime), so bundle fonts as assets.
-7. **No database** (no SQLite, sqflite, drift, Hive, Isar, ObjectBox). Content = bundled JSON. Settings = `shared_preferences`.
+7. **No database** (no SQLite, sqflite, drift, Hive, Isar, ObjectBox). Content = bundled JSON. Settings and the reader's own data = `shared_preferences`.
 8. **No auth/accounts.** No features outside REQUIREMENTS.md §2.1 without approval.
 9. **Never claim a check passed that you did not run.** Report the actual command output. If something wasn't run (no device, no simulator on Windows), say so.
 10. Test fixtures use obvious placeholder text (`PLACEHOLDER`, lorem-style). Never put real-looking religious statements in fixtures.
@@ -56,7 +56,7 @@ lib/
     services/                   # local_json_service (asset bundle + jsonDecode)
     validators/                 # surah_validator (pure Dart, used by scripts/ and tests)
   features/
-    splash/  language/  surah_list/  surah_details/  search/  settings/  about/
+    splash/  language/  surah_list/  surah_details/  search/  settings/  about/  library/
       <feature>_screen.dart
       <feature>_controller.dart # only if the screen has logic beyond simple state
       widgets/                  # only when the feature needs private widgets
@@ -69,7 +69,7 @@ integration_test/
 ```
 
 Layer rules:
-- `features/*` may depend on `data/`, `core/` and `app/`. A feature never depends on another feature's internals, except the app-wide `features/settings/settings_controller.dart`. Navigate only through `app/routes.dart`.
+- `features/*` may depend on `data/`, `core/` and `app/`. A feature never depends on another feature's internals, except the app-wide `features/settings/settings_controller.dart`, `features/library/user_data_controller.dart` and `features/library/user_data_messages.dart`. Navigate only through `app/routes.dart`.
 - `data/` never builds widgets. It may import `foundation.dart` and `services.dart`, and `material.dart` only for value types such as `ThemeMode`.
 - Asset loading uses `LocalJsonService`: `bundle.load` + `utf8.decode` (not `loadString`, which moves strings over 50 KB to an isolate and hangs widget tests; found in Phase 9 with the 65 KB Al-Baqarah file). `JsonSurahRepository` caches the index and up to 8 parsed Surahs (LRU).
 - Business logic lives in controllers/repositories, not in `build()` methods.
@@ -289,7 +289,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 
 - Release Android requests **no** permission; only the launcher activity is exported; no deep links. iOS has no usage descriptions, URL schemes or entitlements. Guarded by `test/unit/security_guard_test.dart`.
 - Backup is off on Android (`allowBackup="false"` + `res/xml/data_extraction_rules.xml`). Keep PRIVACY_POLICY.md and the About text true when anything about stored data changes.
-- Only the four `PrefKeys` are stored (three display settings and the last-read Surah). No logging in `lib/`; technical error details only under `kDebugMode`.
+- Only the documented `PrefKeys` are stored (settings, last-read Surah, and the `user.v1.*` data of Phase 24; DATA_MODEL.md §10). No logging in `lib/`; technical error details only under `kDebugMode`.
 - Never commit signing material; release still uses the debug key (SECURITY_REPORT.md S2) until the owner provides an upload keystore.
 
 ## 28. Testing and bug rules (Phase 22)
@@ -298,3 +298,11 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Search ignores a leading "Surah" word (en/so/ar) and treats only an all-digit query as a number. `LocalJsonService.loadIndex` rejects duplicate or out-of-order Surahs; keep the validator's detailed codes by not moving that check into the model.
 - The Phase 22 user journeys live in `test/widget/user_journeys_test.dart` (J1–J3) and `offline_mode_test.dart` (J4–J5). `integration_test/` has never run on a device; say so until it has.
 - Do not start Phase 23 before the owner approves it.
+
+## 29. User data and sharing rules (Phase 24)
+
+- The reader's data goes through `UserDataRepository` / `UserDataController` (`AppScope.userData`), keyed by Surah ID. Reading skips bad entries and never throws; every write returns whether it was stored, and the UI must report a failure.
+- **Sharing needs approval in every build:** `canShareSurah` requires a `verified` Surah and an `approved` translation, and ignores `ALLOW_UNVERIFIED`. `buildSurahShareText` throws otherwise. Never weaken this. Shared text is word for word, with verse numbers, explicit/derived label and sources; notes are never shared.
+- Sharing uses our own channel (`ShareService`, `MainActivity.kt`, `AppDelegate.swift`), not a package. Change the three together.
+- Blocks of Surah Details carry a `ValueKey<String>` (section, `overview-text`, teaching ID). They are the anchors of the saved reading position and of search focus: keep them stable. A search focus wins over a saved position.
+- Do not start Phase 25 before the owner approves it.

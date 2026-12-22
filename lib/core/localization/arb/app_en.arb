@@ -335,7 +335,7 @@
   "@aboutOfflineTitle": {
     "description": "About: heading."
   },
-  "aboutOfflineBody": "The app works fully without an internet connection. It has no accounts, ads, tracking or analytics, and it collects no personal data. Your settings stay on your device.",
+  "aboutOfflineBody": "The app works fully without an internet connection. It has no accounts, ads, tracking or analytics, and it collects no personal data. Your settings, lists and notes stay on your device.",
   "@aboutOfflineBody": {
     "description": "About: offline and privacy text."
   },
@@ -431,5 +431,177 @@
   "searchTeachingsLoading": "Searching the teachings…",
   "@searchTeachingsLoading": {
     "description": "Search: shown (and read by screen readers) while the teachings are being prepared for text search."
+  },
+  "libraryTitle": "My library",
+  "@libraryTitle": {
+    "description": "Title of the screen with favorites, bookmarks, recently viewed Surahs and notes, and tooltip of its button."
+  },
+  "favoritesTitle": "Favorites",
+  "@favoritesTitle": {
+    "description": "Library tab: Surahs the reader marked as favorites."
+  },
+  "bookmarksTitle": "Bookmarks",
+  "@bookmarksTitle": {
+    "description": "Library tab: Surahs the reader bookmarked to return to."
+  },
+  "recentsTitle": "Recently viewed",
+  "@recentsTitle": {
+    "description": "Library tab: Surahs opened recently, newest first."
+  },
+  "notesTitle": "Notes",
+  "@notesTitle": {
+    "description": "Library tab: Surahs with a personal note."
+  },
+  "favoritesEmpty": "Tap the heart on a Surah to add it here.",
+  "@favoritesEmpty": {
+    "description": "Empty state of the Favorites tab."
+  },
+  "bookmarksEmpty": "Tap the bookmark on a Surah to add it here.",
+  "@bookmarksEmpty": {
+    "description": "Empty state of the Bookmarks tab."
+  },
+  "recentsEmpty": "Surahs you open will appear here.",
+  "@recentsEmpty": {
+    "description": "Empty state of the Recently viewed tab."
+  },
+  "notesEmpty": "Open a Surah and write a note to see it here.",
+  "@notesEmpty": {
+    "description": "Empty state of the Notes tab."
+  },
+  "addFavorite": "Add to favorites",
+  "@addFavorite": {
+    "description": "Button on a Surah."
+  },
+  "removeFavorite": "Remove from favorites",
+  "@removeFavorite": {
+    "description": "Button on a favorite Surah."
+  },
+  "addBookmark": "Add bookmark",
+  "@addBookmark": {
+    "description": "Button on a Surah."
+  },
+  "removeBookmark": "Remove bookmark",
+  "@removeBookmark": {
+    "description": "Button on a bookmarked Surah."
+  },
+  "removedMessage": "Removed",
+  "@removedMessage": {
+    "description": "Short message after removing a Surah from favorites or bookmarks, next to Undo."
+  },
+  "undoAction": "Undo",
+  "@undoAction": {
+    "description": "Button that restores what was just removed."
+  },
+  "clearHistory": "Clear history",
+  "@clearHistory": {
+    "description": "Button that empties the Recently viewed list."
+  },
+  "clearHistoryMessage": "The list of recently viewed Surahs will be emptied.",
+  "@clearHistoryMessage": {
+    "description": "Body of the clear-history confirmation dialog."
+  },
+  "moreActions": "More options",
+  "@moreActions": {
+    "description": "Tooltip of the overflow menu on a Surah."
+  },
+  "noteTitle": "My note",
+  "@noteTitle": {
+    "description": "Title of the note editor and label of the note under a Surah."
+  },
+  "addNote": "Add a note",
+  "@addNote": {
+    "description": "Button that opens an empty note editor for a Surah."
+  },
+  "editNote": "Edit note",
+  "@editNote": {
+    "description": "Button that opens the note editor when a note exists."
+  },
+  "noteHint": "Write your own note about this Surah…",
+  "@noteHint": {
+    "description": "Placeholder in the empty note field."
+  },
+  "noteStorageInfo": "Saved only on this device. Removing the app deletes your notes.",
+  "@noteStorageInfo": {
+    "description": "Under the note field: where the note is stored."
+  },
+  "saveAction": "Save",
+  "@saveAction": {
+    "description": "Button that saves the note."
+  },
+  "noteSaved": "Note saved",
+  "@noteSaved": {
+    "description": "Short message after saving a note."
+  },
+  "noteDeleted": "Note deleted",
+  "@noteDeleted": {
+    "description": "Short message after deleting a note."
+  },
+  "deleteAction": "Delete",
+  "@deleteAction": {
+    "description": "Confirm button when deleting a note."
+  },
+  "deleteNote": "Delete note",
+  "@deleteNote": {
+    "description": "Tooltip of the delete button in the note editor and title of its confirmation dialog."
+  },
+  "deleteNoteMessage": "This note will be deleted and cannot be recovered.",
+  "@deleteNoteMessage": {
+    "description": "Body of the delete-note confirmation dialog."
+  },
+  "discardNoteTitle": "Discard changes?",
+  "@discardNoteTitle": {
+    "description": "Title of the dialog when leaving the note editor with unsaved text."
+  },
+  "discardNoteMessage": "Your changes to this note have not been saved.",
+  "@discardNoteMessage": {
+    "description": "Body of the unsaved-note dialog."
+  },
+  "discardAction": "Discard",
+  "@discardAction": {
+    "description": "Confirm button of the unsaved-note dialog."
+  },
+  "userDataSaveFailed": "This could not be saved on your device.",
+  "@userDataSaveFailed": {
+    "description": "Message when a favorite, bookmark or note could not be stored."
+  },
+  "randomSurah": "Open a random Surah",
+  "@randomSurah": {
+    "description": "Button on the Surah list that opens a Surah chosen at random."
+  },
+  "resetProgress": "Reset reading progress",
+  "@resetProgress": {
+    "description": "Settings row and title of its confirmation dialog."
+  },
+  "resetProgressMessage": "“Continue reading” and your place in every Surah will be forgotten. Favorites, bookmarks and notes are kept.",
+  "@resetProgressMessage": {
+    "description": "Body of the reset-reading-progress dialog."
+  },
+  "shareSurah": "Share Surah",
+  "@shareSurah": {
+    "description": "Menu item and title of the share dialog."
+  },
+  "shareAction": "Share",
+  "@shareAction": {
+    "description": "Confirm button of the share dialog; opens the system share sheet."
+  },
+  "shareChoose": "Choose what to share:",
+  "@shareChoose": {
+    "description": "Share dialog: above the section checkboxes."
+  },
+  "shareNotApproved": "This summary cannot be shared yet. Only content approved by a qualified scholar can be shared.",
+  "@shareNotApproved": {
+    "description": "Shown instead of the share options while the Surah, or its translation in this language, is not approved."
+  },
+  "shareCopied": "Sharing is not available here, so the text was copied.",
+  "@shareCopied": {
+    "description": "Message when the system share sheet is missing and the text went to the clipboard."
+  },
+  "shareFailed": "The text could not be shared.",
+  "@shareFailed": {
+    "description": "Message when sharing and copying both failed."
+  },
+  "closeAction": "Close",
+  "@closeAction": {
+    "description": "Button that closes an information dialog."
   }
 }

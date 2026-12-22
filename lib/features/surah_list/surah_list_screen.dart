@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
@@ -9,6 +11,7 @@ import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/utils/random_surah.dart';
 import '../../core/widgets/app_buttons.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/content_notice.dart';
@@ -29,6 +32,7 @@ class SurahListScreen extends StatefulWidget {
 
 class _SurahListScreenState extends State<SurahListScreen> {
   Future<List<SurahSummary>>? _surahs;
+  final _random = Random();
 
   @override
   void didChangeDependencies() {
@@ -49,6 +53,12 @@ class _SurahListScreenState extends State<SurahListScreen> {
       appBar: AppTopBar(
         title: l10n.surahListTitle,
         actions: [
+          AppIconButton(
+            key: const ValueKey('open-library'),
+            icon: AppIcons.library,
+            tooltip: l10n.libraryTitle,
+            onPressed: () => Navigator.of(context).pushNamed(AppRoutes.library),
+          ),
           AppIconButton(
             icon: AppIcons.search,
             tooltip: l10n.searchTitle,
@@ -147,6 +157,21 @@ class _SurahListScreenState extends State<SurahListScreen> {
                             ),
                           );
                         },
+                      ),
+                      ReadableWidth(
+                        child: Align(
+                          alignment: AlignmentDirectional.centerStart,
+                          child: TextButton.icon(
+                            key: const ValueKey('random-surah'),
+                            icon: const Icon(
+                              AppIcons.random,
+                              size: AppIconSize.md,
+                            ),
+                            label: Text(l10n.randomSurah),
+                            onPressed: () =>
+                                openSurah(context, randomSurahNumber(_random)),
+                          ),
+                        ),
                       ),
                     ],
                   );

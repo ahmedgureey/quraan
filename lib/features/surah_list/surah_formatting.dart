@@ -10,6 +10,10 @@ import '../../data/models/surah_summary.dart';
 String surahName(SurahSummary surah, AppLanguage language) =>
     surah.names.of(language) ?? surah.names.ar ?? surah.id;
 
+/// "2. Al-Baqarah" in the current language.
+String numberedSurahName(SurahSummary surah, AppLanguage language) =>
+    '${surah.number}. ${surahName(surah, language)}';
+
 /// "Makki · 7 āyāt" in the current language. Shared by list, search, details.
 String surahMetadata(AppLocalizations l10n, SurahSummary surah) {
   final revelation = switch (surah.revelation) {

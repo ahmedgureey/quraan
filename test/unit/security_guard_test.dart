@@ -143,8 +143,7 @@ void main() {
       }
     });
 
-    test('only the three display preferences and the last-read Surah are '
-        'stored', () {
+    test('only the documented keys are stored', () {
       // Every SharedPreferences write goes through these keys. A new key
       // must also be described in PRIVACY_POLICY.md.
       final writes = RegExp(r'_prefs\.set\w+\(\s*([^,]+),');
@@ -159,9 +158,23 @@ void main() {
         'PrefKeys.themeMode',
         'PrefKeys.textScale',
         'PrefKeys.lastReadSurah',
+        'PrefKeys.favorites',
+        'PrefKeys.bookmarks',
+        'PrefKeys.recents',
+        'PrefKeys.positions',
+        'PrefKeys.note(surahIdOf(number))',
       });
       final policy = File('PRIVACY_POLICY.md').readAsStringSync();
-      expect(policy, contains('Last Surah opened'));
+      for (final item in [
+        'Last Surah opened',
+        'Favorites',
+        'Bookmarks',
+        'Recently viewed',
+        'Reading position',
+        'Personal notes',
+      ]) {
+        expect(policy, contains(item));
+      }
     });
   });
 }

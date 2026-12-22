@@ -413,6 +413,13 @@ Hand-written `fromJson` (no code generation). Parsing is strict and reports the 
 | `pref.v1.languageCode` | String? | `null` → first run | `so` \| `ar` \| `en` |
 | `pref.v1.themeMode` | String | `system` | `system` \| `light` \| `dark` |
 | `pref.v1.textScale` | double | `1.0` | one of the discrete steps |
-| `pref.v1.lastReadSurah` | int? | `null` → no "Continue reading" | 1–114; the Surah last opened (no history). Kept by Reset settings |
+| `pref.v1.lastReadSurah` | int? | `null` → no "Continue reading" | 1–114; the Surah last opened. Kept by Reset settings; cleared by Reset reading progress |
+| `user.v1.favorites` | StringList | empty | Surah IDs `001`–`114`, each once; shown in Surah order |
+| `user.v1.bookmarks` | StringList | empty | Surah IDs, newest first |
+| `user.v1.recents` | StringList | empty | Surah IDs, newest first, at most 20 |
+| `user.v1.positions` | String (JSON) | empty | `{"018": ["<block id>", 0.0–1.0]}`: the block at the top of the screen and how far into it |
+| `user.v1.note.<id>` | String | no note | One key per Surah; plain text, up to 5,000 characters |
+
+The `user.v1.*` values are read entry by entry: unknown IDs, duplicates and wrong types are skipped and the rest is kept (LOCAL_USER_DATA_REPORT.md).
 
 Religious content is never stored in preferences.

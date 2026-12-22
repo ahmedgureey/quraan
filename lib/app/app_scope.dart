@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 
 import '../data/repositories/surah_repository.dart';
+import '../features/library/user_data_controller.dart';
 import '../features/settings/settings_controller.dart';
 
 /// Gives screens access to app-wide controllers and services without a DI
@@ -10,11 +11,15 @@ class AppScope extends InheritedWidget {
     super.key,
     required this.settingsController,
     required this.surahRepository,
+    required this.userData,
     required super.child,
   });
 
   final SettingsController settingsController;
   final SurahRepository surahRepository;
+
+  /// Favorites, bookmarks, history, reading positions and notes.
+  final UserDataController userData;
 
   static AppScope of(BuildContext context) {
     final scope = context.dependOnInheritedWidgetOfExactType<AppScope>();
@@ -25,5 +30,6 @@ class AppScope extends InheritedWidget {
   @override
   bool updateShouldNotify(AppScope oldWidget) =>
       settingsController != oldWidget.settingsController ||
-      surahRepository != oldWidget.surahRepository;
+      surahRepository != oldWidget.surahRepository ||
+      userData != oldWidget.userData;
 }

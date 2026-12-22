@@ -15,6 +15,12 @@ const String kAppBuildNumber = '1';
 /// Total number of Surahs in the Quran.
 const int kSurahCount = 114;
 
+/// How many recently viewed Surahs are remembered.
+const int kMaxRecentSurahs = 20;
+
+/// Longest personal note, in characters.
+const int kMaxNoteLength = 5000;
+
 /// Default language when the device locale is unsupported (decision D-05).
 const AppLanguage kFallbackLanguage = AppLanguage.so;
 
@@ -33,4 +39,14 @@ abstract final class PrefKeys {
 
   /// Number (1–114) of the Surah last opened, for "Continue reading".
   static const String lastReadSurah = 'pref.v1.lastReadSurah';
+
+  // The reader's own data (Phase 24, LOCAL_USER_DATA_REPORT.md). Lists hold
+  // Surah IDs ("001"–"114").
+  static const String favorites = 'user.v1.favorites';
+  static const String bookmarks = 'user.v1.bookmarks';
+  static const String recents = 'user.v1.recents';
+  static const String positions = 'user.v1.positions';
+
+  /// One key per note, so one damaged value never costs the others.
+  static String note(String surahId) => 'user.v1.note.$surahId';
 }

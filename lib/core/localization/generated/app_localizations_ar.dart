@@ -285,7 +285,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get aboutOfflineBody =>
-      'يعمل التطبيق بالكامل دون اتصال بالإنترنت. لا يتطلب حسابًا، ولا يحتوي على إعلانات أو تتبع أو تحليلات، ولا يجمع أي بيانات شخصية. تبقى إعداداتك على جهازك.';
+      'يعمل التطبيق بالكامل دون اتصال بالإنترنت. لا يتطلب حسابًا، ولا يحتوي على إعلانات أو تتبع أو تحليلات، ولا يجمع أي بيانات شخصية. تبقى إعداداتك وقوائمك وملاحظاتك على جهازك.';
 
   @override
   String get aboutDisclaimerTitle => 'تنبيه مهم';
@@ -356,4 +356,136 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get searchTeachingsLoading => 'جارٍ البحث في التعاليم…';
+
+  @override
+  String get libraryTitle => 'مكتبتي';
+
+  @override
+  String get favoritesTitle => 'المفضلة';
+
+  @override
+  String get bookmarksTitle => 'العلامات';
+
+  @override
+  String get recentsTitle => 'شوهدت مؤخرًا';
+
+  @override
+  String get notesTitle => 'ملاحظاتي';
+
+  @override
+  String get favoritesEmpty => 'اضغط على رمز القلب في السورة لإضافتها هنا.';
+
+  @override
+  String get bookmarksEmpty => 'اضغط على رمز العلامة في السورة لإضافتها هنا.';
+
+  @override
+  String get recentsEmpty => 'ستظهر هنا السور التي تفتحها.';
+
+  @override
+  String get notesEmpty => 'افتح سورة واكتب ملاحظة لتظهر هنا.';
+
+  @override
+  String get addFavorite => 'إضافة إلى المفضلة';
+
+  @override
+  String get removeFavorite => 'إزالة من المفضلة';
+
+  @override
+  String get addBookmark => 'إضافة علامة';
+
+  @override
+  String get removeBookmark => 'إزالة العلامة';
+
+  @override
+  String get removedMessage => 'تمت الإزالة';
+
+  @override
+  String get undoAction => 'تراجع';
+
+  @override
+  String get clearHistory => 'مسح السجل';
+
+  @override
+  String get clearHistoryMessage => 'سيُفرَّغ سجل السور التي شوهدت مؤخرًا.';
+
+  @override
+  String get moreActions => 'خيارات أخرى';
+
+  @override
+  String get noteTitle => 'ملاحظتي';
+
+  @override
+  String get addNote => 'إضافة ملاحظة';
+
+  @override
+  String get editNote => 'تعديل الملاحظة';
+
+  @override
+  String get noteHint => 'اكتب ملاحظتك عن هذه السورة…';
+
+  @override
+  String get noteStorageInfo =>
+      'تُحفظ على هذا الجهاز فقط، وحذف التطبيق يحذف ملاحظاتك.';
+
+  @override
+  String get saveAction => 'حفظ';
+
+  @override
+  String get noteSaved => 'تم حفظ الملاحظة';
+
+  @override
+  String get noteDeleted => 'تم حذف الملاحظة';
+
+  @override
+  String get deleteAction => 'حذف';
+
+  @override
+  String get deleteNote => 'حذف الملاحظة';
+
+  @override
+  String get deleteNoteMessage => 'ستُحذف هذه الملاحظة ولا يمكن استعادتها.';
+
+  @override
+  String get discardNoteTitle => 'تجاهل التغييرات؟';
+
+  @override
+  String get discardNoteMessage => 'لم تُحفظ تغييراتك على هذه الملاحظة.';
+
+  @override
+  String get discardAction => 'تجاهل';
+
+  @override
+  String get userDataSaveFailed => 'تعذّر الحفظ على جهازك.';
+
+  @override
+  String get randomSurah => 'افتح سورة عشوائية';
+
+  @override
+  String get resetProgress => 'إعادة ضبط تقدّم القراءة';
+
+  @override
+  String get resetProgressMessage =>
+      'سيُمحى «متابعة القراءة» وموضعك في كل سورة، وتبقى المفضلة والعلامات والملاحظات.';
+
+  @override
+  String get shareSurah => 'مشاركة السورة';
+
+  @override
+  String get shareAction => 'مشاركة';
+
+  @override
+  String get shareChoose => 'اختر ما تريد مشاركته:';
+
+  @override
+  String get shareNotApproved =>
+      'لا يمكن مشاركة هذا الملخص بعد. لا يُشارك إلا المحتوى الذي اعتمده عالم مؤهل.';
+
+  @override
+  String get shareCopied => 'المشاركة غير متاحة هنا، لذلك نُسخ النص.';
+
+  @override
+  String get shareFailed => 'تعذّرت مشاركة النص.';
+
+  @override
+  String get closeAction => 'إغلاق';
 }

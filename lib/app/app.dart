@@ -9,6 +9,7 @@ import '../core/theme/app_theme.dart';
 import '../core/utils/text_scale.dart';
 import '../core/widgets/reading_text_scale.dart';
 import '../data/repositories/surah_repository.dart';
+import '../features/library/user_data_controller.dart';
 import '../features/settings/settings_controller.dart';
 import 'app_scope.dart';
 import 'routes.dart';
@@ -19,16 +20,19 @@ class HanuunkaApp extends StatelessWidget {
     super.key,
     required this.settingsController,
     required this.surahRepository,
+    required this.userData,
   });
 
   final SettingsController settingsController;
   final SurahRepository surahRepository;
+  final UserDataController userData;
 
   @override
   Widget build(BuildContext context) {
     return AppScope(
       settingsController: settingsController,
       surahRepository: surahRepository,
+      userData: userData,
       child: ListenableBuilder(
         listenable: settingsController,
         builder: (context, _) {

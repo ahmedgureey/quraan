@@ -1,6 +1,6 @@
 # Privacy Policy: Hanuunka Quraanka
 
-Last updated: 2026-12-22. This policy describes the app as built and inspected in Phase 21 (see PRIVACY_AUDIT_REPORT.md), with "Continue reading" and teaching search added afterwards. It is not legal advice. The owner should have it reviewed before publishing it in an app store.
+Last updated: 2026-12-22. This policy describes the app as built and inspected in Phase 21 (see PRIVACY_AUDIT_REPORT.md), with "Continue reading", teaching search and the personal features of Phase 24 added afterwards. It is not legal advice. The owner should have it reviewed before publishing it in an app store.
 
 ## What the app collects
 
@@ -8,22 +8,31 @@ Last updated: 2026-12-22. This policy describes the app as built and inspected i
 
 ## What is stored on your device
 
-The app saves three display settings so it opens the way you left it, and the number of the last Surah you opened, for "Continue reading":
+The app saves your display settings, and what you create or do in the app so you can return to it:
 
 | Item | Example values |
 |------|----------------|
 | Language | Somali, Arabic, English |
 | Appearance | System default, Light, Dark |
 | Reading text size | A percentage, for example 115% |
-| Last Surah opened | A number from 1 to 114 (only the latest one, no history) |
+| Last Surah opened | A number from 1 to 114 , for "Continue reading" |
+| Favorites | The numbers of the Surahs you marked |
+| Bookmarks | The numbers of the Surahs you bookmarked |
+| Recently viewed | The numbers of the last 20 different Surahs you opened, newest first, without times |
+| Reading position | For each Surah you left part-way, the place on the page |
+| Personal notes | The text you write about a Surah |
 
-They are stored only in the app's private storage on your device: Android SharedPreferences, iOS user defaults.
+They are stored only in the app's private storage on your device, not encrypted by the app itself: Android SharedPreferences, iOS user defaults.
 - **Android:** they are not included in Google backup or device-to-device transfer.
 - **iOS:** like other app settings, they may be included in your own iCloud or computer backup of the device.
 
 What you type in Search is kept only while the Search screen is open. It is never saved. Searching the teachings happens on the device, in the app's own content.
 
+Notes are your own words. Do not write passwords or other secrets in them. If you uninstall the app or clear its storage, they are gone: there is no copy elsewhere (except your own iOS backup, above).
+
 ## Transmission and third parties
+
+- **Share Surah** happens only when you choose it: the app hands the text you selected (never your notes) to your device's own share screen, and you pick the app that receives it. That app's privacy policy then applies. Where no share screen exists, the text is copied to the clipboard.
 
 - The Android and iOS apps contain no code that sends data over the internet. The release Android app does not request internet access.
 - There is no analytics, advertising, tracking, crash reporting or other third-party service in the app.
@@ -37,7 +46,9 @@ The app requests **no** device permissions: no camera, microphone, location, con
 
 ## How to clear your data
 
-- **Settings → Reset settings** restores appearance and text size to their defaults. Your language and the last Surah opened are kept.
+- **Settings → Reset settings** restores appearance and text size to their defaults. Your language, lists, notes and reading progress are kept.
+- **Settings → Reset reading progress** forgets the last Surah opened and your place in every Surah.
+- **My library** lets you remove a favorite or bookmark and clear the recently viewed list. A note is deleted from its own screen.
 - To remove everything:
   - **Android:** Settings → Apps → Hanuunka Quraanka → Storage → Clear storage, or uninstall the app.
   - **iOS:** delete the app.

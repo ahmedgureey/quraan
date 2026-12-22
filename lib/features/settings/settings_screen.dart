@@ -18,6 +18,7 @@ import '../../core/widgets/settings_row.dart';
 import '../../core/widgets/text_size_control.dart';
 import '../../core/widgets/theme_mode_selector.dart';
 import '../about/about_screen.dart';
+import '../library/user_data_messages.dart';
 
 /// Settings (SCREEN_FLOW.md §2.6): language, appearance, reading size and
 /// app information. Every change applies immediately and is saved locally.
@@ -107,6 +108,31 @@ class SettingsScreen extends StatelessWidget {
                           if (confirmed) {
                             unawaited(controller.resetToDefaults());
                           }
+                        },
+                      ),
+
+                      SettingsRow(
+                        key: const ValueKey('settings-reset-progress'),
+                        icon: AppIcons.recent,
+                        title: l10n.resetProgress,
+                        onTap: () async {
+                          final userData = AppScope.of(context).userData;
+                          final confirmed = await showAppConfirmDialog(
+                            context,
+                            title: l10n.resetProgress,
+                            message: l10n.resetProgressMessage,
+                            confirmLabel: l10n.resetAction,
+                          );
+                          if (!confirmed || !context.mounted) return;
+                          unawaited(
+                            reportIfNotSaved(
+                              context,
+                              Future.wait([
+                                controller.clearLastRead(),
+                                userData.clearPositions(),
+                              ]).then((saved) => saved.every((s) => s)),
+                            ),
+                          );
                         },
                       ),
 
