@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 20 (performance) complete; awaiting owner approval. Phase 21 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md); Phase 18 covered responsive layout and accessibility (ACCESSIBILITY_AUDIT_REPORT.md); Phase 19 audited and tested offline operation (OFFLINE_AUDIT_REPORT.md); Phase 20 optimised theme rebuilds and Surah Details rendering (PERFORMANCE_OPTIMIZATION_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 21 (security and privacy audit) complete; awaiting owner approval. Phase 22 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md); Phase 18 covered responsive layout and accessibility (ACCESSIBILITY_AUDIT_REPORT.md); Phase 19 audited and tested offline operation (OFFLINE_AUDIT_REPORT.md); Phase 20 optimised theme rebuilds and Surah Details rendering (PERFORMANCE_OPTIMIZATION_REPORT.md); Phase 21 audited security and privacy (SECURITY_REPORT.md, PRIVACY_POLICY.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -153,7 +153,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 | ID | Type | Description | Mitigation |
 |----|------|-------------|-----------|
 | B-01 | Blocker | No qualified Tafsir reviewer and bilingual (so/en) reviewers identified. Content cannot be approved, so no production release. | Owner to recruit; start with a pilot of short Surahs |
-| B-02 | Blocker (release) | Package ID and app name not decided (D-01, D-12) | Decide before Phase 7; ideally Phase 2 |
+| B-02 | Blocker (release) | Package ID and app name not decided (D-01, D-12); release is signed with the debug key (Phase 21, SECURITY_REPORT.md S2) | Decide the ID and name; create an upload keystore outside the repo |
 | B-03 | Blocker (release) | Exact Tafsir editions not identified, so page references and the About screen can't be completed | Owner selects editions |
 | R-01 | Risk | Scholarly disagreement on the "most important" selection or explicit/derived classification | Style guide + scholar has final say; document criteria |
 | R-02 | Risk | Translation drift: Somali/English meaning diverges from the Arabic master | Bilingual review stage; glossary; W05 warning |
@@ -282,4 +282,11 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - `AppTheme.light/dark` are cached; never build `ThemeData` elsewhere per build (an unequal theme animates the whole app).
 - Long pages are a `ListView` of separate blocks, never one big `Column` inside a list. Tests reach content below the fold with `scrollTo` (`test/helpers/test_app.dart`).
 - Measure before optimizing: `tool/perf/benchmark.dart` for the data layer; `test/widget/performance_test.dart` guards the theme cache, lazy lists and leaks.
-- Do not start Phase 21 before the owner approves it.
+
+## 27. Security and privacy rules (Phase 21)
+
+- Release Android requests **no** permission; only the launcher activity is exported; no deep links. iOS has no usage descriptions, URL schemes or entitlements. Guarded by `test/unit/security_guard_test.dart`.
+- Backup is off on Android (`allowBackup="false"` + `res/xml/data_extraction_rules.xml`). Keep PRIVACY_POLICY.md and the About text true when anything about stored data changes.
+- Only the three `PrefKeys` are stored. No logging in `lib/`; technical error details only under `kDebugMode`.
+- Never commit signing material; release still uses the debug key (SECURITY_REPORT.md S2) until the owner provides an upload keystore.
+- Do not start Phase 22 before the owner approves it.

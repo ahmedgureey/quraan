@@ -315,7 +315,14 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Leak tracker: 0 leaks over a full journey.
 - **Not done:** device profiling (DevTools), startup time, release APK size.
 
-## Phase 21 — NOT authorized (requires owner approval)
+## Phase 21 — Security & Privacy Audit ✅ done (2026-12-22)
+
+**Actual status:** see SECURITY_REPORT.md, PRIVACY_AUDIT_REPORT.md, PERMISSIONS_AUDIT_REPORT.md, DEPENDENCY_SECURITY_REPORT.md and PRIVACY_POLICY.md.
+- Verified: no network code, analytics or tracking; no release permissions; one exported component; no secrets; 0 OSV vulnerabilities in 47 hosted packages.
+- Fixed: Android backup and device transfer turned off (settings stay on the device).
+- **Open (owner):** release signed with the debug key (S2); package ID and app name (S3). Not done: release binary scan, Gradle/iOS dependency scans, device testing.
+
+## Phase 22 — NOT authorized (requires owner approval)
 
 ### Phase 5b — Full Search (teaching text; Surah search done in Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.
