@@ -2,13 +2,14 @@ import 'dart:async';
 import 'dart:collection';
 
 import '../../core/constants/app_language.dart';
-import '../../core/utils/text_normalizer.dart';
 import '../content_exception.dart';
 import '../models/content_metadata.dart';
 import '../models/surah.dart';
 import '../models/surah_summary.dart';
 import '../models/verification.dart';
 import '../services/local_json_service.dart';
+
+export 'surah_search_index.dart';
 
 /// The only way screens get content. Screens never read or parse JSON.
 abstract interface class SurahRepository {
@@ -153,80 +154,3 @@ class JsonSurahRepository implements SurahRepository {
     }
   }
 }
-
-/// In-memory search over the 114 index entries (Surah numbers and names in
-/// so/ar/en). Names are normalised once when the index is built, so a
-/// keystroke only compares short strings; no JSON is read while searching.
-///
-/// Matching (all offline):
-/// - a number matches that Surah exactly (Western or Arabic-Indic digits);
-/// - otherwise the query matches any name as a substring after
-///   [normalizeForSearch] (case, spaces, hyphens, apostrophes, Arabic
-///   diacritics and letter variants ignored), or after [looseLatinKey]
-///   (Somali and English spellings: "Cimraan" / "Imran", "Faatixa" / "Fatiha").
-///
-/// Ranking: exact number, then names that start with the query (also after
-/// the article al-/ال), then other matches; ties stay in Quran order.
-final class SurahSearchIndex {
-  SurahSearchIndex(List<SurahSummary> surahs)
-    : _entries = [
-        for (final s in surahs)
-          (
-            surah: s,
-            keys: [
-              for (final n in s.names.present) ...{
-                normalizeForSearch(n),
-                looseLatinKey(normalizeForSearch(n)),
-              },
-            ],
-          ),
-      ];
-
-  final List<({SurahSummary surah, List<String> keys})> _entries;
-
-  List<SurahSummary> search(String query) {
-    final q = normalizeForSearch(query);
-    if (q.isEmpty) return const [];
-    final number = int.tryParse(q);
-    if (number != null) {
-      return [
-        for (final e in _entries)
-          if (e.surah.number == number) e.surah,
-      ];
-    }
-    final loose = looseLatinKey(q);
-    final ranked = <(int, SurahSummary)>[];
-    for (final e in _entries) {
-      int? rank;
-      for (final key in e.keys) {
-        final needle = key.contains(q)
-            ? q
-            : (key.contains(loose) ? loose : null);
-        if (needle == null) continue;
-        final r = _startsWith(key, needle) ? 0 : 1;
-        if (rank == null || r < rank) rank = r;
-      }
-      if (rank != null) ranked.add((rank, e.surah));
-    }
-    // List.sort is not stable: compare by number on ties.
-    ranked.sort(
-      (a, b) => a.$1 != b.$1 ? a.$1 - b.$1 : a.$2.number - b.$2.number,
-    );
-    return [for (final (_, s) in ranked) s];
-  }
-
-  static bool _startsWith(String key, String needle) =>
-      key.startsWith(needle) || (_hasArticle(key) && key.startsWith(needle, 2));
-
-  /// al-/ال, or the assimilated Latin forms an-, at-, as-, ad-, ar- …
-  /// (normalised "annisa": "a" followed by a doubled consonant).
-  static bool _hasArticle(String key) =>
-      key.startsWith('al') ||
-      key.startsWith('ال') ||
-      (key.length > 3 && key[0] == 'a' && key[1] == key[2] && key[1] != 'a');
-}
-
-/// One-off search (builds a temporary index). Screens keep a
-/// [SurahSearchIndex] instead.
-List<SurahSummary> searchSurahs(List<SurahSummary> surahs, String query) =>
-    SurahSearchIndex(surahs).search(query);

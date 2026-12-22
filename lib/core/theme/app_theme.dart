@@ -8,11 +8,21 @@ import 'app_typography.dart';
 /// Builds the Material 3 themes from design tokens (see DESIGN_SYSTEM.md).
 /// Themes depend on the language because Arabic uses different fonts.
 abstract final class AppTheme {
+  // Built once per language and brightness (6 at most), then reused.
+  // A new but identical ThemeData does not compare equal, so MaterialApp's
+  // AnimatedTheme would animate a "change" and rebuild the whole app for
+  // ~40 frames on every settings change, even a text-size step
+  // (PERFORMANCE_AUDIT_REPORT.md P1).
+  static final Map<(Brightness, AppLanguage), ThemeData> _cache = {};
+
   static ThemeData light(AppLanguage language) =>
-      _build(Brightness.light, language);
+      _cache[(Brightness.light, language)] ??= _build(
+        Brightness.light,
+        language,
+      );
 
   static ThemeData dark(AppLanguage language) =>
-      _build(Brightness.dark, language);
+      _cache[(Brightness.dark, language)] ??= _build(Brightness.dark, language);
 
   static ThemeData _build(Brightness brightness, AppLanguage language) {
     final isLight = brightness == Brightness.light;

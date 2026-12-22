@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 19 (offline testing) complete; awaiting owner approval. Phase 20 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md); Phase 18 covered responsive layout and accessibility (ACCESSIBILITY_AUDIT_REPORT.md); Phase 19 audited and tested offline operation (OFFLINE_AUDIT_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 20 (performance) complete; awaiting owner approval. Phase 21 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md); Phase 18 covered responsive layout and accessibility (ACCESSIBILITY_AUDIT_REPORT.md); Phase 19 audited and tested offline operation (OFFLINE_AUDIT_REPORT.md); Phase 20 optimised theme rebuilds and Surah Details rendering (PERFORMANCE_OPTIMIZATION_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -73,7 +73,7 @@ Layer rules:
 - `data/` never builds widgets. It may import `foundation.dart` and `services.dart`, and `material.dart` only for value types such as `ThemeMode`.
 - Asset loading uses `LocalJsonService`: `bundle.load` + `utf8.decode` (not `loadString`, which moves strings over 50 KB to an isolate and hangs widget tests; found in Phase 9 with the 65 KB Al-Baqarah file). `JsonSurahRepository` caches the index and up to 8 parsed Surahs (LRU).
 - Business logic lives in controllers/repositories, not in `build()` methods.
-- Surah files are parsed on the main isolate (largest is ~76 KB, `002.json`). Move parsing to an isolate (`Isolate.run`) only if real files exceed ~200 KB.
+- Surah files are parsed on the main isolate (largest is ~76 KB, `002.json`, about 1.3 ms in AOT; Phase 20). Move parsing to an isolate (`Isolate.run`) only if real files exceed ~200 KB.
 
 ## 4. Dependencies
 
@@ -276,4 +276,10 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - `INTERNET` stays in the debug and profile Android manifests only. No cleartext, network-security config or network-state permission; no iOS ATS keys, entitlements or background modes (guarded).
 - New features must pass `test/widget/offline_mode_test.dart` (HTTP, sockets and DNS blocked). Add the feature to its journey.
 - The web build uses Flutter's CDN (OFFLINE_AUDIT_REPORT.md W1); web is not a supported target.
-- Do not start Phase 20 before the owner approves it.
+
+## 26. Performance rules (Phase 20)
+
+- `AppTheme.light/dark` are cached; never build `ThemeData` elsewhere per build (an unequal theme animates the whole app).
+- Long pages are a `ListView` of separate blocks, never one big `Column` inside a list. Tests reach content below the fold with `scrollTo` (`test/helpers/test_app.dart`).
+- Measure before optimizing: `tool/perf/benchmark.dart` for the data layer; `test/widget/performance_test.dart` guards the theme cache, lazy lists and leaks.
+- Do not start Phase 21 before the owner approves it.

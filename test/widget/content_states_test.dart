@@ -21,8 +21,9 @@ void main() {
     expect(find.text('الفاتحة'), findsOneWidget);
     await openSurah(tester, 2);
     // Pilot draft (Phase 9) from assets/data/surahs/002.json.
-    expect(find.text('Worshipping Allah alone'), findsOneWidget);
     expect(find.textContaining('DRAFT, IN PREPARATION'), findsOneWidget);
+    await scrollTo(tester, find.text('Worshipping Allah alone'));
+    expect(find.text('Worshipping Allah alone'), findsOneWidget);
     expect(find.textContaining('PLACEHOLDER'), findsNothing);
   });
 

@@ -106,14 +106,21 @@ Future<void> switchLanguageOnSurah(WidgetTester tester, int number) async {
     await settle(tester);
     final details = find.byType(SurahDetailsScreen);
     expect(details, findsOneWidget);
-    expect(
-      find.byWidgetPredicate(
-        (w) => w is SurahNumberBadge && w.number == number,
-      ),
-      findsWidgets,
+    // Back to the top (the previous round scrolled to a teaching).
+    final badge = find.byWidgetPredicate(
+      (w) => w is SurahNumberBadge && w.number == number,
     );
+    await tester.scrollUntilVisible(
+      badge,
+      -300,
+      maxScrolls: 400,
+      scrollable: find.byType(Scrollable).first,
+    );
+    expect(badge, findsWidgets);
     expect(Directionality.of(tester.element(details)), _direction(language));
     final title = file.commands.first.title;
+    // Details builds blocks lazily: bring the first teaching on screen.
+    await scrollTo(tester, find.text(title.of(language)!));
     expect(
       find.text(title.of(language)!, skipOffstage: false),
       findsOneWidget,

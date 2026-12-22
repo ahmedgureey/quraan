@@ -150,105 +150,100 @@ class _DetailsView extends StatelessWidget {
       title: name,
       body: SafeArea(
         top: false,
+        // One list item per block (header, overview, each teaching …), so
+        // only what is on screen is built and laid out: a long Surah no
+        // longer builds all its teachings in the first frame
+        // (PERFORMANCE_AUDIT_REPORT.md P2).
         child: ListView(
           padding: const EdgeInsetsDirectional.only(
             top: AppSpacing.lg,
             bottom: AppSpacing.xxl,
           ),
           children: [
-            ReadableWidth(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  // The reading text size applies to the content only.
-                  ReadingTextScale(
-                    key: const ValueKey('reading-content'),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        _Header(
-                          surah: surah,
-                          summary: summary,
-                          name: name,
-                          showArabic: language != AppLanguage.ar,
-                        ),
-                        if (notice != null) ...[
-                          const SizedBox(height: AppSpacing.lg),
-                          ContentNotice(
-                            key: const ValueKey('content-status-notice'),
-                            message: notice,
-                          ),
-                        ],
-                        const SizedBox(height: AppSpacing.xl),
-
-                        // 1 — General overview
-                        SectionHeader(
-                          key: const ValueKey('section-overview'),
-                          icon: AppIcons.overview,
-                          title: l10n.sectionOverview,
-                        ),
-                        if (pending)
-                          _Notice(l10n.contentInPreparation)
-                        else if (overviewText == null)
-                          _Notice(l10n.translationUnavailable)
-                        else
-                          ReadingBlock(
-                            paragraphs: overviewText.split('\n\n'),
-                            footer: surah.overview.references.isEmpty
-                                ? null
-                                : SourcesDisclosure(
-                                    sources: sourceLabels(
-                                      surah.overview.references,
-                                    ),
-                                  ),
-                          ),
-                        const _SectionDivider(),
-
-                        // 2 — Commands and guidance
-                        _TeachingSection(
-                          sectionKey: const ValueKey('section-commands'),
-                          icon: AppIcons.commands,
-                          title: l10n.sectionCommands,
-                          items: surah.commands,
-                          pending: pending,
-                          reviewedEmpty: surah.reviewedEmptySections.contains(
-                            'commands',
-                          ),
-                          language: language,
-                          languageApproved: approved,
-                          sourceLabels: sourceLabels,
-                        ),
-                        const _SectionDivider(),
-
-                        // 3 — Prohibitions and warnings
-                        _TeachingSection(
-                          sectionKey: const ValueKey('section-prohibitions'),
-                          icon: AppIcons.prohibitions,
-                          title: l10n.sectionProhibitions,
-                          items: surah.prohibitions,
-                          pending: pending,
-                          reviewedEmpty: surah.reviewedEmptySections.contains(
-                            'prohibitions',
-                          ),
-                          language: language,
-                          languageApproved: approved,
-                          sourceLabels: sourceLabels,
-                        ),
-                      ],
-                    ),
-                  ),
-
-                  if (previous != null || next != null) ...[
-                    const _SectionDivider(),
-                    _PrevNext(
-                      previous: previous,
-                      next: next,
-                      language: language,
-                    ),
-                  ],
-                ],
+            for (final (i, block) in [
+              _Header(
+                surah: surah,
+                summary: summary,
+                name: name,
+                showArabic: language != AppLanguage.ar,
               ),
-            ),
+              if (notice != null) ...[
+                const SizedBox(height: AppSpacing.lg),
+                ContentNotice(
+                  key: const ValueKey('content-status-notice'),
+                  message: notice,
+                ),
+              ],
+              const SizedBox(height: AppSpacing.xl),
+
+              // 1 — General overview
+              SectionHeader(
+                key: const ValueKey('section-overview'),
+                icon: AppIcons.overview,
+                title: l10n.sectionOverview,
+              ),
+              if (pending)
+                _Notice(l10n.contentInPreparation)
+              else if (overviewText == null)
+                _Notice(l10n.translationUnavailable)
+              else
+                ReadingBlock(
+                  paragraphs: overviewText.split('\n\n'),
+                  footer: surah.overview.references.isEmpty
+                      ? null
+                      : SourcesDisclosure(
+                          sources: sourceLabels(surah.overview.references),
+                        ),
+                ),
+              const _SectionDivider(),
+
+              // 2 — Commands and guidance
+              ..._TeachingSection(
+                sectionKey: const ValueKey('section-commands'),
+                icon: AppIcons.commands,
+                title: l10n.sectionCommands,
+                items: surah.commands,
+                pending: pending,
+                reviewedEmpty: surah.reviewedEmptySections.contains('commands'),
+                language: language,
+                languageApproved: approved,
+                sourceLabels: sourceLabels,
+              ).blocks(l10n),
+              const _SectionDivider(),
+
+              // 3 — Prohibitions and warnings
+              ..._TeachingSection(
+                sectionKey: const ValueKey('section-prohibitions'),
+                icon: AppIcons.prohibitions,
+                title: l10n.sectionProhibitions,
+                items: surah.prohibitions,
+                pending: pending,
+                reviewedEmpty: surah.reviewedEmptySections.contains(
+                  'prohibitions',
+                ),
+                language: language,
+                languageApproved: approved,
+                sourceLabels: sourceLabels,
+              ).blocks(l10n),
+            ].indexed)
+              ReadableWidth(
+                // The reading text size applies to the content only.
+                child: ReadingTextScale(
+                  key: i == 0 ? const ValueKey('reading-content') : null,
+                  child: block,
+                ),
+              ),
+
+            if (previous != null || next != null) ...[
+              const ReadableWidth(child: _SectionDivider()),
+              ReadableWidth(
+                child: _PrevNext(
+                  previous: previous,
+                  next: next,
+                  language: language,
+                ),
+              ),
+            ],
           ],
         ),
       ),
@@ -356,7 +351,9 @@ class _Header extends StatelessWidget {
   }
 }
 
-class _TeachingSection extends StatelessWidget {
+/// Builds a teaching section as separate list blocks (heading, then each
+/// teaching or a notice), so the page list can build them lazily.
+class _TeachingSection {
   const _TeachingSection({
     required this.sectionKey,
     required this.icon,
@@ -387,29 +384,24 @@ class _TeachingSection extends StatelessWidget {
   /// empty section without this flag is unfinished, not "none".
   final bool reviewedEmpty;
 
-  @override
-  Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
+  List<Widget> blocks(AppLocalizations l10n) {
     final unfinished = pending || (items.isEmpty && !reviewedEmpty);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        SectionHeader(
-          key: sectionKey,
-          icon: icon,
-          title: title,
-          countLabel: unfinished ? null : l10n.itemCount(items.length),
-        ),
-        if (unfinished)
-          _Notice(l10n.contentInPreparation)
-        else if (!languageApproved && items.isNotEmpty)
-          _Notice(l10n.translationUnavailable)
-        else if (items.isEmpty)
-          _Notice(l10n.emptySection)
-        else
-          for (final (i, t) in items.indexed) _teaching(l10n, i, t),
-      ],
-    );
+    return [
+      SectionHeader(
+        key: sectionKey,
+        icon: icon,
+        title: title,
+        countLabel: unfinished ? null : l10n.itemCount(items.length),
+      ),
+      if (unfinished)
+        _Notice(l10n.contentInPreparation)
+      else if (!languageApproved && items.isNotEmpty)
+        _Notice(l10n.translationUnavailable)
+      else if (items.isEmpty)
+        _Notice(l10n.emptySection)
+      else
+        for (final (i, t) in items.indexed) _teaching(l10n, i, t),
+    ];
   }
 
   Widget _teaching(AppLocalizations l10n, int i, Teaching t) {

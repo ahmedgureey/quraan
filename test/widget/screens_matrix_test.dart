@@ -29,10 +29,7 @@ void main() {
     // Details: the longest sample (all 10 + 10 items, long overview).
     await tapListRow(tester, 'surah-2');
     await tester.pumpAndSettle();
-    await tester.scrollUntilVisible(
-      find.byKey(const ValueKey('section-prohibitions')),
-      400,
-    );
+    await scrollTo(tester, find.byKey(const ValueKey('section-prohibitions')));
     check('details (long)');
     await tapBack(tester);
     await tester.pumpAndSettle();

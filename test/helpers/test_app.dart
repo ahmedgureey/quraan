@@ -90,6 +90,19 @@ Future<void> tapBack(WidgetTester tester) async {
   await tester.tap(find.byType(BackButton));
 }
 
+/// Scrolls the current page until [finder] is built and on screen. Surah
+/// Details builds its blocks lazily (Phase 20), so anything below the
+/// first screen exists only after scrolling to it.
+Future<void> scrollTo(WidgetTester tester, Finder finder) async {
+  await tester.scrollUntilVisible(
+    finder,
+    300,
+    maxScrolls: 400,
+    scrollable: find.byType(Scrollable).first,
+  );
+  await tester.pumpAndSettle();
+}
+
 /// Opens Surah [number] from the list and waits for it to load.
 Future<void> openSurah(WidgetTester tester, int number) async {
   await tapListRow(tester, 'surah-$number');

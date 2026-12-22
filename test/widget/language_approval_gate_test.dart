@@ -1,3 +1,4 @@
+import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/widgets/state_views.dart';
@@ -52,6 +53,9 @@ void main() {
     await launchApp(
       tester,
       prefs: {PrefKeys.languageCode: lang},
+      // Tall enough that the whole (short) test Surah is built at once:
+      // Details builds its blocks lazily.
+      size: const Size(393, 3000),
       allowsUnverified: dev,
       repository: repo(partlyApproved(), dev: dev),
     );

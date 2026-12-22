@@ -33,6 +33,7 @@ void main() {
     ) async {
       await launchApp(tester, prefs: prefs(lang.code));
       await openSurah(tester, 1);
+      await scrollTo(tester, find.byType(TeachingItem));
       final item = find.byType(TeachingItem).first;
       await tester.ensureVisible(item);
       await tester.pumpAndSettle();

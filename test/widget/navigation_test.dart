@@ -48,7 +48,13 @@ void main() {
       );
       expect(find.byKey(ValueKey('section-$key')), findsOneWidget);
     }
-    expect(find.textContaining('3 items'), findsOneWidget); // prohibitions
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('section-prohibitions')),
+        matching: find.textContaining('3 items'),
+      ),
+      findsOneWidget,
+    );
   });
 
   testWidgets('a short Surah shows its few items without padding', (
@@ -59,11 +65,9 @@ void main() {
     await launchApp(tester, prefs: _en);
     await tapListRow(tester, 'surah-103');
     await tester.pumpAndSettle();
+    await scrollTo(tester, find.byKey(const ValueKey('section-commands')));
     expect(find.textContaining('4 items'), findsOneWidget);
-    await tester.scrollUntilVisible(
-      find.byKey(const ValueKey('section-prohibitions')),
-      200,
-    );
+    await scrollTo(tester, find.byKey(const ValueKey('section-prohibitions')));
     expect(find.textContaining('1 item'), findsWidgets);
     expect(find.text('In preparation'), findsNothing);
   });

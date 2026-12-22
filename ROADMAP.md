@@ -307,7 +307,15 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Finding: the web build (not a target) loads CanvasKit and Roboto from Google's CDN.
 - **Not done:** device or emulator with networking off; real restart and reboot; rebuilt release manifest.
 
-## Phase 20 — NOT authorized (requires owner approval)
+## Phase 20 — Performance Optimization ✅ done (2026-12-22)
+
+**Actual status:** see PERFORMANCE_AUDIT_REPORT.md, PERFORMANCE_OPTIMIZATION_REPORT.md, MEMORY_USAGE_REPORT.md and PERFORMANCE_TEST_REPORT.md.
+- Measured: data layer (AOT) is far below a frame (index 0.6 ms, largest Surah 1.3 ms, a search 0.03 ms), so it is unchanged.
+- Fixed: theme rebuilt per settings change (text-size step 11,888 → 475 widget rebuilds); Surah Details built all teachings at once (Al-Baqarah slowest frame 210–240 → 40–59 ms, debug).
+- Leak tracker: 0 leaks over a full journey.
+- **Not done:** device profiling (DevTools), startup time, release APK size.
+
+## Phase 21 — NOT authorized (requires owner approval)
 
 ### Phase 5b — Full Search (teaching text; Surah search done in Phase 15)
 **Depends on:** P5 data layer (teaching-text index). Basic name/number search already exists from P4.

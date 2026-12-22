@@ -110,10 +110,7 @@ void main() {
             expect(t.takeException(), isNull, reason: '$name $s');
         check('list');
         await openSurah(t, 2);
-        await t.scrollUntilVisible(
-          find.byKey(const ValueKey('surah-next')),
-          400,
-        );
+        await scrollTo(t, find.byKey(const ValueKey('surah-next')));
         check('details');
         await tapBack(t);
         await t.pumpAndSettle();
@@ -144,6 +141,7 @@ void main() {
     await launchApp(t, size: const Size(1280, 800), prefs: prefs('en'));
     expect(t.getSize(find.byKey(const ValueKey('surah-1'))).width, 640);
     await openSurah(t, 1);
+    await scrollTo(t, find.byType(TeachingItem));
     final item = find.byType(TeachingItem).first;
     await t.ensureVisible(item);
     expect(t.getSize(item).width, lessThanOrEqualTo(640));
@@ -226,6 +224,7 @@ void main() {
 
     // Each teaching is one node; "Show references" is a separate button,
     // so the teaching itself is not announced as a button.
+    await scrollTo(t, find.byType(TeachingItem));
     final item = find.byType(TeachingItem).first;
     await t.ensureVisible(item);
     await t.pumpAndSettle();

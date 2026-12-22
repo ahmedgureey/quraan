@@ -13,6 +13,9 @@ void main() {
   ) async {
     await launchApp(tester, prefs: _en);
     await openSurah(tester, 103);
+    final firstTeaching = find.byKey(const ValueKey('section-commands'));
+    await scrollTo(tester, firstTeaching);
+    await scrollTo(tester, find.text('1.'));
     final toggle = find.text('Show references').at(1); // first teaching
     await tester.ensureVisible(toggle);
     await tester.pumpAndSettle();
@@ -28,8 +31,16 @@ void main() {
   ) async {
     await launchApp(tester, prefs: _en);
     await openSurah(tester, 2);
-    expect(find.textContaining('10 items'), findsNWidgets(2)); // both sections
-    await tester.scrollUntilVisible(find.text('Do not conceal testimony'), 400);
+    for (final s in ['commands', 'prohibitions']) {
+      final header = find.byKey(ValueKey('section-$s'));
+      await scrollTo(tester, header);
+      expect(
+        find.descendant(of: header, matching: find.textContaining('10 items')),
+        findsOneWidget,
+        reason: s,
+      );
+    }
+    await scrollTo(tester, find.text('Do not conceal testimony'));
     expect(find.text('Do not conceal testimony'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
@@ -43,8 +54,7 @@ void main() {
       await launchApp(tester, prefs: _en, size: kIphoneSe);
       await openSurah(tester, 2);
       final next = find.byKey(const ValueKey('surah-next'));
-      await tester.scrollUntilVisible(next, 400);
-      await tester.pumpAndSettle();
+      await scrollTo(tester, next);
       final prev = tester.getRect(find.byKey(const ValueKey('surah-previous')));
       final nxt = tester.getRect(next);
       expect(nxt.top > prev.bottom, stacked);
