@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 21 (security and privacy audit) complete; awaiting owner approval. Phase 22 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md); Phase 18 covered responsive layout and accessibility (ACCESSIBILITY_AUDIT_REPORT.md); Phase 19 audited and tested offline operation (OFFLINE_AUDIT_REPORT.md); Phase 20 optimised theme rebuilds and Surah Details rendering (PERFORMANCE_OPTIMIZATION_REPORT.md); Phase 21 audited security and privacy (SECURITY_REPORT.md, PRIVACY_POLICY.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 22 (complete testing and bug fixing) complete; awaiting owner approval. Phase 23 NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md); Phase 18 covered responsive layout and accessibility (ACCESSIBILITY_AUDIT_REPORT.md); Phase 19 audited and tested offline operation (OFFLINE_AUDIT_REPORT.md); Phase 20 optimised theme rebuilds and Surah Details rendering (PERFORMANCE_OPTIMIZATION_REPORT.md); Phase 21 audited security and privacy (SECURITY_REPORT.md, PRIVACY_POLICY.md); Phase 22 tested the whole app and fixed 4 bugs (TEST_REPORT.md, BUG_TRACKING_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -247,7 +247,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 
 ## 21. Search and navigation rules (Phase 15)
 
-- Surah search is `SurahSearchIndex` (`lib/data/repositories/surah_repository.dart`): built once from the cached index, matching numbers and so/ar/en names through `normalizeForSearch` and `looseLatinKey` (`lib/core/utils/text_normalizer.dart`). Never read Surah files while searching.
+- Surah search is `SurahSearchIndex` (`lib/data/repositories/surah_search_index.dart`, re-exported by `surah_repository.dart`): built once from the cached index, matching numbers and so/ar/en names through `normalizeForSearch` and `looseLatinKey` (`lib/core/utils/text_normalizer.dart`). Never read Surah files while searching.
 - Open a Surah from a list with `openSurah(context, number)` (`lib/app/routes.dart`); prev/next keeps `pushReplacementNamed`.
 - Teaching-text search (SCREEN_FLOW.md §2.5) is not built; never let UI text promise it until it is.
 
@@ -289,4 +289,10 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Backup is off on Android (`allowBackup="false"` + `res/xml/data_extraction_rules.xml`). Keep PRIVACY_POLICY.md and the About text true when anything about stored data changes.
 - Only the three `PrefKeys` are stored. No logging in `lib/`; technical error details only under `kDebugMode`.
 - Never commit signing material; release still uses the debug key (SECURITY_REPORT.md S2) until the owner provides an upload keystore.
-- Do not start Phase 22 before the owner approves it.
+
+## 28. Testing and bug rules (Phase 22)
+
+- Record every bug in BUG_TRACKING_REPORT.md (ID, steps, expected, actual, severity, root cause, fix, retest) and add a test that fails without the fix.
+- Search ignores a leading "Surah" word (en/so/ar) and treats only an all-digit query as a number. `LocalJsonService.loadIndex` rejects duplicate or out-of-order Surahs; keep the validator's detailed codes by not moving that check into the model.
+- The Phase 22 user journeys live in `test/widget/user_journeys_test.dart` (J1–J3) and `offline_mode_test.dart` (J4–J5). `integration_test/` has never run on a device; say so until it has.
+- Do not start Phase 23 before the owner approves it.

@@ -33,6 +33,23 @@ void main() {
       expect(s.names.of(AppLanguage.ar), 'اسم 1');
     });
 
+    test(
+      'duplicate or out-of-order index entries are rejected (BUG-03)',
+      () async {
+        final s2 = surah(number: 2, ayahCount: 286);
+        for (final entries in [
+          [s1, s1],
+          [s2, s1],
+        ]) {
+          await expectLater(
+            service({...files, 'surah_index.json': enc(index(entries))})
+                .loadIndex(),
+            throwsA(isA<ContentFormatException>()),
+          );
+        }
+      },
+    );
+
     test('missing asset → ContentNotFoundException', () async {
       final svc = service({'surah_index.json': files['surah_index.json']!});
       final idx = await svc.loadIndex();

@@ -87,4 +87,23 @@ void main() {
     expect(normalizeForSearch('المؤمنون'), normalizeForSearch('المومنون'));
     expect(looseLatinKey(normalizeForSearch('Aali-Cimraan')), 'alimran');
   });
+
+  test('a leading "Surah" word is ignored in en, so and ar (BUG-01)', () {
+    expect(numbers('Surah Yasin'), contains(36));
+    expect(numbers('surat al-baqarah').first, 2);
+    expect(numbers('Suuradda Yaasiin'), contains(36));
+    expect(numbers('سورة البقرة').first, 2);
+    expect(numbers('سُورَةُ يس'), contains(36));
+    expect(numbers('Surah 36'), [36]);
+    // The word alone is still searched as typed; nothing contains it.
+    expect(numbers('Surah'), isEmpty);
+  });
+
+  test('only digits are a Surah number (BUG-02)', () {
+    expect(numbers('2.5'), isEmpty);
+    expect(numbers('-1'), isEmpty);
+    expect(numbers(' 036 '), [36]);
+    expect(numbers('٣٦'), [36]);
+    expect(numbers('۳۶'), [36]);
+  });
 }

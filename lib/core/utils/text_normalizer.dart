@@ -20,6 +20,12 @@ String normalizeForSearch(String input) {
       buffer.writeCharCode(0x30 + rune - 0x0660);
       continue;
     }
+    // Extended Arabic-Indic digits ۰–۹ (Persian/Urdu keyboards) → 0–9
+    // (Phase 22, BUG-04).
+    if (rune >= 0x06F0 && rune <= 0x06F9) {
+      buffer.writeCharCode(0x30 + rune - 0x06F0);
+      continue;
+    }
     final mapped = switch (rune) {
       0x0623 || 0x0625 || 0x0622 || 0x0671 => 0x0627, // أ إ آ ٱ → ا
       0x0624 => 0x0648, // ؤ → و

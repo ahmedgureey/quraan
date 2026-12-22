@@ -34,9 +34,12 @@ final class SurahSearchIndex {
   final List<({SurahSummary surah, List<String> keys})> _entries;
 
   List<SurahSummary> search(String query) {
-    final q = normalizeForSearch(query);
+    final text = _withoutSurahWord(query).trim();
+    final q = normalizeForSearch(text);
     if (q.isEmpty) return const [];
-    final number = int.tryParse(q);
+    // Digits only (any digit set): "2.5" or "-1" is not a Surah number
+    // (Phase 22, BUG-02).
+    final number = _digitsOnly.hasMatch(text) ? int.tryParse(q) : null;
     if (number != null) {
       return [
         for (final e in _entries)
@@ -62,6 +65,24 @@ final class SurahSearchIndex {
       (a, b) => a.$1 != b.$1 ? a.$1 - b.$1 : a.$2.number - b.$2.number,
     );
     return [for (final (_, s) in ranked) s];
+  }
+
+  /// Loose keys of the word "Surah" in en/so/ar spellings. Users often type
+  /// "Surah Yasin" or «سورة البقرة», but no index name contains the word
+  /// (Phase 22, BUG-01). Only a leading word followed by more text is
+  /// dropped, so "Sura" alone still searches as typed.
+  static const _surahWords = {
+    'surah', 'surat', 'sura', 'suratu', 'surad', 'surada', 'suradda', //
+    'سوره', 'سورت',
+  };
+
+  static final _digitsOnly = RegExp(r'^[0-9\u0660-\u0669\u06F0-\u06F9]+$');
+
+  static String _withoutSurahWord(String query) {
+    final words = query.trim().split(RegExp(r'\s+'));
+    if (words.length < 2) return query;
+    final first = looseLatinKey(normalizeForSearch(words.first));
+    return _surahWords.contains(first) ? words.skip(1).join(' ') : query;
   }
 
   static bool _startsWith(String key, String needle) =>

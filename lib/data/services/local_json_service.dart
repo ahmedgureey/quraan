@@ -25,8 +25,22 @@ class LocalJsonService {
   Future<ContentMetadata> loadMetadata() async =>
       ContentMetadata.fromJson(await _decode(metadataFile), metadataFile);
 
-  Future<SurahIndex> loadIndex() async =>
-      SurahIndex.fromJson(await _decode(indexFile), indexFile);
+  Future<SurahIndex> loadIndex() async {
+    final index = SurahIndex.fromJson(await _decode(indexFile), indexFile);
+    // The validator reports this at build time; the app checks it too, so a
+    // damaged index fails clearly instead of listing a Surah twice
+    // (Phase 22, BUG-03).
+    final surahs = index.surahs;
+    for (var i = 1; i < surahs.length; i++) {
+      if (surahs[i].number <= surahs[i - 1].number) {
+        throw ContentFormatException(
+          'Surah ${surahs[i].number} is duplicated or out of order',
+          path: indexFile,
+        );
+      }
+    }
+    return index;
+  }
 
   /// Loads one Surah file using the path from its index entry.
   Future<Surah> loadSurah(SurahSummary entry) async {
