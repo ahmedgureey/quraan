@@ -3,22 +3,26 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../app/content_error_message.dart';
 import '../../app/routes.dart';
+import '../../core/constants/app_constants.dart';
 import '../../core/localization/app_locales.dart';
 import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/utils/text_normalizer.dart';
 import '../../core/widgets/app_search_field.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/state_views.dart';
 import '../../core/widgets/surah_list_item.dart';
+import '../../data/models/surah_summary.dart';
 import '../../data/repositories/surah_repository.dart';
 import '../surah_list/surah_formatting.dart';
 
-/// Search by Surah number or name in so/ar/en (SCREEN_FLOW.md §2.5), over
-/// the in-memory index built once from surah_index.json (offline). Results
-/// update on every keystroke; the query stays when returning from a Surah.
+/// Search (SCREEN_FLOW.md §2.5): Surahs by number or name in so/ar/en, and
+/// the overviews and teachings by their text in the current language. All
+/// offline and in memory. Results update on every keystroke; the query stays
+/// when returning from a Surah.
 class SearchScreen extends StatefulWidget {
   const SearchScreen({super.key});
 
@@ -28,14 +32,22 @@ class SearchScreen extends StatefulWidget {
 
 class _SearchScreenState extends State<SearchScreen> {
   Future<SurahSearchIndex>? _index;
+
+  /// Built in the background on open, so name search never waits for it.
+  Future<TeachingSearchIndex>? _teachings;
+  AppLanguage? _teachingsLanguage;
   String _query = '';
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    _index ??= AppScope.of(context).surahRepository
-        .listSurahs()
-        .then(SurahSearchIndex.new);
+    final repository = AppScope.of(context).surahRepository;
+    _index ??= repository.listSurahs().then(SurahSearchIndex.new);
+    final language = AppLocales.of(context);
+    if (_teachingsLanguage != language) {
+      _teachingsLanguage = language;
+      _teachings = repository.teachingSearchIndex(language);
+    }
   }
 
   @override
@@ -71,13 +83,21 @@ class _SearchScreenState extends State<SearchScreen> {
                       ),
                       onRetry: () => setState(() {
                         _index = null;
+                        _teachingsLanguage = null;
                         didChangeDependencies();
                       }),
                     );
                   }
                   final index = snapshot.data;
                   if (index == null) return const LoadingView();
-                  return _Results(query: _query, index: index);
+                  return FutureBuilder<TeachingSearchIndex>(
+                    future: _teachings,
+                    builder: (context, teachings) => _Results(
+                      query: _query,
+                      index: index,
+                      teachings: teachings,
+                    ),
+                  );
                 },
               ),
             ),
@@ -88,45 +108,92 @@ class _SearchScreenState extends State<SearchScreen> {
   }
 }
 
+/// One row of the results list.
+sealed class _Row {
+  const _Row();
+}
+
+final class _Heading extends _Row {
+  const _Heading(this.text);
+  final String text;
+}
+
+final class _SurahRow extends _Row {
+  const _SurahRow(this.surah);
+  final SurahSummary surah;
+}
+
+final class _TeachingRow extends _Row {
+  const _TeachingRow(this.hit);
+  final TeachingHit hit;
+}
+
+final class _Status extends _Row {
+  const _Status({required this.loading});
+  final bool loading;
+}
+
 class _Results extends StatelessWidget {
-  const _Results({required this.query, required this.index});
+  const _Results({
+    required this.query,
+    required this.index,
+    required this.teachings,
+  });
 
   final String query;
   final SurahSearchIndex index;
+  final AsyncSnapshot<TeachingSearchIndex> teachings;
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    if (query.trim().isEmpty) {
+    final trimmed = query.trim();
+    if (trimmed.isEmpty) {
       return EmptyView(
         icon: AppIcons.search,
         title: l10n.searchInitialTitle,
         message: l10n.searchInitialMessage,
       );
     }
-    final results = index.search(query);
-    if (results.isEmpty) {
+    final surahs = index.search(trimmed);
+    final textIndex = teachings.data;
+    final hits = textIndex?.search(trimmed) ?? const <TeachingHit>[];
+    // Text search runs only from 3 characters; a failed text index leaves
+    // name search working.
+    final wantsText =
+        normalizedLength(trimmed) >= TeachingSearchIndex.minQueryLength;
+    final loading = wantsText && textIndex == null && !teachings.hasError;
+    final failed = wantsText && teachings.hasError;
+
+    if (surahs.isEmpty && hits.isEmpty && !loading && !failed) {
       return EmptyView(
         icon: AppIcons.search,
         title: l10n.searchNoResultsTitle,
         // First-strong isolate (U+2068 … U+2069) keeps a mixed-direction
         // query intact inside the sentence.
         message: l10n.searchNoResultsMessage(
-          '${String.fromCharCode(0x2068)}${query.trim()}'
+          '${String.fromCharCode(0x2068)}$trimmed'
           '${String.fromCharCode(0x2069)}',
         ),
       );
     }
-    final language = AppLocales.of(context);
-    return ListView.separated(
+
+    // Headings appear only when both kinds of result can be on screen.
+    final twoSections = hits.isNotEmpty || loading || failed;
+    final rows = <_Row>[
+      if (twoSections && surahs.isNotEmpty) _Heading(l10n.searchSectionSurahs),
+      for (final s in surahs) _SurahRow(s),
+      if (twoSections) _Heading(l10n.searchSectionTeachings),
+      if (loading || failed) _Status(loading: loading),
+      for (final h in hits) _TeachingRow(h),
+    ];
+
+    return ListView.builder(
       keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
       padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.xl),
-      itemCount: results.length + 1,
-      separatorBuilder: (_, index) => index == 0
-          ? const SizedBox.shrink()
-          : const Divider(height: 1, indent: AppSpacing.pageGutter),
-      itemBuilder: (context, index) {
-        if (index == 0) {
+      itemCount: rows.length + 1,
+      itemBuilder: (context, i) {
+        if (i == 0) {
           return ReadableWidth(
             child: Semantics(
               liveRegion: true,
@@ -135,7 +202,7 @@ class _Results extends StatelessWidget {
                   bottom: AppSpacing.xs,
                 ),
                 child: Text(
-                  l10n.searchResultsCount(results.length),
+                  l10n.searchResultsCount(surahs.length + hits.length),
                   style: context.typography.label.copyWith(
                     color: context.colors.textSecondary,
                   ),
@@ -144,19 +211,218 @@ class _Results extends StatelessWidget {
             ),
           );
         }
-        final surah = results[index - 1];
-        return ReadableWidth(
-          padding: EdgeInsetsDirectional.zero,
-          child: SurahListItem(
-            key: ValueKey('result-${surah.number}'),
-            number: surah.number,
-            name: surahName(surah, language),
-            arabicName: surah.names.ar ?? '',
-            metadata: surahMetadata(l10n, surah),
-            onTap: () => openSurah(context, surah.number),
+        final row = rows[i - 1];
+        final divided = i > 1 && rows[i - 2] is! _Heading;
+        return switch (row) {
+          _Heading(:final text) => _SectionLabel(text),
+          _SurahRow(:final surah) => _Divided(
+            divided: divided,
+            child: SurahListItem(
+              key: ValueKey('result-${surah.number}'),
+              number: surah.number,
+              name: surahName(surah, AppLocales.of(context)),
+              arabicName: surah.names.ar ?? '',
+              metadata: surahMetadata(l10n, surah),
+              onTap: () => openSurah(context, surah.number),
+            ),
           ),
-        );
+          _Status(:final loading) => ReadableWidth(
+            child: Padding(
+              padding: const EdgeInsetsDirectional.symmetric(
+                vertical: AppSpacing.sm,
+              ),
+              child: loading
+                  ? Row(
+                      children: [
+                        const SizedBox.square(
+                          dimension: 16,
+                          child: CircularProgressIndicator(strokeWidth: 2),
+                        ),
+                        const SizedBox(width: AppSpacing.sm),
+                        Expanded(
+                          child: Text(
+                            l10n.searchTeachingsLoading,
+                            style: context.typography.supporting,
+                          ),
+                        ),
+                      ],
+                    )
+                  : Text(
+                      l10n.contentLoadError,
+                      style: context.typography.supporting,
+                    ),
+            ),
+          ),
+          _TeachingRow(:final hit) => _Divided(
+            divided: divided,
+            child: _TeachingResult(
+              hit: hit,
+              surah: index.byNumber(hit.document.surahNumber),
+            ),
+          ),
+        };
       },
+    );
+  }
+}
+
+/// Length of [query] as search compares it (no spaces, marks or punctuation).
+int normalizedLength(String query) => normalizeForSearch(query).length;
+
+class _SectionLabel extends StatelessWidget {
+  const _SectionLabel(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => ReadableWidth(
+    child: Padding(
+      padding: const EdgeInsetsDirectional.only(
+        top: AppSpacing.md,
+        bottom: AppSpacing.xxs,
+      ),
+      child: Semantics(
+        header: true,
+        child: Text(
+          text,
+          style: context.typography.label.copyWith(
+            color: context.colors.textSecondary,
+          ),
+        ),
+      ),
+    ),
+  );
+}
+
+/// A result with the hairline above it (none under a heading).
+class _Divided extends StatelessWidget {
+  const _Divided({required this.divided, required this.child});
+
+  final bool divided;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => ReadableWidth(
+    padding: EdgeInsetsDirectional.zero,
+    child: Column(
+      mainAxisSize: MainAxisSize.min,
+      // Full width: a short result must start at the same edge as a long one.
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (divided) const Divider(height: 1, indent: AppSpacing.pageGutter),
+        child,
+      ],
+    ),
+  );
+}
+
+/// A matching overview or teaching: where it is, its title, and a short
+/// passage with the match in bold on a muted background (never colour
+/// alone).
+class _TeachingResult extends StatelessWidget {
+  const _TeachingResult({required this.hit, required this.surah});
+
+  final TeachingHit hit;
+  final SurahSummary? surah;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final type = context.typography;
+    final colors = context.colors;
+    final doc = hit.document;
+    final section = switch (doc.section) {
+      TeachingSection.overview => l10n.sectionOverview,
+      TeachingSection.commands => l10n.sectionCommands,
+      TeachingSection.prohibitions => l10n.sectionProhibitions,
+    };
+    final name = surah == null
+        ? '${doc.surahNumber}'
+        : surahName(surah!, AppLocales.of(context));
+    final match = TextStyle(
+      fontWeight: FontWeight.w700,
+      color: colors.textPrimary,
+      backgroundColor: colors.surfaceMuted,
+    );
+
+    return MergeSemantics(
+      child: Semantics(
+        button: true,
+        child: InkWell(
+          key: ValueKey('teaching-result-${doc.itemId ?? doc.surahNumber}'),
+          onTap: () =>
+              openSurah(context, doc.surahNumber, focusItemId: doc.itemId),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 72),
+            child: Padding(
+              padding: const EdgeInsetsDirectional.symmetric(
+                horizontal: AppSpacing.pageGutter,
+                vertical: AppSpacing.sm,
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    '${doc.surahNumber}. $name · $section',
+                    style: type.supporting,
+                  ),
+                  if (doc.title case final title?) ...[
+                    const SizedBox(height: AppSpacing.xxs),
+                    Text.rich(
+                      _highlight(
+                        title,
+                        hit.inTitle ? (hit.start, hit.end) : null,
+                        match,
+                      ),
+                      style: type.rowTitle,
+                    ),
+                  ],
+                  if (!hit.inTitle || doc.title == null) ...[
+                    const SizedBox(height: AppSpacing.xxs),
+                    Text.rich(
+                      _excerpt(doc.text, hit.start, hit.end, match),
+                      style: type.body,
+                      maxLines: 4,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                  ],
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  static TextSpan _highlight(String text, (int, int)? range, TextStyle match) {
+    if (range == null) return TextSpan(text: text);
+    final (start, end) = range;
+    return TextSpan(
+      children: [
+        TextSpan(text: text.substring(0, start)),
+        TextSpan(text: text.substring(start, end), style: match),
+        TextSpan(text: text.substring(end)),
+      ],
+    );
+  }
+
+  /// About one line of text before the match, cut at a space, so the match
+  /// is visible within the first lines.
+  static TextSpan _excerpt(String text, int start, int end, TextStyle match) {
+    var from = start <= 60 ? 0 : text.lastIndexOf(' ', start - 60);
+    if (from < 0) from = 0;
+    final prefix = from > 0 ? '…' : '';
+    // One flowing passage: paragraph breaks would leave empty lines.
+    String flat(String part) => part.replaceAll(RegExp(r'\s*\n+\s*'), ' ');
+    return TextSpan(
+      children: [
+        TextSpan(
+          text: flat('$prefix${text.substring(from, start).trimLeft()}'),
+        ),
+        TextSpan(text: text.substring(start, end), style: match),
+        TextSpan(text: flat(text.substring(end))),
+      ],
     );
   }
 }

@@ -9,13 +9,38 @@ import '../../data/repositories/settings_repository.dart';
 /// If persisting fails, the in-memory value is kept and [lastSaveFailed] is set
 /// so the UI can warn the user (SCREEN_FLOW.md §2.2, §2.6).
 class SettingsController extends ChangeNotifier {
-  SettingsController(this._repository) : _settings = _repository.load();
+  SettingsController(this._repository)
+    : _settings = _repository.load(),
+      lastReadSurah = ValueNotifier(_repository.loadLastReadSurah());
 
   final SettingsRepository _repository;
   AppSettings _settings;
   bool _lastSaveFailed = false;
 
   AppSettings get settings => _settings;
+
+  /// The Surah last opened, for "Continue reading". Kept apart from
+  /// [settings] so opening a Surah does not rebuild the whole app.
+  final ValueNotifier<int?> lastReadSurah;
+
+  /// Called when a Surah has loaded. A failed save is ignored: it only
+  /// means "Continue reading" points to an older Surah next time.
+  Future<void> rememberLastRead(int number) async {
+    if (lastReadSurah.value == number) return;
+    lastReadSurah.value = number;
+    try {
+      await _repository.saveLastReadSurah(number);
+    } on Exception {
+      // Not a setting the user chose; nothing to report.
+    }
+  }
+
+  @override
+  void dispose() {
+    lastReadSurah.dispose();
+    super.dispose();
+  }
+
   bool get lastSaveFailed => _lastSaveFailed;
 
   Future<void> setLanguage(AppLanguage language) => _update(

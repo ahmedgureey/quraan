@@ -148,7 +148,7 @@
   "@hideSources": {
     "description": "Collapse control for source references."
   },
-  "searchHint": "Search by Surah name or number",
+  "searchHint": "Search by Surah name, number or topic",
   "@searchHint": {
     "description": "Search field placeholder."
   },
@@ -225,7 +225,7 @@
   "@searchInitialTitle": {
     "description": "Search screen before typing."
   },
-  "searchInitialMessage": "Type a Surah name in Somali, Arabic or English, or its number.",
+  "searchInitialMessage": "Type a Surah name in Somali, Arabic or English, its number, or a word from the teachings.",
   "@searchInitialMessage": {
     "description": "Search screen hint before typing."
   },
@@ -233,7 +233,7 @@
   "@searchNoResultsTitle": {
     "description": "Search: no results title."
   },
-  "searchNoResultsMessage": "Nothing matched “{query}”. Try a Surah name in Somali, Arabic or English, or its number.",
+  "searchNoResultsMessage": "Nothing matched “{query}”. Try a Surah name in Somali, Arabic or English, its number, or another word.",
   "@searchNoResultsMessage": {
     "description": "Search: no results message.",
     "placeholders": {
@@ -415,5 +415,21 @@
   "resetAction": "Reset",
   "@resetAction": {
     "description": "Confirm button of the reset-settings dialog."
+  },
+  "continueReading": "Continue reading",
+  "@continueReading": {
+    "description": "Surah list: label above the Surah the reader opened last; tapping it opens that Surah."
+  },
+  "searchSectionSurahs": "Surahs",
+  "@searchSectionSurahs": {
+    "description": "Search results: heading above the Surahs whose name or number matched."
+  },
+  "searchSectionTeachings": "Teachings",
+  "@searchSectionTeachings": {
+    "description": "Search results: heading above the overviews and teachings whose text matched."
+  },
+  "searchTeachingsLoading": "Searching the teachings…",
+  "@searchTeachingsLoading": {
+    "description": "Search: shown (and read by screen readers) while the teachings are being prepared for text search."
   }
 }

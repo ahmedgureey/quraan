@@ -33,6 +33,14 @@ final class SurahSearchIndex {
 
   final List<({SurahSummary surah, List<String> keys})> _entries;
 
+  /// The indexed Surah with this number, or null.
+  SurahSummary? byNumber(int number) {
+    for (final e in _entries) {
+      if (e.surah.number == number) return e.surah;
+    }
+    return null;
+  }
+
   List<SurahSummary> search(String query) {
     final text = _withoutSurahWord(query).trim();
     final q = normalizeForSearch(text);

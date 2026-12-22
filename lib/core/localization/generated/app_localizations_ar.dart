@@ -130,7 +130,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get hideSources => 'إخفاء المراجع';
 
   @override
-  String get searchHint => 'ابحث باسم السورة أو رقمها';
+  String get searchHint => 'ابحث باسم السورة أو رقمها أو موضوع';
 
   @override
   String get clearSearch => 'مسح البحث';
@@ -189,14 +189,14 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get searchInitialMessage =>
-      'اكتب اسم السورة بالعربية أو الصومالية أو الإنجليزية، أو رقمها.';
+      'اكتب اسم السورة بالعربية أو الصومالية أو الإنجليزية، أو رقمها، أو كلمة من التعاليم.';
 
   @override
   String get searchNoResultsTitle => 'لا توجد نتائج';
 
   @override
   String searchNoResultsMessage(String query) {
-    return 'لا توجد نتائج مطابقة لـ «$query». جرّب اسم السورة بالعربية أو الصومالية أو الإنجليزية، أو رقمها.';
+    return 'لا توجد نتائج مطابقة لـ «$query». جرّب اسم السورة بالعربية أو الصومالية أو الإنجليزية، أو رقمها، أو كلمة أخرى.';
   }
 
   @override
@@ -344,4 +344,16 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get resetAction => 'إعادة الضبط';
+
+  @override
+  String get continueReading => 'متابعة القراءة';
+
+  @override
+  String get searchSectionSurahs => 'السور';
+
+  @override
+  String get searchSectionTeachings => 'التعاليم';
+
+  @override
+  String get searchTeachingsLoading => 'جارٍ البحث في التعاليم…';
 }

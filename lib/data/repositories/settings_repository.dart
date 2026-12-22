@@ -28,6 +28,17 @@ class SettingsRepository {
     return value is T ? value : null;
   }
 
+  /// The Surah last opened (1–114), or null if none or invalid.
+  int? loadLastReadSurah() {
+    final number = _read<int>(PrefKeys.lastReadSurah);
+    return number != null && number >= 1 && number <= kSurahCount
+        ? number
+        : null;
+  }
+
+  Future<bool> saveLastReadSurah(int number) =>
+      _prefs.setInt(PrefKeys.lastReadSurah, number);
+
   /// Returns `false` if the platform failed to persist the value.
   Future<bool> saveLanguage(AppLanguage language) =>
       _prefs.setString(PrefKeys.languageCode, language.code);

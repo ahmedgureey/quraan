@@ -125,7 +125,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get hideSources => 'Hide references';
 
   @override
-  String get searchHint => 'Search by Surah name or number';
+  String get searchHint => 'Search by Surah name, number or topic';
 
   @override
   String get clearSearch => 'Clear search';
@@ -185,14 +185,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get searchInitialMessage =>
-      'Type a Surah name in Somali, Arabic or English, or its number.';
+      'Type a Surah name in Somali, Arabic or English, its number, or a word from the teachings.';
 
   @override
   String get searchNoResultsTitle => 'No results';
 
   @override
   String searchNoResultsMessage(String query) {
-    return 'Nothing matched “$query”. Try a Surah name in Somali, Arabic or English, or its number.';
+    return 'Nothing matched “$query”. Try a Surah name in Somali, Arabic or English, its number, or another word.';
   }
 
   @override
@@ -338,4 +338,16 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get resetAction => 'Reset';
+
+  @override
+  String get continueReading => 'Continue reading';
+
+  @override
+  String get searchSectionSurahs => 'Surahs';
+
+  @override
+  String get searchSectionTeachings => 'Teachings';
+
+  @override
+  String get searchTeachingsLoading => 'Searching the teachings…';
 }

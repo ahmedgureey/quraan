@@ -31,7 +31,7 @@ final class SurahRouteArgs {
 
   final int number;
 
-  /// Reserved for opening a specific teaching from search (search phase).
+  /// A teaching to scroll to on open (from a teaching search result).
   final String? focusItemId;
 }
 
@@ -75,8 +75,10 @@ Route<void> fadeRouteTo(String name) => PageRouteBuilder<void>(
 /// nothing if the calling screen is no longer on top: Navigator already
 /// cancels pointers on push, and this also covers non-pointer activation
 /// (keyboard, accessibility) so one Surah is never stacked twice.
-void openSurah(BuildContext context, int number) {
+void openSurah(BuildContext context, int number, {String? focusItemId}) {
   if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
-  Navigator.of(context)
-      .pushNamed(AppRoutes.surah, arguments: SurahRouteArgs(number: number));
+  Navigator.of(context).pushNamed(
+    AppRoutes.surah,
+    arguments: SurahRouteArgs(number: number, focusItemId: focusItemId),
+  );
 }

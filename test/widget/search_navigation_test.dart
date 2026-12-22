@@ -42,7 +42,12 @@ void main() {
     expect(result(2), findsOneWidget); // Al-Baqarah
     await type(tester, 'baqa');
     expect(result(2), findsOneWidget);
-    expect(find.text('1 result'), findsOneWidget);
+    // The count also includes teaching matches (text search): check that
+    // Al-Baqarah is the only Surah result.
+    expect(
+      find.byWidgetPredicate((w) => '${w.key}'.startsWith("[<'result-")),
+      findsOneWidget,
+    );
     for (final (q, n) in [
       ('36', 36),
       ('Yaa-Siin', 36), // Somali

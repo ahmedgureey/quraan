@@ -413,5 +413,6 @@ Hand-written `fromJson` (no code generation). Parsing is strict and reports the 
 | `pref.v1.languageCode` | String? | `null` → first run | `so` \| `ar` \| `en` |
 | `pref.v1.themeMode` | String | `system` | `system` \| `light` \| `dark` |
 | `pref.v1.textScale` | double | `1.0` | one of the discrete steps |
+| `pref.v1.lastReadSurah` | int? | `null` → no "Continue reading" | 1–114; the Surah last opened (no history). Kept by Reset settings |
 
 Religious content is never stored in preferences.

@@ -283,7 +283,7 @@ abstract class AppLocalizations {
   /// Search field placeholder.
   ///
   /// In en, this message translates to:
-  /// **'Search by Surah name or number'**
+  /// **'Search by Surah name, number or topic'**
   String get searchHint;
 
   /// Tooltip for the clear button in the search field.
@@ -391,7 +391,7 @@ abstract class AppLocalizations {
   /// Search screen hint before typing.
   ///
   /// In en, this message translates to:
-  /// **'Type a Surah name in Somali, Arabic or English, or its number.'**
+  /// **'Type a Surah name in Somali, Arabic or English, its number, or a word from the teachings.'**
   String get searchInitialMessage;
 
   /// Search: no results title.
@@ -403,7 +403,7 @@ abstract class AppLocalizations {
   /// Search: no results message.
   ///
   /// In en, this message translates to:
-  /// **'Nothing matched “{query}”. Try a Surah name in Somali, Arabic or English, or its number.'**
+  /// **'Nothing matched “{query}”. Try a Surah name in Somali, Arabic or English, its number, or another word.'**
   String searchNoResultsMessage(String query);
 
   /// Number of search results.
@@ -639,6 +639,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Reset'**
   String get resetAction;
+
+  /// Surah list: label above the Surah the reader opened last; tapping it opens that Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue reading'**
+  String get continueReading;
+
+  /// Search results: heading above the Surahs whose name or number matched.
+  ///
+  /// In en, this message translates to:
+  /// **'Surahs'**
+  String get searchSectionSurahs;
+
+  /// Search results: heading above the overviews and teachings whose text matched.
+  ///
+  /// In en, this message translates to:
+  /// **'Teachings'**
+  String get searchSectionTeachings;
+
+  /// Search: shown (and read by screen readers) while the teachings are being prepared for text search.
+  ///
+  /// In en, this message translates to:
+  /// **'Searching the teachings…'**
+  String get searchTeachingsLoading;
 }
 
 class _AppLocalizationsDelegate

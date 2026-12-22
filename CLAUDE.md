@@ -249,13 +249,15 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 
 - Surah search is `SurahSearchIndex` (`lib/data/repositories/surah_search_index.dart`, re-exported by `surah_repository.dart`): built once from the cached index, matching numbers and so/ar/en names through `normalizeForSearch` and `looseLatinKey` (`lib/core/utils/text_normalizer.dart`). Never read Surah files while searching.
 - Open a Surah from a list with `openSurah(context, number)` (`lib/app/routes.dart`); prev/next keeps `pushReplacementNamed`.
-- Teaching-text search (SCREEN_FLOW.md §2.5) is not built; never let UI text promise it until it is.
+- Teaching-text search is `TeachingSearchIndex` (`lib/data/repositories/teaching_search_index.dart`), built once per language by `SurahRepository.teachingSearchIndex` with the **same gates** as `surah()` and `languageApproved()`; it reads the Surah files in the background (never through the LRU cache) and matches from 3 normalised characters. Highlights are widened to whole words so Arabic words are never split into styled pieces.
+- A teaching result opens the Surah with `SurahRouteArgs.focusItemId`; Surah Details scrolls its lazy list until that teaching is built.
 
 ## 22. Settings rules (Phase 16)
 
 - Preferences: `SettingsRepository` over `shared_preferences` only (PREFERENCES_STORAGE_REPORT.md). Read values with the type-checked `_read<T>`; a missing, unknown or wrong-type value falls back to the default and must never throw.
 - The app-wide text scale follows the OS only. The in-app reading size applies through `ReadingTextScale` (`lib/core/widgets/reading_text_scale.dart`) to reading content (Surah Details content, the Settings preview), never to navigation.
 - Reset (D-09) restores theme and text size and keeps the language.
+- "Continue reading": `PrefKeys.lastReadSurah` (1–114, validated on read), held in `SettingsController.lastReadSurah` (a separate `ValueNotifier`, so opening a Surah does not rebuild the app). Surah Details saves it after a Surah loads; Reset keeps it. Any new stored key must be added to PRIVACY_POLICY.md and `security_guard_test.dart`.
 
 ## 23. UI polish rules (Phase 17)
 
@@ -287,7 +289,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 
 - Release Android requests **no** permission; only the launcher activity is exported; no deep links. iOS has no usage descriptions, URL schemes or entitlements. Guarded by `test/unit/security_guard_test.dart`.
 - Backup is off on Android (`allowBackup="false"` + `res/xml/data_extraction_rules.xml`). Keep PRIVACY_POLICY.md and the About text true when anything about stored data changes.
-- Only the three `PrefKeys` are stored. No logging in `lib/`; technical error details only under `kDebugMode`.
+- Only the four `PrefKeys` are stored (three display settings and the last-read Surah). No logging in `lib/`; technical error details only under `kDebugMode`.
 - Never commit signing material; release still uses the debug key (SECURITY_REPORT.md S2) until the owner provides an upload keystore.
 
 ## 28. Testing and bug rules (Phase 22)

@@ -1,7 +1,6 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 
 /// Phase 21 static security and privacy guards (SECURITY_REPORT.md).
 /// Network and offline guards live in offline_guard_test.dart.
@@ -144,13 +143,10 @@ void main() {
       }
     });
 
-    test('only the three display preferences are stored', () {
-      // Every SharedPreferences write goes through these keys.
-      expect([
-        PrefKeys.languageCode,
-        PrefKeys.themeMode,
-        PrefKeys.textScale,
-      ], hasLength(3));
+    test('only the three display preferences and the last-read Surah are '
+        'stored', () {
+      // Every SharedPreferences write goes through these keys. A new key
+      // must also be described in PRIVACY_POLICY.md.
       final writes = RegExp(r'_prefs\.set\w+\(\s*([^,]+),');
       final keys = <String>{};
       for (final f in libFiles) {
@@ -162,7 +158,10 @@ void main() {
         'PrefKeys.languageCode',
         'PrefKeys.themeMode',
         'PrefKeys.textScale',
+        'PrefKeys.lastReadSurah',
       });
+      final policy = File('PRIVACY_POLICY.md').readAsStringSync();
+      expect(policy, contains('Last Surah opened'));
     });
   });
 }

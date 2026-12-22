@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:hanuunkaquraanka/core/constants/app_language.dart';
 import 'package:hanuunkaquraanka/data/content_exception.dart';
 import 'package:hanuunkaquraanka/data/models/verification.dart';
 import 'package:hanuunkaquraanka/data/repositories/surah_repository.dart';
@@ -133,5 +134,44 @@ void main() {
       strict.surah(1),
       throwsA(isA<ContentUnverifiedException>()),
     );
+  });
+
+  group('teaching text search index', () {
+    Set<int> surahsIn(TeachingSearchIndex index) => {
+      for (final h in index.search('Reviewed test')) h.document.surahNumber,
+    };
+
+    test('development builds index every Surah, all sections', () async {
+      final index = await repo().teachingSearchIndex(AppLanguage.en);
+      expect(index.length, 9); // 3 Surahs × (overview + command + prohibition)
+      expect(surahsIn(index), {1, 2, 3});
+    });
+
+    test('release builds index only verified Surahs (same gate)', () async {
+      final index = await repo(allowsUnverified: false)
+          .teachingSearchIndex(AppLanguage.en);
+      expect(surahsIn(index), {1, 3});
+    });
+
+    test('built once per language and shared', () async {
+      final r = repo();
+      final a = r.teachingSearchIndex(AppLanguage.so);
+      expect(identical(a, r.teachingSearchIndex(AppLanguage.so)), isTrue);
+      expect(identical(a, r.teachingSearchIndex(AppLanguage.en)), isFalse);
+      await a;
+    });
+
+    test('a failed build is forgotten so Retry works', () async {
+      final r = repo();
+      bundle.files.remove('assets/data/surahs/003.json');
+      await expectLater(
+        r.teachingSearchIndex(AppLanguage.en),
+        throwsA(isA<ContentNotFoundException>()),
+      );
+      bundle.files['assets/data/surahs/003.json'] = enc(
+        surah(number: 3, ayahCount: 200),
+      );
+      expect((await r.teachingSearchIndex(AppLanguage.en)).length, 9);
+    });
   });
 }

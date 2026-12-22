@@ -8,6 +8,7 @@ import '../../core/localization/app_locales.dart';
 import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
+import '../../core/theme/app_theme.dart';
 import '../../core/widgets/app_buttons.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/content_notice.dart';
@@ -80,6 +81,25 @@ class _SurahListScreenState extends State<SurahListScreen> {
             final showNotice =
                 surahs.length < kSurahCount ||
                 surahs.any((s) => !s.status.isVerified);
+            // Pending teachings, or unverified content in a release build:
+            // the Surah opens, but its summary is not ready.
+            String? note(SurahSummary surah) =>
+                surah.isPending ||
+                    !(repository.allowsUnverified || surah.status.isVerified)
+                ? l10n.contentInPreparation
+                : null;
+            SurahListItem row(SurahSummary surah, Key key) => SurahListItem(
+              key: key,
+              number: surah.number,
+              name: surahName(surah, language),
+              arabicName: surah.names.ar ?? '',
+              metadata: surahMetadata(l10n, surah),
+              trailingNote: note(surah),
+              onTap: () => openSurah(context, surah.number),
+            );
+            final lastRead = AppScope.of(context)
+                .settingsController
+                .lastReadSurah;
 
             // Lazy list: only visible rows are built. The PageStorageKey keeps
             // the scroll position (also across route rebuilds).
@@ -91,42 +111,50 @@ class _SurahListScreenState extends State<SurahListScreen> {
                   index == 0 ? const SizedBox.shrink() : const _RowDivider(),
               itemBuilder: (context, index) {
                 if (index == 0) {
-                  if (!showNotice) {
-                    return const SizedBox(height: AppSpacing.xs);
-                  }
-                  return Padding(
-                    padding: const EdgeInsetsDirectional.only(
-                      top: AppSpacing.xs,
-                      bottom: AppSpacing.sm,
-                    ),
-                    child: ReadableWidth(
-                      child: ContentNotice(
-                        message: l10n.sampleDataNotice(
-                          surahs.where((s) => !s.isPending).length,
-                        ),
+                  return Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      if (showNotice)
+                        Padding(
+                          padding: const EdgeInsetsDirectional.only(
+                            top: AppSpacing.xs,
+                            bottom: AppSpacing.sm,
+                          ),
+                          child: ReadableWidth(
+                            child: ContentNotice(
+                              message: l10n.sampleDataNotice(
+                                surahs.where((s) => !s.isPending).length,
+                              ),
+                            ),
+                          ),
+                        )
+                      else
+                        const SizedBox(height: AppSpacing.xs),
+                      ValueListenableBuilder<int?>(
+                        valueListenable: lastRead,
+                        builder: (context, number, _) {
+                          final surah = number == null
+                              ? null
+                              : surahs
+                                    .where((s) => s.number == number)
+                                    .firstOrNull;
+                          if (surah == null) return const SizedBox.shrink();
+                          return _ContinueReading(
+                            label: l10n.continueReading,
+                            child: row(
+                              surah,
+                              const ValueKey('continue-reading'),
+                            ),
+                          );
+                        },
                       ),
-                    ),
+                    ],
                   );
                 }
                 final surah = surahs[index - 1];
                 return ReadableWidth(
                   padding: EdgeInsetsDirectional.zero,
-                  child: SurahListItem(
-                    key: ValueKey('surah-${surah.number}'),
-                    number: surah.number,
-                    name: surahName(surah, language),
-                    arabicName: surah.names.ar ?? '',
-                    metadata: surahMetadata(l10n, surah),
-                    // Pending teachings, or unverified content in a release
-                    // build: the Surah opens, but its summary is not ready.
-                    trailingNote:
-                        surah.isPending ||
-                            !(repository.allowsUnverified ||
-                                surah.status.isVerified)
-                        ? l10n.contentInPreparation
-                        : null,
-                    onTap: () => openSurah(context, surah.number),
-                  ),
+                  child: row(surah, ValueKey('surah-${surah.number}')),
                 );
               },
             );
@@ -135,6 +163,36 @@ class _SurahListScreenState extends State<SurahListScreen> {
       ),
     );
   }
+}
+
+/// The Surah opened last, above the list. Read as one button: "Continue
+/// reading, Surah 2, Al-Baqarah …". Not a card: a label, the usual row and
+/// a full-width hairline that separates it from the list.
+class _ContinueReading extends StatelessWidget {
+  const _ContinueReading({required this.label, required this.child});
+
+  final String label;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => MergeSemantics(
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        ReadableWidth(
+          child: Text(
+            label,
+            style: context.typography.label.copyWith(
+              color: context.colors.textSecondary,
+            ),
+          ),
+        ),
+        ReadableWidth(padding: EdgeInsetsDirectional.zero, child: child),
+        const Divider(height: 1),
+        const SizedBox(height: AppSpacing.xs),
+      ],
+    ),
+  );
 }
 
 /// Hairline between rows, inset to align with the Surah names.

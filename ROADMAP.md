@@ -329,6 +329,11 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Bugs: 4 found and fixed (1 medium: "Surah …" search; 3 low); none open.
 - **Not done:** `integration_test` on a device, release build, iOS (no device/Mac).
 
+## Owner-requested features (2026-12-22, outside the numbered phases)
+
+- **Teaching text search:** Search also finds overviews and teachings by their text in the current language (only content the build may show), with the match highlighted; a result opens the Surah scrolled to that teaching.
+- **Continue reading:** the Surah list shows the last opened Surah (stored on the device; PRIVACY_POLICY.md updated).
+
 ## Phase 23 — NOT authorized (requires owner approval)
 
 ### Phase 5b — Full Search (teaching text; Surah search done in Phase 15)

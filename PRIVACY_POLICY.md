@@ -1,6 +1,6 @@
 # Privacy Policy: Hanuunka Quraanka
 
-Last updated: 2026-12-22. This policy describes the app as built and inspected in Phase 21 (see PRIVACY_AUDIT_REPORT.md). It is not legal advice. The owner should have it reviewed before publishing it in an app store.
+Last updated: 2026-12-22. This policy describes the app as built and inspected in Phase 21 (see PRIVACY_AUDIT_REPORT.md), with "Continue reading" and teaching search added afterwards. It is not legal advice. The owner should have it reviewed before publishing it in an app store.
 
 ## What the app collects
 
@@ -8,19 +8,20 @@ Last updated: 2026-12-22. This policy describes the app as built and inspected i
 
 ## What is stored on your device
 
-The app saves three display settings so it opens the way you left it:
+The app saves three display settings so it opens the way you left it, and the number of the last Surah you opened, for "Continue reading":
 
-| Setting | Example values |
-|---------|----------------|
+| Item | Example values |
+|------|----------------|
 | Language | Somali, Arabic, English |
 | Appearance | System default, Light, Dark |
 | Reading text size | A percentage, for example 115% |
+| Last Surah opened | A number from 1 to 114 (only the latest one, no history) |
 
 They are stored only in the app's private storage on your device: Android SharedPreferences, iOS user defaults.
 - **Android:** they are not included in Google backup or device-to-device transfer.
 - **iOS:** like other app settings, they may be included in your own iCloud or computer backup of the device.
 
-What you type in Search is kept only while the Search screen is open. It is never saved.
+What you type in Search is kept only while the Search screen is open. It is never saved. Searching the teachings happens on the device, in the app's own content.
 
 ## Transmission and third parties
 
@@ -36,7 +37,7 @@ The app requests **no** device permissions: no camera, microphone, location, con
 
 ## How to clear your data
 
-- **Settings → Reset settings** restores appearance and text size to their defaults. Your language is kept.
+- **Settings → Reset settings** restores appearance and text size to their defaults. Your language and the last Surah opened are kept.
 - To remove everything:
   - **Android:** Settings → Apps → Hanuunka Quraanka → Storage → Clear storage, or uninstall the app.
   - **iOS:** delete the app.

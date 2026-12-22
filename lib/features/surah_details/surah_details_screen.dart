@@ -1,3 +1,6 @@
+import 'dart:async';
+import 'dart:math' as math;
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
@@ -58,8 +61,11 @@ class _SurahDetailsScreenState extends State<SurahDetailsScreen> {
   }
 
   Future<_DetailsData> _load() async {
-    final repository = AppScope.of(context).surahRepository;
+    final scope = AppScope.of(context);
+    final repository = scope.surahRepository;
     final surah = await repository.surah(widget.args.number);
+    // "Continue reading" on the Surah list (saved on the device only).
+    unawaited(scope.settingsController.rememberLastRead(surah.number));
     final all = await repository.listSurahs();
     final ids = {
       for (final r in surah.overview.references) r.sourceId,
@@ -102,19 +108,65 @@ class _SurahDetailsScreenState extends State<SurahDetailsScreen> {
             body: LoadingView(),
           );
         }
-        return _DetailsView(data: data);
+        return _DetailsView(data: data, focusItemId: widget.args.focusItemId);
       },
     );
   }
 }
 
-class _DetailsView extends StatelessWidget {
-  const _DetailsView({required this.data});
+class _DetailsView extends StatefulWidget {
+  const _DetailsView({required this.data, this.focusItemId});
 
   final _DetailsData data;
 
+  /// A teaching to bring into view once (from a teaching search result).
+  final String? focusItemId;
+
+  @override
+  State<_DetailsView> createState() => _DetailsViewState();
+}
+
+class _DetailsViewState extends State<_DetailsView> {
+  final _controller = ScrollController();
+  final _focusKey = GlobalKey(debugLabel: 'focused-teaching');
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.focusItemId != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _scrollToFocus());
+    }
+  }
+
+  /// The page builds its blocks lazily, so the teaching may not exist yet:
+  /// move down a screen at a time until it is built, then show it.
+  Future<void> _scrollToFocus() async {
+    for (var i = 0; i < 100; i++) {
+      if (!mounted) return;
+      final target = _focusKey.currentContext;
+      if (target != null && target.mounted) {
+        await Scrollable.ensureVisible(target, alignment: 0.05);
+        return;
+      }
+      if (!_controller.hasClients) return;
+      final p = _controller.position;
+      if (p.pixels >= p.maxScrollExtent) return;
+      _controller.jumpTo(
+        math.min(p.pixels + p.viewportDimension * 0.8, p.maxScrollExtent),
+      );
+      await WidgetsBinding.instance.endOfFrame;
+    }
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
   @override
   Widget build(BuildContext context) {
+    final data = widget.data;
     final l10n = AppLocalizations.of(context);
     final language = AppLocales.of(context);
     final surah = data.surah;
@@ -155,6 +207,7 @@ class _DetailsView extends StatelessWidget {
         // longer builds all its teachings in the first frame
         // (PERFORMANCE_AUDIT_REPORT.md P2).
         child: ListView(
+          controller: _controller,
           padding: const EdgeInsetsDirectional.only(
             top: AppSpacing.lg,
             bottom: AppSpacing.xxl,
@@ -208,6 +261,8 @@ class _DetailsView extends StatelessWidget {
                 language: language,
                 languageApproved: approved,
                 sourceLabels: sourceLabels,
+                focusItemId: widget.focusItemId,
+                focusKey: _focusKey,
               ).blocks(l10n),
               const _SectionDivider(),
 
@@ -224,6 +279,8 @@ class _DetailsView extends StatelessWidget {
                 language: language,
                 languageApproved: approved,
                 sourceLabels: sourceLabels,
+                focusItemId: widget.focusItemId,
+                focusKey: _focusKey,
               ).blocks(l10n),
             ].indexed)
               ReadableWidth(
@@ -364,7 +421,12 @@ class _TeachingSection {
     required this.sourceLabels,
     required this.pending,
     required this.reviewedEmpty,
+    required this.focusItemId,
+    required this.focusKey,
   });
+
+  final String? focusItemId;
+  final GlobalKey focusKey;
 
   final Key sectionKey;
   final IconData icon;
@@ -406,7 +468,7 @@ class _TeachingSection {
 
   Widget _teaching(AppLocalizations l10n, int i, Teaching t) {
     final explanation = t.explanation.of(language);
-    return TeachingItem(
+    final item = TeachingItem(
       key: ValueKey(t.id),
       index: i + 1,
       title: t.title.of(language),
@@ -418,6 +480,9 @@ class _TeachingSection {
       verses: t.verses,
       sources: sourceLabels(t.references),
     );
+    return t.id == focusItemId
+        ? KeyedSubtree(key: focusKey, child: item)
+        : item;
   }
 }
 

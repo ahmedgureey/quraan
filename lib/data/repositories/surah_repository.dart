@@ -8,8 +8,10 @@ import '../models/surah.dart';
 import '../models/surah_summary.dart';
 import '../models/verification.dart';
 import '../services/local_json_service.dart';
+import 'teaching_search_index.dart';
 
 export 'surah_search_index.dart';
+export 'teaching_search_index.dart';
 
 /// The only way screens get content. Screens never read or parse JSON.
 abstract interface class SurahRepository {
@@ -39,6 +41,11 @@ abstract interface class SurahRepository {
   /// language whose translation is not `approved` is shown as unavailable,
   /// never replaced by another language.
   bool languageApproved(Surah surah, AppLanguage language);
+
+  /// Text search over the overviews and teachings in [language]: only what
+  /// this build may show (the same gates as [surah] and
+  /// [languageApproved]). Built on first use and kept for the session.
+  Future<TeachingSearchIndex> teachingSearchIndex(AppLanguage language);
 }
 
 /// [SurahRepository] backed by bundled JSON assets.
@@ -64,6 +71,7 @@ class JsonSurahRepository implements SurahRepository {
   Future<SurahIndex>? _index;
   Future<ContentMetadata>? _metadata;
   final LinkedHashMap<int, Future<Surah>> _surahs = LinkedHashMap();
+  final Map<AppLanguage, Future<TeachingSearchIndex>> _teachingIndexes = {};
 
   // Small files loaded once; a failed load is forgotten so Retry works.
   Future<SurahIndex> _loadIndex() => _index ??= service.loadIndex().then(
@@ -111,6 +119,51 @@ class JsonSurahRepository implements SurahRepository {
       allowsUnverified ||
       surah.isPending ||
       (surah.verification.translations[language]?.status.isApproved ?? false);
+
+  @override
+  Future<TeachingSearchIndex> teachingSearchIndex(AppLanguage language) =>
+      _teachingIndexes[language] ??= _buildTeachingIndex(language).then(
+        (index) => index,
+        onError: (Object e, StackTrace s) {
+          _teachingIndexes.remove(language); // so Retry works
+          Error.throwWithStackTrace(e, s);
+        },
+      );
+
+  /// Reads every Surah file once (about 48 ms for all 114 in AOT, Phase 20)
+  /// without filling the LRU cache, and keeps only the text of [language].
+  Future<TeachingSearchIndex> _buildTeachingIndex(AppLanguage language) async {
+    final entries = [
+      for (final e in (await _loadIndex()).surahs)
+        if (_canOpen(e) && !e.isPending) e,
+    ];
+    final surahs = await Future.wait(entries.map(service.loadSurah));
+    return TeachingSearchIndex([
+      for (final surah in surahs)
+        if ((allowsUnverified || surah.status.isVerified) &&
+            languageApproved(surah, language)) ...[
+          if (surah.overview.text.of(language) case final text?)
+            TeachingDocument(
+              surahNumber: surah.number,
+              section: TeachingSection.overview,
+              text: text,
+            ),
+          for (final (section, items) in [
+            (TeachingSection.commands, surah.commands),
+            (TeachingSection.prohibitions, surah.prohibitions),
+          ])
+            for (final t in items)
+              if (t.explanation.of(language) case final text?)
+                TeachingDocument(
+                  surahNumber: surah.number,
+                  section: section,
+                  itemId: t.id,
+                  title: t.title.of(language),
+                  text: text,
+                ),
+        ],
+    ]);
+  }
 
   @override
   Future<Surah> surah(int number) async {

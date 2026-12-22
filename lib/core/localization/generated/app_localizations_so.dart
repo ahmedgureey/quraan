@@ -125,7 +125,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get hideSources => 'Qari tixraacyada';
 
   @override
-  String get searchHint => 'Magaca ama lambarka suuradda';
+  String get searchHint => 'Magaca, lambarka ama mawduuca';
 
   @override
   String get clearSearch => 'Tirtir raadinta';
@@ -184,14 +184,14 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get searchInitialMessage =>
-      'Qor magaca suuradda (Af-Soomaali, Carabi ama Ingiriis) ama lambarkeeda.';
+      'Qor magaca suuradda (Af-Soomaali, Carabi ama Ingiriis), lambarkeeda, ama eray ka mid ah casharrada.';
 
   @override
   String get searchNoResultsTitle => 'Natiijo lama helin';
 
   @override
   String searchNoResultsMessage(String query) {
-    return 'Waxba kuma habboonayn “$query”. Isku day magaca suuradda (Af-Soomaali, Carabi ama Ingiriis) ama lambarkeeda.';
+    return 'Waxba kuma habboonayn “$query”. Isku day magaca suuradda (Af-Soomaali, Carabi ama Ingiriis), lambarkeeda, ama eray kale.';
   }
 
   @override
@@ -337,4 +337,16 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get resetAction => 'Dib u celi';
+
+  @override
+  String get continueReading => 'Sii wad akhriska';
+
+  @override
+  String get searchSectionSurahs => 'Suuradaha';
+
+  @override
+  String get searchSectionTeachings => 'Casharrada';
+
+  @override
+  String get searchTeachingsLoading => 'Casharrada ayaa la raadinayaa…';
 }

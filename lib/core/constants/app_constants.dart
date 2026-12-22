@@ -30,4 +30,7 @@ abstract final class PrefKeys {
   static const String languageCode = 'pref.v1.languageCode';
   static const String themeMode = 'pref.v1.themeMode';
   static const String textScale = 'pref.v1.textScale';
+
+  /// Number (1–114) of the Surah last opened, for "Continue reading".
+  static const String lastReadSurah = 'pref.v1.lastReadSurah';
 }

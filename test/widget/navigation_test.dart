@@ -113,7 +113,12 @@ void main() {
       await tester.enterText(find.byType(TextField), 'baqara');
       await tester.pump();
       expect(find.byKey(const ValueKey('result-2')), findsOneWidget);
-      expect(find.text('1 result'), findsOneWidget);
+      // The count also includes teaching matches (text search): check that
+      // Al-Baqarah is the only Surah result.
+      expect(
+        find.byWidgetPredicate((w) => '${w.key}'.startsWith("[<'result-")),
+        findsOneWidget,
+      );
 
       await tester.tap(find.byKey(const ValueKey('result-2')));
       await tester.pumpAndSettle();
