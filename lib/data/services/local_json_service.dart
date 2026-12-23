@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 
 import '../content_exception.dart';
 import '../models/content_metadata.dart';
+import '../models/reminder.dart';
 import '../models/surah.dart';
 import '../models/surah_education.dart';
 import '../models/surah_summary.dart';
@@ -22,6 +23,7 @@ class LocalJsonService {
 
   static const String metadataFile = 'metadata.json';
   static const String indexFile = 'surah_index.json';
+  static const String remindersFile = 'reminders.json';
 
   Future<ContentMetadata> loadMetadata() async =>
       ContentMetadata.fromJson(await _decode(metadataFile), metadataFile);
@@ -29,6 +31,9 @@ class LocalJsonService {
   /// Leaves out damaged entries (see [SurahIndex.tolerant]).
   Future<SurahIndex> loadIndex() async =>
       SurahIndex.tolerant(await _decode(indexFile), indexFile);
+
+  Future<ReminderFile> loadReminders() async =>
+      ReminderFile.fromJson(await _decode(remindersFile), remindersFile);
 
   /// Loads one Surah file using the path from its index entry.
   Future<Surah> loadSurah(SurahSummary entry) async {

@@ -56,12 +56,12 @@ lib/
     services/                   # local_json_service (asset bundle + jsonDecode), preferences_opener, native channels
     validators/                 # surah_validator, json_schema, data_integrity, content_completeness (pure Dart, used by scripts/ and tests)
   features/
-    splash/  surah_list/  surah_details/  search/  settings/  about/  library/  backup/
+    splash/  surah_list/  surah_details/  search/  settings/  about/  library/  backup/  reminder/
       <feature>_screen.dart
       <feature>_controller.dart # only if the screen has logic beyond simple state
       widgets/                  # only when the feature needs private widgets
 assets/
-  data/     metadata.json  surah_index.json  surahs/001.json…114.json
+  data/     metadata.json  surah_index.json  reminders.json  surahs/001.json…114.json
   fonts/    (+ OFL license files)   icons/   images/
 schemas/    JSON Schemas of the content files (not bundled)
 scripts/    validate_content.dart, check_data_integrity.dart, check_completeness.dart   (pure-Dart CLIs; see DATA_MODEL.md §7)
@@ -70,7 +70,7 @@ integration_test/
 ```
 
 Layer rules:
-- `features/*` may depend on `data/`, `core/` and `app/`. A feature never depends on another feature's internals, except the app-wide `features/settings/settings_controller.dart`, `features/library/user_data_controller.dart` and `features/library/user_data_messages.dart`. Navigate only through `app/routes.dart`.
+- `features/*` may depend on `data/`, `core/` and `app/`. A feature never depends on another feature's internals, except the app-wide `features/settings/settings_controller.dart`, `features/library/user_data_controller.dart`, `features/library/user_data_messages.dart`, `features/reminder/daily_reminder.dart` and `features/reminder/reminder_dialog.dart`. Navigate only through `app/routes.dart`.
 - `data/` never builds widgets. It may import `foundation.dart` and `services.dart`, and `material.dart` only for value types such as `ThemeMode`.
 - Asset loading uses `LocalJsonService`: `bundle.load` + `utf8.decode` (not `loadString`, which moves strings over 50 KB to an isolate and hangs widget tests; found in Phase 9 with the 65 KB Al-Baqarah file). `JsonSurahRepository` caches the index and up to 8 parsed Surahs (LRU).
 - Business logic lives in controllers/repositories, not in `build()` methods.
@@ -291,7 +291,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 
 ## 27. Security and privacy rules (Phase 21)
 
-- Release Android requests **no** permission; only the launcher activity is exported; no deep links. iOS has no usage descriptions, URL schemes or entitlements. Guarded by `test/unit/security_guard_test.dart`.
+- Release Android requests only the two permissions of the daily reminder (§33); only the launcher activity is exported; no deep links. iOS has no usage descriptions, URL schemes or entitlements. Guarded by `test/unit/security_guard_test.dart`.
 - Backup is off on Android (`allowBackup="false"` + `res/xml/data_extraction_rules.xml`). Keep PRIVACY_POLICY.md and the About text true when anything about stored data changes.
 - Only the documented `PrefKeys` are stored (settings, last-read Surah, and the `user.v1.*` data of Phase 24; DATA_MODEL.md §10). No logging in `lib/`; technical error details only under `kDebugMode`.
 - Never commit signing material; release still uses the debug key (SECURITY_REPORT.md S2) until the owner provides an upload keystore.
@@ -341,5 +341,13 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - A backup holds the reader's data and settings only, never Surah content. A new kind of saved user data goes into `UserBackup` (raise its version if old apps could not read the file), its strict decoding, both restore modes and the putting-back of data after a failure.
 - The backup file goes through `BackupFileService` and the system file screen. Change Dart, `MainActivity.kt` and `AppDelegate.swift` together. No storage permission, no upload.
 - The backup screen is reached only from My library, when saved data could not be read (the Settings row was removed, §30).
-- No repeating timer or background work.
+- No repeating timer or background work, except the daily reminder (§33).
 - Do not start Phase 23 or 28 before the owner approves it.
+
+## 33. Reminder rules (owner's request, 2026-12-23)
+
+- `assets/data/reminders.json` (DATA_MODEL.md §12) holds the short texts. Each one shortens an **explicit** command or prohibition that is already in a Surah file, with the same verse numbers; never add one without such a teaching. New or changed texts stay `draft`, need full tashkeel in Arabic and a run of `verse_overlap.dart`, and pass the usual gates through `SurahRepository.reminders`.
+- `ReminderOnOpen` wraps the home route: one reminder when the app opens and after 10 minutes away, never over a Surah. The owner wants every reader to see it, so it has no off switch and closes only with the X (or Back). Its "Waan gartay" and "Fur Suurada" buttons were removed at the owner's request; do not add them back unasked. Widget tests turn it off with `remindOnOpen: false` (the default of `launchApp`). The bell on the home screen shows a reminder at any time (`showAnyReminder`).
+- The daily notification is local: `ReminderService`, `Reminders.kt` + `MainActivity.kt`, `AppDelegate.swift` (change them together). Off by default; permission is asked only after the reader chooses a time. One inexact alarm on Android (no exact-alarm permission), 31 monthly repeating notifications on iOS. No service, no push, no package.
+- The device keeps a copy of the texts; `refreshReminder` replaces it when the app opens or the language changes, and removes it when nothing may be shown.
+- In Settings the names of the language and theme groups are for screen readers only: their height makes room for the reminder row on the one page.

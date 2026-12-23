@@ -1233,6 +1233,102 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'It could not be opened here, so it was copied.'**
   String get contactCopied;
+
+  /// Heading above a short reminder of something Allah commands.
+  ///
+  /// In en, this message translates to:
+  /// **'Allah commands'**
+  String get reminderCommand;
+
+  /// Heading above a short reminder of something Allah forbids.
+  ///
+  /// In en, this message translates to:
+  /// **'Allah forbids'**
+  String get reminderProhibition;
+
+  /// Button on a reminder: choose a time for a daily notification.
+  ///
+  /// In en, this message translates to:
+  /// **'Remind me every day'**
+  String get reminderDailyOffer;
+
+  /// Name of the bell button on the home screen, which shows one short reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminder'**
+  String get reminderTitle;
+
+  /// Settings row, dialog title and notification channel name.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily reminder'**
+  String get reminderDaily;
+
+  /// Value of the daily reminder row when it is off.
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get reminderOff;
+
+  /// Message after turning the daily reminder on. The device may show it a little later than the chosen time.
+  ///
+  /// In en, this message translates to:
+  /// **'You will be reminded every day at about {time}.'**
+  String reminderOn(String time);
+
+  /// Title of the time picker.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a time'**
+  String get reminderChooseTime;
+
+  /// Label of the hour field in the time picker.
+  ///
+  /// In en, this message translates to:
+  /// **'Hour'**
+  String get reminderHour;
+
+  /// Label of the minute field in the time picker.
+  ///
+  /// In en, this message translates to:
+  /// **'Minute'**
+  String get reminderMinute;
+
+  /// Error in the time picker.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid time'**
+  String get reminderTimeInvalid;
+
+  /// Button: choose another time for the daily reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Change the time'**
+  String get reminderChangeTime;
+
+  /// Button: turn the daily reminder off.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn off'**
+  String get reminderTurnOff;
+
+  /// Message after turning the daily reminder off.
+  ///
+  /// In en, this message translates to:
+  /// **'The daily reminder is off.'**
+  String get reminderTurnedOff;
+
+  /// Message when the device does not allow the app to show notifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications are off for this app. Allow them in the phone\'s settings, then try again.'**
+  String get reminderDenied;
+
+  /// Message when the device cannot schedule or cancel the reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'The daily reminder is not available on this device.'**
+  String get reminderFailed;
 }
 
 class _AppLocalizationsDelegate

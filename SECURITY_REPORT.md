@@ -4,7 +4,7 @@ Date: 2026-12-22. Companion reports: PRIVACY_AUDIT_REPORT.md, PERMISSIONS_AUDIT_
 
 **Summary:** the app has a small attack surface:
 - no network code;
-- no permissions in release;
+- no permissions in release (two since 2026-12-23, for the daily reminder: PERMISSIONS_AUDIT_REPORT.md);
 - one exported component (the launcher);
 - no deep links;
 - no secrets in the repository;
@@ -17,7 +17,7 @@ One issue was fixed: Android backup. Two release blockers remain open: the debug
 | Area | Finding | Evidence |
 |------|---------|----------|
 | Network | No HTTP, socket, WebSocket, `dart:io` or web-request code in `lib/` | `offline_guard_test.dart`; `offline_mode_test.dart` (0 attempts with the network blocked), Phase 19 |
-| Exported components | Only `MainActivity` (needed to start the app); no services, receivers, providers, deep links or URL schemes | `android/app/src/main/AndroidManifest.xml`; `security_guard_test.dart` |
+| Exported components | Only `MainActivity` (needed to start the app); no services, providers, deep links or URL schemes | `android/app/src/main/AndroidManifest.xml`; `security_guard_test.dart` |
 | Cleartext traffic | No `usesCleartextTraffic` and no network-security config; release has no INTERNET permission | `offline_guard_test.dart` |
 | Debuggable | No `debuggable=true` in any manifest or Gradle file; release builds are non-debuggable by default | `security_guard_test.dart` |
 | Secrets | 0 API keys, private keys, tokens or signing passwords in 1,330+ tracked files and 0 signing files in git history | `security_guard_test.dart`; `git log --all --name-only` |

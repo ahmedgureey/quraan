@@ -159,6 +159,7 @@ void main() {
         userData: UserDataController(UserDataRepository(prefs)),
         surahRepository: repository({}),
         storageAvailable: false,
+        remindOnOpen: false,
       ),
     );
     await settle(t);

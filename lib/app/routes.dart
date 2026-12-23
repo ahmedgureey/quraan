@@ -6,6 +6,7 @@ import '../features/backup/backup_screen.dart';
 import '../features/dev_showcase/design_showcase_screen.dart';
 import '../features/library/library_screen.dart';
 import '../features/library/note_screen.dart';
+import '../features/reminder/reminder_on_open.dart';
 import '../features/search/search_screen.dart';
 import '../features/settings/settings_screen.dart';
 import '../features/splash/splash_screen.dart';
@@ -48,7 +49,7 @@ final class SurahRouteArgs {
 
 Widget _pageFor(RouteSettings settings) => switch (settings.name) {
   AppRoutes.splash => const SplashScreen(),
-  AppRoutes.surahs => const SurahListScreen(),
+  AppRoutes.surahs => const ReminderOnOpen(child: SurahListScreen()),
   AppRoutes.surah when settings.arguments is SurahRouteArgs =>
     SurahDetailsScreen(args: settings.arguments! as SurahRouteArgs),
   AppRoutes.search => const SearchScreen(),

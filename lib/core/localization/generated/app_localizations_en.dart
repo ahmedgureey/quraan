@@ -683,4 +683,56 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get contactCopied => 'It could not be opened here, so it was copied.';
+
+  @override
+  String get reminderCommand => 'Allah commands';
+
+  @override
+  String get reminderProhibition => 'Allah forbids';
+
+  @override
+  String get reminderDailyOffer => 'Remind me every day';
+
+  @override
+  String get reminderTitle => 'Reminder';
+
+  @override
+  String get reminderDaily => 'Daily reminder';
+
+  @override
+  String get reminderOff => 'Off';
+
+  @override
+  String reminderOn(String time) {
+    return 'You will be reminded every day at about $time.';
+  }
+
+  @override
+  String get reminderChooseTime => 'Choose a time';
+
+  @override
+  String get reminderHour => 'Hour';
+
+  @override
+  String get reminderMinute => 'Minute';
+
+  @override
+  String get reminderTimeInvalid => 'Enter a valid time';
+
+  @override
+  String get reminderChangeTime => 'Change the time';
+
+  @override
+  String get reminderTurnOff => 'Turn off';
+
+  @override
+  String get reminderTurnedOff => 'The daily reminder is off.';
+
+  @override
+  String get reminderDenied =>
+      'Notifications are off for this app. Allow them in the phone\'s settings, then try again.';
+
+  @override
+  String get reminderFailed =>
+      'The daily reminder is not available on this device.';
 }

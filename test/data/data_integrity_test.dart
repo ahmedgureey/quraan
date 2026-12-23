@@ -36,7 +36,7 @@ void main() {
   test('the bundled data passes', () {
     final report = checkDataIntegrity(files, schemas);
     expect(report.issues, isEmpty);
-    expect(report.filesRead, 230);
+    expect(report.filesRead, 231);
   });
 
   group('each kind of damage is found and named', () {

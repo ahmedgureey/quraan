@@ -1,15 +1,18 @@
 import Flutter
 import UIKit
 import UniformTypeIdentifiers
+import UserNotifications
 
 @main
 @objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
   private let backup = BackupFiles()
+  private let reminders = Reminders()
 
   override func application(
     _ application: UIApplication,
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
   ) -> Bool {
+    UNUserNotificationCenter.current().delegate = reminders
     return super.application(application, didFinishLaunchingWithOptions: launchOptions)
   }
 
@@ -57,6 +60,13 @@ import UniformTypeIdentifiers
         result(FlutterMethodNotImplemented)
       }
     }
+    // Counterpart of lib/data/services/reminder_service.dart.
+    let reminder = FlutterMethodChannel(
+      name: "hanuunkaquraanka/reminder",
+      binaryMessenger: engineBridge.applicationRegistrar.messenger())
+    reminder.setMethodCallHandler { [reminders] call, result in
+      reminders.handle(call, result)
+    }
     // Counterpart of lib/data/services/backup_file_service.dart.
     let files = FlutterMethodChannel(
       name: "hanuunkaquraanka/backup",
@@ -89,6 +99,63 @@ import UniformTypeIdentifiers
     var top = window?.rootViewController
     while let presented = top?.presentedViewController { top = presented }
     return top
+  }
+}
+
+/// The daily reminder: 31 local notifications, one for each day of the month,
+/// that the system repeats every month. Nothing is sent or received.
+private final class Reminders: NSObject, UNUserNotificationCenterDelegate {
+  private let center = UNUserNotificationCenter.current()
+
+  func handle(_ call: FlutterMethodCall, _ result: @escaping FlutterResult) {
+    switch call.method {
+    case "schedule":
+      guard let args = call.arguments as? [String: Any],
+        let minutes = args["minutes"] as? Int,
+        let titles = args["titles"] as? [String],
+        let bodies = args["bodies"] as? [String],
+        titles.count == bodies.count
+      else {
+        result(FlutterError(code: "bad_arguments", message: nil, details: nil))
+        return
+      }
+      let schedule: (Bool) -> Void = { [center] allowed in
+        center.removeAllPendingNotificationRequests()
+        if allowed {
+          for (index, title) in titles.enumerated() {
+            let content = UNMutableNotificationContent()
+            content.title = title
+            content.body = bodies[index]
+            content.sound = .default
+            let time = DateComponents(
+              day: index + 1, hour: minutes / 60, minute: minutes % 60)
+            center.add(
+              UNNotificationRequest(
+                identifier: "daily-reminder-\(index + 1)", content: content,
+                trigger: UNCalendarNotificationTrigger(dateMatching: time, repeats: true)))
+          }
+        }
+        DispatchQueue.main.async { result(allowed) }
+      }
+      if args["ask"] as? Bool == true {
+        center.requestAuthorization(options: [.alert, .sound]) { allowed, _ in schedule(allowed) }
+      } else {
+        center.getNotificationSettings { schedule($0.authorizationStatus == .authorized) }
+      }
+    case "cancel":
+      center.removeAllPendingNotificationRequests()
+      result(nil)
+    default:
+      result(FlutterMethodNotImplemented)
+    }
+  }
+
+  /// Shows the reminder also while the app is open.
+  func userNotificationCenter(
+    _ center: UNUserNotificationCenter, willPresent notification: UNNotification,
+    withCompletionHandler completionHandler: @escaping (UNNotificationPresentationOptions) -> Void
+  ) {
+    completionHandler([.banner, .sound])
   }
 }
 

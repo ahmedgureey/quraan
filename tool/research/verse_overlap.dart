@@ -17,6 +17,11 @@ import 'dart:io';
 void main(List<String> args) {
   final min = args.isNotEmpty ? int.parse(args.first) : 4;
   final only = args.skip(1).map(int.parse).toSet();
+  final reminders =
+      ((jsonDecode(File('assets/data/reminders.json').readAsStringSync())
+                  as Map<String, dynamic>)['items']
+              as List)
+          .cast<Map<String, dynamic>>();
   var total = 0;
   for (var n = 1; n <= 114; n++) {
     if (only.isNotEmpty && !only.contains(n)) continue;
@@ -66,6 +71,14 @@ void main(List<String> args) {
 
     final ov = s['overview'] as Map<String, dynamic>;
     scan('$id-overview', 'text', (ov['text'] as Map)['ar'] as String?);
+    for (final r in reminders) {
+      if (!(r['teaching'] as String).startsWith(id)) continue;
+      scan(
+        'reminder ${r['teaching']}',
+        'text',
+        (r['text'] as Map)['ar'] as String?,
+      );
+    }
     for (final section in ['commands', 'prohibitions']) {
       for (final t in (s[section] as List).cast<Map<String, dynamic>>()) {
         scan('${t['id']}', 'title', (t['title'] as Map)['ar'] as String?);

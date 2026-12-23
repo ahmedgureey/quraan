@@ -50,6 +50,7 @@ IntegrityReport checkDataIntegrity(
   final expected = {
     'metadata.json': 'metadata.schema.json',
     'surah_index.json': 'surah_index.schema.json',
+    'reminders.json': 'reminders.schema.json',
     for (final id in ids) 'surahs/$id.json': 'surah.schema.json',
     for (final id in ids) 'education/$id.json': 'education.schema.json',
   };

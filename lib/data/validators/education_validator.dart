@@ -6,8 +6,7 @@ import '../models/localized_text.dart';
 import '../models/reference.dart';
 import '../models/surah_education.dart';
 import '../models/surah_summary.dart';
-import '../models/verification.dart';
-import 'content_hash.dart';
+import 'review_record_check.dart';
 import 'surah_validator.dart';
 
 /// Structural checks of assets/data/education/NNN.json (Phase 26). Like
@@ -22,7 +21,6 @@ final class EducationValidator {
   static const int maxLessons = 6;
   static const int maxRelated = 3;
 
-  static final RegExp _reviewerId = RegExp(r'^R-\d{2,}$');
   static final RegExp _arabic = RegExp('[\u0621-\u064A]');
   static final RegExp _latin = RegExp('[A-Za-z]');
 
@@ -118,7 +116,14 @@ final class EducationValidator {
 
     _texts(e, path);
     _references(json, path, index);
-    _review(e, json, path);
+    checkReviewRecord(
+      e.verification,
+      json,
+      path,
+      contentVersion: e.contentVersion,
+      production: _production,
+      onError: _error,
+    );
   }
 
   void _verses(List<VerseRange> verses, String at, int ayahCount) {
@@ -200,58 +205,6 @@ final class EducationValidator {
     }
     if (_production && !r.status.isVerified) {
       _error('UNVERIFIED_REFERENCE', at, r.status.json);
-    }
-  }
-
-  void _review(SurahEducation e, Map<String, Object?> json, String path) {
-    final v = e.verification;
-    final at = '$path.verification';
-    if (e.contentVersion < 1) {
-      _error('INCONSISTENT_VERSION', '$path.contentVersion', 'must be ≥ 1');
-    }
-    if (v.status.isVerified) {
-      final scholarApproved = v.history.any(
-        (h) =>
-            h.status == VerificationStatus.verified &&
-            h.role == ReviewerRole.scholar &&
-            h.reviewerId == v.reviewedBy &&
-            h.contentVersion == e.contentVersion,
-      );
-      if (!_reviewerId.hasMatch(v.reviewedBy ?? '') ||
-          v.reviewedAt == null ||
-          !scholarApproved) {
-        _error('MISSING_APPROVAL', at, 'verified without a scholar\'s record');
-      }
-      if (v.approvedContentVersion != e.contentVersion ||
-          v.approvedContentHash != contentHash(json)) {
-        _error('APPROVAL_INVALIDATED', at, 'content differs from approval');
-      }
-    } else {
-      if (_production) {
-        _error('UNVERIFIED_CONTENT', at, 'status is ${v.status.json}');
-      }
-      if (v.reviewedBy != null ||
-          v.reviewedAt != null ||
-          v.approvedContentVersion != null ||
-          v.approvedContentHash != null) {
-        _error('STALE_APPROVAL', at, 'approval fields on unapproved content');
-      }
-    }
-    final canonical = canonicalHash(json);
-    for (final MapEntry(:key, :value) in v.translations.entries) {
-      final where = '$at.translations.${key.code}';
-      if (value.sourceHash != canonical) {
-        _error('TRANSLATION_SOURCE_CHANGED', where, 'expected $canonical');
-      }
-      if (value.status.isHumanReviewed &&
-          !v.history.any(
-            (h) => h.language == key && h.translationStatus == value.status,
-          )) {
-        _error('MISSING_APPROVAL', where, 'no review step recorded');
-      }
-      if (_production && !value.status.isApproved) {
-        _error('UNAPPROVED_TRANSLATION', where, value.status.json);
-      }
     }
   }
 }

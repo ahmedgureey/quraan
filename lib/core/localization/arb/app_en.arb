@@ -826,5 +826,74 @@
   "contactCopied": "It could not be opened here, so it was copied.",
   "@contactCopied": {
     "description": "Message when WhatsApp or an email app is missing and the number or address went to the clipboard."
+  },
+  "reminderCommand": "Allah commands",
+  "@reminderCommand": {
+    "description": "Heading above a short reminder of something Allah commands."
+  },
+  "reminderProhibition": "Allah forbids",
+  "@reminderProhibition": {
+    "description": "Heading above a short reminder of something Allah forbids."
+  },
+  "reminderDailyOffer": "Remind me every day",
+  "@reminderDailyOffer": {
+    "description": "Button on a reminder: choose a time for a daily notification."
+  },
+  "reminderTitle": "Reminder",
+  "@reminderTitle": {
+    "description": "Name of the bell button on the home screen, which shows one short reminder."
+  },
+  "reminderDaily": "Daily reminder",
+  "@reminderDaily": {
+    "description": "Settings row, dialog title and notification channel name."
+  },
+  "reminderOff": "Off",
+  "@reminderOff": {
+    "description": "Value of the daily reminder row when it is off."
+  },
+  "reminderOn": "You will be reminded every day at about {time}.",
+  "@reminderOn": {
+    "description": "Message after turning the daily reminder on. The device may show it a little later than the chosen time.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderChooseTime": "Choose a time",
+  "@reminderChooseTime": {
+    "description": "Title of the time picker."
+  },
+  "reminderHour": "Hour",
+  "@reminderHour": {
+    "description": "Label of the hour field in the time picker."
+  },
+  "reminderMinute": "Minute",
+  "@reminderMinute": {
+    "description": "Label of the minute field in the time picker."
+  },
+  "reminderTimeInvalid": "Enter a valid time",
+  "@reminderTimeInvalid": {
+    "description": "Error in the time picker."
+  },
+  "reminderChangeTime": "Change the time",
+  "@reminderChangeTime": {
+    "description": "Button: choose another time for the daily reminder."
+  },
+  "reminderTurnOff": "Turn off",
+  "@reminderTurnOff": {
+    "description": "Button: turn the daily reminder off."
+  },
+  "reminderTurnedOff": "The daily reminder is off.",
+  "@reminderTurnedOff": {
+    "description": "Message after turning the daily reminder off."
+  },
+  "reminderDenied": "Notifications are off for this app. Allow them in the phone's settings, then try again.",
+  "@reminderDenied": {
+    "description": "Message when the device does not allow the app to show notifications."
+  },
+  "reminderFailed": "The daily reminder is not available on this device.",
+  "@reminderFailed": {
+    "description": "Message when the device cannot schedule or cancel the reminder."
   }
 }

@@ -21,6 +21,7 @@ import '../../core/widgets/settings_row.dart';
 import '../../core/widgets/theme_mode_selector.dart';
 import '../../data/services/contact_service.dart';
 import '../library/user_data_messages.dart';
+import '../reminder/daily_reminder.dart';
 
 /// Settings (SCREEN_FLOW.md §2.6): language, appearance, reading size and
 /// app information. Every change applies immediately and is saved locally.
@@ -70,21 +71,27 @@ class SettingsScreen extends StatelessWidget {
                           ),
                         ),
 
-                      SettingsGroupLabel(l10n.settingsLanguage),
-                      LanguageSelector(
-                        value: settings.language,
-                        onChanged: (language) =>
-                            unawaited(controller.setLanguage(language)),
+                      // The languages and themes name themselves; the group
+                      // names are for screen readers and save the height
+                      // that keeps this one page.
+                      _Named(
+                        label: l10n.settingsLanguage,
+                        child: LanguageSelector(
+                          value: settings.language,
+                          onChanged: (language) =>
+                              unawaited(controller.setLanguage(language)),
+                        ),
                       ),
-
-                      SettingsGroupLabel(l10n.settingsTheme),
-                      ThemeModeSelector(
-                        value: settings.themeMode,
-                        onChanged: (mode) =>
-                            unawaited(controller.setThemeMode(mode)),
+                      const SizedBox(height: AppSpacing.xxs),
+                      _Named(
+                        label: l10n.settingsTheme,
+                        child: ThemeModeSelector(
+                          value: settings.themeMode,
+                          onChanged: (mode) =>
+                              unawaited(controller.setThemeMode(mode)),
+                        ),
                       ),
-
-                      const SizedBox(height: AppSpacing.xs),
+                      const SizedBox(height: AppSpacing.xxs),
                       ReadingOptions(
                         textScale: settings.textScale,
                         onTextScale: (scale) =>
@@ -100,6 +107,7 @@ class SettingsScreen extends StatelessWidget {
                       const SizedBox(height: AppSpacing.xs),
                       RowGroup(
                         children: [
+                          const _DailyReminder(),
                           SettingsRow(
                             key: const ValueKey('settings-reset'),
                             icon: AppIcons.reset,
@@ -170,6 +178,71 @@ class SettingsScreen extends StatelessWidget {
               ],
             );
           },
+        ),
+      ),
+    );
+  }
+}
+
+/// Names a group of choices for screen readers only.
+class _Named extends StatelessWidget {
+  const _Named({required this.label, required this.child});
+
+  final String label;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    container: true,
+    explicitChildNodes: true,
+    label: label,
+    child: child,
+  );
+}
+
+/// The daily reminder: off, or on at the time the reader chose.
+class _DailyReminder extends StatelessWidget {
+  const _DailyReminder();
+
+  Future<void> _change(BuildContext context) async {
+    final l10n = AppLocalizations.of(context);
+    final keep = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        scrollable: true,
+        title: Text(l10n.reminderDaily),
+        actions: [
+          TextButton(
+            key: const ValueKey('reminder-turn-off'),
+            onPressed: () => Navigator.of(context).pop(false),
+            child: Text(l10n.reminderTurnOff),
+          ),
+          TextButton(
+            key: const ValueKey('reminder-change-time'),
+            onPressed: () => Navigator.of(context).pop(true),
+            child: Text(l10n.reminderChangeTime),
+          ),
+        ],
+      ),
+    );
+    if (keep == null || !context.mounted) return;
+    await (keep ? chooseReminderTime(context) : turnReminderOff(context));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return ValueListenableBuilder<int?>(
+      valueListenable: AppScope.of(context).settingsController.reminderTime,
+      builder: (context, minutes, _) => SettingsRow(
+        key: const ValueKey('settings-reminder'),
+        icon: AppIcons.reminder,
+        title: l10n.reminderDaily,
+        value: minutes == null
+            ? l10n.reminderOff
+            : reminderTimeLabel(context, minutes),
+        onTap: () => unawaited(
+          minutes == null ? chooseReminderTime(context) : _change(context),
         ),
       ),
     );

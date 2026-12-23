@@ -52,6 +52,7 @@ abstract final class AppIcons {
   static const IconData bookmark = Icons.bookmark;
   static const IconData bookmarkAdd = Icons.bookmark_border;
   static const IconData recent = Icons.history;
+  static const IconData reminder = Icons.notifications_outlined;
   static const IconData note = Icons.edit_note;
   static const IconData share = Icons.share_outlined;
   static const IconData random = Icons.shuffle;

@@ -56,6 +56,18 @@ class SettingsRepository {
 
   Future<bool> clearLastReadSurah() => _prefs.remove(PrefKeys.lastReadSurah);
 
+  /// Minutes after midnight (0–1439), or null when the reminder is off.
+  int? loadReminderTime() {
+    final minutes = _read<int>(PrefKeys.reminderTime);
+    return minutes != null && minutes >= 0 && minutes < 24 * 60
+        ? minutes
+        : null;
+  }
+
+  Future<bool> saveReminderTime(int? minutes) => minutes == null
+      ? _prefs.remove(PrefKeys.reminderTime)
+      : _prefs.setInt(PrefKeys.reminderTime, minutes);
+
   /// Returns `false` if the platform failed to persist the value.
   Future<bool> saveLanguage(AppLanguage language) =>
       _prefs.setString(PrefKeys.languageCode, language.code);

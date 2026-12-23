@@ -348,20 +348,21 @@ void main() {
   testWidgets('Tab moves through the actions and rows; Enter opens', (t) async {
     await launchApp(t, prefs: prefs('en'));
     final rects = <Rect>[];
-    for (var i = 0; i < 5; i++) {
+    for (var i = 0; i < 6; i++) {
       await t.sendKeyEvent(LogicalKeyboardKey.tab);
       await t.pump();
       final focus = FocusManager.instance.primaryFocus!;
       rects.add(t.getRect(find.byElementPredicate((e) => e == focus.context)));
     }
-    // Library, search and settings in the app bar, the random Surah button,
-    // then the first Surah row.
+    // Reminder, library, search and settings in the app bar, the random Surah
+    // button, then the first Surah row.
     expect(rects[0].top, lessThan(60));
     expect(rects[1].top, lessThan(60));
     expect(rects[2].top, lessThan(60));
-    expect(rects[3], t.getRect(find.byKey(const ValueKey('random-surah'))));
+    expect(rects[3].top, lessThan(60));
+    expect(rects[4], t.getRect(find.byKey(const ValueKey('random-surah'))));
     expect(
-      rects[4],
+      rects[5],
       t.getRect(
         find.descendant(
           of: find.byKey(const ValueKey('surah-1')),

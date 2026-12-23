@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter/foundation.dart';
@@ -17,6 +18,7 @@ import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/state_views.dart';
 import '../../core/widgets/surah_list_item.dart';
 import '../../data/models/surah_summary.dart';
+import '../reminder/reminder_dialog.dart';
 import 'surah_formatting.dart';
 
 /// Home: a compact list of Surahs (SCREEN_FLOW.md §2.3). The list itself is
@@ -57,6 +59,12 @@ class _SurahListScreenState extends State<SurahListScreen> {
       appBar: AppTopBar(
         title: l10n.surahListTitle,
         actions: [
+          AppIconButton(
+            key: const ValueKey('open-reminder'),
+            icon: AppIcons.reminder,
+            tooltip: l10n.reminderTitle,
+            onPressed: () => unawaited(showAnyReminder(context)),
+          ),
           AppIconButton(
             key: const ValueKey('open-library'),
             icon: AppIcons.library,

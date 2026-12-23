@@ -1,10 +1,13 @@
 package com.example.hanuunkaquraanka
 
+import android.Manifest
 import android.app.Activity
 import android.content.Intent
 import android.net.Uri
+import android.os.Build
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
+import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import java.io.ByteArrayOutputStream
 import kotlin.concurrent.thread
@@ -13,6 +16,8 @@ class MainActivity : FlutterActivity() {
     private var backupResult: MethodChannel.Result? = null
     private var backupBytes: ByteArray? = null
     private var backupLimit = 0
+    private var reminderCall: MethodCall? = null
+    private var reminderResult: MethodChannel.Result? = null
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
@@ -59,6 +64,32 @@ class MainActivity : FlutterActivity() {
                     else -> result.error("no_app", null, null)
                 }
             }
+        // Counterpart of lib/data/services/reminder_service.dart.
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "hanuunkaquraanka/reminder")
+            .setMethodCallHandler { call, result ->
+                when (call.method) {
+                    "schedule" -> when {
+                        reminderResult != null -> result.error("busy", null, null)
+                        Reminders.allowed(this) ||
+                            call.argument<Boolean>("ask") != true ||
+                            Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ->
+                            scheduleReminder(call, result)
+                        else -> {
+                            reminderCall = call
+                            reminderResult = result
+                            requestPermissions(
+                                arrayOf(Manifest.permission.POST_NOTIFICATIONS),
+                                ALLOW_REMINDER,
+                            )
+                        }
+                    }
+                    "cancel" -> {
+                        Reminders.cancel(this)
+                        result.success(null)
+                    }
+                    else -> result.notImplemented()
+                }
+            }
         // Counterpart of lib/data/services/backup_file_service.dart. The
         // system's file screen gives access to the one file the reader picks,
         // so no storage permission is needed.
@@ -89,6 +120,37 @@ class MainActivity : FlutterActivity() {
                     }
                 }
             }
+    }
+
+    override fun onRequestPermissionsResult(
+        requestCode: Int,
+        permissions: Array<out String>,
+        grantResults: IntArray,
+    ) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        if (requestCode != ALLOW_REMINDER) return
+        val call = reminderCall ?: return
+        val result = reminderResult ?: return
+        reminderCall = null
+        reminderResult = null
+        scheduleReminder(call, result)
+    }
+
+    /** Answers whether notifications are allowed; without that nothing stays scheduled. */
+    private fun scheduleReminder(call: MethodCall, result: MethodChannel.Result) {
+        if (!Reminders.allowed(this)) {
+            Reminders.cancel(this)
+            result.success(false)
+            return
+        }
+        Reminders.save(
+            this,
+            call.argument<Int>("minutes")!!,
+            call.argument<List<String>>("titles")!!,
+            call.argument<List<String>>("bodies")!!,
+            call.argument<String>("channelName")!!,
+        )
+        result.success(true)
     }
 
     private fun opens(intent: Intent): Boolean =
@@ -169,5 +231,6 @@ class MainActivity : FlutterActivity() {
     private companion object {
         const val SAVE_BACKUP = 4101
         const val OPEN_BACKUP = 4102
+        const val ALLOW_REMINDER = 4103
     }
 }

@@ -22,6 +22,7 @@ class HanuunkaApp extends StatelessWidget {
     required this.surahRepository,
     required this.userData,
     this.storageAvailable = true,
+    this.remindOnOpen = true,
   });
 
   final SettingsController settingsController;
@@ -31,6 +32,9 @@ class HanuunkaApp extends StatelessWidget {
   /// See [AppScope.storageAvailable].
   final bool storageAvailable;
 
+  /// See [AppScope.remindOnOpen].
+  final bool remindOnOpen;
+
   @override
   Widget build(BuildContext context) {
     return AppScope(
@@ -38,6 +42,7 @@ class HanuunkaApp extends StatelessWidget {
       surahRepository: surahRepository,
       userData: userData,
       storageAvailable: storageAvailable,
+      remindOnOpen: remindOnOpen,
       child: ListenableBuilder(
         listenable: settingsController,
         builder: (context, _) {

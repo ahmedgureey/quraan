@@ -46,6 +46,9 @@ abstract final class PrefKeys {
   /// Number (1–114) of the Surah last opened, for "Continue reading".
   static const String lastReadSurah = 'pref.v1.lastReadSurah';
 
+  /// Time of the daily reminder in minutes after midnight; absent when off.
+  static const String reminderTime = 'pref.v1.reminderTime';
+
   // The reader's own data (Phase 24, LOCAL_USER_DATA_REPORT.md). Lists hold
   // Surah IDs ("001"–"114").
   static const String favorites = 'user.v1.favorites';

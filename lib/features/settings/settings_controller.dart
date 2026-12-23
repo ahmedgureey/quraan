@@ -11,7 +11,8 @@ import '../../data/repositories/settings_repository.dart';
 class SettingsController extends ChangeNotifier {
   SettingsController(this._repository)
     : _settings = _repository.load(),
-      lastReadSurah = ValueNotifier(_repository.loadLastReadSurah());
+      lastReadSurah = ValueNotifier(_repository.loadLastReadSurah()),
+      reminderTime = ValueNotifier(_repository.loadReminderTime());
 
   final SettingsRepository _repository;
   AppSettings _settings;
@@ -22,6 +23,20 @@ class SettingsController extends ChangeNotifier {
   /// The Surah last opened, for "Continue reading". Kept apart from
   /// [settings] so opening a Surah does not rebuild the whole app.
   final ValueNotifier<int?> lastReadSurah;
+
+  /// Time of the daily reminder in minutes after midnight, or null when it
+  /// is off. Not part of [settings]: it belongs to this device's own schedule,
+  /// so neither a reset nor a backup changes it.
+  final ValueNotifier<int?> reminderTime;
+
+  Future<bool> setReminderTime(int? minutes) async {
+    reminderTime.value = minutes;
+    try {
+      return await _repository.saveReminderTime(minutes);
+    } on Exception {
+      return false;
+    }
+  }
 
   /// Called when a Surah has loaded. A failed save is ignored: it only
   /// means "Continue reading" points to an older Surah next time.
@@ -48,6 +63,7 @@ class SettingsController extends ChangeNotifier {
   @override
   void dispose() {
     lastReadSurah.dispose();
+    reminderTime.dispose();
     super.dispose();
   }
 

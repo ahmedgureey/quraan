@@ -686,4 +686,56 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String get contactCopied =>
       'Halkan lagama furi karo, markaa waa la koobi gareeyay.';
+
+  @override
+  String get reminderCommand => 'Allah wuxuu amray';
+
+  @override
+  String get reminderProhibition => 'Allah wuxuu reebay';
+
+  @override
+  String get reminderDailyOffer => 'I xasuusi maalin kasta';
+
+  @override
+  String get reminderTitle => 'Xasuusin';
+
+  @override
+  String get reminderDaily => 'Xasuusin maalinle ah';
+
+  @override
+  String get reminderOff => 'Way damisan tahay';
+
+  @override
+  String reminderOn(String time) {
+    return 'Maalin kasta waa lagu xasuusin doonaa ku dhowaad $time.';
+  }
+
+  @override
+  String get reminderChooseTime => 'Dooro waqtiga';
+
+  @override
+  String get reminderHour => 'Saacadda';
+
+  @override
+  String get reminderMinute => 'Daqiiqadda';
+
+  @override
+  String get reminderTimeInvalid => 'Geli waqti sax ah';
+
+  @override
+  String get reminderChangeTime => 'Beddel waqtiga';
+
+  @override
+  String get reminderTurnOff => 'Dami';
+
+  @override
+  String get reminderTurnedOff => 'Xasuusinta maalinlaha ah waa la damiyay.';
+
+  @override
+  String get reminderDenied =>
+      'Ogeysiisyada app-kan waa xiran yihiin. Ka oggolow dejinta taleefanka, kadibna isku day mar kale.';
+
+  @override
+  String get reminderFailed =>
+      'Xasuusinta maalinlaha ah kama shaqayso aaladdan.';
 }

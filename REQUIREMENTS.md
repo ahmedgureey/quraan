@@ -22,6 +22,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 - Reading experience (Phase 25): focus mode, line spacing, four bundled Arabic fonts, back to top.
 - Educational content per Surah (Phase 26): introduction, key themes, lessons, revelation context and related Surahs, each with sources and behind the same approval gates.
 - Personal features stored on the device only (Phase 24): favorites, bookmarks, recently viewed, reading position and notes; sharing of approved Surah content through the system share sheet; random Surah.
+- Reminders (owner's request, 2026-12-23): a short command or prohibition shown when the app opens, and an optional daily notification at a time the reader chooses, made by the device itself.
 - A three-language interface and content, with full Arabic RTL.
 - Light, Dark and System themes, plus adjustable text size.
 - Local search over Surah names, numbers and teaching text.
@@ -96,6 +97,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 - **FR-T4** All settings persist locally and apply immediately.
 - **FR-T5** "Reset settings" restores the defaults (decision D-09).
 - **FR-T6** A link to the About screen.
+- **FR-T7** Daily reminder: off by default; the reader chooses the time, changes it or turns it off. The device's permission question appears only then.
 
 ### 4.6 About
 - **FR-A1** Shows the app's purpose and how to use it.
@@ -175,3 +177,4 @@ The product is accepted for release when **all** of these are true and have been
 | D-16 | Location of these docs | Placed in the Flutter project root (`hanuunkaquraanka/`), the de-facto project root; move if the owner prefers the outer folder |
 | D-17 | Backup of the reader's data (Phase 27, requested by the owner) | A local, unencrypted JSON file chosen in the system file screen; add or replace; no upload |
 | D-18 | "Draft, not approved" notices in the app | Removed from the list and Surah pages at the owner's request (2026-12-23). Approval gates unchanged: release builds show no unreviewed text |
+| D-19 | Reminders and daily notification (requested by the owner, 2026-12-23) | Local notifications only, through our own native code; permissions `POST_NOTIFICATIONS` and `RECEIVE_BOOT_COMPLETED`; no exact-alarm permission, so the notification may come some minutes late |

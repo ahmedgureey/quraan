@@ -17,11 +17,13 @@ Future<HanuunkaApp> buildTestApp({
   Map<String, Object> prefs = const {},
   SurahRepository? repository,
   bool allowsUnverified = true,
+  bool remindOnOpen = false,
 }) async {
   SharedPreferences.resetStatic();
   SharedPreferences.setMockInitialValues(prefs);
   final instance = await SharedPreferences.getInstance();
   return HanuunkaApp(
+    remindOnOpen: remindOnOpen,
     settingsController: SettingsController(SettingsRepository(instance)),
     userData: UserDataController(UserDataRepository(instance)),
     surahRepository:
@@ -62,6 +64,7 @@ Future<void> launchApp(
   Size size = kIphonePro,
   SurahRepository? repository,
   bool allowsUnverified = true,
+  bool remindOnOpen = false,
 }) async {
   setScreenSize(tester, size);
   await tester.pumpWidget(
@@ -69,6 +72,7 @@ Future<void> launchApp(
       prefs: prefs,
       repository: repository,
       allowsUnverified: allowsUnverified,
+      remindOnOpen: remindOnOpen,
     ),
   );
   await settle(tester);

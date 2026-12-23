@@ -72,10 +72,11 @@
 
 ### 2.3 Surah List (Home)
 **Responsibility:** browse all 114 Surahs and act as the main hub.
-- App bar: title, My library, Search and Settings actions. Header: "Continue reading" and "Open a random Surah".
+- App bar: title, Reminder (a bell that shows one short reminder at once), My library, Search and Settings actions. Header: "Continue reading" and "Open a random Surah".
 - A `ListView.builder` (lazy) with 114 rows. Each row shows the number badge, localized name, Arabic name (always shown, in the Arabic font), and a secondary line with revelation type and ayah count (D-07).
 - Tap → `/surah?number=n`.
 - Scroll position is kept when returning from details.
+- When the app opens, and when the reader comes back to this screen after 10 minutes or more, a dialog shows one short reminder with its Surah and verse numbers. It closes with the X at the top; it can also turn on the daily reminder (owner's request, 2026-12-23).
 - **Loading state:** a skeleton list while `index.json` parses (usually instant).
 - **Empty state:** not reachable in a valid build. Defensively it shows "No Surahs available", logged in debug only.
 - **Dev-build state:** rows whose content isn't loaded or approved show a "In preparation" chip (the UNVERIFIED banner was removed, D-18).
@@ -132,6 +133,7 @@ App bar: favorite, bookmark, and a menu with Reading options, Focus mode and Sha
 - Reading options (Phase 25): line spacing, Arabic font. The same controls open over a Surah. Focus mode is in the Surah menu.
 - Reset reading progress (with confirmation): last opened Surah and place in every Surah.
 - Contact: the owner's WhatsApp number and email; a tap opens WhatsApp or the email app, or copies the text if there is none (owner's request, 2026-12-23).
+- Daily reminder: off, or the chosen time. A tap opens the time picker; when it is on, it offers another time or turning it off.
 - About → `/about`, with the app version.
 - The whole page fits a 360x800 phone without scrolling at normal text size (in Arabic, 412x915).
 - **Error state:** if saving fails, keep the in-memory value and show a SnackBar warning.

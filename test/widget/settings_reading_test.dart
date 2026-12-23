@@ -52,7 +52,7 @@ void main() {
 
     await tapKey(tester, 'settings-language-ar');
     expect(find.text('الإعدادات'), findsOneWidget); // screen title
-    expect(find.text('المظهر'), findsOneWidget); // section label
+    expect(find.bySemanticsLabel('المظهر'), findsOneWidget); // section label
     expect(dir(tester, SettingsScreen), TextDirection.rtl);
 
     await tapKey(tester, 'settings-language-so');

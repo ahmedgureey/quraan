@@ -1,6 +1,6 @@
 # Privacy Policy: Hanunka Quranka
 
-Last updated: 2026-12-23. This policy describes the app as built and inspected in Phase 21 (see PRIVACY_AUDIT_REPORT.md), with "Continue reading", teaching search and the personal features of Phase 24 and the reading options of Phase 25 and the backup file of Phase 27 added afterwards. It is not legal advice. The owner should have it reviewed before publishing it in an app store.
+Last updated: 2026-12-23. This policy describes the app as built and inspected in Phase 21 (see PRIVACY_AUDIT_REPORT.md), with "Continue reading", teaching search and the personal features of Phase 24 and the reading options of Phase 25 and the backup file of Phase 27 and the daily reminder added afterwards. It is not legal advice. The owner should have it reviewed before publishing it in an app store.
 
 ## What the app collects
 
@@ -19,6 +19,7 @@ The app saves your display settings, and what you create or do in the app so you
 | Line spacing | A percentage, for example 115% |
 | Focus mode | On or off |
 | Last Surah opened | A number from 1 to 114 , for "Continue reading" |
+| Daily reminder | The time you chose, if you turned the reminder on. The app also keeps the reminder texts of the month for the notification |
 | Favorites | The numbers of the Surahs you marked |
 | Bookmarks | The numbers of the Surahs you bookmarked |
 | Recently viewed | The numbers of the last 20 different Surahs you opened, newest first, without times |
@@ -56,11 +57,13 @@ The operating system may collect its own diagnostics (for example crash reports 
 
 ## Device permissions
 
-The app requests **no** device permissions: no camera, microphone, location, contacts, photos, storage (a backup file is chosen in the system's own file screen), Bluetooth or notifications.
+The app asks for one permission, and only if you turn on **Settings → Daily reminder**: to show notifications. Your device makes the notification itself at the time you chose; nothing is sent or received. On Android the app is also told when the phone has restarted, only to set that reminder again. Turning the reminder off removes it from the device.
+
+The app requests no other device permission: no camera, microphone, location, contacts, photos, storage (a backup file is chosen in the system's own file screen) or Bluetooth.
 
 ## How to clear your data
 
-- **Settings → Reset settings** restores appearance, text size and the reading options to their defaults. Your language, lists, notes and reading progress are kept.
+- **Settings → Reset settings** restores appearance, text size and the reading options to their defaults. Your language, daily reminder, lists, notes and reading progress are kept.
 - **Settings → Reset reading progress** forgets the last Surah opened and your place in every Surah.
 - **My library** lets you remove a favorite or bookmark and clear the recently viewed list. A note is deleted from its own screen.
 - **My library → Backup and restore** (shown only if there is data that could not be read) lets you copy or delete that data. "Replace my data" there deletes your present data and puts a backup in its place.

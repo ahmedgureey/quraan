@@ -14,8 +14,14 @@ void main() {
   group('Android', () {
     final manifest = read('android/app/src/main/AndroidManifest.xml');
 
-    test('requests no permission at all in release', () {
-      expect(manifest.contains('<uses-permission'), isFalse);
+    test('release asks only for what the daily reminder needs', () {
+      final permissions = RegExp(r'<uses-permission[^>]*name="([^"]+)"')
+          .allMatches(manifest)
+          .map((m) => m.group(1));
+      expect(permissions, [
+        'android.permission.POST_NOTIFICATIONS',
+        'android.permission.RECEIVE_BOOT_COMPLETED',
+      ]);
     });
 
     test('nothing keeps the screen on', () {
@@ -33,7 +39,12 @@ void main() {
           .length;
       expect(exported, 1);
       expect(manifest.contains('<service'), isFalse);
-      expect(manifest.contains('<receiver'), isFalse);
+      // The daily reminder: reachable by the system and this app only.
+      expect('<receiver'.allMatches(manifest), hasLength(1));
+      expect(
+        manifest,
+        contains(RegExp(r'"\.ReminderReceiver"\s+android:exported="false"')),
+      );
       expect(manifest.contains('<provider'), isFalse);
       // No deep links: the only intent filter is MAIN/LAUNCHER.
       expect(manifest.contains('android.intent.action.VIEW'), isFalse);
@@ -194,6 +205,7 @@ void main() {
         'PrefKeys.lineHeight',
         'PrefKeys.focusMode',
         'PrefKeys.lastReadSurah',
+        'PrefKeys.reminderTime',
         'PrefKeys.favorites',
         'PrefKeys.bookmarks',
         'PrefKeys.recents',
@@ -207,6 +219,7 @@ void main() {
         'Line spacing',
         'Focus mode',
         'Last Surah opened',
+        'Daily reminder',
         'Favorites',
         'Bookmarks',
         'Recently viewed',

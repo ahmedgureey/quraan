@@ -13,6 +13,7 @@ class AppScope extends InheritedWidget {
     required this.surahRepository,
     required this.userData,
     this.storageAvailable = true,
+    this.remindOnOpen = true,
     required super.child,
   });
 
@@ -26,6 +27,10 @@ class AppScope extends InheritedWidget {
   /// neither shown nor touched, and changes last only until the app closes.
   final bool storageAvailable;
 
+  /// Whether a short reminder is shown when the app opens. Always on in the
+  /// app; most widget tests turn it off.
+  final bool remindOnOpen;
+
   static AppScope of(BuildContext context) {
     final scope = context.dependOnInheritedWidgetOfExactType<AppScope>();
     assert(scope != null, 'AppScope not found in widget tree');
@@ -37,5 +42,6 @@ class AppScope extends InheritedWidget {
       settingsController != oldWidget.settingsController ||
       surahRepository != oldWidget.surahRepository ||
       userData != oldWidget.userData ||
-      storageAvailable != oldWidget.storageAvailable;
+      storageAvailable != oldWidget.storageAvailable ||
+      remindOnOpen != oldWidget.remindOnOpen;
 }

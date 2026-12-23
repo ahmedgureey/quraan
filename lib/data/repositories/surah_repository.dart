@@ -4,6 +4,7 @@ import 'dart:collection';
 import '../../core/constants/app_language.dart';
 import '../content_exception.dart';
 import '../models/content_metadata.dart';
+import '../models/reminder.dart';
 import '../models/surah.dart';
 import '../models/surah_education.dart';
 import '../models/surah_summary.dart';
@@ -41,6 +42,11 @@ abstract interface class SurahRepository {
     SurahEducation education,
     AppLanguage language,
   );
+
+  /// The short reminders that this build may show in [language], in file
+  /// order. Empty until they are approved: the file, the language and the
+  /// Surah each reminder comes from all pass the usual gates.
+  Future<List<Reminder>> reminders(AppLanguage language);
 
   /// True when the Surah is bundled and may be opened in this build.
   Future<bool> isAvailable(int number);
@@ -163,6 +169,24 @@ class JsonSurahRepository implements SurahRepository {
       allowsUnverified ||
       (education.verification.translations[language]?.status.isApproved ??
           false);
+
+  @override
+  Future<List<Reminder>> reminders(AppLanguage language) async {
+    final file = await service.loadReminders();
+    final v = file.verification;
+    if (!allowsUnverified &&
+        !(v.status.isVerified &&
+            (v.translations[language]?.status.isApproved ?? false))) {
+      return const [];
+    }
+    final index = await _loadIndex();
+    return [
+      for (final r in file.items)
+        if (index.byNumber(r.surahNumber) case final surah?
+            when _canOpen(surah) && r.text.of(language) != null)
+          r,
+    ];
+  }
 
   @override
   Future<TeachingSearchIndex> teachingSearchIndex(AppLanguage language) =>

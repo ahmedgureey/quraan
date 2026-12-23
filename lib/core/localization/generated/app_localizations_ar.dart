@@ -688,4 +688,55 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get contactCopied => 'تعذّر فتحه هنا، فتم نسخه.';
+
+  @override
+  String get reminderCommand => 'مما أمر الله به';
+
+  @override
+  String get reminderProhibition => 'مما نهى الله عنه';
+
+  @override
+  String get reminderDailyOffer => 'ذكّرني كل يوم';
+
+  @override
+  String get reminderTitle => 'تذكير';
+
+  @override
+  String get reminderDaily => 'تذكير يومي';
+
+  @override
+  String get reminderOff => 'متوقف';
+
+  @override
+  String reminderOn(String time) {
+    return 'سيصلك تذكير كل يوم حوالي الساعة $time.';
+  }
+
+  @override
+  String get reminderChooseTime => 'اختر الوقت';
+
+  @override
+  String get reminderHour => 'الساعة';
+
+  @override
+  String get reminderMinute => 'الدقيقة';
+
+  @override
+  String get reminderTimeInvalid => 'أدخل وقتًا صحيحًا';
+
+  @override
+  String get reminderChangeTime => 'تغيير الوقت';
+
+  @override
+  String get reminderTurnOff => 'إيقاف';
+
+  @override
+  String get reminderTurnedOff => 'تم إيقاف التذكير اليومي.';
+
+  @override
+  String get reminderDenied =>
+      'الإشعارات متوقفة لهذا التطبيق. اسمح بها من إعدادات الهاتف ثم حاول مرة أخرى.';
+
+  @override
+  String get reminderFailed => 'التذكير اليومي غير متاح على هذا الجهاز.';
 }
