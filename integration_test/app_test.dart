@@ -13,16 +13,13 @@ import '../test/helpers/data_journeys.dart';
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
 
-  testWidgets('app launches and reaches a first screen', (tester) async {
+  testWidgets('app launches and reaches the Surah list', (tester) async {
     await app.main();
     await tester.pumpAndSettle(const Duration(seconds: 2));
-
-    final onLanguage = find.byKey(const ValueKey('language-confirm'));
-    final onHome = find.byKey(const ValueKey('surah-1'));
-    expect(
-      onLanguage.evaluate().isNotEmpty || onHome.evaluate().isNotEmpty,
-      isTrue,
-    );
+    // The first run stays on the welcome for a moment.
+    await tester.pump(const Duration(seconds: 4));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('surah-1')), findsOneWidget);
   });
 
   for (final language in AppLanguage.values) {

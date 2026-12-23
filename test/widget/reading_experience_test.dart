@@ -7,7 +7,6 @@ import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
 import 'package:hanuunkaquraanka/core/widgets/app_top_bar.dart';
 import 'package:hanuunkaquraanka/core/widgets/readable_width.dart';
 import 'package:hanuunkaquraanka/core/widgets/section_header.dart';
-import 'package:hanuunkaquraanka/data/services/screen_service.dart';
 import 'package:hanuunkaquraanka/features/surah_details/surah_details_screen.dart';
 import 'package:hanuunkaquraanka/features/surah_list/surah_list_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -281,13 +280,9 @@ void main() {
       await openSettings(t);
       await tapControl(t, 'line-height-increase');
       await tapControl(t, 'arabic-font-scheherazade');
-      await tapControl(t, 'focus-mode');
-      await tapControl(t, 'keep-awake');
       const chosen = ReadingPreferences(
         arabicFont: ArabicFont.scheherazade,
         lineHeight: 1.15,
-        focusMode: true,
-        keepAwake: true,
       );
       expect(reading(t), chosen);
       await restart(t);
@@ -301,9 +296,7 @@ void main() {
       expect(reading(t), const ReadingPreferences());
     });
 
-    testWidgets('semantics: labelled slider, radio options, switches', (
-      t,
-    ) async {
+    testWidgets('semantics: labelled slider and radio options', (t) async {
       final handle = t.ensureSemantics();
       await launchApp(t, prefs: prefs('en', {PrefKeys.focusMode: true}));
       await openSettings(t);
@@ -338,18 +331,6 @@ void main() {
           hasFocusAction: true,
         ),
       );
-      await t.scrollUntilVisible(key('keep-awake'), 150, scrollable: list);
-      for (final (k, name, on) in [
-        ('focus-mode', 'Focus mode', true),
-        ('keep-awake', 'Keep screen on', false),
-      ]) {
-        final node = t.getSemantics(key(k));
-        expect(node.label, startsWith(name));
-        expect(
-          node,
-          isSemantics(hasToggledState: true, isToggled: on, hasTapAction: true),
-        );
-      }
       handle.dispose();
     });
   });
@@ -362,11 +343,20 @@ void main() {
     expect(r.center.dx, closeTo(640, 0.01));
   });
 
-  testWidgets('removed at the owner\'s request: text width, the Privacy row '
-      'and the licences button', (t) async {
+  testWidgets('removed at the owner\'s request: text width, the Privacy row, '
+      'the licences button, the focus and screen-on switches, backup and '
+      'Tafsir sources in Settings', (t) async {
     await launchApp(t, prefs: prefs('en'));
     await openSettings(t);
-    await scrollTo(t, key('settings-sources'));
+    await scrollTo(t, key('settings-about'));
+    for (final k in [
+      'focus-mode',
+      'keep-awake',
+      'settings-backup',
+      'settings-sources',
+    ]) {
+      expect(find.byKey(ValueKey(k), skipOffstage: false), findsNothing);
+    }
     expect(find.text('Privacy'), findsNothing);
     expect(find.text('Text width'), findsNothing);
     await t.tap(key('settings-about'));
@@ -428,126 +418,6 @@ void main() {
     });
   });
 
-  group('keep screen on', () {
-    /// What the native side was told, in order.
-    List<Object?> native(WidgetTester t) {
-      final calls = <Object?>[];
-      final messenger = t.binding.defaultBinaryMessenger;
-      messenger.setMockMethodCallHandler(ScreenService.channel, (call) async {
-        expect(call.method, 'keepAwake');
-        calls.add(call.arguments);
-        return null;
-      });
-      addTearDown(
-        () => messenger.setMockMethodCallHandler(ScreenService.channel, null),
-      );
-      return calls;
-    }
-
-    testWidgets('off by default: the device is never asked', (t) async {
-      final calls = native(t);
-      await launchApp(t, prefs: prefs());
-      await openSurah(t, 1);
-      await tapBack(t);
-      await t.pumpAndSettle();
-      expect(calls, isEmpty);
-    });
-
-    testWidgets('on only while a Surah is on screen', (t) async {
-      final calls = native(t);
-      await launchApp(t, prefs: prefs('en', {PrefKeys.keepAwake: true}));
-      expect(calls, isEmpty, reason: 'the list is not reading');
-      await openSurah(t, 112);
-      expect(calls, [true]);
-      // The menu and the options sheet do not interrupt it.
-      await openMenu(t, 'menu-reading-options');
-      await tapControl(t, 'close-reading-options');
-      expect(calls, [true]);
-      // The note editor covers the Surah.
-      await scrollTo(t, key('surah-note-edit'));
-      await t.tap(key('surah-note-edit'));
-      await t.pumpAndSettle();
-      expect(calls, [true, false]);
-      await tapBack(t);
-      await t.pumpAndSettle();
-      expect(calls, [true, false, true]);
-      // Next Surah: still on at the end.
-      await scrollTo(t, key('surah-next'));
-      await t.tap(key('surah-next'));
-      await settle(t);
-      expect(calls.last, true);
-      await tapBack(t);
-      await t.pumpAndSettle();
-      expect(calls.last, false);
-    });
-
-    testWidgets('released in the background, back on return', (t) async {
-      final calls = native(t);
-      addTearDown(
-        () =>
-            t.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed),
-      );
-      await launchApp(t, prefs: prefs('en', {PrefKeys.keepAwake: true}));
-      await openSurah(t, 1);
-      void go(AppLifecycleState s) =>
-          t.binding.handleAppLifecycleStateChanged(s);
-      go(AppLifecycleState.inactive);
-      expect(calls, [true], reason: 'e.g. notification shade');
-      go(AppLifecycleState.hidden);
-      go(AppLifecycleState.paused);
-      expect(calls, [true, false]);
-      go(AppLifecycleState.hidden);
-      go(AppLifecycleState.inactive);
-      go(AppLifecycleState.resumed);
-      expect(calls, [true, false, true]);
-    });
-
-    testWidgets('released after 10 minutes without a touch, back on touch', (
-      t,
-    ) async {
-      final calls = native(t);
-      await launchApp(t, prefs: prefs('en', {PrefKeys.keepAwake: true}));
-      await openSurah(t, 1);
-      await t.pump(const Duration(minutes: 9));
-      expect(calls, [true]);
-      // A touch starts the time again.
-      await t.tapAt(const Offset(200, 400));
-      await t.pump(const Duration(minutes: 9));
-      expect(calls, [true]);
-      await t.pump(const Duration(minutes: 1, seconds: 1));
-      expect(calls, [true, false]);
-      await t.drag(find.byType(Scrollable).first, const Offset(0, -100));
-      await t.pumpAndSettle();
-      expect(calls, [true, false, true]);
-      // A key counts too.
-      await t.pump(const Duration(minutes: 11));
-      expect(calls.last, false);
-      await t.sendKeyEvent(LogicalKeyboardKey.arrowDown);
-      expect(calls.last, true);
-      // Closing the page leaves no timer behind (the test would fail).
-      await tapBack(t);
-      await t.pumpAndSettle();
-      expect(calls.last, false);
-    });
-
-    testWidgets('the switch works while reading', (t) async {
-      final calls = native(t);
-      await launchApp(t, prefs: prefs());
-      await openSurah(t, 1);
-      await openMenu(t, 'menu-reading-options');
-      await tapControl(t, 'keep-awake');
-      expect(calls, [true]);
-      await tapControl(t, 'keep-awake');
-      expect(calls, [true, false]);
-    });
-
-    testWidgets('a device that cannot do it says so', (t) async {
-      await launchApp(t, prefs: prefs('en', {PrefKeys.keepAwake: true}));
-      await openSurah(t, 1); // no handler: the platform has no such channel
-      expect(find.textContaining('cannot be kept on'), findsOneWidget);
-    });
-  });
-
   // Largest text, narrowest phone, landscape and tablet; every font.
   for (final (i, (size, lang, theme)) in const [
     (kSmallAndroid, 'so', 'dark'),
@@ -574,24 +444,9 @@ void main() {
       await openSurah(t, 1);
       await openMenu(t, 'menu-reading-options');
       expect(t.takeException(), isNull);
-      final row = key('focus-mode');
-      await t.scrollUntilVisible(
-        row,
-        150,
-        scrollable: find
-            .descendant(
-              of: key('reading-options'),
-              matching: find.byType(Scrollable),
-            )
-            .first,
-      );
-      await t.ensureVisible(row);
-      await t.pumpAndSettle();
-      // The row may be taller than the sheet here, so tap near its top.
-      await t.tapAt(t.getRect(row).topCenter + const Offset(0, 24));
-      await t.pumpAndSettle();
-      expect(reading(t).focusMode, isTrue);
       await tapKey(t, 'close-reading-options');
+      await openMenu(t, 'menu-focus-mode');
+      expect(reading(t).focusMode, isTrue);
       expect(t.takeException(), isNull);
       await scrollTo(t, key('surah-next'));
       expect(t.takeException(), isNull);
@@ -625,9 +480,6 @@ void main() {
       await check('options, top');
       await tapControl(t, 'arabic-font-amiri');
       await check('options, fonts');
-      await tapControl(t, 'keep-awake');
-      await tapControl(t, 'keep-awake');
-      await check('options, switches');
       await tapControl(t, 'close-reading-options');
       for (var i = 0; i < 3; i++) {
         await drag(t, -600);

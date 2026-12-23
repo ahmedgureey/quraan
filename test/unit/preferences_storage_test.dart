@@ -43,7 +43,6 @@ void main() {
       arabicFont: ArabicFont.amiri,
       lineHeight: 1.3,
       focusMode: true,
-      keepAwake: true,
     );
     expect(await repo.saveReading(chosen), isTrue);
     expect(repo.load().reading, chosen);
@@ -52,9 +51,8 @@ void main() {
       PrefKeys.arabicFont: 'comic',
       PrefKeys.lineHeight: 7.5,
       PrefKeys.focusMode: 'yes',
-      PrefKeys.keepAwake: true,
     });
-    expect(damaged.load().reading, const ReadingPreferences(keepAwake: true));
+    expect(damaged.load().reading, const ReadingPreferences());
   });
 
   test('changing the language keeps theme and text size', () async {
@@ -82,7 +80,6 @@ void main() {
       PrefKeys.lineHeight: 1.5,
       PrefKeys.arabicFont: 'sans',
       PrefKeys.focusMode: true,
-      PrefKeys.keepAwake: true,
     });
     final controller = SettingsController(repo);
     await controller.resetToDefaults();

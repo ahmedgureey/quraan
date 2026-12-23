@@ -1,5 +1,3 @@
-import 'dart:async';
-
 import 'package:flutter/material.dart';
 
 import '../../core/constants/app_constants.dart';
@@ -14,42 +12,11 @@ import '../../core/widgets/content_notice.dart';
 import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/section_header.dart';
 
-/// Sections Settings can deep-link to.
-enum AboutSection { sources }
-
 /// Purpose, structure, methodology, verification policy, privacy, disclaimer
 /// and version (SCREEN_FLOW.md §2.7). States honestly that no religious
 /// content has been reviewed yet.
-class AboutScreen extends StatefulWidget {
-  const AboutScreen({super.key, this.initialSection});
-
-  final AboutSection? initialSection;
-
-  @override
-  State<AboutScreen> createState() => _AboutScreenState();
-}
-
-class _AboutScreenState extends State<AboutScreen> {
-  final _sectionKeys = {for (final s in AboutSection.values) s: GlobalKey()};
-
-  @override
-  void initState() {
-    super.initState();
-    final target = widget.initialSection;
-    if (target != null) {
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        final context = _sectionKeys[target]!.currentContext;
-        if (context != null) {
-          unawaited(
-            Scrollable.ensureVisible(
-              context,
-              duration: const Duration(milliseconds: 250),
-            ),
-          );
-        }
-      });
-    }
-  }
+class AboutScreen extends StatelessWidget {
+  const AboutScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -129,25 +96,22 @@ class _AboutScreenState extends State<AboutScreen> {
                 Text(l10n.aboutKindsBody, style: type.body),
                 const _Gap(),
 
-                KeyedSubtree(
-                  key: _sectionKeys[AboutSection.sources],
-                  child: _Block(
-                    icon: AppIcons.references,
-                    title: l10n.aboutMethodTitle,
-                    body: l10n.aboutMethodBody,
-                    extra: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        for (final source in sources)
-                          Padding(
-                            padding: const EdgeInsetsDirectional.only(
-                              top: AppSpacing.xs,
-                              start: AppSpacing.xs,
-                            ),
-                            child: Text('•  $source', style: type.body),
+                _Block(
+                  icon: AppIcons.references,
+                  title: l10n.aboutMethodTitle,
+                  body: l10n.aboutMethodBody,
+                  extra: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      for (final source in sources)
+                        Padding(
+                          padding: const EdgeInsetsDirectional.only(
+                            top: AppSpacing.xs,
+                            start: AppSpacing.xs,
                           ),
-                      ],
-                    ),
+                          child: Text('•  $source', style: type.body),
+                        ),
+                    ],
                   ),
                 ),
 

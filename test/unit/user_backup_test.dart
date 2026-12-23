@@ -50,7 +50,7 @@ void main() {
     reading: ReadingPreferences(
       arabicFont: ArabicFont.amiri,
       lineHeight: 1.5,
-      keepAwake: true,
+      focusMode: true,
     ),
   );
   UserBackup backup({UserData d = data, AppSettings s = settings}) =>
@@ -97,12 +97,13 @@ void main() {
       expect(backup().fileName, matches(r'^hanuunka-quraanka-2026-12-2\d'));
     });
 
-    test('a file from before the text width was removed still opens', () {
+    test('a file with options that were removed since still opens', () {
       same(
         UserBackup.decode(
           forged(
-            (d) => (d['preferences']! as Map<String, Object?>)['readingWidth'] =
-                'wide',
+            (d) => (d['preferences']! as Map<String, Object?>)
+              ..['readingWidth'] = 'wide'
+              ..['keepAwake'] = true,
           ),
         ),
       );

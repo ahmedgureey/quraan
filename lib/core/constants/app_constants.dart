@@ -42,7 +42,6 @@ abstract final class PrefKeys {
   static const String arabicFont = 'pref.v1.arabicFont';
   static const String lineHeight = 'pref.v1.lineHeight';
   static const String focusMode = 'pref.v1.focusMode';
-  static const String keepAwake = 'pref.v1.keepAwake';
 
   /// Number (1–114) of the Surah last opened, for "Continue reading".
   static const String lastReadSurah = 'pref.v1.lastReadSurah';

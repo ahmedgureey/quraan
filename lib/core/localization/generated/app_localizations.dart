@@ -124,12 +124,6 @@ abstract class AppLocalizations {
   /// **'Retry'**
   String get retry;
 
-  /// Confirm button on first-run language selection.
-  ///
-  /// In en, this message translates to:
-  /// **'Continue'**
-  String get continueAction;
-
   /// Surah list screen title.
   ///
   /// In en, this message translates to:
@@ -340,18 +334,6 @@ abstract class AppLocalizations {
   /// **'Key teachings of the 114 Surahs'**
   String get splashTagline;
 
-  /// First-run language screen heading.
-  ///
-  /// In en, this message translates to:
-  /// **'Welcome'**
-  String get languageWelcome;
-
-  /// First-run language screen description.
-  ///
-  /// In en, this message translates to:
-  /// **'Choose the language for the app and its content. You can change it any time in Settings.'**
-  String get languageDescription;
-
   /// Notice on Surah details while content is placeholder.
   ///
   /// In en, this message translates to:
@@ -553,7 +535,7 @@ abstract class AppLocalizations {
   /// A content file could not be read (malformed or invalid).
   ///
   /// In en, this message translates to:
-  /// **'This content could not be read. Please update the app. Before reinstalling it, save a backup in Settings.'**
+  /// **'This content could not be read. Please update the app. Do not uninstall it: that would delete your notes and lists.'**
   String get errorContentInvalid;
 
   /// A content file uses a newer schema than this app supports.
@@ -940,35 +922,11 @@ abstract class AppLocalizations {
   /// **'Focus mode'**
   String get focusMode;
 
-  /// Under the focus-mode switch: what it does and how to get the buttons (with the exit) back.
-  ///
-  /// In en, this message translates to:
-  /// **'Shows only the Surah. Scroll up or tap the text to see the buttons.'**
-  String get focusModeInfo;
-
   /// Button in the focus-mode bar.
   ///
   /// In en, this message translates to:
   /// **'Exit focus mode'**
   String get exitFocusMode;
-
-  /// Switch in the reading controls: the screen does not turn off while a Surah is open.
-  ///
-  /// In en, this message translates to:
-  /// **'Keep screen on'**
-  String get keepAwake;
-
-  /// Under the keep-screen-on switch.
-  ///
-  /// In en, this message translates to:
-  /// **'Only while a Surah is open, and for 10 minutes after your last touch. Uses more battery.'**
-  String get keepAwakeInfo;
-
-  /// Message when keep-screen-on is chosen but the device does not support it.
-  ///
-  /// In en, this message translates to:
-  /// **'The screen cannot be kept on with this device.'**
-  String get keepAwakeUnavailable;
 
   /// Button that returns to the start of a long Surah page.
   ///
@@ -1084,7 +1042,7 @@ abstract class AppLocalizations {
   /// **'The saved data on this device could not be opened. It has not been deleted. Changes you make now are not kept. Close the app and open it again.'**
   String get storageUnavailable;
 
-  /// Title of the backup screen and its row in Settings.
+  /// Title of the backup screen.
   ///
   /// In en, this message translates to:
   /// **'Backup and restore'**

@@ -32,7 +32,6 @@ class SettingsRepository {
           ? lineHeight!
           : defaults.lineHeight,
       focusMode: _read<bool>(PrefKeys.focusMode) ?? defaults.focusMode,
-      keepAwake: _read<bool>(PrefKeys.keepAwake) ?? defaults.keepAwake,
     );
   }
 
@@ -72,7 +71,6 @@ class SettingsRepository {
       _prefs.setString(PrefKeys.arabicFont, reading.arabicFont.name),
       _prefs.setDouble(PrefKeys.lineHeight, reading.lineHeight),
       _prefs.setBool(PrefKeys.focusMode, reading.focusMode),
-      _prefs.setBool(PrefKeys.keepAwake, reading.keepAwake),
     ]);
     return saved.every((s) => s);
   }
@@ -90,7 +88,7 @@ class SettingsRepository {
 
   /// Removes the saved theme, text size and reading options so they fall
   /// back to defaults.
-  /// The language is kept (resetting it would reopen first-run selection).
+  /// The language is kept (resetting it would show the first-run welcome again).
   Future<bool> resetDisplaySettings() async {
     final removed = await Future.wait([
       for (final key in const [
@@ -99,7 +97,6 @@ class SettingsRepository {
         PrefKeys.arabicFont,
         PrefKeys.lineHeight,
         PrefKeys.focusMode,
-        PrefKeys.keepAwake,
       ])
         _prefs.remove(key),
     ]);

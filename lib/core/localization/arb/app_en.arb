@@ -16,10 +16,6 @@
   "@retry": {
     "description": "Retry button."
   },
-  "continueAction": "Continue",
-  "@continueAction": {
-    "description": "Confirm button on first-run language selection."
-  },
   "surahListTitle": "Surahs",
   "@surahListTitle": {
     "description": "Surah list screen title."
@@ -188,14 +184,6 @@
   "@splashTagline": {
     "description": "Splash subtitle under the app name."
   },
-  "languageWelcome": "Welcome",
-  "@languageWelcome": {
-    "description": "First-run language screen heading."
-  },
-  "languageDescription": "Choose the language for the app and its content. You can change it any time in Settings.",
-  "@languageDescription": {
-    "description": "First-run language screen description."
-  },
   "sampleContentBanner": "SAMPLE CONTENT: placeholder text for design testing, not religious teaching.",
   "@sampleContentBanner": {
     "description": "Notice on Surah details while content is placeholder."
@@ -338,7 +326,7 @@
   "@errorSurahUnavailable": {
     "description": "A Surah is not bundled or not yet approved for this build."
   },
-  "errorContentInvalid": "This content could not be read. Please update the app. Before reinstalling it, save a backup in Settings.",
+  "errorContentInvalid": "This content could not be read. Please update the app. Do not uninstall it: that would delete your notes and lists.",
   "@errorContentInvalid": {
     "description": "A content file could not be read (malformed or invalid)."
   },
@@ -611,25 +599,9 @@
   "@focusMode": {
     "description": "Switch in the reading controls and menu item on a Surah: hides everything not needed for reading."
   },
-  "focusModeInfo": "Shows only the Surah. Scroll up or tap the text to see the buttons.",
-  "@focusModeInfo": {
-    "description": "Under the focus-mode switch: what it does and how to get the buttons (with the exit) back."
-  },
   "exitFocusMode": "Exit focus mode",
   "@exitFocusMode": {
     "description": "Button in the focus-mode bar."
-  },
-  "keepAwake": "Keep screen on",
-  "@keepAwake": {
-    "description": "Switch in the reading controls: the screen does not turn off while a Surah is open."
-  },
-  "keepAwakeInfo": "Only while a Surah is open, and for 10 minutes after your last touch. Uses more battery.",
-  "@keepAwakeInfo": {
-    "description": "Under the keep-screen-on switch."
-  },
-  "keepAwakeUnavailable": "The screen cannot be kept on with this device.",
-  "@keepAwakeUnavailable": {
-    "description": "Message when keep-screen-on is chosen but the device does not support it."
   },
   "scrollToTop": "Back to top",
   "@scrollToTop": {
@@ -719,7 +691,7 @@
   },
   "backupTitle": "Backup and restore",
   "@backupTitle": {
-    "description": "Title of the backup screen and its row in Settings."
+    "description": "Title of the backup screen."
   },
   "backupIntro": "A backup holds your favorites, bookmarks, recently viewed Surahs, places in the Surahs, notes and settings. It is one file, kept where you choose. The app does not send it anywhere.",
   "@backupIntro": {

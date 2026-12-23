@@ -1,12 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/app/app.dart';
+import 'package:hanuunkaquraanka/app/routes.dart';
 import 'package:hanuunkaquraanka/data/repositories/settings_repository.dart';
 import 'package:hanuunkaquraanka/data/repositories/surah_repository.dart';
 import 'package:hanuunkaquraanka/data/repositories/user_data_repository.dart';
 import 'package:hanuunkaquraanka/data/services/local_json_service.dart';
 import 'package:hanuunkaquraanka/features/library/user_data_controller.dart';
 import 'package:hanuunkaquraanka/features/settings/settings_controller.dart';
+import 'package:hanuunkaquraanka/features/splash/splash_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Builds the real app with in-memory preferences and the real bundled
@@ -70,6 +72,11 @@ Future<void> launchApp(
     ),
   );
   await settle(tester);
+  // First run: the welcome stays for a moment, then the list opens.
+  if (tester.any(find.byType(SplashScreen))) {
+    await tester.pump(SplashScreen.firstRunTime);
+    await settle(tester);
+  }
 }
 
 /// Scrolls the current screen's list until [key] is built, then taps it.
@@ -103,6 +110,15 @@ Future<void> scrollTo(WidgetTester tester, Finder finder) async {
     maxScrolls: 400,
     scrollable: find.byType(Scrollable).first,
   );
+  await tester.pumpAndSettle();
+}
+
+/// Opens the backup screen. In the app only My library leads to it, when
+/// saved data could not be read.
+Future<void> openBackup(WidgetTester tester) async {
+  Navigator.of(tester.element(find.byType(Scaffold).last))
+      .pushNamed(AppRoutes.backup)
+      .ignore();
   await tester.pumpAndSettle();
 }
 

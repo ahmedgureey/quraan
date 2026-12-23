@@ -4,7 +4,6 @@ import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/localization/generated/app_localizations.dart';
 import 'package:hanuunkaquraanka/core/widgets/locale_tagged.dart';
 import 'package:hanuunkaquraanka/features/about/about_screen.dart';
-import 'package:hanuunkaquraanka/features/language/language_screen.dart';
 import 'package:hanuunkaquraanka/features/search/search_screen.dart';
 import 'package:hanuunkaquraanka/features/settings/settings_screen.dart';
 import 'package:hanuunkaquraanka/features/surah_details/surah_details_screen.dart';
@@ -18,48 +17,39 @@ TextDirection dirOf(WidgetTester tester, Type screen) =>
 
 void main() {
   group('first launch and persistence', () {
-    testWidgets('device language (ar-EG) is preselected and previewed in RTL', (
-      tester,
-    ) async {
-      tester.platformDispatcher.localesTestValue = const [Locale('ar', 'EG')];
+    Future<String?> firstRun(WidgetTester tester, Locale device) async {
+      tester.platformDispatcher.localesTestValue = [device];
       addTearDown(tester.platformDispatcher.clearLocalesTestValue);
       await launchApp(tester);
-      expect(find.byType(LanguageScreen), findsOneWidget);
-      expect(find.text('مرحبًا بك'), findsOneWidget);
-      expect(dirOf(tester, LanguageScreen), TextDirection.rtl);
+      expect(find.byType(SurahListScreen), findsOneWidget);
+      return (await SharedPreferences.getInstance()).getString(
+        PrefKeys.languageCode,
+      );
+    }
+
+    testWidgets('the first run uses and saves the device language (ar-EG)', (
+      tester,
+    ) async {
+      expect(await firstRun(tester, const Locale('ar', 'EG')), 'ar');
+      expect(find.text('السور'), findsOneWidget);
+      expect(dirOf(tester, SurahListScreen), TextDirection.rtl);
     });
 
     testWidgets('unsupported device language falls back to Somali', (
       tester,
     ) async {
-      tester.platformDispatcher.localesTestValue = const [Locale('fr', 'FR')];
-      addTearDown(tester.platformDispatcher.clearLocalesTestValue);
-      await launchApp(tester);
-      expect(find.text('Soo dhawoow'), findsOneWidget);
-      expect(dirOf(tester, LanguageScreen), TextDirection.ltr);
-    });
-
-    testWidgets('choice is saved and restored after a restart', (tester) async {
-      await launchApp(tester);
-      await tester.tap(find.byKey(const ValueKey('language-en')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const ValueKey('language-confirm')));
-      await settle(tester);
-      final prefs = await SharedPreferences.getInstance();
-      expect(prefs.getString(PrefKeys.languageCode), 'en');
-
-      // Simulated restart with the stored preferences: no language screen.
-      await tester.pumpWidget(const SizedBox());
-      await launchApp(tester, prefs: {PrefKeys.languageCode: 'en'});
-      expect(find.byType(LanguageScreen), findsNothing);
-      expect(find.text('Surahs'), findsOneWidget);
+      expect(await firstRun(tester, const Locale('fr', 'FR')), 'so');
+      expect(find.text('Suuradaha'), findsOneWidget);
+      expect(dirOf(tester, SurahListScreen), TextDirection.ltr);
     });
 
     testWidgets('an invalid stored language is treated as a first launch', (
       tester,
     ) async {
       await launchApp(tester, prefs: {PrefKeys.languageCode: 'xx'});
-      expect(find.byType(LanguageScreen), findsOneWidget);
+      expect(find.text('Surahs'), findsOneWidget);
+      final prefs = await SharedPreferences.getInstance();
+      expect(prefs.getString(PrefKeys.languageCode), 'en');
     });
   });
 

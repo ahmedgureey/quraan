@@ -2,44 +2,42 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/widgets/brand_mark.dart';
+import 'package:hanuunkaquraanka/core/widgets/language_option_tile.dart';
 import 'package:hanuunkaquraanka/features/splash/splash_screen.dart';
 
 import '../helpers/test_app.dart';
 
 void main() {
-  testWidgets('splash shows the brand, then first launch goes to language', (
-    tester,
-  ) async {
+  testWidgets('first run shows only the logo, the name and a short line, then '
+      'the list opens by itself', (tester) async {
     setScreenSize(tester, kIphonePro);
     await tester.pumpWidget(await buildTestApp());
-    await tester.pump();
+    await settle(tester);
     expect(find.byType(SplashScreen), findsOneWidget);
     expect(find.byType(BrandMark), findsOneWidget);
+    expect(find.byType(Text), findsNWidgets(2));
+    expect(find.text('Hanuunka Quraanka'), findsOneWidget);
+    expect(find.text('Key teachings of the 114 Surahs'), findsOneWidget);
+    expect(find.byType(LanguageOptionTile), findsNothing);
+    expect(find.bySubtype<ButtonStyleButton>(), findsNothing);
 
+    await tester.pump(SplashScreen.firstRunTime);
     await settle(tester);
     expect(find.byType(SplashScreen), findsNothing);
-    // Welcome heading + three native language names.
-    expect(find.text('Af-Soomaali'), findsOneWidget);
-    expect(find.text('العربية'), findsOneWidget);
-    expect(find.text('English'), findsOneWidget);
-  });
-
-  testWidgets('choosing a language previews it and continues to home', (
-    tester,
-  ) async {
-    await launchApp(tester);
-    await tester.tap(find.byKey(const ValueKey('language-en')));
-    await tester.pumpAndSettle();
-    expect(find.text('Welcome'), findsOneWidget);
-
-    await tester.tap(find.byKey(const ValueKey('language-confirm')));
-    await settle(tester);
-    expect(find.text('Surahs'), findsOneWidget);
     expect(find.byKey(const ValueKey('surah-1')), findsOneWidget);
     expect(tester.takeException(), isNull);
-
-    // Back from home must not return to the language screen.
+    // Back from home must not return to the welcome.
     expect(Navigator.of(tester.element(find.text('Surahs'))).canPop(), isFalse);
+  });
+
+  testWidgets('later runs do not wait', (tester) async {
+    setScreenSize(tester, kIphonePro);
+    await tester.pumpWidget(
+      await buildTestApp(prefs: {PrefKeys.languageCode: 'en'}),
+    );
+    await settle(tester);
+    expect(find.byType(SplashScreen), findsNothing);
+    expect(find.text('Surahs'), findsOneWidget);
   });
 
   testWidgets('returning Arabic user goes straight to home in RTL', (

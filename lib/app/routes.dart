@@ -4,7 +4,6 @@ import '../core/constants/build_flags.dart';
 import '../features/about/about_screen.dart';
 import '../features/backup/backup_screen.dart';
 import '../features/dev_showcase/design_showcase_screen.dart';
-import '../features/language/language_screen.dart';
 import '../features/library/library_screen.dart';
 import '../features/library/note_screen.dart';
 import '../features/search/search_screen.dart';
@@ -17,7 +16,6 @@ import '../features/surah_list/surah_list_screen.dart';
 /// Surah list: no tabs, no bottom navigation.
 abstract final class AppRoutes {
   static const String splash = '/';
-  static const String language = '/language';
   static const String surahs = '/surahs';
   static const String surah = '/surah';
   static const String search = '/search';
@@ -30,7 +28,8 @@ abstract final class AppRoutes {
   /// The note editor of one Surah ([SurahRouteArgs]).
   static const String note = '/note';
 
-  /// Backup and restore of the reader's own data (Phase 27).
+  /// Backup and restore of the reader's own data (Phase 27). Reached only
+  /// from My library, when saved data could not be read.
   static const String backup = '/backup';
 
   /// Development only (see [kDesignShowcaseEnabled]).
@@ -49,7 +48,6 @@ final class SurahRouteArgs {
 
 Widget _pageFor(RouteSettings settings) => switch (settings.name) {
   AppRoutes.splash => const SplashScreen(),
-  AppRoutes.language => const LanguageScreen(),
   AppRoutes.surahs => const SurahListScreen(),
   AppRoutes.surah when settings.arguments is SurahRouteArgs =>
     SurahDetailsScreen(args: settings.arguments! as SurahRouteArgs),
@@ -60,11 +58,7 @@ Widget _pageFor(RouteSettings settings) => switch (settings.name) {
   ),
   AppRoutes.settings => const SettingsScreen(),
   AppRoutes.backup => const BackupScreen(),
-  AppRoutes.about => AboutScreen(
-    initialSection: settings.arguments is AboutSection
-        ? settings.arguments! as AboutSection
-        : null,
-  ),
+  AppRoutes.about => const AboutScreen(),
   // Compile-time guard: removed from release builds by tree shaking.
   AppRoutes.designShowcase when kDesignShowcaseEnabled =>
     const DesignShowcaseScreen(),

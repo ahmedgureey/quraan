@@ -4,7 +4,7 @@ Date: 2026-12-23
 
 ## 1. What it does
 
-**Settings → Backup and restore.** Optional and started only by the reader.
+Optional and started only by the reader. The row in Settings was removed at the owner's request on 2026-12-23: the screen now opens only from My library, when saved data could not be read.
 
 | Included | Not included |
 |----------|--------------|

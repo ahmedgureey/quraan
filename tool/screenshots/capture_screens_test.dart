@@ -10,6 +10,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
+import 'package:hanuunkaquraanka/features/splash/splash_screen.dart';
 
 import '../../test/helpers/test_app.dart';
 import 'real_fonts.dart';
@@ -85,10 +86,9 @@ void main() {
         await shot(t, '${p}_8_list_continue');
         await t.tap(find.byIcon(AppIcons.settings).first);
         await t.pumpAndSettle();
-        await scrollTo(t, find.byKey(const ValueKey('settings-backup')));
+        await scrollTo(t, find.byKey(const ValueKey('settings-about')));
         await shot(t, '${p}_9_settings_end');
-        await t.tap(find.byKey(const ValueKey('settings-backup')));
-        await settle(t);
+        await openBackup(t);
         await shot(t, '${p}_10_backup');
       });
 
@@ -116,9 +116,11 @@ void main() {
         await shot(t, '${p}_6_about');
       });
 
-      testWidgets('$theme language (first run, device English)', (t) async {
+      testWidgets('$theme welcome (first run, device English)', (t) async {
         await launch(t, '', theme);
-        await shot(t, '${theme}_0_language_first_run');
+        await shot(t, '${theme}_0_welcome');
+        await t.pump(SplashScreen.firstRunTime);
+        await settle(t);
       });
     }
   }

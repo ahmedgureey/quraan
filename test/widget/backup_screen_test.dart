@@ -57,7 +57,7 @@ void main() {
     );
     await t.tap(find.byIcon(AppIcons.settings).first);
     await t.pumpAndSettle();
-    await tap(t, 'settings-backup');
+    await openBackup(t);
     expect(find.byType(BackupScreen), findsOneWidget);
   }
 

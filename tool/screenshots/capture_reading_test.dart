@@ -126,8 +126,9 @@ void main() {
         const Offset(0, -900),
       );
       await shot(t, '${name}_4_options_end');
-      await tap('focus-mode');
       await tap('close-reading-options');
+      await tap('surah-menu');
+      await tap('menu-focus-mode');
       await shot(t, '${name}_5_focus');
       final page = find.byType(Scrollable).first;
       await t.drag(page, const Offset(0, -400));

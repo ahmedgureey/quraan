@@ -19,7 +19,6 @@ import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/reading_options.dart';
 import '../../core/widgets/settings_row.dart';
 import '../../core/widgets/theme_mode_selector.dart';
-import '../about/about_screen.dart';
 import '../library/user_data_messages.dart';
 
 /// Settings (SCREEN_FLOW.md §2.6): language, appearance, reading size and
@@ -31,8 +30,6 @@ class SettingsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final controller = AppScope.of(context).settingsController;
     final l10n = AppLocalizations.of(context);
-    void openAbout([AboutSection? section]) =>
-        Navigator.of(context).pushNamed(AppRoutes.about, arguments: section);
 
     return Scaffold(
       appBar: AppTopBar(title: l10n.settingsTitle),
@@ -147,15 +144,6 @@ class SettingsScreen extends StatelessWidget {
                               );
                             },
                           ),
-
-                          SettingsRow(
-                            key: const ValueKey('settings-backup'),
-                            icon: AppIcons.backup,
-                            title: l10n.backupTitle,
-                            onTap: () =>
-                                Navigator.of(context)
-                                    .pushNamed(AppRoutes.backup),
-                          ),
                         ],
                       ),
 
@@ -166,13 +154,9 @@ class SettingsScreen extends StatelessWidget {
                             key: const ValueKey('settings-about'),
                             icon: AppIcons.info,
                             title: l10n.aboutTitle,
-                            onTap: openAbout,
-                          ),
-                          SettingsRow(
-                            key: const ValueKey('settings-sources'),
-                            icon: AppIcons.references,
-                            title: l10n.settingsSources,
-                            onTap: () => openAbout(AboutSection.sources),
+                            onTap: () =>
+                                Navigator.of(context)
+                                    .pushNamed(AppRoutes.about),
                           ),
                           SettingsRow(
                             icon: AppIcons.version,

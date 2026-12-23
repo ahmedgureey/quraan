@@ -36,7 +36,6 @@ final class ReadingPreferences {
     this.arabicFont = ArabicFont.naskh,
     this.lineHeight = 1.0,
     this.focusMode = false,
-    this.keepAwake = false,
   });
 
   final ArabicFont arabicFont;
@@ -47,19 +46,14 @@ final class ReadingPreferences {
   /// Hides everything around the Surah that is not needed to read it.
   final bool focusMode;
 
-  /// Keeps the screen on while a Surah is open.
-  final bool keepAwake;
-
   ReadingPreferences copyWith({
     ArabicFont? arabicFont,
     double? lineHeight,
     bool? focusMode,
-    bool? keepAwake,
   }) => ReadingPreferences(
     arabicFont: arabicFont ?? this.arabicFont,
     lineHeight: lineHeight ?? this.lineHeight,
     focusMode: focusMode ?? this.focusMode,
-    keepAwake: keepAwake ?? this.keepAwake,
   );
 
   @override
@@ -67,9 +61,8 @@ final class ReadingPreferences {
       other is ReadingPreferences &&
       other.arabicFont == arabicFont &&
       other.lineHeight == lineHeight &&
-      other.focusMode == focusMode &&
-      other.keepAwake == keepAwake;
+      other.focusMode == focusMode;
 
   @override
-  int get hashCode => Object.hash(arabicFont, lineHeight, focusMode, keepAwake);
+  int get hashCode => Object.hash(arabicFont, lineHeight, focusMode);
 }

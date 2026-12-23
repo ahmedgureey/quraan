@@ -110,27 +110,6 @@ class ReadingOptions extends StatelessWidget {
               ),
           ],
         ),
-        const SizedBox(height: AppSpacing.sm),
-        RowGroup(
-          children: [
-            SettingsSwitchRow(
-              key: const ValueKey('focus-mode'),
-              icon: AppIcons.focusMode,
-              title: l10n.focusMode,
-              description: l10n.focusModeInfo,
-              value: p.focusMode,
-              onChanged: (on) => onChanged(p.copyWith(focusMode: on)),
-            ),
-            SettingsSwitchRow(
-              key: const ValueKey('keep-awake'),
-              icon: AppIcons.keepAwake,
-              title: l10n.keepAwake,
-              description: l10n.keepAwakeInfo,
-              value: p.keepAwake,
-              onChanged: (on) => onChanged(p.copyWith(keepAwake: on)),
-            ),
-          ],
-        ),
       ],
     );
   }

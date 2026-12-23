@@ -18,12 +18,12 @@ void main() {
       expect(manifest.contains('<uses-permission'), isFalse);
     });
 
-    test('keeping the screen on uses a window flag, not a wake lock', () {
+    test('nothing keeps the screen on', () {
       final activity = read(
         'android/app/src/main/kotlin/com/example/hanuunkaquraanka/'
         'MainActivity.kt',
       );
-      expect(activity, contains('FLAG_KEEP_SCREEN_ON'));
+      expect(activity.contains('KEEP_SCREEN_ON'), isFalse);
       expect(activity.contains('WakeLock'), isFalse);
     });
 
@@ -181,7 +181,6 @@ void main() {
         'PrefKeys.arabicFont',
         'PrefKeys.lineHeight',
         'PrefKeys.focusMode',
-        'PrefKeys.keepAwake',
         'PrefKeys.lastReadSurah',
         'PrefKeys.favorites',
         'PrefKeys.bookmarks',
@@ -195,7 +194,6 @@ void main() {
         'Arabic font',
         'Line spacing',
         'Focus mode',
-        'Keep screen on',
         'Last Surah opened',
         'Favorites',
         'Bookmarks',

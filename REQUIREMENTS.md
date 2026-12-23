@@ -18,8 +18,8 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 ### 2.1 In scope
 - An Android and iOS app built with Flutter/Dart.
 - 114 Surah entries, each with an overview, commands, prohibitions, verse-number references and Tafsir source references.
-- Nine screens: Splash, Language Selection, Surah List, Surah Details, Search, Settings, About, and (Phase 24) My library and the note editor.
-- Reading experience (Phase 25): focus mode, line spacing, four bundled Arabic fonts, keep screen on, back to top.
+- Eight screens: Splash, Surah List, Surah Details, Search, Settings, About, and (Phase 24) My library and the note editor.
+- Reading experience (Phase 25): focus mode, line spacing, four bundled Arabic fonts, back to top.
 - Educational content per Surah (Phase 26): introduction, key themes, lessons, revelation context and related Surahs, each with sources and behind the same approval gates.
 - Personal features stored on the device only (Phase 24): favorites, bookmarks, recently viewed, reading position and notes; sharing of approved Surah content through the system share sheet; random Surah.
 - A three-language interface and content, with full Arabic RTL.
@@ -57,7 +57,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 
 ### 4.1 Language
 - **FR-L1** Supports Somali (`so`), Arabic (`ar`) and English (`en`).
-- **FR-L2** On first launch the user picks a language on the Language Selection screen. The preselected default is the device locale if it is supported, otherwise Somali (see decision D-05).
+- **FR-L2** On first launch the app uses the device locale if it is supported, otherwise Somali (see decision D-05). The user changes it in Settings. (The first-run Language Selection screen was removed at the owner's request, 2026-12-23.)
 - **FR-L3** The chosen language is stored and restored on every launch.
 - **FR-L4** The user can change language at any time from Settings. The change applies immediately, without a restart.
 - **FR-L5** In Arabic the whole layout is mirrored to RTL (navigation, icons with direction, lists, padding, back gestures).

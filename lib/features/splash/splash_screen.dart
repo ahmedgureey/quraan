@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/routes.dart';
+import '../../core/localization/app_locales.dart';
 import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
@@ -13,10 +14,13 @@ import '../../core/widgets/state_views.dart';
 import '../../data/content_exception.dart';
 
 /// Brand mark + app name on a clean background, with a short fade-in.
-/// Navigates as soon as start-up work is done: no artificial delay.
+/// The first run stays for [firstRunTime] so it can be read, then continues in
+/// the device's language (Settings changes it). Later runs do not wait.
 /// See SCREEN_FLOW.md §2.1.
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
+
+  static const Duration firstRunTime = Duration(seconds: 3);
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();
@@ -43,11 +47,14 @@ class _SplashScreenState extends State<SplashScreen> {
       if (mounted) setState(() => _error = e);
       return;
     }
+    if (!scope.settingsController.settings.hasChosenLanguage) {
+      await Future<void>.delayed(SplashScreen.firstRunTime);
+      if (!mounted) return;
+      // Saved, so the next start is not a first run.
+      await scope.settingsController.setLanguage(AppLocales.of(context));
+    }
     if (!mounted) return;
-    final hasLanguage = scope.settingsController.settings.hasChosenLanguage;
-    await Navigator.of(context).pushReplacement(
-      fadeRouteTo(hasLanguage ? AppRoutes.surahs : AppRoutes.language),
-    );
+    await Navigator.of(context).pushReplacement(fadeRouteTo(AppRoutes.surahs));
   }
 
   @override

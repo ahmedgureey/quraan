@@ -23,9 +23,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get retry => 'إعادة المحاولة';
 
   @override
-  String get continueAction => 'متابعة';
-
-  @override
   String get surahListTitle => 'السور';
 
   @override
@@ -160,13 +157,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get splashTagline => 'أبرز تعاليم السور المئة والأربع عشرة';
 
   @override
-  String get languageWelcome => 'مرحبًا بك';
-
-  @override
-  String get languageDescription =>
-      'اختر لغة التطبيق ومحتواه. يمكنك تغييرها في أي وقت من الإعدادات.';
-
-  @override
   String get sampleContentBanner =>
       'محتوى تجريبي: نص مؤقت لاختبار التصميم، وليس تعليمًا دينيًا.';
 
@@ -291,7 +281,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get errorContentInvalid =>
-      'تعذّرت قراءة هذا المحتوى. يُرجى تحديث التطبيق. وقبل إعادة تثبيته احفظ نسخة احتياطية من الإعدادات.';
+      'تعذّرت قراءة هذا المحتوى. يُرجى تحديث التطبيق. ولا تحذفه، فحذفه يحذف ملاحظاتك وقوائمك.';
 
   @override
   String get errorContentVersion =>
@@ -496,22 +486,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get focusMode => 'وضع التركيز';
 
   @override
-  String get focusModeInfo =>
-      'يعرض السورة فقط. مرّر إلى أعلى أو اضغط على النص لإظهار الأزرار.';
-
-  @override
   String get exitFocusMode => 'الخروج من وضع التركيز';
-
-  @override
-  String get keepAwake => 'إبقاء الشاشة مضاءة';
-
-  @override
-  String get keepAwakeInfo =>
-      'أثناء فتح السورة فقط، ولمدة 10 دقائق بعد آخر لمسة. ويستهلك البطارية أكثر.';
-
-  @override
-  String get keepAwakeUnavailable =>
-      'لا يمكن إبقاء الشاشة مضاءة على هذا الجهاز.';
 
   @override
   String get scrollToTop => 'العودة إلى البداية';

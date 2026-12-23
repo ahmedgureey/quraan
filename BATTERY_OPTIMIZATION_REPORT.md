@@ -15,7 +15,9 @@ Date: 2026-12-23
 | Files | Content is read on demand and cached (up to 8 Surahs). The text search index is built once per language, when search is opened |
 | Rebuilds | Themes are cached and long pages build lazily (Phase 20) |
 
-## 2. Change: keep screen on
+## 2. Change: keep screen on (removed)
+
+The option and its timer were removed at the owner's request on 2026-12-23, so nothing in the app keeps the screen on. What follows is the record from before.
 
 This option (off by default) was the one real cost: a phone left on a Surah stayed lit until the battery was empty.
 

@@ -15,6 +15,7 @@ import 'package:hanuunkaquraanka/data/services/local_json_service.dart';
 import 'package:hanuunkaquraanka/data/services/preferences_opener.dart';
 import 'package:hanuunkaquraanka/features/library/user_data_controller.dart';
 import 'package:hanuunkaquraanka/features/settings/settings_controller.dart';
+import 'package:hanuunkaquraanka/features/splash/splash_screen.dart';
 
 import '../data/fake_bundle.dart';
 import '../helpers/component_harness.dart';
@@ -65,7 +66,7 @@ void main() {
     expect(key('index-incomplete'), findsNothing);
     await openSurah(t, 2);
     expect(find.byType(ErrorView), findsOneWidget);
-    expect(find.textContaining('save a backup'), findsOneWidget);
+    expect(find.textContaining('Do not uninstall it'), findsOneWidget);
     await tapBack(t);
     await t.pumpAndSettle();
     await openSurah(t, 3);
@@ -161,11 +162,7 @@ void main() {
       ),
     );
     await settle(t);
-    await t.ensureVisible(key('language-en'));
-    await t.tap(key('language-en'));
-    await t.pumpAndSettle();
-    await t.ensureVisible(key('language-confirm'));
-    await t.tap(key('language-confirm'));
+    await t.pump(SplashScreen.firstRunTime);
     await settle(t);
     expect(key('storage-unavailable'), findsOneWidget);
     expect(find.textContaining('has not been deleted'), findsOneWidget);

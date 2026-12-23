@@ -98,23 +98,4 @@ void main() {
       await visitAllScreens(tester, name);
     });
   }
-
-  testWidgets('first-run language screen fits at 320dp · 2.0x · RTL', (
-    tester,
-  ) async {
-    tester.platformDispatcher.textScaleFactorTestValue = 2.0;
-    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
-    await launchApp(tester, size: kSmallAndroid);
-    await tester.ensureVisible(find.byKey(const ValueKey('language-ar')));
-    await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const ValueKey('language-ar')));
-    await tester.pumpAndSettle();
-    expect(tester.takeException(), isNull);
-    expect(
-      Directionality.of(
-        tester.element(find.byKey(const ValueKey('language-confirm'))),
-      ),
-      TextDirection.rtl,
-    );
-  });
 }

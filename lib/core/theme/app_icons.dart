@@ -33,7 +33,6 @@ abstract final class AppIcons {
   static const IconData font = Icons.font_download_outlined;
   static const IconData focusMode = Icons.fullscreen;
   static const IconData exitFocusMode = Icons.fullscreen_exit;
-  static const IconData keepAwake = Icons.light_mode_outlined;
   static const IconData scrollToTop = Icons.arrow_upward;
   static const IconData reset = Icons.restart_alt;
 

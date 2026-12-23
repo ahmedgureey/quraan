@@ -15,7 +15,7 @@
 
 | Key | Type | Default | Valid values |
 |-----|------|---------|--------------|
-| `pref.v1.languageCode` | String | none (the first-run language screen chooses, starting from the device locale) | `so`, `ar`, `en` |
+| `pref.v1.languageCode` | String | none (the first run saves the device's language, or Somali) | `so`, `ar`, `en` |
 | `pref.v1.themeMode` | String | `system` | `system`, `light`, `dark` |
 | `pref.v1.textScale` | double | `1.0` | 0.85, 1.0, 1.15, 1.3, 1.45, 1.6 |
 

@@ -23,9 +23,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get retry => 'Retry';
 
   @override
-  String get continueAction => 'Continue';
-
-  @override
   String get surahListTitle => 'Surahs';
 
   @override
@@ -155,13 +152,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get splashTagline => 'Key teachings of the 114 Surahs';
 
   @override
-  String get languageWelcome => 'Welcome';
-
-  @override
-  String get languageDescription =>
-      'Choose the language for the app and its content. You can change it any time in Settings.';
-
-  @override
   String get sampleContentBanner =>
       'SAMPLE CONTENT: placeholder text for design testing, not religious teaching.';
 
@@ -285,7 +275,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get errorContentInvalid =>
-      'This content could not be read. Please update the app. Before reinstalling it, save a backup in Settings.';
+      'This content could not be read. Please update the app. Do not uninstall it: that would delete your notes and lists.';
 
   @override
   String get errorContentVersion =>
@@ -495,22 +485,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get focusMode => 'Focus mode';
 
   @override
-  String get focusModeInfo =>
-      'Shows only the Surah. Scroll up or tap the text to see the buttons.';
-
-  @override
   String get exitFocusMode => 'Exit focus mode';
-
-  @override
-  String get keepAwake => 'Keep screen on';
-
-  @override
-  String get keepAwakeInfo =>
-      'Only while a Surah is open, and for 10 minutes after your last touch. Uses more battery.';
-
-  @override
-  String get keepAwakeUnavailable =>
-      'The screen cannot be kept on with this device.';
 
   @override
   String get scrollToTop => 'Back to top';

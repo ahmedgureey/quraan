@@ -7,7 +7,6 @@ import 'package:hanuunkaquraanka/core/widgets/state_views.dart';
 import 'package:hanuunkaquraanka/core/widgets/surah_number_badge.dart';
 import 'package:hanuunkaquraanka/data/models/surah.dart';
 import 'package:hanuunkaquraanka/data/services/local_json_service.dart';
-import 'package:hanuunkaquraanka/features/language/language_screen.dart';
 import 'package:hanuunkaquraanka/features/search/search_screen.dart';
 import 'package:hanuunkaquraanka/features/surah_details/surah_details_screen.dart';
 import 'package:hanuunkaquraanka/features/surah_list/surah_list_screen.dart';
@@ -25,11 +24,6 @@ void main() {
         final index = await service.loadIndex();
         return service.loadSurah(index.byNumber(number)!);
       }))!;
-
-  Future<void> tapKey(WidgetTester t, String key) async {
-    await t.tap(find.byKey(ValueKey(key)));
-    await t.pumpAndSettle();
-  }
 
   Future<void> searchAndOpen(WidgetTester t, String query, int number) async {
     await t.tap(find.byIcon(AppIcons.search).first);
@@ -78,14 +72,15 @@ void main() {
     expect(t.takeException(), isNull);
   }
 
+  void deviceLanguage(WidgetTester t, String code) {
+    t.platformDispatcher.localesTestValue = [Locale(code)];
+    addTearDown(t.platformDispatcher.clearLocalesTestValue);
+  }
+
   testWidgets('Journey 1: first-time user reads a Surah in Somali', (t) async {
-    await launchApp(t); // nothing saved: splash, then language selection
-    expect(find.byType(LanguageScreen), findsOneWidget);
-    for (final l in AppLanguage.values) {
-      expect(find.byKey(ValueKey('language-${l.code}')), findsOneWidget);
-    }
-    await tapKey(t, 'language-so');
-    await tapKey(t, 'language-confirm');
+    // Nothing saved: the welcome, then the list in the device's language.
+    deviceLanguage(t, 'so');
+    await launchApp(t);
     expect(find.byType(SurahListScreen), findsOneWidget);
 
     await openSurah(t, 103);
@@ -100,9 +95,8 @@ void main() {
   testWidgets('Journey 2: Arabic user, RTL, searches an Arabic name', (
     t,
   ) async {
+    deviceLanguage(t, 'ar');
     await launchApp(t);
-    await tapKey(t, 'language-ar');
-    await tapKey(t, 'language-confirm');
     final list = find.byType(SurahListScreen);
     expect(list, findsOneWidget);
     expect(Directionality.of(t.element(list)), TextDirection.rtl);

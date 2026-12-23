@@ -32,7 +32,7 @@
 ```
 
 - **Navigation approach:** Flutter `Navigator` with a central `onGenerateRoute` (no routing package). Routes are typed through a small `AppRoute` sealed class or route-name constants with typed arguments.
-- **Home** is the Surah List. Splash and the first-run Language Selection are replaced (`pushReplacement`) so the user can't navigate back to them.
+- **Home** is the Surah List. Splash is replaced (`pushReplacement`) so the user can't navigate back to it. (The first-run Language Selection was removed at the owner's request, 2026-12-23.)
 - **Back behaviour:** the Android system back and the iOS edge swipe both follow the stack. In RTL the iOS back swipe comes from the right edge (handled automatically by `Directionality`).
 - **Deep links:** none (out of scope).
 
@@ -41,15 +41,14 @@
 | Route | Arguments | Entry from | Replace? |
 |-------|-----------|------------|----------|
 | `/splash` | — | app start | — |
-| `/language` | `mode: firstRun \| change` | Splash (first run), Settings | firstRun: replace with `/surahs` on confirm; change: pop |
-| `/surahs` | — | Splash, Language (firstRun) | — |
+| `/surahs` | — | Splash | — |
 | `/surah` | `number: int`, `focusItemId: String?` | List, Search, prev/next | prev/next: replace current |
 | `/search` | — | List | — |
 | `/settings` | — | List | — |
 | `/about` | — | Settings | — |
 | `/library` | — | List | — |
 | `/note` | `number: int` | Details, Library (Notes) | — |
-| `/backup` | — | Settings, Library (when data could not be read) | — |
+| `/backup` | — | Library (when data could not be read) | — |
 
 ## 2. Screens
 
@@ -57,11 +56,13 @@
 **Responsibility:** start the app and decide where to go. No content is shown.
 - A native launch screen (Android `launch_background` / Android 12 SplashScreen API, iOS `LaunchScreen.storyboard`) shows the app mark on the theme background. Set up manually, with no splash package.
 - In Flutter: initialise `SharedPreferences`, load settings, and load `assets/data/index.json` (small). Start building the search index in the background, but don't wait for it.
-- Minimum display: none. Navigate as soon as ready. Maximum: if init takes more than 5 s, show an error state.
-- **Routing:** language saved → `/surahs`, otherwise → `/language?mode=firstRun`.
+- Shows the logo, the app name and one line. Minimum display: 3 s on the first run so it can be read, none later. Maximum: if init takes more than 5 s, show an error state.
+- **Routing:** always `/surahs`. On the first run the device's language (Somali if unsupported) is saved first; Settings changes it.
 - **Error state:** "The app content could not be loaded. Please reinstall the app." with a Retry button. This covers a corrupt or missing asset, which should be impossible after a validated build. The error is localized using the device locale or English.
 
-### 2.2 Language Selection
+### 2.2 Language Selection (removed)
+> Removed at the owner's request on 2026-12-23; the language is chosen in Settings. The text below is the original design.
+
 **Responsibility:** choose the interface and content language.
 - Three large, equally weighted options, each written **in its own language and script**: "Af-Soomaali", "العربية", "English".
 - Preselection follows FR-L2. Selecting an option previews the screen's own texts and direction in that language immediately.
@@ -124,13 +125,12 @@ App bar: favorite, bookmark, and a menu with Reading options, Focus mode and Sha
 
 ### 2.6 Settings
 **Responsibility:** user preferences.
-- Language (opens `/language?mode=change`, or a bottom sheet — Phase 4 UI decision).
+- Language: the three options, applied at once.
 - Theme: segmented control or radio — System, Light, Dark.
 - Text size: a slider with discrete steps and a live preview paragraph rendered in the current language.
 - Reset to defaults (with confirmation dialog) (D-09): theme, text size and reading options; the language is kept.
-- Reading options (Phase 25): line spacing, Arabic font, focus mode, keep screen on. The same controls open over a Surah.
+- Reading options (Phase 25): line spacing, Arabic font. The same controls open over a Surah. Focus mode is in the Surah menu.
 - Reset reading progress (with confirmation): last opened Surah and place in every Surah.
-- Backup and restore → `/backup` (Phase 27).
 - About → `/about`.
 - **Error state:** if saving fails, keep the in-memory value and show a SnackBar warning.
 
@@ -157,8 +157,8 @@ Save a backup file, or open one: the file is checked, a summary is shown, then t
 
 ### J1 — First launch (Somali user)
 1. Install → open → native splash → Flutter splash initialises (< 1 s).
-2. No saved language → Language Selection with "Af-Soomaali" preselected (device locale `so`, or the fallback).
-3. Tap Continue → Surah List in Somali, LTR.
+2. No saved language → the logo, name and one line for 3 s; Somali is saved (device locale `so`, or the fallback).
+3. Surah List in Somali, LTR.
 
 ### J2 — Read a Surah
 1. Surah List → scroll → tap "Al-Baqarah".

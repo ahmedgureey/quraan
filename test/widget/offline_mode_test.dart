@@ -114,11 +114,12 @@ void main() {
     t,
   ) async {
     await offline(() async {
-      // Startup from nothing: splash, then the language screen.
+      // Startup from nothing: the welcome, then the list in the device's
+      // language.
+      t.platformDispatcher.localesTestValue = const [Locale('so')];
+      addTearDown(t.platformDispatcher.clearLocalesTestValue);
       await launchApp(t);
       expect(t.takeException(), isNull);
-      await tapKey(t, 'language-so');
-      await tapKey(t, 'language-confirm');
       expect(find.byType(SurahListScreen), findsOneWidget);
 
       // Search: number, Somali, Arabic (with and without diacritics),
@@ -257,7 +258,7 @@ void main() {
       );
       await t.tap(find.byIcon(AppIcons.settings).first);
       await t.pumpAndSettle();
-      await tapKey(t, 'settings-backup');
+      await openBackup(t);
       await t.tap(find.byKey(const ValueKey('backup-save')));
       await t.pumpAndSettle();
       expect(files.saved, isNotNull);

@@ -5,6 +5,7 @@ import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
 import 'package:hanuunkaquraanka/core/widgets/teaching_item.dart';
 import 'package:hanuunkaquraanka/features/search/search_screen.dart';
+import 'package:hanuunkaquraanka/features/splash/splash_screen.dart';
 import 'package:hanuunkaquraanka/features/surah_details/surah_details_screen.dart';
 import 'package:hanuunkaquraanka/features/surah_list/surah_list_screen.dart';
 
@@ -82,7 +83,7 @@ void main() {
         await t.drag(find.byType(Scrollable).first, const Offset(0, -500));
         await t.pumpAndSettle();
         await expectGuidelines(t, 'settings bottom');
-        await tapKey(t, 'settings-backup');
+        await openBackup(t);
         await expectGuidelines(t, 'backup');
         await t.drag(find.byType(Scrollable).last, const Offset(0, -500));
         await t.pumpAndSettle();
@@ -92,10 +93,25 @@ void main() {
     }
   }
 
-  testWidgets('guidelines on the first-run language screen', (t) async {
+  /// The welcome of the first run, before it continues.
+  Future<void> welcome(WidgetTester t, Size size) async {
+    setScreenSize(t, size);
+    await t.pumpWidget(await buildTestApp());
+    await settle(t);
+    expect(find.byType(SplashScreen), findsOneWidget);
+  }
+
+  Future<void> leaveWelcome(WidgetTester t) async {
+    await t.pump(SplashScreen.firstRunTime);
+    await settle(t);
+    expect(find.byType(SurahListScreen), findsOneWidget);
+  }
+
+  testWidgets('guidelines on the first-run welcome', (t) async {
     final handle = t.ensureSemantics();
-    await launchApp(t);
-    await expectGuidelines(t, 'language');
+    await welcome(t, kIphonePro);
+    await expectGuidelines(t, 'welcome');
+    await leaveWelcome(t);
     handle.dispose();
   });
 
@@ -140,14 +156,35 @@ void main() {
     }
   }
 
-  testWidgets('first-run language screen in landscape at 2.0x', (t) async {
-    t.platformDispatcher.textScaleFactorTestValue = 2.0;
-    addTearDown(t.platformDispatcher.clearTextScaleFactorTestValue);
-    await launchApp(t, size: const Size(640, 320));
-    expect(t.takeException(), isNull);
-    await tapKey(t, 'language-confirm');
-    expect(find.byType(SurahListScreen), findsOneWidget);
-  });
+  for (final size in const [Size(640, 320), kSmallAndroid]) {
+    testWidgets('first-run welcome at ${size.width.toInt()}dp, 2.0x', (
+      t,
+    ) async {
+      t.platformDispatcher.textScaleFactorTestValue = 2.0;
+      addTearDown(t.platformDispatcher.clearTextScaleFactorTestValue);
+      await welcome(t, size);
+      expect(t.takeException(), isNull);
+      await leaveWelcome(t);
+    });
+  }
+
+  for (final lang in AppLanguage.values) {
+    for (final width in [320.0, 360.0, 393.0, 800.0]) {
+      testWidgets('previous and next are the same size: ${lang.code} '
+          '${width.toInt()}dp', (t) async {
+        await launchApp(t, size: Size(width, 800), prefs: prefs(lang.code));
+        // Neighbours with a short and a long name.
+        await openSurah(t, 2);
+        final next = find.byKey(const ValueKey('surah-next'));
+        await scrollTo(t, next);
+        await t.ensureVisible(next);
+        final a = t.getRect(find.byKey(const ValueKey('surah-previous')));
+        final b = t.getRect(next);
+        expect(a.size, b.size);
+        expect(a.top, b.top);
+      });
+    }
+  }
 
   testWidgets('wide screens keep reading width at most 640dp', (t) async {
     await launchApp(t, size: const Size(1280, 800), prefs: prefs('en'));

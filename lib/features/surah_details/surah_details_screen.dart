@@ -38,7 +38,6 @@ import '../../data/repositories/user_data_repository.dart';
 import '../library/user_data_messages.dart';
 import '../surah_list/surah_formatting.dart';
 import 'education_sections.dart';
-import 'keep_screen_awake.dart';
 import 'reading_frame.dart';
 import 'reading_options_sheet.dart';
 import 'surah_share.dart';
@@ -566,11 +565,7 @@ class _DetailsViewState extends State<_DetailsView> {
         ),
       ),
     );
-    return KeepScreenAwake(
-      enabled: reading.keepAwake,
-      onUnavailable: () => showAppMessage(context, l10n.keepAwakeUnavailable),
-      child: frame,
-    );
+    return frame;
   }
 }
 
@@ -740,6 +735,7 @@ class _PrevNext extends StatelessWidget {
         : AppSecondaryButton(
             key: const ValueKey('surah-previous'),
             icon: AppIcons.previous,
+            compact: true,
             label: [
               l10n.previousSurah,
               numberedSurahName(previous!, language),
@@ -752,6 +748,7 @@ class _PrevNext extends StatelessWidget {
         : AppSecondaryButton(
             key: const ValueKey('surah-next'),
             icon: AppIcons.next,
+            compact: true,
             iconAtEnd: true,
             label: [
               l10n.nextSurah,
@@ -776,13 +773,16 @@ class _PrevNext extends StatelessWidget {
             ],
           );
         }
-        return Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Expanded(child: previousButton ?? const SizedBox.shrink()),
-            const SizedBox(width: AppSpacing.sm),
-            Expanded(child: nextButton ?? const SizedBox.shrink()),
-          ],
+        // Equal widths, and both as tall as the taller one.
+        return IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(child: previousButton ?? const SizedBox.shrink()),
+              const SizedBox(width: AppSpacing.sm),
+              Expanded(child: nextButton ?? const SizedBox.shrink()),
+            ],
+          ),
         );
       },
     );

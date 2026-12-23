@@ -40,6 +40,7 @@ class AppSecondaryButton extends StatelessWidget {
     required this.onPressed,
     this.icon,
     this.iconAtEnd = false,
+    this.compact = false,
     this.expand = false,
   });
 
@@ -49,6 +50,10 @@ class AppSecondaryButton extends StatelessWidget {
 
   /// Puts the icon after the label (e.g. a "Next" arrow on the end side).
   final bool iconAtEnd;
+
+  /// Less space at the sides, for two buttons next to each other: the label
+  /// gets the room and wraps less.
+  final bool compact;
   final bool expand;
 
   @override
@@ -57,6 +62,14 @@ class AppSecondaryButton extends StatelessWidget {
         ? OutlinedButton(onPressed: onPressed, child: _Label(label))
         : OutlinedButton.icon(
             onPressed: onPressed,
+            style: compact
+                ? OutlinedButton.styleFrom(
+                    padding: const EdgeInsetsDirectional.symmetric(
+                      horizontal: AppSpacing.sm,
+                      vertical: AppSpacing.sm,
+                    ),
+                  )
+                : null,
             icon: Icon(icon, size: AppIconSize.md),
             iconAlignment: iconAtEnd ? IconAlignment.end : IconAlignment.start,
             label: _Label(label),

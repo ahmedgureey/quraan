@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
-import 'package:hanuunkaquraanka/features/about/about_screen.dart';
 import 'package:hanuunkaquraanka/features/search/search_screen.dart';
 import 'package:hanuunkaquraanka/features/settings/settings_screen.dart';
 import 'package:hanuunkaquraanka/features/surah_details/surah_details_screen.dart';
@@ -187,24 +186,6 @@ void main() {
       await tester.tap(find.byKey(const ValueKey('text-size-increase')));
       await tester.pumpAndSettle();
       expect(find.text('115%'), findsOneWidget);
-    });
-
-    testWidgets('sources row opens About at the methodology section', (
-      tester,
-    ) async {
-      await openSettings(tester);
-      await tester.scrollUntilVisible(
-        find.byKey(const ValueKey('settings-sources')),
-        200,
-      );
-      await tester.ensureVisible(
-        find.byKey(const ValueKey('settings-sources')),
-      );
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const ValueKey('settings-sources')));
-      await tester.pumpAndSettle();
-      expect(find.byType(AboutScreen), findsOneWidget);
-      expect(find.text('•  Tafsir Ibn Kathir').hitTestable(), findsOneWidget);
     });
 
     testWidgets('version row shows the app version', (tester) async {

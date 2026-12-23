@@ -23,9 +23,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get retry => 'Isku day mar kale';
 
   @override
-  String get continueAction => 'Sii wad';
-
-  @override
   String get surahListTitle => 'Suuradaha';
 
   @override
@@ -155,13 +152,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get splashTagline => 'Casharrada muhiimka ah ee 114-ka suuradood';
 
   @override
-  String get languageWelcome => 'Soo dhawoow';
-
-  @override
-  String get languageDescription =>
-      'Dooro luqadda app-ka iyo waxa ku jira. Wakhti kasta waad ka beddeli kartaa Dejinta.';
-
-  @override
   String get sampleContentBanner =>
       'WAXYAABO TUSAALE AH: qoraal ku-meel-gaar ah oo naqshadda lagu tijaabinayo, ma aha cashar diini ah.';
 
@@ -284,7 +274,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get errorContentInvalid =>
-      'Waxyaabahan lama akhrin karo. Fadlan cusboonaysii app-ka. Ka hor intaadan dib u rakibin, kayd ka samee Dejinta.';
+      'Waxyaabahan lama akhrin karo. Fadlan cusboonaysii app-ka. Ha tirtirin app-ka: qoraalladaada iyo liisaskaaga ayaa la tirtirmaya.';
 
   @override
   String get errorContentVersion =>
@@ -498,22 +488,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get focusMode => 'Habka diiradda';
 
   @override
-  String get focusModeInfo =>
-      'Waxay muujisaa suuradda oo keliya. Kor u rog ama taabo qoraalka si badhannadu u soo baxaan.';
-
-  @override
   String get exitFocusMode => 'Ka bax habka diiradda';
-
-  @override
-  String get keepAwake => 'Shaashaddu ha shidnaato';
-
-  @override
-  String get keepAwakeInfo =>
-      'Marka suurad furan tahay oo keliya, iyo 10 daqiiqo kadib taabashadii ugu dambaysay. Batari badan ayay isticmaashaa.';
-
-  @override
-  String get keepAwakeUnavailable =>
-      'Qalabkan shaashaddiisa lama sii shidi karo.';
 
   @override
   String get scrollToTop => 'Ku noqo bilowga';

@@ -126,8 +126,8 @@ void main() {
     expect(find.byType(SurahDetailsScreen), findsOneWidget);
     expect(
       find.text(
-        'This content could not be read. Please update the app. Before '
-        'reinstalling it, save a backup in Settings.',
+        'This content could not be read. Please update the app. Do not '
+        'uninstall it: that would delete your notes and lists.',
       ),
       findsOneWidget,
     );

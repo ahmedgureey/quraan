@@ -8,6 +8,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
+import 'package:hanuunkaquraanka/features/splash/splash_screen.dart';
 
 import '../../test/helpers/test_app.dart';
 import 'real_fonts.dart';
@@ -77,9 +78,11 @@ void main() {
       });
 
       if (lang == 'so') {
-        testWidgets('$name first-run language', (t) async {
+        testWidgets('$name first-run welcome', (t) async {
           await launch(t, firstRun: true);
-          await shot(t, '0_language');
+          await shot(t, '0_welcome');
+          await t.pump(SplashScreen.firstRunTime);
+          await settle(t);
         });
       }
     }

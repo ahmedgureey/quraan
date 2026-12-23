@@ -56,7 +56,7 @@ lib/
     services/                   # local_json_service (asset bundle + jsonDecode), preferences_opener, native channels
     validators/                 # surah_validator, json_schema, data_integrity, content_completeness (pure Dart, used by scripts/ and tests)
   features/
-    splash/  language/  surah_list/  surah_details/  search/  settings/  about/  library/  backup/
+    splash/  surah_list/  surah_details/  search/  settings/  about/  library/  backup/
       <feature>_screen.dart
       <feature>_controller.dart # only if the screen has logic beyond simple state
       widgets/                  # only when the feature needs private widgets
@@ -317,7 +317,9 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - A new Arabic font needs an open licence that allows bundling, its licence file registered, a row in ARABIC_FONT_AUDIT.md and an entry in `arabic_fonts_test.dart`. Do not subset or modify fonts with Reserved Font Names.
 - The "draft, not approved" notices on the Surah list and Surah pages were removed at the owner's request (2026-12-23). Do not add them back unasked. The approval gates stay, so unreviewed text must never reach a release build.
 - Focus mode never hides references, the explicit/derived label or previous/next, and its exit never hides from screen-reader users.
-- The screen is kept on only through `KeepScreenAwake` + `ScreenService` (own channel; window flag, no wake lock). Change Dart, `MainActivity.kt` and `AppDelegate.swift` together.
+- Also removed at the owner's request (2026-12-23), do not add back unasked: the focus mode and keep-screen-on switches in the reading options (focus mode stays in the Surah menu; keeping the screen on is gone, native code included), the Settings rows "Backup and restore" and "Tafsir sources" (the sources stay in About), and the first-run language screen.
+- First run: the splash shows only the logo, the name and one line for `SplashScreen.firstRunTime`, saves the device's language (Somali if unsupported) and opens the Surah list. Later runs do not wait. The language is changed in Settings.
+- Previous and next Surah are always the same size when side by side (`responsive_a11y_test.dart`).
 
 ## 31. Educational content rules (Phase 26)
 
@@ -334,5 +336,6 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Never overwrite or delete a saved value that could not be read: `UserDataRepository` first copies it to `recovery.v1.<key>`, and only the reader deletes that copy.
 - A backup holds the reader's data and settings only, never Surah content. A new kind of saved user data goes into `UserBackup` (raise its version if old apps could not read the file), its strict decoding, both restore modes and the putting-back of data after a failure.
 - The backup file goes through `BackupFileService` and the system file screen. Change Dart, `MainActivity.kt` and `AppDelegate.swift` together. No storage permission, no upload.
-- No repeating timer or background work. `KeepScreenAwake` releases the screen after 10 idle minutes.
+- The backup screen is reached only from My library, when saved data could not be read (the Settings row was removed, §30).
+- No repeating timer or background work.
 - Do not start Phase 23 or 28 before the owner approves it.

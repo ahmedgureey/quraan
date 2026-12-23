@@ -41,18 +41,6 @@ import UniformTypeIdentifiers
       }
       presenter.present(sheet, animated: true) { result(nil) }
     }
-    // Counterpart of lib/data/services/screen_service.dart.
-    let screen = FlutterMethodChannel(
-      name: "hanuunkaquraanka/screen",
-      binaryMessenger: engineBridge.applicationRegistrar.messenger())
-    screen.setMethodCallHandler { call, result in
-      guard call.method == "keepAwake", let on = call.arguments as? Bool else {
-        result(FlutterMethodNotImplemented)
-        return
-      }
-      UIApplication.shared.isIdleTimerDisabled = on
-      result(nil)
-    }
     // Counterpart of lib/data/services/backup_file_service.dart.
     let files = FlutterMethodChannel(
       name: "hanuunkaquraanka/backup",
