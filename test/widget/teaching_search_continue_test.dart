@@ -227,8 +227,8 @@ void main() {
       expect(row, findsOneWidget);
       // Read as one button, starting with the label.
       expect(
-        t.getSemantics(row).label,
-        anyOf(startsWith('متابعة القراءة'), contains('متابعة القراءة')),
+        t.getSemantics(row).getSemanticsData().label,
+        startsWith('متابعة القراءة'),
       );
       await t.tap(row);
       await settle(t);

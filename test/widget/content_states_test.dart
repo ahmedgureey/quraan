@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
+import 'package:hanuunkaquraanka/core/widgets/content_notice.dart';
 import 'package:hanuunkaquraanka/core/widgets/state_views.dart';
 import 'package:hanuunkaquraanka/data/repositories/surah_repository.dart';
 import 'package:hanuunkaquraanka/data/services/local_json_service.dart';
@@ -21,19 +22,24 @@ void main() {
     expect(find.text('الفاتحة'), findsOneWidget);
     await openSurah(tester, 2);
     // Pilot draft (Phase 9) from assets/data/surahs/002.json.
-    expect(find.textContaining('DRAFT, IN PREPARATION'), findsOneWidget);
     await scrollTo(tester, find.text('Worshipping Allah alone'));
     expect(find.text('Worshipping Allah alone'), findsOneWidget);
     expect(find.textContaining('PLACEHOLDER'), findsNothing);
   });
 
-  testWidgets('draft content shows the "not yet reviewed" notice', (
-    tester,
-  ) async {
-    await launchApp(tester, prefs: _en);
-    await openSurah(tester, 103);
-    expect(find.textContaining('DRAFT, IN PREPARATION'), findsOneWidget);
-  });
+  testWidgets(
+    'no "draft" notice on the list or on a Surah (owner, 2026-12-23)',
+    (tester) async {
+      for (final lang in ['so', 'ar', 'en']) {
+        await tester.pumpWidget(const SizedBox());
+        await launchApp(tester, prefs: {PrefKeys.languageCode: lang});
+        expect(find.byType(ContentNotice), findsNothing, reason: lang);
+        await openSurah(tester, 103);
+        expect(find.byType(ErrorView), findsNothing);
+        expect(find.byType(ContentNotice), findsNothing, reason: lang);
+      }
+    },
+  );
 
   testWidgets('release gating: unverified Surahs are marked and not opened', (
     tester,
@@ -230,7 +236,7 @@ void main() {
     expect(find.text('In preparation'), findsNothing);
   });
 
-  testWidgets('revision_required content shows the "not yet reviewed" notice', (
+  testWidgets('revision_required content opens without a notice', (
     tester,
   ) async {
     final s = surah(status: 'draft');
@@ -252,7 +258,7 @@ void main() {
       'surahs/001.json': enc(s),
     });
     await openSurah(tester, 1);
-    expect(find.textContaining('DRAFT, IN PREPARATION'), findsOneWidget);
+    expect(find.byKey(const ValueKey('content-status-notice')), findsNothing);
   });
 
   testWidgets('verified content shows no status notice', (tester) async {

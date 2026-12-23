@@ -6,6 +6,7 @@ import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/widgets/app_card.dart';
 import '../../core/widgets/reference_label.dart';
 import '../../core/widgets/section_header.dart';
 import '../../core/widgets/teaching_item.dart';
@@ -31,13 +32,13 @@ class SectionNotice extends StatelessWidget {
   );
 }
 
-/// Subtle separation between the reading sections.
+/// Space between the reading sections; the headings mark where one starts.
 class SectionDivider extends StatelessWidget {
   const SectionDivider({super.key});
 
   @override
   Widget build(BuildContext context) =>
-      const Divider(height: AppSpacing.sectionGap * 1.5);
+      const SizedBox(height: AppSpacing.sectionGap);
 }
 
 /// The educational sections of Surah Details (Phase 26), as separate list
@@ -205,19 +206,32 @@ class _Introduction extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final type = context.typography;
-    return Semantics(
-      container: true,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          for (final (label, text) in entries) ...[
-            Text(label, style: type.teachingTitle),
-            const SizedBox(height: AppSpacing.xxs),
-            Text(text, style: type.body),
-            const SizedBox(height: AppSpacing.sm),
+    return AppCard(
+      padding: const EdgeInsetsDirectional.fromSTEB(
+        AppSpacing.md,
+        AppSpacing.md,
+        AppSpacing.md,
+        AppSpacing.xxs,
+      ),
+      child: Semantics(
+        container: true,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            for (final (label, text) in entries) ...[
+              Text(
+                label,
+                style: type.teachingTitle.copyWith(
+                  color: Theme.of(context).colorScheme.primary,
+                ),
+              ),
+              const SizedBox(height: AppSpacing.xxs),
+              Text(text, style: type.body),
+              const SizedBox(height: AppSpacing.sm),
+            ],
+            SourcesDisclosure(sources: sources),
           ],
-          SourcesDisclosure(sources: sources),
-        ],
+        ),
       ),
     );
   }
@@ -269,54 +283,61 @@ class _Related extends StatelessWidget {
   Widget build(BuildContext context) {
     final type = context.typography;
     final primary = Theme.of(context).colorScheme.primary;
-    return Semantics(
-      container: true,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Semantics(
-            container: true,
-            button: true,
-            child: InkWell(
-              key: ValueKey('related-surah-$number'),
-              borderRadius: AppRadius.mdAll,
-              onTap: () => openSurah(context, number),
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(
-                  minHeight: AppLayout.minTouchTarget,
-                ),
-                child: Padding(
-                  padding: const EdgeInsetsDirectional.symmetric(
-                    horizontal: AppSpacing.xs,
-                  ),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: Text(
-                          name,
-                          style: type.teachingTitle.copyWith(color: primary),
-                        ),
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.sm),
+      child: AppCard(
+        child: Semantics(
+          container: true,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Semantics(
+                container: true,
+                button: true,
+                child: InkWell(
+                  key: ValueKey('related-surah-$number'),
+                  borderRadius: AppRadius.mdAll,
+                  onTap: () => openSurah(context, number),
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(
+                      minHeight: AppLayout.minTouchTarget,
+                    ),
+                    child: Padding(
+                      padding: const EdgeInsetsDirectional.symmetric(
+                        horizontal: AppSpacing.md,
                       ),
-                      Icon(AppIcons.chevron, color: primary),
-                    ],
+                      child: Row(
+                        children: [
+                          Expanded(
+                            child: Text(
+                              name,
+                              style: type.teachingTitle.copyWith(
+                                color: primary,
+                              ),
+                            ),
+                          ),
+                          Icon(AppIcons.chevron, color: primary),
+                        ],
+                      ),
+                    ),
                   ),
                 ),
               ),
-            ),
+              Padding(
+                padding: const EdgeInsetsDirectional.symmetric(
+                  horizontal: AppSpacing.md,
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(basis, style: type.teaching),
+                    SourcesDisclosure(sources: sources),
+                  ],
+                ),
+              ),
+            ],
           ),
-          Padding(
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: AppSpacing.xs,
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(basis, style: type.teaching),
-                SourcesDisclosure(sources: sources),
-              ],
-            ),
-          ),
-        ],
+        ),
       ),
     );
   }

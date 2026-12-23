@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../theme/app_icons.dart';
 import '../theme/app_spacing.dart';
 import '../theme/app_theme.dart';
+import 'app_card.dart';
 
 /// Small uppercase-free group label above a set of settings rows.
 class SettingsGroupLabel extends StatelessWidget {
@@ -15,6 +16,7 @@ class SettingsGroupLabel extends StatelessWidget {
     header: true,
     child: Padding(
       padding: const EdgeInsetsDirectional.only(
+        start: AppSpacing.xxs,
         top: AppSpacing.lg,
         bottom: AppSpacing.xs,
       ),
@@ -63,17 +65,16 @@ class SettingsRow extends StatelessWidget {
         button: onTap != null,
         child: InkWell(
           onTap: onTap,
-          borderRadius: AppRadius.mdAll,
           child: ConstrainedBox(
             constraints: const BoxConstraints(minHeight: 56),
             child: Padding(
               padding: const EdgeInsetsDirectional.symmetric(
-                horizontal: AppSpacing.xs,
+                horizontal: AppSpacing.md,
                 vertical: AppSpacing.sm,
               ),
               child: Row(
                 children: [
-                  Icon(icon, color: enabled ? colors.icon : colors.disabled),
+                  IconTile(icon, enabled: enabled),
                   const SizedBox(width: AppSpacing.md),
                   Expanded(
                     child: Column(
@@ -138,15 +139,14 @@ class SettingsSwitchRow extends StatelessWidget {
         type: MaterialType.transparency,
         child: InkWell(
           onTap: () => onChanged(!value),
-          borderRadius: AppRadius.mdAll,
           child: Padding(
             padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: AppSpacing.xs,
+              horizontal: AppSpacing.md,
               vertical: AppSpacing.sm,
             ),
             child: Row(
               children: [
-                Icon(icon, color: context.colors.icon),
+                IconTile(icon),
                 const SizedBox(width: AppSpacing.md),
                 Expanded(
                   child: Column(

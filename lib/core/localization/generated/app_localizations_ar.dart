@@ -167,11 +167,6 @@ class AppLocalizationsAr extends AppLocalizations {
       'اختر لغة التطبيق ومحتواه. يمكنك تغييرها في أي وقت من الإعدادات.';
 
   @override
-  String sampleDataNotice(int count) {
-    return 'الملخصات قيد الإعداد. تحتوي $count سور على مسودات تنتظر مراجعة أهل العلم، ولم يُعتمد أي محتوى بعد.';
-  }
-
-  @override
   String get sampleContentBanner =>
       'محتوى تجريبي: نص مؤقت لاختبار التصميم، وليس تعليمًا دينيًا.';
 
@@ -310,10 +305,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get translationUnavailable => 'غير متوفر بهذه اللغة بعد.';
-
-  @override
-  String get unverifiedContentBanner =>
-      'مسودة قيد الإعداد: لم يعتمدها عالم مؤهل اعتمادًا مستقلًا بعد، وليست جاهزة للنشر.';
 
   @override
   String get contentInPreparation => 'قيد الإعداد';

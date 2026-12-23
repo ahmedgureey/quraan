@@ -12,6 +12,7 @@ import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/utils/text_direction.dart';
 import '../../core/widgets/app_buttons.dart';
+import '../../core/widgets/app_card.dart';
 import '../../core/widgets/app_dialog.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/readable_width.dart';
@@ -60,6 +61,10 @@ class _LibraryScreenState extends State<LibraryScreen> {
               TabBar(
                 isScrollable: true,
                 tabAlignment: TabAlignment.start,
+                padding: const EdgeInsetsDirectional.symmetric(
+                  horizontal: AppSpacing.xs,
+                  vertical: AppSpacing.xxs,
+                ),
                 tabs: [
                   Tab(
                     key: const ValueKey('tab-favorites'),
@@ -220,12 +225,10 @@ class _LibraryScreenState extends State<LibraryScreen> {
     if (notes.isEmpty) {
       return EmptyView(icon: AppIcons.note, message: l10n.notesEmpty);
     }
-    return ListView.separated(
+    return ListView.builder(
       key: const PageStorageKey<String>('library-notes'),
       padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.xl),
       itemCount: notes.length,
-      separatorBuilder: (_, _) =>
-          const ReadableWidth(child: Divider(height: 1)),
       itemBuilder: (context, i) => ReadableWidth(
         padding: EdgeInsetsDirectional.zero,
         child: _NoteRow(surah: notes[i].surah, text: notes[i].text),
@@ -264,42 +267,32 @@ class _SurahTab extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final language = AppLocales.of(context);
     final offset = header == null ? 0 : 1;
-    return ListView.separated(
+    return ListView.builder(
       key: PageStorageKey<String>('library-$name'),
       padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.xl),
       itemCount: surahs.length + offset,
-      separatorBuilder: (_, _) =>
-          const ReadableWidth(child: Divider(height: 1)),
       itemBuilder: (context, i) {
         if (i < offset) return ReadableWidth(child: header!);
         final surah = surahs[i - offset];
         final surahTitle = surahName(surah, language);
         return ReadableWidth(
           padding: EdgeInsetsDirectional.zero,
-          child: Row(
-            children: [
-              Expanded(
-                child: SurahListItem(
-                  key: ValueKey('$name-${surah.number}'),
-                  number: surah.number,
-                  name: surahTitle,
-                  arabicName: surah.names.ar ?? '',
-                  metadata: surahMetadata(l10n, surah),
-                  onTap: () => openSurah(context, surah.number),
-                ),
-              ),
-              if (onRemove != null)
-                Padding(
-                  padding: const EdgeInsetsDirectional.only(end: AppSpacing.xs),
-                  child: AppIconButton(
+          child: SurahListItem(
+            key: ValueKey('$name-${surah.number}'),
+            number: surah.number,
+            name: surahTitle,
+            arabicName: surah.names.ar ?? '',
+            metadata: surahMetadata(l10n, surah),
+            onTap: () => openSurah(context, surah.number),
+            trailing: onRemove == null
+                ? null
+                : AppIconButton(
                     key: ValueKey('remove-$name-${surah.number}'),
                     icon: removeIcon!,
                     // Which Surah: a screen reader reaches it on its own.
                     tooltip: '$removeLabel: $surahTitle',
                     onPressed: () => onRemove!(surah.number),
                   ),
-                ),
-            ],
           ),
         );
       },
@@ -317,45 +310,53 @@ class _NoteRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final type = context.typography;
-    return MergeSemantics(
-      child: Semantics(
-        button: true,
-        child: InkWell(
-          key: ValueKey('note-${surah.number}'),
-          onTap: () => openNote(context, surah.number),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: AppSpacing.pageGutter,
-              vertical: AppSpacing.md,
-            ),
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                SurahNumberBadge(number: surah.number),
-                const SizedBox(width: AppSpacing.md),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      Text(
-                        surahName(surah, AppLocales.of(context)),
-                        style: type.surahName,
-                      ),
-                      const SizedBox(height: AppSpacing.xxs),
-                      Text(
-                        text.trim(),
-                        style: type.supporting,
-                        textDirection: directionOfText(
-                          text,
-                          Directionality.of(context),
-                        ),
-                        maxLines: 3,
-                        overflow: TextOverflow.ellipsis,
-                      ),
-                    ],
-                  ),
+    return Padding(
+      padding: const EdgeInsetsDirectional.symmetric(
+        horizontal: AppSpacing.pageGutter,
+        vertical: AppSpacing.xxs,
+      ),
+      child: AppCard(
+        child: MergeSemantics(
+          child: Semantics(
+            button: true,
+            child: InkWell(
+              key: ValueKey('note-${surah.number}'),
+              onTap: () => openNote(context, surah.number),
+              child: Padding(
+                padding: const EdgeInsetsDirectional.symmetric(
+                  horizontal: AppSpacing.sm,
+                  vertical: AppSpacing.sm,
                 ),
-              ],
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    SurahNumberBadge(number: surah.number),
+                    const SizedBox(width: AppSpacing.sm),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Text(
+                            surahName(surah, AppLocales.of(context)),
+                            style: type.surahName,
+                          ),
+                          const SizedBox(height: AppSpacing.xxs),
+                          Text(
+                            text.trim(),
+                            style: type.supporting,
+                            textDirection: directionOfText(
+                              text,
+                              Directionality.of(context),
+                            ),
+                            maxLines: 3,
+                            overflow: TextOverflow.ellipsis,
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
             ),
           ),
         ),

@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
 import 'package:hanuunkaquraanka/core/widgets/app_buttons.dart';
+import 'package:hanuunkaquraanka/core/widgets/app_card.dart';
 import 'package:hanuunkaquraanka/core/widgets/app_dialog.dart';
 import 'package:hanuunkaquraanka/core/widgets/app_search_field.dart';
 import 'package:hanuunkaquraanka/core/widgets/language_option_tile.dart';
@@ -26,6 +27,84 @@ const _long =
     'lines rather than clip or overflow on the narrowest phone width';
 
 void main() {
+  group('cards and the hero panel', () {
+    testWidgets('RowGroup and HeroPanel fit everywhere', (tester) async {
+      await expectNoOverflowEverywhere(
+        tester,
+        () => Column(
+          children: [
+            RowGroup(
+              children: [
+                SettingsRow(icon: AppIcons.info, title: _long, onTap: () {}),
+                const SettingsRow(
+                  icon: AppIcons.version,
+                  title: _long,
+                  enabled: false,
+                ),
+              ],
+            ),
+            const HeroPanel(child: Text(_long)),
+            const AppCard(child: Row(children: [IconTile(AppIcons.info)])),
+          ],
+        ),
+      );
+    });
+
+    testWidgets('a "Continue reading" row and a row with a button fit '
+        'everywhere', (tester) async {
+      await expectNoOverflowEverywhere(
+        tester,
+        () => Column(
+          children: [
+            SurahListItem(
+              number: 114,
+              name: _long,
+              arabicName: 'سورة تجريبية',
+              metadata: _long,
+              trailingNote: _long,
+              overline: _long,
+              onTap: () {},
+            ),
+            SurahListItem(
+              number: 114,
+              name: _long,
+              arabicName: 'سورة تجريبية',
+              metadata: _long,
+              onTap: () {},
+              trailing: IconButton(
+                icon: const Icon(AppIcons.favorite),
+                onPressed: () {},
+              ),
+            ),
+          ],
+        ),
+      );
+    });
+
+    testWidgets('the button after a row does not open the row', (tester) async {
+      var opened = 0;
+      var removed = 0;
+      await pumpComponent(
+        tester,
+        SurahListItem(
+          number: 2,
+          name: 'Sample Surah',
+          arabicName: 'سورة تجريبية',
+          onTap: () => opened++,
+          trailing: IconButton(
+            icon: const Icon(AppIcons.favorite),
+            onPressed: () => removed++,
+          ),
+        ),
+      );
+      expect(find.byIcon(AppIcons.chevron), findsNothing);
+      await tester.tap(find.byIcon(AppIcons.favorite));
+      expect((opened, removed), (0, 1));
+      await tester.tap(find.text('Sample Surah'));
+      expect((opened, removed), (1, 1));
+    });
+  });
+
   group('SurahListItem', () {
     testWidgets('shows names and metadata, reports taps', (tester) async {
       var taps = 0;

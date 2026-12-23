@@ -162,11 +162,6 @@ class AppLocalizationsSo extends AppLocalizations {
       'Dooro luqadda app-ka iyo waxa ku jira. Wakhti kasta waad ka beddeli kartaa Dejinta.';
 
   @override
-  String sampleDataNotice(int count) {
-    return 'Soo koobidyada waa la diyaarinayaa. $count suuradood waxay leeyihiin qoraal qabyo ah oo sugaya dib-u-eegis culimo; weli wax nuxur ah lama ansixin.';
-  }
-
-  @override
   String get sampleContentBanner =>
       'WAXYAABO TUSAALE AH: qoraal ku-meel-gaar ah oo naqshadda lagu tijaabinayo, ma aha cashar diini ah.';
 
@@ -303,10 +298,6 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get translationUnavailable => 'Weli laguma heli karo luqaddan.';
-
-  @override
-  String get unverifiedContentBanner =>
-      'QABYO, WAA LA DIYAARINAYAA: weli si madax-bannaan uma ansixin caalim u qalma, diyaarna uma aha in la faafiyo.';
 
   @override
   String get contentInPreparation => 'Waa la diyaarinayaa';

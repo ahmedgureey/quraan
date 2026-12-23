@@ -57,11 +57,10 @@ void main() {
       'No verified specific context is available in the sources consulted.',
     ),
   ]) {
-    testWidgets('$lang: every section in reading order, with the draft '
-        'notice and the "no context" line', (t) async {
+    testWidgets('$lang: every section in reading order, with the '
+        '"no context" line', (t) async {
       await launchApp(t, prefs: prefs(lang));
       await openSurah(t, 114); // no occasion of its own in the data
-      expect(key('content-status-notice'), findsOneWidget);
       for (final h in headings) {
         await scrollTo(t, find.textContaining(h));
       }

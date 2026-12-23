@@ -11,8 +11,8 @@ import 'reference_label.dart';
 enum TeachingKind { explicit, derived }
 
 /// One numbered command or prohibition: index, text, kind badge, verse
-/// references and an optional sources disclosure. No card: items are
-/// separated by spacing so a list of ten stays calm to read.
+/// references and an optional sources disclosure, on its own card so ten
+/// items in a row stay easy to tell apart.
 class TeachingItem extends StatelessWidget {
   const TeachingItem({
     super.key,
@@ -62,13 +62,12 @@ class TeachingItem extends StatelessWidget {
       container: true,
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 300),
-        padding: const EdgeInsetsDirectional.symmetric(
-          vertical: AppSpacing.sm,
-          horizontal: AppSpacing.xs,
-        ),
+        margin: const EdgeInsetsDirectional.only(bottom: AppSpacing.sm),
+        padding: const EdgeInsetsDirectional.all(AppSpacing.md),
         decoration: BoxDecoration(
-          color: highlighted ? colors.selected : null,
-          borderRadius: AppRadius.mdAll,
+          color: highlighted ? colors.selected : colors.surface,
+          border: Border.all(color: colors.divider),
+          borderRadius: AppRadius.lgAll,
         ),
         // Baseline alignment keeps the index on the first line of the title
         // in every script; Arabic Naskh lines are much taller than Latin ones,

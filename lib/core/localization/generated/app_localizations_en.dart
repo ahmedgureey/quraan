@@ -162,11 +162,6 @@ class AppLocalizationsEn extends AppLocalizations {
       'Choose the language for the app and its content. You can change it any time in Settings.';
 
   @override
-  String sampleDataNotice(int count) {
-    return 'Summaries are being prepared. $count Surahs have draft content awaiting scholarly review; no content has been approved yet.';
-  }
-
-  @override
   String get sampleContentBanner =>
       'SAMPLE CONTENT: placeholder text for design testing, not religious teaching.';
 
@@ -304,10 +299,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get translationUnavailable => 'Not yet available in this language.';
-
-  @override
-  String get unverifiedContentBanner =>
-      'DRAFT, IN PREPARATION: not yet independently approved by a qualified scholar and not ready for distribution.';
 
   @override
   String get contentInPreparation => 'In preparation';

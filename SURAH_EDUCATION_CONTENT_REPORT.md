@@ -21,7 +21,7 @@ All text exists in Somali, Arabic and English.
 
 On a Surah's page, Introduction and Key themes come after the overview. Lessons, Revelation context and Related Surahs come after the prohibitions. Each lesson carries its explicit or derived label, each report its grade, and every statement its sources. A related Surah opens with a button.
 
-- The "not approved" notice stays until both the Surah and its education file are verified.
+- The "not approved" notice was removed at the owner's request (2026-12-23). The approval gate is unchanged: a release build does not show unreviewed text.
 - Release builds hide this content: it passes through the same approval gates as the rest.
 - If an education file is missing or damaged, the Surah still opens without these sections.
 - Search and sharing do not use this content.

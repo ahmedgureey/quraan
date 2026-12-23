@@ -7,7 +7,7 @@ Date: 2026-12-23. No religious content changed. No package was added.
 | Feature | Behaviour |
 |---------|-----------|
 | **Reading options** | One set of controls in Settings → Reading and in a sheet on every Surah (menu → Reading options, or the text icon in focus mode). The sheet leaves the text above it visible and undimmed, so each change is seen at once. |
-| **Focus mode** | Hides the app bar (favorite, bookmark, menu) and the personal note. Keeps the Surah, its references, previous/next and the "not approved" notice, which is never hidden. A bar with Back, reading options and Exit goes away while scrolling down and returns on scrolling up or tapping. Escape exits. Switching does not move the text. |
+| **Focus mode** | Hides the app bar (favorite, bookmark, menu) and the personal note. Keeps the Surah, its references, previous/next and the "not approved" notice, which is never hidden (that notice was removed from the app at the owner's request, 2026-12-23). A bar with Back, reading options and Exit goes away while scrolling down and returns on scrolling up or tapping. Escape exits. Switching does not move the text. |
 | **Line spacing** | 90, 100 (default), 115, 130, 150% of the designed line height. Applies to reading text only. |
 | **Arabic font** | Noto Naskh Arabic (default), Amiri, Scheherazade New, Noto Sans Arabic. All bundled (ARABIC_FONT_AUDIT.md). |
 | **Text width** | Narrow 520, Standard 640 (default), Wide 720 dp at most. On phones, where no limit is reached, the side margin changes instead: 32, 16, 8 dp. |

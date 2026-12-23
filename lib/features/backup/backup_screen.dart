@@ -10,6 +10,7 @@ import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/app_buttons.dart';
+import '../../core/widgets/app_card.dart';
 import '../../core/widgets/app_dialog.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/content_notice.dart';
@@ -274,15 +275,18 @@ class _BackupScreenState extends State<BackupScreen> {
         ),
       ),
       const SizedBox(height: AppSpacing.xs),
-      Text(
-        [
-          '${l10n.favoritesTitle}: ${data.favorites.length}',
-          '${l10n.bookmarksTitle}: ${data.bookmarks.length}',
-          '${l10n.recentsTitle}: ${data.recents.length}',
-          '${l10n.readingPlaces}: ${data.positions.length}',
-          '${l10n.notesTitle}: ${data.notes.length}',
-        ].join('\n'),
-        style: type.body,
+      AppCard(
+        padding: const EdgeInsetsDirectional.all(AppSpacing.md),
+        child: Text(
+          [
+            '${l10n.favoritesTitle}: ${data.favorites.length}',
+            '${l10n.bookmarksTitle}: ${data.bookmarks.length}',
+            '${l10n.recentsTitle}: ${data.recents.length}',
+            '${l10n.readingPlaces}: ${data.positions.length}',
+            '${l10n.notesTitle}: ${data.notes.length}',
+          ].join('\n'),
+          style: type.body,
+        ),
       ),
       if (differing > 0) ...[
         const SizedBox(height: AppSpacing.sm),

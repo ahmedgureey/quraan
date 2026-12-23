@@ -83,6 +83,7 @@ class AppIconButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) => IconButton(
     icon: Icon(icon),
+    color: isSelected ? Theme.of(context).colorScheme.primary : null,
     tooltip: tooltip,
     isSelected: isSelected,
     onPressed: onPressed,

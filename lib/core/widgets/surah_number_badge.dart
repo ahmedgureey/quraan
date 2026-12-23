@@ -8,28 +8,37 @@ import '../theme/app_theme.dart';
 
 /// Surah number inside a thin eight-pointed star outline: the app's single,
 /// restrained Islamic motif. The outline is decorative gold; the number uses
-/// the primary text colour so it always meets contrast requirements.
+/// a text colour that meets contrast requirements on the fill.
 class SurahNumberBadge extends StatelessWidget {
   const SurahNumberBadge({
     super.key,
     required this.number,
     this.size = AppLayout.surahBadgeSize,
+    this.onHero = false,
   });
 
   final int number;
   final double size;
 
+  /// Colours for the emerald panel.
+  final bool onHero;
+
   @override
   Widget build(BuildContext context) {
     final colors = context.colors;
-    final style = context.typography.number;
+    final style = context.typography.number.copyWith(
+      color: onHero ? colors.onHero : colors.onSelected,
+    );
     return Semantics(
       label: AppLocalizations.of(context).surahNumberLabel(number),
       excludeSemantics: true,
       child: SizedBox.square(
         dimension: size,
         child: CustomPaint(
-          painter: EightPointStarPainter(color: colors.accentDecorative),
+          painter: EightPointStarPainter(
+            color: onHero ? colors.heroAccent : colors.accentDecorative,
+            fill: onHero ? null : colors.selected,
+          ),
           child: Center(
             child: Padding(
               padding: EdgeInsets.all(size * 0.2),
@@ -55,9 +64,12 @@ class SurahNumberBadge extends StatelessWidget {
 /// Two overlapping squares rotated 45° (rub el hizb outline). Shared by the
 /// Surah number badge and the brand mark.
 class EightPointStarPainter extends CustomPainter {
-  const EightPointStarPainter({required this.color});
+  const EightPointStarPainter({required this.color, this.fill});
 
   final Color color;
+
+  /// Inside of the star; the outline is always drawn.
+  final Color? fill;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -72,17 +84,22 @@ class EightPointStarPainter extends CustomPainter {
     final side = half * math.sqrt2;
     final square = Rect.fromCenter(center: center, width: side, height: side);
 
-    canvas.drawRect(square, paint);
-    canvas
-      ..save()
-      ..translate(center.dx, center.dy)
-      ..rotate(math.pi / 4)
-      ..translate(-center.dx, -center.dy)
-      ..drawRect(square, paint)
-      ..restore();
+    void squares(Paint paint) {
+      canvas.drawRect(square, paint);
+      canvas
+        ..save()
+        ..translate(center.dx, center.dy)
+        ..rotate(math.pi / 4)
+        ..translate(-center.dx, -center.dy)
+        ..drawRect(square, paint)
+        ..restore();
+    }
+
+    if (fill case final fill?) squares(Paint()..color = fill);
+    squares(paint);
   }
 
   @override
   bool shouldRepaint(EightPointStarPainter oldDelegate) =>
-      oldDelegate.color != color;
+      oldDelegate.color != color || oldDelegate.fill != fill;
 }

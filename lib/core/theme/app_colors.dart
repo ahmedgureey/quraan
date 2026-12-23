@@ -26,6 +26,10 @@ abstract final class AppPalette {
   static const Color lightSuccess = Color(0xFF26703F);
   static const Color lightWarning = Color(0xFF8A5A00);
   static const Color lightError = Color(0xFFB3261E);
+  static const Color lightHero = Color(0xFF0E5A48);
+  static const Color lightOnHero = Color(0xFFFFFFFF);
+  static const Color lightOnHeroMuted = Color(0xFFCFE5DC);
+  static const Color lightHeroAccent = Color(0xFFE3C67C);
 
   // Dark
   static const Color darkBackground = Color(0xFF0E1512); // deep charcoal green
@@ -49,6 +53,11 @@ abstract final class AppPalette {
   static const Color darkSuccess = Color(0xFF7FD4A0);
   static const Color darkWarning = Color(0xFFE6B85C);
   static const Color darkError = Color(0xFFF2B8B5);
+  // Deep, not bright: a large panel must not glare at night.
+  static const Color darkHero = Color(0xFF143C31);
+  static const Color darkOnHero = Color(0xFFE9F3EE);
+  static const Color darkOnHeroMuted = Color(0xFFB4CDC2);
+  static const Color darkHeroAccent = Color(0xFFD8B565);
 }
 
 /// Semantic colour tokens not covered by [ColorScheme].
@@ -71,6 +80,10 @@ class AppColors extends ThemeExtension<AppColors> {
     required this.success,
     required this.warning,
     required this.error,
+    required this.hero,
+    required this.onHero,
+    required this.onHeroMuted,
+    required this.heroAccent,
   });
 
   final Color background;
@@ -98,6 +111,16 @@ class AppColors extends ThemeExtension<AppColors> {
   final Color warning;
   final Color error;
 
+  /// Emerald panel behind the one main item of a screen (HeroPanel).
+  final Color hero;
+  final Color onHero;
+
+  /// Secondary text on [hero] (meets 4.5:1).
+  final Color onHeroMuted;
+
+  /// Gold for the star ornament on [hero].
+  final Color heroAccent;
+
   static const AppColors light = AppColors(
     background: AppPalette.lightBackground,
     surface: AppPalette.lightSurface,
@@ -115,6 +138,10 @@ class AppColors extends ThemeExtension<AppColors> {
     success: AppPalette.lightSuccess,
     warning: AppPalette.lightWarning,
     error: AppPalette.lightError,
+    hero: AppPalette.lightHero,
+    onHero: AppPalette.lightOnHero,
+    onHeroMuted: AppPalette.lightOnHeroMuted,
+    heroAccent: AppPalette.lightHeroAccent,
   );
 
   static const AppColors dark = AppColors(
@@ -134,6 +161,10 @@ class AppColors extends ThemeExtension<AppColors> {
     success: AppPalette.darkSuccess,
     warning: AppPalette.darkWarning,
     error: AppPalette.darkError,
+    hero: AppPalette.darkHero,
+    onHero: AppPalette.darkOnHero,
+    onHeroMuted: AppPalette.darkOnHeroMuted,
+    heroAccent: AppPalette.darkHeroAccent,
   );
 
   @override
@@ -154,6 +185,10 @@ class AppColors extends ThemeExtension<AppColors> {
     Color? success,
     Color? warning,
     Color? error,
+    Color? hero,
+    Color? onHero,
+    Color? onHeroMuted,
+    Color? heroAccent,
   }) {
     return AppColors(
       background: background ?? this.background,
@@ -172,6 +207,10 @@ class AppColors extends ThemeExtension<AppColors> {
       success: success ?? this.success,
       warning: warning ?? this.warning,
       error: error ?? this.error,
+      hero: hero ?? this.hero,
+      onHero: onHero ?? this.onHero,
+      onHeroMuted: onHeroMuted ?? this.onHeroMuted,
+      heroAccent: heroAccent ?? this.heroAccent,
     );
   }
 
@@ -196,6 +235,10 @@ class AppColors extends ThemeExtension<AppColors> {
       success: c(success, other.success),
       warning: c(warning, other.warning),
       error: c(error, other.error),
+      hero: c(hero, other.hero),
+      onHero: c(onHero, other.onHero),
+      onHeroMuted: c(onHeroMuted, other.onHeroMuted),
+      heroAccent: c(heroAccent, other.heroAccent),
     );
   }
 }

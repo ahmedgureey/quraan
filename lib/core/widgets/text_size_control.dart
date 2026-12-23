@@ -48,7 +48,7 @@ class TextSizeControl extends StatelessWidget {
         if (showPreview)
           Padding(
             padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: AppSpacing.xs,
+              horizontal: AppSpacing.sm,
             ),
             // Rendered at the chosen reading size, like Surah Details
             // content. Own node, so it is read here and not before the

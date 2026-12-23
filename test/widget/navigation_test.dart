@@ -30,15 +30,11 @@ void main() {
     expect(find.byType(SurahListScreen), findsOneWidget);
   });
 
-  testWidgets('details has three sections, refs and the draft notice', (
-    tester,
-  ) async {
+  testWidgets('details has three sections and refs', (tester) async {
     await launchApp(tester, prefs: _en);
     await tester.tap(find.byKey(const ValueKey('surah-1')));
     await tester.pumpAndSettle();
 
-    // Pilot draft: labelled as not approved and not for distribution.
-    expect(find.textContaining('DRAFT, IN PREPARATION'), findsOneWidget);
     expect(find.text('الفاتحة'), findsOneWidget);
     expect(find.text('Makki · 7 āyāt'), findsWidgets);
     for (final key in ['overview', 'commands', 'prohibitions']) {

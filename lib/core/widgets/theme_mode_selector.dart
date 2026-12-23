@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 
 import '../localization/generated/app_localizations.dart';
 import '../theme/app_icons.dart';
+import '../theme/app_spacing.dart';
+import 'app_card.dart';
 import 'choice_row.dart';
 
 /// System / Light / Dark choice. Each option is a full-width radio row
@@ -25,17 +27,20 @@ class ThemeModeSelector extends StatelessWidget {
       (ThemeMode.light, AppIcons.themeLight, l10n.themeLight),
       (ThemeMode.dark, AppIcons.themeDark, l10n.themeDark),
     ];
-    return Column(
-      children: [
-        for (final (mode, icon, label) in options)
-          ChoiceRow(
-            key: ValueKey('theme-${mode.name}'),
-            icon: icon,
-            label: label,
-            selected: value == mode,
-            onTap: () => onChanged(mode),
-          ),
-      ],
+    return AppCard(
+      padding: const EdgeInsetsDirectional.all(AppSpacing.xxs),
+      child: Column(
+        children: [
+          for (final (mode, icon, label) in options)
+            ChoiceRow(
+              key: ValueKey('theme-${mode.name}'),
+              icon: icon,
+              label: label,
+              selected: value == mode,
+              onTap: () => onChanged(mode),
+            ),
+        ],
+      ),
     );
   }
 }

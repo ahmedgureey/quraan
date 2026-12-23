@@ -108,7 +108,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 ### 4.7 Content verification and release gate
 - **FR-V1** Every Surah record has a verification status: `draft`, `ai_draft`, `source_checked`, `scholar_reviewed`, `translation_reviewed` or `approved` (see DATA_MODEL.md §6).
 - **FR-V2** **Production** builds include and display only `approved` content. The validator in `--release` mode fails the build if any bundled Surah is not `approved`.
-- **FR-V3** **Development** builds may load unapproved content, but must show a persistent "UNVERIFIED CONTENT — NOT FOR DISTRIBUTION" banner on every content screen.
+- **FR-V3** **Development** builds may load unapproved content. The banner once required here was removed at the owner's request (D-18, 2026-12-23), so such builds must not be distributed.
 - **FR-V4** The build flavor / `--dart-define` that enables unverified content must not be usable in a store build. CI or the release script enforces this.
 
 ## 5. Non-functional requirements
@@ -174,3 +174,4 @@ The product is accepted for release when **all** of these are true and have been
 | D-15 | Error-report contact shown in About (email as plain text, or none) | Plain-text contact address supplied by the owner |
 | D-16 | Location of these docs | Placed in the Flutter project root (`hanuunkaquraanka/`), the de-facto project root; move if the owner prefers the outer folder |
 | D-17 | Backup of the reader's data (Phase 27, requested by the owner) | A local, unencrypted JSON file chosen in the system file screen; add or replace; no upload |
+| D-18 | "Draft, not approved" notices in the app | Removed from the list and Surah pages at the owner's request (2026-12-23). Approval gates unchanged: release builds show no unreviewed text |

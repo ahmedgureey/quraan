@@ -74,6 +74,24 @@ void main() {
         await shot(t, '${p}_4_search_results');
       });
 
+      testWidgets('$p continue reading, teachings, backup', (t) async {
+        await launch(t, lang.code, theme);
+        await openSurah(t, 2);
+        await scrollTo(t, find.byKey(const ValueKey('002-c02')));
+        await shot(t, '${p}_7_details_commands');
+        await tapBack(t);
+        await t.pumpAndSettle();
+        await scrollDown(t, -900);
+        await shot(t, '${p}_8_list_continue');
+        await t.tap(find.byIcon(AppIcons.settings).first);
+        await t.pumpAndSettle();
+        await scrollTo(t, find.byKey(const ValueKey('settings-backup')));
+        await shot(t, '${p}_9_settings_end');
+        await t.tap(find.byKey(const ValueKey('settings-backup')));
+        await settle(t);
+        await shot(t, '${p}_10_backup');
+      });
+
       if (!full) continue;
 
       testWidgets('$p settings', (t) async {

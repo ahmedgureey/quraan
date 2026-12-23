@@ -85,9 +85,7 @@ void main() {
     expect(badge(108), findsOneWidget);
   });
 
-  testWidgets('pending Surah works in Arabic RTL and dark mode', (
-    tester,
-  ) async {
+  testWidgets('a Surah opens in Arabic RTL and dark mode', (tester) async {
     await launchApp(
       tester,
       prefs: {PrefKeys.languageCode: 'ar', PrefKeys.themeMode: 'dark'},
@@ -98,7 +96,7 @@ void main() {
     expect(title, findsWidgets);
     expect(Directionality.of(tester.element(title.first)), TextDirection.rtl);
     expect(Theme.of(tester.element(title.first)).brightness, Brightness.dark);
-    expect(find.textContaining('قيد الإعداد'), findsWidgets);
+    expect(find.byKey(const ValueKey('section-overview')), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

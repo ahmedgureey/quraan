@@ -21,11 +21,16 @@ abstract final class AppRadius {
   static const double sm = 8;
   static const double md = 12;
   static const double lg = 16;
+
+  /// Hero panels only.
+  static const double xl = 24;
   static const double pill = 999;
 
   static const BorderRadius smAll = BorderRadius.all(Radius.circular(sm));
   static const BorderRadius mdAll = BorderRadius.all(Radius.circular(md));
   static const BorderRadius lgAll = BorderRadius.all(Radius.circular(lg));
+  static const BorderRadius xlAll = BorderRadius.all(Radius.circular(xl));
+  static const BorderRadius pillAll = BorderRadius.all(Radius.circular(pill));
 }
 
 abstract final class AppIconSize {
@@ -69,6 +74,9 @@ abstract final class AppLayout {
   /// Column for a teaching's index ("10.") so all titles line up.
   static const double teachingIndexWidth = 28;
 
-  /// Short accent rule under section headings.
-  static const Size headingRule = Size(32, 2);
+  /// Tinted square behind an icon (settings rows, section headings).
+  static const double iconTileSize = 36;
+
+  /// Circle behind the icon of an empty or error state.
+  static const double stateIconSize = 80;
 }

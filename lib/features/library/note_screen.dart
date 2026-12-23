@@ -161,7 +161,6 @@ class _NoteScreenState extends State<NoteScreen> {
                         decoration: InputDecoration(
                           hintText: l10n.noteHint,
                           hintMaxLines: 3,
-                          border: const OutlineInputBorder(),
                         ),
                       ),
                       const SizedBox(height: AppSpacing.xs),

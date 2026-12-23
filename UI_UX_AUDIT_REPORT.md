@@ -40,8 +40,8 @@ A scan of `lib/features` and `lib/core/widgets` found no hard-coded colours. It 
 |------|---------------|
 | Splash | Centred mark, name and tagline, a 400 ms fade-in, no delay. Already minimal |
 | Language screen | Clear tiles in each language's own script, a filled selected state, one primary button |
-| Surah list | Badge, name, Arabic name, metadata and chevron with hairline dividers; easy to scan. No cards (design rule) |
-| Content notices | The gold-bordered draft notice is required while content is unreviewed |
+| Surah list | Badge, name, Arabic name, metadata and chevron with hairline dividers; easy to scan. No cards (design rule; changed in the redesign, §5) |
+| Content notices | The gold-bordered draft notice is required while content is unreviewed (removed at the owner's request, 2026-12-23) |
 | Reading text | Already within readable limits: 17 px Latin at line height 1.6, 19 px Naskh at 1.9, maximum width 640 |
 | Explicit/derived badges | Icon, text and fill style, so meaning never depends on colour alone |
 | About | Clean sections with headings and icons; no decoration |
@@ -52,3 +52,18 @@ A watermark seemed to sit over the Surah list in the browser. It was the splash 
 ## 4. Fixes
 
 See DESIGN_SYSTEM_REFINEMENT_REPORT.md: A1–A6 are fixed.
+
+## 5. Redesign (2026-12-23)
+
+The owner asked for a more professional look on every screen. The palette, fonts, texts and navigation are unchanged.
+
+| Screen | Change |
+|--------|--------|
+| Splash, language, about | Brand mark filled in emerald; language options and the feature list on white cards |
+| Surah list | "Continue reading" on an emerald panel; "Open a random Surah" as a tonal button; each Surah on its own card with a filled star |
+| Surah page | Header on an emerald panel; section headings with an icon tile; teachings, introduction, related Surahs and the reader's note on cards; overview text still on the page |
+| Reading options, settings | One card per setting or group, icon tiles, hairlines between rows |
+| Search, library | Result cards; outlined search field; the selected tab is a pill |
+| Backup, note, menus, empty and error states | Same cards, outlined inputs, rounded menus, icon in a circle |
+
+Reviewed in screenshots (docs/screenshots/phase17, 18, 24, 25, 26): three languages, light and dark, phone, 320 dp at 2.0× text, landscape and tablet. Not reviewed on a real device.

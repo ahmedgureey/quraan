@@ -74,6 +74,21 @@ void main() {
           greaterThanOrEqualTo(textAA),
         );
       });
+      for (final (label, fg) in [
+        ('onHero', c.onHero),
+        ('onHeroMuted', c.onHeroMuted),
+        ('heroAccent', c.heroAccent),
+      ]) {
+        test('$label on hero ≥ $textAA', () {
+          expect(contrast(fg, c.hero), greaterThanOrEqualTo(textAA));
+        });
+      }
+      test('accentDecorative on selected ≥ 2.5 (badge outline)', () {
+        expect(
+          contrast(c.accentDecorative, c.selected),
+          greaterThanOrEqualTo(2.5),
+        );
+      });
       test('onSelected on selected ≥ $textAA', () {
         expect(
           contrast(c.onSelected, c.selected),

@@ -6,7 +6,7 @@ import '../theme/app_theme.dart';
 
 /// Inline notice for content status (e.g. "sample content", later
 /// "unverified content" in development builds, FR-V3). Uses an icon and text,
-/// a hairline warning border and no fill, so it stays visible without
+/// a hairline warning border on the card surface, so it stays visible without
 /// competing with the reading text.
 class ContentNotice extends StatelessWidget {
   const ContentNotice({super.key, required this.message});
@@ -26,6 +26,7 @@ class ContentNotice extends StatelessWidget {
         ),
         decoration: BoxDecoration(
           borderRadius: AppRadius.mdAll,
+          color: colors.surface,
           border: Border.all(color: colors.warning),
         ),
         child: Row(

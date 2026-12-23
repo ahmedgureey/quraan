@@ -10,6 +10,7 @@ import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/utils/text_normalizer.dart';
+import '../../core/widgets/app_card.dart';
 import '../../core/widgets/app_search_field.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/content_notice.dart';
@@ -226,7 +227,6 @@ class _Results extends StatelessWidget {
           );
         }
         final row = rows[i - 1];
-        final divided = i > 1 && rows[i - 2] is! _Heading;
         return switch (row) {
           _Incomplete(:final count) => ReadableWidth(
             child: Padding(
@@ -235,8 +235,8 @@ class _Results extends StatelessWidget {
             ),
           ),
           _Heading(:final text) => _SectionLabel(text),
-          _SurahRow(:final surah) => _Divided(
-            divided: divided,
+          _SurahRow(:final surah) => ReadableWidth(
+            padding: EdgeInsetsDirectional.zero,
             child: SurahListItem(
               key: ValueKey('result-${surah.number}'),
               number: surah.number,
@@ -273,8 +273,8 @@ class _Results extends StatelessWidget {
                     ),
             ),
           ),
-          _TeachingRow(:final hit) => _Divided(
-            divided: divided,
+          _TeachingRow(:final hit) => ReadableWidth(
+            padding: EdgeInsetsDirectional.zero,
             child: _TeachingResult(
               hit: hit,
               surah: index.byNumber(hit.document.surahNumber),
@@ -314,28 +314,6 @@ class _SectionLabel extends StatelessWidget {
   );
 }
 
-/// A result with the hairline above it (none under a heading).
-class _Divided extends StatelessWidget {
-  const _Divided({required this.divided, required this.child});
-
-  final bool divided;
-  final Widget child;
-
-  @override
-  Widget build(BuildContext context) => ReadableWidth(
-    padding: EdgeInsetsDirectional.zero,
-    child: Column(
-      mainAxisSize: MainAxisSize.min,
-      // Full width: a short result must start at the same edge as a long one.
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        if (divided) const Divider(height: 1, indent: AppSpacing.pageGutter),
-        child,
-      ],
-    ),
-  );
-}
-
 /// A matching overview or teaching: where it is, its title, and a short
 /// passage with the match in bold on a muted background (never colour
 /// alone).
@@ -365,48 +343,57 @@ class _TeachingResult extends StatelessWidget {
       backgroundColor: colors.surfaceMuted,
     );
 
-    return MergeSemantics(
-      child: Semantics(
-        button: true,
-        child: InkWell(
-          key: ValueKey('teaching-result-${doc.itemId ?? doc.surahNumber}'),
-          onTap: () =>
-              openSurah(context, doc.surahNumber, focusItemId: doc.itemId),
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: 72),
-            child: Padding(
-              padding: const EdgeInsetsDirectional.symmetric(
-                horizontal: AppSpacing.pageGutter,
-                vertical: AppSpacing.sm,
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    '${doc.surahNumber}. $name · $section',
-                    style: type.supporting,
+    return Padding(
+      padding: const EdgeInsetsDirectional.symmetric(
+        horizontal: AppSpacing.pageGutter,
+        vertical: AppSpacing.xxs,
+      ),
+      child: AppCard(
+        child: MergeSemantics(
+          child: Semantics(
+            button: true,
+            child: InkWell(
+              key: ValueKey('teaching-result-${doc.itemId ?? doc.surahNumber}'),
+              onTap: () =>
+                  openSurah(context, doc.surahNumber, focusItemId: doc.itemId),
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(minHeight: 72),
+                child: Padding(
+                  padding: const EdgeInsetsDirectional.symmetric(
+                    horizontal: AppSpacing.md,
+                    vertical: AppSpacing.sm,
                   ),
-                  if (doc.title case final title?) ...[
-                    const SizedBox(height: AppSpacing.xxs),
-                    Text.rich(
-                      _highlight(
-                        title,
-                        hit.inTitle ? (hit.start, hit.end) : null,
-                        match,
+                  child: Column(
+                    // Full width: a short result must be as wide as a long one.
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Text(
+                        '${doc.surahNumber}. $name · $section',
+                        style: type.supporting,
                       ),
-                      style: type.rowTitle,
-                    ),
-                  ],
-                  if (!hit.inTitle || doc.title == null) ...[
-                    const SizedBox(height: AppSpacing.xxs),
-                    Text.rich(
-                      _excerpt(doc.text, hit.start, hit.end, match),
-                      style: type.body,
-                      maxLines: 4,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-                  ],
-                ],
+                      if (doc.title case final title?) ...[
+                        const SizedBox(height: AppSpacing.xxs),
+                        Text.rich(
+                          _highlight(
+                            title,
+                            hit.inTitle ? (hit.start, hit.end) : null,
+                            match,
+                          ),
+                          style: type.rowTitle,
+                        ),
+                      ],
+                      if (!hit.inTitle || doc.title == null) ...[
+                        const SizedBox(height: AppSpacing.xxs),
+                        Text.rich(
+                          _excerpt(doc.text, hit.start, hit.end, match),
+                          style: type.body,
+                          maxLines: 4,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ],
+                    ],
+                  ),
+                ),
               ),
             ),
           ),

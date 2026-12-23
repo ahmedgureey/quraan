@@ -173,7 +173,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Read `DESIGN_SYSTEM.md` before building UI. Use components from `lib/core/widgets/` before writing new ones.
 - **No hard-coded colours, font sizes, spacing or icons in screens.** Use `Theme.of(context).colorScheme`, `context.colors`, `context.typography`, `AppSpacing`/`AppRadius`/`AppLayout` and `AppIcons`.
 - Themes are per language: `AppTheme.light(language)` / `AppTheme.dark(language)`.
-- No cards around paragraphs or teachings. Structure comes from headings, spacing and hairline dividers.
+- Separate items (Surah rows, teachings, related Surahs) and groups of settings go on `AppCard`/`RowGroup`; long paragraphs never do. At most one emerald `HeroPanel` per screen, no cards inside cards, no shadows or gradients (redesign of 2026-12-23, DESIGN_SYSTEM.md §1).
 - Meaning is never carried by colour alone (icon + text as well).
 - Every new component gets a widget test, including the overflow matrix (`expectNoOverflowEverywhere` in `test/helpers/component_harness.dart`: 320dp × 2.0× × so/ar/en × light/dark).
 - New colour tokens must be added to `test/unit/color_contrast_test.dart`.
@@ -314,7 +314,8 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Preferences are `ReadingPreferences` (`lib/core/constants/reading_preferences.dart`) inside `AppSettings`; both Settings and the sheet on a Surah use the one `ReadingOptions` widget.
 - Reading styles reach content only through `ReadingTextScale` → `ReadingTypography`; `context.typography` picks them up. Never build a `ThemeData` for them.
 - A new Arabic font needs an open licence that allows bundling, its licence file registered, a row in ARABIC_FONT_AUDIT.md and an entry in `arabic_fonts_test.dart`. Do not subset or modify fonts with Reserved Font Names.
-- Focus mode never hides the "not approved" notice, references, the explicit/derived label or previous/next, and its exit never hides from screen-reader users.
+- The "draft, not approved" notices on the Surah list and Surah pages were removed at the owner's request (2026-12-23). Do not add them back unasked. The approval gates stay, so unreviewed text must never reach a release build.
+- Focus mode never hides references, the explicit/derived label or previous/next, and its exit never hides from screen-reader users.
 - The screen is kept on only through `KeepScreenAwake` + `ScreenService` (own channel; window flag, no wake lock). Change Dart, `MainActivity.kt` and `AppDelegate.swift` together.
 
 ## 31. Educational content rules (Phase 26)

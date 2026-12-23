@@ -8,6 +8,7 @@ import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/app_buttons.dart';
+import '../../core/widgets/app_card.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/brand_mark.dart';
 import '../../core/widgets/content_notice.dart';
@@ -75,7 +76,7 @@ class _AboutScreenState extends State<AboutScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                const Center(child: BrandMark(size: 64)),
+                const Center(child: BrandMark(size: 88)),
                 const SizedBox(height: AppSpacing.md),
                 Text(
                   l10n.appTitle,
@@ -99,22 +100,33 @@ class _AboutScreenState extends State<AboutScreen> {
                   icon: AppIcons.surahList,
                   title: l10n.aboutSectionsTitle,
                 ),
-                _Feature(
-                  icon: AppIcons.overview,
-                  title: l10n.sectionOverview,
-                  body: l10n.aboutOverviewDesc,
+                AppCard(
+                  padding: const EdgeInsetsDirectional.symmetric(
+                    horizontal: AppSpacing.md,
+                    vertical: AppSpacing.xs,
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      _Feature(
+                        icon: AppIcons.overview,
+                        title: l10n.sectionOverview,
+                        body: l10n.aboutOverviewDesc,
+                      ),
+                      _Feature(
+                        icon: AppIcons.commands,
+                        title: l10n.sectionCommands,
+                        body: l10n.aboutCommandsDesc,
+                      ),
+                      _Feature(
+                        icon: AppIcons.prohibitions,
+                        title: l10n.sectionProhibitions,
+                        body: l10n.aboutProhibitionsDesc,
+                      ),
+                    ],
+                  ),
                 ),
-                _Feature(
-                  icon: AppIcons.commands,
-                  title: l10n.sectionCommands,
-                  body: l10n.aboutCommandsDesc,
-                ),
-                _Feature(
-                  icon: AppIcons.prohibitions,
-                  title: l10n.sectionProhibitions,
-                  body: l10n.aboutProhibitionsDesc,
-                ),
-                const SizedBox(height: AppSpacing.xs),
+                const SizedBox(height: AppSpacing.md),
                 Text(l10n.aboutKindsBody, style: type.body),
                 const _Gap(),
 
@@ -223,11 +235,7 @@ class _Feature extends StatelessWidget {
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Icon(
-              icon,
-              size: AppIconSize.md,
-              color: Theme.of(context).colorScheme.primary,
-            ),
+            IconTile(icon),
             const SizedBox(width: AppSpacing.sm),
             Expanded(
               child: Column(

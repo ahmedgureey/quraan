@@ -34,7 +34,7 @@ class LanguageOptionTile extends StatelessWidget {
       checked: selected,
       button: true,
       child: Material(
-        color: selected ? colors.selected : Colors.transparent,
+        color: selected ? colors.selected : colors.surface,
         shape: RoundedRectangleBorder(
           borderRadius: AppRadius.mdAll,
           side: BorderSide(

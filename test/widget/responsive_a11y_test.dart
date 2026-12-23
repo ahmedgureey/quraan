@@ -154,7 +154,7 @@ void main() {
     expect(t.getSize(find.byKey(const ValueKey('surah-1'))).width, 640);
     await openSurah(t, 1);
     final item = find.byKey(const ValueKey('001-c01'));
-    await scrollTo(t, item);
+    await scrollTo(t, find.byKey(const ValueKey('001-c01')));
     await t.ensureVisible(item);
     expect(t.getSize(item).width, lessThanOrEqualTo(640));
   });
@@ -236,8 +236,8 @@ void main() {
 
     // Each teaching is one node; "Show references" is a separate button,
     // so the teaching itself is not announced as a button.
-    await scrollTo(t, find.byType(TeachingItem));
     final item = find.byType(TeachingItem).first;
+    await scrollTo(t, find.byKey(const ValueKey('001-c01')));
     await t.ensureVisible(item);
     await t.pumpAndSettle();
     final node = t.getSemantics(item);
@@ -322,7 +322,15 @@ void main() {
     expect(rects[1].top, lessThan(60));
     expect(rects[2].top, lessThan(60));
     expect(rects[3], t.getRect(find.byKey(const ValueKey('random-surah'))));
-    expect(rects[4], t.getRect(find.byKey(const ValueKey('surah-1'))));
+    expect(
+      rects[4],
+      t.getRect(
+        find.descendant(
+          of: find.byKey(const ValueKey('surah-1')),
+          matching: find.byType(InkWell),
+        ),
+      ),
+    );
     await t.sendKeyEvent(LogicalKeyboardKey.enter);
     await settle(t);
     expect(find.byType(SurahDetailsScreen), findsOneWidget);

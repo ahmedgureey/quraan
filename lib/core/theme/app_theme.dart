@@ -90,6 +90,7 @@ abstract final class AppTheme {
           shape: shapeMd,
           textStyle: type.button,
           foregroundColor: scheme.primary,
+          backgroundColor: colors.surface,
           side: BorderSide(color: colors.border),
         ),
       ),
@@ -121,7 +122,7 @@ abstract final class AppTheme {
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
-        fillColor: colors.surfaceMuted,
+        fillColor: colors.surface,
         hintStyle: type.supporting,
         contentPadding: const EdgeInsetsDirectional.symmetric(
           horizontal: AppSpacing.md,
@@ -131,9 +132,9 @@ abstract final class AppTheme {
           borderRadius: AppRadius.mdAll,
           borderSide: BorderSide.none,
         ),
-        enabledBorder: const OutlineInputBorder(
+        enabledBorder: OutlineInputBorder(
           borderRadius: AppRadius.mdAll,
-          borderSide: BorderSide.none,
+          borderSide: BorderSide(color: colors.border),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: AppRadius.mdAll,
@@ -157,6 +158,42 @@ abstract final class AppTheme {
         inactiveTrackColor: colors.divider,
         thumbColor: scheme.primary,
         valueIndicatorTextStyle: type.label.copyWith(color: scheme.onPrimary),
+      ),
+      // The selected tab is a filled pill: shape as well as colour.
+      tabBarTheme: TabBarThemeData(
+        dividerColor: Colors.transparent,
+        indicatorSize: TabBarIndicatorSize.tab,
+        indicator: BoxDecoration(
+          color: colors.selected,
+          borderRadius: AppRadius.pillAll,
+        ),
+        splashBorderRadius: AppRadius.pillAll,
+        labelColor: colors.onSelected,
+        unselectedLabelColor: colors.textSecondary,
+        labelStyle: type.button,
+        unselectedLabelStyle: type.button,
+      ),
+      popupMenuTheme: PopupMenuThemeData(
+        color: colors.surface,
+        surfaceTintColor: Colors.transparent,
+        elevation: AppElevation.overlay,
+        textStyle: type.rowTitle,
+        shape: RoundedRectangleBorder(
+          borderRadius: AppRadius.lgAll,
+          side: BorderSide(color: colors.divider),
+        ),
+      ),
+      bottomSheetTheme: BottomSheetThemeData(
+        backgroundColor: colors.background,
+        surfaceTintColor: Colors.transparent,
+        elevation: AppElevation.overlay,
+        // The edge separates the sheet from the page it lies on.
+        shape: RoundedRectangleBorder(
+          borderRadius: const BorderRadius.vertical(
+            top: Radius.circular(AppRadius.xl),
+          ),
+          side: BorderSide(color: colors.border),
+        ),
       ),
       dialogTheme: DialogThemeData(
         backgroundColor: colors.surface,

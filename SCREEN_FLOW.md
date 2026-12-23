@@ -77,7 +77,7 @@
 - Scroll position is kept when returning from details.
 - **Loading state:** a skeleton list while `index.json` parses (usually instant).
 - **Empty state:** not reachable in a valid build. Defensively it shows "No Surahs available", logged in debug only.
-- **Dev-build state:** rows whose content isn't loaded or approved show a "In preparation" chip, plus the global UNVERIFIED banner (FR-V3).
+- **Dev-build state:** rows whose content isn't loaded or approved show a "In preparation" chip (the UNVERIFIED banner was removed, D-18).
 
 ### 2.4 Surah Details
 **Responsibility:** present one Surah's teachings clearly, in this order.

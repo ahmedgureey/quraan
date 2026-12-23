@@ -5,12 +5,10 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/routes.dart';
-import '../../core/constants/app_constants.dart';
 import '../../core/localization/app_locales.dart';
 import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
-import '../../core/theme/app_theme.dart';
 import '../../core/utils/random_surah.dart';
 import '../../core/widgets/app_buttons.dart';
 import '../../core/widgets/app_top_bar.dart';
@@ -22,7 +20,7 @@ import '../../data/models/surah_summary.dart';
 import 'surah_formatting.dart';
 
 /// Home: a compact list of Surahs (SCREEN_FLOW.md §2.3). The list itself is
-/// the focus: no banners, statistics or cards.
+/// the focus: one panel at most ("Continue reading"), no statistics.
 class SurahListScreen extends StatefulWidget {
   const SurahListScreen({super.key});
 
@@ -93,10 +91,6 @@ class _SurahListScreenState extends State<SurahListScreen> {
             if (surahs == null) return const LoadingView();
             if (surahs.isEmpty) return EmptyView(message: l10n.emptyTitle);
             final repository = AppScope.of(context).surahRepository;
-            // Shown until the full, verified collection is bundled.
-            final showNotice =
-                surahs.length < kSurahCount ||
-                surahs.any((s) => !s.status.isVerified);
             // Pending teachings, or unverified content in a release build:
             // the Surah opens, but its summary is not ready.
             String? note(SurahSummary surah) =>
@@ -104,13 +98,18 @@ class _SurahListScreenState extends State<SurahListScreen> {
                     !(repository.allowsUnverified || surah.status.isVerified)
                 ? l10n.contentInPreparation
                 : null;
-            SurahListItem row(SurahSummary surah, Key key) => SurahListItem(
+            SurahListItem row(
+              SurahSummary surah,
+              Key key, {
+              String? overline,
+            }) => SurahListItem(
               key: key,
               number: surah.number,
               name: surahName(surah, language),
               arabicName: surah.names.ar ?? '',
               metadata: surahMetadata(l10n, surah),
               trailingNote: note(surah),
+              overline: overline,
               onTap: () => openSurah(context, surah.number),
             );
             final lastRead = AppScope.of(context)
@@ -119,33 +118,16 @@ class _SurahListScreenState extends State<SurahListScreen> {
 
             // Lazy list: only visible rows are built. The PageStorageKey keeps
             // the scroll position (also across route rebuilds).
-            return ListView.separated(
+            return ListView.builder(
               key: const PageStorageKey<String>('surah-list'),
               padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.xl),
               itemCount: surahs.length + 1,
-              separatorBuilder: (_, index) =>
-                  index == 0 ? const SizedBox.shrink() : const _RowDivider(),
               itemBuilder: (context, index) {
                 if (index == 0) {
                   return Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      if (showNotice)
-                        Padding(
-                          padding: const EdgeInsetsDirectional.only(
-                            top: AppSpacing.xs,
-                            bottom: AppSpacing.sm,
-                          ),
-                          child: ReadableWidth(
-                            child: ContentNotice(
-                              message: l10n.sampleDataNotice(
-                                surahs.where((s) => !s.isPending).length,
-                              ),
-                            ),
-                          ),
-                        )
-                      else
-                        const SizedBox(height: AppSpacing.xs),
+                      const SizedBox(height: AppSpacing.xs),
                       for (final (key, message) in [
                         if (_unreadable > 0)
                           (
@@ -175,19 +157,24 @@ class _SurahListScreenState extends State<SurahListScreen> {
                                     .where((s) => s.number == number)
                                     .firstOrNull;
                           if (surah == null) return const SizedBox.shrink();
-                          return _ContinueReading(
-                            label: l10n.continueReading,
+                          return ReadableWidth(
+                            padding: EdgeInsetsDirectional.zero,
                             child: row(
                               surah,
                               const ValueKey('continue-reading'),
+                              overline: l10n.continueReading,
                             ),
                           );
                         },
                       ),
                       ReadableWidth(
+                        padding: const EdgeInsetsDirectional.symmetric(
+                          horizontal: AppSpacing.pageGutter,
+                          vertical: AppSpacing.xs,
+                        ),
                         child: Align(
                           alignment: AlignmentDirectional.centerStart,
-                          child: TextButton.icon(
+                          child: FilledButton.tonalIcon(
                             key: const ValueKey('random-surah'),
                             icon: const Icon(
                               AppIcons.random,
@@ -214,48 +201,4 @@ class _SurahListScreenState extends State<SurahListScreen> {
       ),
     );
   }
-}
-
-/// The Surah opened last, above the list. Read as one button: "Continue
-/// reading, Surah 2, Al-Baqarah …". Not a card: a label, the usual row and
-/// a full-width hairline that separates it from the list.
-class _ContinueReading extends StatelessWidget {
-  const _ContinueReading({required this.label, required this.child});
-
-  final String label;
-  final Widget child;
-
-  @override
-  Widget build(BuildContext context) => MergeSemantics(
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        ReadableWidth(
-          child: Text(
-            label,
-            style: context.typography.label.copyWith(
-              color: context.colors.textSecondary,
-            ),
-          ),
-        ),
-        ReadableWidth(padding: EdgeInsetsDirectional.zero, child: child),
-        const Divider(height: 1),
-        const SizedBox(height: AppSpacing.xs),
-      ],
-    ),
-  );
-}
-
-/// Hairline between rows, inset to align with the Surah names.
-class _RowDivider extends StatelessWidget {
-  const _RowDivider();
-
-  @override
-  Widget build(BuildContext context) => const ReadableWidth(
-    padding: EdgeInsetsDirectional.only(
-      start: AppSpacing.pageGutter + AppLayout.surahBadgeSize + AppSpacing.md,
-      end: AppSpacing.pageGutter,
-    ),
-    child: Divider(height: 1),
-  );
 }

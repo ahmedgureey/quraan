@@ -6,12 +6,13 @@
 
 ## 1. Visual identity principles
 
-1. **Content first.** The teachings are the interface. Chrome is quiet: flat surfaces, no heavy shadows, no gradients.
+1. **Content first.** The teachings are the interface. Chrome is quiet: flat surfaces, no shadows, no gradients.
 2. **Calm and timeless.** Deep emerald, sage and warm off-white, with gold used sparingly as a highlight. No trend effects.
-3. **One restrained motif.** A thin eight-pointed star outline (two overlapping squares) frames the Surah number. It is the only Islamic ornament. There are no background patterns.
-4. **Structure through typography and space**, not boxes. Reading sections are separated by headings, whitespace and a short gold rule. Paragraphs and teachings are never placed in individual cards.
-5. **Meaning never by colour alone.** Every semantic distinction (explicit vs derived, section type, selected state) also has an icon and/or text.
-6. **Readable by everyone.** Generous sizes and line heights, AA contrast, adjustable text up to 2× without broken layouts, full RTL.
+3. **One restrained motif.** A thin eight-pointed star outline (two overlapping squares) frames the Surah number and the brand mark, and shows faintly in the corner of the emerald `HeroPanel`. It is the only Islamic ornament. There are no background patterns.
+4. **Separate items on cards, long text on the page** (redesign of 2026-12-23). A Surah row, a teaching or a group of settings sits on one `AppCard`: white surface, 16 px corners, hairline edge, no shadow. Overview paragraphs stay on the page background. Sections are separated by headings with an icon tile and by whitespace.
+5. **One emerald panel per screen at most** (`HeroPanel`): the Surah's header, or "Continue reading" on the list.
+6. **Meaning never by colour alone.** Every semantic distinction (explicit vs derived, section type, selected state) also has an icon and/or text.
+7. **Readable by everyone.** Generous sizes and line heights, AA contrast, adjustable text up to 2× without broken layouts, full RTL.
 
 ## 2. Colour palette
 
@@ -28,10 +29,13 @@ All values are defined once in `lib/core/theme/app_colors.dart` (`AppPalette` ra
 | `secondary` | `#55705F` muted sage | `#A3BEAE` | Secondary emphasis |
 | `secondaryContainer` | `#E2EAE4` | `#26372E` | Reserved |
 | `accent` | `#7F5F18` warm gold | `#D8B565` | Small gold **text/icons** (teaching numbers, showcase labels) |
-| `accentDecorative` | `#A3802F` | `#C9A653` | Ornament **only**: Surah badge star, section rule |
+| `accentDecorative` | `#A3802F` | `#C9A653` | Ornament **only**: star outline |
+| `hero` | `#0E5A48` | `#143C31` | Emerald panel (`HeroPanel`), fill of the brand mark |
+| `onHero` / `onHeroMuted` | `#FFFFFF` / `#CFE5DC` | `#E9F3EE` / `#B4CDC2` | Main / secondary text on `hero` |
+| `heroAccent` | `#E3C67C` | `#D8B565` | Gold on `hero` |
 | `background` | `#F8F6F0` warm off-white | `#0E1512` deep charcoal green | Page background |
-| `surface` | `#FFFFFF` | `#141D19` | Dialogs, raised surfaces |
-| `surfaceMuted` | `#EFECE3` | `#1B2621` | Filled inputs |
+| `surface` | `#FFFFFF` | `#141D19` | Cards, inputs, dialogs, menus |
+| `surfaceMuted` | `#EFECE3` | `#1B2621` | Disabled icon tiles, search highlight |
 | `textPrimary` | `#1B2420` | `#E6EBE8` | Body text, titles |
 | `textSecondary` | `#4F5B55` | `#A9B4AE` | Metadata, references, hints |
 | `border` (`outline`) | `#7F8A83` | `#6E7C75` | Outlines of interactive controls |
@@ -45,7 +49,7 @@ All values are defined once in `lib/core/theme/app_colors.dart` (`AppPalette` ra
 ### 2.2 Verified contrast (automated: `test/unit/color_contrast_test.dart`)
 - `textPrimary`, `textSecondary`, `primary`, `secondary`, `accent`, `icon`, `success`, `warning` and `error` each reach **≥ 4.5:1** on `background`, `surface` and `surfaceMuted` in both themes.
 - `border` reaches **≥ 3:1** on `background` and `surface` (non-text UI, WCAG 1.4.11).
-- `onPrimary`/`primary` and `onSelected`/`selected` reach ≥ 4.5:1. `primary`/`selected` reaches ≥ 3:1.
+- `onPrimary`/`primary` and `onSelected`/`selected` reach ≥ 4.5:1. `primary`/`selected` reaches ≥ 3:1. `onHero`, `onHeroMuted` and `heroAccent` reach ≥ 4.5:1 on `hero`.
 - `accentDecorative` is ornament only and is tested at ≥ 2.5:1. It never carries information.
 
 Measured examples (light): textPrimary/background 14.7:1 · textSecondary/background 6.6:1 · primary/background 7.6:1. The palette was tuned in this phase. Border, decorative gold, gold text and success were darkened after the first measurement fell short.
@@ -104,7 +108,7 @@ Usage: `context.typography.body`, never ad-hoc `TextStyle(fontSize: …)`.
 | `AppSpacing.xxs / xs / sm / md / lg / xl / xxl` | 4 / 8 / 12 / 16 / 24 / 32 / 48 |
 | `AppSpacing.pageGutter` | 16 (horizontal page padding) |
 | `AppSpacing.sectionGap` | 32 (between Overview / Commands / Prohibitions) |
-| `AppRadius.sm / md / lg` | 8 / 12 / 16 |
+| `AppRadius.sm / md / lg / xl` | 8 / 12 / 16 / 24 (icon tiles / buttons, inputs / cards / hero panel, sheet) |
 | `AppIconSize.sm / md / lg / xl` | 16 / 20 / 24 / 40 |
 | `AppBorderWidth.hairline / focus` | 1 / 2 |
 | `AppElevation.none / overlay` | 0 / 3 (overlays only: dialogs, menus) |
@@ -115,7 +119,8 @@ Usage: `context.typography.body`, never ad-hoc `TextStyle(fontSize: …)`.
 | `AppLayout.surahBadgeSize` | 44 |
 | `AppLayout.surahHeaderBadgeSize` | 56 (Surah Details header) |
 | `AppLayout.teachingIndexWidth` | 28 (teaching number column) |
-| `AppLayout.headingRule` | 32 × 2 (gold rule under section headings) |
+| `AppLayout.iconTileSize` | 36 (tinted square behind an icon) |
+| `AppLayout.stateIconSize` | 80 (circle behind the icon of an empty or error state) |
 
 Rules:
 - Align elements next to text on the **alphabetic baseline**, never with pixel offsets: Arabic Naskh lines are much taller than Latin ones (Phase 17).
@@ -125,7 +130,7 @@ Rules:
 - Only directional geometry: `EdgeInsetsDirectional`, `AlignmentDirectional`, `TextAlign.start/end`.
 - Wrap scrollable page content in `ReadableWidth` (centred, max 640, gutter included).
 - Respect safe areas (`SafeArea`) on every screen.
-- Prefer whitespace and hairline dividers to containers. Nesting cards inside cards is never allowed.
+- Rows of one group share a card (`RowGroup`) with hairlines between them; separate items get a card each, 8 px apart. Nesting cards inside cards is never allowed.
 
 ## 5. Iconography (`lib/core/theme/app_icons.dart`)
 
@@ -159,16 +164,17 @@ There is a single style, the **Material outlined** set, bundled with Flutter (no
 | `AppPrimaryButton`, `AppSecondaryButton` | `app_buttons.dart` | filled / outlined. Disabled when `onPressed == null`. Pressed (ink ripple), focused (theme focus colour). Optional icon. `expand` for full width. Labels wrap. |
 | `AppIconButton` | `app_buttons.dart` | Tooltip **required** (it is also the screen-reader label). `isSelected`. 48dp. |
 | `AppTopBar` | `app_top_bar.dart` | Flat, on the background. Title marked as header, single line with ellipsis. Platform `BackButton` when the route can pop. Optional hairline. |
-| `AppSearchField` | `app_search_field.dart` | Filled, rounded. Clear button appears only with text. Localized hint (2 lines max). Focus border in primary. |
+| `AppSearchField` | `app_search_field.dart` | Surface fill, outlined, rounded. Clear button appears only with text. Localized hint (2 lines max). Focus border in primary. |
 | `ReadableWidth` | `readable_width.dart` | Max width 640, centred, gutter. |
-| `SurahNumberBadge` | `surah_number_badge.dart` | Star outline (decorative gold) and number (primary text). Semantics "Surah N". Fits 1–3 digits at any scale. |
-| `SurahListItem` | `surah_list_item.dart` | Badge, localized name, metadata, optional dev note, Arabic name (Naskh, end side, hidden when the UI is Arabic), chevron. Min height 72. Merged semantics. No card. |
-| `SectionHeader` | `section_header.dart` | Icon + title + optional count, short gold rule. `Semantics(header: true)`. |
+| `SurahNumberBadge` | `surah_number_badge.dart` | Star with a soft emerald fill, gold outline and number. `onHero` for the emerald panel. Semantics "Surah N". Fits 1–3 digits at any scale. |
+| `SurahListItem` | `surah_list_item.dart` | Badge, localized name, metadata, optional dev note, Arabic name (Naskh, end side, hidden when the UI is Arabic), chevron. Min height 72. Merged semantics. On its own card, gutter and gap included. `overline` draws it on the emerald panel ("Continue reading"); `trailing` puts a separate button after it, in place of the chevron. |
+| `AppCard`, `RowGroup`, `HeroPanel`, `IconTile` | `app_card.dart` | The card, a card of rows with hairlines, the emerald panel, and the tinted icon square. |
+| `SectionHeader` | `section_header.dart` | Icon tile + title + optional count. `Semantics(header: true)`. |
 | `ReadingBlock` | `reading_block.dart` | Paragraphs in `body` style on the page background, optional footer (sources). |
-| `TeachingItem` + `TeachingKindBadge` | `teaching_item.dart` | Gold index, `teaching` text, kind badge (explicit = filled + document icon; derived = outlined + lightbulb icon; text in both), verse numbers, collapsible sources. `highlighted` state for search jumps. |
+| `TeachingItem` + `TeachingKindBadge` | `teaching_item.dart` | On its own card. Gold index, `teaching` text, kind badge (explicit = filled + document icon; derived = outlined + lightbulb icon; text in both), verse numbers, collapsible sources. `highlighted` state for search jumps. |
 | `VerseRange`, `VerseReferenceLabel`, `SourcesDisclosure` | `reference_label.dart` | **Numbers only** ("Āyah 4 · Āyāt 10–12"). Sources collapsed by default, 48dp toggle, `expanded` semantics. |
 | `LanguageOptionTile` | `language_option_tile.dart` | Native name in its own script and direction. Selected: container fill + 2px primary border + check icon, plus radio semantics (`checked` in a mutually exclusive group, Phase 18). |
-| `SettingsGroupLabel`, `SettingsRow` | `settings_row.dart` | Group label is a header. Row: icon, title, wrapped value, chevron or custom trailing. A row without an action is an information row; disabled styling only with `enabled: false`. |
+| `SettingsGroupLabel`, `SettingsRow` | `settings_row.dart` | Group label is a header. Row: icon tile, title, wrapped value, chevron or custom trailing. A row without an action is an information row; disabled styling only with `enabled: false`. |
 | `ThemeModeSelector` | `theme_mode_selector.dart` | Three radio rows (icon + label + radio icon). Chosen over a segmented control so long Somali labels never truncate. |
 | `TextSizeControl` | `text_size_control.dart` | Smaller/larger buttons (disabled at limits), stepped slider (percentage announced), live preview. |
 | Dividers | theme `DividerThemeData` | `divider` colour, 1px. Use `Divider()`. |
@@ -212,14 +218,14 @@ Padding(padding: const EdgeInsetsDirectional.all(AppSpacing.md),
 
 Order and hierarchy on the details screen (assembled in the screens phase):
 
-1. **Header**: `SurahNumberBadge`, `pageTitle` name, `surahNameArabic`, `supporting` metadata.
+1. **Header**: on `HeroPanel`: `SurahNumberBadge`, `pageTitle` name, `surahNameArabic`, `supporting` metadata.
 2. **General overview**: `SectionHeader(overview)` → `ReadingBlock` (plain paragraphs) → `SourcesDisclosure`.
 3. *(32px `sectionGap`)*
-4. **Commands and guidance**: `SectionHeader(commands, count)` → up to 10 `TeachingItem`s separated by spacing only.
+4. **Commands and guidance**: `SectionHeader(commands, count)` → up to 10 `TeachingItem` cards.
 5. *(32px)*
 6. **Prohibitions and warnings**: `SectionHeader(prohibitions, count)` → items, or an empty-section note in `supporting` style.
 
-Sections differ by **icon + heading text**, plus a consistent gold rule. They do not differ by background colour. References are low-emphasis `reference` text under each item, and source names are one tap away (collapsed), so long Surahs read as continuous text. The content column is capped at 640 for line length.
+Sections differ by **icon + heading text**. They do not differ by background colour. References are low-emphasis `reference` text under each item, and source names are one tap away (collapsed), so long Surahs stay easy to scan. The content column is capped at 640 for line length.
 
 ## 8. Accessibility standards
 
@@ -264,8 +270,8 @@ Sections differ by **icon + heading text**, plus a consistent gold rule. They do
 | Gold split into `accent` (text-safe) and `accentDecorative` | Keeps the warm gold feel while guaranteeing readable text. |
 | Radio rows for theme mode instead of segmented buttons | Long Somali labels ("Nidaamka", etc.) and 2× text never truncate. |
 | Sources collapsed by default | References stay one tap away without interrupting reading. |
-| Flat, card-less reading layout | Long Surahs stay calm. Fewer boxes means less visual noise. |
-| Eight-pointed star only on the number badge | A single, recognisable Islamic cue, not wallpaper patterns. |
+| Cards for teachings, none for paragraphs | Up to ten teachings in a row are easier to tell apart on cards; long paragraphs read best without a box. Replaces the earlier card-less layout, at the owner's request for a more professional design (2026-12-23). |
+| Eight-pointed star only on the badge, brand mark and hero panel | A single, recognisable Islamic cue, not wallpaper patterns. |
 
 ## 13. Open items
 - Native-speaker review of Somali and Arabic UI strings (provisional).

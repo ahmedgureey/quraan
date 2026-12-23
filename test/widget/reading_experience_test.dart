@@ -95,7 +95,7 @@ void main() {
       .style!;
 
   group('focus mode', () {
-    testWidgets('hides the app bar and note, keeps content, notice and '
+    testWidgets('hides the app bar and note, keeps content and '
         'previous/next; text does not move', (t) async {
       await launchApp(t, prefs: prefs());
       await openSurah(t, 112);
@@ -106,8 +106,6 @@ void main() {
       expect(key('surah-menu'), findsNothing);
       expect(key('exit-focus-mode').hitTestable(), findsOneWidget);
       expect(find.byType(BackButton).hitTestable(), findsOneWidget);
-      // Never hidden: this content is not yet approved.
-      expect(key('content-status-notice'), findsOneWidget);
       expect(t.getRect(find.byType(SectionHeader).first), before);
       await scrollTo(t, key('surah-next'));
       expect(key('surah-note-edit'), findsNothing);

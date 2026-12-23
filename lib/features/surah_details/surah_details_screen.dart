@@ -16,6 +16,7 @@ import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/utils/text_direction.dart';
 import '../../core/widgets/app_buttons.dart';
+import '../../core/widgets/app_card.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/content_notice.dart';
 import '../../core/widgets/readable_width.dart';
@@ -397,20 +398,13 @@ class _DetailsViewState extends State<_DetailsView> {
             surahs: all,
           );
     final pending = surah.isPending;
-    // The educational sections have their own review: the notice stays until
-    // both are approved.
-    final status = surah.status.isVerified && education != null
-        ? education.verification.status
-        : surah.status;
+    // Unreviewed text carries no notice (owner's decision, 2026-12-23). It is
+    // kept out of release builds by the approval gate in SurahRepository.
     final notice = pending
         ? l10n.contentPendingNotice
-        : switch (status) {
-            VerificationStatus.placeholder => l10n.sampleContentBanner,
-            VerificationStatus.draft ||
-            VerificationStatus.underReview ||
-            VerificationStatus.revisionRequired => l10n.unverifiedContentBanner,
-            VerificationStatus.verified => null,
-          };
+        : surah.status == VerificationStatus.placeholder
+        ? l10n.sampleContentBanner
+        : null;
 
     final reading = ReadingScale.preferencesOf(context);
     final focusMode = reading.focusMode;
@@ -454,7 +448,7 @@ class _DetailsViewState extends State<_DetailsView> {
           // the app bar, so switching does not move the text. Room at the
           // end keeps the last button clear of "Back to top".
           padding: EdgeInsetsDirectional.only(
-            top: AppSpacing.lg + (focusMode ? kToolbarHeight : 0),
+            top: AppSpacing.xs + (focusMode ? kToolbarHeight : 0),
             bottom: AppSpacing.xxl + AppLayout.minTouchTarget,
           ),
           children: [
@@ -609,43 +603,56 @@ class _Header extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final type = context.typography;
+    final colors = context.colors;
     final l10n = AppLocalizations.of(context);
     final arabic = surah.names.ar;
     // Read as one heading: "Surah 2, Al-Baqarah, البقرة, Madani · 286 āyāt".
-    return MergeSemantics(
-      child: Column(
-        children: [
-          SurahNumberBadge(
-            number: surah.number,
-            size: AppLayout.surahHeaderBadgeSize,
+    return HeroPanel(
+      child: Padding(
+        padding: const EdgeInsetsDirectional.symmetric(
+          horizontal: AppSpacing.md,
+          vertical: AppSpacing.lg,
+        ),
+        child: MergeSemantics(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Center(
+                child: SurahNumberBadge(
+                  number: surah.number,
+                  size: AppLayout.surahHeaderBadgeSize,
+                  onHero: true,
+                ),
+              ),
+              const SizedBox(height: AppSpacing.md),
+              Semantics(
+                header: true,
+                child: Text(
+                  name,
+                  style: type.pageTitle.copyWith(color: colors.onHero),
+                  textAlign: TextAlign.center,
+                ),
+              ),
+              if (showArabic && arabic != null) ...[
+                const SizedBox(height: AppSpacing.xxs),
+                Text(
+                  arabic,
+                  style: type.surahTitleArabic.copyWith(color: colors.onHero),
+                  textDirection: TextDirection.rtl,
+                  textAlign: TextAlign.center,
+                ),
+              ],
+              if (summary != null) ...[
+                const SizedBox(height: AppSpacing.xs),
+                Text(
+                  surahMetadata(l10n, summary!),
+                  style: type.supporting.copyWith(color: colors.onHeroMuted),
+                  textAlign: TextAlign.center,
+                ),
+              ],
+            ],
           ),
-          const SizedBox(height: AppSpacing.md),
-          Semantics(
-            header: true,
-            child: Text(
-              name,
-              style: type.pageTitle,
-              textAlign: TextAlign.center,
-            ),
-          ),
-          if (showArabic && arabic != null) ...[
-            const SizedBox(height: AppSpacing.xxs),
-            Text(
-              arabic,
-              style: type.surahTitleArabic,
-              textDirection: TextDirection.rtl,
-              textAlign: TextAlign.center,
-            ),
-          ],
-          if (summary != null) ...[
-            const SizedBox(height: AppSpacing.xs),
-            Text(
-              surahMetadata(l10n, summary!),
-              style: type.supporting,
-              textAlign: TextAlign.center,
-            ),
-          ],
-        ],
+        ),
       ),
     );
   }
@@ -920,15 +927,18 @@ class _NoteBlock extends StatelessWidget {
           children: [
             if (note != null) ...[
               SectionHeader(icon: AppIcons.note, title: l10n.noteTitle),
-              Semantics(
-                container: true,
-                child: Text(
-                  note,
-                  key: const ValueKey('surah-note'),
-                  style: context.typography.body,
-                  textDirection: directionOfText(
+              AppCard(
+                padding: const EdgeInsetsDirectional.all(AppSpacing.md),
+                child: Semantics(
+                  container: true,
+                  child: Text(
                     note,
-                    Directionality.of(context),
+                    key: const ValueKey('surah-note'),
+                    style: context.typography.body,
+                    textDirection: directionOfText(
+                      note,
+                      Directionality.of(context),
+                    ),
                   ),
                 ),
               ),

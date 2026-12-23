@@ -53,7 +53,7 @@ class EmptyView extends StatelessWidget {
   @override
   Widget build(BuildContext context) => _StateLayout(
     icon: icon,
-    iconColor: context.colors.textSecondary,
+    iconColor: Theme.of(context).colorScheme.primary,
     title: title ?? AppLocalizations.of(context).emptyTitle,
     message: message,
   );
@@ -126,7 +126,16 @@ class _StateLayout extends StatelessWidget {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Icon(icon, size: AppIconSize.xl, color: iconColor),
+              Container(
+                width: AppLayout.stateIconSize,
+                height: AppLayout.stateIconSize,
+                decoration: BoxDecoration(
+                  color: context.colors.surface,
+                  border: Border.all(color: context.colors.divider),
+                  shape: BoxShape.circle,
+                ),
+                child: Icon(icon, size: AppIconSize.xl, color: iconColor),
+              ),
               const SizedBox(height: AppSpacing.md),
               Semantics(
                 header: true,
