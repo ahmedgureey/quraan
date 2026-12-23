@@ -3,6 +3,7 @@ import 'package:flutter/widgets.dart';
 import 'app_language.dart';
 
 export 'app_language.dart';
+export 'reading_preferences.dart';
 
 extension AppLanguageLocale on AppLanguage {
   Locale get locale => Locale(code);
@@ -36,6 +37,13 @@ abstract final class PrefKeys {
   static const String languageCode = 'pref.v1.languageCode';
   static const String themeMode = 'pref.v1.themeMode';
   static const String textScale = 'pref.v1.textScale';
+
+  // Reading experience (Phase 25).
+  static const String arabicFont = 'pref.v1.arabicFont';
+  static const String lineHeight = 'pref.v1.lineHeight';
+  static const String readingWidth = 'pref.v1.readingWidth';
+  static const String focusMode = 'pref.v1.focusMode';
+  static const String keepAwake = 'pref.v1.keepAwake';
 
   /// Number (1–114) of the Surah last opened, for "Continue reading".
   static const String lastReadSurah = 'pref.v1.lastReadSurah';

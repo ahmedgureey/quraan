@@ -147,6 +147,36 @@ class AppTypography extends ThemeExtension<AppTypography> {
     );
   }
 
+  /// These styles with the reader's choices for reading content: [font] for
+  /// Arabic text and [lineHeight] times the designed line height. Interface
+  /// styles (labels, buttons, badges) stay as designed.
+  AppTypography forReading(ArabicFont font, double lineHeight) {
+    if (font == ArabicFont.naskh && lineHeight == 1) return this;
+    TextStyle arabic(TextStyle s) => s.fontFamily != AppFonts.arabicReading
+        ? s
+        : s.copyWith(
+            fontFamily: font.family,
+            fontSize: s.fontSize! * font.sizeFactor,
+            // A character missing from the chosen font comes from Naskh.
+            fontFamilyFallback: [
+              AppFonts.arabicReading,
+              ...?s.fontFamilyFallback,
+            ],
+          );
+    TextStyle text(TextStyle s) {
+      final styled = arabic(s);
+      return styled.copyWith(height: styled.height! * lineHeight);
+    }
+
+    return copyWith(
+      body: text(body),
+      teaching: text(teaching),
+      teachingTitle: text(teachingTitle),
+      surahNameArabic: arabic(surahNameArabic),
+      surahTitleArabic: arabic(surahTitleArabic),
+    );
+  }
+
   /// Maps semantic styles onto Material's [TextTheme] so stock widgets match.
   TextTheme toTextTheme() => TextTheme(
     headlineSmall: pageTitle,
@@ -217,4 +247,24 @@ class AppTypography extends ThemeExtension<AppTypography> {
       number: s(number, other.number),
     );
   }
+}
+
+/// Replaces the theme's styles below it (`context.typography`) with the
+/// reader's version, without building a second `ThemeData`.
+class ReadingTypography extends InheritedWidget {
+  const ReadingTypography({
+    super.key,
+    required this.typography,
+    required super.child,
+  });
+
+  final AppTypography typography;
+
+  static AppTypography? maybeOf(BuildContext context) => context
+      .dependOnInheritedWidgetOfExactType<ReadingTypography>()
+      ?.typography;
+
+  @override
+  bool updateShouldNotify(ReadingTypography oldWidget) =>
+      typography != oldWidget.typography;
 }

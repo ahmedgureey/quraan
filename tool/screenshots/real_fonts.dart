@@ -47,5 +47,13 @@ Future<void> loadRealFonts() async {
     '$fonts/NotoNaskhArabic-Regular.ttf',
     '$fonts/NotoNaskhArabic-SemiBold.ttf',
   ]);
+  await _loadFont('Amiri', [
+    '$fonts/Amiri-Regular.ttf',
+    '$fonts/Amiri-Bold.ttf',
+  ]);
+  await _loadFont('ScheherazadeNew', [
+    '$fonts/ScheherazadeNew-Regular.ttf',
+    '$fonts/ScheherazadeNew-SemiBold.ttf',
+  ]);
   await _loadFont('MaterialIcons', [_materialIconsPath()]);
 }

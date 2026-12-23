@@ -72,7 +72,11 @@ class HanuunkaApp extends StatelessWidget {
                 data: mediaQuery.copyWith(
                   textScaler: effectiveTextScaler(mediaQuery.textScaler, 1.0),
                 ),
-                child: ReadingScale(scale: settings.textScale, child: child!),
+                child: ReadingScale(
+                  scale: settings.textScale,
+                  preferences: settings.reading,
+                  child: child!,
+                ),
               );
             },
             initialRoute: AppRoutes.splash,

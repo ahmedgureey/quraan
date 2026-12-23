@@ -340,7 +340,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get resetSettingsMessage =>
-      'سيعود المظهر وحجم الخط إلى الوضع الافتراضي، وتبقى اللغة كما هي.';
+      'سيعود المظهر وحجم الخط وخيارات القراءة إلى الوضع الافتراضي، وتبقى اللغة كما هي.';
 
   @override
   String get resetAction => 'إعادة الضبط';
@@ -488,4 +488,57 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get closeAction => 'إغلاق';
+
+  @override
+  String get readingOptions => 'خيارات القراءة';
+
+  @override
+  String get lineHeight => 'تباعد الأسطر';
+
+  @override
+  String get lineHeightDecrease => 'تقليل تباعد الأسطر';
+
+  @override
+  String get lineHeightIncrease => 'زيادة تباعد الأسطر';
+
+  @override
+  String get readingWidth => 'عرض النص';
+
+  @override
+  String get readingWidthNarrow => 'ضيق';
+
+  @override
+  String get readingWidthStandard => 'عادي';
+
+  @override
+  String get readingWidthWide => 'واسع';
+
+  @override
+  String get arabicFont => 'الخط العربي';
+
+  @override
+  String get arabicFontInfo => 'يُستخدم لنص القراءة في السورة.';
+
+  @override
+  String get focusMode => 'وضع التركيز';
+
+  @override
+  String get focusModeInfo =>
+      'يعرض السورة فقط. مرّر إلى أعلى أو اضغط على النص لإظهار الأزرار.';
+
+  @override
+  String get exitFocusMode => 'الخروج من وضع التركيز';
+
+  @override
+  String get keepAwake => 'إبقاء الشاشة مضاءة';
+
+  @override
+  String get keepAwakeInfo => 'أثناء فتح السورة فقط، ويستهلك البطارية أكثر.';
+
+  @override
+  String get keepAwakeUnavailable =>
+      'لا يمكن إبقاء الشاشة مضاءة على هذا الجهاز.';
+
+  @override
+  String get scrollToTop => 'العودة إلى البداية';
 }

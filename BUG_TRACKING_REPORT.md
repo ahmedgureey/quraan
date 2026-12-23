@@ -55,6 +55,17 @@ Date: 2026-12-22. Found by exploratory probes (temporary widget tests, removed a
 | Fix | U+06F0–06F9 are also folded to 0–9 (`lib/core/utils/text_normalizer.dart`) |
 | Retest | `surah_search_test.dart`. Pass |
 
+### BUG-05: rebuild requested during layout on Surah Details (Medium, fixed in Phase 25 before release)
+
+| | |
+|---|---|
+| Steps | Open every Surah and scroll through it (`data_journeys_test.dart`); in some, the list's length is corrected while it is laid out |
+| Expected | No error |
+| Actual | "Build scheduled during frame" |
+| Root cause | `ReadingFrame` called `setState` from a scroll notification that Flutter also sends during layout |
+| Fix | During layout the rebuild waits for the end of the frame (`lib/features/surah_details/reading_frame.dart`) |
+| Retest | All 114 Surahs in so, ar and en. Pass |
+
 ## 2. Probed and found correct (no bug)
 
 - **Search input:** `٣٦`, `036`, `0`, `115`, `(`, `\`, `[a-z]*`, emoji, 500 characters, `ي`/`ى`, tatweel (`البقـرة`), `al baqara`, `ya sin` all behave correctly, with no exception.

@@ -1,6 +1,6 @@
 # Privacy Policy: Hanuunka Quraanka
 
-Last updated: 2026-12-22. This policy describes the app as built and inspected in Phase 21 (see PRIVACY_AUDIT_REPORT.md), with "Continue reading", teaching search and the personal features of Phase 24 added afterwards. It is not legal advice. The owner should have it reviewed before publishing it in an app store.
+Last updated: 2026-12-22. This policy describes the app as built and inspected in Phase 21 (see PRIVACY_AUDIT_REPORT.md), with "Continue reading", teaching search and the personal features of Phase 24 and the reading options of Phase 25 added afterwards. It is not legal advice. The owner should have it reviewed before publishing it in an app store.
 
 ## What the app collects
 
@@ -15,6 +15,11 @@ The app saves your display settings, and what you create or do in the app so you
 | Language | Somali, Arabic, English |
 | Appearance | System default, Light, Dark |
 | Reading text size | A percentage, for example 115% |
+| Arabic font | One of the fonts in the app |
+| Line spacing | A percentage, for example 115% |
+| Text width | Narrow, Standard, Wide |
+| Focus mode | On or off |
+| Keep screen on | On or off |
 | Last Surah opened | A number from 1 to 114 , for "Continue reading" |
 | Favorites | The numbers of the Surahs you marked |
 | Bookmarks | The numbers of the Surahs you bookmarked |
@@ -42,11 +47,11 @@ The operating system may collect its own diagnostics (for example crash reports 
 
 ## Device permissions
 
-The app requests **no** device permissions: no camera, microphone, location, contacts, photos, storage, Bluetooth or notifications.
+The app requests **no** device permissions ("Keep screen on" does not need one and works only while a Surah is open): no camera, microphone, location, contacts, photos, storage, Bluetooth or notifications.
 
 ## How to clear your data
 
-- **Settings → Reset settings** restores appearance and text size to their defaults. Your language, lists, notes and reading progress are kept.
+- **Settings → Reset settings** restores appearance, text size and the reading options to their defaults. Your language, lists, notes and reading progress are kept.
 - **Settings → Reset reading progress** forgets the last Surah opened and your place in every Surah.
 - **My library** lets you remove a favorite or bookmark and clear the recently viewed list. A note is deleted from its own screen.
 - To remove everything:

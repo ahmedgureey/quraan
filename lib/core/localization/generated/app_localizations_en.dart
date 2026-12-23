@@ -334,7 +334,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get resetSettingsMessage =>
-      'Appearance and text size will return to their defaults. Your language stays the same.';
+      'Appearance, text size and reading options will return to their defaults. Your language stays the same.';
 
   @override
   String get resetAction => 'Reset';
@@ -486,4 +486,58 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get closeAction => 'Close';
+
+  @override
+  String get readingOptions => 'Reading options';
+
+  @override
+  String get lineHeight => 'Line spacing';
+
+  @override
+  String get lineHeightDecrease => 'Decrease line spacing';
+
+  @override
+  String get lineHeightIncrease => 'Increase line spacing';
+
+  @override
+  String get readingWidth => 'Text width';
+
+  @override
+  String get readingWidthNarrow => 'Narrow';
+
+  @override
+  String get readingWidthStandard => 'Standard';
+
+  @override
+  String get readingWidthWide => 'Wide';
+
+  @override
+  String get arabicFont => 'Arabic font';
+
+  @override
+  String get arabicFontInfo =>
+      'Used for Arabic reading text and for the Arabic name of a Surah.';
+
+  @override
+  String get focusMode => 'Focus mode';
+
+  @override
+  String get focusModeInfo =>
+      'Shows only the Surah. Scroll up or tap the text to see the buttons.';
+
+  @override
+  String get exitFocusMode => 'Exit focus mode';
+
+  @override
+  String get keepAwake => 'Keep screen on';
+
+  @override
+  String get keepAwakeInfo => 'Only while a Surah is open. Uses more battery.';
+
+  @override
+  String get keepAwakeUnavailable =>
+      'The screen cannot be kept on with this device.';
+
+  @override
+  String get scrollToTop => 'Back to top';
 }

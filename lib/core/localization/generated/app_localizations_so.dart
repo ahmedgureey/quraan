@@ -333,7 +333,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get resetSettingsMessage =>
-      'Muuqaalka iyo cabbirka qoraalka waxay ku noqonayaan qaabkooda caadiga ah. Luqaddaadu sidaa ayay ahaanaysaa.';
+      'Muuqaalka, cabbirka qoraalka iyo dookhyada akhriska waxay ku noqonayaan qaabkooda caadiga ah. Luqaddaadu sidaa ayay ahaanaysaa.';
 
   @override
   String get resetAction => 'Dib u celi';
@@ -489,4 +489,59 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get closeAction => 'Xir';
+
+  @override
+  String get readingOptions => 'Dookhyada akhriska';
+
+  @override
+  String get lineHeight => 'Kala fogaanta sadarrada';
+
+  @override
+  String get lineHeightDecrease => 'Yaree kala fogaanta sadarrada';
+
+  @override
+  String get lineHeightIncrease => 'Kordhi kala fogaanta sadarrada';
+
+  @override
+  String get readingWidth => 'Ballaca qoraalka';
+
+  @override
+  String get readingWidthNarrow => 'Cidhiidhi';
+
+  @override
+  String get readingWidthStandard => 'Caadi';
+
+  @override
+  String get readingWidthWide => 'Ballaaran';
+
+  @override
+  String get arabicFont => 'Farta Carabiga';
+
+  @override
+  String get arabicFontInfo =>
+      'Waxaa loo isticmaalaa qoraalka Carabiga ee la akhriyo iyo magaca Carabiga ee suuradda.';
+
+  @override
+  String get focusMode => 'Habka diiradda';
+
+  @override
+  String get focusModeInfo =>
+      'Waxay muujisaa suuradda oo keliya. Kor u rog ama taabo qoraalka si badhannadu u soo baxaan.';
+
+  @override
+  String get exitFocusMode => 'Ka bax habka diiradda';
+
+  @override
+  String get keepAwake => 'Shaashaddu ha shidnaato';
+
+  @override
+  String get keepAwakeInfo =>
+      'Marka suurad furan tahay oo keliya. Batari badan ayay isticmaashaa.';
+
+  @override
+  String get keepAwakeUnavailable =>
+      'Qalabkan shaashaddiisa lama sii shidi karo.';
+
+  @override
+  String get scrollToTop => 'Ku noqo bilowga';
 }

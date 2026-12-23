@@ -14,8 +14,8 @@ import '../../core/widgets/app_dialog.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/language_option_tile.dart';
 import '../../core/widgets/readable_width.dart';
+import '../../core/widgets/reading_options.dart';
 import '../../core/widgets/settings_row.dart';
-import '../../core/widgets/text_size_control.dart';
 import '../../core/widgets/theme_mode_selector.dart';
 import '../about/about_screen.dart';
 import '../library/user_data_messages.dart';
@@ -83,15 +83,13 @@ class SettingsScreen extends StatelessWidget {
                       ),
 
                       SettingsGroupLabel(l10n.settingsReading),
-                      SettingsRow(
-                        icon: AppIcons.textSize,
-                        title: l10n.settingsTextSize,
-                        value: '${(settings.textScale * 100).round()}%',
-                      ),
-                      TextSizeControl(
-                        value: settings.textScale,
-                        onChanged: (scale) =>
+                      ReadingOptions(
+                        textScale: settings.textScale,
+                        onTextScale: (scale) =>
                             unawaited(controller.setTextScale(scale)),
+                        preferences: settings.reading,
+                        onChanged: (reading) =>
+                            unawaited(controller.setReading(reading)),
                       ),
 
                       SettingsRow(

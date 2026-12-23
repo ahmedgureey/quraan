@@ -36,6 +36,29 @@ void main() {
     expect((await _repo({PrefKeys.textScale: 1.2})).load().textScale, 1.0);
   });
 
+  test('reading preferences: round-trip, and each bad value alone falls '
+      'back', () async {
+    final repo = await _repo();
+    const chosen = ReadingPreferences(
+      arabicFont: ArabicFont.amiri,
+      lineHeight: 1.3,
+      width: ReadingWidth.wide,
+      focusMode: true,
+      keepAwake: true,
+    );
+    expect(await repo.saveReading(chosen), isTrue);
+    expect(repo.load().reading, chosen);
+
+    final damaged = await _repo({
+      PrefKeys.arabicFont: 'comic',
+      PrefKeys.lineHeight: 7.5,
+      PrefKeys.readingWidth: 3,
+      PrefKeys.focusMode: 'yes',
+      PrefKeys.keepAwake: true,
+    });
+    expect(damaged.load().reading, const ReadingPreferences(keepAwake: true));
+  });
+
   test('changing the language keeps theme and text size', () async {
     final repo = await _repo({
       PrefKeys.languageCode: 'so',
@@ -58,6 +81,11 @@ void main() {
       PrefKeys.languageCode: 'en',
       PrefKeys.themeMode: 'light',
       PrefKeys.textScale: 1.6,
+      PrefKeys.lineHeight: 1.5,
+      PrefKeys.arabicFont: 'sans',
+      PrefKeys.readingWidth: 'wide',
+      PrefKeys.focusMode: true,
+      PrefKeys.keepAwake: true,
     });
     final controller = SettingsController(repo);
     await controller.resetToDefaults();

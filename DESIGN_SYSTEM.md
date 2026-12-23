@@ -60,8 +60,9 @@ Measured examples (light): textPrimary/background 14.7:1 · textSecondary/backgr
 | **Noto Sans Arabic** (`AppFonts.arabicUi`) | Regular, Medium, SemiBold | Arabic UI: titles, labels, buttons | SIL OFL 1.1, © The Noto Project Authors, `notofonts` (hinted TTF) |
 | **Noto Naskh Arabic** (`AppFonts.arabicReading`) | Regular, SemiBold | Arabic long-form reading, Arabic Surah names in every language | SIL OFL 1.1, © The Noto Project Authors |
 
-- License texts: `assets/fonts/licenses/Inter-OFL.txt` and `Noto-OFL.txt`. They are registered with `LicenseRegistry` (`lib/core/theme/font_licenses.dart`) so they appear on Flutter's license page (About → licenses, Phase 4+).
-- Total size is about 2.5 MB (8 static TTFs). Static files are used rather than variable fonts so weights render predictably on all engines. **Subsetting** (e.g. Latin + Arabic ranges only) is a Phase 7 size optimisation.
+- The reader may choose **Amiri** or **Scheherazade New** (or Noto Sans Arabic) for Arabic reading text (Phase 25, ARABIC_FONT_AUDIT.md).
+- License texts: one `*-OFL.txt` per project in `assets/fonts/licenses/`. They are registered with `LicenseRegistry` (`lib/core/theme/font_licenses.dart`) so they appear on Flutter's license page (About → licenses, Phase 4+).
+- Total size is about 4.3 MB (12 static TTFs). Static files are used rather than variable fonts so weights render predictably on all engines. **Subsetting** (e.g. Latin + Arabic ranges only) is a Phase 7 size optimisation.
 - `google_fonts` (runtime download) is forbidden. A test asserts it is absent.
 
 **Why these fonts.** Inter is designed for screen legibility at UI sizes, covers the Somali Latin alphabet and has tabular figures for numbers. Noto Sans Arabic pairs with it in UI. Noto Naskh is the conventional, highly legible book style for longer Arabic reading and gives Arabic Surah names a dignified, traditional look without decorative calligraphy.
@@ -108,6 +109,7 @@ Usage: `context.typography.body`, never ad-hoc `TextStyle(fontSize: …)`.
 | `AppBorderWidth.hairline / focus` | 1 / 2 |
 | `AppElevation.none / overlay` | 0 / 3 (overlays only: dialogs, menus) |
 | `AppLayout.maxContentWidth` | 640 (≈ 65–75 characters per line) |
+| `AppLayout.narrowContentWidth / wideContentWidth` | 520 / 720 (the reader's choice on Surah Details) |
 | `AppLayout.minTouchTarget` | 48 (Android 48dp, exceeds iOS 44pt) |
 | `AppLayout.minSupportedWidth` | 320 (overflow tests run at this width) |
 | `AppLayout.surahBadgeSize` | 44 |

@@ -35,6 +35,9 @@ import '../../data/models/verification.dart';
 import '../../data/repositories/user_data_repository.dart';
 import '../library/user_data_messages.dart';
 import '../surah_list/surah_formatting.dart';
+import 'keep_screen_awake.dart';
+import 'reading_frame.dart';
+import 'reading_options_sheet.dart';
 import 'surah_share.dart';
 
 /// The main reading screen (SCREEN_FLOW.md §2.4): header, then Overview,
@@ -139,6 +142,13 @@ class _DetailsViewState extends State<_DetailsView> {
   /// teaching), to find a teaching or the reader's place again.
   final _anchors = <String, GlobalKey>{};
 
+  /// Where the reader last stopped, also at the end of the page. Changing
+  /// the text size, font, line height or width moves every block; this is
+  /// the place to return to.
+  ReadingPosition? _place;
+  (double, ReadingPreferences)? _style;
+  Size? _size;
+
   /// True while the app itself scrolls to a place: not the reader's moves.
   bool _moving = false;
 
@@ -147,6 +157,38 @@ class _DetailsViewState extends State<_DetailsView> {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) => _openAtPlace());
   }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final style = (
+      ReadingScale.of(context),
+      ReadingScale.preferencesOf(context),
+    );
+    final size = MediaQuery.sizeOf(context);
+    final changed = _style != null && (_style != style || _size != size);
+    _style = style;
+    _size = size;
+    if (changed && _place != null && !_moving) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _keepPlace());
+    }
+  }
+
+  Future<void> _keepPlace() async {
+    final place = _place;
+    if (!mounted || place == null || _moving) return;
+    _moving = true;
+    try {
+      await _goTo(place);
+    } finally {
+      _moving = false;
+    }
+  }
+
+  bool get _focusMode => ReadingScale.preferencesOf(context).focusMode;
+
+  /// Height of the focus-mode bar, which lies over the top of the page.
+  double get _covered => _focusMode ? kToolbarHeight : 0;
 
   /// A teaching from a search result comes first; otherwise the page opens
   /// where the reader stopped.
@@ -162,26 +204,62 @@ class _DetailsViewState extends State<_DetailsView> {
         final target = await _build(focus);
         if (target != null && target.mounted) {
           await Scrollable.ensureVisible(target, alignment: 0.05);
+          if (mounted && _covered > 0) {
+            _controller.jumpTo(math.max(0, _controller.offset - _covered));
+          }
         }
         return;
       }
-      if (await _build(place!.anchor) == null) return;
-      // Twice: the first jump lays out blocks whose height was estimated.
-      for (var i = 0; i < 2; i++) {
-        final box = _box(place.anchor);
-        if (!mounted || box == null) return;
-        final p = _controller.position;
-        _controller.jumpTo(
-          math.min(
-            _top(box) + place.fraction * box.size.height,
-            p.maxScrollExtent,
-          ),
-        );
-        await WidgetsBinding.instance.endOfFrame;
-      }
+      _place = place;
+      await _goTo(place!);
     } finally {
       _moving = false;
     }
+  }
+
+  Future<void> _goTo(ReadingPosition place) async {
+    if (await _build(place.anchor) == null) return;
+    // Twice: the first jump lays out blocks whose height was estimated.
+    for (var i = 0; i < 2; i++) {
+      final box = _box(place.anchor);
+      if (!mounted || box == null) return;
+      final p = _controller.position;
+      _controller.jumpTo(
+        (_top(box) + place.fraction * box.size.height - _covered).clamp(
+          0.0,
+          p.maxScrollExtent,
+        ),
+      );
+      await WidgetsBinding.instance.endOfFrame;
+    }
+  }
+
+  /// Back to the start. From far down it first jumps near the top, so the
+  /// movement stays short and does not run through every teaching.
+  Future<void> _scrollToTop() async {
+    if (!_controller.hasClients) return;
+    final p = _controller.position;
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _controller.jumpTo(0);
+      return;
+    }
+    if (p.pixels > p.viewportDimension * 2) {
+      _controller.jumpTo(p.viewportDimension * 2);
+    }
+    await _controller.animateTo(
+      0,
+      duration: const Duration(milliseconds: 350),
+      curve: Curves.easeOutCubic,
+    );
+  }
+
+  void _setFocusMode(bool on) {
+    final controller = AppScope.of(context).settingsController;
+    unawaited(
+      controller.setReading(
+        controller.settings.reading.copyWith(focusMode: on),
+      ),
+    );
   }
 
   RenderBox? _box(String anchor) {
@@ -199,42 +277,46 @@ class _DetailsViewState extends State<_DetailsView> {
   void _rememberPlace() {
     if (_moving || !mounted || !_controller.hasClients) return;
     final p = _controller.position;
+    final from = p.pixels + _covered;
     ReadingPosition? place;
-    if (p.pixels > AppSpacing.xxl && p.extentAfter > 1) {
+    if (p.pixels > AppSpacing.xxl) {
       var best = double.negativeInfinity;
       for (final id in _anchors.keys) {
         final box = _box(id);
         if (box == null) continue;
         final top = _top(box);
-        if (top <= p.pixels && top > best && box.size.height > 0) {
+        if (top <= from && top > best && box.size.height > 0) {
           best = top;
           place = (
             anchor: id,
-            fraction: ((p.pixels - top) / box.size.height).clamp(0.0, 1.0),
+            fraction: ((from - top) / box.size.height).clamp(0.0, 1.0),
           );
         }
       }
       if (place == null) return;
     }
+    _place = place;
+    if (p.extentAfter <= 1) place = null;
     unawaited(
       AppScope.of(context).userData
           .setPosition(widget.data.surah.number, place),
     );
   }
 
-  /// The page builds its blocks lazily, so a block may not exist yet: move
-  /// down a screen at a time until [anchor] is built.
+  /// The page builds its blocks lazily, so a block may not exist yet: move a
+  /// screen at a time until [anchor] is built.
   Future<BuildContext?> _build(String anchor) async {
-    for (var i = 0; i < 100; i++) {
+    var down = true;
+    for (var i = 0; i < 200; i++) {
       if (!mounted) return null;
       final target = _anchors[anchor]?.currentContext;
       if (target != null && target.mounted) return target;
       if (!_controller.hasClients) return null;
       final p = _controller.position;
-      if (p.pixels >= p.maxScrollExtent) return null;
-      _controller.jumpTo(
-        math.min(p.pixels + p.viewportDimension * 0.8, p.maxScrollExtent),
-      );
+      if (down && p.pixels >= p.maxScrollExtent) down = false;
+      if (!down && p.pixels <= 0) return null;
+      final step = p.viewportDimension * (down ? 0.8 : -0.8);
+      _controller.jumpTo((p.pixels + step).clamp(0.0, p.maxScrollExtent));
       await WidgetsBinding.instance.endOfFrame;
     }
     return null;
@@ -280,12 +362,28 @@ class _DetailsViewState extends State<_DetailsView> {
             VerificationStatus.verified => null,
           };
 
-    return _TitleOnScroll(
+    final reading = ReadingScale.preferencesOf(context);
+    final focusMode = reading.focusMode;
+    final width = reading.width;
+
+    final frame = ReadingFrame(
       title: name,
       onScrollEnd: _rememberPlace,
+      onScrollToTop: _scrollToTop,
+      focusMode: focusMode,
+      onExitFocus: () => _setFocusMode(false),
+      focusActions: [
+        AppIconButton(
+          key: const ValueKey('focus-reading-options'),
+          icon: AppIcons.textSize,
+          tooltip: l10n.readingOptions,
+          onPressed: () => showReadingOptions(context),
+        ),
+      ],
       actions: [
         _SurahActions(
           number: surah.number,
+          onFocusMode: () => _setFocusMode(true),
           onShare: () => showShareDialog(
             context,
             surah: surah,
@@ -295,16 +393,19 @@ class _DetailsViewState extends State<_DetailsView> {
         ),
       ],
       body: SafeArea(
-        top: false,
+        top: focusMode, // the app bar covers it otherwise
         // One list item per block (header, overview, each teaching …), so
         // only what is on screen is built and laid out: a long Surah no
         // longer builds all its teachings in the first frame
         // (PERFORMANCE_AUDIT_REPORT.md P2).
         child: ListView(
           controller: _controller,
-          padding: const EdgeInsetsDirectional.only(
-            top: AppSpacing.lg,
-            bottom: AppSpacing.xxl,
+          // The focus-mode bar lies over the page: the same offset as under
+          // the app bar, so switching does not move the text. Room at the
+          // end keeps the last button clear of "Back to top".
+          padding: EdgeInsetsDirectional.only(
+            top: AppSpacing.lg + (focusMode ? kToolbarHeight : 0),
+            bottom: AppSpacing.xxl + AppLayout.minTouchTarget,
           ),
           children: [
             for (final (i, block) in [
@@ -374,7 +475,8 @@ class _DetailsViewState extends State<_DetailsView> {
                 sourceLabels: sourceLabels,
               ).blocks(l10n),
             ].indexed)
-              ReadableWidth(
+              ReadableWidth.reading(
+                width: width,
                 key: switch (block.key) {
                   ValueKey<String>(:final value) => _anchors.putIfAbsent(
                     value,
@@ -389,12 +491,24 @@ class _DetailsViewState extends State<_DetailsView> {
                 ),
               ),
 
-            const ReadableWidth(child: _SectionDivider()),
-            ReadableWidth(child: _NoteBlock(number: surah.number)),
+            if (!focusMode) ...[
+              ReadableWidth.reading(
+                width: width,
+                child: const _SectionDivider(),
+              ),
+              ReadableWidth.reading(
+                width: width,
+                child: _NoteBlock(number: surah.number),
+              ),
+            ],
 
             if (previous != null || next != null) ...[
-              const ReadableWidth(child: _SectionDivider()),
-              ReadableWidth(
+              ReadableWidth.reading(
+                width: width,
+                child: const _SectionDivider(),
+              ),
+              ReadableWidth.reading(
+                width: width,
                 child: _PrevNext(
                   previous: previous,
                   next: next,
@@ -406,58 +520,12 @@ class _DetailsViewState extends State<_DetailsView> {
         ),
       ),
     );
+    return KeepScreenAwake(
+      enabled: reading.keepAwake,
+      onUnavailable: () => showAppMessage(context, l10n.keepAwakeUnavailable),
+      child: frame,
+    );
   }
-}
-
-/// Shows [title] in the app bar (with its hairline) only after the page
-/// header, which already shows the Surah name, has scrolled away, so the
-/// name is never on screen twice.
-class _TitleOnScroll extends StatefulWidget {
-  const _TitleOnScroll({
-    required this.title,
-    required this.body,
-    required this.actions,
-    required this.onScrollEnd,
-  });
-
-  final String title;
-  final List<Widget> actions;
-  final VoidCallback onScrollEnd;
-  final Widget body;
-
-  @override
-  State<_TitleOnScroll> createState() => _TitleOnScrollState();
-}
-
-class _TitleOnScrollState extends State<_TitleOnScroll> {
-  /// About where the header's Surah name ends (top padding, badge, gap and
-  /// the title line).
-  static const double _threshold =
-      AppSpacing.lg + AppLayout.surahHeaderBadgeSize + AppSpacing.md * 3;
-
-  bool _scrolled = false;
-
-  bool _onScroll(ScrollNotification n) {
-    if (n.depth == 0) {
-      final scrolled = n.metrics.pixels > _threshold;
-      if (scrolled != _scrolled) setState(() => _scrolled = scrolled);
-      if (n is ScrollEndNotification) widget.onScrollEnd();
-    }
-    return false;
-  }
-
-  @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppTopBar(
-      title: _scrolled ? widget.title : '',
-      showDivider: _scrolled,
-      actions: widget.actions,
-    ),
-    body: NotificationListener<ScrollNotification>(
-      onNotification: _onScroll,
-      child: widget.body,
-    ),
-  );
 }
 
 class _Header extends StatelessWidget {
@@ -690,9 +758,14 @@ class _PrevNext extends StatelessWidget {
 /// App-bar actions of a Surah: favorite, bookmark, and a menu with the note
 /// and sharing. Listens to the reader's data, so only these rebuild.
 class _SurahActions extends StatelessWidget {
-  const _SurahActions({required this.number, required this.onShare});
+  const _SurahActions({
+    required this.number,
+    required this.onFocusMode,
+    required this.onShare,
+  });
 
   final int number;
+  final VoidCallback onFocusMode;
   final VoidCallback onShare;
 
   @override
@@ -737,6 +810,18 @@ class _SurahActions extends StatelessWidget {
               tooltip: l10n.moreActions,
               onSelected: (action) => action(),
               itemBuilder: (menuContext) => [
+                _menuItem(
+                  'menu-reading-options',
+                  AppIcons.textSize,
+                  l10n.readingOptions,
+                  () => showReadingOptions(context),
+                ),
+                _menuItem(
+                  'menu-focus-mode',
+                  AppIcons.focusMode,
+                  l10n.focusMode,
+                  onFocusMode,
+                ),
                 _menuItem(
                   'menu-note',
                   AppIcons.note,

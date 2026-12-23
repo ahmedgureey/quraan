@@ -21,6 +21,15 @@ abstract final class AppIcons {
   static const IconData textSize = Icons.format_size;
   static const IconData textSmaller = Icons.text_decrease;
   static const IconData textLarger = Icons.text_increase;
+  static const IconData lineHeight = Icons.format_line_spacing;
+  static const IconData less = Icons.remove;
+  static const IconData plus = Icons.add;
+  static const IconData readingWidth = Icons.width_normal_outlined;
+  static const IconData font = Icons.font_download_outlined;
+  static const IconData focusMode = Icons.fullscreen;
+  static const IconData exitFocusMode = Icons.fullscreen_exit;
+  static const IconData keepAwake = Icons.light_mode_outlined;
+  static const IconData scrollToTop = Icons.arrow_upward;
   static const IconData reset = Icons.restart_alt;
 
   /// Mirrors automatically in RTL (`matchTextDirection`).

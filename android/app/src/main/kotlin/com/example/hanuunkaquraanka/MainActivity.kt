@@ -1,6 +1,7 @@
 package com.example.hanuunkaquraanka
 
 import android.content.Intent
+import android.view.WindowManager
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
@@ -28,6 +29,21 @@ class MainActivity : FlutterActivity() {
                         // No receiving app, or the text is too large for an intent.
                         result.error("share_failed", null, null)
                     }
+                }
+            }
+        // Counterpart of lib/data/services/screen_service.dart. A window flag
+        // needs no permission and ends with this window.
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "hanuunkaquraanka/screen")
+            .setMethodCallHandler { call, result ->
+                if (call.method != "keepAwake") {
+                    result.notImplemented()
+                } else {
+                    if (call.arguments == true) {
+                        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+                    } else {
+                        window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+                    }
+                    result.success(null)
                 }
             }
     }

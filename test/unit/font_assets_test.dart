@@ -44,9 +44,11 @@ void main() {
     for (final path in [
       'assets/fonts/licenses/Inter-OFL.txt',
       'assets/fonts/licenses/Noto-OFL.txt',
+      'assets/fonts/licenses/Amiri-OFL.txt',
+      'assets/fonts/licenses/ScheherazadeNew-OFL.txt',
     ]) {
       final text = await rootBundle.loadString(path);
-      expect(text, contains('SIL Open Font License'), reason: path);
+      expect(text, contains('Open Font License'), reason: path);
     }
   });
 

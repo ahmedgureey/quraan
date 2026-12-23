@@ -249,5 +249,10 @@ abstract final class AppTheme {
 /// Shorthand access to the app's theme extensions.
 extension AppThemeContext on BuildContext {
   AppColors get colors => Theme.of(this).extension<AppColors>()!;
-  AppTypography get typography => Theme.of(this).extension<AppTypography>()!;
+
+  /// The theme's text styles, or inside reading content the reader's version
+  /// of them (line height, Arabic font).
+  AppTypography get typography =>
+      ReadingTypography.maybeOf(this) ??
+      Theme.of(this).extension<AppTypography>()!;
 }

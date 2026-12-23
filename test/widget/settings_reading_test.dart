@@ -187,7 +187,8 @@ void main() {
     await tapKey(tester, 'settings-reset');
     await tester.tap(find.text('Reset'));
     await tester.pumpAndSettle();
-    expect(find.text('100%'), findsOneWidget);
+    expect(find.text('145%'), findsNothing);
+    expect(find.text('100%'), findsNWidgets(2)); // text size, line spacing
     expect(find.text('Settings'), findsOneWidget); // still English
 
     await restart(tester);

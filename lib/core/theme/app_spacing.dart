@@ -50,6 +50,11 @@ abstract final class AppLayout {
   /// Max width of reading content (≈ 65–75 characters of body text).
   static const double maxContentWidth = 640;
 
+  /// The other two reading widths a reader can choose (Phase 25). Even the
+  /// wide one stays near 90 characters a line on a tablet.
+  static const double narrowContentWidth = 520;
+  static const double wideContentWidth = 720;
+
   /// Minimum interactive size (Android 48dp; also exceeds iOS 44pt).
   static const double minTouchTarget = 48;
 

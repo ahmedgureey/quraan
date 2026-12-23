@@ -19,6 +19,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 - An Android and iOS app built with Flutter/Dart.
 - 114 Surah entries, each with an overview, commands, prohibitions, verse-number references and Tafsir source references.
 - Nine screens: Splash, Language Selection, Surah List, Surah Details, Search, Settings, About, and (Phase 24) My library and the note editor.
+- Reading experience (Phase 25): focus mode, line spacing, text width, four bundled Arabic fonts, keep screen on, back to top.
 - Personal features stored on the device only (Phase 24): favorites, bookmarks, recently viewed, reading position and notes; sharing of approved Surah content through the system share sheet; random Surah.
 - A three-language interface and content, with full Arabic RTL.
 - Light, Dark and System themes, plus adjustable text size.

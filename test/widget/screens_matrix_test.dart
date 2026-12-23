@@ -60,6 +60,8 @@ void main() {
       find.byKey(const ValueKey('settings-about')),
       300,
     );
+    await tester.ensureVisible(find.byKey(const ValueKey('settings-about')));
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('settings-about')));
     await tester.pumpAndSettle();
     check('about');

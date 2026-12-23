@@ -18,6 +18,15 @@ void main() {
       expect(manifest.contains('<uses-permission'), isFalse);
     });
 
+    test('keeping the screen on uses a window flag, not a wake lock', () {
+      final activity = read(
+        'android/app/src/main/kotlin/com/example/hanuunkaquraanka/'
+        'MainActivity.kt',
+      );
+      expect(activity, contains('FLAG_KEEP_SCREEN_ON'));
+      expect(activity.contains('WakeLock'), isFalse);
+    });
+
     test('only the launcher activity is exported', () {
       final exported = RegExp(r'android:exported="true"')
           .allMatches(manifest)
@@ -157,6 +166,11 @@ void main() {
         'PrefKeys.languageCode',
         'PrefKeys.themeMode',
         'PrefKeys.textScale',
+        'PrefKeys.arabicFont',
+        'PrefKeys.lineHeight',
+        'PrefKeys.readingWidth',
+        'PrefKeys.focusMode',
+        'PrefKeys.keepAwake',
         'PrefKeys.lastReadSurah',
         'PrefKeys.favorites',
         'PrefKeys.bookmarks',
@@ -166,6 +180,11 @@ void main() {
       });
       final policy = File('PRIVACY_POLICY.md').readAsStringSync();
       for (final item in [
+        'Arabic font',
+        'Line spacing',
+        'Text width',
+        'Focus mode',
+        'Keep screen on',
         'Last Surah opened',
         'Favorites',
         'Bookmarks',

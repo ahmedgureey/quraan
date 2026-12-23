@@ -88,6 +88,8 @@
 6. **My note** (Phase 24): the reader's own note, labelled as theirs, or "Add a note".
 7. **Prev / Next** Surah controls (D-08) with number and name. At Surah 1 and 114 the missing direction is hidden.
 
+**Focus mode** (Phase 25) hides the app bar and My note; a bar with Back, reading options and Exit returns on scrolling up or tapping. "Back to top" appears after more than a screen.
+
 App bar: favorite, bookmark, and a menu with Note and Share. The page opens where the reader stopped, unless a search result asks for a teaching.
 
 **Item anatomy (command or prohibition):**
@@ -122,7 +124,8 @@ App bar: favorite, bookmark, and a menu with Note and Share. The page opens wher
 - Language (opens `/language?mode=change`, or a bottom sheet — Phase 4 UI decision).
 - Theme: segmented control or radio — System, Light, Dark.
 - Text size: a slider with discrete steps and a live preview paragraph rendered in the current language.
-- Reset to defaults (with confirmation dialog) (D-09): theme and text size; the language is kept.
+- Reset to defaults (with confirmation dialog) (D-09): theme, text size and reading options; the language is kept.
+- Reading options (Phase 25): line spacing, text width, Arabic font, focus mode, keep screen on. The same controls open over a Surah.
 - Reset reading progress (with confirmation): last opened Surah and place in every Surah.
 - About → `/about`.
 - **Error state:** if saving fails, keep the in-memory value and show a SnackBar warning.

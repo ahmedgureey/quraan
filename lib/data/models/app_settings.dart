@@ -9,12 +9,14 @@ final class AppSettings {
     this.language,
     this.themeMode = ThemeMode.system,
     this.textScale = 1.0,
+    this.reading = const ReadingPreferences(),
   });
 
   /// `null` until the user picks a language on first launch.
   final AppLanguage? language;
   final ThemeMode themeMode;
   final double textScale;
+  final ReadingPreferences reading;
 
   bool get hasChosenLanguage => language != null;
 
@@ -22,11 +24,13 @@ final class AppSettings {
     AppLanguage? language,
     ThemeMode? themeMode,
     double? textScale,
+    ReadingPreferences? reading,
   }) {
     return AppSettings(
       language: language ?? this.language,
       themeMode: themeMode ?? this.themeMode,
       textScale: textScale ?? this.textScale,
+      reading: reading ?? this.reading,
     );
   }
 
@@ -35,8 +39,9 @@ final class AppSettings {
       other is AppSettings &&
       other.language == language &&
       other.themeMode == themeMode &&
-      other.textScale == textScale;
+      other.textScale == textScale &&
+      other.reading == reading;
 
   @override
-  int get hashCode => Object.hash(language, themeMode, textScale);
+  int get hashCode => Object.hash(language, themeMode, textScale, reading);
 }

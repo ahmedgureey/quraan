@@ -340,7 +340,12 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Favorites, bookmarks, recently viewed, reading position, notes, Surah sharing (approved content only), numbered previous/next, random Surah.
 - **Not done:** any check on a phone; iOS code not compiled (no Mac); new Somali and Arabic interface text needs a native reader.
 
-## Phase 25 — NOT authorized (requires owner approval)
+## Phase 25 — Advanced Reading Experience ✅ done (2026-12-23)
+**Actual status:** READING_EXPERIENCE_REPORT.md, ARABIC_FONT_AUDIT.md, READING_ACCESSIBILITY_REPORT.md, READING_TEST_REPORT.md.
+- Focus mode, line spacing, text width, four bundled Arabic fonts, keep screen on, back to top.
+- **Not done:** any check on a phone; iOS code not compiled (no Mac); new Somali and Arabic interface text needs a native reader.
+
+## Phase 26 — NOT authorized (requires owner approval)
 
 ## Phase 23 — NOT authorized (requires owner approval)
 

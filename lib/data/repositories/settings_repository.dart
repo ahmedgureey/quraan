@@ -17,6 +17,27 @@ class SettingsRepository {
       language: AppLanguage.fromCode(_read<String>(PrefKeys.languageCode)),
       themeMode: _parseThemeMode(_read<String>(PrefKeys.themeMode)),
       textScale: _parseTextScale(_read<num>(PrefKeys.textScale)?.toDouble()),
+      reading: _loadReading(),
+    );
+  }
+
+  ReadingPreferences _loadReading() {
+    const defaults = ReadingPreferences();
+    final lineHeight = _read<num>(PrefKeys.lineHeight)?.toDouble();
+    return ReadingPreferences(
+      arabicFont:
+          ArabicFont.values.asNameMap()[_read<String>(PrefKeys.arabicFont)] ??
+          defaults.arabicFont,
+      lineHeight: kLineHeightSteps.contains(lineHeight)
+          ? lineHeight!
+          : defaults.lineHeight,
+      width:
+          ReadingWidth.values.asNameMap()[_read<String>(
+            PrefKeys.readingWidth,
+          )] ??
+          defaults.width,
+      focusMode: _read<bool>(PrefKeys.focusMode) ?? defaults.focusMode,
+      keepAwake: _read<bool>(PrefKeys.keepAwake) ?? defaults.keepAwake,
     );
   }
 
@@ -51,12 +72,34 @@ class SettingsRepository {
   Future<bool> saveTextScale(double scale) =>
       _prefs.setDouble(PrefKeys.textScale, scale);
 
-  /// Removes the saved theme and text size so they fall back to defaults.
+  Future<bool> saveReading(ReadingPreferences reading) async {
+    final saved = await Future.wait([
+      _prefs.setString(PrefKeys.arabicFont, reading.arabicFont.name),
+      _prefs.setDouble(PrefKeys.lineHeight, reading.lineHeight),
+      _prefs.setString(PrefKeys.readingWidth, reading.width.name),
+      _prefs.setBool(PrefKeys.focusMode, reading.focusMode),
+      _prefs.setBool(PrefKeys.keepAwake, reading.keepAwake),
+    ]);
+    return saved.every((s) => s);
+  }
+
+  /// Removes the saved theme, text size and reading options so they fall
+  /// back to defaults.
   /// The language is kept (resetting it would reopen first-run selection).
   Future<bool> resetDisplaySettings() async {
-    final theme = await _prefs.remove(PrefKeys.themeMode);
-    final scale = await _prefs.remove(PrefKeys.textScale);
-    return theme && scale;
+    final removed = await Future.wait([
+      for (final key in const [
+        PrefKeys.themeMode,
+        PrefKeys.textScale,
+        PrefKeys.arabicFont,
+        PrefKeys.lineHeight,
+        PrefKeys.readingWidth,
+        PrefKeys.focusMode,
+        PrefKeys.keepAwake,
+      ])
+        _prefs.remove(key),
+    ]);
+    return removed.every((r) => r);
   }
 
   static ThemeMode _parseThemeMode(String? value) {

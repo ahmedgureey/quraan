@@ -408,7 +408,7 @@
   "@resetSettingsTitle": {
     "description": "Title of the reset-settings confirmation dialog."
   },
-  "resetSettingsMessage": "Appearance and text size will return to their defaults. Your language stays the same.",
+  "resetSettingsMessage": "Appearance, text size and reading options will return to their defaults. Your language stays the same.",
   "@resetSettingsMessage": {
     "description": "Body of the reset-settings confirmation dialog: what is reset and that the language is kept."
   },
@@ -603,5 +603,73 @@
   "closeAction": "Close",
   "@closeAction": {
     "description": "Button that closes an information dialog."
+  },
+  "readingOptions": "Reading options",
+  "@readingOptions": {
+    "description": "Menu item on a Surah and title of the sheet with the reading controls."
+  },
+  "lineHeight": "Line spacing",
+  "@lineHeight": {
+    "description": "Reading control: height of the lines of reading text, shown as a percentage of the default."
+  },
+  "lineHeightDecrease": "Decrease line spacing",
+  "@lineHeightDecrease": {
+    "description": "Tooltip of the minus button next to the line-spacing slider."
+  },
+  "lineHeightIncrease": "Increase line spacing",
+  "@lineHeightIncrease": {
+    "description": "Tooltip of the plus button next to the line-spacing slider."
+  },
+  "readingWidth": "Text width",
+  "@readingWidth": {
+    "description": "Reading control: how wide the column of reading text may be."
+  },
+  "readingWidthNarrow": "Narrow",
+  "@readingWidthNarrow": {
+    "description": "Text width option: shorter lines."
+  },
+  "readingWidthStandard": "Standard",
+  "@readingWidthStandard": {
+    "description": "Text width option: the default."
+  },
+  "readingWidthWide": "Wide",
+  "@readingWidthWide": {
+    "description": "Text width option: longer lines."
+  },
+  "arabicFont": "Arabic font",
+  "@arabicFont": {
+    "description": "Reading control: list of fonts for Arabic text."
+  },
+  "arabicFontInfo": "Used for Arabic reading text and for the Arabic name of a Surah.",
+  "@arabicFontInfo": {
+    "description": "Under \"Arabic font\": where the chosen font appears."
+  },
+  "focusMode": "Focus mode",
+  "@focusMode": {
+    "description": "Switch in the reading controls and menu item on a Surah: hides everything not needed for reading."
+  },
+  "focusModeInfo": "Shows only the Surah. Scroll up or tap the text to see the buttons.",
+  "@focusModeInfo": {
+    "description": "Under the focus-mode switch: what it does and how to get the buttons (with the exit) back."
+  },
+  "exitFocusMode": "Exit focus mode",
+  "@exitFocusMode": {
+    "description": "Button in the focus-mode bar."
+  },
+  "keepAwake": "Keep screen on",
+  "@keepAwake": {
+    "description": "Switch in the reading controls: the screen does not turn off while a Surah is open."
+  },
+  "keepAwakeInfo": "Only while a Surah is open. Uses more battery.",
+  "@keepAwakeInfo": {
+    "description": "Under the keep-screen-on switch."
+  },
+  "keepAwakeUnavailable": "The screen cannot be kept on with this device.",
+  "@keepAwakeUnavailable": {
+    "description": "Message when keep-screen-on is chosen but the device does not support it."
+  },
+  "scrollToTop": "Back to top",
+  "@scrollToTop": {
+    "description": "Button that returns to the start of a long Surah page."
   }
 }

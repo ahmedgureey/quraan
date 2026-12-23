@@ -631,7 +631,7 @@ abstract class AppLocalizations {
   /// Body of the reset-settings confirmation dialog: what is reset and that the language is kept.
   ///
   /// In en, this message translates to:
-  /// **'Appearance and text size will return to their defaults. Your language stays the same.'**
+  /// **'Appearance, text size and reading options will return to their defaults. Your language stays the same.'**
   String get resetSettingsMessage;
 
   /// Confirm button of the reset-settings dialog.
@@ -921,6 +921,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Close'**
   String get closeAction;
+
+  /// Menu item on a Surah and title of the sheet with the reading controls.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading options'**
+  String get readingOptions;
+
+  /// Reading control: height of the lines of reading text, shown as a percentage of the default.
+  ///
+  /// In en, this message translates to:
+  /// **'Line spacing'**
+  String get lineHeight;
+
+  /// Tooltip of the minus button next to the line-spacing slider.
+  ///
+  /// In en, this message translates to:
+  /// **'Decrease line spacing'**
+  String get lineHeightDecrease;
+
+  /// Tooltip of the plus button next to the line-spacing slider.
+  ///
+  /// In en, this message translates to:
+  /// **'Increase line spacing'**
+  String get lineHeightIncrease;
+
+  /// Reading control: how wide the column of reading text may be.
+  ///
+  /// In en, this message translates to:
+  /// **'Text width'**
+  String get readingWidth;
+
+  /// Text width option: shorter lines.
+  ///
+  /// In en, this message translates to:
+  /// **'Narrow'**
+  String get readingWidthNarrow;
+
+  /// Text width option: the default.
+  ///
+  /// In en, this message translates to:
+  /// **'Standard'**
+  String get readingWidthStandard;
+
+  /// Text width option: longer lines.
+  ///
+  /// In en, this message translates to:
+  /// **'Wide'**
+  String get readingWidthWide;
+
+  /// Reading control: list of fonts for Arabic text.
+  ///
+  /// In en, this message translates to:
+  /// **'Arabic font'**
+  String get arabicFont;
+
+  /// Under "Arabic font": where the chosen font appears.
+  ///
+  /// In en, this message translates to:
+  /// **'Used for Arabic reading text and for the Arabic name of a Surah.'**
+  String get arabicFontInfo;
+
+  /// Switch in the reading controls and menu item on a Surah: hides everything not needed for reading.
+  ///
+  /// In en, this message translates to:
+  /// **'Focus mode'**
+  String get focusMode;
+
+  /// Under the focus-mode switch: what it does and how to get the buttons (with the exit) back.
+  ///
+  /// In en, this message translates to:
+  /// **'Shows only the Surah. Scroll up or tap the text to see the buttons.'**
+  String get focusModeInfo;
+
+  /// Button in the focus-mode bar.
+  ///
+  /// In en, this message translates to:
+  /// **'Exit focus mode'**
+  String get exitFocusMode;
+
+  /// Switch in the reading controls: the screen does not turn off while a Surah is open.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep screen on'**
+  String get keepAwake;
+
+  /// Under the keep-screen-on switch.
+  ///
+  /// In en, this message translates to:
+  /// **'Only while a Surah is open. Uses more battery.'**
+  String get keepAwakeInfo;
+
+  /// Message when keep-screen-on is chosen but the device does not support it.
+  ///
+  /// In en, this message translates to:
+  /// **'The screen cannot be kept on with this device.'**
+  String get keepAwakeUnavailable;
+
+  /// Button that returns to the start of a long Surah page.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to top'**
+  String get scrollToTop;
 }
 
 class _AppLocalizationsDelegate

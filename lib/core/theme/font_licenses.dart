@@ -12,5 +12,14 @@ void registerFontLicenses() {
       'Noto Sans Arabic',
       'Noto Naskh Arabic',
     ], await rootBundle.loadString('assets/fonts/licenses/Noto-OFL.txt'));
+    yield LicenseEntryWithLineBreaks(const [
+      'Amiri',
+    ], await rootBundle.loadString('assets/fonts/licenses/Amiri-OFL.txt'));
+    yield LicenseEntryWithLineBreaks(
+      const ['Scheherazade New'],
+      await rootBundle.loadString(
+        'assets/fonts/licenses/ScheherazadeNew-OFL.txt',
+      ),
+    );
   });
 }
