@@ -25,12 +25,8 @@ abstract final class AppIcons {
   static const IconData themeLight = Icons.light_mode_outlined;
   static const IconData themeDark = Icons.dark_mode_outlined;
   static const IconData textSize = Icons.format_size;
-  static const IconData textSmaller = Icons.text_decrease;
-  static const IconData textLarger = Icons.text_increase;
-  static const IconData lineHeight = Icons.format_line_spacing;
   static const IconData less = Icons.remove;
   static const IconData plus = Icons.add;
-  static const IconData font = Icons.font_download_outlined;
   static const IconData focusMode = Icons.fullscreen;
   static const IconData exitFocusMode = Icons.fullscreen_exit;
   static const IconData scrollToTop = Icons.arrow_upward;
@@ -42,11 +38,8 @@ abstract final class AppIcons {
   /// "Forward" chevron for rows; mirrors automatically in RTL.
   static const IconData chevron = Icons.chevron_right;
   static const IconData expand = Icons.expand_more;
-  static const IconData selected = Icons.check_circle;
-  static const IconData unselected = Icons.radio_button_unchecked;
   static const IconData verification = Icons.fact_check_outlined;
   static const IconData offline = Icons.cloud_off_outlined;
-  static const IconData version = Icons.tag;
 
   /// Previous / next Surah. Both mirror automatically in RTL.
   static const IconData previous = Icons.arrow_back;
@@ -66,6 +59,8 @@ abstract final class AppIcons {
   static const IconData backupSave = Icons.download_outlined;
   static const IconData backupOpen = Icons.folder_open_outlined;
   static const IconData copy = Icons.copy_outlined;
+  static const IconData chat = Icons.chat_outlined;
+  static const IconData email = Icons.mail_outlined;
   static const IconData delete = Icons.delete_outline;
   static const IconData more = Icons.more_vert;
   static const IconData warning = Icons.warning_amber_outlined;

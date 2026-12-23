@@ -103,7 +103,7 @@ abstract class AppLocalizations {
   /// Temporary app name (decision D-01 pending).
   ///
   /// In en, this message translates to:
-  /// **'Hanuunka Quraanka'**
+  /// **'Hanunka Quranka'**
   String get appTitle;
 
   /// Generic loading label.
@@ -163,7 +163,7 @@ abstract class AppLocalizations {
   /// Theme option following the device.
   ///
   /// In en, this message translates to:
-  /// **'System default'**
+  /// **'System'**
   String get themeSystem;
 
   /// Light theme option.
@@ -325,7 +325,7 @@ abstract class AppLocalizations {
   /// Preview sentence under the text-size control.
   ///
   /// In en, this message translates to:
-  /// **'This is how reading text will look.'**
+  /// **'Reading text looks like this.'**
   String get textSizePreview;
 
   /// Splash subtitle under the app name.
@@ -388,18 +388,6 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{1 result} other{{count} results}}'**
   String searchResultsCount(int count);
 
-  /// Settings group: reading preferences.
-  ///
-  /// In en, this message translates to:
-  /// **'Reading'**
-  String get settingsReading;
-
-  /// Settings group: app information.
-  ///
-  /// In en, this message translates to:
-  /// **'App information'**
-  String get settingsAppInfo;
-
   /// Settings row: Tafsir sources.
   ///
   /// In en, this message translates to:
@@ -421,7 +409,7 @@ abstract class AppLocalizations {
   /// About: purpose text.
   ///
   /// In en, this message translates to:
-  /// **'Hanuunka Quraanka helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.'**
+  /// **'Hanunka Quranka helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.'**
   String get aboutPurposeBody;
 
   /// About: heading for the three sections.
@@ -910,12 +898,6 @@ abstract class AppLocalizations {
   /// **'Arabic font'**
   String get arabicFont;
 
-  /// Under "Arabic font": where the chosen font appears.
-  ///
-  /// In en, this message translates to:
-  /// **'Used for Arabic reading text and for the Arabic name of a Surah.'**
-  String get arabicFontInfo;
-
   /// Switch in the reading controls and menu item on a Surah: hides everything not needed for reading.
   ///
   /// In en, this message translates to:
@@ -1239,6 +1221,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The text could not be copied.'**
   String get copyFailed;
+
+  /// Settings group: how to reach the owner.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact'**
+  String get contactTitle;
+
+  /// Label of the WhatsApp number.
+  ///
+  /// In en, this message translates to:
+  /// **'WhatsApp'**
+  String get contactWhatsApp;
+
+  /// Label of the email address.
+  ///
+  /// In en, this message translates to:
+  /// **'Email'**
+  String get contactEmail;
+
+  /// Message when WhatsApp or an email app is missing and the number or address went to the clipboard.
+  ///
+  /// In en, this message translates to:
+  /// **'It could not be opened here, so it was copied.'**
+  String get contactCopied;
 }
 
 class _AppLocalizationsDelegate

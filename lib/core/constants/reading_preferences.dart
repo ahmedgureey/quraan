@@ -23,9 +23,9 @@ enum ArabicFont {
   /// Evens out how large the letters look at the same nominal size.
   final double sizeFactor;
 
-  /// Neutral words with vowel marks that show each font's character. Not a
-  /// verse: "Arabic calligraphy".
-  static const String sample = 'الخَطُّ العَرَبِيُّ';
+  /// A neutral word with vowel marks that shows each font's character. Not a
+  /// verse: "calligraphy".
+  static const String sample = 'الخَطُّ';
 }
 
 /// How Surah content is shown while reading (Phase 25). The text size is

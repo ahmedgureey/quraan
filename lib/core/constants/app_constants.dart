@@ -60,3 +60,11 @@ abstract final class PrefKeys {
   /// the copy that is kept of it (Phase 27).
   static const String recoveryPrefix = 'recovery.v1.';
 }
+
+/// How readers reach the owner. Shown in Settings; the app itself never sends
+/// anything.
+const String kContactWhatsApp = '0612341376';
+
+/// The same number as WhatsApp needs it: Somalia (252), without the first 0.
+const String kContactWhatsAppInternational = '252612341376';
+const String kContactEmail = 'ahmedgureey2018@gmail.com';

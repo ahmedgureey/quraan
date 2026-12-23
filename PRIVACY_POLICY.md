@@ -1,4 +1,4 @@
-# Privacy Policy: Hanuunka Quraanka
+# Privacy Policy: Hanunka Quranka
 
 Last updated: 2026-12-23. This policy describes the app as built and inspected in Phase 21 (see PRIVACY_AUDIT_REPORT.md), with "Continue reading", teaching search and the personal features of Phase 24 and the reading options of Phase 25 and the backup file of Phase 27 added afterwards. It is not legal advice. The owner should have it reviewed before publishing it in an app store.
 
@@ -48,6 +48,7 @@ The **Backup and restore** screen opens from My library when the app finds saved
 - **Share Surah** happens only when you choose it: the app hands the text you selected (never your notes) to your device's own share screen, and you pick the app that receives it. That app's privacy policy then applies. Where no share screen exists, the text is copied to the clipboard.
 
 - The Android and iOS apps contain no code that sends data over the internet. The release Android app does not request internet access.
+- **Settings → Contact** shows the owner's WhatsApp number and email. A tap opens WhatsApp or your email app, where you write and send the message yourself; that app's privacy policy then applies. If there is no such app, the number or address is copied to your clipboard. This app sends nothing.
 - There is no analytics, advertising, tracking, crash reporting or other third-party service in the app.
 - All Surah content, fonts and text are included in the app.
 
@@ -64,7 +65,7 @@ The app requests **no** device permissions: no camera, microphone, location, con
 - **My library** lets you remove a favorite or bookmark and clear the recently viewed list. A note is deleted from its own screen.
 - **My library → Backup and restore** (shown only if there is data that could not be read) lets you copy or delete that data. "Replace my data" there deletes your present data and puts a backup in its place.
 - To remove everything:
-  - **Android:** Settings → Apps → Hanuunka Quraanka → Storage → Clear storage, or uninstall the app.
+  - **Android:** Settings → Apps → Hanunka Quranka → Storage → Clear storage, or uninstall the app.
   - **iOS:** delete the app.
 
 ## Changes

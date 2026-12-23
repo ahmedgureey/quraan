@@ -93,7 +93,7 @@ void main() {
     await open(t, more: mine);
     await tap(t, 'backup-save');
     expect(find.text('Backup saved.'), findsOneWidget);
-    expect(files.name, matches(r'^hanuunka-quraanka-\d{4}-\d\d-\d\d\.json$'));
+    expect(files.name, matches(r'^hanunka-quranka-\d{4}-\d\d-\d\d\.json$'));
     final b = UserBackup.decode(files.saved!);
     expect(b.data.notes, {2: 'mine'});
     expect(b.data.favorites, [5]);

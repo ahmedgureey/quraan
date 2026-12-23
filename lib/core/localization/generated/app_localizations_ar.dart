@@ -41,7 +41,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get settingsTheme => 'المظهر';
 
   @override
-  String get themeSystem => 'حسب النظام';
+  String get themeSystem => 'النظام';
 
   @override
   String get themeLight => 'فاتح';
@@ -198,12 +198,6 @@ class AppLocalizationsAr extends AppLocalizations {
     );
     return '$_temp0';
   }
-
-  @override
-  String get settingsReading => 'القراءة';
-
-  @override
-  String get settingsAppInfo => 'معلومات التطبيق';
 
   @override
   String get settingsSources => 'مصادر التفسير';
@@ -480,9 +474,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get arabicFont => 'الخط العربي';
 
   @override
-  String get arabicFontInfo => 'يُستخدم لنص القراءة في السورة.';
-
-  @override
   String get focusMode => 'وضع التركيز';
 
   @override
@@ -692,4 +683,16 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get copyFailed => 'تعذّر نسخ النص.';
+
+  @override
+  String get contactTitle => 'تواصل معنا';
+
+  @override
+  String get contactWhatsApp => 'واتساب';
+
+  @override
+  String get contactEmail => 'البريد الإلكتروني';
+
+  @override
+  String get contactCopied => 'تعذّر فتحه هنا، فتم نسخه.';
 }

@@ -10,7 +10,7 @@ class AppLocalizationsSo extends AppLocalizations {
   AppLocalizationsSo([String locale = 'so']) : super(locale);
 
   @override
-  String get appTitle => 'Hanuunka Quraanka';
+  String get appTitle => 'Hanunka Quranka';
 
   @override
   String get loading => 'Waa la soo rarayaa…';
@@ -41,7 +41,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get settingsTheme => 'Muuqaalka';
 
   @override
-  String get themeSystem => 'Sida nidaamka';
+  String get themeSystem => 'Nidaamka';
 
   @override
   String get themeLight => 'Iftiin';
@@ -146,7 +146,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get textSizeIncrease => 'Weynee qoraalka';
 
   @override
-  String get textSizePreview => 'Sidan ayuu u muuqan doonaa qoraalka akhriska.';
+  String get textSizePreview => 'Qoraalku sidan ayuu u ekaanayaa.';
 
   @override
   String get splashTagline => 'Casharrada muhiimka ah ee 114-ka suuradood';
@@ -191,12 +191,6 @@ class AppLocalizationsSo extends AppLocalizations {
   }
 
   @override
-  String get settingsReading => 'Akhriska';
-
-  @override
-  String get settingsAppInfo => 'Macluumaadka app-ka';
-
-  @override
   String get settingsSources => 'Tixraacyada tafsiirka';
 
   @override
@@ -207,7 +201,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get aboutPurposeBody =>
-      'Hanuunka Quraanka wuxuu kaa caawinayaa inaad fahanto casharrada ugu muhiimsan ee mid kasta oo ka mid ah 114-ka suuradood ee Qur\'aanka Kariimka ah, si kooban oo cad, Af-Soomaali, Carabi iyo Ingiriis.';
+      'Hanunka Quranka wuxuu kaa caawinayaa inaad fahanto casharrada ugu muhiimsan ee mid kasta oo ka mid ah 114-ka suuradood ee Qur\'aanka Kariimka ah, si kooban oo cad, Af-Soomaali, Carabi iyo Ingiriis.';
 
   @override
   String get aboutSectionsTitle => 'Waxa suurad kastaa ka kooban tahay';
@@ -481,10 +475,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get arabicFont => 'Farta Carabiga';
 
   @override
-  String get arabicFontInfo =>
-      'Waxaa loo isticmaalaa qoraalka Carabiga ee la akhriyo iyo magaca Carabiga ee suuradda.';
-
-  @override
   String get focusMode => 'Habka diiradda';
 
   @override
@@ -690,4 +680,17 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get copyFailed => 'Qoraalka lama koobi garayn karin.';
+
+  @override
+  String get contactTitle => 'Nala soo xiriir';
+
+  @override
+  String get contactWhatsApp => 'WhatsApp';
+
+  @override
+  String get contactEmail => 'Iimayl';
+
+  @override
+  String get contactCopied =>
+      'Halkan lagama furi karo, markaa waa la koobi gareeyay.';
 }

@@ -47,6 +47,7 @@ final class UserBackup {
     required this.lastRead,
   });
 
+  // Keeps the app's first name, so files saved before the change still open.
   static const String format = 'hanuunka-quraanka-backup';
   static const int version = 1;
 
@@ -62,7 +63,7 @@ final class UserBackup {
       '${'${d.year}'.padLeft(4, '0')}-${'${d.month}'.padLeft(2, '0')}-'
       '${'${d.day}'.padLeft(2, '0')}';
 
-  String get fileName => 'hanuunka-quraanka-$date.json';
+  String get fileName => 'hanunka-quranka-$date.json';
 
   String encode() {
     final body = _encodeData();

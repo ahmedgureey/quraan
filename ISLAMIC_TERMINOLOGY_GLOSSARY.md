@@ -1,4 +1,4 @@
-# ISLAMIC_TERMINOLOGY_GLOSSARY — Hanuunka Quraanka
+# ISLAMIC_TERMINOLOGY_GLOSSARY — Hanunka Quranka
 
 Status: **DRAFT — not approved.** Every Somali rendering and every working definition below must be reviewed by the scholar and by a native Somali language reviewer before the pilot (TAFSIR_SOURCES.md TS-3). Until approved, content authors use these terms provisionally and flag doubts in their notes.
 

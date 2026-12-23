@@ -284,7 +284,7 @@ void main() {
     handle.dispose();
   });
 
-  testWidgets('Settings: radio options, labelled slider, single title', (
+  testWidgets('Settings: radio options, labelled value, single title', (
     t,
   ) async {
     final handle = t.ensureSemantics();
@@ -314,10 +314,11 @@ void main() {
         hasFocusAction: true,
       ),
     );
-    // Read as "Text size, 100%, slider".
-    final slider = t.getSemantics(find.bySemanticsLabel('Text size'));
-    expect(slider.getSemanticsData().flagsCollection.isSlider, isTrue);
-    expect(slider.value, '100%');
+    // Read as "Text size, 100%", and again after a button changes it.
+    expect(
+      t.getSemantics(find.bySemanticsLabel('Text size')),
+      isSemantics(value: '100%', isLiveRegion: true),
+    );
     // One header node for the screen title (AppBar adds it).
     expect(find.bySemanticsLabel('Settings').evaluate().length, 1);
     expect(

@@ -296,7 +296,7 @@ void main() {
       expect(reading(t), const ReadingPreferences());
     });
 
-    testWidgets('semantics: labelled slider and radio options', (t) async {
+    testWidgets('semantics: labelled value and radio options', (t) async {
       final handle = t.ensureSemantics();
       await launchApp(t, prefs: prefs('en', {PrefKeys.focusMode: true}));
       await openSettings(t);
@@ -306,14 +306,10 @@ void main() {
         150,
         scrollable: list,
       );
-      final slider = t.getSemantics(
-        find.descendant(
-          of: find.byType(SliderTheme),
-          matching: find.bySemanticsLabel('Line spacing'),
-        ),
+      expect(
+        t.getSemantics(find.bySemanticsLabel('Line spacing')),
+        isSemantics(value: '100%', isLiveRegion: true),
       );
-      expect(slider.getSemanticsData().flagsCollection.isSlider, isTrue);
-      expect(slider.value, '100%');
       await t.scrollUntilVisible(
         key('arabic-font-amiri'),
         150,

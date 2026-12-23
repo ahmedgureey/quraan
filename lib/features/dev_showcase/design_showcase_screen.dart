@@ -9,7 +9,7 @@ import '../../core/widgets/app_buttons.dart';
 import '../../core/widgets/app_dialog.dart';
 import '../../core/widgets/app_search_field.dart';
 import '../../core/widgets/app_top_bar.dart';
-import '../../core/widgets/language_option_tile.dart';
+import '../../core/widgets/language_selector.dart';
 import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/reading_block.dart';
 import '../../core/widgets/reference_label.dart';
@@ -289,20 +289,9 @@ class _ShowcaseBodyState extends State<_ShowcaseBody> {
         ),
         _Group(
           'Language options',
-          child: Column(
-            children: [
-              for (final l in AppLanguage.values)
-                Padding(
-                  padding: const EdgeInsetsDirectional.only(
-                    bottom: AppSpacing.xs,
-                  ),
-                  child: LanguageOptionTile(
-                    language: l,
-                    selected: _languageChoice == l,
-                    onTap: () => setState(() => _languageChoice = l),
-                  ),
-                ),
-            ],
+          child: LanguageSelector(
+            value: _languageChoice,
+            onChanged: (l) => setState(() => _languageChoice = l),
           ),
         ),
         _Group(

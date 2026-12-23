@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Hanuunka Quraanka';
+  String get appTitle => 'Hanunka Quranka';
 
   @override
   String get loading => 'Loading…';
@@ -41,7 +41,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsTheme => 'Appearance';
 
   @override
-  String get themeSystem => 'System default';
+  String get themeSystem => 'System';
 
   @override
   String get themeLight => 'Light';
@@ -146,7 +146,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get textSizeIncrease => 'Increase text size';
 
   @override
-  String get textSizePreview => 'This is how reading text will look.';
+  String get textSizePreview => 'Reading text looks like this.';
 
   @override
   String get splashTagline => 'Key teachings of the 114 Surahs';
@@ -192,12 +192,6 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get settingsReading => 'Reading';
-
-  @override
-  String get settingsAppInfo => 'App information';
-
-  @override
   String get settingsSources => 'Tafsir sources';
 
   @override
@@ -208,7 +202,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutPurposeBody =>
-      'Hanuunka Quraanka helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.';
+      'Hanunka Quranka helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.';
 
   @override
   String get aboutSectionsTitle => 'What each Surah contains';
@@ -478,10 +472,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get arabicFont => 'Arabic font';
 
   @override
-  String get arabicFontInfo =>
-      'Used for Arabic reading text and for the Arabic name of a Surah.';
-
-  @override
   String get focusMode => 'Focus mode';
 
   @override
@@ -688,4 +678,16 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get copyFailed => 'The text could not be copied.';
+
+  @override
+  String get contactTitle => 'Contact';
+
+  @override
+  String get contactWhatsApp => 'WhatsApp';
+
+  @override
+  String get contactEmail => 'Email';
+
+  @override
+  String get contactCopied => 'It could not be opened here, so it was copied.';
 }

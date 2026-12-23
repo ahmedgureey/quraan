@@ -17,8 +17,8 @@ class SettingsGroupLabel extends StatelessWidget {
     child: Padding(
       padding: const EdgeInsetsDirectional.only(
         start: AppSpacing.xxs,
-        top: AppSpacing.lg,
-        bottom: AppSpacing.xs,
+        top: AppSpacing.xs,
+        bottom: AppSpacing.xxs,
       ),
       child: Text(
         text,
@@ -66,16 +66,18 @@ class SettingsRow extends StatelessWidget {
         child: InkWell(
           onTap: onTap,
           child: ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: 56),
+            constraints: const BoxConstraints(
+              minHeight: AppLayout.minTouchTarget,
+            ),
             child: Padding(
               padding: const EdgeInsetsDirectional.symmetric(
-                horizontal: AppSpacing.md,
-                vertical: AppSpacing.sm,
+                horizontal: AppSpacing.sm,
+                vertical: AppSpacing.xxs,
               ),
               child: Row(
                 children: [
                   IconTile(icon, enabled: enabled),
-                  const SizedBox(width: AppSpacing.md),
+                  const SizedBox(width: AppSpacing.sm),
                   Expanded(
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
@@ -89,7 +91,6 @@ class SettingsRow extends StatelessWidget {
                           ),
                         ),
                         if (value != null) ...[
-                          const SizedBox(height: AppSpacing.xxs),
                           Text(value!, style: type.supporting),
                         ],
                       ],

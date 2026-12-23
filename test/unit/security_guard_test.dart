@@ -40,6 +40,18 @@ void main() {
       expect(manifest.contains('android:scheme'), isFalse);
     });
 
+    test('contact opens WhatsApp or email only, never a web page', () {
+      for (final path in [
+        'android/app/src/main/kotlin/com/example/hanuunkaquraanka/'
+            'MainActivity.kt',
+        'ios/Runner/AppDelegate.swift',
+      ]) {
+        final code = read(path);
+        expect(code, contains('whatsapp://send'), reason: path);
+        expect(code.contains('http'), isFalse, reason: path);
+      }
+    });
+
     test('the backup file is chosen in the system file screen', () {
       final activity = read(
         'android/app/src/main/kotlin/com/example/hanuunkaquraanka/'

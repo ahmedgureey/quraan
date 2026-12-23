@@ -2,14 +2,12 @@ import 'package:flutter/material.dart';
 
 import '../constants/app_constants.dart';
 import '../localization/generated/app_localizations.dart';
-import '../theme/app_icons.dart';
 import '../theme/app_spacing.dart';
 import '../theme/app_theme.dart';
 import 'reading_text_scale.dart';
-import 'stepped_slider.dart';
+import 'stepped_control.dart';
 
-/// Discrete text-size control: smaller/larger buttons, a stepped slider and a
-/// live preview sentence rendered at the chosen size.
+/// Text size in fixed steps, and a live preview sentence at the chosen size.
 class TextSizeControl extends StatelessWidget {
   const TextSizeControl({
     super.key,
@@ -34,21 +32,21 @@ class TextSizeControl extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        SteppedSlider(
+        SteppedControl(
           keyPrefix: 'text-size',
           steps: steps,
           value: value,
           onChanged: onChanged,
           label: l10n.settingsTextSize,
-          decreaseIcon: AppIcons.textSmaller,
           decreaseLabel: l10n.textSizeDecrease,
-          increaseIcon: AppIcons.textLarger,
           increaseLabel: l10n.textSizeIncrease,
         ),
         if (showPreview)
           Padding(
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: AppSpacing.sm,
+            padding: const EdgeInsetsDirectional.only(
+              start: AppSpacing.md,
+              end: AppSpacing.md,
+              bottom: AppSpacing.xs,
             ),
             // Rendered at the chosen reading size, like Surah Details
             // content. Own node, so it is read here and not before the

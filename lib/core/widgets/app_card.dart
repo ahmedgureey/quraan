@@ -45,7 +45,7 @@ class RowGroup extends StatelessWidget {
           if (i > 0)
             const Divider(
               height: AppBorderWidth.hairline,
-              indent: AppSpacing.md + AppLayout.iconTileSize + AppSpacing.md,
+              indent: AppSpacing.sm + AppLayout.iconTileSize + AppSpacing.sm,
             ),
           child,
         ],

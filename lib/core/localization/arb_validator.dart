@@ -40,7 +40,12 @@ final class ArbValidator {
     this.templateLocale = 'en',
     this.allowedIdentical = const {
       // Proper names / terms written the same way in Somali.
-      'so': {'appTitle', 'revelationMakki', 'revelationMadani'},
+      'so': {
+        'appTitle',
+        'contactWhatsApp',
+        'revelationMakki',
+        'revelationMadani',
+      },
     },
   });
 

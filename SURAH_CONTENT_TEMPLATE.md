@@ -1,4 +1,4 @@
-# SURAH_CONTENT_TEMPLATE — Hanuunka Quraanka
+# SURAH_CONTENT_TEMPLATE — Hanunka Quranka
 
 The machine-readable template is [SURAH_CONTENT_TEMPLATE.json](SURAH_CONTENT_TEMPLATE.json). It follows schema v1 (DATA_MODEL.md §5), parses with the app's models, and passes development validation once a real Surah slot is filled in (tested in `test/data/content_template_test.dart`). It contains **placeholders only**: no religious content, no edition details and no review record.
 

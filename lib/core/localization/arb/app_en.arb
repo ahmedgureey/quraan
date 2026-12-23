@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "Hanuunka Quraanka",
+  "appTitle": "Hanunka Quranka",
   "@appTitle": {
     "description": "Temporary app name (decision D-01 pending)."
   },
@@ -40,7 +40,7 @@
   "@settingsTheme": {
     "description": "Settings group: theme mode."
   },
-  "themeSystem": "System default",
+  "themeSystem": "System",
   "@themeSystem": {
     "description": "Theme option following the device."
   },
@@ -176,7 +176,7 @@
   "@textSizeIncrease": {
     "description": "Tooltip: increase text size."
   },
-  "textSizePreview": "This is how reading text will look.",
+  "textSizePreview": "Reading text looks like this.",
   "@textSizePreview": {
     "description": "Preview sentence under the text-size control."
   },
@@ -230,14 +230,6 @@
       }
     }
   },
-  "settingsReading": "Reading",
-  "@settingsReading": {
-    "description": "Settings group: reading preferences."
-  },
-  "settingsAppInfo": "App information",
-  "@settingsAppInfo": {
-    "description": "Settings group: app information."
-  },
   "settingsSources": "Tafsir sources",
   "@settingsSources": {
     "description": "Settings row: Tafsir sources."
@@ -250,7 +242,7 @@
   "@aboutPurposeTitle": {
     "description": "About: heading."
   },
-  "aboutPurposeBody": "Hanuunka Quraanka helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.",
+  "aboutPurposeBody": "Hanunka Quranka helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.",
   "@aboutPurposeBody": {
     "description": "About: purpose text."
   },
@@ -591,10 +583,6 @@
   "@arabicFont": {
     "description": "Reading control: list of fonts for Arabic text."
   },
-  "arabicFontInfo": "Used for Arabic reading text and for the Arabic name of a Surah.",
-  "@arabicFontInfo": {
-    "description": "Under \"Arabic font\": where the chosen font appears."
-  },
   "focusMode": "Focus mode",
   "@focusMode": {
     "description": "Switch in the reading controls and menu item on a Surah: hides everything not needed for reading."
@@ -830,5 +818,21 @@
   "copyFailed": "The text could not be copied.",
   "@copyFailed": {
     "description": "Message when copying failed."
+  },
+  "contactTitle": "Contact",
+  "@contactTitle": {
+    "description": "Settings group: how to reach the owner."
+  },
+  "contactWhatsApp": "WhatsApp",
+  "@contactWhatsApp": {
+    "description": "Label of the WhatsApp number."
+  },
+  "contactEmail": "Email",
+  "@contactEmail": {
+    "description": "Label of the email address."
+  },
+  "contactCopied": "It could not be opened here, so it was copied.",
+  "@contactCopied": {
+    "description": "Message when WhatsApp or an email app is missing and the number or address went to the clipboard."
   }
 }

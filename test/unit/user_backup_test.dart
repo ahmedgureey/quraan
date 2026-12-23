@@ -94,7 +94,7 @@ void main() {
       same(UserBackup.decode(bytes));
       same(UserBackup.decode([0xEF, 0xBB, 0xBF, ...bytes]));
       same(UserBackup.decode(utf8.encode(jsonEncode(fileJson())))); // re-spaced
-      expect(backup().fileName, matches(r'^hanuunka-quraanka-2026-12-2\d'));
+      expect(backup().fileName, matches(r'^hanunka-quranka-2026-12-2\d'));
     });
 
     test('a file with options that were removed since still opens', () {

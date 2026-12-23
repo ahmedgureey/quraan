@@ -1,11 +1,11 @@
-# REQUIREMENTS — Hanuunka Quraanka
+# REQUIREMENTS — Hanunka Quranka
 
 > Status: **Phase 1 draft — awaiting owner approval.**
 > Last updated: 2026-12-01
 
 ## 1. Purpose
 
-Hanuunka Quraanka ("Guidance of the Quran") is an offline mobile app for Android and iOS. It helps users understand the key teachings of all 114 Surahs of the Holy Quran. For each Surah it shows:
+Hanunka Quranka ("Guidance of the Quran") is an offline mobile app for Android and iOS. It helps users understand the key teachings of all 114 Surahs of the Holy Quran. For each Surah it shows:
 
 1. **General Overview**: the Surah's main subject and teachings.
 2. **Commands**: up to 10 of the most important commands and guidance.
@@ -146,7 +146,7 @@ The product is accepted for release when **all** of these are true and have been
 
 ## 7. Assumptions
 
-- A-01 The app's display name is "Hanuunka Quraanka" (from the folder name). The final name per language is decision D-01.
+- A-01 The app's display name is "Hanunka Quranka" (chosen by the owner, 2026-12-23). The final name per language is decision D-01.
 - A-02 Arabic is the **master language** for content drafting because all four Tafsir sources are Arabic. Somali and English are translations reviewed against the Arabic (decision D-06).
 - A-03 Qualified reviewers (Tafsir knowledge, and bilingual for Somali/English) will be available. The app cannot release without them.
 - A-04 The owner can obtain the Tafsir sources in specific identifiable editions, so references can include edition, volume and page.
@@ -157,7 +157,7 @@ The product is accepted for release when **all** of these are true and have been
 
 | ID | Decision | Recommendation |
 |----|----------|----------------|
-| D-01 | Final app name per language and store listing | "Hanuunka Quraanka" for all, with localized subtitle |
+| D-01 | Final app name per language and store listing | "Hanunka Quranka" for all, with localized subtitle |
 | D-02 | Remove the unused `web/` and `windows/` platform folders | Remove in Phase 2 (reduces maintenance; out of scope) |
 | D-03 | Strip `INTERNET` permission from the release manifest | Yes. Debug keeps it (Flutter tooling needs it). |
 | D-04 | Android minSdk | Keep the Flutter default (currently 21+ / per Flutter 3.47) unless device data suggests otherwise |

@@ -38,6 +38,27 @@ class MainActivity : FlutterActivity() {
                     }
                 }
             }
+        // Counterpart of lib/data/services/contact_service.dart. Only these two
+        // kinds of address can be opened, never a web page.
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "hanuunkaquraanka/contact")
+            .setMethodCallHandler { call, result ->
+                val to = call.arguments as? String ?: ""
+                val intents = when (call.method) {
+                    "whatsapp" -> listOf(
+                        Intent(Intent.ACTION_VIEW, Uri.parse("whatsapp://send?phone=" + Uri.encode(to))),
+                    )
+                    "email" -> {
+                        val mail = Intent(Intent.ACTION_SENDTO, Uri.fromParts("mailto", to, null))
+                        listOf(Intent(mail).setPackage("com.google.android.gm"), mail)
+                    }
+                    else -> emptyList()
+                }
+                when {
+                    intents.isEmpty() -> result.notImplemented()
+                    intents.any(::opens) -> result.success(null)
+                    else -> result.error("no_app", null, null)
+                }
+            }
         // Counterpart of lib/data/services/backup_file_service.dart. The
         // system's file screen gives access to the one file the reader picks,
         // so no storage permission is needed.
@@ -69,6 +90,14 @@ class MainActivity : FlutterActivity() {
                 }
             }
     }
+
+    private fun opens(intent: Intent): Boolean =
+        try {
+            startActivity(intent)
+            true
+        } catch (e: RuntimeException) {
+            false // no such app on this device
+        }
 
     private fun pickBackup(intent: Intent, code: Int, result: MethodChannel.Result) {
         intent.addCategory(Intent.CATEGORY_OPENABLE).putExtra(Intent.EXTRA_LOCAL_ONLY, true)

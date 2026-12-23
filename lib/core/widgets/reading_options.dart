@@ -2,13 +2,11 @@ import 'package:flutter/material.dart';
 
 import '../constants/reading_preferences.dart';
 import '../localization/generated/app_localizations.dart';
-import '../theme/app_icons.dart';
 import '../theme/app_spacing.dart';
 import '../theme/app_theme.dart';
 import 'app_card.dart';
-import 'choice_row.dart';
-import 'settings_row.dart';
-import 'stepped_slider.dart';
+import 'choice_segments.dart';
+import 'stepped_control.dart';
 import 'text_size_control.dart';
 
 /// Every reading control, used in Settings and in the reading options sheet
@@ -32,116 +30,85 @@ class ReadingOptions extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final colors = context.colors;
     final p = preferences;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        _Group(
-          children: [
-            SettingsRow(
-              icon: AppIcons.textSize,
-              title: l10n.settingsTextSize,
-              value: SteppedSlider.percent(textScale),
+    return AppCard(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          TextSizeControl(
+            value: textScale,
+            onChanged: onTextScale,
+            showPreview: showPreview,
+          ),
+          const _Line(),
+          SteppedControl(
+            keyPrefix: 'line-height',
+            steps: kLineHeightSteps,
+            value: p.lineHeight,
+            onChanged: (v) => onChanged(p.copyWith(lineHeight: v)),
+            label: l10n.lineHeight,
+            decreaseLabel: l10n.lineHeightDecrease,
+            increaseLabel: l10n.lineHeightIncrease,
+          ),
+          const _Line(),
+          Padding(
+            padding: const EdgeInsetsDirectional.fromSTEB(
+              AppSpacing.md,
+              AppSpacing.xs,
+              AppSpacing.md,
+              0,
             ),
-            TextSizeControl(
-              value: textScale,
-              onChanged: onTextScale,
-              showPreview: showPreview,
+            child: MergeSemantics(
+              child: Wrap(
+                spacing: AppSpacing.xs,
+                crossAxisAlignment: WrapCrossAlignment.center,
+                children: [
+                  Text(l10n.arabicFont, style: context.typography.rowTitle),
+                  // The chosen font by name; the options show how it looks.
+                  Text(
+                    p.arabicFont.displayName,
+                    style: context.typography.supporting,
+                  ),
+                ],
+              ),
             ),
-          ],
-        ),
-        const SizedBox(height: AppSpacing.sm),
-        _Group(
-          children: [
-            SettingsRow(
-              key: const ValueKey('line-height-value'),
-              icon: AppIcons.lineHeight,
-              title: l10n.lineHeight,
-              value: SteppedSlider.percent(p.lineHeight),
-            ),
-            SteppedSlider(
-              keyPrefix: 'line-height',
-              steps: kLineHeightSteps,
-              value: p.lineHeight,
-              onChanged: (v) => onChanged(p.copyWith(lineHeight: v)),
-              label: l10n.lineHeight,
-              decreaseIcon: AppIcons.less,
-              decreaseLabel: l10n.lineHeightDecrease,
-              increaseIcon: AppIcons.plus,
-              increaseLabel: l10n.lineHeightIncrease,
-            ),
-          ],
-        ),
-        const SizedBox(height: AppSpacing.sm),
-        _Group(
-          children: [
-            SettingsRow(
-              icon: AppIcons.font,
-              title: l10n.arabicFont,
-              value: l10n.arabicFontInfo,
-            ),
-            for (final font in ArabicFont.values)
-              ChoiceRow(
-                key: ValueKey('arabic-font-${font.name}'),
-                label: font.displayName,
-                selected: p.arabicFont == font,
-                onTap: () => onChanged(p.copyWith(arabicFont: font)),
-                // Only a picture of the font; the name above identifies it.
-                detail: ExcludeSemantics(
-                  child: Padding(
-                    padding: const EdgeInsetsDirectional.only(
-                      top: AppSpacing.xs,
-                    ),
-                    child: Text(
+          ),
+          Padding(
+            padding: const EdgeInsetsDirectional.all(AppSpacing.xxs),
+            child: ChoiceSegments(
+              minSegmentWidth: 64,
+              segments: [
+                for (final font in ArabicFont.values)
+                  ChoiceSegment(
+                    key: ValueKey('arabic-font-${font.name}'),
+                    selected: p.arabicFont == font,
+                    onTap: () => onChanged(p.copyWith(arabicFont: font)),
+                    semanticLabel: font.displayName,
+                    label: (style) => Text(
                       ArabicFont.sample,
                       textDirection: TextDirection.rtl,
                       style: context.typography
                           .forReading(font, 1)
                           .surahNameArabic
-                          .copyWith(
-                            color: p.arabicFont == font
-                                ? colors.onSelected
-                                : null,
-                          ),
+                          .copyWith(color: style.color),
                     ),
                   ),
-                ),
-              ),
-          ],
-        ),
-      ],
+              ],
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
 
-/// One setting with its control, on a card.
-class _Group extends StatelessWidget {
-  const _Group({required this.children});
-
-  final List<Widget> children;
+class _Line extends StatelessWidget {
+  const _Line();
 
   @override
-  Widget build(BuildContext context) => AppCard(
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        // The row's own padding meets the card edge; the control below it
-        // keeps a little distance.
-        children.first,
-        Padding(
-          padding: const EdgeInsetsDirectional.fromSTEB(
-            AppSpacing.xxs,
-            0,
-            AppSpacing.xxs,
-            AppSpacing.xs,
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: children.sublist(1),
-          ),
-        ),
-      ],
-    ),
+  Widget build(BuildContext context) => const Divider(
+    height: AppBorderWidth.hairline,
+    indent: AppSpacing.md,
+    endIndent: AppSpacing.md,
   );
 }

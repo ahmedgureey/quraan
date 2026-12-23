@@ -190,8 +190,11 @@ void main() {
 
     testWidgets('version row shows the app version', (tester) async {
       await openSettings(tester);
-      await tester.scrollUntilVisible(find.text('Version'), 200);
-      expect(find.text('$kAppVersion ($kAppBuildNumber)'), findsOneWidget);
+      await tester.scrollUntilVisible(find.textContaining('Version'), 200);
+      expect(
+        find.text('Version $kAppVersion ($kAppBuildNumber)'),
+        findsOneWidget,
+      );
     });
   });
 

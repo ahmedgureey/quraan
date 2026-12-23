@@ -1,4 +1,4 @@
-# ROADMAP — Hanuunka Quraanka
+# ROADMAP — Hanunka Quranka
 
 > Status (2026-12-02): **Phases 1–6 approved. Phase 7 (Multilingual System & Arabic RTL) implemented, awaiting approval for Phase 8.** On-device checks are still pending (no emulator or device).
 > Phase numbering is set by the owner's phase briefs and now supersedes the original plan: P3 design system, P4 screens (sample data), P5 offline data layer, P6 complete 114-Surah index. Announced next: P7 full localization; advanced search is planned as P15. The original "Quality / Release" phases below keep their content and will be renumbered when the owner schedules them.

@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/widgets/brand_mark.dart';
-import 'package:hanuunkaquraanka/core/widgets/language_option_tile.dart';
+import 'package:hanuunkaquraanka/core/widgets/language_selector.dart';
 import 'package:hanuunkaquraanka/features/splash/splash_screen.dart';
 
 import '../helpers/test_app.dart';
@@ -16,9 +16,9 @@ void main() {
     expect(find.byType(SplashScreen), findsOneWidget);
     expect(find.byType(BrandMark), findsOneWidget);
     expect(find.byType(Text), findsNWidgets(2));
-    expect(find.text('Hanuunka Quraanka'), findsOneWidget);
+    expect(find.text('Hanunka Quranka'), findsOneWidget);
     expect(find.text('Key teachings of the 114 Surahs'), findsOneWidget);
-    expect(find.byType(LanguageOptionTile), findsNothing);
+    expect(find.byType(LanguageSelector), findsNothing);
     expect(find.bySubtype<ButtonStyleButton>(), findsNothing);
 
     await tester.pump(SplashScreen.firstRunTime);

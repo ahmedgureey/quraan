@@ -1,4 +1,4 @@
-# CONTENT_REVIEW_CHECKLIST — Hanuunka Quraanka
+# CONTENT_REVIEW_CHECKLIST — Hanunka Quranka
 
 Use one copy per Surah and per content version. Tick every box or write the reason in the history entry's `notes`. Any unticked box in sections B–E means `revision_required` with the corrections listed. Rules referenced: CONTENT_GUIDELINES.md (CG), CONTENT_VERIFICATION_WORKFLOW.md (WF), TAFSIR_SOURCES.md (TS).
 

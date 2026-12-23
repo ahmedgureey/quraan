@@ -10,7 +10,7 @@ Optional and started only by the reader. The row in Settings was removed at the 
 |----------|--------------|
 | Favorites, bookmarks, recently viewed, reading positions, last Surah, notes, preferences | Surah content of any kind, unreadable (damaged) data |
 
-- **Save:** one JSON file, `hanuunka-quraanka-YYYY-MM-DD.json`. The reader chooses the place in the system's own file screen. No permission and no new package.
+- **Save:** one JSON file, `hanunka-quranka-YYYY-MM-DD.json`. The reader chooses the place in the system's own file screen. No permission and no new package.
 - **Restore:** the file is read and checked first, then a summary is shown (date, counts, how many notes differ). Nothing changes until the reader chooses:
 
 | Choice | Effect |

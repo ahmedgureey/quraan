@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
+import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
 import 'package:hanuunkaquraanka/core/widgets/app_top_bar.dart';
+import 'package:hanuunkaquraanka/data/services/contact_service.dart';
 import 'package:hanuunkaquraanka/features/settings/settings_screen.dart';
 import 'package:hanuunkaquraanka/features/surah_details/surah_details_screen.dart';
 import 'package:hanuunkaquraanka/features/surah_list/surah_list_screen.dart';
@@ -224,4 +227,56 @@ void main() {
       });
     }
   }
+
+  testWidgets('contact: a tap opens WhatsApp or the email app, no copy icon', (
+    tester,
+  ) async {
+    final opened = <(String, Object?)>[];
+    final messenger = tester.binding.defaultBinaryMessenger;
+    messenger.setMockMethodCallHandler(ContactService.channel, (call) async {
+      opened.add((call.method, call.arguments));
+      return null;
+    });
+    addTearDown(
+      () => messenger.setMockMethodCallHandler(ContactService.channel, null),
+    );
+    await launchApp(tester, prefs: {PrefKeys.languageCode: 'en'});
+    await openSettings(tester);
+    expect(find.text('0612341376'), findsOneWidget);
+    expect(find.text('ahmedgureey2018@gmail.com'), findsOneWidget);
+    expect(find.byIcon(AppIcons.copy), findsNothing);
+    await tapKey(tester, 'contact-whatsapp');
+    await tapKey(tester, 'contact-email');
+    expect(opened, [
+      ('whatsapp', '252612341376'),
+      ('email', 'ahmedgureey2018@gmail.com'),
+    ]);
+    expect(find.byType(SnackBar), findsNothing);
+  });
+
+  testWidgets('contact: without such an app it is copied, and says so', (
+    tester,
+  ) async {
+    final copied = <String>[];
+    final messenger = tester.binding.defaultBinaryMessenger;
+    messenger.setMockMethodCallHandler(
+      ContactService.channel,
+      (_) async => throw PlatformException(code: 'no_app'),
+    );
+    messenger.setMockMethodCallHandler(SystemChannels.platform, (call) async {
+      if (call.method == 'Clipboard.setData') {
+        copied.add((call.arguments as Map)['text'] as String);
+      }
+      return null;
+    });
+    addTearDown(() {
+      messenger.setMockMethodCallHandler(ContactService.channel, null);
+      messenger.setMockMethodCallHandler(SystemChannels.platform, null);
+    });
+    await launchApp(tester, prefs: {PrefKeys.languageCode: 'en'});
+    await openSettings(tester);
+    await tapKey(tester, 'contact-whatsapp');
+    expect(copied, ['0612341376']);
+    expect(find.textContaining('it was copied'), findsOneWidget);
+  });
 }

@@ -1,4 +1,4 @@
-# SCREEN_FLOW — Hanuunka Quraanka
+# SCREEN_FLOW — Hanunka Quranka
 
 > Status: **Phase 1 draft — awaiting owner approval.** Visual design is **not** final. This document defines structure, behaviour and states only.
 
@@ -126,12 +126,14 @@ App bar: favorite, bookmark, and a menu with Reading options, Focus mode and Sha
 ### 2.6 Settings
 **Responsibility:** user preferences.
 - Language: the three options, applied at once.
-- Theme: segmented control or radio — System, Light, Dark.
-- Text size: a slider with discrete steps and a live preview paragraph rendered in the current language.
+- Theme: System, Light, Dark side by side.
+- Text size: smaller/larger buttons with fixed steps and a live preview line rendered in the current language.
 - Reset to defaults (with confirmation dialog) (D-09): theme, text size and reading options; the language is kept.
 - Reading options (Phase 25): line spacing, Arabic font. The same controls open over a Surah. Focus mode is in the Surah menu.
 - Reset reading progress (with confirmation): last opened Surah and place in every Surah.
-- About → `/about`.
+- Contact: the owner's WhatsApp number and email; a tap opens WhatsApp or the email app, or copies the text if there is none (owner's request, 2026-12-23).
+- About → `/about`, with the app version.
+- The whole page fits a 360x800 phone without scrolling at normal text size (in Arabic, 412x915).
 - **Error state:** if saving fails, keep the in-memory value and show a SnackBar warning.
 
 ### 2.7 About

@@ -41,12 +41,43 @@ import UniformTypeIdentifiers
       }
       presenter.present(sheet, animated: true) { result(nil) }
     }
+    // Counterpart of lib/data/services/contact_service.dart. Only these two
+    // kinds of address can be opened, never a web page.
+    let contact = FlutterMethodChannel(
+      name: "hanuunkaquraanka/contact",
+      binaryMessenger: engineBridge.applicationRegistrar.messenger())
+    contact.setMethodCallHandler { call, result in
+      let to = call.arguments as? String ?? ""
+      switch call.method {
+      case "whatsapp":
+        AppDelegate.open(["whatsapp://send?phone=\(to)"], result)
+      case "email":
+        AppDelegate.open(["googlegmail:///co?to=\(to)", "mailto:\(to)"], result)
+      default:
+        result(FlutterMethodNotImplemented)
+      }
+    }
     // Counterpart of lib/data/services/backup_file_service.dart.
     let files = FlutterMethodChannel(
       name: "hanuunkaquraanka/backup",
       binaryMessenger: engineBridge.applicationRegistrar.messenger())
     files.setMethodCallHandler { [backup] call, result in
       backup.handle(call, result)
+    }
+  }
+
+  /// Opens the first address that an app on this device takes.
+  private static func open(_ addresses: [String], _ result: @escaping FlutterResult) {
+    guard let first = addresses.first, let url = URL(string: first) else {
+      result(FlutterError(code: "no_app", message: nil, details: nil))
+      return
+    }
+    UIApplication.shared.open(url, options: [:]) { opened in
+      if opened {
+        result(nil)
+      } else {
+        AppDelegate.open(Array(addresses.dropFirst()), result)
+      }
     }
   }
 

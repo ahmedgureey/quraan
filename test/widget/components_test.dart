@@ -7,7 +7,7 @@ import 'package:hanuunkaquraanka/core/widgets/app_buttons.dart';
 import 'package:hanuunkaquraanka/core/widgets/app_card.dart';
 import 'package:hanuunkaquraanka/core/widgets/app_dialog.dart';
 import 'package:hanuunkaquraanka/core/widgets/app_search_field.dart';
-import 'package:hanuunkaquraanka/core/widgets/language_option_tile.dart';
+import 'package:hanuunkaquraanka/core/widgets/language_selector.dart';
 import 'package:hanuunkaquraanka/core/widgets/reading_block.dart';
 import 'package:hanuunkaquraanka/core/widgets/reference_label.dart';
 import 'package:hanuunkaquraanka/core/widgets/section_header.dart';
@@ -37,7 +37,7 @@ void main() {
               children: [
                 SettingsRow(icon: AppIcons.info, title: _long, onTap: () {}),
                 const SettingsRow(
-                  icon: AppIcons.version,
+                  icon: AppIcons.info,
                   title: _long,
                   enabled: false,
                 ),
@@ -335,11 +335,7 @@ void main() {
             ),
             ThemeModeSelector(value: ThemeMode.dark, onChanged: (_) {}),
             TextSizeControl(value: 1.0, onChanged: (_) {}),
-            LanguageOptionTile(
-              language: AppLanguage.ar,
-              selected: true,
-              onTap: () {},
-            ),
+            LanguageSelector(value: AppLanguage.ar, onChanged: (_) {}),
             const AppPrimaryButton(label: _long, onPressed: null, expand: true),
             AppSecondaryButton(label: _long, onPressed: () {}, expand: true),
           ],
@@ -393,20 +389,16 @@ void main() {
       expect(value, kTextScaleSteps[1]);
     });
 
-    testWidgets('LanguageOptionTile is a radio option (checked state)', (
+    testWidgets('LanguageSelector options are radio options (checked state)', (
       tester,
     ) async {
       final handle = tester.ensureSemantics();
       await pumpComponent(
         tester,
-        LanguageOptionTile(
-          language: AppLanguage.so,
-          selected: true,
-          onTap: () {},
-        ),
+        LanguageSelector(value: AppLanguage.so, onChanged: (_) {}),
       );
       expect(
-        tester.getSemantics(find.byType(LanguageOptionTile)),
+        tester.getSemantics(find.byKey(const ValueKey('settings-language-so'))),
         isSemantics(
           isButton: true,
           hasCheckedState: true,

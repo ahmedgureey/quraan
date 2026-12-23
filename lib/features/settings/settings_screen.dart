@@ -14,15 +14,17 @@ import '../../core/widgets/app_card.dart';
 import '../../core/widgets/app_dialog.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/content_notice.dart';
-import '../../core/widgets/language_option_tile.dart';
+import '../../core/widgets/language_selector.dart';
 import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/reading_options.dart';
 import '../../core/widgets/settings_row.dart';
 import '../../core/widgets/theme_mode_selector.dart';
+import '../../data/services/contact_service.dart';
 import '../library/user_data_messages.dart';
 
 /// Settings (SCREEN_FLOW.md §2.6): language, appearance, reading size and
 /// app information. Every change applies immediately and is saved locally.
+/// Compact on purpose: at normal text size it is one page on a phone.
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
 
@@ -40,7 +42,7 @@ class SettingsScreen extends StatelessWidget {
           builder: (context, _) {
             final settings = controller.settings;
             return ListView(
-              padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.xl),
+              padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.xs),
               children: [
                 ReadableWidth(
                   child: Column(
@@ -69,19 +71,11 @@ class SettingsScreen extends StatelessWidget {
                         ),
 
                       SettingsGroupLabel(l10n.settingsLanguage),
-                      for (final language in AppLanguage.values)
-                        Padding(
-                          padding: const EdgeInsetsDirectional.only(
-                            bottom: AppSpacing.xs,
-                          ),
-                          child: LanguageOptionTile(
-                            key: ValueKey('settings-language-${language.code}'),
-                            language: language,
-                            selected: settings.language == language,
-                            onTap: () =>
-                                unawaited(controller.setLanguage(language)),
-                          ),
-                        ),
+                      LanguageSelector(
+                        value: settings.language,
+                        onChanged: (language) =>
+                            unawaited(controller.setLanguage(language)),
+                      ),
 
                       SettingsGroupLabel(l10n.settingsTheme),
                       ThemeModeSelector(
@@ -90,7 +84,7 @@ class SettingsScreen extends StatelessWidget {
                             unawaited(controller.setThemeMode(mode)),
                       ),
 
-                      SettingsGroupLabel(l10n.settingsReading),
+                      const SizedBox(height: AppSpacing.xs),
                       ReadingOptions(
                         textScale: settings.textScale,
                         onTextScale: (scale) =>
@@ -100,7 +94,10 @@ class SettingsScreen extends StatelessWidget {
                             unawaited(controller.setReading(reading)),
                       ),
 
-                      const SizedBox(height: AppSpacing.lg),
+                      SettingsGroupLabel(l10n.contactTitle),
+                      const _Contact(),
+
+                      const SizedBox(height: AppSpacing.xs),
                       RowGroup(
                         children: [
                           SettingsRow(
@@ -144,24 +141,16 @@ class SettingsScreen extends StatelessWidget {
                               );
                             },
                           ),
-                        ],
-                      ),
-
-                      SettingsGroupLabel(l10n.settingsAppInfo),
-                      RowGroup(
-                        children: [
                           SettingsRow(
                             key: const ValueKey('settings-about'),
                             icon: AppIcons.info,
                             title: l10n.aboutTitle,
+                            value:
+                                '${l10n.settingsVersion} '
+                                '$kAppVersion ($kAppBuildNumber)',
                             onTap: () =>
                                 Navigator.of(context)
                                     .pushNamed(AppRoutes.about),
-                          ),
-                          SettingsRow(
-                            icon: AppIcons.version,
-                            title: l10n.settingsVersion,
-                            value: '$kAppVersion ($kAppBuildNumber)',
                           ),
                           if (kDesignShowcaseEnabled)
                             SettingsRow(
@@ -183,6 +172,63 @@ class SettingsScreen extends StatelessWidget {
           },
         ),
       ),
+    );
+  }
+}
+
+/// The owner's WhatsApp number and email. A tap opens WhatsApp or the email
+/// app; where there is none, the number or address is copied.
+class _Contact extends StatelessWidget {
+  const _Contact();
+
+  static const _service = ContactService();
+
+  Future<void> _report(
+    BuildContext context,
+    Future<ContactOutcome> opening,
+  ) async {
+    final l10n = AppLocalizations.of(context);
+    final outcome = await opening;
+    if (!context.mounted) return;
+    switch (outcome) {
+      case ContactOutcome.opened:
+        break;
+      case ContactOutcome.copied:
+        showAppMessage(context, l10n.contactCopied);
+      case ContactOutcome.failed:
+        showAppMessage(context, l10n.copyFailed);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return RowGroup(
+      children: [
+        SettingsRow(
+          key: const ValueKey('contact-whatsapp'),
+          icon: AppIcons.chat,
+          title: l10n.contactWhatsApp,
+          value: kContactWhatsApp,
+          onTap: () => unawaited(
+            _report(
+              context,
+              _service.whatsApp(
+                kContactWhatsAppInternational,
+                shown: kContactWhatsApp,
+              ),
+            ),
+          ),
+        ),
+        SettingsRow(
+          key: const ValueKey('contact-email'),
+          icon: AppIcons.email,
+          title: l10n.contactEmail,
+          value: kContactEmail,
+          onTap: () =>
+              unawaited(_report(context, _service.email(kContactEmail))),
+        ),
+      ],
     );
   }
 }

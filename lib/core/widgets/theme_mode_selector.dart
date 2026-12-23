@@ -4,11 +4,9 @@ import '../localization/generated/app_localizations.dart';
 import '../theme/app_icons.dart';
 import '../theme/app_spacing.dart';
 import 'app_card.dart';
-import 'choice_row.dart';
+import 'choice_segments.dart';
 
-/// System / Light / Dark choice. Each option is a full-width radio row
-/// (icon + label) rather than a segmented control, so long Somali labels and
-/// large text never truncate.
+/// System / Light / Dark choice.
 class ThemeModeSelector extends StatelessWidget {
   const ThemeModeSelector({
     super.key,
@@ -29,13 +27,13 @@ class ThemeModeSelector extends StatelessWidget {
     ];
     return AppCard(
       padding: const EdgeInsetsDirectional.all(AppSpacing.xxs),
-      child: Column(
-        children: [
+      child: ChoiceSegments(
+        segments: [
           for (final (mode, icon, label) in options)
-            ChoiceRow(
+            ChoiceSegment(
               key: ValueKey('theme-${mode.name}'),
               icon: icon,
-              label: label,
+              label: (style) => Text(label, style: style),
               selected: value == mode,
               onTap: () => onChanged(mode),
             ),
