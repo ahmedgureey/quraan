@@ -15,7 +15,7 @@
       "claimId": "080-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -31,6 +31,17 @@
           "before": "Suuradda Cabasa waa suurad Makki ah. Waxay ku bilaabanaysaa canaan Nebiga ﷺ loogu jeediyey, markii uu ka jeestay nin indhoole ah oo hanuun raadinaya isagoo ku mashquulsanaa madaxda mushrikiinta. Waxay caddaynaysaa in Qur'aanku yahay waano, waxayna ka digaysaa gaalnimada bini-aadamka iyo inuusan gudan waxa Alle faray. Waxay ku baraaruginaysaa inuu ka fiirsado cuntadiisa, waxayna sharraxaysaa Maalinta qofku ka carari doono qoyskiisa. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda Cabasa waa suurad Makki ah. Waxay ku bilaabanaysaa canaan Nebiga ﷺ loogu jeediyey, markii uu ka jeestay nin indhoole ah oo hanuun raadinaya isagoo ku mashquulsanaa madaxda mushrikiinta. Waxay caddaynaysaa in Qur'aanku yahay waano, waxayna dhaliilaysaa gaalnimada bini-aadamka iyo inaanu gudan waxa Alle faray. Waxay ku baraaruginaysaa inuu ka fiirsado cuntadiisa, waxayna sharraxaysaa Maalinta qofku ka carari doono qoyskiisa. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "تذم = censures (not \"warns against\"); \"inuusan\" normalised to \"inaanu\" as elsewhere in the content."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة عبس سورة مكية. تبدأ بعتاب النبي ﷺ لما أعرض عن أعمى جاء يسترشده وهو منشغل بأكابر المشركين، وتقرر أن القرآن تذكرة، وتذم كفر الإنسان وتقصيره فيما أمره الله، وتدعوه إلى النظر في طعامه، وتصف يومًا يفر فيه المرء من أهله. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ عَبَسَ سُورَةٌ مَكِّيَّةٌ. تَبْدَأُ بِعِتَابِ النَّبِيِّ ﷺ لَمَّا أَعْرَضَ عَنْ أَعْمَى جَاءَ يَسْتَرْشِدُهُ وَهُوَ مُنْشَغِلٌ بِأَكَابِرِ الْمُشْرِكِينَ، وَتُقَرِّرُ أَنَّ الْقُرْآنَ تَذْكِرَةٌ، وَتَذُمُّ كُفْرَ الْإِنْسَانِ وَتَقْصِيرَهُ فِيمَا أَمَرَهُ اللَّهُ، وَتَدْعُوهُ إِلَى النَّظَرِ فِي طَعَامِهِ، وَتَصِفُ يَوْمًا يَفِرُّ فِيهِ الْمَرْءُ مِنْ أَهْلِهِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -39,7 +50,7 @@
       "claimId": "080-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -67,6 +78,28 @@
           "before": "The Prophet ﷺ frowned and turned away from a blind man who came seeking guidance while he was occupied with the leaders of the polytheists, hoping for their guidance; he was rebuked for attending to the self-sufficient and neglecting the one who came eagerly, fearing Allah. al-Sa'di: turning to the one who comes in need is the most fitting and is obligatory.",
           "after": "The Prophet ﷺ frowned and turned away from a blind man who came seeking guidance while he was occupied with the leaders of the polytheists, hoping for their guidance; he was rebuked for attending to the self-sufficient and neglecting the one who came eagerly, fearing Allah. Al-Sa'di: turning to the one who comes in need is the most fitting and is obligatory.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإقبال على طالب الهداية الصادق",
+          "after": "الْإِقْبَالُ عَلَى طَالِبِ الْهِدَايَةِ الصَّادِقِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "عبس النبي ﷺ وأعرض عن أعمى جاء يسترشده وهو منشغل بأكابر المشركين أملًا في هدايتهم، فعوتب على إقباله على المستغني وتشاغله عمن جاءه يسعى وهو يخشى الله، وقال السعدي: إقبالك على من جاء مفتقرًا هو الأليق الواجب.",
+          "after": "عَبَسَ النَّبِيُّ ﷺ وَأَعْرَضَ عَنْ أَعْمَى جَاءَ يَسْتَرْشِدُهُ وَهُوَ مُنْشَغِلٌ بِأَكَابِرِ الْمُشْرِكِينَ أَمَلًا فِي هِدَايَتِهِمْ، فَعُوتِبَ عَلَى إِقْبَالِهِ عَلَى الْمُسْتَغْنِي وَتَشَاغُلِهِ عَمَّنْ جَاءَهُ يَسْعَى وَهُوَ يَخْشَى اللَّهَ، وَقَالَ السَّعْدِيُّ: إِقْبَالُكَ عَلَى مَنْ جَاءَ مُفْتَقِرًا هُوَ الْأَلْيَقُ الْوَاجِبُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -75,7 +108,7 @@
       "claimId": "080-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -101,6 +134,28 @@
           "before": "Man is called to consider how Allah created his food, the support of his life, from rain, soil and what it grows. al-Sa'di: Allah guided him to look and reflect on his food and how it reached him.",
           "after": "Man is called to consider how Allah created his food, the support of his life, from rain, soil and what it grows. Al-Sa'di: Allah guided him to look and reflect on his food and how it reached him.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التفكر في الطعام",
+          "after": "التَّفَكُّرُ فِي الطَّعَامِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "دُعي الإنسان إلى أن يتدبر كيف خلق الله طعامه الذي هو قوام حياته، من مطر وأرض وما أنبتت، وقال السعدي: أرشده إلى النظر والتفكر في طعامه وكيف وصل إليه.",
+          "after": "دُعِيَ الْإِنْسَانُ إِلَى أَنْ يَتَدَبَّرَ كَيْفَ خَلَقَ اللَّهُ طَعَامَهُ الَّذِي هُوَ قِوَامُ حَيَاتِهِ، مِنْ مَطَرٍ وَأَرْضٍ وَمَا أَنْبَتَتْ، وَقَالَ السَّعْدِيُّ: أَرْشَدَهُ إِلَى النَّظَرِ وَالتَّفَكُّرِ فِي طَعَامِهِ وَكَيْفَ وَصَلَ إِلَيْهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -109,7 +164,7 @@
       "claimId": "080-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -135,6 +190,28 @@
           "before": "The Quran is an admonition and a reminder; whoever wills remembers Allah and takes heed. al-Sa'di: it shows what people need and right guidance from error; whoever wills acts on it.",
           "after": "The Quran is an admonition and a reminder; whoever wills remembers Allah and takes heed. Al-Sa'di: it shows what people need and right guidance from error; whoever wills acts on it.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "القرآن تذكرة",
+          "after": "الْقُرْآنُ تَذْكِرَةٌ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "القرآن موعظة وتذكير، فمن شاء ذكر الله واتعظ به، وقال السعدي: يبين لهم ما يحتاجون إليه والرشد من الغي، فمن شاء عمل به.",
+          "after": "الْقُرْآنُ مَوْعِظَةٌ وَتَذْكِيرٌ، فَمَنْ شَاءَ ذَكَرَ اللَّهَ وَاتَّعَظَ بِهِ، وَقَالَ السَّعْدِيُّ: يُبَيِّنُ لَهُمْ مَا يَحْتَاجُونَ إِلَيْهِ وَالرُّشْدَ مِنَ الْغَيِّ، فَمَنْ شَاءَ عَمِلَ بِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -143,7 +220,7 @@
       "claimId": "080-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -171,6 +248,28 @@
           "before": "The disbelieving human is cursed: how great is his disbelief! he has not done what Allah made obligatory. al-Muyassar: faith and obedience; al-Sa'di: how ungrateful he is for Allah's favour, and he still falls short.",
           "after": "The disbelieving human is cursed; how great is his disbelief! He has not done what Allah made obligatory. Al-Muyassar: faith and obedience; al-Sa'di: how ungrateful he is for Allah's favour, and he still falls short.",
           "note": "Capital after the exclamation mark. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من كفر النعمة والتقصير فيما أمر الله",
+          "after": "التَّحْذِيرُ مِنْ كُفْرِ النِّعْمَةِ وَالتَّقْصِيرِ فِيمَا أَمَرَ اللَّهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لُعن الإنسان الكافر ما أشد كفره، ولم يؤدّ ما أوجب الله عليه، وقال الميسر: من الإيمان والعمل بطاعته، وقال السعدي: ما أكفره لنعمة الله، ولا يزال مقصرًا.",
+          "after": "لُعِنَ الْإِنْسَانُ الْكَافِرُ مَا أَشَدَّ كُفْرَهُ، وَلَمْ يُؤَدِّ مَا أَوْجَبَ اللَّهُ عَلَيْهِ، وَقَالَ الْمُيَسَّرُ: مِنَ الْإِيمَانِ وَالْعَمَلِ بِطَاعَتِهِ، وَقَالَ السَّعْدِيُّ: مَا أَكْفَرَهُ لِنِعْمَةِ اللَّهِ، وَلَا يَزَالُ مُقَصِّرًا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

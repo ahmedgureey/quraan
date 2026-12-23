@@ -42,6 +42,17 @@
           "before": "سورة الأعلى سورة مكية. تبدأ بالأمر بتنزيه اسم الرب الأعلى الذي خلق وقدّر وهدى، وتعد النبي ﷺ بإقرائه القرآن، وتأمره بالتذكير، وأن من يخشى الله يتعظ، وتخبر بفلاح من تطهّر وذكر ربه وصلّى، وتحذر من إيثار الدنيا والآخرة خير وأبقى. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سورة الأعلى سورة مكية. تبدأ بالأمر بتنزيه اسم الرب الأعلى الذي خلق وقدّر وهدى، وتعد النبي ﷺ بإقرائه القرآن، وتأمره بالتذكير، وأن من يخشى الله يتعظ، وتخبر بفلاح من تطهّر وذكر ربه وصلّى، وتحذر من إيثار الدنيا مع أن الآخرة أفضل وأدوم. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "note": "\"الدنيا والآخرة خير وأبقى\" repeated the verse wording (verse_overlap; open in Phase 12); rephrased with the same meaning."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الأعلى سورة مكية. تبدأ بالأمر بتنزيه اسم الرب الأعلى الذي خلق وقدّر وهدى، وتعد النبي ﷺ بإقرائه القرآن، وتأمره بالتذكير، وأن من يخشى الله يتعظ، وتخبر بفلاح من تطهّر وذكر ربه وصلّى، وتحذر من إيثار الدنيا مع أن الآخرة أفضل وأدوم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْأَعْلَى سُورَةٌ مَكِّيَّةٌ. تَبْدَأُ بِالْأَمْرِ بِتَنْزِيهِ اسْمِ الرَّبِّ الْأَعْلَى الَّذِي خَلَقَ وَقَدَّرَ وَهَدَى، وَتَعِدُ النَّبِيَّ ﷺ بِإِقْرَائِهِ الْقُرْآنَ، وَتَأْمُرُهُ بِالتَّذْكِيرِ، وَأَنَّ مَنْ يَخْشَى اللَّهَ يَتَّعِظُ، وَتُخْبِرُ بِفَلَاحِ مَنْ تَطَهَّرَ وَذَكَرَ رَبَّهُ وَصَلَّى، وَتُحَذِّرُ مِنْ إِيثَارِ الدُّنْيَا مَعَ أَنَّ الْآخِرَةَ أَفْضَلُ وَأَدْوَمُ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -50,7 +61,7 @@
       "claimId": "087-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -76,6 +87,28 @@
           "before": "The Prophet ﷺ is commanded to glorify his Most High Lord, uttering His name when remembering Him. al-Muyassar: above any partner or flaw; al-Sa'di: Allah commands His glorification, which includes remembering and worshipping Him and humbling oneself before His majesty.",
           "after": "The Prophet ﷺ is commanded to glorify his Most High Lord, uttering His name when remembering Him. Al-Muyassar: above any partner or flaw; al-Sa'di: Allah commands His glorification, which includes remembering and worshipping Him and humbling oneself before His majesty.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تنزيه الرب الأعلى",
+          "after": "تَنْزِيهُ الرَّبِّ الْأَعْلَى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ بتنزيه ربه الأعلى ناطقًا باسمه عند ذكره، وقال الميسر: عن الشريك والنقائص، وقال السعدي: يأمر تعالى بتسبيحه المتضمن لذكره وعبادته والخضوع لجلاله.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ بِتَنْزِيهِ رَبِّهِ الْأَعْلَى نَاطِقًا بِاسْمِهِ عِنْدَ ذِكْرِهِ، وَقَالَ الْمُيَسَّرُ: عَنِ الشَّرِيكِ وَالنَّقَائِصِ، وَقَالَ السَّعْدِيُّ: يَأْمُرُ تَعَالَى بِتَسْبِيحِهِ الْمُتَضَمِّنِ لِذِكْرِهِ وَعِبَادَتِهِ وَالْخُضُوعِ لِجَلَالِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -84,7 +117,7 @@
       "claimId": "087-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -111,6 +144,28 @@
           "before": "Successful is the one who purifies himself from shirk and sins, remembers his Lord in the ways prescribed, and performs the prayer as required. al-Muyassar: purifies himself of bad character and establishes prayer at its times; al-Sa'di: prayer is the measure of faith.",
           "after": "Successful is the one who purifies himself from shirk and sins, remembers his Lord in the ways prescribed, and performs the prayer as required. Al-Muyassar: purifies himself of bad character and establishes prayer at its times; al-Sa'di: prayer is the measure of faith.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تزكية النفس وذكر الله والصلاة",
+          "after": "تَزْكِيَةُ النَّفْسِ وَذِكْرُ اللَّهِ وَالصَّلَاةُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "فاز من تطهّر من الشرك والمعاصي، وذكر ربه بما شرع، وأدى الصلاة بصفتها المطلوبة، وقال الميسر: طهر نفسه من الأخلاق السيئة وأقام الصلاة في أوقاتها، وقال السعدي: الصلاة ميزان الإيمان.",
+          "after": "فَازَ مَنْ تَطَهَّرَ مِنَ الشِّرْكِ وَالْمَعَاصِي، وَذَكَرَ رَبَّهُ بِمَا شَرَعَ، وَأَدَّى الصَّلَاةَ بِصِفَتِهَا الْمَطْلُوبَةِ، وَقَالَ الْمُيَسَّرُ: طَهَّرَ نَفْسَهُ مِنَ الْأَخْلَاقِ السَّيِّئَةِ وَأَقَامَ الصَّلَاةَ فِي أَوْقَاتِهَا، وَقَالَ السَّعْدِيُّ: الصَّلَاةُ مِيزَانُ الْإِيمَانِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -119,7 +174,7 @@
       "claimId": "087-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -147,6 +202,28 @@
           "before": "The Prophet ﷺ is commanded to admonish people with the Quran as long as the reminder is heard. al-Muyassar: direct reminders to those expected to take heed; al-Sa'di: by implication, if reminding increases evil or reduces good, it is not commanded.",
           "after": "The Prophet ﷺ is commanded to admonish people with the Quran as long as the reminder is heard. Al-Muyassar: the reminder is directed especially at those expected to take heed; al-Sa'di: by implication, if reminding increases evil or reduces good, it is not commanded.",
           "note": "Arabic is passive and descriptive (خُصّ), not an imperative. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التذكير حيث تنفع الذكرى",
+          "after": "التَّذْكِيرُ حَيْثُ تَنْفَعُ الذِّكْرَى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يعظ الناس بالقرآن ما دامت الذكرى مسموعة، وقال الميسر: خُصّ بالتذكير من يرجى منه التذكر، وقال السعدي: مفهومه أنه إن كان التذكير يزيد في الشر أو ينقص من الخير لم يؤمر به.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ أَنْ يَعِظَ النَّاسَ بِالْقُرْآنِ مَا دَامَتِ الذِّكْرَى مَسْمُوعَةً، وَقَالَ الْمُيَسَّرُ: خُصَّ بِالتَّذْكِيرِ مَنْ يُرْجَى مِنْهُ التَّذَكُّرُ، وَقَالَ السَّعْدِيُّ: مَفْهُومُهُ أَنَّهُ إِنْ كَانَ التَّذْكِيرُ يَزِيدُ فِي الشَّرِّ أَوْ يَنْقُصُ مِنَ الْخَيْرِ لَمْ يُؤْمَرْ بِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -155,7 +232,7 @@
       "claimId": "087-c04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -181,6 +258,28 @@
           "before": "The one who fears Allah takes heed of the reminder, for he is the one who benefits. al-Sa'di: fearing Allah and knowing He will recompense one's deeds keeps the servant from sin and drives him to good.",
           "after": "The one who fears Allah takes heed of the reminder, for he is the one who benefits. Al-Sa'di: fearing Allah and knowing He will recompense one's deeds keeps the servant from sin and drives him to good.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "خشية الله سبب الانتفاع بالموعظة",
+          "after": "خَشْيَةُ اللَّهِ سَبَبُ الِانْتِفَاعِ بِالْمَوْعِظَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يتعظ بالموعظة من يخاف الله لأنه المنتفع بها، وقال السعدي: خشية الله وعلم العبد بأنه سيجازيه توجب الانكفاف عن المعاصي والسعي في الخيرات.",
+          "after": "يَتَّعِظُ بِالْمَوْعِظَةِ مَنْ يَخَافُ اللَّهَ لِأَنَّهُ الْمُنْتَفِعُ بِهَا، وَقَالَ السَّعْدِيُّ: خَشْيَةُ اللَّهِ وَعِلْمُ الْعَبْدِ بِأَنَّهُ سَيُجَازِيهِ تُوجِبُ الِانْكِفَافَ عَنِ الْمَعَاصِي وَالسَّعْيَ فِي الْخَيْرَاتِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -189,7 +288,7 @@
       "claimId": "087-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -215,6 +314,28 @@
           "before": "People put the life of this world before the Hereafter, though the Hereafter is better and more lasting. al-Sa'di: the sensible believer does not choose the worse over the better, nor sell an hour's pleasure for lasting grief.",
           "after": "People put the life of this world before the Hereafter, though the Hereafter is better and more lasting. Al-Sa'di: the sensible believer does not choose the worse over the better, nor sell an hour's pleasure for lasting grief.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من إيثار الدنيا على الآخرة",
+          "after": "التَّحْذِيرُ مِنْ إِيثَارِ الدُّنْيَا عَلَى الْآخِرَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يقدّم الناس الحياة الدنيا على الآخرة، والآخرة أفضل وأدوم، وقال السعدي: المؤمن العاقل لا يختار الأردأ على الأجود، ولا يبيع لذة ساعة بترحة الأبد.",
+          "after": "يُقَدِّمُ النَّاسُ الْحَيَاةَ الدُّنْيَا عَلَى الْآخِرَةِ، وَالْآخِرَةُ أَفْضَلُ وَأَدْوَمُ، وَقَالَ السَّعْدِيُّ: الْمُؤْمِنُ الْعَاقِلُ لَا يَخْتَارُ الْأَرْدَأَ عَلَى الْأَجْوَدِ، وَلَا يَبِيعُ لَذَّةَ سَاعَةٍ بِتَرْحَةِ الْأَبَدِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

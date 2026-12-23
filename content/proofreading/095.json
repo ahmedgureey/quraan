@@ -30,6 +30,17 @@
           "before": "سورة التين سورة مكية. تقسم بالتين والزيتون وطور سيناء والبلد الأمين مكة، على أن الله خلق الإنسان في أحسن صورة، ثم يُردّ إلى الأسفل إلا الذين آمنوا وعملوا الصالحات، وتسأل الإنسان عما يحمله على التكذيب بيوم الجزاء. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سورة التين سورة مكية. تقسم بالتين والزيتون وطور سيناء والبلد الأمين مكة، على أن الله خلق الإنسان في أحسن صورة، ثم يُردّ إلى الأسفل، ويُستثنى من ذلك أهل الإيمان والعمل الصالح، وتسأل الإنسان عما يحمله على التكذيب بيوم الجزاء. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "note": "verse_overlap flagged a 5-word run of verse wording (open in Phase 12); rephrased as reported speech with the same exception."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة التين سورة مكية. تقسم بالتين والزيتون وطور سيناء والبلد الأمين مكة، على أن الله خلق الإنسان في أحسن صورة، ثم يُردّ إلى الأسفل، ويُستثنى من ذلك أهل الإيمان والعمل الصالح، وتسأل الإنسان عما يحمله على التكذيب بيوم الجزاء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ التِّينِ سُورَةٌ مَكِّيَّةٌ. تُقْسِمُ بِالتِّينِ وَالزَّيْتُونِ وَطُورِ سَيْنَاءَ وَالْبَلَدِ الْأَمِينِ مَكَّةَ، عَلَى أَنَّ اللَّهَ خَلَقَ الْإِنْسَانَ فِي أَحْسَنِ صُورَةٍ، ثُمَّ يُرَدُّ إِلَى الْأَسْفَلِ، وَيُسْتَثْنَى مِنْ ذَلِكَ أَهْلُ الْإِيمَانِ وَالْعَمَلِ الصَّالِحِ، وَتَسْأَلُ الْإِنْسَانَ عَمَّا يَحْمِلُهُ عَلَى التَّكْذِيبِ بِيَوْمِ الْجَزَاءِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -38,7 +49,7 @@
       "claimId": "095-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -64,6 +75,28 @@
           "before": "Allah created man in the most balanced form; those who believe in Allah and do good deeds have a lasting reward that is never cut off, even if they grow old. al-Sa'di: this great favour calls for gratitude, yet most people turn away from thanking the Giver.",
           "after": "Allah created man in the most balanced form; those who believe in Allah and do good deeds have a lasting reward that is never cut off, even if they grow old. Al-Sa'di: this great favour calls for gratitude, yet most people turn away from thanking the Giver.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإيمان والعمل الصالح سبب الأجر الدائم",
+          "after": "الْإِيمَانُ وَالْعَمَلُ الصَّالِحُ سَبَبُ الْأَجْرِ الدَّائِمِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "خلق الله الإنسان في أعدل خلق، والذين آمنوا بالله وعملوا الصالحات لهم ثواب دائم غير مقطوع وإن هرموا، وقال السعدي: هذه النعمة العظيمة ينبغي القيام بشكرها، وأكثر الخلق منحرفون عن شكر المنعم.",
+          "after": "خَلَقَ اللَّهُ الْإِنْسَانَ فِي أَعْدَلِ خَلْقٍ، وَالَّذِينَ آمَنُوا بِاللَّهِ وَعَمِلُوا الصَّالِحَاتِ لَهُمْ ثَوَابٌ دَائِمٌ غَيْرُ مَقْطُوعٍ وَإِنْ هَرِمُوا، وَقَالَ السَّعْدِيُّ: هَذِهِ النِّعْمَةُ الْعَظِيمَةُ يَنْبَغِي الْقِيَامُ بِشُكْرِهَا، وَأَكْثَرُ الْخَلْقِ مُنْحَرِفُونَ عَنْ شُكْرِ الْمُنْعِمِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -72,7 +105,7 @@
       "claimId": "095-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -88,6 +121,28 @@
           "before": "Bini-aadamka waxaa la weydiinayaa waxa ku kalifaya beeninta abaalgudka kadib markuu arkay calaamadaha awoodda Alle. Alle waa kan ugu xikmadda badan xaakimiinta; abuurka sidaas looma dayn karo iyagoon la amrin, la reebin, la abaal marin, lana ciqaabin.",
           "after": "Bini-aadamka waxaa la weydiinayaa waxa ku kalifaya beeninta Maalinta Abaalgudka kadib markuu arkay calaamadaha awoodda Alle. Alle waa kan ugu xikmadda badan xaakimiinta; abuurkana looma dayn doono ujeeddo la'aan, iyagoon la amrin, la reebin, la abaal marin, lana ciqaabin.",
           "note": "Arabic يوم الجزاء: \"the Day\" was missing. سدى (without purpose) was rendered only as \"sidaas\"; made explicit as in the English."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من التكذيب بيوم الجزاء",
+          "after": "التَّحْذِيرُ مِنَ التَّكْذِيبِ بِيَوْمِ الْجَزَاءِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يُسأل الإنسان: أي شيء يحمله على التكذيب بيوم الجزاء بعدما عاين علامات قدرة الله؟ والله أحكم الحاكمين، فلا يُترك الخلق سدى لا يؤمرون ولا يُنهون ولا يثابون ولا يعاقبون.",
+          "after": "يُسْأَلُ الْإِنْسَانُ: أَيُّ شَيْءٍ يَحْمِلُهُ عَلَى التَّكْذِيبِ بِيَوْمِ الْجَزَاءِ بَعْدَمَا عَايَنَ عَلَامَاتِ قُدْرَةِ اللَّهِ؟ وَاللَّهُ أَحْكَمُ الْحَاكِمِينَ، فَلَا يُتْرَكُ الْخَلْقُ سُدًى لَا يُؤْمَرُونَ وَلَا يُنْهَوْنَ وَلَا يُثَابُونَ وَلَا يُعَاقَبُونَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

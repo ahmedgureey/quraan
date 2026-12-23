@@ -15,7 +15,7 @@
       "claimId": "034-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -31,6 +31,17 @@
           "before": "Suuradda Saba' waa suurad Makki ah. Waxay ku bilaabantaa ammaanta Alle iyo ballaadhka cilmigiisa, waxayna ka jawaabtaa kuwa diida soo bixidda. Waxay sheegtaa nimcooyinkii Alle siiyey Daa'uud iyo Sulaymaan iyo shukrigooda, qowmkii Saba' iyo sidii nimcadoodii loogu beddelay markay ka jeesteen, doodda raacayaasha iyo madaxda ee aakhirada, iyo in hantida iyo carruurtu aanay qofka Alle u dhowaynin. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda Saba' waa suurad Makki ah. Waxay ku bilaabantaa ammaanta Alle iyo ballaadhka cilmigiisa, waxayna ka jawaabtaa kuwa diida soo-bixinta. Waxay sheegtaa nimcooyinkii Alle siiyey Daa'uud iyo Sulaymaan iyo shukrigooda, iyo qowmkii Saba' iyo sidii nimcadoodii loogu beddelay markay ka jeesteen. Waxay kale oo ay sheegtaa doodda raacayaasha iyo madaxda ee aakhirada, iyo in hantida iyo carruurtu aanay qofka Alle u dhowaynin. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "البعث → 'soo-bixinta' (glossary G35); long list sentence split in two."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة سبأ سورة مكية. تبدأ بحمد الله وسعة علمه، وترد على منكري البعث، وتذكر نعم الله على داود وسليمان وشكرهما، وقصة سبأ وتبديل نعمتهم لما أعرضوا، وتخاصم الأتباع والمتبوعين في الآخرة، وأن الأموال والأولاد لا تقرب إلى الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ سَبَأٍ سُورَةٌ مَكِّيَّةٌ. تَبْدَأُ بِحَمْدِ اللَّهِ وَسَعَةِ عِلْمِهِ، وَتَرُدُّ عَلَى مُنْكِرِي الْبَعْثِ، وَتَذْكُرُ نِعَمَ اللَّهِ عَلَى دَاوُدَ وَسُلَيْمَانَ وَشُكْرَهُمَا، وَقِصَّةَ سَبَأٍ وَتَبْدِيلَ نِعْمَتِهِمْ لَمَّا أَعْرَضُوا، وَتَخَاصُمَ الْأَتْبَاعِ وَالْمَتْبُوعِينَ فِي الْآخِرَةِ، وَأَنَّ الْأَمْوَالَ وَالْأَوْلَادَ لَا تُقَرِّبُ إِلَى اللَّهِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -39,7 +50,7 @@
       "claimId": "034-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -54,6 +65,28 @@
           "before": "Ehelka Daa'uud waxaa la faray inay camal ku shukriyaan nimcooyinka Alle siiyey; addoomada Alle kuwa shukriya waa yar yihiin.",
           "after": "Ehelka Daa'uud waxaa la faray inay camal ku shukriyaan nimcooyinka Alle siiyey. Alle wuxuu sheegay in addoomadiisa kuwa shukriya ay yar yihiin.",
           "note": "Arabic attributes the statement to Allah (أخبر الله); Somali left it unattributed."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الشكر بالعمل",
+          "after": "الشُّكْرُ بِالْعَمَلِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر آل داود أن يعملوا شكرًا لله على ما أنعم به عليهم، وأخبر الله أن الشاكرين من عباده قليل.",
+          "after": "أُمِرَ آلُ دَاوُدَ أَنْ يَعْمَلُوا شُكْرًا لِلَّهِ عَلَى مَا أَنْعَمَ بِهِ عَلَيْهِمْ، وَأَخْبَرَ اللَّهُ أَنَّ الشَّاكِرِينَ مِنْ عِبَادِهِ قَلِيلٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -62,18 +95,41 @@
       "claimId": "034-c02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الصبر والشكر",
+          "after": "الصَّبْرُ وَالشُّكْرُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله أن فيما حلّ بسبأ من النعمة ثم العقوبة لما بطروا عبرة لكل صبّار على الطاعة والشدائد، شكور لنعم الله.",
+          "after": "بَيَّنَ اللَّهُ أَنَّ فِيمَا حَلَّ بِسَبَأٍ مِنَ النِّعْمَةِ ثُمَّ الْعُقُوبَةِ لَمَّا بَطِرُوا عِبْرَةً لِكُلِّ صَبَّارٍ عَلَى الطَّاعَةِ وَالشَّدَائِدِ، شَكُورٍ لِنِعَمِ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "034-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -110,6 +166,28 @@
           "before": "Allah makes clear that He widens or restricts provision for whom He wills, and that whatever is spent in His way He replaces in this world and rewards in the next. al-Muyassar: so seek provision from Him alone.",
           "after": "Allah makes clear that He widens or restricts provision for whom He wills, and that whatever is spent in His way He replaces in this world and rewards in the next. Al-Muyassar: so seek provision from Him alone.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإنفاق يخلفه الله",
+          "after": "الْإِنْفَاقُ يُخْلِفُهُ اللَّهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله أنه يوسّع الرزق على من يريد من عباده ويضيّقه على من يريد، وأن ما يُنفق في سبيله يعوّضه في الدنيا ويثيب عليه في الآخرة، وقال الميسر: فاطلبوا الرزق منه وحده.",
+          "after": "بَيَّنَ اللَّهُ أَنَّهُ يُوَسِّعُ الرِّزْقَ عَلَى مَنْ يُرِيدُ مِنْ عِبَادِهِ وَيُضَيِّقُهُ عَلَى مَنْ يُرِيدُ، وَأَنَّ مَا يُنْفَقُ فِي سَبِيلِهِ يُعَوِّضُهُ فِي الدُّنْيَا وَيُثِيبُ عَلَيْهِ فِي الْآخِرَةِ، وَقَالَ الْمُيَسَّرُ: فَاطْلُبُوا الرِّزْقَ مِنْهُ وَحْدَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -118,7 +196,7 @@
       "claimId": "034-c04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -155,6 +233,28 @@
           "before": "Allah makes clear that wealth and children do not in themselves bring anyone closer to Him; faith and good deeds do. al-Mukhtasar: wealth when spent in His way, and children through their supplication.",
           "after": "Allah makes clear that wealth and children do not in themselves bring anyone closer to Him; faith and good deeds do. Al-Mukhtasar: wealth when spent in His way, and children through their supplication.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإيمان والعمل الصالح هما ما يقرب إلى الله",
+          "after": "الْإِيمَانُ وَالْعَمَلُ الصَّالِحُ هُمَا مَا يُقَرِّبُ إِلَى اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله أن الأموال والأولاد لا تقرب إليه بذاتها، وإنما يقرب الإيمان والعمل الصالح، وقال المختصر: المال بإنفاقه في سبيل الله، والولد بدعائه.",
+          "after": "بَيَّنَ اللَّهُ أَنَّ الْأَمْوَالَ وَالْأَوْلَادَ لَا تُقَرِّبُ إِلَيْهِ بِذَاتِهَا، وَإِنَّمَا يُقَرِّبُ الْإِيمَانُ وَالْعَمَلُ الصَّالِحُ، وَقَالَ الْمُخْتَصَرُ: الْمَالُ بِإِنْفَاقِهِ فِي سَبِيلِ اللَّهِ، وَالْوَلَدُ بِدُعَائِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -163,18 +263,41 @@
       "claimId": "034-c05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التفكر المتجرد لطلب الحق",
+          "after": "التَّفَكُّرُ الْمُتَجَرِّدُ لِطَلَبِ الْحَقِّ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُصح المشركون بأن يقوموا لله متجردين من الهوى، اثنين اثنين أو فرادى، ثم يتفكروا في حال الرسول ﷺ وصدقه.",
+          "after": "نُصِحَ الْمُشْرِكُونَ بِأَنْ يَقُومُوا لِلَّهِ مُتَجَرِّدِينَ مِنَ الْهَوَى، اثْنَيْنِ اثْنَيْنِ أَوْ فُرَادَى، ثُمَّ يَتَفَكَّرُوا فِي حَالِ الرَّسُولِ ﷺ وَصِدْقِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "034-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -200,6 +323,28 @@
           "before": "Followers and leaders will blame each other in the Hereafter, the followers pointing to their leaders' scheming night and day. al-Muyassar: the verse carries a strong warning against following those who call to misguidance and the leaders of tyranny.",
           "after": "Followers and leaders will blame each other in the Hereafter, the followers pointing to their leaders' scheming night and day. Al-Muyassar: the verse carries a strong warning against following those who call to misguidance and the leaders of tyranny.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من اتباع دعاة الضلال",
+          "after": "التَّحْذِيرُ مِنِ اتِّبَاعِ دُعَاةِ الضَّلَالِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يتلاوم الأتباع والمتبوعون في الآخرة، ويحتج الأتباع بمكر سادتهم الليل والنهار، وقال الميسر: في الآية تحذير شديد من متابعة دعاة الضلال وأئمة الطغيان.",
+          "after": "يَتَلَاوَمُ الْأَتْبَاعُ وَالْمَتْبُوعُونَ فِي الْآخِرَةِ، وَيَحْتَجُّ الْأَتْبَاعُ بِمَكْرِ سَادَتِهِمُ اللَّيْلَ وَالنَّهَارَ، وَقَالَ الْمُيَسَّرُ: فِي الْآيَةِ تَحْذِيرٌ شَدِيدٌ مِنْ مُتَابَعَةِ دُعَاةِ الضَّلَالِ وَأَئِمَّةِ الطُّغْيَانِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -268,6 +413,28 @@
           "before": "The affluent boasted of their wealth and children and claimed they would not be punished. al-Muyassar: they assumed Allah gave them these because He was pleased with them.",
           "after": "The affluent boasted of their wealth and children and claimed they would not be punished. Al-Muyassar: they assumed Allah gave them these because He was pleased with them.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاغترار بالمال والولد",
+          "after": "التَّحْذِيرُ مِنَ الِاغْتِرَارِ بِالْمَالِ وَالْوَلَدِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "افتخر المترفون بكثرة الأموال والأولاد وزعموا أنهم لن يُعذبوا، وقال الميسر: ظنوا أن الله أعطاهم ذلك لرضاه عنهم.",
+          "after": "افْتَخَرَ الْمُتْرَفُونَ بِكَثْرَةِ الْأَمْوَالِ وَالْأَوْلَادِ وَزَعَمُوا أَنَّهُمْ لَنْ يُعَذَّبُوا، وَقَالَ الْمُيَسَّرُ: ظَنُّوا أَنَّ اللَّهَ أَعْطَاهُمْ ذَلِكَ لِرِضَاهُ عَنْهُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -276,7 +443,7 @@
       "claimId": "034-p03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -292,6 +459,28 @@
           "before": "The people of Saba' were told to eat from Allah's provision and thank Him; when they turned away, He sent a flood that ruined their gardens and replaced their blessing.",
           "after": "The people of Saba' were commanded to eat from Allah's provision and thank Him; when they turned away, He sent a flood that ruined their gardens and changed their blessings.",
           "note": "Arabic أُمر is a command, not 'told'; بدّل نعمتهم = changed their blessings ('replaced their blessing' was ambiguous)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الإعراض عن شكر النعمة",
+          "after": "التَّحْذِيرُ مِنَ الْإِعْرَاضِ عَنْ شُكْرِ النِّعْمَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر أهل سبأ أن يأكلوا من رزق الله ويشكروه، فلما أعرضوا أرسل عليهم سيلًا خرّب بساتينهم، وبدّل نعمتهم.",
+          "after": "أُمِرَ أَهْلُ سَبَأٍ أَنْ يَأْكُلُوا مِنْ رِزْقِ اللَّهِ وَيَشْكُرُوهُ، فَلَمَّا أَعْرَضُوا أَرْسَلَ عَلَيْهِمْ سَيْلًا خَرَّبَ بَسَاتِينَهُمْ، وَبَدَّلَ نِعْمَتَهُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -337,6 +526,28 @@
           "before": "When Solomon died, nothing showed the jinn his death but a creature eating his staff; when he fell, they realised they did not know the unseen. al-Muyassar: the verse refutes the belief that the jinn know the unseen.",
           "after": "When Solomon died, nothing showed the jinn his death but a creature eating his staff; when he fell, they realised they did not know the unseen. Al-Muyassar: the verse refutes the belief that the jinn know the unseen.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الجن لا يعلمون الغيب",
+          "after": "الْجِنُّ لَا يَعْلَمُونَ الْغَيْبَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لما مات سليمان لم يعرف الجن موته، ولم يدلهم على ذلك سوى دابة الأرض وهي تأكل عصاه، فلما سقط تبينوا أنهم لا يعلمون الغيب، وقال الميسر: في الآية رد على من يعتقد أن الجن يعلمون الغيب.",
+          "after": "لَمَّا مَاتَ سُلَيْمَانُ لَمْ يَعْرِفِ الْجِنُّ مَوْتَهُ، وَلَمْ يَدُلَّهُمْ عَلَى ذَلِكَ سِوَى دَابَّةِ الْأَرْضِ وَهِيَ تَأْكُلُ عَصَاهُ، فَلَمَّا سَقَطَ تَبَيَّنُوا أَنَّهُمْ لَا يَعْلَمُونَ الْغَيْبَ، وَقَالَ الْمُيَسَّرُ: فِي الْآيَةِ رَدٌّ عَلَى مَنْ يَعْتَقِدُ أَنَّ الْجِنَّ يَعْلَمُونَ الْغَيْبَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -360,6 +571,28 @@
           "before": "يقول الكفار حين يرون مصيرهم آمنا، ولا ينفعهم الإيمان حينئذ، لأن الدنيا دار العمل وقد خرجوا منها.",
           "after": "يقول الكفار حين يرون مصيرهم: آمنا، ولا ينفعهم الإيمان حينئذ، لأن الدنيا دار العمل وقد خرجوا منها.",
           "note": "Colon before the reported words, as in Somali."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من تأخير الإيمان",
+          "after": "التَّحْذِيرُ مِنْ تَأْخِيرِ الْإِيمَانِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يقول الكفار حين يرون مصيرهم: آمنا، ولا ينفعهم الإيمان حينئذ، لأن الدنيا دار العمل وقد خرجوا منها.",
+          "after": "يَقُولُ الْكُفَّارُ حِينَ يَرَوْنَ مَصِيرَهُمْ: آمَنَّا، وَلَا يَنْفَعُهُمُ الْإِيمَانُ حِينَئِذٍ، لِأَنَّ الدُّنْيَا دَارُ الْعَمَلِ وَقَدْ خَرَجُوا مِنْهَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -368,7 +601,7 @@
       "claimId": "034-p06",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -395,6 +628,28 @@
           "before": "Waxyaabaha Alle ka sokow la caabudo ma lahan xataa culayska qardhaas samooyinka iyo dhulka, kuma lahan wax shirko ah, Allena kaalmo kama helo.",
           "after": "Waxyaabaha Alle ka sokow la caabudo ma lahan xataa culayska qardhaas samooyinka iyo dhulka, wax qayb ahna kuma lahan, Allena kaalmo kama helo.",
           "note": "'shirko' (partnership) is easily confused with shirk; 'qayb' (share) is clearer."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من دعاء غير الله",
+          "after": "التَّحْذِيرُ مِنْ دُعَاءِ غَيْرِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله أن ما يُعبد من دونه لا يملك ولو وزن ذرة في السماوات والأرض، ولا شركة له فيهما، ولا يعين الله في شيء.",
+          "after": "بَيَّنَ اللَّهُ أَنَّ مَا يُعْبَدُ مِنْ دُونِهِ لَا يَمْلِكُ وَلَوْ وَزْنَ ذَرَّةٍ فِي السَّمَاوَاتِ وَالْأَرْضِ، وَلَا شَرِكَةَ لَهُ فِيهِمَا، وَلَا يُعِينُ اللَّهَ فِي شَيْءٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

@@ -15,7 +15,7 @@
       "claimId": "022-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -44,6 +44,17 @@
           "before": "Al-Hajj opens by commanding people to be mindful of their Lord and describing the terror of the Hour. It gives proofs of resurrection, tells of Abraham and the House, the call to Hajj and its rites, the sacrifice and its purpose, and the permission to fight for those who were wronged, and closes by commanding the believers to bow, prostrate, worship their Lord and do good. The selected teachings are not a complete list.",
           "after": "Al-Hajj opens by commanding people to be mindful of their Lord and describing the terror of the Hour. It gives proofs of resurrection and tells of Abraham and the House, the call to Hajj and its rites, the sacrifice and its purpose, and the permission to fight given to those who were wronged. It closes by commanding the believers to bow, prostrate, worship their Lord and do good. The selected teachings are not a complete list.",
           "note": "Split a 48-word sentence."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تبدأ سورة الحج بأمر الناس بتقوى ربهم وبهول الساعة، وتسوق أدلة البعث، وتذكر إبراهيم والبيت، والأذان بالحج ومناسكه، والهدي ومقصده، والإذن بالقتال للمظلومين، وتختم بأمر المؤمنين بالركوع والسجود وعبادة ربهم وفعل الخير. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "تَبْدَأُ سُورَةُ الْحَجِّ بِأَمْرِ النَّاسِ بِتَقْوَى رَبِّهِمْ وَبِهَوْلِ السَّاعَةِ، وَتَسُوقُ أَدِلَّةَ الْبَعْثِ، وَتَذْكُرُ إِبْرَاهِيمَ وَالْبَيْتَ، وَالْأَذَانَ بِالْحَجِّ وَمَنَاسِكَهُ، وَالْهَدْيَ وَمَقْصِدَهُ، وَالْإِذْنَ بِالْقِتَالِ لِلْمَظْلُومِينَ، وَتُخْتَمُ بِأَمْرِ الْمُؤْمِنِينَ بِالرُّكُوعِ وَالسُّجُودِ وَعِبَادَةِ رَبِّهِمْ وَفِعْلِ الْخَيْرِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -52,7 +63,7 @@
       "claimId": "022-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -67,6 +78,28 @@
           "before": "Dadka oo dhan waxaa la faray inay Rabbigood ka cabsadaan iyagoo fulinaya amarkiisa kana fogaanaya waxa uu reebay, maadaama argagaxa la socda imaatinka Saacaddu uu weyn yahay.",
           "after": "Dadka oo dhan waxaa la faray inay Rabbigood ka cabsadaan iyagoo fulinaya amarkiisa kana fogaanaya waxa uu reebay, maadaama argagaxa la socda imaatinka Saacadda uu weyn yahay.",
           "note": "Genitive needs Saacadda, not the subject form Saacaddu."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تقوى الرب",
+          "after": "تَقْوَى الرَّبِّ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الناس جميعًا بتقوى ربهم بامتثال أوامره واجتناب نواهيه، لعظم ما يصاحب قيام الساعة من أهوال.",
+          "after": "أُمِرَ النَّاسُ جَمِيعًا بِتَقْوَى رَبِّهِمْ بِامْتِثَالِ أَوَامِرِهِ وَاجْتِنَابِ نَوَاهِيهِ، لِعِظَمِ مَا يُصَاحِبُ قِيَامَ السَّاعَةِ مِنْ أَهْوَالٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -114,6 +147,28 @@
           "before": "Abraham was commanded to call people to Hajj to the House; al-Muyassar: to inform them that it is obligatory. Pilgrims then complete their remaining rites, fulfil their vows and circle the Ka'ba.",
           "after": "Abraham was commanded to call people to Hajj to the House; al-Muyassar says this means informing them that it is obligatory. Pilgrims then complete their remaining rites, fulfil their vows and circle the Ka'ba.",
           "note": "Telegraphic attribution made into a full clause."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الحج وإتمام مناسكه",
+          "after": "الْحَجُّ وَإِتْمَامُ مَنَاسِكِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر إبراهيم أن يدعو الناس إلى حج البيت، وقال الميسر: أن يعلمهم بوجوبه. ثم يُتم الحجاج ما بقي من مناسكهم، ويوفون بما أوجبوه على أنفسهم ويطوفون بالكعبة.",
+          "after": "أُمِرَ إِبْرَاهِيمُ أَنْ يَدْعُوَ النَّاسَ إِلَى حَجِّ الْبَيْتِ، وَقَالَ الْمُيَسَّرُ: أَنْ يُعْلِمَهُمْ بِوُجُوبِهِ. ثُمَّ يُتِمُّ الْحُجَّاجُ مَا بَقِيَ مِنْ مَنَاسِكِهِمْ، وَيُوفُونَ بِمَا أَوْجَبُوهُ عَلَى أَنْفُسِهِمْ وَيَطُوفُونَ بِالْكَعْبَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -122,7 +177,7 @@
       "claimId": "022-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -137,6 +192,28 @@
           "before": "Weynaynta waxa Alle xurmeeyey waa khayr qofka u ah Rabbigiis agtiisa, weynaynta calaamadaha diintana waxay ka timaaddaa taqwada quluubta.",
           "after": "Weynaynta waxa Alle xurmeeyey waa khayr qofka u ah Rabbigiis agtiisa, weynaynta calaamadaha diintana waxay ka timaaddaa taqwada qalbiyada.",
           "note": "quluub (Arabic plural) replaced by the Somali qalbiyada."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تعظيم حرمات الله وشعائره",
+          "after": "تَعْظِيمُ حُرُمَاتِ اللَّهِ وَشَعَائِرِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله أن تعظيم ما حرّمه خير لصاحبه عند ربه، وأن تعظيم معالم الدين الظاهرة ناشئ عن تقوى القلوب.",
+          "after": "بَيَّنَ اللَّهُ أَنَّ تَعْظِيمَ مَا حَرَّمَهُ خَيْرٌ لِصَاحِبِهِ عِنْدَ رَبِّهِ، وَأَنَّ تَعْظِيمَ مَعَالِمِ الدِّينِ الظَّاهِرَةِ نَاشِئٌ عَنْ تَقْوَى الْقُلُوبِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -145,29 +222,75 @@
       "claimId": "022-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإقبال على الله دون شرك",
+          "after": "الْإِقْبَالُ عَلَى اللَّهِ دُونَ شِرْكٍ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمروا أن يكونوا مقبلين على الله معرضين عما سواه غير مشركين به، وضُرب للمشرك مثل الساقط من السماء.",
+          "after": "أُمِرُوا أَنْ يَكُونُوا مُقْبِلِينَ عَلَى اللَّهِ مُعْرِضِينَ عَمَّا سِوَاهُ غَيْرَ مُشْرِكِينَ بِهِ، وَضُرِبَ لِلْمُشْرِكِ مَثَلُ السَّاقِطِ مِنَ السَّمَاءِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "022-c05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "مقصود الهدي التقوى",
+          "after": "مَقْصُودُ الْهَدْيِ التَّقْوَى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله أن المقصود من الهدي ليس لحمه ودمه، وإنما الإخلاص والتقوى فيه.",
+          "after": "بَيَّنَ اللَّهُ أَنَّ الْمَقْصُودَ مِنَ الْهَدْيِ لَيْسَ لَحْمَهُ وَدَمَهُ، وَإِنَّمَا الْإِخْلَاصُ وَالتَّقْوَى فِيهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "022-c06",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -183,6 +306,28 @@
           "before": "Those promised Allah's help are described as people who, once given power, keep up prayer and zakah, enjoin what Allah commands and forbid what He forbids.",
           "after": "Those promised Allah's help are described as people who, once given power, establish the prayer and pay zakah, enjoin what Allah commands and forbid what He forbids.",
           "note": "أدّوا الصلاة والزكاة: zakah is paid, not kept up; glossary G51."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "صفات الموعودين بالنصر",
+          "after": "صِفَاتُ الْمَوْعُودِينَ بِالنَّصْرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "وصف الله الموعودين بنصره بأنهم إذا مُكّنوا أدّوا الصلاة والزكاة، وأمروا بما أمر الله به، ونهوا عما نهى عنه.",
+          "after": "وَصَفَ اللَّهُ الْمَوْعُودِينَ بِنَصْرِهِ بِأَنَّهُمْ إِذَا مُكِّنُوا أَدَّوُا الصَّلَاةَ وَالزَّكَاةَ، وَأَمَرُوا بِمَا أَمَرَ اللَّهُ بِهِ، وَنَهَوْا عَمَّا نَهَى عَنْهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -191,18 +336,41 @@
       "claimId": "022-c07",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الركوع والسجود والعبادة وفعل الخير",
+          "after": "الرُّكُوعُ وَالسُّجُودُ وَالْعِبَادَةُ وَفِعْلُ الْخَيْرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون بالركوع والسجود في صلاتهم، وبعبادة ربهم وحده، وبفعل الخير رجاء الفلاح.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ بِالرُّكُوعِ وَالسُّجُودِ فِي صَلَاتِهِمْ، وَبِعِبَادَةِ رَبِّهِمْ وَحْدَهُ، وَبِفِعْلِ الْخَيْرِ رَجَاءَ الْفَلَاحِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "022-c08",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -229,6 +397,28 @@
           "before": "The believers are commanded to strive sincerely for Allah; He chose them and made their religion free of hardship, the way of Abraham. They are also commanded to keep up prayer, pay the zakah and hold fast to Allah.",
           "after": "The believers are commanded to strive sincerely for Allah; He chose them and made their religion free of hardship, the way of Abraham. They are also commanded to establish the prayer, pay zakah and hold fast to Allah.",
           "note": "Glossary G51/G52 forms."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الجهاد في الله والاعتصام به",
+          "after": "الْجِهَادُ فِي اللَّهِ وَالِاعْتِصَامُ بِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون بالجهاد في الله خالصًا لوجهه، وقد اختارهم وجعل دينهم سمحًا لا حرج فيه، ملة إبراهيم، وأُمروا بإقامة الصلاة وإيتاء الزكاة والاعتصام بالله.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ بِالْجِهَادِ فِي اللَّهِ خَالِصًا لِوَجْهِهِ، وَقَدِ اخْتَارَهُمْ وَجَعَلَ دِينَهُمْ سَمْحًا لَا حَرَجَ فِيهِ، مِلَّةَ إِبْرَاهِيمَ، وَأُمِرُوا بِإِقَامَةِ الصَّلَاةِ وَإِيتَاءِ الزَّكَاةِ وَالِاعْتِصَامِ بِاللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -281,6 +471,28 @@
           "before": "Waxaa la canaantay kuwa ku dooda awoodda Alle iyo tawxiidkiisa iyagoo aan aqoon, hanuun iyo kitaab midna haysan, oo raaca shayaadiinta iyo hoggaamiyeyaasha baadida.",
           "after": "Alle wuxuu canaantay kuwa ku dooda awoodda Alle iyo tawxiidkiisa iyagoo aan aqoon, hanuun iyo kitaab midna haysan, oo raaca shayaadiinta iyo hoggaamiyeyaasha baadida.",
           "note": "Arabic ذمّ الله names Allah as the one who condemns; Somali used an impersonal passive."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الجدال في شأن الله دون علم",
+          "after": "التَّحْذِيرُ مِنَ الْجِدَالِ فِي شَأْنِ اللَّهِ دُونَ عِلْمٍ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ذمّ الله من يخاصم في قدرته وتوحيده دون أن يستند إلى علم أو هداية أو كتاب، متبعًا الشياطين وأئمة الضلال.",
+          "after": "ذَمَّ اللَّهُ مَنْ يُخَاصِمُ فِي قُدْرَتِهِ وَتَوْحِيدِهِ دُونَ أَنْ يَسْتَنِدَ إِلَى عِلْمٍ أَوْ هِدَايَةٍ أَوْ كِتَابٍ، مُتَّبِعًا الشَّيَاطِينَ وَأَئِمَّةَ الضَّلَالِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -289,7 +501,7 @@
       "claimId": "022-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -315,6 +527,28 @@
           "before": "Allah describes someone who worships Him in doubt, staying when good comes and turning back when a trial comes, and so losing both this world and the next.",
           "after": "Allah describes someone who worships Him in doubt, staying when good comes and turning back when a trial comes, and so losing both this world and the Hereafter.",
           "note": "دنياه وآخرته: glossary G30."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من العبادة على شك",
+          "after": "التَّحْذِيرُ مِنَ الْعِبَادَةِ عَلَى شَكٍّ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "وصف الله من يعبده على شك، يثبت إن أصابه خير وينقلب إن أصابه بلاء، فيخسر دنياه وآخرته.",
+          "after": "وَصَفَ اللَّهُ مَنْ يَعْبُدُهُ عَلَى شَكٍّ، يَثْبُتُ إِنْ أَصَابَهُ خَيْرٌ وَيَنْقَلِبُ إِنْ أَصَابَهُ بَلَاءٌ، فَيَخْسَرُ دُنْيَاهُ وَآخِرَتَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -323,33 +557,102 @@
       "claimId": "022-p03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الصد عن المسجد الحرام والظلم فيه",
+          "after": "التَّحْذِيرُ مِنَ الصَّدِّ عَنِ الْمَسْجِدِ الْحَرَامِ وَالظُّلْمِ فِيهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "توعّد الله من يصد الناس عن سبيله وعن المسجد الحرام، ومن يقصد فيه معصية متعمدًا، بعذاب أليم.",
+          "after": "تَوَعَّدَ اللَّهُ مَنْ يَصُدُّ النَّاسَ عَنْ سَبِيلِهِ وَعَنِ الْمَسْجِدِ الْحَرَامِ، وَمَنْ يَقْصِدُ فِيهِ مَعْصِيَةً مُتَعَمِّدًا، بِعَذَابٍ أَلِيمٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "022-p04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "اجتناب عبادة الأوثان وقول الكذب",
+          "after": "اجْتِنَابُ عِبَادَةِ الْأَوْثَانِ وَقَوْلِ الْكَذِبِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمروا باجتناب نجس الأوثان، وباجتناب كل قول كاذب.",
+          "after": "أُمِرُوا بِاجْتِنَابِ نَجَسِ الْأَوْثَانِ، وَبِاجْتِنَابِ كُلِّ قَوْلٍ كَاذِبٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "022-p05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الخيانة والكفران",
+          "after": "التَّحْذِيرُ مِنَ الْخِيَانَةِ وَالْكُفْرَانِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أخبر الله أنه يدفع عن المؤمنين، وأنه لا يحب من يخون الأمانة ويجحد النعم.",
+          "after": "أَخْبَرَ اللَّهُ أَنَّهُ يَدْفَعُ عَنِ الْمُؤْمِنِينَ، وَأَنَّهُ لَا يُحِبُّ مَنْ يَخُونُ الْأَمَانَةَ وَيَجْحَدُ النِّعَمَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     }
   ]

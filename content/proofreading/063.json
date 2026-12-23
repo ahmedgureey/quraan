@@ -43,6 +43,17 @@
           "before": "سورة المنافقون سورة مدنية. تصف منافقي المدينة الذين أظهروا الإيمان وأبطنوا الكفر: أيمانهم الكاذبة، وأجسامهم وأقوالهم المعجبة، وأقوالهم ضد المسلمين، وتقرر أن خزائن الرزق والعزة لله، وتختم بالنهي عن الانشغال بالأموال والأولاد عن ذكر الله والأمر بالإنفاق قبل الموت. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سورة المنافقون سورة مدنية. تصف منافقي المدينة الذين أظهروا الإيمان وأبطنوا الكفر: أيمانهم الكاذبة، وأجسامهم وكلامهم المعجب، وأقوالهم ضد المسلمين. وتقرر أن خزائن الرزق والعزة لله، وتختم بالنهي عن الانشغال بالأموال والأولاد عن ذكر الله والأمر بالإنفاق قبل الموت. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "note": "أقوالهم repeated twice in one list; first replaced by كلامهم; long sentence split."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة المنافقون سورة مدنية. تصف منافقي المدينة الذين أظهروا الإيمان وأبطنوا الكفر: أيمانهم الكاذبة، وأجسامهم وكلامهم المعجب، وأقوالهم ضد المسلمين. وتقرر أن خزائن الرزق والعزة لله، وتختم بالنهي عن الانشغال بالأموال والأولاد عن ذكر الله والأمر بالإنفاق قبل الموت. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْمُنَافِقُونَ سُورَةٌ مَدَنِيَّةٌ. تَصِفُ مُنَافِقِي الْمَدِينَةِ الَّذِينَ أَظْهَرُوا الْإِيمَانَ وَأَبْطَنُوا الْكُفْرَ: أَيْمَانَهُمُ الْكَاذِبَةَ، وَأَجْسَامَهُمْ وَكَلَامَهُمُ الْمُعْجِبَ، وَأَقْوَالَهُمْ ضِدَّ الْمُسْلِمِينَ. وَتُقَرِّرُ أَنَّ خَزَائِنَ الرِّزْقِ وَالْعِزَّةَ لِلَّهِ، وَتُخْتَمُ بِالنَّهْيِ عَنِ الِانْشِغَالِ بِالْأَمْوَالِ وَالْأَوْلَادِ عَنْ ذِكْرِ اللَّهِ وَالْأَمْرِ بِالْإِنْفَاقِ قَبْلَ الْمَوْتِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -50,7 +61,7 @@
       "claimId": "063-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -76,6 +87,28 @@
           "before": "Believers are commanded to spend from what Allah provided before death comes and a person wishes, in regret, for a short respite in order to give charity. al-Sa'di: this includes obligatory and recommended spending.",
           "after": "Believers are commanded to spend from what Allah provided before death comes and a person wishes, in regret, for a short respite in order to give charity. Al-Sa'di: this includes obligatory and recommended spending.",
           "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإنفاق قبل مجيء الموت",
+          "after": "الْإِنْفَاقُ قَبْلَ مَجِيءِ الْمَوْتِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون بالإنفاق مما رزقهم الله قبل أن يأتي أحدهم الموت فيتمنى نادمًا أن يُمهَل مدة يسيرة ليتصدق، وقال السعدي: يدخل فيه النفقات الواجبة والمستحبة.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ بِالْإِنْفَاقِ مِمَّا رَزَقَهُمُ اللَّهُ قَبْلَ أَنْ يَأْتِيَ أَحَدَهُمُ الْمَوْتُ فَيَتَمَنَّى نَادِمًا أَنْ يُمْهَلَ مُدَّةً يَسِيرَةً لِيَتَصَدَّقَ، وَقَالَ السَّعْدِيُّ: يَدْخُلُ فِيهِ النَّفَقَاتُ الْوَاجِبَةُ وَالْمُسْتَحَبَّةُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -83,11 +116,34 @@
       "claimId": "063-c02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": []
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الرزق والعزة لله",
+          "after": "الرِّزْقُ وَالْعِزَّةُ لِلَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "خزائن الرزق في السماوات والأرض بيد الله وحده يعطي منها من يشاء، والعزة لله ورسوله والمؤمنين لا للمنافقين، والمنافقون يجهلون ذلك، كما بيّن المختصر والميسر.",
+          "after": "خَزَائِنُ الرِّزْقِ فِي السَّمَاوَاتِ وَالْأَرْضِ بِيَدِ اللَّهِ وَحْدَهُ يُعْطِي مِنْهَا مَنْ يَشَاءُ، وَالْعِزَّةُ لِلَّهِ وَرَسُولِهِ وَالْمُؤْمِنِينَ لَا لِلْمُنَافِقِينَ، وَالْمُنَافِقُونَ يَجْهَلُونَ ذَلِكَ، كَمَا بَيَّنَ الْمُخْتَصَرُ وَالْمُيَسَّرُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ]
     },
     {
       "claimId": "063-p01",
@@ -142,6 +198,28 @@
           "before": "Believers are prohibited from letting their wealth and children distract them from remembering Allah; those who do are the losers. al-Mukhtasar: from prayer and other obligations; al-Muyassar: from worshipping and obeying Allah.",
           "after": "Believers are prohibited from letting their wealth and children distract them from remembering Allah; those who do are the losers. Al-Mukhtasar: from prayer and other obligations; al-Muyassar: from worshipping and obeying Allah.",
           "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن الانشغال بالمال والولد عن ذكر الله",
+          "after": "النَّهْيُ عَنِ الِانْشِغَالِ بِالْمَالِ وَالْوَلَدِ عَنْ ذِكْرِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي المؤمنون أن تشغلهم أموالهم وأولادهم عن ذكر الله، والذين يفعلون ذلك هم الخاسرون، وقال المختصر: عن الصلاة وغيرها من الفرائض، وقال الميسر: عن عبادة الله وطاعته.",
+          "after": "نُهِيَ الْمُؤْمِنُونَ أَنْ تَشْغَلَهُمْ أَمْوَالُهُمْ وَأَوْلَادُهُمْ عَنْ ذِكْرِ اللَّهِ، وَالَّذِينَ يَفْعَلُونَ ذَلِكَ هُمُ الْخَاسِرُونَ، وَقَالَ الْمُخْتَصَرُ: عَنِ الصَّلَاةِ وَغَيْرِهَا مِنَ الْفَرَائِضِ، وَقَالَ الْمُيَسَّرُ: عَنْ عِبَادَةِ اللَّهِ وَطَاعَتِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -196,6 +274,28 @@
           "before": "The hypocrites testified with their tongues that the Prophet ﷺ is Allah's messenger, and Allah testifies that they lie in their claim; they used their oaths as a shield and turned people from Allah's way.",
           "after": "The hypocrites testified with their tongues that the Prophet ﷺ is the Messenger of Allah, and Allah testifies that they lie in their claim. They used their oaths as a shield and turned people from Allah's way.",
           "note": "Refers to Muhammad ﷺ: 'the Messenger of Allah' with capital M; 37-word sentence split."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من النفاق والأيمان الكاذبة",
+          "after": "التَّحْذِيرُ مِنَ النِّفَاقِ وَالْأَيْمَانِ الْكَاذِبَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "كان المنافقون يشهدون بألسنتهم أن النبي ﷺ رسول الله، والله يشهد إنهم لكاذبون في دعواهم، واتخذوا أيمانهم وقاية يصرفون بها الناس عن طريق الله.",
+          "after": "كَانَ الْمُنَافِقُونَ يَشْهَدُونَ بِأَلْسِنَتِهِمْ أَنَّ النَّبِيَّ ﷺ رَسُولُ اللَّهِ، وَاللَّهُ يَشْهَدُ إِنَّهُمْ لَكَاذِبُونَ فِي دَعْوَاهُمْ، وَاتَّخَذُوا أَيْمَانَهُمْ وِقَايَةً يَصْرِفُونَ بِهَا النَّاسَ عَنْ طَرِيقِ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -241,6 +341,28 @@
           "before": "The hypocrites' bodies impressed and their words were listened to, yet they were like propped-up timber. al-Sa'di: behind it there was no virtuous character or right guidance.",
           "after": "The hypocrites' bodies impressed and their words were listened to, yet they were like propped-up timber. Al-Sa'di: behind it there was no virtuous character or right guidance.",
           "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاغترار بالمظاهر وحسن الكلام",
+          "after": "التَّحْذِيرُ مِنَ الِاغْتِرَارِ بِالْمَظَاهِرِ وَحُسْنِ الْكَلَامِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "كانت أجسام المنافقين تُعجب الناظر وأقوالهم تُسمع، وهم كأنهم خشب مسندة، وقال السعدي: ليس وراء ذلك من الأخلاق الفاضلة والهدى الصالح شيء.",
+          "after": "كَانَتْ أَجْسَامُ الْمُنَافِقِينَ تُعْجِبُ النَّاظِرَ وَأَقْوَالُهُمْ تُسْمَعُ، وَهُمْ كَأَنَّهُمْ خُشُبٌ مُسَنَّدَةٌ، وَقَالَ السَّعْدِيُّ: لَيْسَ وَرَاءَ ذَلِكَ مِنَ الْأَخْلَاقِ الْفَاضِلَةِ وَالْهُدَى الصَّالِحِ شَيْءٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     }

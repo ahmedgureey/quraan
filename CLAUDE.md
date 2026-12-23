@@ -239,7 +239,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - The AI tracks (`so`, `ar`, `en`, `crossLanguage`) may be at most `corrected`. `languageReview` and `meaningReview` stay `pending` until a real reviewer exists. Never write `humanReview`, a reviewer ID or a date. The `reviewer` field must say it is AI and not a human.
 - Religious doubts are findings (`kind: religious`), never edits. Never change classification, references or the strength of a ruling while proofreading.
 - After any text change: raise `contentVersion` once, re-link translations only after so/en were re-checked against the Arabic, then run `dart run scripts/proofreading.dart` (and `--check`, also a test), `translation_review.dart`, `content_audit.dart` and `content_tracker.dart`.
-- Arabic: verse references in 0–9; Arabic punctuation (، ؛ ؟); diacritics only where needed. Write a verse range as «الآيات من 22 إلى 39», not «22–39»: in RTL the dash range can break badly. Run `verse_overlap.dart 4`, and remember it cannot see verses the cached Tafsir does not quote.
+- Arabic: verse references in 0–9; Arabic punctuation (، ؛ ؟); content is fully vocalised (owner's request, 2026-12-23; ARABIC_LINGUISTIC_VERIFICATION_REPORT.md): give new or edited Arabic full tashkeel, and change marks only through a proofreading entry. `POSSIBLE_VERSE_TEXT` therefore appears on almost every text and proves nothing. Write a verse range as «الآيات من 22 إلى 39», not «22–39»: in RTL the dash range can break badly. Run `verse_overlap.dart 4`, and remember it cannot see verses the cached Tafsir does not quote.
 
 ## 20. Data integration rules (Phase 14)
 

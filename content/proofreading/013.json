@@ -42,6 +42,17 @@
           "before": "سورة الرعد تقرر أن الكتاب حق، وتعرض آيات الله في السماوات والأرض والنبات والرعد، وتضرب مثل الحق والباطل بالزبد والمعدن، وتصف أولي الألباب: الوفاء بالعهد، وصلة الرحم، والصبر، والصلاة، والإنفاق، وتبيّن أن القلوب تسكن وتأنس بذكر الله، وأن الله لا يحوّل قومًا عن نعمة هم فيها حتى يتحوّلوا هم عمّا كانوا عليه من الشكر والطاعة. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سورة الرعد تقرر أن الكتاب حق، وتعرض آيات الله في السماوات والأرض والنبات والرعد، وتضرب مثل الحق والباطل بالزبد والمعدن، وتذكر صفات أولي الألباب: الوفاء بالعهد، وصلة الرحم، والصبر، والصلاة، والإنفاق، وتبيّن أن القلوب تسكن وتأنس بذكر الله، وأن الله لا يحوّل قومًا عن نعمة هم فيها حتى يتحوّلوا هم عمّا كانوا عليه من الشكر والطاعة. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "note": "وتصف أولي الألباب: الوفاء... described people by a list of acts; وتذكر صفات أولي الألباب."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الرعد تقرر أن الكتاب حق، وتعرض آيات الله في السماوات والأرض والنبات والرعد، وتضرب مثل الحق والباطل بالزبد والمعدن، وتذكر صفات أولي الألباب: الوفاء بالعهد، وصلة الرحم، والصبر، والصلاة، والإنفاق، وتبيّن أن القلوب تسكن وتأنس بذكر الله، وأن الله لا يحوّل قومًا عن نعمة هم فيها حتى يتحوّلوا هم عمّا كانوا عليه من الشكر والطاعة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الرَّعْدِ تُقَرِّرُ أَنَّ الْكِتَابَ حَقٌّ، وَتَعْرِضُ آيَاتِ اللَّهِ فِي السَّمَاوَاتِ وَالْأَرْضِ وَالنَّبَاتِ وَالرَّعْدِ، وَتَضْرِبُ مَثَلَ الْحَقِّ وَالْبَاطِلِ بِالزَّبَدِ وَالْمَعْدِنِ، وَتَذْكُرُ صِفَاتِ أُولِي الْأَلْبَابِ: الْوَفَاءَ بِالْعَهْدِ، وَصِلَةَ الرَّحِمِ، وَالصَّبْرَ، وَالصَّلَاةَ، وَالْإِنْفَاقَ، وَتُبَيِّنُ أَنَّ الْقُلُوبَ تَسْكُنُ وَتَأْنَسُ بِذِكْرِ اللَّهِ، وَأَنَّ اللَّهَ لَا يُحَوِّلُ قَوْمًا عَنْ نِعْمَةٍ هُمْ فِيهَا حَتَّى يَتَحَوَّلُوا هُمْ عَمَّا كَانُوا عَلَيْهِ مِنَ الشُّكْرِ وَالطَّاعَةِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -50,18 +61,41 @@
       "claimId": "013-c01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "اليقين بلقاء الله",
+          "after": "الْيَقِينُ بِلِقَاءِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "فصّل الله الآيات ليوقن الناس بلقاء ربهم، فيستعدوا له بالعمل الصالح.",
+          "after": "فَصَّلَ اللَّهُ الْآيَاتِ لِيُوقِنَ النَّاسُ بِلِقَاءِ رَبِّهِمْ، فَيَسْتَعِدُّوا لَهُ بِالْعَمَلِ الصَّالِحِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "013-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -76,6 +110,28 @@
           "before": "Oofinta ballanka iyo xidhiidhka qaraabada",
           "after": "Oofinta ballanka iyo xidhidda waxa Alle faray in la xidho",
           "note": "The Somali title narrowed صلة ما أمر الله بوصله (joining all that Allah commanded to be joined) to kinship only; the explanation gives kinship only as an example."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الوفاء بالعهد وصلة ما أمر الله بوصله",
+          "after": "الْوَفَاءُ بِالْعَهْدِ وَصِلَةُ مَا أَمَرَ اللَّهُ بِوَصْلِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أولو الألباب يوفون بما عاهدوا الله عليه، ويصلون كل ما أمر الله بوصله كالأرحام، ويخافون أن يحاسبهم الله على ما اكتسبوا.",
+          "after": "أُولُو الْأَلْبَابِ يُوفُونَ بِمَا عَاهَدُوا اللَّهَ عَلَيْهِ، وَيَصِلُونَ كُلَّ مَا أَمَرَ اللَّهُ بِوَصْلِهِ كَالْأَرْحَامِ، وَيَخَافُونَ أَنْ يُحَاسِبَهُمُ اللَّهُ عَلَى مَا اكْتَسَبُوا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -99,6 +155,28 @@
           "before": "يصبرون على الطاعة وعن المعصية ابتغاء وجه ربهم، ويقيمون الصلاة، وينفقون سرًّا وعلانية، ويدرؤون بالحسنة السيئة.",
           "after": "يصبرون على الطاعة وعن المعصية طلبًا لرضا ربهم، ويؤدّون الصلاة، وينفقون في السر والعلن، ويدفعون الإساءة بالإحسان.",
           "note": "Several short runs of 13:22 wording (ابتغاء وجه ربهم، ويدرؤون بالحسنة السيئة) rephrased in own words; same four qualities."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الصبر والصلاة والإنفاق ودرء السيئة بالحسنة",
+          "after": "الصَّبْرُ وَالصَّلَاةُ وَالْإِنْفَاقُ وَدَرْءُ السَّيِّئَةِ بِالْحَسَنَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يصبرون على الطاعة وعن المعصية طلبًا لرضا ربهم، ويؤدّون الصلاة، وينفقون في السر والعلن، ويدفعون الإساءة بالإحسان.",
+          "after": "يَصْبِرُونَ عَلَى الطَّاعَةِ وَعَنِ الْمَعْصِيَةِ طَلَبًا لِرِضَا رَبِّهِمْ، وَيُؤَدُّونَ الصَّلَاةَ، وَيُنْفِقُونَ فِي السِّرِّ وَالْعَلَنِ، وَيَدْفَعُونَ الْإِسَاءَةَ بِالْإِحْسَانِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -107,40 +185,109 @@
       "claimId": "013-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "طمأنينة القلوب بذكر الله",
+          "after": "طُمَأْنِينَةُ الْقُلُوبِ بِذِكْرِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المؤمنون تأنس قلوبهم وتسكن بذكر الله من تسبيح وتحميد وتلاوة للقرآن وسماع له، فبذكر الله وحده تستأنس القلوب وتسكن.",
+          "after": "الْمُؤْمِنُونَ تَأْنَسُ قُلُوبُهُمْ وَتَسْكُنُ بِذِكْرِ اللَّهِ مِنْ تَسْبِيحٍ وَتَحْمِيدٍ وَتِلَاوَةٍ لِلْقُرْآنِ وَسَمَاعٍ لَهُ، فَبِذِكْرِ اللَّهِ وَحْدَهُ تَسْتَأْنِسُ الْقُلُوبُ وَتَسْكُنُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "013-p01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من تغيير النعمة بالمعاصي",
+          "after": "التَّحْذِيرُ مِنْ تَغْيِيرِ النِّعْمَةِ بِالْمَعَاصِي",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا يحوّل الله قومًا عن نعمة هم فيها حتى يتحوّلوا هم عمّا كانوا عليه من الطاعة والشكر إلى المعصية.",
+          "after": "لَا يُحَوِّلُ اللَّهُ قَوْمًا عَنْ نِعْمَةٍ هُمْ فِيهَا حَتَّى يَتَحَوَّلُوا هُمْ عَمَّا كَانُوا عَلَيْهِ مِنَ الطَّاعَةِ وَالشُّكْرِ إِلَى الْمَعْصِيَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "013-p02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من نقض العهد وقطع الرحم والإفساد",
+          "after": "التَّحْذِيرُ مِنْ نَقْضِ الْعَهْدِ وَقَطْعِ الرَّحِمِ وَالْإِفْسَادِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الذين ينكثون عهد الله بعد توكيده، ويقطعون ما أُمروا بوصله كالأرحام، ويفسدون في الأرض بالمعاصي، لهم الطرد من رحمة الله وسوء العاقبة في الآخرة.",
+          "after": "الَّذِينَ يَنْكُثُونَ عَهْدَ اللَّهِ بَعْدَ تَوْكِيدِهِ، وَيَقْطَعُونَ مَا أُمِرُوا بِوَصْلِهِ كَالْأَرْحَامِ، وَيُفْسِدُونَ فِي الْأَرْضِ بِالْمَعَاصِي، لَهُمُ الطَّرْدُ مِنْ رَحْمَةِ اللَّهِ وَسُوءُ الْعَاقِبَةِ فِي الْآخِرَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "013-p03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -167,6 +314,28 @@
           "before": "Allah widens and narrows provision for whom He wills; the disbelievers rejoiced in the life of this world, which next to the Hereafter is only brief enjoyment.",
           "after": "Allah widens and narrows provision for whom He wills; the disbelievers rejoiced in the life of this world, which next to the Hereafter is only a small and passing enjoyment.",
           "note": "متاعًا قليلًا زائلًا = small and passing enjoyment ('brief' dropped 'small')."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الفرح بالحياة الدنيا",
+          "after": "التَّحْذِيرُ مِنَ الْفَرَحِ بِالْحَيَاةِ الدُّنْيَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يوسّع الله الرزق لمن يشاء ويضيّقه على من يشاء، وفرح الكفار بالحياة الدنيا، وليست الدنيا إذا قيست بالآخرة إلا متاعًا قليلًا زائلًا.",
+          "after": "يُوَسِّعُ اللَّهُ الرِّزْقَ لِمَنْ يَشَاءُ وَيُضَيِّقُهُ عَلَى مَنْ يَشَاءُ، وَفَرِحَ الْكُفَّارُ بِالْحَيَاةِ الدُّنْيَا، وَلَيْسَتِ الدُّنْيَا إِذَا قِيسَتْ بِالْآخِرَةِ إِلَّا مَتَاعًا قَلِيلًا زَائِلًا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

@@ -15,18 +15,30 @@
       "claimId": "088-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الغاشية سورة مكية. تصف يوم القيامة ووجوه أهل العذاب ووجوه أهل النعيم، وتدعو إلى التأمل في الإبل والسماء والجبال والأرض، وتأمر النبي ﷺ بالتذكير وأنه ليس مسيطرًا عليهم، وأن من تولى وكفر فله العذاب الأكبر. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْغَاشِيَةِ سُورَةٌ مَكِّيَّةٌ. تَصِفُ يَوْمَ الْقِيَامَةِ وَوُجُوهَ أَهْلِ الْعَذَابِ وَوُجُوهَ أَهْلِ النَّعِيمِ، وَتَدْعُو إِلَى التَّأَمُّلِ فِي الْإِبِلِ وَالسَّمَاءِ وَالْجِبَالِ وَالْأَرْضِ، وَتَأْمُرُ النَّبِيَّ ﷺ بِالتَّذْكِيرِ وَأَنَّهُ لَيْسَ مُسَيْطِرًا عَلَيْهِمْ، وَأَنَّ مَنْ تَوَلَّى وَكَفَرَ فَلَهُ الْعَذَابُ الْأَكْبَرُ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "088-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -52,6 +64,28 @@
           "before": "People are invited to consider how Allah created camels and made them serve man, raised the sky, set up the mountains to steady the earth, and spread out the earth. al-Sa'di: it urges the deniers and others to reflect on Allah's creation, which points to His oneness.",
           "after": "People are invited to consider how Allah created camels and made them serve man, raised the sky, set up the mountains to steady the earth, and spread out the earth. Al-Sa'di: it urges the deniers and others to reflect on Allah's creation, which points to His oneness.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التفكر في الإبل والسماء والجبال والأرض",
+          "after": "التَّفَكُّرُ فِي الْإِبِلِ وَالسَّمَاءِ وَالْجِبَالِ وَالْأَرْضِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "دُعي الناس إلى التأمل في الإبل كيف خلقها الله وسخرها، والسماء كيف رفعها، والجبال كيف نصبها وثبت بها الأرض، والأرض كيف بسطها، وقال السعدي: حثّ للمكذبين ولغيرهم أن يتفكروا في مخلوقات الله الدالة على توحيده.",
+          "after": "دُعِيَ النَّاسُ إِلَى التَّأَمُّلِ فِي الْإِبِلِ كَيْفَ خَلَقَهَا اللَّهُ وَسَخَّرَهَا، وَالسَّمَاءِ كَيْفَ رَفَعَهَا، وَالْجِبَالِ كَيْفَ نَصَبَهَا وَثَبَّتَ بِهَا الْأَرْضَ، وَالْأَرْضِ كَيْفَ بَسَطَهَا، وَقَالَ السَّعْدِيُّ: حَثٌّ لِلْمُكَذِّبِينَ وَلِغَيْرِهِمْ أَنْ يَتَفَكَّرُوا فِي مَخْلُوقَاتِ اللَّهِ الدَّالَّةِ عَلَى تَوْحِيدِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -60,7 +94,7 @@
       "claimId": "088-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -99,6 +133,28 @@
           "before": "The Prophet ﷺ is commanded to remind; he is only a reminder, not one who compels faith, and success in believing is in Allah's hand alone. al-Sa'di: once he has done what is due, no blame remains on him.",
           "after": "The Prophet ﷺ is commanded to remind; he is only one who reminds, not one who compels people to believe, and success in believing is in Allah's hand alone. Al-Sa'di: once he has done what is due, no blame remains on him.",
           "note": "\"a reminder\" could be confused with the Quran as reminder; مذكّر = one who reminds; يُكره الناس على الإيمان = compels people to believe. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الواجب التذكير والهداية بيد الله",
+          "after": "الْوَاجِبُ التَّذْكِيرُ وَالْهِدَايَةُ بِيَدِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ بالتذكير، فهو مذكّر وليس مسلطًا يُكره الناس على الإيمان، وتوفيقهم بيد الله وحده، وقال السعدي: إذا قمت بما عليك فلا لوم عليك بعد ذلك.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ بِالتَّذْكِيرِ، فَهُوَ مُذَكِّرٌ وَلَيْسَ مُسَلَّطًا يُكْرِهُ النَّاسَ عَلَى الْإِيمَانِ، وَتَوْفِيقُهُمْ بِيَدِ اللَّهِ وَحْدَهُ، وَقَالَ السَّعْدِيُّ: إِذَا قُمْتَ بِمَا عَلَيْكَ فَلَا لَوْمَ عَلَيْكَ بَعْدَ ذَلِكَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -107,7 +163,7 @@
       "claimId": "088-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -133,6 +189,28 @@
           "before": "Whoever turns away from faith and disbelieves, Allah will punish him with the greatest punishment. al-Muyassar: turns from the reminder and persists in disbelief; al-Sa'di: turns away from obedience and disbelieves.",
           "after": "Whoever turns away from faith and disbelieves, Allah will punish him with the greatest punishment. Al-Muyassar: turns from the reminder and persists in disbelief; al-Sa'di: turns away from obedience and disbelieves.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من التولي عن الإيمان والموعظة",
+          "after": "التَّحْذِيرُ مِنَ التَّوَلِّي عَنِ الْإِيمَانِ وَالْمَوْعِظَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من تولى عن الإيمان وكفر يعذبه الله العذاب الأعظم، وقال الميسر: أعرض عن التذكير وأصر على كفره، وقال السعدي: تولى عن الطاعة وكفر.",
+          "after": "مَنْ تَوَلَّى عَنِ الْإِيمَانِ وَكَفَرَ يُعَذِّبُهُ اللَّهُ الْعَذَابَ الْأَعْظَمَ، وَقَالَ الْمُيَسَّرُ: أَعْرَضَ عَنِ التَّذْكِيرِ وَأَصَرَّ عَلَى كُفْرِهِ، وَقَالَ السَّعْدِيُّ: تَوَلَّى عَنِ الطَّاعَةِ وَكَفَرَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

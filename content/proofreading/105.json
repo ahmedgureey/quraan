@@ -15,7 +15,7 @@
       "claimId": "105-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -41,6 +41,17 @@
           "before": "Al-Fil is a Makkan Surah. It recalls what Allah did to Abrahah and his army with the elephant when they set out to destroy the Ka'bah: He brought their plan to nothing, sent birds in flocks pelting them with stones of hardened clay, and left them like eaten stalks. The selected teachings are not a complete list.",
           "after": "Al-Fil is a Makkan Surah. It recalls what Allah did to Abrahah and his army with the elephant when they set out to destroy the Ka'bah: He brought their plan to nothing, sent birds in flocks pelting them with stones of hardened clay, and left them like eaten-up leaves of crops. The selected teachings are not a complete list.",
           "note": "Arabic كورق زرع مأكول (leaves of crops), as in the Somali."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الفيل سورة مكية. تذكّر بما فعل الله بأبرهة وجيشه أصحاب الفيل حين أرادوا هدم الكعبة؛ أبطل كيدهم، وأرسل عليهم طيرًا جماعات ترميهم بحجارة من طين متحجر، فجعلهم كورق زرع مأكول. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْفِيلِ سُورَةٌ مَكِّيَّةٌ. تُذَكِّرُ بِمَا فَعَلَ اللَّهُ بِأَبْرَهَةَ وَجَيْشِهِ أَصْحَابِ الْفِيلِ حِينَ أَرَادُوا هَدْمَ الْكَعْبَةِ؛ أَبْطَلَ كَيْدَهُمْ، وَأَرْسَلَ عَلَيْهِمْ طَيْرًا جَمَاعَاتٍ تَرْمِيهِمْ بِحِجَارَةٍ مِنْ طِينٍ مُتَحَجِّرٍ، فَجَعَلَهُمْ كَوَرَقِ زَرْعٍ مَأْكُولٍ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -49,7 +60,7 @@
       "claimId": "105-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -75,6 +86,28 @@
           "before": "What Allah did to the army of the elephant when they sought to destroy the Ka'bah is a sign of His power and greatness, His mercy to His servants, His oneness and His Messenger's truthfulness. al-Sa'di: it happened in the year the Messenger of Allah ﷺ was born and was among the forerunners of his mission.",
           "after": "What Allah did to the army of the elephant when they sought to destroy the Ka'bah is a sign of His power and greatness, His mercy to His servants, His oneness and His Messenger's truthfulness. Al-Sa'di: it happened in the year the Messenger of Allah ﷺ was born and was among the forerunners of his mission.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الله يحمي بيته ويُظهر قدرته",
+          "after": "اللَّهُ يَحْمِي بَيْتَهُ وَيُظْهِرُ قُدْرَتَهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ما فعله الله بأصحاب الفيل حين أرادوا هدم الكعبة من أدلة قدرة الله وعظيم شأنه، ورحمته بعباده، وتوحيده، وصدق رسوله، وقال السعدي: كان ذلك في السنة التي وُلد فيها رسول الله ﷺ، فصار من مقدمات رسالته.",
+          "after": "مَا فَعَلَهُ اللَّهُ بِأَصْحَابِ الْفِيلِ حِينَ أَرَادُوا هَدْمَ الْكَعْبَةِ مِنْ أَدِلَّةِ قُدْرَةِ اللَّهِ وَعَظِيمِ شَأْنِهِ، وَرَحْمَتِهِ بِعِبَادِهِ، وَتَوْحِيدِهِ، وَصِدْقِ رَسُولِهِ، وَقَالَ السَّعْدِيُّ: كَانَ ذَلِكَ فِي السَّنَةِ الَّتِي وُلِدَ فِيهَا رَسُولُ اللَّهِ ﷺ، فَصَارَ مِنْ مُقَدِّمَاتِ رِسَالَتِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -83,7 +116,7 @@
       "claimId": "105-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -109,6 +142,28 @@
           "before": "Allah brought to nothing the plan of those who sought to destroy the Ka'bah; they gained nothing of what they hoped for. al-Sa'di: Allah warded off their evil and turned their plot back on them.",
           "after": "Allah brought to nothing the plan of those who sought to destroy the Ka'bah; they gained nothing of what they hoped for. Al-Sa'di: Allah warded off their evil and turned their plot back on them.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الكيد لبيت الله الحرام",
+          "after": "التَّحْذِيرُ مِنَ الْكَيْدِ لِبَيْتِ اللَّهِ الْحَرَامِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جعل الله تدبير من أرادوا هدم الكعبة في ضياع، فما نالوا ما تمنّوه، وقال السعدي: كفى الله شرهم ورد كيدهم في نحورهم.",
+          "after": "جَعَلَ اللَّهُ تَدْبِيرَ مَنْ أَرَادُوا هَدْمَ الْكَعْبَةِ فِي ضَيَاعٍ، فَمَا نَالُوا مَا تَمَنَّوْهُ، وَقَالَ السَّعْدِيُّ: كَفَى اللَّهُ شَرَّهُمْ وَرَدَّ كَيْدَهُمْ فِي نُحُورِهِمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

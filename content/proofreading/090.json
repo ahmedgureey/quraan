@@ -15,18 +15,30 @@
       "claimId": "090-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة البلد سورة مكية. تقسم بالبلد الحرام، وتخبر أن الإنسان خُلق في مكابدة، وتذم من يتباهى بإنفاق ماله ظانًّا أن الله لا يراه، وتذكّر بنعم العينين واللسان وبيان طريقي الخير والشر، وتبين العقبة: عتق الرقبة، والإطعام في المجاعة لليتيم القريب أو المسكين، والإيمان والتواصي بالصبر والرحمة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْبَلَدِ سُورَةٌ مَكِّيَّةٌ. تُقْسِمُ بِالْبَلَدِ الْحَرَامِ، وَتُخْبِرُ أَنَّ الْإِنْسَانَ خُلِقَ فِي مُكَابَدَةٍ، وَتَذُمُّ مَنْ يَتَبَاهَى بِإِنْفَاقِ مَالِهِ ظَانًّا أَنَّ اللَّهَ لَا يَرَاهُ، وَتُذَكِّرُ بِنِعَمِ الْعَيْنَيْنِ وَاللِّسَانِ وَبَيَانِ طَرِيقَيِ الْخَيْرِ وَالشَّرِّ، وَتُبَيِّنُ الْعَقَبَةَ: عِتْقَ الرَّقَبَةِ، وَالْإِطْعَامَ فِي الْمَجَاعَةِ لِلْيَتِيمِ الْقَرِيبِ أَوِ الْمِسْكِينِ، وَالْإِيمَانَ وَالتَّوَاصِيَ بِالصَّبْرِ وَالرَّحْمَةِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "090-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -52,6 +64,28 @@
           "before": "Part of the steep path that separates a person from Paradise is freeing a slave. al-Mukhtasar: male or female; al-Muyassar: a believer; al-Sa'di: by freeing them or helping them pay their freedom contract, and all the more by ransoming a Muslim captive.",
           "after": "Part of the steep path that separates a person from Paradise is freeing a slave. Al-Mukhtasar: male or female; al-Muyassar: a believer; al-Sa'di: by freeing them or helping them pay their freedom contract, and all the more by ransoming a Muslim captive.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "فك الرقبة",
+          "after": "فَكُّ الرَّقَبَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من العقبة التي تفصل الإنسان عن الجنة إعتاق الرقبة، قال المختصر: ذكرًا كانت أو أنثى، وقال الميسر: رقبة مؤمنة، وقال السعدي: بعتقها أو مساعدتها على أداء كتابتها، ومن باب أولى فكاك الأسير المسلم.",
+          "after": "مِنَ الْعَقَبَةِ الَّتِي تَفْصِلُ الْإِنْسَانَ عَنِ الْجَنَّةِ إِعْتَاقُ الرَّقَبَةِ، قَالَ الْمُخْتَصَرُ: ذَكَرًا كَانَتْ أَوْ أُنْثَى، وَقَالَ الْمُيَسَّرُ: رَقَبَةٌ مُؤْمِنَةٌ، وَقَالَ السَّعْدِيُّ: بِعِتْقِهَا أَوْ مُسَاعَدَتِهَا عَلَى أَدَاءِ كِتَابَتِهَا، وَمِنْ بَابِ أَوْلَى فَكَاكُ الْأَسِيرِ الْمُسْلِمِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -60,7 +94,7 @@
       "claimId": "090-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -97,6 +131,28 @@
           "before": "Part of the steep path is feeding, on a day of hunger, an orphan who is a relative or a destitute person who owns nothing. al-Muyassar: it joins the merit of charity and of keeping family ties; al-Sa'di: feeding the neediest at the time of need.",
           "after": "Part of the steep path is feeding, on a day of hunger, an orphan who is a relative or a destitute person who owns nothing. Al-Muyassar: it joins the merit of charity and of keeping family ties; al-Sa'di: feeding the neediest at the time of need.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إطعام اليتيم القريب والمسكين في المجاعة",
+          "after": "إِطْعَامُ الْيَتِيمِ الْقَرِيبِ وَالْمِسْكِينِ فِي الْمَجَاعَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من العقبة الإطعام في يوم مجاعة، يتيمًا له قرابة أو فقيرًا لا شيء له، وقال الميسر: يجتمع فيه فضل الصدقة وصلة الرحم، وقال السعدي: أن يطعم وقت الحاجة أشد الناس حاجة.",
+          "after": "مِنَ الْعَقَبَةِ الْإِطْعَامُ فِي يَوْمِ مَجَاعَةٍ، يَتِيمًا لَهُ قَرَابَةٌ أَوْ فَقِيرًا لَا شَيْءَ لَهُ، وَقَالَ الْمُيَسَّرُ: يَجْتَمِعُ فِيهِ فَضْلُ الصَّدَقَةِ وَصِلَةُ الرَّحِمِ، وَقَالَ السَّعْدِيُّ: أَنْ يُطْعِمَ وَقْتَ الْحَاجَةِ أَشَدَّ النَّاسِ حَاجَةً.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -105,7 +161,7 @@
       "claimId": "090-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -121,6 +177,28 @@
           "before": "Intaas waxaa la socda in qofku ka mid noqdo kuwa rumeeyey oo isu dardaarmay samirka adeecidda, ka fogaanshaha dembiyada iyo dhibaatooyinka, isuna dardaarmay u naxariisashada addoomaha Alle.",
           "after": "Intaas waxaa la socda in qofku ka mid noqdo kuwa rumeeyey oo isu dardaarmay samirka adeecidda, ka fogaanshaha dambiyada iyo dhibaatooyinka, isuna dardaarmay u naxariisashada addoomaha Alle.",
           "note": "Glossary spelling dambi (not dembi)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإيمان والتواصي بالصبر والرحمة",
+          "after": "الْإِيمَانُ وَالتَّوَاصِي بِالصَّبْرِ وَالرَّحْمَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ثم يكون من الذين آمنوا وأوصى بعضهم بعضًا بالصبر على الطاعات وعن المعاصي وعلى البلاء، وبالرحمة بعباد الله.",
+          "after": "ثُمَّ يَكُونُ مِنَ الَّذِينَ آمَنُوا وَأَوْصَى بَعْضُهُمْ بَعْضًا بِالصَّبْرِ عَلَى الطَّاعَاتِ وَعَنِ الْمَعَاصِي وَعَلَى الْبَلَاءِ، وَبِالرَّحْمَةِ بِعِبَادِ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -129,7 +207,7 @@
       "claimId": "090-c04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -157,6 +235,28 @@
           "before": "Allah gave man eyes to see with and showed him the path of good and the path of falsehood. al-Sa'di: these gifts require the servant to fulfil Allah's rights, thank Him, and not use them in disobeying Him.",
           "after": "Allah gave man eyes to see with and showed him the path of good and the path of falsehood. Al-Sa'di: these gifts require the servant to fulfil Allah's rights, thank Him, and not use them in disobeying Him.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "شكر النعم واختيار طريق الخير",
+          "after": "شُكْرُ النِّعَمِ وَاخْتِيَارُ طَرِيقِ الْخَيْرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جعل الله للإنسان عينين يبصر بهما، وعرّفه طريق الخير وطريق الباطل، وقال السعدي: هذه المنن تقتضي أن يقوم العبد بحقوق الله ويشكره ولا يستعين بها على معاصيه.",
+          "after": "جَعَلَ اللَّهُ لِلْإِنْسَانِ عَيْنَيْنِ يُبْصِرُ بِهِمَا، وَعَرَّفَهُ طَرِيقَ الْخَيْرِ وَطَرِيقَ الْبَاطِلِ، وَقَالَ السَّعْدِيُّ: هَذِهِ الْمِنَنُ تَقْتَضِي أَنْ يَقُومَ الْعَبْدُ بِحُقُوقِ اللَّهِ وَيَشْكُرَهُ وَلَا يَسْتَعِينَ بِهَا عَلَى مَعَاصِيهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -165,7 +265,7 @@
       "claimId": "090-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -204,6 +304,28 @@
           "before": "Man boasts of the great wealth he has spent, thinking no one has power over him and that Allah does not see him or ask where he earned it and on what he spent it. al-Sa'di: Allah calls spending on desires and sins \"destroying\" wealth, because the spender gains nothing from it.",
           "after": "Man boasts of the great wealth he has spent, thinking no one has power over him and that Allah does not see him or ask where he earned it and on what he spent it. Al-Sa'di: Allah calls spending on desires and sins \"destroying\" wealth, because the spender gains nothing from it.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من التباهي بالإنفاق في الشهوات وظن أن الله لا يرى",
+          "after": "التَّحْذِيرُ مِنَ التَّبَاهِي بِالْإِنْفَاقِ فِي الشَّهَوَاتِ وَظَنِّ أَنَّ اللَّهَ لَا يَرَى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يتباهى الإنسان بمال كثير أنفقه، ظانًّا أن أحدًا لا يقدر عليه وأن الله لا يراه ولا يحاسبه من أين اكتسبه وفيم أنفقه، وقال السعدي: سمّى الله الإنفاق في الشهوات والمعاصي إهلاكًا لأنه لا ينتفع به المنفق.",
+          "after": "يَتَبَاهَى الْإِنْسَانُ بِمَالٍ كَثِيرٍ أَنْفَقَهُ، ظَانًّا أَنَّ أَحَدًا لَا يَقْدِرُ عَلَيْهِ وَأَنَّ اللَّهَ لَا يَرَاهُ وَلَا يُحَاسِبُهُ مِنْ أَيْنَ اكْتَسَبَهُ وَفِيمَ أَنْفَقَهُ، وَقَالَ السَّعْدِيُّ: سَمَّى اللَّهُ الْإِنْفَاقَ فِي الشَّهَوَاتِ وَالْمَعَاصِي إِهْلَاكًا لِأَنَّهُ لَا يَنْتَفِعُ بِهِ الْمُنْفِقُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

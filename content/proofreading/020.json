@@ -15,22 +15,57 @@
       "claimId": "020-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة طه سورة مكية. تبيّن أن القرآن لم ينزل لشقاء النبي ﷺ بل تذكرة لمن يخشى، وتقص خبر موسى مفصّلًا: النداء بطوى، والإرسال إلى فرعون، وإيمان السحرة، وفتنة العجل، وتذكر قصة آدم وإبليس، وتُختم بالأمر بالصبر والصلاة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ طه سُورَةٌ مَكِّيَّةٌ. تُبَيِّنُ أَنَّ الْقُرْآنَ لَمْ يَنْزِلْ لِشَقَاءِ النَّبِيِّ ﷺ بَلْ تَذْكِرَةً لِمَنْ يَخْشَى، وَتَقُصُّ خَبَرَ مُوسَى مُفَصَّلًا: النِّدَاءَ بِطُوًى، وَالْإِرْسَالَ إِلَى فِرْعَوْنَ، وَإِيمَانَ السَّحَرَةِ، وَفِتْنَةَ الْعِجْلِ، وَتَذْكُرُ قِصَّةَ آدَمَ وَإِبْلِيسَ، وَتُخْتَمُ بِالْأَمْرِ بِالصَّبْرِ وَالصَّلَاةِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "020-c01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "عبادة الله وحده وإقامة الصلاة لذكره",
+          "after": "عِبَادَةُ اللَّهِ وَحْدَهُ وَإِقَامَةُ الصَّلَاةِ لِذِكْرِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أخبر الله موسى أنه لا معبود بحق غيره، وأمره أن يعبده وحده ويقيم الصلاة لذكره.",
+          "after": "أَخْبَرَ اللَّهُ مُوسَى أَنَّهُ لَا مَعْبُودَ بِحَقٍّ غَيْرُهُ، وَأَمَرَهُ أَنْ يَعْبُدَهُ وَحْدَهُ وَيُقِيمَ الصَّلَاةَ لِذِكْرِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -52,6 +87,28 @@
           "before": "إن الله لغفار لمن تاب وآمن وعمل صالحًا ثم استقام على الحق.",
           "after": "الله كثير المغفرة لكل من رجع إليه تائبًا، وصدّق به، وأتى بالعمل الصالح، ثم ثبت على الحق.",
           "note": "Removed the 6-word run of 20:82 (لغفار لمن تاب وآمن وعمل صالحًا ثم); same four conditions and the same promise."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التوبة والإيمان والعمل الصالح والاستقامة",
+          "after": "التَّوْبَةُ وَالْإِيمَانُ وَالْعَمَلُ الصَّالِحُ وَالِاسْتِقَامَةُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الله كثير المغفرة لكل من رجع إليه تائبًا، وصدّق به، وأتى بالعمل الصالح، ثم ثبت على الحق.",
+          "after": "اللَّهُ كَثِيرُ الْمَغْفِرَةِ لِكُلِّ مَنْ رَجَعَ إِلَيْهِ تَائِبًا، وَصَدَّقَ بِهِ، وَأَتَى بِالْعَمَلِ الصَّالِحِ، ثُمَّ ثَبَتَ عَلَى الْحَقِّ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -75,6 +132,28 @@
           "before": "نُهي النبي ﷺ عن العجلة بالقرآن قبل أن يُقضى إليه وحيه، وأُمر أن يقول: رب زدني علمًا.",
           "after": "نُهي النبي ﷺ عن العجلة بالقرآن قبل أن يكتمل نزول الوحي عليه، وأُمر أن يسأل ربه أن يزيده علمًا.",
           "note": "Quoted supplication رب زدني علمًا and قبل أن يُقضى إليه وحيه (verse wording) turned into reported speech; same meaning, matching so/en."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سؤال الله الزيادة في العلم",
+          "after": "سُؤَالُ اللَّهِ الزِّيَادَةَ فِي الْعِلْمِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي النبي ﷺ عن العجلة بالقرآن قبل أن يكتمل نزول الوحي عليه، وأُمر أن يسأل ربه أن يزيده علمًا.",
+          "after": "نُهِيَ النَّبِيُّ ﷺ عَنِ الْعَجَلَةِ بِالْقُرْآنِ قَبْلَ أَنْ يَكْتَمِلَ نُزُولُ الْوَحْيِ عَلَيْهِ، وَأُمِرَ أَنْ يَسْأَلَ رَبَّهُ أَنْ يَزِيدَهُ عِلْمًا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -98,6 +177,28 @@
           "before": "أُمر النبي ﷺ بالصبر على ما يقوله المكذبون، والتسبيح بحمد ربه قبل طلوع الشمس وقبل غروبها ومن آناء الليل، وفسّره المختصر والميسر بالصلوات.",
           "after": "أُمر النبي ﷺ بالصبر على ما يقوله المكذبون، وأن يسبّح ربه حامدًا له قبل شروق الشمس وقبل مغيبها وفي ساعات الليل، وفسّره المختصر والميسر بالصلوات.",
           "note": "The Arabic repeated a 7-word run of 20:130 (قبل طلوع الشمس وقبل غروبها ومن آناء الليل) and بحمد ربه; rephrased with the same times."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الصبر والتسبيح في أوقات الصلاة",
+          "after": "الصَّبْرُ وَالتَّسْبِيحُ فِي أَوْقَاتِ الصَّلَاةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ بالصبر على ما يقوله المكذبون، وأن يسبّح ربه حامدًا له قبل شروق الشمس وقبل مغيبها وفي ساعات الليل، وفسّره المختصر والميسر بالصلوات.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ بِالصَّبْرِ عَلَى مَا يَقُولُهُ الْمُكَذِّبُونَ، وَأَنْ يُسَبِّحَ رَبَّهُ حَامِدًا لَهُ قَبْلَ شُرُوقِ الشَّمْسِ وَقَبْلَ مَغِيبِهَا وَفِي سَاعَاتِ اللَّيْلِ، وَفَسَّرَهُ الْمُخْتَصَرُ وَالْمُيَسَّرُ بِالصَّلَوَاتِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -121,6 +222,28 @@
           "before": "أُمر النبي ﷺ أن يأمر أهله بالصلاة ويصطبر عليها، والعاقبة للتقوى.",
           "after": "أُمر النبي ﷺ أن يأمر أهله بأداء الصلاة وأن يصبر على المداومة عليها، والعاقبة الحسنة لأهل التقوى.",
           "note": "Followed 20:132 word by word with pronouns changed (يأمر أهله بالصلاة ويصطبر عليها، والعاقبة للتقوى); rephrased, same content."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أمر الأهل بالصلاة والاصطبار عليها",
+          "after": "أَمْرُ الْأَهْلِ بِالصَّلَاةِ وَالِاصْطِبَارُ عَلَيْهَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يأمر أهله بأداء الصلاة وأن يصبر على المداومة عليها، والعاقبة الحسنة لأهل التقوى.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ أَنْ يَأْمُرَ أَهْلَهُ بِأَدَاءِ الصَّلَاةِ وَأَنْ يَصْبِرَ عَلَى الْمُدَاوَمَةِ عَلَيْهَا، وَالْعَاقِبَةُ الْحَسَنَةُ لِأَهْلِ التَّقْوَى.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -156,6 +279,28 @@
           "before": "The Children of Israel were told to eat of the good things provided and not transgress in them, or Allah's anger would fall on them — and whoever it falls on is ruined.",
           "after": "The Children of Israel were told to eat of the good things provided for them and not to transgress in them, or Allah's anger would fall on them; and whoever it falls on is ruined.",
           "note": "'provided' lacked 'for them'; parallel 'not to'; dash replaced by a semicolon."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الطغيان في النعمة",
+          "after": "التَّحْذِيرُ مِنَ الطُّغْيَانِ فِي النِّعْمَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "طُلب من بني إسرائيل أن يأكلوا من الطيب الذي رزقهم الله ولا يتجاوزوا فيه الحد، وإلا نزل بهم غضب الله، ومن نزل به غضبه فقد هلك.",
+          "after": "طُلِبَ مِنْ بَنِي إِسْرَائِيلَ أَنْ يَأْكُلُوا مِنَ الطَّيِّبِ الَّذِي رَزَقَهُمُ اللَّهُ وَلَا يَتَجَاوَزُوا فِيهِ الْحَدَّ، وَإِلَّا نَزَلَ بِهِمْ غَضَبُ اللَّهِ، وَمَنْ نَزَلَ بِهِ غَضَبُهُ فَقَدْ هَلَكَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -179,6 +324,28 @@
           "before": "من أعرض عن ذكر الله — كتابه — عاش عيشة ضيقة، ويُبعث يوم القيامة فاقدًا بصره.",
           "after": "من أعرض عن ذكر الله (أي كتابه) عاش عيشة ضيقة، ويُبعث يوم القيامة فاقدًا بصره.",
           "note": "Dashes are not Arabic punctuation; explanatory gloss put in parentheses (أي كتابه)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الإعراض عن ذكر الله",
+          "after": "التَّحْذِيرُ مِنَ الْإِعْرَاضِ عَنْ ذِكْرِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من أعرض عن ذكر الله (أي كتابه) عاش عيشة ضيقة، ويُبعث يوم القيامة فاقدًا بصره.",
+          "after": "مَنْ أَعْرَضَ عَنْ ذِكْرِ اللَّهِ (أَيْ كِتَابِهِ) عَاشَ عِيشَةً ضَيِّقَةً، وَيُبْعَثُ يَوْمَ الْقِيَامَةِ فَاقِدًا بَصَرَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -213,6 +380,28 @@
           "before": "The Prophet ﷺ is forbidden to look longingly at the worldly splendour given to some deniers as a test; his Lord's provision is better and more lasting.",
           "after": "The Prophet ﷺ is prohibited from looking longingly at the worldly splendour given to some deniers as a test; his Lord's provision is better and more lasting.",
           "note": "نُهي → 'prohibited' (glossary §5)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن مد العين إلى زهرة الدنيا",
+          "after": "النَّهْيُ عَنْ مَدِّ الْعَيْنِ إِلَى زَهْرَةِ الدُّنْيَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي النبي ﷺ أن يتطلع بعينيه إلى ما أُعطيه بعض المكذبين من بهجة الحياة الدنيا وزينتها اختبارًا لهم، فما عند ربه من رزق أفضل وأدوم.",
+          "after": "نُهِيَ النَّبِيُّ ﷺ أَنْ يَتَطَلَّعَ بِعَيْنَيْهِ إِلَى مَا أُعْطِيَهُ بَعْضُ الْمُكَذِّبِينَ مِنْ بَهْجَةِ الْحَيَاةِ الدُّنْيَا وَزِينَتِهَا اخْتِبَارًا لَهُمْ، فَمَا عِنْدَ رَبِّهِ مِنْ رِزْقٍ أَفْضَلُ وَأَدْوَمُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

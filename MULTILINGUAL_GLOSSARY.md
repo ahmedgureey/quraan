@@ -16,7 +16,7 @@ It records the forms the 114 drafts actually use after the Phase 12 review (coun
 | Somali orthography | Official Latin script: `c` = ع, `x` = ح, `q` = ق, `dh` = ذ/ض/ظ (as commonly written), long vowels doubled, hamza as `'` (Qur'aan, mu'min, malaa'ig) |
 | Somali article | Use the definite form in running text (salaadda, sakada, Jannada); the dictionary form appears only in this table's "base" column where useful |
 | English | Plain English first. Add the transliterated term in parentheses where it helps recognition, at most once per item: "mindfulness of Allah (taqwa)" |
-| Arabic | Modern Standard Arabic. Add diacritics only where a word would otherwise be ambiguous; never fully vocalise (fully vocalised Arabic looks like verse text and triggers `POSSIBLE_VERSE_TEXT`) |
+| Arabic | Modern Standard Arabic. Content is fully vocalised since 2026-12-23, at the owner's request (ARABIC_LINGUISTIC_VERIFICATION_REPORT.md). `POSSIBLE_VERSE_TEXT` warns on it as expected |
 | Honorific ﷺ | After "the Messenger / the Prophet / Muhammad" in all three languages. The same character is used everywhere; it is the only Arabic-script character allowed in Somali and English text |
 | Allah | Somali **Alle**, English **Allah**, never "God" for الله. Lower-case "god(s)" only for false gods or the general idea of a deity (إله) |
 | Names of prophets | Somali as in the drafts: Aadam, Nuux, Ibraahiim, Muuse, Ciise, Yuusuf, Maryam, Zakariyaa. English: Adam, Noah, Abraham, Moses, Jesus, Joseph, Mary, Zechariah, Jacob, Lot, Jonah, David, Solomon, Job, Aaron (applied in Phase 12 across all 114 files). Hud, Salih, Shu'ayb, Ilyas, Idris, Yahya and Qarun stay transliterated (no single established English form; reviewer may revisit). A Surah's own English name (Yunus, Yusuf, Ibrahim, Maryam, Nuh) is not changed |
@@ -24,7 +24,7 @@ It records the forms the 114 drafts actually use after the Phase 12 review (coun
 | Scholar names (Phase 13) | Mid-sentence: al-Sa'di, al-Muyassar, Ibn Kathir, al-Mukhtasar (Somali: al-Sacdi …). At the start of a sentence: **Al-**Sa'di / **Al-**Sacdi. An attribution keeps its verb ("Al-Sa'di says …" / "Al-Sacdi wuxuu leeyahay …") rather than a bare colon where that reads better |
 | Verse references in Arabic text (Phase 13) | Digits 0–9, as in the app's reference labels; not ١٥١ (TEXT_TYPOGRAPHY warning). Write a range in words, «في الآيات من 22 إلى 39», not «22–39»: in RTL the dash range breaks badly at line ends (found in the Phase 13 app test) |
 | Arabic punctuation (Phase 13) | ، ؛ ؟ in Arabic; never , ; ? (TEXT_TYPOGRAPHY warning) |
-| Arabic diacritics (Phase 13) | Only where a word would otherwise be misread: passive (أُمِر، نُهِي، يُشرع، أُعطي)، a distinguishing shadda (مطهّرة، يصلّون)، a needed ending. No decorative tanween or shadda. Highest share in any field after Phase 13: 13% |
+| Arabic diacritics (Phase 13; replaced on 2026-12-23 by full vocalisation) | Only where a word would otherwise be misread: passive (أُمِر، نُهِي، يُشرع، أُعطي)، a distinguishing shadda (مطهّرة، يصلّون)، a needed ending. No decorative tanween or shadda. Highest share in any field after Phase 13: 13% |
 
 ## 2. Belief
 

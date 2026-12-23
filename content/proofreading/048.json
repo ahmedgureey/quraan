@@ -15,11 +15,23 @@
       "claimId": "048-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الفتح سورة مدنية تتعلق بصلح الحديبية. تذكر الفتح الذي منّ الله به على النبي ﷺ، والسكينة في قلوب المؤمنين، وبيعة الرضوان، والأعراب المخلَّفين، وصفات النبي ﷺ وأصحابه. ولم تُلخَّص أحكام القتال والغنائم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْفَتْحِ سُورَةٌ مَدَنِيَّةٌ تَتَعَلَّقُ بِصُلْحِ الْحُدَيْبِيَةِ. تَذْكُرُ الْفَتْحَ الَّذِي مَنَّ اللَّهُ بِهِ عَلَى النَّبِيِّ ﷺ، وَالسَّكِينَةَ فِي قُلُوبِ الْمُؤْمِنِينَ، وَبَيْعَةَ الرِّضْوَانِ، وَالْأَعْرَابَ الْمُخَلَّفِينَ، وَصِفَاتِ النَّبِيِّ ﷺ وَأَصْحَابِهِ. وَلَمْ تُلَخَّصْ أَحْكَامُ الْقِتَالِ وَالْغَنَائِمِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -63,6 +75,28 @@
           "before": "The Prophet ﷺ was sent so that people believe in Allah and His Messenger, honour and revere, and glorify Allah morning and evening. al-Mukhtasar and al-Sa'di: honouring and revering the Messenger; al-Muyassar: honouring Allah.",
           "after": "The Prophet ﷺ was sent so that people believe in Allah and His Messenger, honour and revere, and glorify Allah morning and evening. Al-Mukhtasar and al-Sa'di: honouring and revering the Messenger; al-Muyassar: honouring Allah.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإيمان وتوقير الرسول والتسبيح",
+          "after": "الْإِيمَانُ وَتَوْقِيرُ الرَّسُولِ وَالتَّسْبِيحُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُرسل النبي ﷺ ليؤمن الناس بالله ورسوله ويعظِّموا ويوقِّروا ويسبحوا الله أول النهار وآخره. قال المختصر والسعدي: تعظيم الرسول وتوقيره، وقال الميسر: تعظيم الله.",
+          "after": "أُرْسِلَ النَّبِيُّ ﷺ لِيُؤْمِنَ النَّاسُ بِاللَّهِ وَرَسُولِهِ وَيُعَظِّمُوا وَيُوَقِّرُوا وَيُسَبِّحُوا اللَّهَ أَوَّلَ النَّهَارِ وَآخِرَهُ. قَالَ الْمُخْتَصَرُ وَالسَّعْدِيُّ: تَعْظِيمُ الرَّسُولِ وَتَوْقِيرُهُ، وَقَالَ الْمُيَسَّرُ: تَعْظِيمُ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -71,11 +105,34 @@
       "claimId": "048-c02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الوفاء بالعهد مع الله",
+          "after": "الْوَفَاءُ بِالْعَهْدِ مَعَ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الذين بايعوا النبي ﷺ في الحديبية على القتال وعدم الفرار (بيعة الرضوان) إنما عقدوا العهد مع الله، فمن نقض بيعته عاد ضرر نقضه عليه، ومن وفى بعهده أعطاه الله ثوابًا عظيمًا هو الجنة.",
+          "after": "الَّذِينَ بَايَعُوا النَّبِيَّ ﷺ فِي الْحُدَيْبِيَةِ عَلَى الْقِتَالِ وَعَدَمِ الْفِرَارِ (بَيْعَةُ الرِّضْوَانِ) إِنَّمَا عَقَدُوا الْعَهْدَ مَعَ اللَّهِ، فَمَنْ نَقَضَ بَيْعَتَهُ عَادَ ضَرَرُ نَقْضِهِ عَلَيْهِ، وَمَنْ وَفَى بِعَهْدِهِ أَعْطَاهُ اللَّهُ ثَوَابًا عَظِيمًا هُوَ الْجَنَّةُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": [
         {
           "kind": "religious",
@@ -89,7 +146,7 @@
       "claimId": "048-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -115,6 +172,28 @@
           "before": "At al-Hudaybiyah Allah sent calm and steadiness down into the believers' hearts, and their conviction and faith increased. al-Sa'di: this is one of Allah's favours to His servant in times of trial.",
           "after": "At al-Hudaybiyah Allah sent calm and steadiness down into the believers' hearts, and their conviction and faith increased. Al-Sa'di: this is one of Allah's favours to His servant in times of trial.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "السكينة تزيد الإيمان",
+          "after": "السَّكِينَةُ تَزِيدُ الْإِيمَانَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أنزل الله الطمأنينة والثبات في قلوب المؤمنين يوم الحديبية فازداد تصديقهم وإيمانهم، وقال السعدي: هي من نعمة الله على عبده عند نزول المحن.",
+          "after": "أَنْزَلَ اللَّهُ الطُّمَأْنِينَةَ وَالثَّبَاتَ فِي قُلُوبِ الْمُؤْمِنِينَ يَوْمَ الْحُدَيْبِيَةِ فَازْدَادَ تَصْدِيقُهُمْ وَإِيمَانُهُمْ، وَقَالَ السَّعْدِيُّ: هِيَ مِنْ نِعْمَةِ اللَّهِ عَلَى عَبْدِهِ عِنْدَ نُزُولِ الْمِحَنِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -123,18 +202,41 @@
       "claimId": "048-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التراحم والصلاة وابتغاء رضوان الله",
+          "after": "التَّرَاحُمُ وَالصَّلَاةُ وَابْتِغَاءُ رِضْوَانِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "وُصف النبي ﷺ وأصحابه بالتراحم والتعاطف فيما بينهم، وبكثرة الصلاة، وبأن مقصودهم بعبادتهم طلب ثواب الله ورضاه.",
+          "after": "وُصِفَ النَّبِيُّ ﷺ وَأَصْحَابُهُ بِالتَّرَاحُمِ وَالتَّعَاطُفِ فِيمَا بَيْنَهُمْ، وَبِكَثْرَةِ الصَّلَاةِ، وَبِأَنَّ مَقْصُودَهُمْ بِعِبَادَتِهِمْ طَلَبُ ثَوَابِ اللَّهِ وَرِضَاهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "048-p01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -149,6 +251,28 @@
           "before": "The hypocrites and polytheists assumed that Allah would not support His religion; they are threatened with punishment and His anger.",
           "after": "The hypocrites and polytheists assumed that Allah would not support His religion, so Allah threatened them with punishment and His anger.",
           "note": "Arabic فتوعدهم الله names Allah as the one who threatens; the passive dropped the agent."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من ظن السوء بالله",
+          "after": "التَّحْذِيرُ مِنْ ظَنِّ السَّوْءِ بِاللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ظن المنافقون والمشركون بالله أنه لا ينصر دينه، فتوعدهم الله بالعذاب والغضب.",
+          "after": "ظَنَّ الْمُنَافِقُونَ وَالْمُشْرِكُونَ بِاللَّهِ أَنَّهُ لَا يَنْصُرُ دِينَهُ، فَتَوَعَّدَهُمُ اللَّهُ بِالْعَذَابِ وَالْغَضَبِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -157,7 +281,7 @@
       "claimId": "048-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -184,6 +308,28 @@
           "before": "The desert Arabs who stayed behind from going out with the Prophet ﷺ excused themselves by being busy with their wealth and families and asked him to seek forgiveness for them, but their words had no reality in their hearts.",
           "after": "The desert Arabs who stayed behind from going out with the Prophet ﷺ excused themselves on the grounds that they were busy with their wealth and families, and asked him to seek forgiveness for them, but their words had no reality in their hearts.",
           "note": "\"excused themselves by being busy\" said the excuse was the busyness itself; rephrased."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من مخالفة القول لما في القلب",
+          "after": "التَّحْذِيرُ مِنْ مُخَالَفَةِ الْقَوْلِ لِمَا فِي الْقَلْبِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "اعتذر المتخلفون من الأعراب عن الخروج مع النبي ﷺ بانشغالهم بأموالهم وأهليهم، وطلبوا أن يستغفر لهم، وكان كلامهم هذا لا حقيقة له في قلوبهم.",
+          "after": "اعْتَذَرَ الْمُتَخَلِّفُونَ مِنَ الْأَعْرَابِ عَنِ الْخُرُوجِ مَعَ النَّبِيِّ ﷺ بِانْشِغَالِهِمْ بِأَمْوَالِهِمْ وَأَهْلِيهِمْ، وَطَلَبُوا أَنْ يَسْتَغْفِرَ لَهُمْ، وَكَانَ كَلَامُهُمْ هَذَا لَا حَقِيقَةَ لَهُ فِي قُلُوبِهِمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -192,11 +338,34 @@
       "claimId": "048-p03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من حمية الجاهلية",
+          "after": "التَّحْذِيرُ مِنْ حَمِيَّةِ الْجَاهِلِيَّةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "امتلأت قلوب الكفار يوم الحديبية بأنفة الجاهلية التي تتبع الهوى لا الحق، فأنزل الله الطمأنينة على رسوله والمؤمنين فلم يقابلوهم بمثل فعلهم، وألزمهم كلمة التوحيد.",
+          "after": "امْتَلَأَتْ قُلُوبُ الْكُفَّارِ يَوْمَ الْحُدَيْبِيَةِ بِأَنَفَةِ الْجَاهِلِيَّةِ الَّتِي تَتَّبِعُ الْهَوَى لَا الْحَقَّ، فَأَنْزَلَ اللَّهُ الطُّمَأْنِينَةَ عَلَى رَسُولِهِ وَالْمُؤْمِنِينَ فَلَمْ يُقَابِلُوهُمْ بِمِثْلِ فِعْلِهِمْ، وَأَلْزَمَهُمْ كَلِمَةَ التَّوْحِيدِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     }
   ]

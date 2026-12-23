@@ -15,7 +15,7 @@
       "claimId": "044-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -30,6 +30,17 @@
           "before": "Suuradda Ad-Dukhaan waa suurad Makki ah. Waxay ku bilaabanaysaa soo dejinta Qur'aanka habeen barakaysan, waxayna sheegaysaa kuwa shaki ku ciyaaraya, qiiqa iyo cadaabka, qisada Muuse iyo qowmka Fircoon, beeninta soo-bixinta, in abuurku ujeeddo leeyahay, geedka Zaqquum iyo nimcada kuwa Alle ka cabsada. Suuraddu waa gaaban tahay; casharro yar ayaa laga doortay.",
           "after": "Suuradda Ad-Dukhaan waa suurad Makki ah. Waxay ku bilaabanaysaa soo dejinta Qur'aanka habeen barakaysan, waxayna sheegaysaa kuwa shaki ku ciyaaraya, qiiqa iyo cadaabka, qisada Muuse iyo qowmka Fircoon, beeninta soo-bixinta, in abuurku ujeeddo leeyahay, geedka Zaqquum iyo nimcada kuwa Alle ka cabsada. Suuraddu way gaaban tahay; sidaas darteed casharro yar ayaa laga doortay.",
           "note": "\"waa gaaban tahay\" mixes the focus marker waa with the verb tahay; corrected to \"way gaaban tahay\" and the causal link (Arabic ف) made explicit."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الدخان سورة مكية. تبدأ بإنزال القرآن في ليلة مباركة، وتذكر الشاكّين اللاعبين، والدخان والعذاب، وقصة موسى وقوم فرعون، وإنكار البعث، وأن الخلق لحكمة، وشجرة الزقوم، ونعيم المتقين. والسورة قصيرة، فاختيرت منها تعاليم قليلة.",
+          "after": "سُورَةُ الدُّخَانِ سُورَةٌ مَكِّيَّةٌ. تَبْدَأُ بِإِنْزَالِ الْقُرْآنِ فِي لَيْلَةٍ مُبَارَكَةٍ، وَتَذْكُرُ الشَّاكِّينَ اللَّاعِبِينَ، وَالدُّخَانَ وَالْعَذَابَ، وَقِصَّةَ مُوسَى وَقَوْمِ فِرْعَوْنَ، وَإِنْكَارَ الْبَعْثِ، وَأَنَّ الْخَلْقَ لِحِكْمَةٍ، وَشَجَرَةَ الزَّقُّومِ، وَنَعِيمَ الْمُتَّقِينَ. وَالسُّورَةُ قَصِيرَةٌ، فَاخْتِيرَتْ مِنْهَا تَعَالِيمُ قَلِيلَةٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -38,7 +49,7 @@
       "claimId": "044-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -64,6 +75,28 @@
           "before": "The Quran was sent down on the Night of Decree, a night of abundant good, to warn people. al-Muyassar: that night is in Ramadan.",
           "after": "The Quran was sent down on the Night of Decree, a night of abundant good, to warn people. Al-Muyassar: that night is in Ramadan.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نزول القرآن في ليلة مباركة",
+          "after": "نُزُولُ الْقُرْآنِ فِي لَيْلَةٍ مُبَارَكَةٍ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُنزل القرآن في ليلة القدر، وهي ليلة كثيرة الخيرات، إنذارًا للناس، وقال الميسر: وهي في رمضان.",
+          "after": "أُنْزِلَ الْقُرْآنُ فِي لَيْلَةِ الْقَدْرِ، وَهِيَ لَيْلَةٌ كَثِيرَةُ الْخَيْرَاتِ، إِنْذَارًا لِلنَّاسِ، وَقَالَ الْمُيَسَّرُ: وَهِيَ فِي رَمَضَانَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -72,7 +105,7 @@
       "claimId": "044-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -98,6 +131,28 @@
           "before": "Allah did not create the heavens and the earth in play but for profound wisdom; most polytheists do not know it and so do not reflect. al-Sa'di: so that He alone is worshipped.",
           "after": "Allah did not create the heavens and the earth in play but for profound wisdom; most polytheists do not know it and so do not reflect. Al-Sa'di: so that He alone is worshipped.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الخلق لحكمة",
+          "after": "الْخَلْقُ لِحِكْمَةٍ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لم يخلق الله السماوات والأرض لعبًا بل لحكمة بالغة، وأكثر المشركين لا يعلمون فلم يتفكروا، وقال السعدي: ليعبدوه وحده.",
+          "after": "لَمْ يَخْلُقِ اللَّهُ السَّمَاوَاتِ وَالْأَرْضَ لَعِبًا بَلْ لِحِكْمَةٍ بَالِغَةٍ، وَأَكْثَرُ الْمُشْرِكِينَ لَا يَعْلَمُونَ فَلَمْ يَتَفَكَّرُوا، وَقَالَ السَّعْدِيُّ: لِيَعْبُدُوهُ وَحْدَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -106,18 +161,41 @@
       "claimId": "044-c03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التقوى سبب الأمن",
+          "after": "التَّقْوَى سَبَبُ الْأَمْنِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المتقون بامتثال أوامر الله واجتناب نواهيه في مقام آمن من كل مكروه.",
+          "after": "الْمُتَّقُونَ بِامْتِثَالِ أَوَامِرِ اللَّهِ وَاجْتِنَابِ نَوَاهِيهِ فِي مَقَامٍ آمِنٍ مِنْ كُلِّ مَكْرُوهٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "044-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -143,6 +221,28 @@
           "before": "Moses warned Pharaoh's people against exalting themselves over Allah by abandoning His worship and lording it over His servants. al-Muyassar: by denying His messengers.",
           "after": "Moses warned Pharaoh's people against exalting themselves over Allah by abandoning His worship and lording it over His servants. Al-Muyassar: by denying His messengers.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من التكبر على الله",
+          "after": "التَّحْذِيرُ مِنَ التَّكَبُّرِ عَلَى اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "حذّر موسى قوم فرعون من التكبر على الله بترك عبادته والاستعلاء على عباده، وقال الميسر: بتكذيب رسله.",
+          "after": "حَذَّرَ مُوسَى قَوْمَ فِرْعَوْنَ مِنَ التَّكَبُّرِ عَلَى اللَّهِ بِتَرْكِ عِبَادَتِهِ وَالِاسْتِعْلَاءِ عَلَى عِبَادِهِ، وَقَالَ الْمُيَسَّرُ: بِتَكْذِيبِ رُسُلِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -151,11 +251,34 @@
       "claimId": "044-p02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من العودة إلى الكفر بعد كشف العذاب",
+          "after": "التَّحْذِيرُ مِنَ الْعَوْدَةِ إِلَى الْكُفْرِ بَعْدَ كَشْفِ الْعَذَابِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أخبر الله أنه إذا كشف العذاب عنهم قليلًا عادوا إلى كفرهم وتكذيبهم.",
+          "after": "أَخْبَرَ اللَّهُ أَنَّهُ إِذَا كَشَفَ الْعَذَابَ عَنْهُمْ قَلِيلًا عَادُوا إِلَى كُفْرِهِمْ وَتَكْذِيبِهِمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -201,6 +324,28 @@
           "before": "Pharaoh and his people left behind gardens, springs, crops, dwellings and the comfort they enjoyed when they were destroyed.",
           "after": "When Pharaoh and his people were destroyed, they left behind gardens, springs, crops, dwellings and the comfort they had enjoyed.",
           "note": "\"the comfort they enjoyed when they were destroyed\" was ambiguous; time clause moved to the front."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نعيم الدنيا لا يدوم",
+          "after": "نَعِيمُ الدُّنْيَا لَا يَدُومُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ترك فرعون وقومه بعد هلاكهم بساتين وعيونًا وزروعًا ومنازل، ونعيمًا كانوا يتمتعون به.",
+          "after": "تَرَكَ فِرْعَوْنُ وَقَوْمُهُ بَعْدَ هَلَاكِهِمْ بَسَاتِينَ وَعُيُونًا وَزُرُوعًا وَمَنَازِلَ، وَنَعِيمًا كَانُوا يَتَمَتَّعُونَ بِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

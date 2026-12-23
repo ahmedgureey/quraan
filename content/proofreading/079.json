@@ -15,18 +15,30 @@
       "claimId": "079-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة النازعات سورة مكية. تقسم بالملائكة، وتصف النفختين وخوف المكذبين، وتقص خبر موسى وفرعون والعبرة في عقابه، وتستدل بخلق السماء والأرض على البعث، وتفرّق بين من طغى وآثر الدنيا ومن خاف مقام ربه ونهى النفس عن الهوى. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ النَّازِعَاتِ سُورَةٌ مَكِّيَّةٌ. تُقْسِمُ بِالْمَلَائِكَةِ، وَتَصِفُ النَّفْخَتَيْنِ وَخَوْفَ الْمُكَذِّبِينَ، وَتَقُصُّ خَبَرَ مُوسَى وَفِرْعَوْنَ وَالْعِبْرَةَ فِي عِقَابِهِ، وَتَسْتَدِلُّ بِخَلْقِ السَّمَاءِ وَالْأَرْضِ عَلَى الْبَعْثِ، وَتُفَرِّقُ بَيْنَ مَنْ طَغَى وَآثَرَ الدُّنْيَا وَمَنْ خَافَ مَقَامَ رَبِّهِ وَنَهَى النَّفْسَ عَنِ الْهَوَى. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "079-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -54,6 +66,28 @@
           "before": "Whoever fears standing before his Lord and restrains himself from desire, Paradise is his abode. al-Mukhtasar: from following desires Allah has forbidden; al-Muyassar: from corrupt desires; al-Sa'di: his desire comes to follow what the Messenger brought.",
           "after": "Whoever fears standing before his Lord and restrains himself from desire, Paradise is his abode. Al-Mukhtasar: from following desires Allah has forbidden; al-Muyassar: from corrupt desires; al-Sa'di: his desire comes to follow what the Messenger brought.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الخوف من مقام الرب ونهي النفس عن الهوى",
+          "after": "الْخَوْفُ مِنْ مَقَامِ الرَّبِّ وَنَهْيُ النَّفْسِ عَنِ الْهَوَى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من خاف القيام بين يدي ربه ونهى نفسه عن هواها فالجنة مأواه، قال المختصر: عن اتباع ما تهواه مما حرّمه الله، وقال الميسر: عن الأهواء الفاسدة، وقال السعدي: صار هواه تبعًا لما جاء به الرسول.",
+          "after": "مَنْ خَافَ الْقِيَامَ بَيْنَ يَدَيْ رَبِّهِ وَنَهَى نَفْسَهُ عَنْ هَوَاهَا فَالْجَنَّةُ مَأْوَاهُ، قَالَ الْمُخْتَصَرُ: عَنِ اتِّبَاعِ مَا تَهْوَاهُ مِمَّا حَرَّمَهُ اللَّهُ، وَقَالَ الْمُيَسَّرُ: عَنِ الْأَهْوَاءِ الْفَاسِدَةِ، وَقَالَ السَّعْدِيُّ: صَارَ هَوَاهُ تَبَعًا لِمَا جَاءَ بِهِ الرَّسُولُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -62,7 +96,7 @@
       "claimId": "079-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -88,6 +122,28 @@
           "before": "In Pharaoh's punishment in this world and the next is a lesson for whoever fears Allah. al-Sa'di: he learns that Allah punishes whoever is arrogant and disobeys, in this world and the Hereafter.",
           "after": "In Pharaoh's punishment in this world and the next is a lesson for whoever fears Allah. Al-Sa'di: he learns that Allah punishes whoever is arrogant and disobeys, in this world and the Hereafter.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الاعتبار بعقوبة فرعون",
+          "after": "الِاعْتِبَارُ بِعُقُوبَةِ فِرْعَوْنَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "في عقوبة فرعون في الدنيا والآخرة عبرة لمن يخشى الله، وقال السعدي: يعرف أن كل من تكبر وعصى عاقبه الله في الدنيا والآخرة.",
+          "after": "فِي عُقُوبَةِ فِرْعَوْنَ فِي الدُّنْيَا وَالْآخِرَةِ عِبْرَةٌ لِمَنْ يَخْشَى اللَّهَ، وَقَالَ السَّعْدِيُّ: يَعْرِفُ أَنَّ كُلَّ مَنْ تَكَبَّرَ وَعَصَى عَاقَبَهُ اللَّهُ فِي الدُّنْيَا وَالْآخِرَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -96,7 +152,7 @@
       "claimId": "079-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -122,6 +178,28 @@
           "before": "Whoever transgresses and prefers the life of this world over the Hereafter, the Fire is his abode. al-Muyassar: rebelled against Allah's command; al-Sa'di: dared to commit major sins, gave his effort to this world and forgot the Hereafter.",
           "after": "Whoever transgresses and prefers the life of this world over the Hereafter, the Fire is his abode. Al-Muyassar: rebelled against Allah's command; al-Sa'di: dared to commit major sins, gave his effort to this world and forgot the Hereafter.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الطغيان وإيثار الدنيا",
+          "after": "التَّحْذِيرُ مِنَ الطُّغْيَانِ وَإِيثَارِ الدُّنْيَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من تجاوز الحد وآثر الحياة الدنيا على الآخرة فالنار مأواه، وقال الميسر: تمرد على أمر الله، وقال السعدي: تجرأ على المعاصي الكبار وصار سعيه للدنيا ونسي الآخرة.",
+          "after": "مَنْ تَجَاوَزَ الْحَدَّ وَآثَرَ الْحَيَاةَ الدُّنْيَا عَلَى الْآخِرَةِ فَالنَّارُ مَأْوَاهُ، وَقَالَ الْمُيَسَّرُ: تَمَرَّدَ عَلَى أَمْرِ اللَّهِ، وَقَالَ السَّعْدِيُّ: تَجَرَّأَ عَلَى الْمَعَاصِي الْكِبَارِ وَصَارَ سَعْيُهُ لِلدُّنْيَا وَنَسِيَ الْآخِرَةَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

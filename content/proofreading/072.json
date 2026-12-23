@@ -15,7 +15,7 @@
       "claimId": "072-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -30,6 +30,17 @@
           "before": "Suuradda Al-Jinn waa suurad Makki ah. Waxay ka warramaysaa koox jinni ah oo Qur'aanka dhegaysatay oo rumaysay, iyo waxay ka sheegeen tawxiidka iyo xaaladdooda. Waxay xusaysaa in masaajiddu Alle u gaar yihiin, in Nebigu ﷺ aanu cidna dhib iyo hanuun midna u hayn oo uu gaadhsiiye keliya yahay, iyo in Alle keligiis og yahay waxa maqan, marka laga reebo waxa uu u muujiyo rasuul uu doortay oo uu raalli ka yahay. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda Al-Jinn waa suurad Makki ah. Waxay ka warramaysaa koox jinni ah oo Qur'aanka dhegaysatay oo rumaysay, iyo waxay ka sheegeen tawxiidka iyo xaaladdooda. Waxay xusaysaa in masaajiddu Alle u gaar yihiin, in Nebigu ﷺ aanu cidna u hayn dhib iyo hanuun midna, oo uu yahay gaadhsiiye keliya, iyo in Alle keligiis og yahay waxa maqan, marka laga reebo waxa uu u muujiyo rasuul uu doortay oo uu raalli ka yahay. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "Word order of the clause made natural."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الجن سورة مكية. تخبر عن نفر من الجن استمعوا القرآن فآمنوا، وما قالوه في التوحيد وأحوالهم، وتقرر أن المساجد لله، وأن النبي ﷺ لا يملك لأحد ضرًّا ولا رشدًا وإنما هو مبلّغ، وأن الله وحده عالم الغيب إلا ما يُطلع عليه من يختاره ويرضاه من الرسل. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْجِنِّ سُورَةٌ مَكِّيَّةٌ. تُخْبِرُ عَنْ نَفَرٍ مِنَ الْجِنِّ اسْتَمَعُوا الْقُرْآنَ فَآمَنُوا، وَمَا قَالُوهُ فِي التَّوْحِيدِ وَأَحْوَالِهِمْ، وَتُقَرِّرُ أَنَّ الْمَسَاجِدَ لِلَّهِ، وَأَنَّ النَّبِيَّ ﷺ لَا يَمْلِكُ لِأَحَدٍ ضَرًّا وَلَا رَشَدًا وَإِنَّمَا هُوَ مُبَلِّغٌ، وَأَنَّ اللَّهَ وَحْدَهُ عَالِمُ الْغَيْبِ إِلَّا مَا يُطْلِعُ عَلَيْهِ مَنْ يَخْتَارُهُ وَيَرْضَاهُ مِنَ الرُّسُلِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -38,7 +49,7 @@
       "claimId": "072-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -65,6 +76,28 @@
           "before": "Had jinn and humans kept to the way of Islam, Allah would have given them abundant water and favours, to test whether they would be grateful. al-Sa'di: only their wrongdoing and transgression kept it from them.",
           "after": "Had jinn and humans kept to the way of Islam, Allah would have given them abundant water and favours, to test whether they would be grateful. Al-Sa'di: only their wrongdoing and transgression kept it from them.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الاستقامة على طريق الإسلام",
+          "after": "الِاسْتِقَامَةُ عَلَى طَرِيقِ الْإِسْلَامِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لو استقام الجن والإنس على طريق الإسلام لسقاهم الله ماءً كثيرًا وأمدهم بالنعم ليختبرهم أيشكرون، وقال السعدي: لم يمنعهم ذلك إلا ظلمهم وعدوانهم.",
+          "after": "لَوِ اسْتَقَامَ الْجِنُّ وَالْإِنْسُ عَلَى طَرِيقِ الْإِسْلَامِ لَسَقَاهُمُ اللَّهُ مَاءً كَثِيرًا وَأَمَدَّهُمْ بِالنِّعَمِ لِيَخْتَبِرَهُمْ أَيَشْكُرُونَ، وَقَالَ السَّعْدِيُّ: لَمْ يَمْنَعْهُمْ ذَلِكَ إِلَّا ظُلْمُهُمْ وَعُدْوَانُهُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -73,7 +106,7 @@
       "claimId": "072-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -101,6 +134,28 @@
           "before": "Allah alone knows the unseen and discloses it to no one except a messenger He chooses, to whom He shows what He wills and whom He guards with angels. al-Sa'di: He alone knows what is in hearts, secrets and the unseen.",
           "after": "Allah alone knows the unseen and discloses it to no one except a messenger He chooses, to whom He shows what He wills and whom He guards with angels. Al-Sa'di: He alone knows what is in hearts, secrets and the unseen.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الله وحده عالم الغيب",
+          "after": "اللَّهُ وَحْدَهُ عَالِمُ الْغَيْبِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الله وحده يعلم ما غاب، ولا يُطلع عليه أحدًا إلا من اختاره من الرسل، فيطلعه على ما شاء ويحفظه بالملائكة، وقال السعدي: انفرد بعلم الضمائر والأسرار والغيب.",
+          "after": "اللَّهُ وَحْدَهُ يَعْلَمُ مَا غَابَ، وَلَا يُطْلِعُ عَلَيْهِ أَحَدًا إِلَّا مَنِ اخْتَارَهُ مِنَ الرُّسُلِ، فَيُطْلِعُهُ عَلَى مَا شَاءَ وَيَحْفَظُهُ بِالْمَلَائِكَةِ، وَقَالَ السَّعْدِيُّ: انْفَرَدَ بِعِلْمِ الضَّمَائِرِ وَالْأَسْرَارِ وَالْغَيْبِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -109,7 +164,7 @@
       "claimId": "072-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -148,6 +203,28 @@
           "before": "The Prophet ﷺ is commanded to tell them that he cannot ward off harm from them or bring them benefit, and that no one could save him from Allah if he disobeyed Him. al-Sa'di: if the Messenger, the most perfect of creation, has no such power, others have it even less.",
           "after": "The Prophet ﷺ is commanded to tell them that he cannot ward off harm from them or bring them benefit, and that no one could save him from Allah if he disobeyed Him. Al-Sa'di: if the Messenger, the most perfect of creation, has no such power, others have it even less.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا يملك أحد ضرًّا ولا نفعًا لغيره من دون الله",
+          "after": "لَا يَمْلِكُ أَحَدٌ ضَرًّا وَلَا نَفْعًا لِغَيْرِهِ مِنْ دُونِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يخبرهم أنه لا يقدر على دفع ضر عنهم ولا جلب نفع لهم، وأنه لا ينقذه من الله أحد إن عصاه، وقال السعدي: إذا كان الرسول وهو أكمل الخلق لا يملك ذلك فغيره من باب أولى.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ أَنْ يُخْبِرَهُمْ أَنَّهُ لَا يَقْدِرُ عَلَى دَفْعِ ضَرٍّ عَنْهُمْ وَلَا جَلْبِ نَفْعٍ لَهُمْ، وَأَنَّهُ لَا يُنْقِذُهُ مِنَ اللَّهِ أَحَدٌ إِنْ عَصَاهُ، وَقَالَ السَّعْدِيُّ: إِذَا كَانَ الرَّسُولُ وَهُوَ أَكْمَلُ الْخَلْقِ لَا يَمْلِكُ ذَلِكَ فَغَيْرُهُ مِنْ بَابِ أَوْلَى.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -156,7 +233,7 @@
       "claimId": "072-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -183,6 +260,28 @@
           "before": "Places of worship are for the worship of Allah alone, so no one else is to be worshipped in them or called upon along with Him. al-Sa'di: neither the supplication of worship nor the supplication of asking; al-Muyassar: devote supplication and worship in them to Him alone.",
           "after": "Places of worship are for the worship of Allah alone, so no one else is to be worshipped in them or called upon along with Him. Al-Sa'di: neither the supplication of worship nor the supplication of asking; al-Muyassar: devote supplication and worship in them to Him alone.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن دعاء غير الله في المساجد",
+          "after": "النَّهْيُ عَنْ دُعَاءِ غَيْرِ اللَّهِ فِي الْمَسَاجِدِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المساجد لعبادة الله وحده فلا يُعبد فيها غيره ولا يُدعى معه أحد، قال السعدي: لا دعاء عبادة ولا دعاء مسألة، وقال الميسر: وأخلصوا له الدعاء والعبادة فيها.",
+          "after": "الْمَسَاجِدُ لِعِبَادَةِ اللَّهِ وَحْدَهُ فَلَا يُعْبَدُ فِيهَا غَيْرُهُ وَلَا يُدْعَى مَعَهُ أَحَدٌ، قَالَ السَّعْدِيُّ: لَا دُعَاءَ عِبَادَةٍ وَلَا دُعَاءَ مَسْأَلَةٍ، وَقَالَ الْمُيَسَّرُ: وَأَخْلِصُوا لَهُ الدُّعَاءَ وَالْعِبَادَةَ فِيهَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -191,7 +290,7 @@
       "claimId": "072-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -220,6 +319,28 @@
           "before": "In the pre-Islamic era some humans used to seek the protection of some of the jinn. al-Mukhtasar and al-Muyassar: this increased the humans in fear; al-Sa'di gives two readings: the humans increased the jinn in arrogance, or the jinn increased the humans in fright. al-Muyassar: seeking refuge in other than Allah is major shirk, and the verse strongly warns against resorting to sorcerers and charlatans.",
           "after": "In the pre-Islamic era some humans used to seek the protection of some of the jinn. Al-Mukhtasar and al-Muyassar: this increased the humans in fear; al-Sa'di gives two readings: the humans increased the jinn in insolence and arrogance, or the jinn increased the humans in fright. Al-Muyassar: seeking refuge in other than Allah is major shirk, and the verse strongly warns against resorting to sorcerers and charlatans.",
           "note": "Arabic طغيانًا وتكبرًا: English had only arrogance; restored insolence. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاستعاذة بالجن",
+          "after": "التَّحْذِيرُ مِنَ الِاسْتِعَاذَةِ بِالْجِنِّ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "كان بعض الإنس في الجاهلية يستجيرون ببعض الجن، قال المختصر والميسر: فزاد ذلك الإنسَ خوفًا ورعبًا، وذكر السعدي وجهين: أن الإنس زادوا الجن طغيانًا وتكبرًا، أو أن الجن زادوا الإنس ذعرًا، وقال الميسر: هذه الاستعاذة بغير الله من الشرك الأكبر، وفي الآية تحذير شديد من اللجوء إلى السحرة والمشعوذين.",
+          "after": "كَانَ بَعْضُ الْإِنْسِ فِي الْجَاهِلِيَّةِ يَسْتَجِيرُونَ بِبَعْضِ الْجِنِّ، قَالَ الْمُخْتَصَرُ وَالْمُيَسَّرُ: فَزَادَ ذَلِكَ الْإِنْسَ خَوْفًا وَرُعْبًا، وَذَكَرَ السَّعْدِيُّ وَجْهَيْنِ: أَنَّ الْإِنْسَ زَادُوا الْجِنَّ طُغْيَانًا وَتَكَبُّرًا، أَوْ أَنَّ الْجِنَّ زَادُوا الْإِنْسَ ذُعْرًا، وَقَالَ الْمُيَسَّرُ: هَذِهِ الِاسْتِعَاذَةُ بِغَيْرِ اللَّهِ مِنَ الشِّرْكِ الْأَكْبَرِ، وَفِي الْآيَةِ تَحْذِيرٌ شَدِيدٌ مِنَ اللُّجُوءِ إِلَى السَّحَرَةِ وَالْمُشَعْوِذِينَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -235,7 +356,7 @@
       "claimId": "072-p03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -261,6 +382,28 @@
           "before": "Whoever turns away from the Quran and its admonitions, his Lord will make him enter an arduous punishment. al-Sa'di: this is whoever turns away from Allah's remembrance, which is His Book, and does not follow it.",
           "after": "Whoever turns away from the Quran and its admonitions, his Lord will make him enter an arduous punishment. Al-Sa'di: this is whoever turns away from Allah's remembrance, which is His Book, and does not follow it.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الإعراض عن ذكر الله",
+          "after": "التَّحْذِيرُ مِنَ الْإِعْرَاضِ عَنْ ذِكْرِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من أعرض عن القرآن ومواعظه أدخله ربه عذابًا شاقًّا، وقال السعدي: من أعرض عن ذكر الله الذي هو كتابه فلم يتبعه.",
+          "after": "مَنْ أَعْرَضَ عَنِ الْقُرْآنِ وَمَوَاعِظِهِ أَدْخَلَهُ رَبُّهُ عَذَابًا شَاقًّا، وَقَالَ السَّعْدِيُّ: مَنْ أَعْرَضَ عَنْ ذِكْرِ اللَّهِ الَّذِي هُوَ كِتَابُهُ فَلَمْ يَتَّبِعْهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -269,7 +412,7 @@
       "claimId": "072-p04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -297,6 +440,28 @@
           "before": "The Prophet ﷺ has only to convey Allah's message; whoever disobeys Allah and His Messenger has the Fire as his destination. al-Sa'di: this means disobedience that amounts to disbelief; mere sin does not bring eternity in the Fire.",
           "after": "The Prophet ﷺ has only to convey Allah's message; whoever disobeys Allah and His Messenger has the Fire as his destination. Al-Sa'di: this means disobedience that amounts to disbelief; mere sin does not entail remaining in the Fire forever.",
           "note": "\"bring eternity in the Fire\" was unidiomatic. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من معصية الله ورسوله",
+          "after": "التَّحْذِيرُ مِنْ مَعْصِيَةِ اللَّهِ وَرَسُولِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ليس للنبي ﷺ إلا تبليغ رسالة الله، ومن عصى الله ورسوله فمصيره النار، وقال السعدي: المراد المعصية الكفرية، وأما مجرد المعصية فلا يوجب الخلود في النار.",
+          "after": "لَيْسَ لِلنَّبِيِّ ﷺ إِلَّا تَبْلِيغُ رِسَالَةِ اللَّهِ، وَمَنْ عَصَى اللَّهَ وَرَسُولَهُ فَمَصِيرُهُ النَّارُ، وَقَالَ السَّعْدِيُّ: الْمُرَادُ الْمَعْصِيَةُ الْكُفْرِيَّةُ، وَأَمَّا مُجَرَّدُ الْمَعْصِيَةِ فَلَا يُوجِبُ الْخُلُودَ فِي النَّارِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

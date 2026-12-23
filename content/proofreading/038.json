@@ -15,7 +15,7 @@
       "claimId": "038-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -30,6 +30,17 @@
           "before": "Suuradda Saad waa suurad Makki ah. Waxay ku bilaabantaa dhaar lagu dhaartay Qur'aanka xusuusinta leh, waxayna sheegtaa kibirka madaxdii Quraysh iyo yaabkii ay ka qabeen tawxiidka. Waxay sheegtaa qisada Daa'uud iyo labadii isdacwiyey, Sulaymaan, samirkii Ayyuub iyo nebiyo kale, abaalka kuwa Alle ka cabsada iyo ciqaabta kuwa xadka gudba, iyo kibirkii Ibliis ee uu ku diiday inuu Aadam u sujuudo. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda Saad waa suurad Makki ah. Waxay ku bilaabantaa dhaar lagu dhaartay Qur'aanka xusuusinta leh, waxayna sheegtaa kibirka madaxdii Quraysh iyo yaabkii ay ka qabeen tawxiidka. Waxay kale oo ay ka warrantaa qisada Daa'uud iyo labadii isdacwiyey, Sulaymaan, samirkii Ayyuub iyo nebiyo kale, abaalka kuwa Alle ka cabsada iyo ciqaabta kuwa xadka gudba, iyo kibirkii Ibliis ee uu ku diiday inuu Aadam u sujuudo. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "Two consecutive sentences began with the same verb ('sheegtaa')."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة ص سورة مكية. تبدأ بالقسم بالقرآن ذي الذكر، وتذكر استكبار زعماء قريش وتعجبهم من التوحيد، وقصة داود والخصمين، وسليمان، وصبر أيوب، وأنبياء آخرين، وجزاء المتقين وعقاب الطاغين، واستكبار إبليس عن السجود لآدم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ ص سُورَةٌ مَكِّيَّةٌ. تَبْدَأُ بِالْقَسَمِ بِالْقُرْآنِ ذِي الذِّكْرِ، وَتَذْكُرُ اسْتِكْبَارَ زُعَمَاءِ قُرَيْشٍ وَتَعَجُّبَهُمْ مِنَ التَّوْحِيدِ، وَقِصَّةَ دَاوُدَ وَالْخَصْمَيْنِ، وَسُلَيْمَانَ، وَصَبْرَ أَيُّوبَ، وَأَنْبِيَاءَ آخَرِينَ، وَجَزَاءَ الْمُتَّقِينَ وَعِقَابَ الطَّاغِينَ، وَاسْتِكْبَارَ إِبْلِيسَ عَنِ السُّجُودِ لِآدَمَ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -38,7 +49,7 @@
       "claimId": "038-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -64,6 +75,28 @@
           "before": "David was commanded to judge between people with justice and not to follow desire by leaning to one disputant out of kinship or friendship. al-Muyassar: this is counsel to those in authority to judge by the revealed truth.",
           "after": "David was commanded to judge between people with justice and not to follow desire by leaning to one disputant out of kinship or friendship. Al-Muyassar: this is counsel to those in authority to judge by the revealed truth.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الحكم بالعدل وترك الهوى",
+          "after": "الْحُكْمُ بِالْعَدْلِ وَتَرْكُ الْهَوَى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر داود أن يحكم بين الناس بالعدل وألا يتبع الهوى بأن يميل مع أحد الخصمين لقرابة أو صداقة، وقال الميسر: في هذا توصية لولاة الأمر أن يحكموا بالحق المنزل.",
+          "after": "أُمِرَ دَاوُدُ أَنْ يَحْكُمَ بَيْنَ النَّاسِ بِالْعَدْلِ وَأَلَّا يَتَّبِعَ الْهَوَى بِأَنْ يَمِيلَ مَعَ أَحَدِ الْخَصْمَيْنِ لِقَرَابَةٍ أَوْ صَدَاقَةٍ، وَقَالَ الْمُيَسَّرُ: فِي هَذَا تَوْصِيَةٌ لِوُلَاةِ الْأَمْرِ أَنْ يَحْكُمُوا بِالْحَقِّ الْمُنَزَّلِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -72,7 +105,7 @@
       "claimId": "038-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -88,6 +121,28 @@
           "before": "Qur'aanku waa kitaab barakaysan oo loo soo dejiyey si dadku ugu fikiraan aayaadkiisa, ugu camal falaan hanuunkiisa, kuwa caqliga lehna ugu waano qaataan.",
           "after": "Alle wuxuu caddeeyey in Qur'aanku yahay kitaab barakaysan oo loo soo dejiyey si dadku uga fikiraan aayadihiisa, ugu camal falaan hanuunkiisa, kuwa caqliga lehna ugu waano qaataan.",
           "note": "Speaker restored (بيّن الله); plural of aayad is 'aayadihiisa'; 'ugu fikiraan' → 'uga fikiraan'."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تدبر القرآن",
+          "after": "تَدَبُّرُ الْقُرْآنِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله أن القرآن كتاب مبارك أنزل ليتدبر الناس آياته ويعملوا بهداياته، وليتذكر به أصحاب العقول.",
+          "after": "بَيَّنَ اللَّهُ أَنَّ الْقُرْآنَ كِتَابٌ مُبَارَكٌ أُنْزِلَ لِيَتَدَبَّرَ النَّاسُ آيَاتِهِ وَيَعْمَلُوا بِهِدَايَاتِهِ، وَلِيَتَذَكَّرَ بِهِ أَصْحَابُ الْعُقُولِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -96,11 +151,34 @@
       "claimId": "038-c03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إنصاف الشركاء",
+          "after": "إِنْصَافُ الشُّرَكَاءِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "قرر داود أن كثيرًا من الشركاء يعتدي بعضهم على بعض، إلا المؤمنين العاملين الصالحات، وهم قليل.",
+          "after": "قَرَّرَ دَاوُدُ أَنَّ كَثِيرًا مِنَ الشُّرَكَاءِ يَعْتَدِي بَعْضُهُمْ عَلَى بَعْضٍ، إِلَّا الْمُؤْمِنِينَ الْعَامِلِينَ الصَّالِحَاتِ، وَهُمْ قَلِيلٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": [
         {
           "kind": "linguistic",
@@ -114,7 +192,7 @@
       "claimId": "038-c04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -129,6 +207,28 @@
           "before": "Ayyuub waxaa lagu ammaanay inuu ku samray balaayadii lagu imtixaamay, uuna ahaa addoon wanaagsan oo had iyo jeer Alle u noqda. Sulaymaanna waxaa lagu ammaanay inuu badan yahay u noqoshada Alle.",
           "after": "Alle wuxuu Ayyuub ku ammaanay inuu ku samray balaayadii lagu imtixaamay, uuna ahaa addoon wanaagsan oo had iyo jeer Alle u noqda. Sulaymaanna wuxuu ku ammaanay inuu badan yahay u noqoshada Alle.",
           "note": "Arabic names Allah as the one who praises (أثنى الله); Somali used impersonal passives."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الصبر على البلاء والإنابة",
+          "after": "الصَّبْرُ عَلَى الْبَلَاءِ وَالْإِنَابَةُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أثنى الله على أيوب بأنه صبر على ما ابتُلي به، وأنه نعم العبد كثير الرجوع إلى الله، وأثنى على سليمان بكثرة الإنابة.",
+          "after": "أَثْنَى اللَّهُ عَلَى أَيُّوبَ بِأَنَّهُ صَبَرَ عَلَى مَا ابْتُلِيَ بِهِ، وَأَنَّهُ نِعْمَ الْعَبْدُ كَثِيرُ الرُّجُوعِ إِلَى اللَّهِ، وَأَثْنَى عَلَى سُلَيْمَانَ بِكَثْرَةِ الْإِنَابَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -137,7 +237,7 @@
       "claimId": "038-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -153,6 +253,28 @@
           "before": "Alle wuxuu caddeeyey in raacidda hawada marka wax la xukumayo ay qofka ka lumiso jidka Alle, iyo in kuwa jidkiisa ka lumaa ay sugayso ciqaab xoog leh, maadaama ay illoobeen Maalinta abaal-marinta iyo xisaabta.",
           "after": "Alle wuxuu caddeeyey in raacidda hawada marka wax la xukumayo ay qofka ka lumiso jidka Alle, iyo in kuwa jidkiisa ka lumaa ay sugayso ciqaab xoog leh, maadaama ay illoobeen Maalinta Abaal-marinta iyo xisaabta.",
           "note": "Glossary G32 capitalisation 'Maalinta Abaal-marinta'."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من اتباع الهوى",
+          "after": "التَّحْذِيرُ مِنِ اتِّبَاعِ الْهَوَى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله أن اتباع الهوى في الحكم يضل عن سبيله، وأن الضالين عن سبيله ينتظرهم عقاب قوي بسبب نسيانهم يوم الجزاء والحساب.",
+          "after": "بَيَّنَ اللَّهُ أَنَّ اتِّبَاعَ الْهَوَى فِي الْحُكْمِ يُضِلُّ عَنْ سَبِيلِهِ، وَأَنَّ الضَّالِّينَ عَنْ سَبِيلِهِ يَنْتَظِرُهُمْ عِقَابٌ قَوِيٌّ بِسَبَبِ نِسْيَانِهِمْ يَوْمَ الْجَزَاءِ وَالْحِسَابِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -161,7 +283,7 @@
       "claimId": "038-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -187,6 +309,28 @@
           "before": "Iblis refused out of arrogance to prostrate to Adam, claiming to be better because he was created from fire. al-Sa'di: this is a false analogy.",
           "after": "Iblis refused out of arrogance to prostrate to Adam, claiming to be better because he was created from fire. Al-Sa'di: this is a false analogy.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الكبر كإبليس",
+          "after": "التَّحْذِيرُ مِنَ الْكِبْرِ كَإِبْلِيسَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "امتنع إبليس عن السجود لآدم مستكبرًا، زاعمًا أنه خير منه لأنه خُلق من نار، وقال السعدي: هذا من القياس الفاسد.",
+          "after": "امْتَنَعَ إِبْلِيسُ عَنِ السُّجُودِ لِآدَمَ مُسْتَكْبِرًا، زَاعِمًا أَنَّهُ خَيْرٌ مِنْهُ لِأَنَّهُ خُلِقَ مِنْ نَارٍ، وَقَالَ السَّعْدِيُّ: هَذَا مِنَ الْقِيَاسِ الْفَاسِدِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -195,7 +339,7 @@
       "claimId": "038-p03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -210,6 +354,28 @@
           "before": "Alle wuxuu caddeeyey inaanu samada iyo dhulka u abuurin ciyaar, iyo in malahaasi yahay malaha gaalada oo keliya; halaag ayaa u sugan cadaabka Naarta.",
           "after": "Alle wuxuu caddeeyey inaanu samada iyo dhulka u abuurin ciyaar, iyo in malahaasi yahay malaha gaalada oo keliya; halaag ayaana uga sugan cadaabka Naarta.",
           "note": "Missing 'ka' (woe to them from the punishment) and connector."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من ظن العبث في الخلق",
+          "after": "التَّحْذِيرُ مِنْ ظَنِّ الْعَبَثِ فِي الْخَلْقِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله أنه لم يخلق السماء والأرض عبثًا، وأن هذا الظن إنما هو ظن الكافرين، فالويل لهم من عذاب النار.",
+          "after": "بَيَّنَ اللَّهُ أَنَّهُ لَمْ يَخْلُقِ السَّمَاءَ وَالْأَرْضَ عَبَثًا، وَأَنَّ هَذَا الظَّنَّ إِنَّمَا هُوَ ظَنُّ الْكَافِرِينَ، فَالْوَيْلُ لَهُمْ مِنْ عَذَابِ النَّارِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -218,18 +384,41 @@
       "claimId": "038-p04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا يستوي المؤمنون والمفسدون",
+          "after": "لَا يَسْتَوِي الْمُؤْمِنُونَ وَالْمُفْسِدُونَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله أنه لا يسوّي بين المؤمنين الذين يعملون الأعمال الصالحة والذين يفسدون في الأرض، ولا بين المتقين والفجار.",
+          "after": "بَيَّنَ اللَّهُ أَنَّهُ لَا يُسَوِّي بَيْنَ الْمُؤْمِنِينَ الَّذِينَ يَعْمَلُونَ الْأَعْمَالَ الصَّالِحَةَ وَالَّذِينَ يُفْسِدُونَ فِي الْأَرْضِ، وَلَا بَيْنَ الْمُتَّقِينَ وَالْفُجَّارِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "038-p05",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -244,6 +433,28 @@
           "before": "Digniin: lumiyayaasha iyo raacayaashooda",
           "after": "Digniin: kuwa dadka lumiya",
           "note": "Arabic التحذير من المضلين names only those who mislead; Somali added 'and their followers'."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من المضلين",
+          "after": "التَّحْذِيرُ مِنَ الْمُضِلِّينَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يدعو الأتباع في النار ربهم أن يضاعف العذاب لمن أضلهم عن الهدى.",
+          "after": "يَدْعُو الْأَتْبَاعُ فِي النَّارِ رَبَّهُمْ أَنْ يُضَاعِفَ الْعَذَابَ لِمَنْ أَضَلَّهُمْ عَنِ الْهُدَى.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

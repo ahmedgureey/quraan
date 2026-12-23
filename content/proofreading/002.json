@@ -52,6 +52,17 @@
           "before": "Al-Baqarah is a Madinan Surah with many subjects. It opens by describing the Quran as guidance for those mindful of Allah, describes believers, disbelievers and hypocrites, and calls all people to worship Allah alone. It recalls Adam, the history of the Children of Israel and the covenants taken from them, and Abraham's building of the Kaaba, followed by the change of the qibla.\n\nIt lays down many rulings for the believers — on worship such as fasting and Hajj, on retaliation and bequests, on marriage, divorce and maintenance, and on financial dealings, including the prohibition of riba and the recording of debts — and it closes with the faith and supplication of the Messenger and the believers. The teachings selected below are some of the most important; they are not a complete list of everything in the Surah.",
           "after": "Al-Baqarah is a Madinan Surah with many subjects. It opens by describing the Quran as guidance for those mindful of Allah, describes believers, disbelievers and hypocrites, and calls all people to worship Allah alone. It recalls Adam, the history of the Children of Israel and the covenants taken from them, and Abraham's building of the Kaaba, followed by the change of the qibla.\n\nIt lays down many rulings for the believers — on worship such as fasting and Hajj, on retaliation and bequests, on marriage, divorce and maintenance, and on financial dealings, including the prohibition of riba and the recording of debts — and it closes with the faith and supplication of the Messenger ﷺ and the believers. The teachings selected below are some of the most important; they are not a complete list of everything in the Surah.",
           "note": "Honorific ﷺ added after \"the Messenger\" (glossary §1)."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة البقرة سورة مدنية متعددة الموضوعات. تبدأ ببيان أن القرآن هدى للمتقين، وتصف المؤمنين والكافرين والمنافقين، وتدعو الناس جميعًا إلى عبادة الله وحده. وتذكّر بقصة آدم، وبأحوال بني إسرائيل وما أُخذ عليهم من المواثيق، وبإبراهيم وبنائه الكعبة، ثم بتحويل القبلة.\n\nوتشرع للمؤمنين أحكامًا كثيرة: في العبادات كالصيام والحج، وفي القصاص والوصية، والنكاح والطلاق والنفقة، وفي المعاملات المالية ومنها تحريم الربا وكتابة الدين، وتُختم بإيمان الرسول ﷺ والمؤمنين ودعائهم. والتعاليم المختارة هنا نماذج من أهمها، وليست حصرًا لكل ما في السورة.",
+          "after": "سُورَةُ الْبَقَرَةِ سُورَةٌ مَدَنِيَّةٌ مُتَعَدِّدَةُ الْمَوْضُوعَاتِ. تَبْدَأُ بِبَيَانِ أَنَّ الْقُرْآنَ هُدًى لِلْمُتَّقِينَ، وَتَصِفُ الْمُؤْمِنِينَ وَالْكَافِرِينَ وَالْمُنَافِقِينَ، وَتَدْعُو النَّاسَ جَمِيعًا إِلَى عِبَادَةِ اللَّهِ وَحْدَهُ. وَتُذَكِّرُ بِقِصَّةِ آدَمَ، وَبِأَحْوَالِ بَنِي إِسْرَائِيلَ وَمَا أُخِذَ عَلَيْهِمْ مِنَ الْمَوَاثِيقِ، وَبِإِبْرَاهِيمَ وَبِنَائِهِ الْكَعْبَةَ، ثُمَّ بِتَحْوِيلِ الْقِبْلَةِ.\n\nوَتَشْرَعُ لِلْمُؤْمِنِينَ أَحْكَامًا كَثِيرَةً: فِي الْعِبَادَاتِ كَالصِّيَامِ وَالْحَجِّ، وَفِي الْقِصَاصِ وَالْوَصِيَّةِ، وَالنِّكَاحِ وَالطَّلَاقِ وَالنَّفَقَةِ، وَفِي الْمُعَامَلَاتِ الْمَالِيَّةِ وَمِنْهَا تَحْرِيمُ الرِّبَا وَكِتَابَةُ الدَّيْنِ، وَتُخْتَمُ بِإِيمَانِ الرَّسُولِ ﷺ وَالْمُؤْمِنِينَ وَدُعَائِهِمْ. وَالتَّعَالِيمُ الْمُخْتَارَةُ هُنَا نَمَاذِجُ مِنْ أَهَمِّهَا، وَلَيْسَتْ حَصْرًا لِكُلِّ مَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -60,29 +71,75 @@
       "claimId": "002-c01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "عبادة الله وحده",
+          "after": "عِبَادَةُ اللَّهِ وَحْدَهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ينادي الله الناس جميعًا أن يعبدوه وحده، لأنه خلقهم وخلق من قبلهم، رجاء أن يتقوا عذابه بامتثال أوامره واجتناب نواهيه.",
+          "after": "يُنَادِي اللَّهُ النَّاسَ جَمِيعًا أَنْ يَعْبُدُوهُ وَحْدَهُ، لِأَنَّهُ خَلَقَهُمْ وَخَلَقَ مَنْ قَبْلَهُمْ، رَجَاءَ أَنْ يَتَّقُوا عَذَابَهُ بِامْتِثَالِ أَوَامِرِهِ وَاجْتِنَابِ نَوَاهِيهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "002-c02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إقامة الصلاة وإيتاء الزكاة",
+          "after": "إِقَامَةُ الصَّلَاةِ وَإِيتَاءُ الزَّكَاةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون بأداء الصلاة تامة على وجهها الصحيح، وإخراج الزكاة المفروضة إلى مستحقيها، وكل خير يقدمونه يجدون ثوابه عند الله.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ بِأَدَاءِ الصَّلَاةِ تَامَّةً عَلَى وَجْهِهَا الصَّحِيحِ، وَإِخْرَاجِ الزَّكَاةِ الْمَفْرُوضَةِ إِلَى مُسْتَحِقِّيهَا، وَكُلُّ خَيْرٍ يُقَدِّمُونَهُ يَجِدُونَ ثَوَابَهُ عِنْدَ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "002-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -97,6 +154,28 @@
           "before": "Mu'miniinta waxaa la faray inay caddeeyaan iimaankooda Alle, Qur'aanka iyo waxa loo soo dejiyey Ibraahiim, Muuse, Ciise iyo nebiyada kale oo dhan, iyagoon kala soocin midkoodna, oo ay Alle keligiis u hoggaansamaan.",
           "after": "Mu'miniinta waxaa la faray inay caddeeyaan inay rumaysan yihiin Alle, Qur'aanka iyo waxa loo soo dejiyey Ibraahiim, Muuse, Ciise iyo nebiyada kale oo dhan, iyagoon kala soocin midkoodna, oo ay Alle keligiis u hoggaansamaan.",
           "note": "\"caddeeyaan iimaankooda Alle\" was ungrammatical (no link between faith and its objects)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإيمان بجميع الأنبياء وما أُنزل إليهم",
+          "after": "الْإِيمَانُ بِجَمِيعِ الْأَنْبِيَاءِ وَمَا أُنْزِلَ إِلَيْهِمْ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون أن يعلنوا إيمانهم بالله وبالقرآن وبما أُنزل على إبراهيم وموسى وعيسى وسائر الأنبياء، لا يفرّقون بين أحد منهم، وأن يكونوا منقادين لله وحده.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ أَنْ يُعْلِنُوا إِيمَانَهُمْ بِاللَّهِ وَبِالْقُرْآنِ وَبِمَا أُنْزِلَ عَلَى إِبْرَاهِيمَ وَمُوسَى وَعِيسَى وَسَائِرِ الْأَنْبِيَاءِ، لَا يُفَرِّقُونَ بَيْنَ أَحَدٍ مِنْهُمْ، وَأَنْ يَكُونُوا مُنْقَادِينَ لِلَّهِ وَحْدَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -105,7 +184,7 @@
       "claimId": "002-c04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -132,6 +211,28 @@
           "before": "Allah commands the believers to remember Him with their hearts and actions, promising to remember them in return, and to thank Him for His favours in word and deed, not denying them or using them in what He has forbidden.",
           "after": "Allah commands the believers to remember Him with their hearts and actions, promising to remember them in return, and to thank Him for His favours in word and deed, and He prohibits them from denying those favours or using them in what He has forbidden.",
           "note": "Arabic ونهاهم is an explicit prohibition; English had softened it to a participle phrase."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ذكر الله وشكره",
+          "after": "ذِكْرُ اللَّهِ وَشُكْرُهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أمر الله المؤمنين بذكره بقلوبهم وجوارحهم، ووعدهم أن يذكرهم، وأمرهم بشكر نعمه قولًا وعملًا، ونهاهم عن جحودها أو استعمالها فيما حرّم.",
+          "after": "أَمَرَ اللَّهُ الْمُؤْمِنِينَ بِذِكْرِهِ بِقُلُوبِهِمْ وَجَوَارِحِهِمْ، وَوَعَدَهُمْ أَنْ يَذْكُرَهُمْ، وَأَمَرَهُمْ بِشُكْرِ نِعَمِهِ قَوْلًا وَعَمَلًا، وَنَهَاهُمْ عَنْ جُحُودِهَا أَوِ اسْتِعْمَالِهَا فِيمَا حَرَّمَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -140,44 +241,136 @@
       "claimId": "002-c05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الاستعانة بالصبر والصلاة",
+          "after": "الِاسْتِعَانَةُ بِالصَّبْرِ وَالصَّلَاةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أمر الله المؤمنين أن يستعينوا على أمورهم بالصبر: على الطاعات، وعن المعاصي، وعلى المصائب، وبالصلاة، والله مع الصابرين بعونه وتوفيقه.",
+          "after": "أَمَرَ اللَّهُ الْمُؤْمِنِينَ أَنْ يَسْتَعِينُوا عَلَى أُمُورِهِمْ بِالصَّبْرِ: عَلَى الطَّاعَاتِ، وَعَنِ الْمَعَاصِي، وَعَلَى الْمَصَائِبِ، وَبِالصَّلَاةِ، وَاللَّهُ مَعَ الصَّابِرِينَ بِعَوْنِهِ وَتَوْفِيقِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "002-c06",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "صيام شهر رمضان",
+          "after": "صِيَامُ شَهْرِ رَمَضَانَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "فرض الله الصيام على المؤمنين كما فرضه على من قبلهم ليتقوه، وأوجب صيام رمضان على المقيم الصحيح، ورخّص للمريض الذي يشق عليه الصوم وللمسافر في الفطر مع قضاء الأيام، فالله يريد بعباده اليسر.",
+          "after": "فَرَضَ اللَّهُ الصِّيَامَ عَلَى الْمُؤْمِنِينَ كَمَا فَرَضَهُ عَلَى مَنْ قَبْلَهُمْ لِيَتَّقُوهُ، وَأَوْجَبَ صِيَامَ رَمَضَانَ عَلَى الْمُقِيمِ الصَّحِيحِ، وَرَخَّصَ لِلْمَرِيضِ الَّذِي يَشُقُّ عَلَيْهِ الصَّوْمُ وَلِلْمُسَافِرِ فِي الْفِطْرِ مَعَ قَضَاءِ الْأَيَّامِ، فَاللَّهُ يُرِيدُ بِعِبَادِهِ الْيُسْرَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "002-c07",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الدخول في الإسلام كله",
+          "after": "الدُّخُولُ فِي الْإِسْلَامِ كُلِّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أمر الله المؤمنين أن يأخذوا بجميع شرائع الإسلام ولا يتركوا منها شيئًا، فلا يؤمنوا ببعض ويتركوا بعضًا.",
+          "after": "أَمَرَ اللَّهُ الْمُؤْمِنِينَ أَنْ يَأْخُذُوا بِجَمِيعِ شَرَائِعِ الْإِسْلَامِ وَلَا يَتْرُكُوا مِنْهَا شَيْئًا، فَلَا يُؤْمِنُوا بِبَعْضٍ وَيَتْرُكُوا بَعْضًا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "002-c08",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإمساك بالمعروف أو التسريح بإحسان",
+          "after": "الْإِمْسَاكُ بِالْمَعْرُوفِ أَوِ التَّسْرِيحُ بِإِحْسَانٍ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّنت السورة أن الطلاق الذي تجوز بعده الرجعة مرتان، وأن على الزوج بعد الطلاق أن يمسك زوجته بمعروف وحسن عشرة، أو يفارقها بإحسان مع أداء حقوقها.",
+          "after": "بَيَّنَتِ السُّورَةُ أَنَّ الطَّلَاقَ الَّذِي تَجُوزُ بَعْدَهُ الرَّجْعَةُ مَرَّتَانِ، وَأَنَّ عَلَى الزَّوْجِ بَعْدَ الطَّلَاقِ أَنْ يُمْسِكَ زَوْجَتَهُ بِمَعْرُوفٍ وَحُسْنِ عِشْرَةٍ، أَوْ يُفَارِقَهَا بِإِحْسَانٍ مَعَ أَدَاءِ حُقُوقِهَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -199,6 +392,28 @@
           "before": "أمر الله المؤمنين أن ينفقوا مما رزقهم من المال الحلال الطيب قبل يوم القيامة الذي لا بيع فيه ولا صداقة تنفع، وأن يقصدوا الطيب لا الرديء.",
           "after": "أمر الله المؤمنين أن ينفقوا مما رزقهم من المال الحلال الطيب قبل يوم القيامة الذي لا تجارة فيه ولا صداقة تنفع، وأن يقصدوا الطيب لا الرديء.",
           "note": "Four-word run of verse wording (لا بيع فيه ولا) rephrased; same meaning."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإنفاق من المال الحلال الطيب",
+          "after": "الْإِنْفَاقُ مِنَ الْمَالِ الْحَلَالِ الطَّيِّبِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أمر الله المؤمنين أن ينفقوا مما رزقهم من المال الحلال الطيب قبل يوم القيامة الذي لا تجارة فيه ولا صداقة تنفع، وأن يقصدوا الطيب لا الرديء.",
+          "after": "أَمَرَ اللَّهُ الْمُؤْمِنِينَ أَنْ يُنْفِقُوا مِمَّا رَزَقَهُمْ مِنَ الْمَالِ الْحَلَالِ الطَّيِّبِ قَبْلَ يَوْمِ الْقِيَامَةِ الَّذِي لَا تِجَارَةَ فِيهِ وَلَا صَدَاقَةَ تَنْفَعُ، وَأَنْ يَقْصِدُوا الطَّيِّبَ لَا الرَّدِيءَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -207,7 +422,7 @@
       "claimId": "002-c10",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -255,6 +470,28 @@
           "before": "When believers take on a debt for a fixed term, they write it down fairly: the debtor dictates without reducing anything (or a guardian does so for one unable to), and two men — or one man and two women — witness it. This protects rights and prevents disputes. The commentaries differ on whether the instruction to write is obligatory or a recommended guidance.",
           "after": "When believers take on a debt for a fixed term, they write it down fairly: the debtor dictates without reducing anything (or a guardian does so for one unable to), and two men — or one man and two women — witness it. This protects rights and prevents disputes. The commentaries differ on whether the instruction to write is obligatory or a matter of guidance and recommendation.",
           "note": "\"a recommended guidance\" was awkward; Arabic للإرشاد والندب."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "كتابة الدَّين المؤجل والإشهاد عليه",
+          "after": "كِتَابَةُ الدَّيْنِ الْمُؤَجَّلِ وَالْإِشْهَادُ عَلَيْهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إذا تعامل المؤمنون بدين إلى أجل محدد كتبوه بالعدل، ويملي المدين ما عليه دون نقص أو يملي عنه وليّه إن عجز، ويُشهدون عليه رجلين أو رجلًا وامرأتين؛ حفظًا للحقوق ودفعًا للنزاع. وتختلف التفاسير في الأمر بالكتابة: هل هو للوجوب أم للإرشاد والندب.",
+          "after": "إِذَا تَعَامَلَ الْمُؤْمِنُونَ بِدَيْنٍ إِلَى أَجَلٍ مُحَدَّدٍ كَتَبُوهُ بِالْعَدْلِ، وَيُمْلِي الْمَدِينُ مَا عَلَيْهِ دُونَ نَقْصٍ أَوْ يُمْلِي عَنْهُ وَلِيُّهُ إِنْ عَجَزَ، وَيُشْهِدُونَ عَلَيْهِ رَجُلَيْنِ أَوْ رَجُلًا وَامْرَأَتَيْنِ؛ حِفْظًا لِلْحُقُوقِ وَدَفْعًا لِلنِّزَاعِ. وَتَخْتَلِفُ التَّفَاسِيرُ فِي الْأَمْرِ بِالْكِتَابَةِ: هَلْ هُوَ لِلْوُجُوبِ أَمْ لِلْإِرْشَادِ وَالنَّدْبِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -270,22 +507,68 @@
       "claimId": "002-p01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من النفاق",
+          "after": "التَّحْذِيرُ مِنَ النِّفَاقِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تصف السورة المنافقين الذين يُظهرون الإيمان ويُبطنون الكفر، ويظنون أنهم يخادعون الله والمؤمنين وإنما يخدعون أنفسهم، وتحذّر من مرض القلوب بالشك والكذب، ولهم عذاب أليم.",
+          "after": "تَصِفُ السُّورَةُ الْمُنَافِقِينَ الَّذِينَ يُظْهِرُونَ الْإِيمَانَ وَيُبْطِنُونَ الْكُفْرَ، وَيَظُنُّونَ أَنَّهُمْ يُخَادِعُونَ اللَّهَ وَالْمُؤْمِنِينَ وَإِنَّمَا يَخْدَعُونَ أَنْفُسَهُمْ، وَتُحَذِّرُ مِنْ مَرَضِ الْقُلُوبِ بِالشَّكِّ وَالْكَذِبِ، وَلَهُمْ عَذَابٌ أَلِيمٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "002-p02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن جعل شركاء لله",
+          "after": "النَّهْيُ عَنْ جَعْلِ شُرَكَاءَ لِلَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نهى الله الناس أن يجعلوا له شركاء ونظراء في العبادة، وهم يعلمون أنه وحده الخالق الرازق المستحق للعبادة.",
+          "after": "نَهَى اللَّهُ النَّاسَ أَنْ يَجْعَلُوا لَهُ شُرَكَاءَ وَنُظَرَاءَ فِي الْعِبَادَةِ، وَهُمْ يَعْلَمُونَ أَنَّهُ وَحْدَهُ الْخَالِقُ الرَّازِقُ الْمُسْتَحِقُّ لِلْعِبَادَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -308,6 +591,28 @@
           "before": "توعّدت السورة الذين يُخفون ما أنزل الله من البينات والهدى بعد أن بيّنه للناس بالطرد من رحمته، إلا من تاب وأصلح وبيّن ما كتمه، فإن الله يتوب عليه.",
           "after": "توعّدت السورة الذين يُخفون البينات والهدى التي أنزلها الله بعد أن بيّنها للناس بالطرد من رحمته، إلا من تاب وأصلح وبيّن ما كتمه، فإن الله يتوب عليه.",
           "note": "Four-word run of verse wording (ما أنزل الله من) rephrased; pronoun agreement adjusted; same meaning."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من كتمان ما أنزل الله",
+          "after": "التَّحْذِيرُ مِنْ كِتْمَانِ مَا أَنْزَلَ اللَّهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "توعّدت السورة الذين يُخفون البينات والهدى التي أنزلها الله بعد أن بيّنها للناس بالطرد من رحمته، إلا من تاب وأصلح وبيّن ما كتمه، فإن الله يتوب عليه.",
+          "after": "تَوَعَّدَتِ السُّورَةُ الَّذِينَ يُخْفُونَ الْبَيِّنَاتِ وَالْهُدَى الَّتِي أَنْزَلَهَا اللَّهُ بَعْدَ أَنْ بَيَّنَهَا لِلنَّاسِ بِالطَّرْدِ مِنْ رَحْمَتِهِ، إِلَّا مَنْ تَابَ وَأَصْلَحَ وَبَيَّنَ مَا كَتَمَهُ، فَإِنَّ اللَّهَ يَتُوبُ عَلَيْهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -316,40 +621,109 @@
       "claimId": "002-p04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن اتباع خطوات الشيطان",
+          "after": "النَّهْيُ عَنِ اتِّبَاعِ خُطُوَاتِ الشَّيْطَانِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نهى الله عن اتباع طرق الشيطان، فهو عدو ظاهر العداوة، يأمر بالذنوب القبيحة وبالقول على الله بغير علم، كتحليل الحرام وتحريم الحلال.",
+          "after": "نَهَى اللَّهُ عَنِ اتِّبَاعِ طُرُقِ الشَّيْطَانِ، فَهُوَ عَدُوٌّ ظَاهِرُ الْعَدَاوَةِ، يَأْمُرُ بِالذُّنُوبِ الْقَبِيحَةِ وَبِالْقَوْلِ عَلَى اللَّهِ بِغَيْرِ عِلْمٍ، كَتَحْلِيلِ الْحَرَامِ وَتَحْرِيمِ الْحَلَالِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "002-p05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تحريم الميتة والدم ولحم الخنزير وما ذُبح لغير الله",
+          "after": "تَحْرِيمُ الْمَيْتَةِ وَالدَّمِ وَلَحْمِ الْخِنْزِيرِ وَمَا ذُبِحَ لِغَيْرِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "حرّم الله الميتة التي لم تُذكَّ ذكاة شرعية، والدم المسفوح، ولحم الخنزير، وما ذُكر عليه غير اسم الله. ومن اضطُرّ إلى الأكل منها غير متجاوز قدر الضرورة فلا إثم عليه.",
+          "after": "حَرَّمَ اللَّهُ الْمَيْتَةَ الَّتِي لَمْ تُذَكَّ ذَكَاةً شَرْعِيَّةً، وَالدَّمَ الْمَسْفُوحَ، وَلَحْمَ الْخِنْزِيرِ، وَمَا ذُكِرَ عَلَيْهِ غَيْرُ اسْمِ اللَّهِ. وَمَنِ اضْطُرَّ إِلَى الْأَكْلِ مِنْهَا غَيْرَ مُتَجَاوِزٍ قَدْرَ الضَّرُورَةِ فَلَا إِثْمَ عَلَيْهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "002-p06",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن أكل أموال الناس بالباطل",
+          "after": "النَّهْيُ عَنْ أَكْلِ أَمْوَالِ النَّاسِ بِالْبَاطِلِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نهى الله أن يأخذ الناس أموال بعضهم بغير حق، كالسرقة والغصب والغش والرشوة، وأن يحتكموا إلى الحكام بالباطل ليأخذوا أموال غيرهم وهم يعلمون التحريم.",
+          "after": "نَهَى اللَّهُ أَنْ يَأْخُذَ النَّاسُ أَمْوَالَ بَعْضِهِمْ بِغَيْرِ حَقٍّ، كَالسَّرِقَةِ وَالْغَصْبِ وَالْغِشِّ وَالرِّشْوَةِ، وَأَنْ يَحْتَكِمُوا إِلَى الْحُكَّامِ بِالْبَاطِلِ لِيَأْخُذُوا أَمْوَالَ غَيْرِهِمْ وَهُمْ يَعْلَمُونَ التَّحْرِيمَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "002-p07",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -364,6 +738,28 @@
           "before": "Alle wuxuu ragga ka reebay inay xaasaskooda furriinka kadib dib ugu celiyaan iyagoo ula jeeda inay dhibaateeyaan oo xuquuqdooda ku xadgudbaan, sidii jaahiliyadda la samayn jiray. Kii sidaas sameeya naftiisa ayuu dulmiyey.",
           "after": "Alle wuxuu ragga ka reebay inay xaasaskooda furriinka kadib dib ugu celiyaan iyagoo ula jeeda inay dhibaateeyaan oo xuquuqdooda ku xadgudbaan, sidii xilligii jaahiliyadda la samayn jiray. Kii sidaas sameeya naftiisa ayuu dulmiyey.",
           "note": "\"jaahiliyadda\" alone read as a group; Arabic في الجاهلية = in the pre-Islamic era."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن إمساك الزوجة للإضرار بها",
+          "after": "النَّهْيُ عَنْ إِمْسَاكِ الزَّوْجَةِ لِلْإِضْرَارِ بِهَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نهى الله الأزواج أن يراجعوا زوجاتهم بعد الطلاق بقصد الإضرار بهن والاعتداء على حقوقهن، كما كان يُفعل في الجاهلية، ومن صنع ذلك كان هو الظالم لنفسه.",
+          "after": "نَهَى اللَّهُ الْأَزْوَاجَ أَنْ يُرَاجِعُوا زَوْجَاتِهِمْ بَعْدَ الطَّلَاقِ بِقَصْدِ الْإِضْرَارِ بِهِنَّ وَالِاعْتِدَاءِ عَلَى حُقُوقِهِنَّ، كَمَا كَانَ يُفْعَلُ فِي الْجَاهِلِيَّةِ، وَمَنْ صَنَعَ ذَلِكَ كَانَ هُوَ الظَّالِمَ لِنَفْسِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -372,7 +768,7 @@
       "claimId": "002-p08",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -388,6 +784,28 @@
           "before": "Alle wuxuu mu'miniinta ka reebay inay abaalka sadaqadooda ku baabi'iyaan inay qofka la siiyey ku xusuusiyaan wanaagga ay u galeen ama dhibaateeyaan; taasi waxay u egtahay qofka wax u bixiya in dadku arkaan, kaas oo abaalkiisu lumo.",
           "after": "Alle wuxuu mu'miniinta ka reebay inay abaalka sadaqadooda ku baabi'iyaan ku-xusuusinta qofka la siiyey wanaagga ay u galeen ama dhibaateyntiisa; taasi waxay u eg tahay qofka wax u bixiya in dadku arkaan, kaas oo abaalkiisu lumo.",
           "note": "Two stacked \"inay\" clauses made the sentence hard to read; \"u egtahay\" → \"u eg tahay\"."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن إبطال الصدقة بالمنّ والأذى",
+          "after": "النَّهْيُ عَنْ إِبْطَالِ الصَّدَقَةِ بِالْمَنِّ وَالْأَذَى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نهى الله المؤمنين أن يُبطلوا ثواب صدقاتهم بالمنّ على من أعطوه أو إيذائه، فذلك يشبه حال من ينفق رياءً فيذهب ثواب عمله.",
+          "after": "نَهَى اللَّهُ الْمُؤْمِنِينَ أَنْ يُبْطِلُوا ثَوَابَ صَدَقَاتِهِمْ بِالْمَنِّ عَلَى مَنْ أَعْطَوْهُ أَوْ إِيذَائِهِ، فَذَلِكَ يُشْبِهُ حَالَ مَنْ يُنْفِقُ رِيَاءً فَيَذْهَبُ ثَوَابُ عَمَلِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -422,6 +840,28 @@
           "before": "Allah has made trade lawful and riba unlawful, and commands the believers to give up whatever riba is still owed to them. Whoever repents keeps their capital, neither wronging nor being wronged; whoever persists is warned of war from Allah and His Messenger.",
           "after": "Allah has made trade lawful and riba unlawful, and commands the believers to give up whatever riba is still owed to them. Whoever repents keeps their capital, neither wronging nor being wronged; whoever persists is threatened with war from Allah and His Messenger.",
           "note": "Arabic توعّده = threatened (glossary §5), not \"warned\"."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تحريم الربا",
+          "after": "تَحْرِيمُ الرِّبَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جعل الله البيع حلالًا والربا حرامًا، وأمر المؤمنين بترك ما بقي لهم منه، فمن تاب فله رأس ماله لا يَظلم ولا يُظلم، ومن أصرّ فقد توعّده الله بحرب منه ومن رسوله.",
+          "after": "جَعَلَ اللَّهُ الْبَيْعَ حَلَالًا وَالرِّبَا حَرَامًا، وَأَمَرَ الْمُؤْمِنِينَ بِتَرْكِ مَا بَقِيَ لَهُمْ مِنْهُ، فَمَنْ تَابَ فَلَهُ رَأْسُ مَالِهِ لَا يَظْلِمُ وَلَا يُظْلَمُ، وَمَنْ أَصَرَّ فَقَدْ تَوَعَّدَهُ اللَّهُ بِحَرْبٍ مِنْهُ وَمِنْ رَسُولِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -430,11 +870,34 @@
       "claimId": "002-p10",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن كتمان الشهادة",
+          "after": "النَّهْيُ عَنْ كِتْمَانِ الشَّهَادَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نهى الله عن كتمان الشهادة، فمن شهد معاملة وأنكر المدين ما عليه فعليه أن يؤدي شهادته، ومن كتمها فقلبه آثم.",
+          "after": "نَهَى اللَّهُ عَنْ كِتْمَانِ الشَّهَادَةِ، فَمَنْ شَهِدَ مُعَامَلَةً وَأَنْكَرَ الْمَدِينُ مَا عَلَيْهِ فَعَلَيْهِ أَنْ يُؤَدِّيَ شَهَادَتَهُ، وَمَنْ كَتَمَهَا فَقَلْبُهُ آثِمٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     }
   ]

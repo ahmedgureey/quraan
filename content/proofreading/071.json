@@ -15,18 +15,30 @@
       "claimId": "071-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة نوح سورة مكية. تقص دعوة نوح لقومه أن يعبدوا الله وحده ويتقوه ويطيعوه، ودعوته لهم ليلًا ونهارًا جهارًا وإسرارًا، وتذكر الاستغفار وما وُعد به من النعم، وآيات الخلق، والرؤساء الذين أغروا قومهم بالأصنام، والطوفان، ودعاء نوح. والسورة قصة، فالتعاليم مستنبطة منها. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ نُوحٍ سُورَةٌ مَكِّيَّةٌ. تَقُصُّ دَعْوَةَ نُوحٍ لِقَوْمِهِ أَنْ يَعْبُدُوا اللَّهَ وَحْدَهُ وَيَتَّقُوهُ وَيُطِيعُوهُ، وَدَعْوَتَهُ لَهُمْ لَيْلًا وَنَهَارًا جِهَارًا وَإِسْرَارًا، وَتَذْكُرُ الِاسْتِغْفَارَ وَمَا وُعِدَ بِهِ مِنَ النِّعَمِ، وَآيَاتِ الْخَلْقِ، وَالرُّؤَسَاءَ الَّذِينَ أَغْرَوْا قَوْمَهُمْ بِالْأَصْنَامِ، وَالطُّوفَانَ، وَدُعَاءَ نُوحٍ. وَالسُّورَةُ قِصَّةٌ، فَالتَّعَالِيمُ مُسْتَنْبَطَةٌ مِنْهَا. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "071-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -53,6 +65,28 @@
           "before": "Nuh called his people to worship Allah alone, avoid associating partners, be mindful of Allah and obey him. al-Sa'di: devoting worship to Allah alone and keeping away from shirk and the paths to it.",
           "after": "Noah called his people to worship Allah alone, avoid associating partners, be mindful of Allah and obey him. Al-Sa'di: devoting worship to Allah alone and keeping away from shirk and the paths to it.",
           "note": "English prophet name per MULTILINGUAL_GLOSSARY §1 (Nuh → Noah; the Surah name stays Nuh). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "دعوة الرسل: عبادة الله وحده وتقواه وطاعة الرسول",
+          "after": "دَعْوَةُ الرُّسُلِ: عِبَادَةُ اللَّهِ وَحْدَهُ وَتَقْوَاهُ وَطَاعَةُ الرَّسُولِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "دعا نوح قومه إلى عبادة الله وحده وترك الشرك وتقوى الله وطاعته، وقال السعدي: بإفراده تعالى بالتوحيد والعبادة والبعد عن الشرك وطرقه.",
+          "after": "دَعَا نُوحٌ قَوْمَهُ إِلَى عِبَادَةِ اللَّهِ وَحْدَهُ وَتَرْكِ الشِّرْكِ وَتَقْوَى اللَّهِ وَطَاعَتِهِ، وَقَالَ السَّعْدِيُّ: بِإِفْرَادِهِ تَعَالَى بِالتَّوْحِيدِ وَالْعِبَادَةِ وَالْبُعْدِ عَنِ الشِّرْكِ وَطُرُقِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -61,7 +95,7 @@
       "claimId": "071-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -89,6 +123,28 @@
           "before": "Nuh commanded his people to seek forgiveness from their Lord and to repent to Him, for He is much forgiving; if they did, He would send them rain in succession, increase their wealth and children, and give them gardens and rivers. al-Sa'di: he made them desire forgiveness of sins and the immediate good of this world.",
           "after": "Noah commanded his people to seek forgiveness from their Lord and to repent to Him, for He is much forgiving; if they did, He would send them rain in succession, increase their wealth and children, and give them gardens and rivers. Al-Sa'di: he made them desire forgiveness of sins and the immediate good of this world.",
           "note": "English prophet name per MULTILINGUAL_GLOSSARY §1 (Nuh → Noah; the Surah name stays Nuh). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الاستغفار والتوبة",
+          "after": "الِاسْتِغْفَارُ وَالتَّوْبَةُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أمر نوح قومه بطلب المغفرة من ربهم والتوبة إليه، فهو كثير المغفرة، وإن فعلوا أنزل عليهم المطر متتابعًا وكثّر أموالهم وأولادهم وجعل لهم بساتين وأنهارًا، وقال السعدي: رغبهم بمغفرة الذنوب وبخير الدنيا العاجل.",
+          "after": "أَمَرَ نُوحٌ قَوْمَهُ بِطَلَبِ الْمَغْفِرَةِ مِنْ رَبِّهِمْ وَالتَّوْبَةِ إِلَيْهِ، فَهُوَ كَثِيرُ الْمَغْفِرَةِ، وَإِنْ فَعَلُوا أَنْزَلَ عَلَيْهِمُ الْمَطَرَ مُتَتَابِعًا وَكَثَّرَ أَمْوَالَهُمْ وَأَوْلَادَهُمْ وَجَعَلَ لَهُمْ بَسَاتِينَ وَأَنْهَارًا، وَقَالَ السَّعْدِيُّ: رَغَّبَهُمْ بِمَغْفِرَةِ الذُّنُوبِ وَبِخَيْرِ الدُّنْيَا الْعَاجِلِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -136,6 +192,28 @@
           "before": "Nuh called his people openly, then publicly and privately. al-Mukhtasar: varying the manner of his call; al-Sa'di: all of it out of eagerness and sincere counsel.",
           "after": "Noah called his people openly, then publicly and privately. Al-Mukhtasar: varying the manner of his call; al-Sa'di: all of it out of eagerness and sincere counsel.",
           "note": "English prophet name per MULTILINGUAL_GLOSSARY §1 (Nuh → Noah; the Surah name stays Nuh). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المثابرة في الدعوة وتنويع أساليبها",
+          "after": "الْمُثَابَرَةُ فِي الدَّعْوَةِ وَتَنْوِيعُ أَسَالِيبِهَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "دعا نوح قومه جهرًا، ثم جمع لهم بين الإعلان والإسرار، قال المختصر: منوّعًا أسلوب دعوته، وقال السعدي: كل هذا حرص ونصح.",
+          "after": "دَعَا نُوحٌ قَوْمَهُ جَهْرًا، ثُمَّ جَمَعَ لَهُمْ بَيْنَ الْإِعْلَانِ وَالْإِسْرَارِ، قَالَ الْمُخْتَصَرُ: مُنَوِّعًا أُسْلُوبَ دَعْوَتِهِ، وَقَالَ السَّعْدِيُّ: كُلُّ هَذَا حِرْصٌ وَنُصْحٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -144,7 +222,7 @@
       "claimId": "071-c04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -171,6 +249,28 @@
           "before": "Nuh asked his people why they did not fear Allah's greatness when He created them in stages. al-Sa'di: the One alone in creating and governing deserves to be worshipped alone.",
           "after": "Noah asked his people why they did not fear Allah's greatness when He created them in stages. Al-Sa'di: the One alone in creating and governing deserves to be worshipped alone.",
           "note": "English prophet name per MULTILINGUAL_GLOSSARY §1 (Nuh → Noah; the Surah name stays Nuh). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "توقير الله والتفكر في الخلق",
+          "after": "تَوْقِيرُ اللَّهِ وَالتَّفَكُّرُ فِي الْخَلْقِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سأل نوح قومه: ما شأنكم لا تخافون عظمة الله وهو الذي خلقكم طورًا بعد طور؟ وقال السعدي: الذي انفرد بالخلق والتدبير متعين أن يُفرد بالعبادة.",
+          "after": "سَأَلَ نُوحٌ قَوْمَهُ: مَا شَأْنُكُمْ لَا تَخَافُونَ عَظَمَةَ اللَّهِ وَهُوَ الَّذِي خَلَقَكُمْ طَوْرًا بَعْدَ طَوْرٍ؟ وَقَالَ السَّعْدِيُّ: الَّذِي انْفَرَدَ بِالْخَلْقِ وَالتَّدْبِيرِ مُتَعَيِّنٌ أَنْ يُفْرَدَ بِالْعِبَادَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -179,7 +279,7 @@
       "claimId": "071-c05",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -206,6 +306,28 @@
           "before": "Nuh asked his Lord to forgive him, his parents, every believer who entered his house, and the believing men and women in general. al-Sa'di: he named those first because of their stronger right, then made the prayer general.",
           "after": "Noah asked his Lord to forgive him, his parents, every believer who entered his house, and the believing men and women in general. Al-Sa'di: he named those first because of their stronger right, then made the prayer general.",
           "note": "English prophet name per MULTILINGUAL_GLOSSARY §1 (Nuh → Noah; the Surah name stays Nuh). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الدعاء للوالدين والمؤمنين",
+          "after": "الدُّعَاءُ لِلْوَالِدَيْنِ وَالْمُؤْمِنِينَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سأل نوح ربه المغفرة لنفسه ولوالديه ولكل مؤمن دخل بيته ولعموم المؤمنين والمؤمنات، وقال السعدي: خص المذكورين لتأكد حقهم ثم عمم الدعاء.",
+          "after": "سَأَلَ نُوحٌ رَبَّهُ الْمَغْفِرَةَ لِنَفْسِهِ وَلِوَالِدَيْهِ وَلِكُلِّ مُؤْمِنٍ دَخَلَ بَيْتَهُ وَلِعُمُومِ الْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، وَقَالَ السَّعْدِيُّ: خَصَّ الْمَذْكُورِينَ لِتَأَكُّدِ حَقِّهِمْ ثُمَّ عَمَّمَ الدُّعَاءَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -214,7 +336,7 @@
       "claimId": "071-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -242,6 +364,28 @@
           "before": "Nuh's people disobeyed their prophet and followed leaders whose wealth and children only increased them in misguidance; those great ones plotted a great plot and ordered their followers to hold to the worship of their idols. al-Sa'di: they called them to cling to their forefathers' shirk.",
           "after": "Noah's people disobeyed their prophet and followed leaders whose wealth and children only increased them in misguidance; those chiefs devised a great plot and ordered their followers to hold to the worship of their idols. Al-Sa'di: they called them to cling to their forefathers' shirk.",
           "note": "English prophet name per MULTILINGUAL_GLOSSARY §1 (Nuh → Noah; the Surah name stays Nuh). \"plotted a great plot\" was a calque; smoothed. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من اتباع رؤساء الضلال والتمسك بالأصنام",
+          "after": "التَّحْذِيرُ مِنِ اتِّبَاعِ رُؤَسَاءِ الضَّلَالِ وَالتَّمَسُّكِ بِالْأَصْنَامِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "عصى قوم نوح نبيهم واتبعوا رؤساء لم تزدهم أموالهم وأولادهم إلا ضلالًا، فمكر الأكابر مكرًا عظيمًا وأمروا أتباعهم بالتمسك بعبادة أصنامهم، وقال السعدي: دعوهم إلى التعصب لما عليه آباؤهم من الشرك.",
+          "after": "عَصَى قَوْمُ نُوحٍ نَبِيَّهُمْ وَاتَّبَعُوا رُؤَسَاءَ لَمْ تَزِدْهُمْ أَمْوَالُهُمْ وَأَوْلَادُهُمْ إِلَّا ضَلَالًا، فَمَكَرَ الْأَكَابِرُ مَكْرًا عَظِيمًا وَأَمَرُوا أَتْبَاعَهُمْ بِالتَّمَسُّكِ بِعِبَادَةِ أَصْنَامِهِمْ، وَقَالَ السَّعْدِيُّ: دَعَوْهُمْ إِلَى التَّعَصُّبِ لِمَا عَلَيْهِ آبَاؤُهُمْ مِنَ الشِّرْكِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -250,7 +394,7 @@
       "claimId": "071-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -276,6 +420,28 @@
           "before": "Whenever Noah called them, his people put their fingers in their ears, covered their faces with their garments, persisted in their disbelief and grew very arrogant. al-Sa'di: they insisted on their falsehood and fled from the truth.",
           "after": "Whenever Noah called them, his people put their fingers in their ears, covered their faces with their garments, persisted in their disbelief and grew very arrogant. Al-Sa'di: they insisted on their falsehood and fled from the truth.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاستكبار والإعراض عن سماع الحق",
+          "after": "التَّحْذِيرُ مِنَ الِاسْتِكْبَارِ وَالْإِعْرَاضِ عَنْ سَمَاعِ الْحَقِّ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "كلما دعاهم نوح سدّوا آذانهم بأصابعهم وغطّوا وجوههم بثيابهم، وأقاموا على كفرهم واستكبروا استكبارًا شديدًا، وقال السعدي: أبوا إلا تماديًا على باطلهم ونفورًا عن الحق.",
+          "after": "كُلَّمَا دَعَاهُمْ نُوحٌ سَدُّوا آذَانَهُمْ بِأَصَابِعِهِمْ وَغَطَّوْا وُجُوهَهُمْ بِثِيَابِهِمْ، وَأَقَامُوا عَلَى كُفْرِهِمْ وَاسْتَكْبَرُوا اسْتِكْبَارًا شَدِيدًا، وَقَالَ السَّعْدِيُّ: أَبَوْا إِلَّا تَمَادِيًا عَلَى بَاطِلِهِمْ وَنُفُورًا عَنِ الْحَقِّ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

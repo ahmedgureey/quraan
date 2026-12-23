@@ -15,18 +15,30 @@
       "claimId": "051-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الذاريات سورة مكية. تقسم على أن الجزاء حق، وتصف المكذبين والمحسنين القائمين بالليل، وتذكر آيات الأرض والأنفس، وضيف إبراهيم، وقوم لوط والأمم السابقة، وتدعو إلى الفرار إلى الله، وتبين أن الجن والإنس خُلقوا لعبادة الله وحده. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الذَّارِيَاتِ سُورَةٌ مَكِّيَّةٌ. تُقْسِمُ عَلَى أَنَّ الْجَزَاءَ حَقٌّ، وَتَصِفُ الْمُكَذِّبِينَ وَالْمُحْسِنِينَ الْقَائِمِينَ بِاللَّيْلِ، وَتَذْكُرُ آيَاتِ الْأَرْضِ وَالْأَنْفُسِ، وَضَيْفَ إِبْرَاهِيمَ، وَقَوْمَ لُوطٍ وَالْأُمَمَ السَّابِقَةَ، وَتَدْعُو إِلَى الْفِرَارِ إِلَى اللَّهِ، وَتُبَيِّنُ أَنَّ الْجِنَّ وَالْإِنْسَ خُلِقُوا لِعِبَادَةِ اللَّهِ وَحْدَهُ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "051-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -52,6 +64,28 @@
           "before": "People are commanded to flee from Allah's punishment to His reward by obeying Him and not disobeying Him. al-Sa'di: fleeing from what Allah dislikes to what He loves — from ignorance to knowledge, from sin to obedience.",
           "after": "People are commanded to flee from Allah's punishment to His reward by obeying Him and not disobeying Him. Al-Sa'di: fleeing from what Allah dislikes to what He loves — from ignorance to knowledge, from sin to obedience.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الفرار إلى الله",
+          "after": "الْفِرَارُ إِلَى اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الناس أن يفروا من عقاب الله إلى ثوابه بطاعته وترك معصيته، وقال السعدي: الفرار مما يكرهه الله إلى ما يحبه، من الجهل إلى العلم، ومن المعصية إلى الطاعة.",
+          "after": "أُمِرَ النَّاسُ أَنْ يَفِرُّوا مِنْ عِقَابِ اللَّهِ إِلَى ثَوَابِهِ بِطَاعَتِهِ وَتَرْكِ مَعْصِيَتِهِ، وَقَالَ السَّعْدِيُّ: الْفِرَارُ مِمَّا يَكْرَهُهُ اللَّهُ إِلَى مَا يُحِبُّهُ، مِنَ الْجَهْلِ إِلَى الْعِلْمِ، وَمِنَ الْمَعْصِيَةِ إِلَى الطَّاعَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -60,7 +94,7 @@
       "claimId": "051-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -86,6 +120,28 @@
           "before": "Allah created jinn and humans to worship Him alone. al-Sa'di: worship includes knowing Him, loving Him and turning to Him.",
           "after": "Allah created jinn and humans to worship Him alone. Al-Sa'di: worship includes knowing Him, loving Him and turning to Him.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الغاية من الخلق عبادة الله وحده",
+          "after": "الْغَايَةُ مِنَ الْخَلْقِ عِبَادَةُ اللَّهِ وَحْدَهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "خلق الله الجن والإنس لعبادته وحده، وقال السعدي: العبادة متضمنة لمعرفته ومحبته والإنابة إليه.",
+          "after": "خَلَقَ اللَّهُ الْجِنَّ وَالْإِنْسَ لِعِبَادَتِهِ وَحْدَهُ، وَقَالَ السَّعْدِيُّ: الْعِبَادَةُ مُتَضَمِّنَةٌ لِمَعْرِفَتِهِ وَمَحَبَّتِهِ وَالْإِنَابَةِ إِلَيْهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -94,7 +150,7 @@
       "claimId": "051-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -120,6 +176,28 @@
           "before": "The doers of good are praised for sleeping little at night and praying, and for seeking forgiveness before dawn. al-Sa'di: seeking forgiveness before dawn has a special merit.",
           "after": "The doers of good are praised for sleeping little at night and praying, and for seeking forgiveness before dawn. Al-Sa'di: seeking forgiveness before dawn has a special merit.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "قيام الليل والاستغفار بالأسحار",
+          "after": "قِيَامُ اللَّيْلِ وَالِاسْتِغْفَارُ بِالْأَسْحَارِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "مُدح المحسنون بقلة النوم بالليل والصلاة، والاستغفار بالأسحار، وقال السعدي: للاستغفار بالأسحار فضيلة وخصيصة.",
+          "after": "مُدِحَ الْمُحْسِنُونَ بِقِلَّةِ النَّوْمِ بِاللَّيْلِ وَالصَّلَاةِ، وَالِاسْتِغْفَارِ بِالْأَسْحَارِ، وَقَالَ السَّعْدِيُّ: لِلِاسْتِغْفَارِ بِالْأَسْحَارِ فَضِيلَةٌ وَخَصِيصَةٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -165,6 +243,28 @@
           "before": "The doers of good set aside in their wealth a share for the needy who ask and the needy who do not. al-Mukhtasar: they give it voluntarily; al-Muyassar and al-Sa'di: some of it is obligatory and some recommended.",
           "after": "The doers of good set aside in their wealth a share for the needy who ask and the needy who do not. Al-Mukhtasar: they give it voluntarily; al-Muyassar and al-Sa'di: some of it is obligatory and some recommended.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "حق السائل والمحروم في المال",
+          "after": "حَقُّ السَّائِلِ وَالْمَحْرُومِ فِي الْمَالِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جعل المحسنون في أموالهم نصيبًا للمحتاج الذي يسأل وللمحتاج الذي لا يسأل. قال المختصر: يتطوعون به، وقال الميسر والسعدي: منه واجب ومنه مستحب.",
+          "after": "جَعَلَ الْمُحْسِنُونَ فِي أَمْوَالِهِمْ نَصِيبًا لِلْمُحْتَاجِ الَّذِي يَسْأَلُ وَلِلْمُحْتَاجِ الَّذِي لَا يَسْأَلُ. قَالَ الْمُخْتَصَرُ: يَتَطَوَّعُونَ بِهِ، وَقَالَ الْمُيَسَّرُ وَالسَّعْدِيُّ: مِنْهُ وَاجِبٌ وَمِنْهُ مُسْتَحَبٌّ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -180,29 +280,75 @@
       "claimId": "051-c05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التفكر في آيات النفس",
+          "after": "التَّفَكُّرُ فِي آيَاتِ النَّفْسِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "في أنفس الناس دلائل على قدرة الله ووحدانيته، وعوتبوا على ترك الاعتبار بها.",
+          "after": "فِي أَنْفُسِ النَّاسِ دَلَائِلُ عَلَى قُدْرَةِ اللَّهِ وَوَحْدَانِيَّتِهِ، وَعُوتِبُوا عَلَى تَرْكِ الِاعْتِبَارِ بِهَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "051-c06",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المداومة على التذكير",
+          "after": "الْمُدَاوَمَةُ عَلَى التَّذْكِيرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ بالمداومة على الوعظ والتذكير، لأن أهل الإيمان ينتفعون به.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ بِالْمُدَاوَمَةِ عَلَى الْوَعْظِ وَالتَّذْكِيرِ، لِأَنَّ أَهْلَ الْإِيمَانِ يَنْتَفِعُونَ بِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "051-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -228,6 +374,28 @@
           "before": "People are forbidden to set up another object of worship with Allah. al-Sa'di: this is the root of fleeing to Allah.",
           "after": "People are forbidden to set up another object of worship with Allah. Al-Sa'di: this is the root of fleeing to Allah.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن اتخاذ إله مع الله",
+          "after": "النَّهْيُ عَنِ اتِّخَاذِ إِلَهٍ مَعَ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي الناس أن يجعلوا مع الله معبودًا آخر، وقال السعدي: هذا أصل الفرار إلى الله.",
+          "after": "نُهِيَ النَّاسُ أَنْ يَجْعَلُوا مَعَ اللَّهِ مَعْبُودًا آخَرَ، وَقَالَ السَّعْدِيُّ: هَذَا أَصْلُ الْفِرَارِ إِلَى اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -273,6 +441,28 @@
           "before": "The conjecturing liars who spoke about the Quran and the Prophet ﷺ are cursed. al-Sa'di: those who say about Allah what they do not know.",
           "after": "The conjecturing liars who spoke about the Quran and the Prophet ﷺ are cursed. Al-Sa'di: those who say about Allah what they do not know.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من القول على الله بغير علم",
+          "after": "التَّحْذِيرُ مِنَ الْقَوْلِ عَلَى اللَّهِ بِغَيْرِ عِلْمٍ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لُعن الخرّاصون الذين قالوا في القرآن والنبي ﷺ بالظن، وقال السعدي: هم الذين يتكلمون في شأن الله بلا علم.",
+          "after": "لُعِنَ الْخَرَّاصُونَ الَّذِينَ قَالُوا فِي الْقُرْآنِ وَالنَّبِيِّ ﷺ بِالظَّنِّ، وَقَالَ السَّعْدِيُّ: هُمُ الَّذِينَ يَتَكَلَّمُونَ فِي شَأْنِ اللَّهِ بِلَا عِلْمٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

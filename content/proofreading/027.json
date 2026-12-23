@@ -15,7 +15,7 @@
       "claimId": "027-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -41,6 +41,17 @@
           "before": "An-Naml is a Makkan Surah. It opens by describing the Quran as guidance and good news for believers, tells of Moses, David and Solomon (the ant, the hoopoe and the Queen of Saba'), Salih and Lot, then gives a series of proofs that there is no god besides Allah, and closes with the recompense of good and evil. The selected teachings are not a complete list.",
           "after": "An-Naml is a Makkan Surah. It opens by describing the Quran as guidance and good news for believers. It tells of Moses, David and Solomon (the ant, the hoopoe and the Queen of Saba'), Salih and Lot, then gives a series of proofs that there is no god besides Allah. It closes with the recompense of good and evil. The selected teachings are not a complete list.",
           "note": "Split a 53-word sentence."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة النمل سورة مكية. تبدأ ببيان أن القرآن هداية وبشارة للمؤمنين، وتذكر موسى وداود وسليمان مع النملة والهدهد وملكة سبأ، وصالحًا ولوطًا، ثم تسوق أدلة متتابعة على أنه لا إله مع الله، وتختم بجزاء المحسن والمسيء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ النَّمْلِ سُورَةٌ مَكِّيَّةٌ. تَبْدَأُ بِبَيَانِ أَنَّ الْقُرْآنَ هِدَايَةٌ وَبِشَارَةٌ لِلْمُؤْمِنِينَ، وَتَذْكُرُ مُوسَى وَدَاوُدَ وَسُلَيْمَانَ مَعَ النَّمْلَةِ وَالْهُدْهُدِ وَمَلِكَةِ سَبَأٍ، وَصَالِحًا وَلُوطًا، ثُمَّ تَسُوقُ أَدِلَّةً مُتَتَابِعَةً عَلَى أَنَّهُ لَا إِلَهَ مَعَ اللَّهِ، وَتُخْتَمُ بِجَزَاءِ الْمُحْسِنِ وَالْمُسِيءِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -49,7 +60,7 @@
       "claimId": "027-c01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -64,6 +75,28 @@
           "before": "The believers who benefit from the Quran's guidance are described as performing prayer fully, giving zakah to those entitled, and being certain of the Hereafter.",
           "after": "The believers who benefit from the Quran's guidance are described as establishing the prayer in the most complete way, giving zakah to those entitled, and being certain of the Hereafter.",
           "note": "يؤدون الصلاة على أكمل وجه; glossary G51."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إقامة الصلاة وإيتاء الزكاة واليقين بالآخرة",
+          "after": "إِقَامَةُ الصَّلَاةِ وَإِيتَاءُ الزَّكَاةِ وَالْيَقِينُ بِالْآخِرَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "وصف الله المؤمنين الذين ينتفعون بهداية القرآن بأنهم يؤدون الصلاة على أكمل وجه، ويعطون الزكاة لمستحقيها، ويوقنون بالآخرة.",
+          "after": "وَصَفَ اللَّهُ الْمُؤْمِنِينَ الَّذِينَ يَنْتَفِعُونَ بِهِدَايَةِ الْقُرْآنِ بِأَنَّهُمْ يُؤَدُّونَ الصَّلَاةَ عَلَى أَكْمَلِ وَجْهٍ، وَيُعْطُونَ الزَّكَاةَ لِمُسْتَحِقِّيهَا، وَيُوقِنُونَ بِالْآخِرَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -72,7 +105,7 @@
       "claimId": "027-c02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -88,6 +121,28 @@
           "before": "Allah makes clear that whoever wrongs himself with a sin, then repents and replaces the evil with good, Allah forgives him and has mercy on him.",
           "after": "Allah makes clear that He forgives and has mercy on whoever wrongs himself with a sin, then repents and replaces the evil with good.",
           "note": "The sentence lost its construction (that whoever …, Allah forgives him)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التوبة بعد الظلم",
+          "after": "التَّوْبَةُ بَعْدَ الظُّلْمِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله أن من ظلم نفسه بذنب ثم تاب وأبدل السيئة حسنة فإنه يغفر له ويرحمه.",
+          "after": "بَيَّنَ اللَّهُ أَنَّ مَنْ ظَلَمَ نَفْسَهُ بِذَنْبٍ ثُمَّ تَابَ وَأَبْدَلَ السَّيِّئَةَ حَسَنَةً فَإِنَّهُ يَغْفِرُ لَهُ وَيَرْحَمُهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -96,29 +151,75 @@
       "claimId": "027-c03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الدعاء بالتوفيق للشكر",
+          "after": "الدُّعَاءُ بِالتَّوْفِيقِ لِلشُّكْرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سأل سليمان ربه أن يوفقه لشكر نعمته عليه وعلى والديه، وللعمل الصالح الذي يرضاه.",
+          "after": "سَأَلَ سُلَيْمَانُ رَبَّهُ أَنْ يُوَفِّقَهُ لِشُكْرِ نِعْمَتِهِ عَلَيْهِ وَعَلَى وَالِدَيْهِ، وَلِلْعَمَلِ الصَّالِحِ الَّذِي يَرْضَاهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "027-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الشكر يعود نفعه على الشاكر",
+          "after": "الشُّكْرُ يَعُودُ نَفْعُهُ عَلَى الشَّاكِرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "قرر سليمان أن النعمة ابتلاء بالشكر أو الكفران، وأن نفع الشكر عائد إلى الشاكر، وأن الله غني كريم.",
+          "after": "قَرَّرَ سُلَيْمَانُ أَنَّ النِّعْمَةَ ابْتِلَاءٌ بِالشُّكْرِ أَوِ الْكُفْرَانِ، وَأَنَّ نَفْعَ الشُّكْرِ عَائِدٌ إِلَى الشَّاكِرِ، وَأَنَّ اللَّهَ غَنِيٌّ كَرِيمٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "027-c05",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -134,6 +235,28 @@
           "before": "Saalix wuxuu qowmkiisa ku canaantay inay degdegsiiyaan cadaabka naxariista ka hor, wuxuuna ugu baaqay inay Alle dambi dhaaf weydiistaan iyagoo rajaynaya in loo naxariisto.",
           "after": "Saalix wuxuu qowmkiisa ku canaantay inay degdegsiiyaan cadaabka naxariista ka hor, wuxuuna ugu baaqay inay Alle dambi-dhaaf weydiistaan iyagoo rajaynaya in loo naxariisto.",
           "note": "Glossary G67 form dambi-dhaaf."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الاستغفار",
+          "after": "الِاسْتِغْفَارُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أنكر صالح على قومه استعجال العذاب قبل الرحمة، ودعاهم إلى طلب المغفرة من الله رجاء أن يُرحموا.",
+          "after": "أَنْكَرَ صَالِحٌ عَلَى قَوْمِهِ اسْتِعْجَالَ الْعَذَابِ قَبْلَ الرَّحْمَةِ، وَدَعَاهُمْ إِلَى طَلَبِ الْمَغْفِرَةِ مِنَ اللَّهِ رَجَاءَ أَنْ يُرْحَمُوا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -142,29 +265,75 @@
       "claimId": "027-c06",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جزاء الحسنة",
+          "after": "جَزَاءُ الْحَسَنَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من جاء يوم القيامة بالإيمان والعمل الصالح فله الجنة، وهو آمن من أهوال ذلك اليوم.",
+          "after": "مَنْ جَاءَ يَوْمَ الْقِيَامَةِ بِالْإِيمَانِ وَالْعَمَلِ الصَّالِحِ فَلَهُ الْجَنَّةُ، وَهُوَ آمِنٌ مِنْ أَهْوَالِ ذَلِكَ الْيَوْمِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "027-p01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من التكذيب بالآخرة",
+          "after": "التَّحْذِيرُ مِنَ التَّكْذِيبِ بِالْآخِرَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أخبر الله أن المكذبين بالآخرة زُيّنت لهم أعمالهم السيئة فهم حائرون، لهم أشد العذاب، وهم أعظم الناس خسارة في الآخرة.",
+          "after": "أَخْبَرَ اللَّهُ أَنَّ الْمُكَذِّبِينَ بِالْآخِرَةِ زُيِّنَتْ لَهُمْ أَعْمَالُهُمُ السَّيِّئَةُ فَهُمْ حَائِرُونَ، لَهُمْ أَشَدُّ الْعَذَابِ، وَهُمْ أَعْظَمُ النَّاسِ خَسَارَةً فِي الْآخِرَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "027-p02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -179,6 +348,28 @@
           "before": "Pharaoh's people rejected the signs although they were inwardly certain of them, out of injustice and arrogance.",
           "after": "Pharaoh's people rejected the signs although they were inwardly certain that they were true, out of injustice and arrogance.",
           "note": "Arabic: certain that they were the truth."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من جحود الحق ظلمًا وتكبرًا",
+          "after": "التَّحْذِيرُ مِنْ جُحُودِ الْحَقِّ ظُلْمًا وَتَكَبُّرًا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "كفر قوم فرعون بالآيات مع يقينهم في أنفسهم أنها حق، ظلمًا وتكبرًا.",
+          "after": "كَفَرَ قَوْمُ فِرْعَوْنَ بِالْآيَاتِ مَعَ يَقِينِهِمْ فِي أَنْفُسِهِمْ أَنَّهَا حَقٌّ، ظُلْمًا وَتَكَبُّرًا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -187,11 +378,34 @@
       "claimId": "027-p03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من فاحشة قوم لوط",
+          "after": "التَّحْذِيرُ مِنْ فَاحِشَةِ قَوْمِ لُوطٍ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "وبّخ لوط قومه على ارتكابهم الفعلة القبيحة وهم يعلمون قبحها، وإتيانهم الرجال دون النساء.",
+          "after": "وَبَّخَ لُوطٌ قَوْمَهُ عَلَى ارْتِكَابِهِمُ الْفَعْلَةَ الْقَبِيحَةَ وَهُمْ يَعْلَمُونَ قُبْحَهَا، وَإِتْيَانِهِمُ الرِّجَالَ دُونَ النِّسَاءِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -213,6 +427,28 @@
           "before": "احتج الله على المشركين بأنه وحده يجيب المضطر إذا دعاه ويكشف عنه الضر، فكيف يُعبد معه غيره؟",
           "after": "احتج الله على المشركين بأنه وحده الذي يستجيب للمكروب حين يدعوه ويرفع عنه الضر، فكيف يُعبد معه غيره؟",
           "note": "Shared a 5-word run with the verse wording; rephrased (He alone responds to the one in distress when he calls and lifts the harm), same meaning."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الشرك",
+          "after": "التَّحْذِيرُ مِنَ الشِّرْكِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "احتج الله على المشركين بأنه وحده الذي يستجيب للمكروب حين يدعوه ويرفع عنه الضر، فكيف يُعبد معه غيره؟",
+          "after": "احْتَجَّ اللَّهُ عَلَى الْمُشْرِكِينَ بِأَنَّهُ وَحْدَهُ الَّذِي يَسْتَجِيبُ لِلْمَكْرُوبِ حِينَ يَدْعُوهُ وَيَرْفَعُ عَنْهُ الضُّرَّ، فَكَيْفَ يُعْبَدُ مَعَهُ غَيْرُهُ؟",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -236,6 +472,28 @@
           "before": "من جاء بالكفر والمعاصي، وقال الميسر: بالشرك والأعمال السيئة، أُلقي في النار على وجهه.",
           "after": "من جاء بالكفر والمعاصي (وقال الميسر: بالشرك والأعمال السيئة) أُلقي في النار على وجهه.",
           "note": "The inserted al-Muyassar gloss set off in parentheses, as in so/en, so the conditional sentence reads clearly."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جزاء السيئة",
+          "after": "جَزَاءُ السَّيِّئَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من جاء بالكفر والمعاصي (وقال الميسر: بالشرك والأعمال السيئة) أُلقي في النار على وجهه.",
+          "after": "مَنْ جَاءَ بِالْكُفْرِ وَالْمَعَاصِي (وَقَالَ الْمُيَسَّرُ: بِالشِّرْكِ وَالْأَعْمَالِ السَّيِّئَةِ) أُلْقِيَ فِي النَّارِ عَلَى وَجْهِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

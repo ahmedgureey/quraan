@@ -15,18 +15,30 @@
       "claimId": "106-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة قريش سورة مكية. تذكر نعمة الله على قريش في أمنهم وانتظام رحلتيهم في الشتاء والصيف، وتدعوهم إلى عبادة رب هذا البيت وحده، الذي أنعم عليهم بالطعام بعد الجوع وبالأمن بعد الخوف. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ قُرَيْشٍ سُورَةٌ مَكِّيَّةٌ. تَذْكُرُ نِعْمَةَ اللَّهِ عَلَى قُرَيْشٍ فِي أَمْنِهِمْ وَانْتِظَامِ رِحْلَتَيْهِمْ فِي الشِّتَاءِ وَالصَّيْفِ، وَتَدْعُوهُمْ إِلَى عِبَادَةِ رَبِّ هَذَا الْبَيْتِ وَحْدَهُ، الَّذِي أَنْعَمَ عَلَيْهِمْ بِالطَّعَامِ بَعْدَ الْجُوعِ وَبِالْأَمْنِ بَعْدَ الْخَوْفِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "106-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -65,6 +77,28 @@
           "before": "Quraysh were commanded to worship Allah alone, the Lord of this sacred House, without partners, because He gave them food after hunger and safety after fear. al-Sa'di: ample provision and safety are among the greatest worldly favours, and they require gratitude to Allah.",
           "after": "Quraysh were commanded to worship Allah alone, the Lord of this House, without partners, because He gave them food after hunger and safety after fear. Al-Sa'di: ample provision and safety are among the greatest worldly favours, and they require gratitude to Allah.",
           "note": "Arabic رب هذا البيت; \"sacred\" was added. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "شكر نعمة الرزق والأمن بعبادة الله وحده",
+          "after": "شُكْرُ نِعْمَةِ الرِّزْقِ وَالْأَمْنِ بِعِبَادَةِ اللَّهِ وَحْدَهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمرت قريش أن تعبد الله وحده رب هذا البيت ولا تشرك به أحدًا، لأنه أنعم عليهم بالطعام بعد الجوع وبالأمن بعد الخوف، وقال السعدي: رغد الرزق والأمن من المخاوف من أكبر النعم الدنيوية الموجبة لشكر الله.",
+          "after": "أُمِرَتْ قُرَيْشٌ أَنْ تَعْبُدَ اللَّهَ وَحْدَهُ رَبَّ هَذَا الْبَيْتِ وَلَا تُشْرِكَ بِهِ أَحَدًا، لِأَنَّهُ أَنْعَمَ عَلَيْهِمْ بِالطَّعَامِ بَعْدَ الْجُوعِ وَبِالْأَمْنِ بَعْدَ الْخَوْفِ، وَقَالَ السَّعْدِيُّ: رَغَدُ الرِّزْقِ وَالْأَمْنُ مِنَ الْمَخَاوِفِ مِنْ أَكْبَرِ النِّعَمِ الدُّنْيَوِيَّةِ الْمُوجِبَةِ لِشُكْرِ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

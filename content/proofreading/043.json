@@ -15,22 +15,57 @@
       "claimId": "043-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الزخرف سورة مكية. تبدأ بالقرآن العربي الشريف، وتذكر آيات الله في الأرض والمطر والمراكب، وتبطل زعم أن الملائكة بنات الله، والاحتجاج بالقدر وتقليد الآباء، وتذكر إبراهيم وموسى وفرعون وعيسى، وتبين هوان الدنيا ودوام خلة المتقين. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الزُّخْرُفِ سُورَةٌ مَكِّيَّةٌ. تَبْدَأُ بِالْقُرْآنِ الْعَرَبِيِّ الشَّرِيفِ، وَتَذْكُرُ آيَاتِ اللَّهِ فِي الْأَرْضِ وَالْمَطَرِ وَالْمَرَاكِبِ، وَتُبْطِلُ زَعْمَ أَنَّ الْمَلَائِكَةَ بَنَاتُ اللَّهِ، وَالِاحْتِجَاجَ بِالْقَدَرِ وَتَقْلِيدَ الْآبَاءِ، وَتَذْكُرُ إِبْرَاهِيمَ وَمُوسَى وَفِرْعَوْنَ وَعِيسَى، وَتُبَيِّنُ هَوَانَ الدُّنْيَا وَدَوَامَ خُلَّةِ الْمُتَّقِينَ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "043-c01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ذكر نعمة الله عند الركوب",
+          "after": "ذِكْرُ نِعْمَةِ اللَّهِ عِنْدَ الرُّكُوبِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سخّر الله للناس الفلك والأنعام ليذكروا نعمته إذا استووا عليها، ويثنوا على من سخرها لهم، ويقرّوا بأنهم إليه راجعون.",
+          "after": "سَخَّرَ اللَّهُ لِلنَّاسِ الْفُلْكَ وَالْأَنْعَامَ لِيَذْكُرُوا نِعْمَتَهُ إِذَا اسْتَوَوْا عَلَيْهَا، وَيُثْنُوا عَلَى مَنْ سَخَّرَهَا لَهُمْ، وَيُقِرُّوا بِأَنَّهُمْ إِلَيْهِ رَاجِعُونَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -86,6 +121,28 @@
           "before": "The Quran is an honour for the Prophet ﷺ and his people, and they will be asked about it on the Day of Resurrection. al-Mukhtasar: about believing in it, following its guidance and calling to it. al-Muyassar: about thanking Allah for it and acting on it.",
           "after": "The Quran is an honour for the Prophet ﷺ and his people, and they will be asked about it on the Day of Resurrection. Al-Mukhtasar: about believing in it, following its guidance and calling to it. Al-Muyassar: about thanking Allah for it and acting on it.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "القرآن شرف وسيُسأل عنه",
+          "after": "الْقُرْآنُ شَرَفٌ وَسَيُسْأَلُ عَنْهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "القرآن شرف للنبي ﷺ ولقومه، وسيُسألون عنه يوم القيامة. قال المختصر: عن الإيمان به واتباع هديه والدعوة إليه. وقال الميسر: عن الشكر لله عليه والعمل به.",
+          "after": "الْقُرْآنُ شَرَفٌ لِلنَّبِيِّ ﷺ وَلِقَوْمِهِ، وَسَيُسْأَلُونَ عَنْهُ يَوْمَ الْقِيَامَةِ. قَالَ الْمُخْتَصَرُ: عَنِ الْإِيمَانِ بِهِ وَاتِّبَاعِ هَدْيِهِ وَالدَّعْوَةِ إِلَيْهِ. وَقَالَ الْمُيَسَّرُ: عَنِ الشُّكْرِ لِلَّهِ عَلَيْهِ وَالْعَمَلِ بِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -94,51 +151,143 @@
       "claimId": "043-c03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تقوى الله وطاعة الرسول",
+          "after": "تَقْوَى اللَّهِ وَطَاعَةُ الرَّسُولِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جاء عيسى قومه بالحكمة والبينات، وأمرهم بتقوى الله بامتثال أوامره واجتناب نواهيه، وبطاعته فيما يأمرهم به.",
+          "after": "جَاءَ عِيسَى قَوْمَهُ بِالْحِكْمَةِ وَالْبَيِّنَاتِ، وَأَمَرَهُمْ بِتَقْوَى اللَّهِ بِامْتِثَالِ أَوَامِرِهِ وَاجْتِنَابِ نَوَاهِيهِ، وَبِطَاعَتِهِ فِيمَا يَأْمُرُهُمْ بِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "043-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "خلة المتقين دائمة",
+          "after": "خُلَّةُ الْمُتَّقِينَ دَائِمَةٌ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يصير الأخلاء يوم القيامة أعداء إلا الذين تصادقوا على تقوى الله، فإن خلتهم دائمة.",
+          "after": "يَصِيرُ الْأَخِلَّاءُ يَوْمَ الْقِيَامَةِ أَعْدَاءً إِلَّا الَّذِينَ تَصَادَقُوا عَلَى تَقْوَى اللَّهِ، فَإِنَّ خُلَّتَهُمْ دَائِمَةٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "043-c05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الجنة تورث بالأعمال فضلًا من الله",
+          "after": "الْجَنَّةُ تُورَثُ بِالْأَعْمَالِ فَضْلًا مِنَ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أورث الله المؤمنين الجنة بسبب أعمالهم الصالحة، وجعلها من فضله ورحمته جزاءً لهم.",
+          "after": "أَوْرَثَ اللَّهُ الْمُؤْمِنِينَ الْجَنَّةَ بِسَبَبِ أَعْمَالِهِمُ الصَّالِحَةِ، وَجَعَلَهَا مِنْ فَضْلِهِ وَرَحْمَتِهِ جَزَاءً لَهُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "043-p01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن اتباع صد الشيطان",
+          "after": "النَّهْيُ عَنِ اتِّبَاعِ صَدِّ الشَّيْطَانِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي الناس أن يصرفهم الشيطان عن الصراط المستقيم وعن طاعة الله، فإنه عدو بيّن العداوة.",
+          "after": "نُهِيَ النَّاسُ أَنْ يَصْرِفَهُمُ الشَّيْطَانُ عَنِ الصِّرَاطِ الْمُسْتَقِيمِ وَعَنْ طَاعَةِ اللَّهِ، فَإِنَّهُ عَدُوٌّ بَيِّنُ الْعَدَاوَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "043-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -188,6 +337,28 @@
           "before": "Digniin: in qadarka laga dhigto marmarsiiyo dembiyada",
           "after": "Digniin: in qadarka laga dhigto marmarsiiyo dambiyada",
           "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاحتجاج بالقدر على المعاصي",
+          "after": "التَّحْذِيرُ مِنَ الِاحْتِجَاجِ بِالْقَدَرِ عَلَى الْمَعَاصِي",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "احتج المشركون بمشيئة الله على شركهم، وقال الميسر والسعدي: هي حجة باطلة، لأن الله أقام الحجة على العباد، وقال الميسر: بإرسال الرسل وإنزال الكتب.",
+          "after": "احْتَجَّ الْمُشْرِكُونَ بِمَشِيئَةِ اللَّهِ عَلَى شِرْكِهِمْ، وَقَالَ الْمُيَسَّرُ وَالسَّعْدِيُّ: هِيَ حُجَّةٌ بَاطِلَةٌ، لِأَنَّ اللَّهَ أَقَامَ الْحُجَّةَ عَلَى الْعِبَادِ، وَقَالَ الْمُيَسَّرُ: بِإِرْسَالِ الرُّسُلِ وَإِنْزَالِ الْكُتُبِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -246,6 +417,28 @@
           "before": "Those who rejected the messengers argued that they found their forefathers on a religion and were following in their footsteps. al-Sa'di: this is the flimsiest of arguments.",
           "after": "Those who rejected the messengers argued that they found their forefathers on a religion and were following in their footsteps. Al-Sa'di: this is the flimsiest of arguments.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من تقليد الآباء",
+          "after": "التَّحْذِيرُ مِنْ تَقْلِيدِ الْآبَاءِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "احتج المكذبون بأنهم وجدوا آباءهم على دين، وأنهم يتبعون طريقتهم. وقال السعدي: هي من أوهى الشبه.",
+          "after": "احْتَجَّ الْمُكَذِّبُونَ بِأَنَّهُمْ وَجَدُوا آبَاءَهُمْ عَلَى دِينٍ، وَأَنَّهُمْ يَتَّبِعُونَ طَرِيقَتَهُمْ. وَقَالَ السَّعْدِيُّ: هِيَ مِنْ أَوْهَى الشُّبَهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -291,6 +484,28 @@
           "before": "Whoever turns away from the remembrance of the Most Merciful — the Quran — is assigned a devil as a constant companion who leads him further astray. al-Muyassar: it keeps him from the lawful and drives him to the forbidden.",
           "after": "Whoever turns away from the remembrance of the Most Merciful — the Quran — is assigned a devil as a constant companion who leads him further astray. Al-Muyassar: it keeps him from the lawful and drives him to the forbidden.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الإعراض عن ذكر الله",
+          "after": "التَّحْذِيرُ مِنَ الْإِعْرَاضِ عَنْ ذِكْرِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من أعرض عن ذكر الرحمن، وهو القرآن، قُيّض له شيطان ملازم يزيده غواية. وقال الميسر: يمنعه الحلال ويبعثه على الحرام.",
+          "after": "مَنْ أَعْرَضَ عَنْ ذِكْرِ الرَّحْمَنِ، وَهُوَ الْقُرْآنُ، قُيِّضَ لَهُ شَيْطَانٌ مُلَازِمٌ يَزِيدُهُ غَوَايَةً. وَقَالَ الْمُيَسَّرُ: يَمْنَعُهُ الْحَلَالَ وَيَبْعَثُهُ عَلَى الْحَرَامِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -299,7 +514,7 @@
       "claimId": "043-p05",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -326,6 +541,28 @@
           "before": "Digniin: saaxiibtinimada dembiga",
           "after": "Digniin: saaxiibtinimada dambiga",
           "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الصحبة على المعصية",
+          "after": "التَّحْذِيرُ مِنَ الصُّحْبَةِ عَلَى الْمَعْصِيَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المتصادقون على الكفر ومعصية الله يتبرأ بعضهم من بعض يوم القيامة ويصيرون أعداء.",
+          "after": "الْمُتَصَادِقُونَ عَلَى الْكُفْرِ وَمَعْصِيَةِ اللَّهِ يَتَبَرَّأُ بَعْضُهُمْ مِنْ بَعْضٍ يَوْمَ الْقِيَامَةِ وَيَصِيرُونَ أَعْدَاءً.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -349,6 +586,28 @@
           "before": "أنكر الله على المشركين أن يقسموا رحمته كما يشاؤون، فهو الذي قسم بينهم معيشتهم، ورحمة ربك خير مما يجمعون.",
           "after": "أنكر الله على المشركين أن يقسموا رحمته كما يشاؤون، فهو الذي قسم بينهم معيشتهم، ورحمته أفضل مما يجمعونه من متاع الدنيا.",
           "note": "verse_overlap: 5-word run of verse wording (the closing clause about the Lord's mercy being better than what they gather); rephrased in reported speech with the same meaning."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من تقديم متاع الدنيا",
+          "after": "التَّحْذِيرُ مِنْ تَقْدِيمِ مَتَاعِ الدُّنْيَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أنكر الله على المشركين أن يقسموا رحمته كما يشاؤون، فهو الذي قسم بينهم معيشتهم، ورحمته أفضل مما يجمعونه من متاع الدنيا.",
+          "after": "أَنْكَرَ اللَّهُ عَلَى الْمُشْرِكِينَ أَنْ يَقْسِمُوا رَحْمَتَهُ كَمَا يَشَاؤُونَ، فَهُوَ الَّذِي قَسَمَ بَيْنَهُمْ مَعِيشَتَهُمْ، وَرَحْمَتُهُ أَفْضَلُ مِمَّا يَجْمَعُونَهُ مِنْ مَتَاعِ الدُّنْيَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

@@ -15,7 +15,7 @@
       "claimId": "101-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -30,6 +30,17 @@
           "before": "Al-Qari'ah is a Makkan Surah. It describes the Hour that strikes hearts with its terror, when people are like scattered moths and mountains like carded wool. Whoever's good deeds outweigh his bad will have a pleasing life, and whoever's bad deeds outweigh his good will have an intensely hot Fire as his abode. The selected teachings are not a complete list.",
           "after": "Al-Qari'ah is a Makkan Surah. It describes the Hour that strikes hearts with its terror, when people are like scattered moths and mountains like carded wool. Anyone whose good deeds outweigh his bad ones will have a pleasing life, and anyone whose bad deeds outweigh his good ones will have an intensely hot Fire as his abode. The selected teachings are not a complete list.",
           "note": "\"Whoever's\" is non-standard."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة القارعة سورة مكية. تصف الساعة التي تقرع القلوب بأهوالها، حين يكون الناس كالفراش المتفرق والجبال كالصوف المنفوش، وتبين أن من رجحت حسناته في عيشة مرضية، ومن رجحت سيئاته فمأواه نار شديدة الحرارة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْقَارِعَةِ سُورَةٌ مَكِّيَّةٌ. تَصِفُ السَّاعَةَ الَّتِي تَقْرَعُ الْقُلُوبَ بِأَهْوَالِهَا، حِينَ يَكُونُ النَّاسُ كَالْفَرَاشِ الْمُتَفَرِّقِ وَالْجِبَالُ كَالصُّوفِ الْمَنْفُوشِ، وَتُبَيِّنُ أَنَّ مَنْ رَجَحَتْ حَسَنَاتُهُ فِي عِيشَةٍ مَرْضِيَّةٍ، وَمَنْ رَجَحَتْ سَيِّئَاتُهُ فَمَأْوَاهُ نَارٌ شَدِيدَةُ الْحَرَارَةِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -45,7 +56,7 @@
       "claimId": "101-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -73,6 +84,28 @@
           "before": "Whoever's good deeds outweigh his bad deeds will be in a pleasing life in Paradise. al-Sa'di: his good deeds outweigh his bad ones.",
           "after": "Anyone whose good deeds outweigh his bad deeds will be in a pleasing life in Paradise. Al-Sa'di: his good deeds outweigh his bad ones.",
           "note": "\"Whoever's\" is non-standard. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ترجيح الحسنات في الميزان",
+          "after": "تَرْجِيحُ الْحَسَنَاتِ فِي الْمِيزَانِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من رجحت أعماله الصالحة على أعماله السيئة فهو في عيشة مرضية في الجنة، وقال السعدي: رجحت حسناته على سيئاته.",
+          "after": "مَنْ رَجَحَتْ أَعْمَالُهُ الصَّالِحَةُ عَلَى أَعْمَالِهِ السَّيِّئَةِ فَهُوَ فِي عِيشَةٍ مَرْضِيَّةٍ فِي الْجَنَّةِ، وَقَالَ السَّعْدِيُّ: رَجَحَتْ حَسَنَاتُهُ عَلَى سَيِّئَاتِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -81,7 +114,7 @@
       "claimId": "101-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -108,6 +141,28 @@
           "before": "Whoever's bad deeds outweigh his good deeds will have Hell as his home and resting place, an intensely hot Fire. al-Sa'di: one with no good deeds to stand against his bad ones.",
           "after": "Anyone whose bad deeds outweigh his good deeds will have Hell as his home and resting place, an intensely hot Fire. Al-Sa'di: one with no good deeds to stand against his bad ones.",
           "note": "\"Whoever's\" is non-standard. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من رجحان السيئات",
+          "after": "التَّحْذِيرُ مِنْ رُجْحَانِ السَّيِّئَاتِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من رجحت أعماله السيئة على الصالحة فمسكنه ومستقره جهنم، وهي نار شديدة الحرارة، وقال السعدي: من لم تكن له حسنات تقاوم سيئاته.",
+          "after": "مَنْ رَجَحَتْ أَعْمَالُهُ السَّيِّئَةُ عَلَى الصَّالِحَةِ فَمَسْكَنُهُ وَمُسْتَقَرُّهُ جَهَنَّمُ، وَهِيَ نَارٌ شَدِيدَةُ الْحَرَارَةِ، وَقَالَ السَّعْدِيُّ: مَنْ لَمْ تَكُنْ لَهُ حَسَنَاتٌ تُقَاوِمُ سَيِّئَاتِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

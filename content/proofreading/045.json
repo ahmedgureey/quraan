@@ -15,7 +15,7 @@
       "claimId": "045-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -31,6 +31,17 @@
           "before": "Suuradda Al-Jaathiyah waa suurad Makki ah. Waxay tilmaamaysaa calaamadaha Alle ee abuurka, dadka iyo xayawaanka, iyo waxa Alle dadka u sakhiray. Waxay ku goodinaysaa beenaalaha dembiga badan ee aayadaha ka jeedsada ama ku jees jeesa, waxay sheegaysaa Banii Israa'iil iyo kala qaybsankoodii, shareecada Nebiga ﷺ, qofka hawadiisa ilaah ka dhigta, beeninta soo-bixinta iyo ummad kasta oo jilba jabsatay Maalinta Xisaabta. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda Al-Jaathiyah waa suurad Makki ah. Waxay tilmaamaysaa calaamadaha Alle ee abuurka, dadka iyo xayawaanka, iyo waxa Alle dadka u sakhiray. Waxay ku goodinaysaa beenaalaha dambiga badan ee aayadaha ka jeedsada ama ku jees jeesa, waxay sheegaysaa Banii Israa'iil iyo kala qaybsankoodii, shareecada Nebiga ﷺ, qofka hawadiisa ilaah ka dhigta, beeninta soo-bixinta iyo ummad kasta oo jilba jabsatay Maalinta Xisaabta. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الجاثية سورة مكية. تذكر آيات الله في الخلق والناس والدواب، وما سخّره للناس، وتتوعد الأفاك الأثيم المعرض عن الآيات أو المستهزئ بها، وتذكر بني إسرائيل واختلافهم، والشريعة التي جُعل عليها النبي ﷺ، ومن اتخذ إلهه هواه، وإنكار البعث، وكل أمة جاثية يوم الحساب. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْجَاثِيَةِ سُورَةٌ مَكِّيَّةٌ. تَذْكُرُ آيَاتِ اللَّهِ فِي الْخَلْقِ وَالنَّاسِ وَالدَّوَابِّ، وَمَا سَخَّرَهُ لِلنَّاسِ، وَتَتَوَعَّدُ الْأَفَّاكَ الْأَثِيمَ الْمُعْرِضَ عَنِ الْآيَاتِ أَوِ الْمُسْتَهْزِئَ بِهَا، وَتَذْكُرُ بَنِي إِسْرَائِيلَ وَاخْتِلَافَهُمْ، وَالشَّرِيعَةَ الَّتِي جُعِلَ عَلَيْهَا النَّبِيُّ ﷺ، وَمَنِ اتَّخَذَ إِلَهَهُ هَوَاهُ، وَإِنْكَارَ الْبَعْثِ، وَكُلَّ أُمَّةٍ جَاثِيَةً يَوْمَ الْحِسَابِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -87,6 +98,28 @@
           "before": "The Prophet ﷺ was commanded to tell the believers to overlook those who harm them and do not hope for Allah's days; Allah will repay every people for what they earned. al-Sa'di: Allah commands His believing servants to show good character and patience. Ibn Kathir: this was at the beginning of Islam; later, when the polytheists persisted in obstinacy, striving (jihad) was prescribed for the believers.",
           "after": "The Prophet ﷺ was commanded to tell the believers to overlook those who harm them and do not hope for Allah's days; Allah will repay every people for what they earned. Al-Sa'di: Allah commands His believing servants to show good character and patience. Ibn Kathir: this was at the beginning of Islam; later, when the polytheists persisted in obstinacy, striving (jihad) was prescribed for the believers.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الصفح عمن يؤذي المؤمنين",
+          "after": "الصَّفْحُ عَمَّنْ يُؤْذِي الْمُؤْمِنِينَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يقول للمؤمنين أن يصفحوا عمن أساء إليهم من الذين لا رجاء لهم في أيام الله، والله يجزي كل قوم بما كسبوا، وقال السعدي: يأمر عباده المؤمنين بحسن الخلق والصبر. وقال ابن كثير: كان هذا في ابتداء الإسلام، ثم لما أصر المشركون على العناد شُرع للمؤمنين الجهاد.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ أَنْ يَقُولَ لِلْمُؤْمِنِينَ أَنْ يَصْفَحُوا عَمَّنْ أَسَاءَ إِلَيْهِمْ مِنَ الَّذِينَ لَا رَجَاءَ لَهُمْ فِي أَيَّامِ اللَّهِ، وَاللَّهُ يَجْزِي كُلَّ قَوْمٍ بِمَا كَسَبُوا، وَقَالَ السَّعْدِيُّ: يَأْمُرُ عِبَادَهُ الْمُؤْمِنِينَ بِحُسْنِ الْخُلُقِ وَالصَّبْرِ. وَقَالَ ابْنُ كَثِيرٍ: كَانَ هَذَا فِي ابْتِدَاءِ الْإِسْلَامِ، ثُمَّ لَمَّا أَصَرَّ الْمُشْرِكُونَ عَلَى الْعِنَادِ شُرِعَ لِلْمُؤْمِنِينَ الْجِهَادُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -151,6 +184,28 @@
           "before": "Allah has made all that is in the heavens and the earth serve people, out of His bounty; people who reflect find signs in this. al-Muyassar: so worship Him alone and set up no partner.",
           "after": "Allah has made all that is in the heavens and the earth serve people, out of His bounty; people who reflect find signs in this. Al-Muyassar: so worship Him alone and set up no partner.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التفكر فيما سخّره الله",
+          "after": "التَّفَكُّرُ فِيمَا سَخَّرَهُ اللَّهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سخّر الله للناس ما في السماوات والأرض جميعًا من فضله، وفي ذلك دلائل للمتفكرين، وقال الميسر: فإياه فاعبدوا ولا تجعلوا له شريكًا.",
+          "after": "سَخَّرَ اللَّهُ لِلنَّاسِ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ جَمِيعًا مِنْ فَضْلِهِ، وَفِي ذَلِكَ دَلَائِلُ لِلْمُتَفَكِّرِينَ، وَقَالَ الْمُيَسَّرُ: فَإِيَّاهُ فَاعْبُدُوا وَلَا تَجْعَلُوا لَهُ شَرِيكًا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -159,7 +214,7 @@
       "claimId": "045-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "open"
       },
@@ -185,6 +240,28 @@
           "before": "The Prophet ﷺ was set on a clear way and commanded to follow it and not the whims of those ignorant of the truth. al-Muyassar: the verse shows the obligation to submit to its rulings.",
           "after": "The Prophet ﷺ was set on a clear way and commanded to follow it and not the whims of those ignorant of the truth. Al-Muyassar: the verse shows the obligation to submit to its rulings.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "اتباع الشريعة وترك الأهواء",
+          "after": "اتِّبَاعُ الشَّرِيعَةِ وَتَرْكُ الْأَهْوَاءِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جُعل النبي ﷺ على شريعة واضحة وأُمر باتباعها وترك ما يهواه الجاهلون بالحق، وقال الميسر: في الآية وجوب الانقياد لحكمه.",
+          "after": "جُعِلَ النَّبِيُّ ﷺ عَلَى شَرِيعَةٍ وَاضِحَةٍ وَأُمِرَ بِاتِّبَاعِهَا وَتَرْكِ مَا يَهْوَاهُ الْجَاهِلُونَ بِالْحَقِّ، وَقَالَ الْمُيَسَّرُ: فِي الْآيَةِ وُجُوبُ الِانْقِيَادِ لِحُكْمِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -200,18 +277,41 @@
       "claimId": "045-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "العمل عائد على صاحبه",
+          "after": "الْعَمَلُ عَائِدٌ عَلَى صَاحِبِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ثمرة العمل الصالح تعود على صاحبه، وعاقبة العمل السيئ تقع عليه، ثم مصير الناس جميعًا إلى ربهم.",
+          "after": "ثَمَرَةُ الْعَمَلِ الصَّالِحِ تَعُودُ عَلَى صَاحِبِهِ، وَعَاقِبَةُ الْعَمَلِ السَّيِّئِ تَقَعُ عَلَيْهِ، ثُمَّ مَصِيرُ النَّاسِ جَمِيعًا إِلَى رَبِّهِمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "045-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -237,6 +337,28 @@
           "before": "Whoever takes his desire as his god, following it in everything, is led astray by Allah and his heart is sealed. al-Muyassar: after knowledge reached him and the proof was established.",
           "after": "Whoever takes his desire as his god, following it in everything, is led astray by Allah and his heart is sealed. Al-Muyassar: after knowledge reached him and the proof was established.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من اتخاذ الهوى إلهًا",
+          "after": "التَّحْذِيرُ مِنِ اتِّخَاذِ الْهَوَى إِلَهًا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من اتخذ هواه إلهًا يتبعه في كل ما يهوى أضله الله وختم على قلبه، وقال الميسر: بعد بلوغ العلم إليه وقيام الحجة عليه.",
+          "after": "مَنِ اتَّخَذَ هَوَاهُ إِلَهًا يَتَّبِعُهُ فِي كُلِّ مَا يَهْوَى أَضَلَّهُ اللَّهُ وَخَتَمَ عَلَى قَلْبِهِ، وَقَالَ الْمُيَسَّرُ: بَعْدَ بُلُوغِ الْعِلْمِ إِلَيْهِ وَقِيَامِ الْحُجَّةِ عَلَيْهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -245,7 +367,7 @@
       "claimId": "045-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -271,6 +393,28 @@
           "before": "The Children of Israel divided only after they had come to know the truth and the proof had been established against them, out of transgression and the desire for leadership. al-Muyassar: this warns this community against following their path.",
           "after": "The Children of Israel divided only after they had come to know the truth and the proof had been established against them, out of transgression and the desire for leadership. Al-Muyassar: this warns this community against following their path.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاختلاف بغيًا",
+          "after": "التَّحْذِيرُ مِنَ الِاخْتِلَافِ بَغْيًا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لم يختلف بنو إسرائيل إلا بعد أن عرفوا الحق وقامت عليهم الحجة، بغيًا وطلبًا للرئاسة، وقال الميسر: وفي هذا تحذير لهذه الأمة أن تسلك مسلكهم.",
+          "after": "لَمْ يَخْتَلِفْ بَنُو إِسْرَائِيلَ إِلَّا بَعْدَ أَنْ عَرَفُوا الْحَقَّ وَقَامَتْ عَلَيْهِمُ الْحُجَّةُ، بَغْيًا وَطَلَبًا لِلرِّئَاسَةِ، وَقَالَ الْمُيَسَّرُ: وَفِي هَذَا تَحْذِيرٌ لِهَذِهِ الْأُمَّةِ أَنْ تَسْلُكَ مَسْلَكَهُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -279,7 +423,7 @@
       "claimId": "045-p03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -294,6 +438,28 @@
           "before": "The people of the Fire will be told their punishment came from mocking Allah's verses and being deceived by the life of this world.",
           "after": "The people of the Fire will be told that their punishment is because they mocked Allah's verses and were deceived by the life of this world.",
           "note": "Missing \"that\" after \"told\"; reported clause made explicit."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاستهزاء بالآيات والاغترار بالدنيا",
+          "after": "التَّحْذِيرُ مِنَ الِاسْتِهْزَاءِ بِالْآيَاتِ وَالِاغْتِرَارِ بِالدُّنْيَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يقال لأهل النار إن عذابهم بسبب اتخاذهم آيات الله هزوًا واغترارهم بالحياة الدنيا.",
+          "after": "يُقَالُ لِأَهْلِ النَّارِ إِنَّ عَذَابَهُمْ بِسَبَبِ اتِّخَاذِهِمْ آيَاتِ اللَّهِ هُزُوًا وَاغْتِرَارِهِمْ بِالْحَيَاةِ الدُّنْيَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -361,6 +527,28 @@
           "before": "The deniers of resurrection claimed there is only this worldly life; they have no knowledge and follow only conjecture. al-Mukhtasar: conjecture cannot take the place of the truth.",
           "after": "The deniers of resurrection claimed there is only this worldly life; they have no knowledge and follow only conjecture. Al-Mukhtasar: conjecture cannot take the place of the truth.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من إنكار البعث بالظن",
+          "after": "التَّحْذِيرُ مِنْ إِنْكَارِ الْبَعْثِ بِالظَّنِّ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "زعم منكرو البعث أنه لا حياة غير هذه الحياة الدنيا، ولا علم لهم بما يقولون، وإنما يتبعون الظن. وقال المختصر: والظن لا يقوم مقام الحق.",
+          "after": "زَعَمَ مُنْكِرُو الْبَعْثِ أَنَّهُ لَا حَيَاةَ غَيْرُ هَذِهِ الْحَيَاةِ الدُّنْيَا، وَلَا عِلْمَ لَهُمْ بِمَا يَقُولُونَ، وَإِنَّمَا يَتَّبِعُونَ الظَّنَّ. وَقَالَ الْمُخْتَصَرُ: وَالظَّنُّ لَا يَقُومُ مَقَامَ الْحَقِّ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

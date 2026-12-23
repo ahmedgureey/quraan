@@ -15,7 +15,7 @@
       "claimId": "009-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -32,6 +32,17 @@
           "before": "Suuradda At-Tawbah waa suurad Madani ah oo aan ku bilaabmin \"Bismillaah\". Waxay ka hadlaysaa heshiisyadii mushrikiinta iyo waqtiga loo qabtay, duullaankii Tabuuk, iyo sifooyinka munaafiqiinta iyo marmarsiyooyinkooda. Waxay caddaynaysaa kuwa sakada mutaysta, sifooyinka mu'miniinta, qaddarinta jacaylka Alle iyo Rasuulka, iyo in Alle aqbalo toobadda — sida saddexdii dib u dhacday. Xukunno badan oo dagaalka ku saabsan oo ku jira waxay ku xidhan yihiin xaalado gaar ah. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda At-Tawbah waa suurad Madani ah oo aan ku bilaabmin \"Bismillaah\". Waxay ka hadlaysaa heshiisyadii mushrikiinta iyo muddadooda, duullaankii Tabuuk, iyo sifooyinka munaafiqiinta iyo marmarsiyooyinkooda. Waxay caddaynaysaa kuwa sakada mutaysta, sifooyinka mu'miniinta, ka hormarinta jacaylka Alle iyo Rasuulkiisa, iyo in Alle aqbalo toobadda, sida toobaddii saddexdii dib u haray. Qaar badan oo ka mid ah xukunnada dagaalka ee suuradda ku jira waxay ku xidhan yihiin xaalado gaar ah. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "Phase 12 fix (تقديم = putting first, ورسوله = His Messenger) had been lost: 'qaddarinta jacaylka Alle iyo Rasuulka' restored to 'ka hormarinta ... Rasuulkiisa'. Reworded the awkward 'Xukunno badan ... oo ku jira' sentence (same meaning: many, not most); أجلها = their term (muddadooda); كتوبة الثلاثة = like the repentance of the three."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة التوبة سورة مدنية لم تبدأ بالبسملة. تتناول عهود المشركين وأجلها، وغزوة تبوك، وصفات المنافقين وأعذارهم، وتبيّن مصارف الزكاة، وصفات المؤمنين، وتقديم محبة الله ورسوله، وقبول الله التوبة كتوبة الثلاثة الذين خُلّفوا. وكثير من أحكام القتال فيها مرتبط بأحوال خاصة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ التَّوْبَةِ سُورَةٌ مَدَنِيَّةٌ لَمْ تَبْدَأْ بِالْبَسْمَلَةِ. تَتَنَاوَلُ عُهُودَ الْمُشْرِكِينَ وَأَجَلَهَا، وَغَزْوَةَ تَبُوكَ، وَصِفَاتِ الْمُنَافِقِينَ وَأَعْذَارَهُمْ، وَتُبَيِّنُ مَصَارِفَ الزَّكَاةِ، وَصِفَاتِ الْمُؤْمِنِينَ، وَتَقْدِيمَ مَحَبَّةِ اللَّهِ وَرَسُولِهِ، وَقَبُولَ اللَّهِ التَّوْبَةَ كَتَوْبَةِ الثَّلَاثَةِ الَّذِينَ خُلِّفُوا. وَكَثِيرٌ مِنْ أَحْكَامِ الْقِتَالِ فِيهَا مُرْتَبِطٌ بِأَحْوَالٍ خَاصَّةٍ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -47,18 +58,41 @@
       "claimId": "009-c01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الوفاء بالعهد لمن وفى",
+          "after": "الْوَفَاءُ بِالْعَهْدِ لِمَنْ وَفَى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المسلمون بإتمام العهد إلى مدته لمن عاهدوهم من المشركين فلم ينقصوهم شيئًا ولم يظاهروا عليهم أحدًا، والله يحب من اتقاه.",
+          "after": "أُمِرَ الْمُسْلِمُونَ بِإِتْمَامِ الْعَهْدِ إِلَى مُدَّتِهِ لِمَنْ عَاهَدُوهُمْ مِنَ الْمُشْرِكِينَ فَلَمْ يَنْقُصُوهُمْ شَيْئًا وَلَمْ يُظَاهِرُوا عَلَيْهِمْ أَحَدًا، وَاللَّهُ يُحِبُّ مَنِ اتَّقَاهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "009-c02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -74,6 +108,28 @@
           "before": "Only those are worthy of tending Allah's mosques who have faith in Allah and the Day of Resurrection, perform the prayer, pay zakah and fear no one besides Allah.",
           "after": "Only those who believe in Allah and the Day of Resurrection, perform the prayer, pay zakah and fear no one besides Allah are worthy of tending His mosques.",
           "note": "Split subject and long relative clause read awkwardly; reordered. صدّق = believe."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "صفات عمار المساجد",
+          "after": "صِفَاتُ عُمَّارِ الْمَسَاجِدِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا يستحق عمارة مساجد الله إلا من صدّق بالله وبيوم القيامة، وأدّى الصلاة، وأعطى الزكاة، ولم يخف أحدًا سوى الله.",
+          "after": "لَا يَسْتَحِقُّ عِمَارَةَ مَسَاجِدِ اللَّهِ إِلَّا مَنْ صَدَّقَ بِاللَّهِ وَبِيَوْمِ الْقِيَامَةِ، وَأَدَّى الصَّلَاةَ، وَأَعْطَى الزَّكَاةَ، وَلَمْ يَخَفْ أَحَدًا سِوَى اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -82,7 +138,7 @@
       "claimId": "009-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -98,6 +154,28 @@
           "before": "Jacaylka Alle, Rasuulkiisa iyo dadaalka jidkiisa waa in laga hormariyo qaraabada, xoolaha, ganacsiga iyo guryaha; kuwa ka hormariya waxaa loo sheegay inay sugaan amarka Alle.",
           "after": "Jacaylka Alle, Rasuulkiisa iyo dadaalka jidkiisa waa in laga hormariyo jacaylka qaraabada, xoolaha, ganacsiga iyo guryaha; kuwa waxyaalahaas ka hormariyana waxaa loo sheegay inay sugaan amarka Alle.",
           "note": "Clarified that it is the love of relatives etc. (محبة الأقارب) and what 'those who put them first' refers to."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تقديم محبة الله ورسوله",
+          "after": "تَقْدِيمُ مَحَبَّةِ اللَّهِ وَرَسُولِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تجب محبة الله ورسوله والجهاد في سبيله فوق محبة الأقارب والأموال والتجارة والمساكن، ومن قدّمها عليها فليتربص أمر الله.",
+          "after": "تَجِبُ مَحَبَّةُ اللَّهِ وَرَسُولِهِ وَالْجِهَادُ فِي سَبِيلِهِ فَوْقَ مَحَبَّةِ الْأَقَارِبِ وَالْأَمْوَالِ وَالتِّجَارَةِ وَالْمَسَاكِنِ، وَمَنْ قَدَّمَهَا عَلَيْهَا فَلْيَتَرَبَّصْ أَمْرَ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -106,18 +184,41 @@
       "claimId": "009-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التوكل على الله والرضا بقدره",
+          "after": "التَّوَكُّلُ عَلَى اللَّهِ وَالرِّضَا بِقَدَرِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا يصيب المؤمنين إلا ما قدّره الله لهم، فهو ناصرهم ومتولي أمورهم، وعليه وحده يعتمد المؤمنون.",
+          "after": "لَا يُصِيبُ الْمُؤْمِنِينَ إِلَّا مَا قَدَّرَهُ اللَّهُ لَهُمْ، فَهُوَ نَاصِرُهُمْ وَمُتَوَلِّي أُمُورِهِمْ، وَعَلَيْهِ وَحْدَهُ يَعْتَمِدُ الْمُؤْمِنُونَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "009-c05",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -143,6 +244,28 @@
           "before": "Obligatory zakah goes only to eight groups: the poor, the needy, those who collect it, those whose hearts are to be reconciled, freeing slaves, debtors, the cause of Allah, and stranded travellers.",
           "after": "Obligatory zakah goes only to eight groups: the poor, the needy, those who collect it, those whose hearts are to be reconciled, freeing slaves, debtors, those in the cause of Allah, and stranded travellers.",
           "note": "List item 'the cause of Allah' is not a recipient group; 'those in the cause of Allah' matches في سبيل الله as a category."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "مصارف الزكاة",
+          "after": "مَصَارِفُ الزَّكَاةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تُصرف الزكاة الواجبة لثمانية أصناف فقط: الفقراء والمساكين والعاملين عليها والمؤلفة قلوبهم وفي الرقاب والغارمين وفي سبيل الله وابن السبيل.",
+          "after": "تُصْرَفُ الزَّكَاةُ الْوَاجِبَةُ لِثَمَانِيَةِ أَصْنَافٍ فَقَطْ: الْفُقَرَاءِ وَالْمَسَاكِينِ وَالْعَامِلِينَ عَلَيْهَا وَالْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِي الرِّقَابِ وَالْغَارِمِينَ وَفِي سَبِيلِ اللَّهِ وَابْنِ السَّبِيلِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -189,6 +312,28 @@
           "before": "Believing men and women support one another: they enjoin what is right, forbid what is wrong, establish prayer and obey Allah and His Messenger.",
           "after": "Believing men and women are allies who support one another; among their qualities are enjoining what is right, forbidding what is wrong, establishing the prayer and obeying Allah and His Messenger.",
           "note": "Follows the reworded Arabic (أولياء = allies; ومن صفاتهم = among their qualities)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المؤمنون بعضهم أولياء بعض",
+          "after": "الْمُؤْمِنُونَ بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المؤمنون والمؤمنات يوالي بعضهم بعضًا ويتناصرون، ومن صفاتهم الأمر بالمعروف والنهي عن المنكر، وإقامة الصلاة، وطاعة الله ورسوله.",
+          "after": "الْمُؤْمِنُونَ وَالْمُؤْمِنَاتُ يُوَالِي بَعْضُهُمْ بَعْضًا وَيَتَنَاصَرُونَ، وَمِنْ صِفَاتِهِمُ الْأَمْرُ بِالْمَعْرُوفِ وَالنَّهْيُ عَنِ الْمُنْكَرِ، وَإِقَامَةُ الصَّلَاةِ، وَطَاعَةُ اللَّهِ وَرَسُولِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -197,7 +342,7 @@
       "claimId": "009-c07",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -213,6 +358,28 @@
           "before": "Alle ayaa keligiis aqbala toobadda addoomihiisa oo qaata sadaqooyinka, wuuna ku abaal mariyaa; waa toobad-aqbale naxariis badan.",
           "after": "Alle keligiis ayaa aqbala toobadda addoomihiisa marka ay u soo noqdaan, wuxuuna qaataa sadaqooyinka oo ku abaal mariyaa; waa toobad-aqbale naxariis badan.",
           "note": "Run-on 'Alle ayaa keligiis aqbala ... oo qaata ..., wuuna ku abaal mariyaa' restructured; رجوع عباده إليه = when they return to Him."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "قبول الله التوبة والصدقة",
+          "after": "قَبُولُ اللَّهِ التَّوْبَةَ وَالصَّدَقَةَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الله وحده يتقبل رجوع عباده إليه بالتوبة، ويأخذ الصدقات ويثيب عليها، وهو التواب الرحيم.",
+          "after": "اللَّهُ وَحْدَهُ يَتَقَبَّلُ رُجُوعَ عِبَادِهِ إِلَيْهِ بِالتَّوْبَةِ، وَيَأْخُذُ الصَّدَقَاتِ وَيُثِيبُ عَلَيْهَا، وَهُوَ التَّوَّابُ الرَّحِيمُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -221,7 +388,7 @@
       "claimId": "009-c08",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -236,6 +403,28 @@
           "before": "Taqwo iyo la jirka kuwa runta ah",
           "after": "Taqwada iyo la jirka kuwa runta ah",
           "note": "Definite form in running title (glossary §1)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تقوى الله والكون مع الصادقين",
+          "after": "تَقْوَى اللَّهِ وَالْكَوْنُ مَعَ الصَّادِقِينَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون بتقوى الله والكون مع الصادقين في إيمانهم وأقوالهم وأعمالهم.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ بِتَقْوَى اللَّهِ وَالْكَوْنِ مَعَ الصَّادِقِينَ فِي إِيمَانِهِمْ وَأَقْوَالِهِمْ وَأَعْمَالِهِمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -244,11 +433,34 @@
       "claimId": "009-c09",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التفقه في الدين وإنذار القوم",
+          "after": "التَّفَقُّهُ فِي الدِّينِ وَإِنْذَارُ الْقَوْمِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا ينبغي للمؤمنين أن ينفروا جميعًا، بل تنفر طائفة وتبقى طائفة تتفقه في الدين وتنذر قومها إذا رجعوا.",
+          "after": "لَا يَنْبَغِي لِلْمُؤْمِنِينَ أَنْ يَنْفِرُوا جَمِيعًا، بَلْ تَنْفِرُ طَائِفَةٌ وَتَبْقَى طَائِفَةٌ تَتَفَقَّهُ فِي الدِّينِ وَتُنْذِرُ قَوْمَهَا إِذَا رَجَعُوا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -283,6 +495,28 @@
           "before": "Believers are forbidden to take their fathers and brothers — if they prefer disbelief to faith — as allies to whom they reveal Muslims' secrets and whom they consult.",
           "after": "Believers are prohibited from taking their fathers and brothers as allies, if those relatives prefer disbelief to faith, revealing Muslims' secrets to them and consulting them.",
           "note": "نُهي → 'prohibited' (glossary §5); dashes removed and sentence reordered so the condition is clear."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن موالاة الأقارب المؤثرين للكفر",
+          "after": "النَّهْيُ عَنْ مُوَالَاةِ الْأَقَارِبِ الْمُؤْثِرِينَ لِلْكُفْرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي المؤمنون عن اتخاذ آبائهم وإخوانهم أولياء إن آثروا الكفر على الإيمان، يُفشون إليهم أسرار المسلمين ويشاورونهم.",
+          "after": "نُهِيَ الْمُؤْمِنُونَ عَنِ اتِّخَاذِ آبَائِهِمْ وَإِخْوَانِهِمْ أَوْلِيَاءَ إِنْ آثَرُوا الْكُفْرَ عَلَى الْإِيمَانِ، يُفْشُونَ إِلَيْهِمْ أَسْرَارَ الْمُسْلِمِينَ وَيُشَاوِرُونَهُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -329,6 +563,28 @@
           "before": "Allah threatens painful punishment for those who hoard gold and silver and do not spend it in His way, and warns of scholars and devotees who consume people's wealth wrongfully.",
           "after": "Allah threatens those who hoard gold and silver and do not spend them in His way with a painful punishment, and warns against scholars and devotees who take people's wealth without right.",
           "note": "'threatens painful punishment for' → 'threatens ... with'; 'spend it' → 'them' (gold and silver); 'warns of' → 'warns against' (glossary §5); follows reworded Arabic."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من كنز الذهب والفضة ومنع حقها",
+          "after": "التَّحْذِيرُ مِنْ كَنْزِ الذَّهَبِ وَالْفِضَّةِ وَمَنْعِ حَقِّهَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "توعّد الله بعذاب أليم من يكنز الذهب والفضة فلا يُنفقهما في سبيله، وحذّر من الأحبار والرهبان الذين يأخذون أموال الناس بغير حق.",
+          "after": "تَوَعَّدَ اللَّهُ بِعَذَابٍ أَلِيمٍ مَنْ يَكْنِزُ الذَّهَبَ وَالْفِضَّةَ فَلَا يُنْفِقُهُمَا فِي سَبِيلِهِ، وَحَذَّرَ مِنَ الْأَحْبَارِ وَالرُّهْبَانِ الَّذِينَ يَأْخُذُونَ أَمْوَالَ النَّاسِ بِغَيْرِ حَقٍّ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -337,11 +593,34 @@
       "claimId": "009-p03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاستهزاء بالله وآياته ورسوله",
+          "after": "التَّحْذِيرُ مِنَ الِاسْتِهْزَاءِ بِاللَّهِ وَآيَاتِهِ وَرَسُولِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المنافقون الذين استهزؤوا بالله وآياته ورسوله وقالوا: كنا نخوض ونلعب، بيّن الله أن ذلك كفر لا ينفع فيه الاعتذار.",
+          "after": "الْمُنَافِقُونَ الَّذِينَ اسْتَهْزَؤُوا بِاللَّهِ وَآيَاتِهِ وَرَسُولِهِ وَقَالُوا: كُنَّا نَخُوضُ وَنَلْعَبُ، بَيَّنَ اللَّهُ أَنَّ ذَلِكَ كُفْرٌ لَا يَنْفَعُ فِيهِ الِاعْتِذَارُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": [
         {
           "kind": "linguistic",
@@ -370,6 +649,28 @@
           "before": "ما كان للنبي ﷺ والمؤمنين أن يستغفروا للمشركين ولو كانوا أقرباء، بعدما اتضح أنهم ماتوا على الشرك.",
           "after": "ليس للنبي ﷺ والمؤمنين أن يطلبوا المغفرة للمشركين، حتى لو كانوا من أقاربهم، بعدما اتضح أنهم ماتوا على الشرك.",
           "note": "Rephrased the 5-word run of 9:113 (ما كان ... أن يستغفروا للمشركين ولو كانوا); ليس لـ keeps the same force as ما كان لـ."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن الاستغفار للمشركين",
+          "after": "النَّهْيُ عَنِ الِاسْتِغْفَارِ لِلْمُشْرِكِينَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ليس للنبي ﷺ والمؤمنين أن يطلبوا المغفرة للمشركين، حتى لو كانوا من أقاربهم، بعدما اتضح أنهم ماتوا على الشرك.",
+          "after": "لَيْسَ لِلنَّبِيِّ ﷺ وَالْمُؤْمِنِينَ أَنْ يَطْلُبُوا الْمَغْفِرَةَ لِلْمُشْرِكِينَ، حَتَّى لَوْ كَانُوا مِنْ أَقَارِبِهِمْ، بَعْدَمَا اتَّضَحَ أَنَّهُمْ مَاتُوا عَلَى الشِّرْكِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

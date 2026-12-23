@@ -15,7 +15,7 @@
       "claimId": "040-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -30,6 +30,17 @@
           "before": "Suuradda Ghaafir waa suurad Makki ah. Waxay ku bilaabanaysaa sifooyinka Alle — inuu dambiga dhaafo, toobadda aqbalo, ciqaabtiisuna daran tahay — iyo malaa'igta u ducaysa mu'miniinta toobad keena. Waxay sheegaysaa qisada Muuse iyo Fircoon iyo ninkii mu'minka ahaa ee qoyska Fircoon, doodda raacayaasha iyo madaxda Naarta, amarka ducada, iyo in iimaanku aanu anfacayn marka cadaabka la arko. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda Ghaafir waa suurad Makki ah. Waxay ku bilaabantaa sifooyinka Alle — inuu dambiga dhaafo, toobadda aqbalo, ciqaabtiisuna daran tahay — iyo malaa'igta u ducaysa mu'miniinta toobad keena. Waxay sheegtaa qisada Muuse iyo Fircoon iyo ninkii mu'minka ahaa ee qoyska Fircoon, doodda raacayaasha iyo madaxda Naarta, amarka ducada, iyo in iimaanku aanu anfacayn marka cadaabka la arko. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "Progressive verb forms unified with the habitual forms used in the other overviews."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة غافر سورة مكية. تبدأ بذكر صفات الله: مغفرة الذنب، وقبول التوبة، وشدة العقاب، وبدعاء الملائكة للمؤمنين التائبين، وتذكر قصة موسى وفرعون ومؤمن آل فرعون، وتخاصم الأتباع والمتبوعين في النار، والأمر بالدعاء، وأن الإيمان لا ينفع عند معاينة العذاب. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ غَافِرٍ سُورَةٌ مَكِّيَّةٌ. تَبْدَأُ بِذِكْرِ صِفَاتِ اللَّهِ: مَغْفِرَةِ الذَّنْبِ، وَقَبُولِ التَّوْبَةِ، وَشِدَّةِ الْعِقَابِ، وَبِدُعَاءِ الْمَلَائِكَةِ لِلْمُؤْمِنِينَ التَّائِبِينَ، وَتَذْكُرُ قِصَّةَ مُوسَى وَفِرْعَوْنَ وَمُؤْمِنِ آلِ فِرْعَوْنَ، وَتَخَاصُمَ الْأَتْبَاعِ وَالْمَتْبُوعِينَ فِي النَّارِ، وَالْأَمْرَ بِالدُّعَاءِ، وَأَنَّ الْإِيمَانَ لَا يَنْفَعُ عِنْدَ مُعَايَنَةِ الْعَذَابِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -38,7 +49,7 @@
       "claimId": "040-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -64,6 +75,28 @@
           "before": "Allah commands His servants to call upon Him alone and devote their worship to Him, and promises to respond. al-Sa'di: this covers both the supplication of worship and the supplication of asking.",
           "after": "Allah commands His servants to call upon Him alone and devote their worship to Him, and promises to respond. Al-Sa'di: this covers both the supplication of worship and the supplication of asking.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "دعاء الله وحده وعبادته",
+          "after": "دُعَاءُ اللَّهِ وَحْدَهُ وَعِبَادَتُهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أمر الله عباده أن يدعوه وحده ويخصوه بالعبادة، ووعدهم بالإجابة، وقال السعدي: يشمل دعاء العبادة ودعاء المسألة.",
+          "after": "أَمَرَ اللَّهُ عِبَادَهُ أَنْ يَدْعُوهُ وَحْدَهُ وَيَخُصُّوهُ بِالْعِبَادَةِ، وَوَعَدَهُمْ بِالْإِجَابَةِ، وَقَالَ السَّعْدِيُّ: يَشْمَلُ دُعَاءَ الْعِبَادَةِ وَدُعَاءَ الْمَسْأَلَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -72,7 +105,7 @@
       "claimId": "040-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -98,6 +131,28 @@
           "before": "Believers are commanded to call on Allah and obey Him with sincere devotion, free of shirk, even if the disbelievers dislike it. al-Muyassar: so pay no heed to them.",
           "after": "Believers are commanded to call on Allah and obey Him with sincere devotion, free of shirk, even if the disbelievers dislike it. Al-Muyassar: so pay no heed to them.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إخلاص الدعاء والعبادة لله",
+          "after": "إِخْلَاصُ الدُّعَاءِ وَالْعِبَادَةِ لِلَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون بدعاء الله وطاعته مخلصين له غير مشركين، ولو كره الكافرون، وقال الميسر: فلا تبالوا بهم.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ بِدُعَاءِ اللَّهِ وَطَاعَتِهِ مُخْلِصِينَ لَهُ غَيْرَ مُشْرِكِينَ، وَلَوْ كَرِهَ الْكَافِرُونَ، وَقَالَ الْمُيَسَّرُ: فَلَا تُبَالُوا بِهِمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -106,18 +161,41 @@
       "claimId": "040-c03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الدنيا متاع زائل والآخرة دار القرار",
+          "after": "الدُّنْيَا مَتَاعٌ زَائِلٌ وَالْآخِرَةُ دَارُ الْقَرَارِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن مؤمن آل فرعون لقومه أن الحياة الدنيا متاع قليل زائل، وأن الآخرة دار القرار، وأن المؤمن الذي يعمل الصالحات، رجلًا كان أو امرأة، يدخل الجنة.",
+          "after": "بَيَّنَ مُؤْمِنُ آلِ فِرْعَوْنَ لِقَوْمِهِ أَنَّ الْحَيَاةَ الدُّنْيَا مَتَاعٌ قَلِيلٌ زَائِلٌ، وَأَنَّ الْآخِرَةَ دَارُ الْقَرَارِ، وَأَنَّ الْمُؤْمِنَ الَّذِي يَعْمَلُ الصَّالِحَاتِ، رَجُلًا كَانَ أَوِ امْرَأَةً، يَدْخُلُ الْجَنَّةَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "040-c04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -132,6 +210,28 @@
           "before": "Markii qowmkiisu diideen waanadiisa, ninkii mu'minka ahaa wuxuu arrimihiisa oo dhan u wakiishay Alle, isagoo og in Alle arko addoomadiisa.",
           "after": "Markii qowmkiisu diideen waanadiisa, ninkii mu'minka ahaa wuxuu arrimihiisa oo dhan u wakiishay Alle, maxaa yeelay Alle wuu arkaa addoomadiisa.",
           "note": "Arabic states that Allah sees His servants (فالله بصير بعباده); Somali turned it into the man's knowledge."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تفويض الأمر إلى الله بعد النصح",
+          "after": "تَفْوِيضُ الْأَمْرِ إِلَى اللَّهِ بَعْدَ النُّصْحِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لما رفض قومه نصحه فوّض مؤمن آل فرعون أموره كلها إلى الله، فالله بصير بعباده.",
+          "after": "لَمَّا رَفَضَ قَوْمُهُ نُصْحَهُ فَوَّضَ مُؤْمِنُ آلِ فِرْعَوْنَ أُمُورَهُ كُلَّهَا إِلَى اللَّهِ، فَاللَّهُ بَصِيرٌ بِعِبَادِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -140,18 +240,41 @@
       "claimId": "040-c05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "استغفار الملائكة للتائبين",
+          "after": "اسْتِغْفَارُ الْمَلَائِكَةِ لِلتَّائِبِينَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أخبر الله أن الملائكة حملة العرش ومن حوله ينزهونه ويستغفرون للمؤمنين الذين تابوا واتبعوا سبيله.",
+          "after": "أَخْبَرَ اللَّهُ أَنَّ الْمَلَائِكَةَ حَمَلَةَ الْعَرْشِ وَمَنْ حَوْلَهُ يُنَزِّهُونَهُ وَيَسْتَغْفِرُونَ لِلْمُؤْمِنِينَ الَّذِينَ تَابُوا وَاتَّبَعُوا سَبِيلَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "040-c06",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -166,6 +289,28 @@
           "before": "Nebiga ﷺ waxaa la faray inuu ku samro beeninta iyo dhibka qowmkiisa, maadaama ballanka Alle xaq yahay, inuu dambi dhaaf weydiisto, uuna Alle ku tasbiixsado ammaantiisa subax iyo galabba.",
           "after": "Nebiga ﷺ waxaa la faray inuu ku samro beeninta iyo dhibka qowmkiisa, maadaama ballanka Alle xaq yahay, inuu dambi-dhaaf weydiisto, uuna Alle ku tasbiixsado ammaantiisa subax iyo galabba.",
           "note": "Glossary G67 'dambi-dhaaf' (hyphenated)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الصبر والاستغفار والتسبيح",
+          "after": "الصَّبْرُ وَالِاسْتِغْفَارُ وَالتَّسْبِيحُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ بالصبر على تكذيب قومه وأذاهم لأن وعد الله حق، وبالاستغفار، وبتسبيح ربه بحمده أول النهار وآخره.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ بِالصَّبْرِ عَلَى تَكْذِيبِ قَوْمِهِ وَأَذَاهُمْ لِأَنَّ وَعْدَ اللَّهِ حَقٌّ، وَبِالِاسْتِغْفَارِ، وَبِتَسْبِيحِ رَبِّهِ بِحَمْدِهِ أَوَّلَ النَّهَارِ وَآخِرَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -196,6 +341,28 @@
           "before": "التحذير من الجدال في آيات الله بغير حجة",
           "after": "التحذير من الجدال في آيات الله بلا حجة",
           "note": "Four-word run of verse wording ('في آيات الله بغير') broken by 'بلا حجة'; meaning unchanged."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الجدال في آيات الله بلا حجة",
+          "after": "التَّحْذِيرُ مِنَ الْجِدَالِ فِي آيَاتِ اللَّهِ بِلَا حُجَّةٍ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الذين يخاصمون في آيات الله ليبطلوها بلا حجة يشتد بغض الله والمؤمنين لجدالهم، وكذلك يختم الله على قلب كل متكبر متجبر.",
+          "after": "الَّذِينَ يُخَاصِمُونَ فِي آيَاتِ اللَّهِ لِيُبْطِلُوهَا بِلَا حُجَّةٍ يَشْتَدُّ بُغْضُ اللَّهِ وَالْمُؤْمِنِينَ لِجِدَالِهِمْ، وَكَذَلِكَ يَخْتِمُ اللَّهُ عَلَى قَلْبِ كُلِّ مُتَكَبِّرٍ مُتَجَبِّرٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -204,7 +371,7 @@
       "claimId": "040-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -219,6 +386,28 @@
           "before": "Alle wuxuu ku goodiyey kuwa iska weyneeya inay isaga keligiis caabudaan oo baryaan inay Maalinta Qiyaamaha galayaan Jahannamo iyagoo dullaysan.",
           "after": "Alle wuxuu kuwa iska weyneeya inay isaga keligiis caabudaan oo baryaan ugu goodiyey inay Maalinta Qiyaamaha Jahannamo galaan iyagoo dullaysan.",
           "note": "Two 'inay' clauses in a row made the threat hard to follow."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاستكبار عن عبادة الله",
+          "after": "التَّحْذِيرُ مِنَ الِاسْتِكْبَارِ عَنْ عِبَادَةِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "توعّد الله الذين يستكبرون عن إفراده بالعبادة والدعاء بدخول جهنم صاغرين يوم القيامة.",
+          "after": "تَوَعَّدَ اللَّهُ الَّذِينَ يَسْتَكْبِرُونَ عَنْ إِفْرَادِهِ بِالْعِبَادَةِ وَالدُّعَاءِ بِدُخُولِ جَهَنَّمَ صَاغِرِينَ يَوْمَ الْقِيَامَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -227,7 +416,7 @@
       "claimId": "040-p03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -243,6 +432,28 @@
           "before": "In the Fire, the followers will blame their arrogant leaders for misleading them and ask them to bear some of the punishment, but they can do nothing for them.",
           "after": "In the Fire, the followers will argue with their arrogant leaders who misled them and ask them to bear some of the punishment, but they can do nothing for them.",
           "note": "Arabic يحتج على = argue against (Somali 'la doodi doonaan'), not 'blame'."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من اتباع رؤساء الضلال",
+          "after": "التَّحْذِيرُ مِنِ اتِّبَاعِ رُؤَسَاءِ الضَّلَالِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يحتج الأتباع في النار على رؤسائهم المستكبرين الذين أضلوهم، ويسألونهم أن يحملوا عنهم شيئًا من العذاب، فلا يغنون عنهم.",
+          "after": "يَحْتَجُّ الْأَتْبَاعُ فِي النَّارِ عَلَى رُؤَسَائِهِمُ الْمُسْتَكْبِرِينَ الَّذِينَ أَضَلُّوهُمْ، وَيَسْأَلُونَهُمْ أَنْ يَحْمِلُوا عَنْهُمْ شَيْئًا مِنَ الْعَذَابِ، فَلَا يُغْنُونَ عَنْهُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -251,7 +462,7 @@
       "claimId": "040-p04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -277,6 +488,28 @@
           "before": "When they saw the punishment they declared faith, but it did not help them — that is Allah's way with His servants. al-Muyassar: because it was faith under compulsion, not by choice.",
           "after": "When they saw the punishment they declared faith, but it did not help them — that is Allah's way with His servants. Al-Muyassar: because it was faith under compulsion, not by choice.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من تأخير الإيمان حتى معاينة العذاب",
+          "after": "التَّحْذِيرُ مِنْ تَأْخِيرِ الْإِيمَانِ حَتَّى مُعَايَنَةِ الْعَذَابِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لما رأوا العذاب أقروا بالإيمان فلم ينفعهم، وتلك سنة الله في عباده، وقال الميسر: لأنه إيمان اضطرار لا اختيار.",
+          "after": "لَمَّا رَأَوُا الْعَذَابَ أَقَرُّوا بِالْإِيمَانِ فَلَمْ يَنْفَعْهُمْ، وَتِلْكَ سُنَّةُ اللَّهِ فِي عِبَادِهِ، وَقَالَ الْمُيَسَّرُ: لِأَنَّهُ إِيمَانُ اضْطِرَارٍ لَا اخْتِيَارٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -285,7 +518,7 @@
       "claimId": "040-p05",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -333,6 +566,28 @@
           "before": "The people of the Fire will be told that their punishment is because they rejoiced in falsehood and were insolent. al-Muyassar: in sins, arrogance and wronging people.",
           "after": "The people of the Fire will be told that their punishment is because they rejoiced in falsehood and were insolent. Al-Muyassar: in sins, arrogance and wronging people.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الفرح بالباطل",
+          "after": "التَّحْذِيرُ مِنَ الْفَرَحِ بِالْبَاطِلِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يقال لأهل النار إن عذابهم بسبب فرحهم بالباطل وبطرهم، وقال الميسر: بالمعاصي والأشر والبغي على الناس.",
+          "after": "يُقَالُ لِأَهْلِ النَّارِ إِنَّ عَذَابَهُمْ بِسَبَبِ فَرَحِهِمْ بِالْبَاطِلِ وَبَطَرِهِمْ، وَقَالَ الْمُيَسَّرُ: بِالْمَعَاصِي وَالْأَشَرِ وَالْبَغْيِ عَلَى النَّاسِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

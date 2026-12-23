@@ -57,6 +57,8 @@ Hamza, alif maqsura and ta marbuta: the agents found no systematic errors. Indiv
 
 ## 4. Diacritics (التشكيل)
 
+> Replaced on 2026-12-23: the content is now fully vocalised (ARABIC_LINGUISTIC_VERIFICATION_REPORT.md). The text below describes Phase 13.
+
 - **Rule:** tashkeel only where a word would otherwise be misread, never decorative, and never full vocalisation (which looks like verse text).
 - **Added:**
   - passive marks: أُمِر / يُشرع / يُسمَّ / أُعطي / أُوحي / ويُجزَون / لن يُعذَّبوا / تُعجب;

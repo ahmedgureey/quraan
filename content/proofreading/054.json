@@ -15,7 +15,7 @@
       "claimId": "054-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -31,6 +31,17 @@
           "before": "Suuradda Al-Qamar waa suurad Makki ah. Waxay sheegaysaa in Saacaddu soo dhowaatay iyo in mushrikiintu ka jeedsadaan calaamadaha. Waxay xusaysaa qowmkii Nuux, Caad, Thamuud, qowmkii Luud iyo Fircoon, iyadoo ku celcelinaysa in Qur'aanka loo fududeeyey xusuusta. Waxay ku dhammaanaysaa in wax walba qadar ku dhacaan oo la qoray, iyo abaalmarinta kuwa Alle ka cabsada. Suuraddu waa sheekooyin u badan; casharro yar ayaa laga doortay.",
           "after": "Suuradda Al-Qamar waa suurad Makki ah. Waxay sheegaysaa in Saacaddu soo dhowaatay iyo in mushrikiintu ka jeedsadaan calaamadaha. Waxay xusaysaa qowmkii Nuux, Caad, Thamuud, qowmkii Luud iyo Fircoon, iyadoo ku celcelinaysa in Qur'aanka loo fududeeyey xusuusta. Waxay ku dhammaanaysaa in wax walba qadar ku dhacaan oo la qoray, iyo abaalmarinta kuwa Alle ka cabsada. Suuradda inteeda badani waa sheekooyin; sidaas darteed casharro yar ayaa laga doortay.",
           "note": "\"Suuraddu waa sheekooyin u badan\" is ungrammatical; rephrased and the causal link (Arabic ف) made explicit."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة القمر سورة مكية. تذكر اقتراب الساعة وإعراض المشركين عن الآيات، وقصص قوم نوح وعاد وثمود وقوم لوط وفرعون، مع تكرار أن القرآن ميسر للذكر، وتختم بأن كل شيء بقدر ومكتوب، وجزاء المتقين. وأكثر السورة قصص، فاختيرت منها تعاليم قليلة.",
+          "after": "سُورَةُ الْقَمَرِ سُورَةٌ مَكِّيَّةٌ. تَذْكُرُ اقْتِرَابَ السَّاعَةِ وَإِعْرَاضَ الْمُشْرِكِينَ عَنِ الْآيَاتِ، وَقِصَصَ قَوْمِ نُوحٍ وَعَادٍ وَثَمُودَ وَقَوْمِ لُوطٍ وَفِرْعَوْنَ، مَعَ تَكْرَارِ أَنَّ الْقُرْآنَ مُيَسَّرٌ لِلذِّكْرِ، وَتُخْتَمُ بِأَنَّ كُلَّ شَيْءٍ بِقَدَرٍ وَمَكْتُوبٌ، وَجَزَاءِ الْمُتَّقِينَ. وَأَكْثَرُ السُّورَةِ قَصَصٌ، فَاخْتِيرَتْ مِنْهَا تَعَالِيمُ قَلِيلَةٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -39,7 +50,7 @@
       "claimId": "054-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -65,6 +76,28 @@
           "before": "Allah made the Quran's words easy to recite and memorise and its meanings easy to understand, so that people remember and take heed, and He invites them to take heed. al-Muyassar: this verse and those like it urge much recitation, learning and teaching of it.",
           "after": "Allah made the Quran's words easy to recite and memorise and its meanings easy to understand, so that people remember and take heed, and He invites them to take heed. Al-Muyassar: this verse and those like it urge much recitation, learning and teaching of it.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "القرآن ميسر للذكر",
+          "after": "الْقُرْآنُ مُيَسَّرٌ لِلذِّكْرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سهّل الله ألفاظ القرآن للتلاوة والحفظ ومعانيه للفهم، ليتذكر الناس ويتعظوا، ودعاهم إلى الاتعاظ به، وقال الميسر: في هذه الآية ونظائرها حث على الاستكثار من تلاوته وتعلمه وتعليمه.",
+          "after": "سَهَّلَ اللَّهُ أَلْفَاظَ الْقُرْآنِ لِلتِّلَاوَةِ وَالْحِفْظِ وَمَعَانِيَهُ لِلْفَهْمِ، لِيَتَذَكَّرَ النَّاسُ وَيَتَّعِظُوا، وَدَعَاهُمْ إِلَى الِاتِّعَاظِ بِهِ، وَقَالَ الْمُيَسَّرُ: فِي هَذِهِ الْآيَةِ وَنَظَائِرِهَا حَثٌّ عَلَى الِاسْتِكْثَارِ مِنْ تِلَاوَتِهِ وَتَعَلُّمِهِ وَتَعْلِيمِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -73,18 +106,41 @@
       "claimId": "054-p01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الإعراض عن الآيات واتباع الهوى",
+          "after": "التَّحْذِيرُ مِنَ الْإِعْرَاضِ عَنِ الْآيَاتِ وَاتِّبَاعِ الْهَوَى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إذا رأى المشركون برهانًا أعرضوا وقالوا سحر، وكذّبوا بالحق متبعين أهواءهم، وكل أمر من خير أو شر واقع بمستحقه يوم القيامة.",
+          "after": "إِذَا رَأَى الْمُشْرِكُونَ بُرْهَانًا أَعْرَضُوا وَقَالُوا سِحْرٌ، وَكَذَّبُوا بِالْحَقِّ مُتَّبِعِينَ أَهْوَاءَهُمْ، وَكُلُّ أَمْرٍ مِنْ خَيْرٍ أَوْ شَرٍّ وَاقِعٌ بِمُسْتَحِقِّهِ يَوْمَ الْقِيَامَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "054-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -110,6 +166,28 @@
           "before": "The disbelievers of Makkah are asked whether they are better than the destroyed nations, or have a guarantee of safety in the scriptures. al-Sa'di: it is not so.",
           "after": "The disbelievers of Makkah are asked whether they are better than the destroyed nations, or have a guarantee of safety in the scriptures. Al-Sa'di: it is not so.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الأمن الكاذب من العقوبة",
+          "after": "التَّحْذِيرُ مِنَ الْأَمْنِ الْكَاذِبِ مِنَ الْعُقُوبَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سُئل كفار مكة أهم خير من الأمم المهلكة، أم لهم براءة من العذاب في الكتب؟ وقال السعدي: ليس الأمر كذلك.",
+          "after": "سُئِلَ كُفَّارُ مَكَّةَ أَهُمْ خَيْرٌ مِنَ الْأُمَمِ الْمُهْلَكَةِ، أَمْ لَهُمْ بَرَاءَةٌ مِنَ الْعَذَابِ فِي الْكُتُبِ؟ وَقَالَ السَّعْدِيُّ: لَيْسَ الْأَمْرُ كَذَلِكَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -118,7 +196,7 @@
       "claimId": "054-p03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -155,6 +233,28 @@
           "before": "Everything people do, small or great, is written down, and they will be repaid for it. al-Sa'di: this is the reality of divine decree.",
           "after": "Everything people do, small or great, is written down, and they will be repaid for it. Al-Sa'di: this is the reality of divine decree.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "كل عمل مكتوب",
+          "after": "كُلُّ عَمَلٍ مَكْتُوبٌ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "كل ما عمله العباد من صغير وكبير مكتوب، وسيجازون عليه، وقال السعدي: هذا حقيقة القضاء والقدر.",
+          "after": "كُلُّ مَا عَمِلَهُ الْعِبَادُ مِنْ صَغِيرٍ وَكَبِيرٍ مَكْتُوبٌ، وَسَيُجَازَوْنَ عَلَيْهِ، وَقَالَ السَّعْدِيُّ: هَذَا حَقِيقَةُ الْقَضَاءِ وَالْقَدَرِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

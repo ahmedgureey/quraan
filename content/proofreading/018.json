@@ -15,7 +15,7 @@
       "claimId": "018-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -31,6 +31,17 @@
           "before": "Suuradda Al-Kahf waa suurad Makki ah. Waxay ammaanaysaa Alle oo soo dejiyey Kitaab toosan, waxayna ka sheekaynaysaa afar qiso: dhallinyaradii godka, ninkii labada beerood lahaa, Muuse iyo Al-Khadir, iyo Dul-Qarnayn. Waxay caddaynaysaa in qurxinta dhulku imtixaan tahay, in camallada wanaagsan ee hadhaa ay khayr badan yihiin, iyo in qofka rajeeya abaalmarinta Rabbigiis marka uu la kulmo uu sameeyo camal shareecada waafaqsan, Alle keligiisna caabudo isagoo aan shariig la yeelin. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda Al-Kahf waa suurad Makki ah. Waxay Alle ku ammaanaysaa soo dejinta Kitaabka toosan, waxayna ka sheekaynaysaa afar qiso: dhallinyaradii godka, ninkii labada beerood lahaa, Muuse iyo Al-Khadir, iyo Dul-Qarnayn. Waxay caddaynaysaa in qurxinta dhulku imtixaan tahay, in camallada wanaagsan ee hadhaa ay khayr badan yihiin, iyo in qofka rajeeya abaalmarinta Rabbigiis marka uu la kulmo ay waajib ku tahay inuu sameeyo camal shareecada waafaqsan, oo uu Alle keligiis caabudo isagoo aan shariig la yeelin. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "فعليه (= must, as in en) was missing in Somali ('uu sameeyo' read as a plain statement); added 'ay waajib ku tahay'. تحمد الله على إنزال = praises Allah for sending down ('ammaanaysaa Alle oo soo dejiyey' was a calque)."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الكهف سورة مكية. تحمد الله على إنزال الكتاب القيم، وتقص أربع قصص: أصحاب الكهف، وصاحب الجنتين، وموسى والخضر، وذا القرنين، وتبيّن أن زينة الأرض ابتلاء، وأن الباقيات الصالحات خير، وأن من يرجو ثواب ربه يوم لقائه فعليه بالعمل الموافق لشرعه، وإخلاص العبادة لله وحده دون شريك. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْكَهْفِ سُورَةٌ مَكِّيَّةٌ. تَحْمَدُ اللَّهَ عَلَى إِنْزَالِ الْكِتَابِ الْقَيِّمِ، وَتَقُصُّ أَرْبَعَ قِصَصٍ: أَصْحَابَ الْكَهْفِ، وَصَاحِبَ الْجَنَّتَيْنِ، وَمُوسَى وَالْخَضِرَ، وَذَا الْقَرْنَيْنِ، وَتُبَيِّنُ أَنَّ زِينَةَ الْأَرْضِ ابْتِلَاءٌ، وَأَنَّ الْبَاقِيَاتِ الصَّالِحَاتِ خَيْرٌ، وَأَنَّ مَنْ يَرْجُو ثَوَابَ رَبِّهِ يَوْمَ لِقَائِهِ فَعَلَيْهِ بِالْعَمَلِ الْمُوَافِقِ لِشَرْعِهِ، وَإِخْلَاصِ الْعِبَادَةِ لِلَّهِ وَحْدَهُ دُونَ شَرِيكٍ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -39,7 +50,7 @@
       "claimId": "018-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -55,6 +66,28 @@
           "before": "Qofkii rajeeya abaalmarinta Rabbigiis marka uu la kulmo ha sameeyo camal shareecada waafaqsan, cibaadadana Alle keligiis ha u kaliyeeyo, cidna yuusan la wadaajin.",
           "after": "Qofkii rajeeya abaalmarinta Rabbigiis marka uu la kulmo waa inuu sameeyo camal shareecada waafaqsan, oo uu cibaadada Alle keligiis ugu daacad ahaado, isagoo aan cidna la wadaajin.",
           "note": "فعليه أن = must (item is an obligation; en 'must'); Somali 'ha sameeyo' (let him do) was weaker. 'u kaliyeeyo' replaced by 'ugu daacad ahaado' (يخلص)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "العمل الصالح وإخلاص العبادة لله",
+          "after": "الْعَمَلُ الصَّالِحُ وَإِخْلَاصُ الْعِبَادَةِ لِلَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من كان يرجو ثواب ربه يوم لقائه فعليه أن يعمل عملًا موافقًا لشرعه، وأن يخلص العبادة لله وحده فلا يجعل معه فيها شريكًا.",
+          "after": "مَنْ كَانَ يَرْجُو ثَوَابَ رَبِّهِ يَوْمَ لِقَائِهِ فَعَلَيْهِ أَنْ يَعْمَلَ عَمَلًا مُوَافِقًا لِشَرْعِهِ، وَأَنْ يُخْلِصَ الْعِبَادَةَ لِلَّهِ وَحْدَهُ فَلَا يَجْعَلَ مَعَهُ فِيهَا شَرِيكًا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -113,6 +146,28 @@
           "before": "It is prohibited to say \"I will do this tomorrow\" without tying it to Allah's will; al-Sa'di says the address is general to all who are accountable.",
           "after": "It is prohibited to say that one will do something tomorrow without tying it to Allah's will; al-Sa'di says the address is general to all who are accountable.",
           "note": "Quoted first-person sentence (a rendering of the verse) turned into reported speech, following the reworded Arabic."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تعليق الأمر المستقبل بمشيئة الله",
+          "after": "تَعْلِيقُ الْأَمْرِ الْمُسْتَقْبَلِ بِمَشِيئَةِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي المرء أن يعزم على فعل شيء في المستقبل قائلًا إنه سيفعله غدًا دون أن يعلّق ذلك بمشيئة الله، وقال السعدي: الخطاب عام للمكلفين.",
+          "after": "نُهِيَ الْمَرْءُ أَنْ يَعْزِمَ عَلَى فِعْلِ شَيْءٍ فِي الْمُسْتَقْبَلِ قَائِلًا إِنَّهُ سَيَفْعَلُهُ غَدًا دُونَ أَنْ يُعَلِّقَ ذَلِكَ بِمَشِيئَةِ اللَّهِ، وَقَالَ السَّعْدِيُّ: الْخِطَابُ عَامٌّ لِلْمُكَلَّفِينَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -128,11 +183,34 @@
       "claimId": "018-c03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ملازمة الذين يدعون ربهم",
+          "after": "مُلَازَمَةُ الَّذِينَ يَدْعُونَ رَبَّهُمْ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يحبس نفسه صابرًا على صحبة الذين يعبدون ربهم ويدعونه في الصباح والمساء مخلصين له، وذكر السعدي أن غيره أسوته في ذلك.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ أَنْ يَحْبِسَ نَفْسَهُ صَابِرًا عَلَى صُحْبَةِ الَّذِينَ يَعْبُدُونَ رَبَّهُمْ وَيَدْعُونَهُ فِي الصَّبَاحِ وَالْمَسَاءِ مُخْلِصِينَ لَهُ، وَذَكَرَ السَّعْدِيُّ أَنَّ غَيْرَهُ أُسْوَتُهُ فِي ذَلِكَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -165,6 +243,28 @@
           "before": "المال والبنون زينة الحياة الدنيا، والباقيات الصالحات خير ثوابًا وخير أملًا.",
           "after": "الأموال والأولاد مما يتزين به الناس في حياتهم الدنيا، أما الأعمال الصالحة الباقية فهي أفضل جزاءً وأحسن ما يُرجى.",
           "note": "The Arabic reproduced 18:46 almost verbatim; rewritten in own words with the same contrast and the same two qualities (better reward, better hope)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الأعمال الصالحة الباقية خير",
+          "after": "الْأَعْمَالُ الصَّالِحَةُ الْبَاقِيَةُ خَيْرٌ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الأموال والأولاد مما يتزين به الناس في حياتهم الدنيا، أما الأعمال الصالحة الباقية فهي أفضل جزاءً وأحسن ما يُرجى.",
+          "after": "الْأَمْوَالُ وَالْأَوْلَادُ مِمَّا يَتَزَيَّنُ بِهِ النَّاسُ فِي حَيَاتِهِمُ الدُّنْيَا، أَمَّا الْأَعْمَالُ الصَّالِحَةُ الْبَاقِيَةُ فَهِيَ أَفْضَلُ جَزَاءً وَأَحْسَنُ مَا يُرْجَى.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -188,6 +288,28 @@
           "before": "جعل الله ما على الأرض زينة لها ليبلو الناس أيهم أحسن عملًا.",
           "after": "جعل الله كل ما فوق الأرض زينةً لها، ليختبر الناس فيظهر من هو أحسن منهم عملًا.",
           "note": "Removed the 5-word run of 18:7 (ما على الأرض زينة لها) and the verse's ending (أيهم أحسن عملًا); same meaning."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاغترار بزينة الأرض",
+          "after": "التَّحْذِيرُ مِنَ الِاغْتِرَارِ بِزِينَةِ الْأَرْضِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جعل الله كل ما فوق الأرض زينةً لها، ليختبر الناس فيظهر من هو أحسن منهم عملًا.",
+          "after": "جَعَلَ اللَّهُ كُلَّ مَا فَوْقَ الْأَرْضِ زِينَةً لَهَا، لِيَخْتَبِرَ النَّاسَ فَيَظْهَرَ مَنْ هُوَ أَحْسَنُ مِنْهُمْ عَمَلًا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -196,7 +318,7 @@
       "claimId": "018-p02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -211,6 +333,28 @@
           "before": "The Prophet ﷺ is forbidden to obey one whose heart Allah has made heedless of His remembrance and who follows his desires.",
           "after": "The Prophet ﷺ is prohibited from obeying one whose heart Allah has made heedless of His remembrance and who follows his desires.",
           "note": "نُهي → 'prohibited' (glossary §5)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن طاعة من أغفل الله قلبه",
+          "after": "النَّهْيُ عَنْ طَاعَةِ مَنْ أَغْفَلَ اللَّهُ قَلْبَهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي النبي ﷺ عن طاعة من أغفل الله قلبه عن ذكره واتبع هواه.",
+          "after": "نُهِيَ النَّبِيُّ ﷺ عَنْ طَاعَةِ مَنْ أَغْفَلَ اللَّهُ قَلْبَهُ عَنْ ذِكْرِهِ وَاتَّبَعَ هَوَاهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -219,11 +363,34 @@
       "claimId": "018-p03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من اتخاذ إبليس وذريته أولياء",
+          "after": "التَّحْذِيرُ مِنِ اتِّخَاذِ إِبْلِيسَ وَذُرِّيَّتِهِ أَوْلِيَاءَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "خرج إبليس عن طاعة ربه، فكيف يتخذه الناس هو وأولاده أولياء يطيعونهم بدل طاعة الله وهم أعداء لهم؟",
+          "after": "خَرَجَ إِبْلِيسُ عَنْ طَاعَةِ رَبِّهِ، فَكَيْفَ يَتَّخِذُهُ النَّاسُ هُوَ وَأَوْلَادَهُ أَوْلِيَاءَ يُطِيعُونَهُمْ بَدَلَ طَاعَةِ اللَّهِ وَهُمْ أَعْدَاءٌ لَهُمْ؟",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -267,6 +434,28 @@
           "before": "None is more unjust than one reminded of the signs of their Lord who turns away and forgets what their hands have sent ahead.",
           "after": "None is more unjust than one reminded of the signs of their Lord who turns away and forgets the deeds they have sent ahead.",
           "note": "Follows the reworded Arabic; 'what their hands have sent ahead' rendered the verse wording."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الإعراض عن آيات الله",
+          "after": "التَّحْذِيرُ مِنَ الْإِعْرَاضِ عَنْ آيَاتِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا أحد أظلم ممن ذُكّر بآيات ربه فأعرض عنها ونسي ما قدّمه من عمل.",
+          "after": "لَا أَحَدَ أَظْلَمُ مِمَّنْ ذُكِّرَ بِآيَاتِ رَبِّهِ فَأَعْرَضَ عَنْهَا وَنَسِيَ مَا قَدَّمَهُ مِنْ عَمَلٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -275,11 +464,34 @@
       "claimId": "018-p05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الأخسرين أعمالًا",
+          "after": "التَّحْذِيرُ مِنَ الْأَخْسَرِينَ أَعْمَالًا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أعظم الناس خسرانًا لأعمالهم من ضاع سعيهم في الدنيا وهم يظنون أنهم محسنون، وهم الذين كفروا بالآيات الدالة على توحيد ربهم، وكفروا بلقائه.",
+          "after": "أَعْظَمُ النَّاسِ خُسْرَانًا لِأَعْمَالِهِمْ مَنْ ضَاعَ سَعْيُهُمْ فِي الدُّنْيَا وَهُمْ يَظُنُّونَ أَنَّهُمْ مُحْسِنُونَ، وَهُمُ الَّذِينَ كَفَرُوا بِالْآيَاتِ الدَّالَّةِ عَلَى تَوْحِيدِ رَبِّهِمْ، وَكَفَرُوا بِلِقَائِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     }
   ]

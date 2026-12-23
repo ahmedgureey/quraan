@@ -15,7 +15,7 @@
       "claimId": "092-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -31,6 +31,17 @@
           "before": "Al-Layl is a Makkan Surah. It swears by the night, the day and the creation of male and female that people's efforts differ. Whoever gives, is mindful of Allah and affirms the reward is eased towards good; whoever is stingy, thinks himself self-sufficient and denies is eased towards evil. It warns of the Fire and praises the one who spends his wealth seeking Allah's face. The selected teachings are not a complete list.",
           "after": "Al-Layl is a Makkan Surah. It swears by the night, the day and the creation of male and female that people's efforts differ. Whoever gives, is mindful of Allah and affirms the reward, the way to good is made easy for him; whoever is stingy, thinks himself self-sufficient and denies it, the way to evil is made easy for him. It warns of the Fire and praises the one who spends his wealth seeking Allah's face. The selected teachings are not a complete list.",
           "note": "The sentence read as \"affirms that the reward is eased\"; restructured to remove the ambiguity."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الليل سورة مكية. تقسم بالليل والنهار وخلق الذكر والأنثى على أن سعي الناس مختلف؛ فمن أعطى واتقى وصدّق بالجزاء يُسّر للخير، ومن بخل واستغنى وكذّب يُسّر للشر، وتنذر من النار، وتثني على من ينفق ماله ابتغاء وجه الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ اللَّيْلِ سُورَةٌ مَكِّيَّةٌ. تُقْسِمُ بِاللَّيْلِ وَالنَّهَارِ وَخَلْقِ الذَّكَرِ وَالْأُنْثَى عَلَى أَنَّ سَعْيَ النَّاسِ مُخْتَلِفٌ؛ فَمَنْ أَعْطَى وَاتَّقَى وَصَدَّقَ بِالْجَزَاءِ يُسِّرَ لِلْخَيْرِ، وَمَنْ بَخِلَ وَاسْتَغْنَى وَكَذَّبَ يُسِّرَ لِلشَّرِّ، وَتُنْذِرُ مِنَ النَّارِ، وَتُثْنِي عَلَى مَنْ يُنْفِقُ مَالَهُ ابْتِغَاءَ وَجْهِ اللَّهِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -39,7 +50,7 @@
       "claimId": "092-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -65,6 +76,28 @@
           "before": "Whoever gives what is due, such as zakah, maintenance and expiation, guards against what Allah forbade, and affirms Allah's promise, Allah makes good deeds easy for him. al-Sa'di: giving includes financial and bodily acts of worship.",
           "after": "Whoever gives what is due, such as zakah, maintenance and expiation, guards against what Allah forbade, and affirms Allah's promise, Allah makes good deeds easy for him. Al-Sa'di: giving includes financial and bodily acts of worship.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "العطاء والتقوى والتصديق بالجزاء",
+          "after": "الْعَطَاءُ وَالتَّقْوَى وَالتَّصْدِيقُ بِالْجَزَاءِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من بذل ما يلزمه من زكاة ونفقة وكفارة، واتقى ما نهى الله عنه، وصدّق بما وعد الله، يسّر الله له العمل الصالح، وقال السعدي: يدخل في العطاء العبادات المالية والبدنية.",
+          "after": "مَنْ بَذَلَ مَا يَلْزَمُهُ مِنْ زَكَاةٍ وَنَفَقَةٍ وَكَفَّارَةٍ، وَاتَّقَى مَا نَهَى اللَّهُ عَنْهُ، وَصَدَّقَ بِمَا وَعَدَ اللَّهُ، يَسَّرَ اللَّهُ لَهُ الْعَمَلَ الصَّالِحَ، وَقَالَ السَّعْدِيُّ: يَدْخُلُ فِي الْعَطَاءِ الْعِبَادَاتُ الْمَالِيَّةُ وَالْبَدَنِيَّةُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -100,6 +133,28 @@
           "before": "الأتقى ينفق ماله ليتطهر من الذنوب، لا ليكافئ نعمة أسداها إليه أحد، وإنما يريد وجه ربه الأعلى.",
           "after": "الأتقى ينفق ماله ليتطهر من الذنوب، لا ليكافئ نعمة أسداها إليه أحد، وإنما يقصد بإنفاقه وجه ربه العليّ.",
           "note": "Open Phase 12 verse_wording issue: the ending followed verse wording; rephrased with the same meaning."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإنفاق ابتغاء وجه الله وحده",
+          "after": "الْإِنْفَاقُ ابْتِغَاءَ وَجْهِ اللَّهِ وَحْدَهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الأتقى ينفق ماله ليتطهر من الذنوب، لا ليكافئ نعمة أسداها إليه أحد، وإنما يقصد بإنفاقه وجه ربه العليّ.",
+          "after": "الْأَتْقَى يُنْفِقُ مَالَهُ لِيَتَطَهَّرَ مِنَ الذُّنُوبِ، لَا لِيُكَافِئَ نِعْمَةً أَسْدَاهَا إِلَيْهِ أَحَدٌ، وَإِنَّمَا يَقْصِدُ بِإِنْفَاقِهِ وَجْهَ رَبِّهِ الْعَلِيِّ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -152,6 +207,28 @@
           "before": "Whoever withholds his wealth from what is due, thinks his wealth makes him independent of Allah so he asks nothing of His bounty, and denies Allah's promise, is eased towards evil, and his wealth will not help him when he perishes. al-Sa'di: he abandons worship and does not see his own need for his Lord.",
           "after": "Whoever withholds his wealth from what is due, thinks his wealth makes him independent of Allah so he asks nothing of His bounty, and denies Allah's promise, is eased towards evil, and his wealth will not help him when he perishes. Al-Sa'di: he abandons worship and does not see his own need for his Lord.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من البخل والاستغناء عن الله",
+          "after": "التَّحْذِيرُ مِنَ الْبُخْلِ وَالِاسْتِغْنَاءِ عَنِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من بخل بماله فلم يبذله فيما يجب، واستغنى بماله عن الله فلم يسأله من فضله، وكذّب بما وعد الله، يُيسّر له الشر ولا ينفعه ماله إذا هلك، وقال السعدي: ترك عبوديته ولم ير نفسه مفتقرة إلى ربها.",
+          "after": "مَنْ بَخِلَ بِمَالِهِ فَلَمْ يَبْذُلْهُ فِيمَا يَجِبُ، وَاسْتَغْنَى بِمَالِهِ عَنِ اللَّهِ فَلَمْ يَسْأَلْهُ مِنْ فَضْلِهِ، وَكَذَّبَ بِمَا وَعَدَ اللَّهُ، يُيَسَّرُ لَهُ الشَّرُّ وَلَا يَنْفَعُهُ مَالُهُ إِذَا هَلَكَ، وَقَالَ السَّعْدِيُّ: تَرَكَ عُبُودِيَّتَهُ وَلَمْ يَرَ نَفْسَهُ مُفْتَقِرَةً إِلَى رَبِّهَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

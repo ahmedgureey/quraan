@@ -15,7 +15,7 @@
       "claimId": "093-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -31,6 +31,17 @@
           "before": "Suuradda Ad-Duxaa waa suurad Makki ah. Waxay u degsiinaysaa Nebiga ﷺ in Rabbigiis aanu ka tegin oo aanu nicin markii waxyigu daahay, in aakhiro ay uga khayr badan tahay adduunka, iyo in uu siin doono wax uu raalli ku noqdo. Waxay xusuusinaysaa nimcooyinkii Alle u galay markuu agoonta ahaa, iyo hanuunka iyo hodantinimada uu siiyey, kadibna waxay faraysaa sharfidda agoonta, aan la canaanan kan wax weyddiista, iyo ka sheekaynta nimcada Alle. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda Ad-Duxaa waa suurad Makki ah. Waxay u degsiinaysaa Nebiga ﷺ in Rabbigiis aanu ka tegin oo aanu nicin markii waxyigu daahay, in aakhiradu u khayr badan tahay, iyo in uu siin doono wax uu raalli ku noqdo. Waxay xusuusinaysaa nimcooyinkii Alle u galay markuu agoonta ahaa, iyo hanuunka iyo hodantinimada uu siiyey, kadibna waxay faraysaa sharfidda agoonta, aan la canaanan kan wax weyddiista, iyo ka sheekaynta nimcada Alle. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "Arabic says only that the Hereafter is better for him; \"than this world\" was added. Glossary form aakhirada."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الضحى سورة مكية. تطمئن النبي ﷺ أن ربه ما تركه ولا أبغضه حين فتر الوحي، وأن الآخرة خير له، وأنه سيعطيه حتى يرضى، وتذكّره بنعم الله عليه في يتمه وهدايته وغناه، ثم تأمره بإكرام اليتيم، وعدم زجر السائل، والتحدث بنعمة الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الضُّحَى سُورَةٌ مَكِّيَّةٌ. تُطَمْئِنُ النَّبِيَّ ﷺ أَنَّ رَبَّهُ مَا تَرَكَهُ وَلَا أَبْغَضَهُ حِينَ فَتَرَ الْوَحْيُ، وَأَنَّ الْآخِرَةَ خَيْرٌ لَهُ، وَأَنَّهُ سَيُعْطِيهِ حَتَّى يَرْضَى، وَتُذَكِّرُهُ بِنِعَمِ اللَّهِ عَلَيْهِ فِي يُتْمِهِ وَهِدَايَتِهِ وَغِنَاهُ، ثُمَّ تَأْمُرُهُ بِإِكْرَامِ الْيَتِيمِ، وَعَدَمِ زَجْرِ السَّائِلِ، وَالتَّحَدُّثِ بِنِعْمَةِ اللَّهِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -39,7 +50,7 @@
       "claimId": "093-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -65,6 +76,28 @@
           "before": "The Prophet ﷺ was commanded to thank Allah for His favours and speak of them. al-Sa'di: this covers favours of religion and of this world; speaking of Allah's favour leads to gratitude and makes hearts love the One who gave it.",
           "after": "The Prophet ﷺ was commanded to thank Allah for His favours and speak of them. Al-Sa'di: this covers favours of religion and of this world; speaking of Allah's favour leads to gratitude and makes hearts love the One who gave it.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحدث بنعمة الله وشكرها",
+          "after": "التَّحَدُّثُ بِنِعْمَةِ اللَّهِ وَشُكْرُهَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ بشكر نعم الله عليه والتحدث بها، وقال السعدي: يشمل النعم الدينية والدنيوية، والتحدث بنعمة الله داعٍ لشكرها، وموجب لتحبيب القلوب إلى من أنعم بها.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ بِشُكْرِ نِعَمِ اللَّهِ عَلَيْهِ وَالتَّحَدُّثِ بِهَا، وَقَالَ السَّعْدِيُّ: يَشْمَلُ النِّعَمَ الدِّينِيَّةَ وَالدُّنْيَوِيَّةَ، وَالتَّحَدُّثُ بِنِعْمَةِ اللَّهِ دَاعٍ لِشُكْرِهَا، وَمُوجِبٌ لِتَحْبِيبِ الْقُلُوبِ إِلَى مَنْ أَنْعَمَ بِهَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -73,7 +106,7 @@
       "claimId": "093-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -99,6 +132,28 @@
           "before": "The Prophet ﷺ was prohibited from mistreating or humiliating the orphan. al-Sa'di: do not be impatient with him or scold him; honour him, give what you can, and treat him as you would want your own child treated after you.",
           "after": "The Prophet ﷺ was prohibited from mistreating or humiliating the orphan. Al-Sa'di: do not be impatient with him or scold him; honour him, give what you can, and treat him as you would want your own child treated after you.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الإساءة إلى اليتيم",
+          "after": "التَّحْذِيرُ مِنَ الْإِسَاءَةِ إِلَى الْيَتِيمِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي النبي ﷺ عن إساءة معاملة اليتيم وإذلاله، وقال السعدي: لا يضق صدرك عليه ولا تنهره، بل أكرمه وأعطه ما تيسر، واصنع به ما تحب أن يُصنع بولدك من بعدك.",
+          "after": "نُهِيَ النَّبِيُّ ﷺ عَنْ إِسَاءَةِ مُعَامَلَةِ الْيَتِيمِ وَإِذْلَالِهِ، وَقَالَ السَّعْدِيُّ: لَا يَضِقْ صَدْرُكَ عَلَيْهِ وَلَا تَنْهَرْهُ، بَلْ أَكْرِمْهُ وَأَعْطِهِ مَا تَيَسَّرَ، وَاصْنَعْ بِهِ مَا تُحِبُّ أَنْ يُصْنَعَ بِوَلَدِكَ مِنْ بَعْدِكَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -107,7 +162,7 @@
       "claimId": "093-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -133,6 +188,28 @@
           "before": "The Prophet ﷺ was prohibited from rebuffing the needy person who asks. al-Muyassar: feed him and meet his need; al-Sa'di: give what you can or turn him away kindly. This includes one asking for wealth and one asking for knowledge.",
           "after": "The Prophet ﷺ was prohibited from rebuffing the needy person who asks. Al-Muyassar: feed him and meet his need; al-Sa'di: give what you can or turn him away kindly. This includes one asking for wealth and one asking for knowledge.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من زجر السائل",
+          "after": "التَّحْذِيرُ مِنْ زَجْرِ السَّائِلِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي النبي ﷺ عن زجر السائل المحتاج، وقال الميسر: أطعمه واقض حاجته، وقال السعدي: أعطه ما تيسر أو ردّه بمعروف، ويدخل فيه السائل للمال والسائل للعلم.",
+          "after": "نُهِيَ النَّبِيُّ ﷺ عَنْ زَجْرِ السَّائِلِ الْمُحْتَاجِ، وَقَالَ الْمُيَسَّرُ: أَطْعِمْهُ وَاقْضِ حَاجَتَهُ، وَقَالَ السَّعْدِيُّ: أَعْطِهِ مَا تَيَسَّرَ أَوْ رُدَّهُ بِمَعْرُوفٍ، وَيَدْخُلُ فِيهِ السَّائِلُ لِلْمَالِ وَالسَّائِلُ لِلْعِلْمِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

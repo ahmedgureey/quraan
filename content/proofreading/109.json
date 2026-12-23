@@ -15,7 +15,7 @@
       "claimId": "109-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -31,6 +31,17 @@
           "before": "Suuradda Al-Kaafiruun waa suurad Makki ah. Nebiga ﷺ waxaa la faray inuu gaalada si cad ugu sheego inaanu caabudin waxay caabudaan, iyaguna aanay caabudin Alle keligiis ee uu caabudo, iyo in diintooda iyo diintiisu kala gooni yihiin. Waa caddayn tawxiid iyo ka bari noqoshada shirkiga. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda Al-Kaafiruun waa suurad Makki ah. Nebiga ﷺ waxaa la faray inuu gaalada si cad ugu sheego inaanu caabudin waxay caabudaan, iyaguna aanay caabudin Alle keligiis ee uu caabudo, iyo in diintooda iyo diintiisu kala gooni yihiin. Waa caddaynta tawxiidka iyo ka bari noqoshada shirkiga. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "Definite forms, as in the glossary (tawxiidka)."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الكافرون سورة مكية. يُؤمر النبي ﷺ أن يعلن للكافرين أنه لا يعبد ما يعبدون، ولا هم عابدون ما يعبد وهو الله وحده، وأن لهم دينهم وله دينه؛ فهي إعلان للتوحيد وبراءة من الشرك. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْكَافِرُونَ سُورَةٌ مَكِّيَّةٌ. يُؤْمَرُ النَّبِيُّ ﷺ أَنْ يُعْلِنَ لِلْكَافِرِينَ أَنَّهُ لَا يَعْبُدُ مَا يَعْبُدُونَ، وَلَا هُمْ عَابِدُونَ مَا يَعْبُدُ وَهُوَ اللَّهُ وَحْدَهُ، وَأَنَّ لَهُمْ دِينَهُمْ وَلَهُ دِينَهُ؛ فَهِيَ إِعْلَانٌ لِلتَّوْحِيدِ وَبَرَاءَةٌ مِنَ الشِّرْكِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -39,7 +50,7 @@
       "claimId": "109-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -65,6 +76,28 @@
           "before": "The Prophet ﷺ was commanded to declare openly to the disbelievers that he does not, now or in the future, worship the idols they worship, and that he worships Allah alone. al-Sa'di: a disowning, outward and inward, of what is worshipped besides Allah; then he distinguished and separated the two groups.",
           "after": "The Prophet ﷺ was commanded to declare openly to the disbelievers that he does not, now or in the future, worship the idols they worship, and that he worships Allah alone. Al-Sa'di: a disowning, outward and inward, of what is worshipped besides Allah; then he distinguished and separated the two groups.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "البراءة من عبادة غير الله",
+          "after": "الْبَرَاءَةُ مِنْ عِبَادَةِ غَيْرِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يعلن للكافرين أنه لا يعبد في الحال ولا في المستقبل ما يعبدون من الأصنام، وأنه يعبد الله وحده، وقال السعدي: تبرأ مما يعبدون من دون الله ظاهرًا وباطنًا، ثم ميز بين الفريقين وفصل بين الطائفتين.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ أَنْ يُعْلِنَ لِلْكَافِرِينَ أَنَّهُ لَا يَعْبُدُ فِي الْحَالِ وَلَا فِي الْمُسْتَقْبَلِ مَا يَعْبُدُونَ مِنَ الْأَصْنَامِ، وَأَنَّهُ يَعْبُدُ اللَّهَ وَحْدَهُ، وَقَالَ السَّعْدِيُّ: تَبَرَّأَ مِمَّا يَعْبُدُونَ مِنْ دُونِ اللَّهِ ظَاهِرًا وَبَاطِنًا، ثُمَّ مَيَّزَ بَيْنَ الْفَرِيقَيْنِ وَفَصَلَ بَيْنَ الطَّائِفَتَيْنِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

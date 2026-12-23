@@ -15,7 +15,7 @@
       "claimId": "014-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -42,6 +42,17 @@
           "before": "Ibrahim explains that the Book was sent to bring people out of disbelief, ignorance and misguidance into faith, knowledge and guidance. It recalls Moses and his people and that gratitude increases blessings, the struggle of the messengers with their nations, the parable of the good word (the word of tawheed) as a good tree, Satan's speech on the Day of Resurrection, and Abraham's prayers for Makkah. The selected teachings are not a complete list.",
           "after": "Ibrahim explains that the Book was sent to bring people out of disbelief, ignorance and misguidance into faith, knowledge and guidance. It recalls Moses and his people and that gratitude increases blessings, the struggle of the messengers with their nations, the parable of the good word (the word of tawheed) as a good tree, Satan's speech on the Day of Resurrection, and Abraham's supplications for Makkah. The selected teachings are not a complete list.",
           "note": "دعوات = supplications (glossary G57); 'prayers' can be read as salah."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة إبراهيم تبيّن أن الكتاب أُنزل ليخرج الناس من الكفر والجهل والضلالة إلى الإيمان والعلم والهداية، وتذكّر بموسى وقومه وأن الشكر سبب لزيادة النعم، وبصراع الرسل مع أقوامهم، وتضرب مثل الكلمة الطيبة (كلمة التوحيد) بالشجرة الطيبة، وتذكر خطبة الشيطان يوم القيامة ودعوات إبراهيم لمكة. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ إِبْرَاهِيمَ تُبَيِّنُ أَنَّ الْكِتَابَ أُنْزِلَ لِيُخْرِجَ النَّاسَ مِنَ الْكُفْرِ وَالْجَهْلِ وَالضَّلَالَةِ إِلَى الْإِيمَانِ وَالْعِلْمِ وَالْهِدَايَةِ، وَتُذَكِّرُ بِمُوسَى وَقَوْمِهِ وَأَنَّ الشُّكْرَ سَبَبٌ لِزِيَادَةِ النِّعَمِ، وَبِصِرَاعِ الرُّسُلِ مَعَ أَقْوَامِهِمْ، وَتَضْرِبُ مَثَلَ الْكَلِمَةِ الطَّيِّبَةِ (كَلِمَةِ التَّوْحِيدِ) بِالشَّجَرَةِ الطَّيِّبَةِ، وَتَذْكُرُ خُطْبَةَ الشَّيْطَانِ يَوْمَ الْقِيَامَةِ وَدَعَوَاتِ إِبْرَاهِيمَ لِمَكَّةَ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -50,22 +61,68 @@
       "claimId": "014-c01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الشكر سبب زيادة النعم",
+          "after": "الشُّكْرُ سَبَبُ زِيَادَةِ النِّعَمِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أعلن الله أنه إن شُكر على نعمه زاد منها، وإن جُحدت فإن عذابه شديد.",
+          "after": "أَعْلَنَ اللَّهُ أَنَّهُ إِنْ شُكِرَ عَلَى نِعَمِهِ زَادَ مِنْهَا، وَإِنْ جُحِدَتْ فَإِنَّ عَذَابَهُ شَدِيدٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "014-c02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التوكل على الله والصبر على الأذى",
+          "after": "التَّوَكُّلُ عَلَى اللَّهِ وَالصَّبْرُ عَلَى الْأَذَى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "قال الرسل: أيّ مانع يحول بيننا وبين الاعتماد على الله وقد أرشدنا إلى أقوم الطرق؟ وسنتحمّل إيذاءكم لنا صابرين، وعلى الله وحده يجب أن يعتمد المؤمنون في أمورهم.",
+          "after": "قَالَ الرُّسُلُ: أَيُّ مَانِعٍ يَحُولُ بَيْنَنَا وَبَيْنَ الِاعْتِمَادِ عَلَى اللَّهِ وَقَدْ أَرْشَدَنَا إِلَى أَقْوَمِ الطُّرُقِ؟ وَسَنَتَحَمَّلُ إِيذَاءَكُمْ لَنَا صَابِرِينَ، وَعَلَى اللَّهِ وَحْدَهُ يَجِبُ أَنْ يَعْتَمِدَ الْمُؤْمِنُونَ فِي أُمُورِهِمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -87,6 +144,28 @@
           "before": "كلمة التوحيد «لا إله إلا الله» كشجرة طيبة هي النخلة، أصلها ثابت في الأرض وفرعها في السماء، تؤتي ثمرها كل حين.",
           "after": "كلمة التوحيد «لا إله إلا الله» كشجرة طيبة هي النخلة، جذورها راسخة في الأرض وأغصانها مرتفعة نحو السماء، وتعطي ثمرها في كل وقت.",
           "note": "Rephrased the parable's verse wording (أصلها ثابت ... وفرعها في السماء، تؤتي ثمرها كل حين) in own words; same image and meaning. «لا إله إلا الله» kept as the fixed formula of tawheed."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الكلمة الطيبة كالشجرة الطيبة",
+          "after": "الْكَلِمَةُ الطَّيِّبَةُ كَالشَّجَرَةِ الطَّيِّبَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "كلمة التوحيد «لا إله إلا الله» كشجرة طيبة هي النخلة، جذورها راسخة في الأرض وأغصانها مرتفعة نحو السماء، وتعطي ثمرها في كل وقت.",
+          "after": "كَلِمَةُ التَّوْحِيدِ «لَا إِلَهَ إِلَّا اللَّهُ» كَشَجَرَةٍ طَيِّبَةٍ هِيَ النَّخْلَةُ، جُذُورُهَا رَاسِخَةٌ فِي الْأَرْضِ وَأَغْصَانُهَا مُرْتَفِعَةٌ نَحْوَ السَّمَاءِ، وَتُعْطِي ثَمَرَهَا فِي كُلِّ وَقْتٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -95,22 +174,68 @@
       "claimId": "014-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إقامة الصلاة والإنفاق",
+          "after": "إِقَامَةُ الصَّلَاةِ وَالْإِنْفَاقُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون بإقامة الصلاة، والإنفاق مما رزقهم الله سرًّا وعلانية، قبل حلول يوم القيامة الذي لا ينفع فيه فداء ولا صداقة.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ بِإِقَامَةِ الصَّلَاةِ، وَالْإِنْفَاقِ مِمَّا رَزَقَهُمُ اللَّهُ سِرًّا وَعَلَانِيَةً، قَبْلَ حُلُولِ يَوْمِ الْقِيَامَةِ الَّذِي لَا يَنْفَعُ فِيهِ فِدَاءٌ وَلَا صَدَاقَةٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "014-c05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "دعاء إبراهيم: اجتناب الأصنام وإقامة الصلاة في الذرية",
+          "after": "دُعَاءُ إِبْرَاهِيمَ: اجْتِنَابُ الْأَصْنَامِ وَإِقَامَةُ الصَّلَاةِ فِي الذُّرِّيَّةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "دعا إبراهيم ربه أن يجعل مكة بلدًا آمنًا، وأن يجنّبه وبنيه عبادة الأصنام، وأن يجعله وذريته مقيمي الصلاة.",
+          "after": "دَعَا إِبْرَاهِيمُ رَبَّهُ أَنْ يَجْعَلَ مَكَّةَ بَلَدًا آمِنًا، وَأَنْ يُجَنِّبَهُ وَبَنِيهِ عِبَادَةَ الْأَصْنَامِ، وَأَنْ يَجْعَلَهُ وَذُرِّيَّتَهُ مُقِيمِي الصَّلَاةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -132,6 +257,28 @@
           "before": "أعمال الكفار من البر كرماد اشتدت به الريح في يوم عاصف، لا يقدرون منها على شيء.",
           "after": "أعمال الكفار من البر كرماد فرّقته ريح شديدة في يوم شديد العصف، فلا ينتفعون منها بشيء.",
           "note": "The Arabic reproduced 14:18 almost verbatim (كرماد اشتدت به الريح في يوم عاصف لا يقدرون ... على شيء); rewritten in own words with the same simile and meaning."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من ضياع الأعمال بلا إيمان",
+          "after": "التَّحْذِيرُ مِنْ ضَيَاعِ الْأَعْمَالِ بِلَا إِيمَانٍ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أعمال الكفار من البر كرماد فرّقته ريح شديدة في يوم شديد العصف، فلا ينتفعون منها بشيء.",
+          "after": "أَعْمَالُ الْكُفَّارِ مِنَ الْبِرِّ كَرَمَادٍ فَرَّقَتْهُ رِيحٌ شَدِيدَةٌ فِي يَوْمٍ شَدِيدِ الْعَصْفِ، فَلَا يَنْتَفِعُونَ مِنْهَا بِشَيْءٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -180,6 +327,28 @@
           "before": "On the Day of Resurrection Satan will say: Allah promised you truly and fulfilled it, while I promised you falsely and did not keep it; I had no power to force you to follow me, so blame yourselves.",
           "after": "On the Day of Resurrection Satan will tell his followers that Allah's promise to them was true and He fulfilled it, while his own promise was false and he did not keep it, and that he had no power to force them to follow him, so they should blame themselves.",
           "note": "Direct speech that read like a verse translation converted to reported speech, following the reworded Arabic."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من اتباع الشيطان فإنه يتبرأ",
+          "after": "التَّحْذِيرُ مِنِ اتِّبَاعِ الشَّيْطَانِ فَإِنَّهُ يَتَبَرَّأُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يقول الشيطان لأتباعه يوم القيامة إن وعد الله لهم كان صادقًا فوفّى به، وإن وعده هو كان باطلًا فلم يفِ به، وإنه لم تكن له قوة يقهرهم بها على اتباعه، فليلوموا أنفسهم.",
+          "after": "يَقُولُ الشَّيْطَانُ لِأَتْبَاعِهِ يَوْمَ الْقِيَامَةِ إِنَّ وَعْدَ اللَّهِ لَهُمْ كَانَ صَادِقًا فَوَفَّى بِهِ، وَإِنَّ وَعْدَهُ هُوَ كَانَ بَاطِلًا فَلَمْ يَفِ بِهِ، وَإِنَّهُ لَمْ تَكُنْ لَهُ قُوَّةٌ يَقْهَرُهُمْ بِهَا عَلَى اتِّبَاعِهِ، فَلْيَلُومُوا أَنْفُسَهُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -188,7 +357,7 @@
       "claimId": "014-p03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -204,6 +373,28 @@
           "before": "Alle ma halmaamo camalka dulmiilayaasha, ee wuu og yahay; wuxuu keliya dib ugu dhigaa ciqaabtooda Maalinta Qiyaamaha, maalinta indhuhu kor u fiirsan doonaan iyagoo ka naxsan cabsida waxa ay arkaan.",
           "after": "Alle ma halmaamo camalka dulmiilayaasha, ee wuu og yahay; wuxuu keliya dib ugu dhigaa ciqaabtooda Maalinta Qiyaamaha, maalinta indhuhu kor u dhaygagi doonaan argagaxa waxa ay arkaan awgeed.",
           "note": "'kor u fiirsan doonaan iyagoo ka naxsan cabsida' was awkward and repetitive; 'kor u dhaygagi doonaan argagaxa ... awgeed' (ترتفع ... من هول ما تراه)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الله لا يغفل عن أعمال الظالمين",
+          "after": "اللَّهُ لَا يَغْفُلُ عَنْ أَعْمَالِ الظَّالِمِينَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا يغفل الله عن أعمال الظالمين، بل هو عالم بها، وإنما يؤخر عقابهم إلى يوم القيامة الذي ترتفع فيه العيون من هول ما تراه.",
+          "after": "لَا يَغْفُلُ اللَّهُ عَنْ أَعْمَالِ الظَّالِمِينَ، بَلْ هُوَ عَالِمٌ بِهَا، وَإِنَّمَا يُؤَخِّرُ عِقَابَهُمْ إِلَى يَوْمِ الْقِيَامَةِ الَّذِي تَرْتَفِعُ فِيهِ الْعُيُونُ مِنْ هَوْلِ مَا تَرَاهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

@@ -15,18 +15,30 @@
       "claimId": "046-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الأحقاف سورة مكية. تبين أن الخلق لحكمة، وتنكر دعاء من لا يستجيب، وتذكر الذين استقاموا، والإحسان إلى الوالدين ودعاء من بلغ أشده، والولد العاق، وهودًا وقوم عاد، ونفرًا من الجن استمعوا القرآن وأنذروا قومهم، وتختم بصبر أولي العزم من الرسل. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْأَحْقَافِ سُورَةٌ مَكِّيَّةٌ. تُبَيِّنُ أَنَّ الْخَلْقَ لِحِكْمَةٍ، وَتُنْكِرُ دُعَاءَ مَنْ لَا يَسْتَجِيبُ، وَتَذْكُرُ الَّذِينَ اسْتَقَامُوا، وَالْإِحْسَانَ إِلَى الْوَالِدَيْنِ وَدُعَاءَ مَنْ بَلَغَ أَشُدَّهُ، وَالْوَلَدَ الْعَاقَّ، وَهُودًا وَقَوْمَ عَادٍ، وَنَفَرًا مِنَ الْجِنِّ اسْتَمَعُوا الْقُرْآنَ وَأَنْذَرُوا قَوْمَهُمْ، وَتُخْتَمُ بِصَبْرِ أُولِي الْعَزْمِ مِنَ الرُّسُلِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "046-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -64,6 +76,28 @@
           "before": "Allah has firmly enjoined on every person kindness to his parents in their lifetime and after their death, especially his mother who carried and bore him with hardship. al-Muyassar: her right over her child is greater than the father's.",
           "after": "Allah has firmly enjoined on every person kindness to his parents in their lifetime and after their death, especially his mother who carried and bore him with hardship. Al-Muyassar: her right over her child is greater than the father's.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإحسان إلى الوالدين وخاصة الأم",
+          "after": "الْإِحْسَانُ إِلَى الْوَالِدَيْنِ وَخَاصَّةً الْأُمَّ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "وصّى الله الإنسان وصية مؤكدة بالإحسان إلى والديه في حياتهما وبعد موتهما، وخاصة أمه التي حملته ووضعته بمشقة، وقال الميسر: حقها على ولدها أعظم من حق الأب.",
+          "after": "وَصَّى اللَّهُ الْإِنْسَانَ وَصِيَّةً مُؤَكَّدَةً بِالْإِحْسَانِ إِلَى وَالِدَيْهِ فِي حَيَاتِهِمَا وَبَعْدَ مَوْتِهِمَا، وَخَاصَّةً أُمَّهُ الَّتِي حَمَلَتْهُ وَوَضَعَتْهُ بِمَشَقَّةٍ، وَقَالَ الْمُيَسَّرُ: حَقُّهَا عَلَى وَلَدِهَا أَعْظَمُ مِنْ حَقِّ الْأَبِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -72,11 +106,34 @@
       "claimId": "046-c02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "دعاء من بلغ أشده: الشكر والعمل الصالح والتوبة",
+          "after": "دُعَاءُ مَنْ بَلَغَ أَشُدَّهُ: الشُّكْرُ وَالْعَمَلُ الصَّالِحُ وَالتَّوْبَةُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المؤمن إذا بلغ أشده سأل الله أن يوفقه لشكر نعمته عليه وعلى والديه، ولعمل صالح يرضاه، وأن يصلح له ذريته، وأعلن توبته إليه.",
+          "after": "الْمُؤْمِنُ إِذَا بَلَغَ أَشُدَّهُ سَأَلَ اللَّهَ أَنْ يُوَفِّقَهُ لِشُكْرِ نِعْمَتِهِ عَلَيْهِ وَعَلَى وَالِدَيْهِ، وَلِعَمَلٍ صَالِحٍ يَرْضَاهُ، وَأَنْ يُصْلِحَ لَهُ ذُرِّيَّتَهُ، وَأَعْلَنَ تَوْبَتَهُ إِلَيْهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -98,6 +155,28 @@
           "before": "الذين قالوا ربنا الله ثم استقاموا على الإيمان والعمل الصالح لا خوف عليهم ولا هم يحزنون.",
           "after": "من أقرّوا بأن الله ربهم، ثم ثبتوا على الإيمان والعمل الصالح، فلا يلحقهم خوف ولا حزن.",
           "note": "verse_overlap: 6-word run, and Phase 12 open issue (the affirmation formula and the closing phrase about fear and grief repeated the verse); rephrased in reported speech with the same meaning."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإقرار بربوبية الله والاستقامة",
+          "after": "الْإِقْرَارُ بِرُبُوبِيَّةِ اللَّهِ وَالِاسْتِقَامَةُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من أقرّوا بأن الله ربهم، ثم ثبتوا على الإيمان والعمل الصالح، فلا يلحقهم خوف ولا حزن.",
+          "after": "مَنْ أَقَرُّوا بِأَنَّ اللَّهَ رَبُّهُمْ، ثُمَّ ثَبَتُوا عَلَى الْإِيمَانِ وَالْعَمَلِ الصَّالِحِ، فَلَا يَلْحَقُهُمْ خَوْفٌ وَلَا حُزْنٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -106,7 +185,7 @@
       "claimId": "046-c04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -122,6 +201,28 @@
           "before": "Kooxdii jinniga ahayd waxay qowmkoodii ugu yeedheen inay ka jawaabaan Nebiga ﷺ oo rumeeyaan, si Alle u dhaafo dembiyadooda una badbaadiyo cadaab xanuun badan.",
           "after": "Kooxdii jinniga ahayd waxay qowmkoodii ugu yeedheen inay ka jawaabaan Nebiga ﷺ oo rumeeyaan, si Alle u dhaafo dambiyadooda una badbaadiyo cadaab xanuun badan.",
           "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الاستجابة لداعي الله",
+          "after": "الِاسْتِجَابَةُ لِدَاعِي اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "دعا النفر من الجن قومهم إلى إجابة النبي ﷺ والإيمان به، ليغفر الله لهم ذنوبهم ويجيرهم من عذاب أليم.",
+          "after": "دَعَا النَّفَرُ مِنَ الْجِنِّ قَوْمَهُمْ إِلَى إِجَابَةِ النَّبِيِّ ﷺ وَالْإِيمَانِ بِهِ، لِيَغْفِرَ اللَّهُ لَهُمْ ذُنُوبَهُمْ وَيُجِيرَهُمْ مِنْ عَذَابٍ أَلِيمٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -156,6 +257,28 @@
           "before": "The Prophet ﷺ is commanded to be patient with his people's denial as the messengers of firm resolve were, and not to seek to hasten their punishment.",
           "after": "The Prophet ﷺ was commanded to be patient with his people's denial as the messengers of firm resolve were, and not to seek to hasten their punishment.",
           "note": "Arabic أُمر is past; aligned the tense with the other items (\"was commanded\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الصبر كصبر أولي العزم",
+          "after": "الصَّبْرُ كَصَبْرِ أُولِي الْعَزْمِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يصبر على تكذيب قومه صبرَ الرسل أصحاب العزم، وألا يستعجل لهم العذاب.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ أَنْ يَصْبِرَ عَلَى تَكْذِيبِ قَوْمِهِ صَبْرَ الرُّسُلِ أَصْحَابِ الْعَزْمِ، وَأَلَّا يَسْتَعْجِلَ لَهُمُ الْعَذَابَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -164,7 +287,7 @@
       "claimId": "046-p01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -180,6 +303,28 @@
           "before": "The most misguided of people is one who worships something other than Allah that will not answer his prayers even until the Day of Resurrection, and is unaware of his call.",
           "after": "The most misguided of people is one who worships something other than Allah that will not answer his call until the Day of Resurrection and is unaware of it.",
           "note": "\"and is unaware of his call\" had an unclear subject; دعاء rendered consistently as call."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من دعاء غير الله",
+          "after": "التَّحْذِيرُ مِنْ دُعَاءِ غَيْرِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أشد الناس ضلالًا من يعبد غير الله مما لا يجيب دعاءه حتى يوم القيامة، وهو غافل عن دعائه.",
+          "after": "أَشَدُّ النَّاسِ ضَلَالًا مَنْ يَعْبُدُ غَيْرَ اللَّهِ مِمَّا لَا يُجِيبُ دُعَاءَهُ حَتَّى يَوْمِ الْقِيَامَةِ، وَهُوَ غَافِلٌ عَنْ دُعَائِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -188,7 +333,7 @@
       "claimId": "046-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -225,6 +370,28 @@
           "before": "The Surah describes the son who spoke with contempt to his parents when they called him to believe in the resurrection, while they implored Allah's help for him. al-Sa'di: this is the state of the undutiful child, the worst of states.",
           "after": "The Surah describes the son who spoke with contempt to his parents when they called him to believe in the resurrection, while they implored Allah's help for him. Al-Sa'di: this is the state of the undutiful child, the worst of states.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من عقوق الوالدين وإنكار البعث",
+          "after": "التَّحْذِيرُ مِنْ عُقُوقِ الْوَالِدَيْنِ وَإِنْكَارِ الْبَعْثِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ذُكر الولد الذي تأفف من والديه لما دعواه إلى الإيمان بالبعث وهما يستغيثان الله له، وقال السعدي: هذه حالة العاق، وهي شر الحالات.",
+          "after": "ذُكِرَ الْوَلَدُ الَّذِي تَأَفَّفَ مِنْ وَالِدَيْهِ لَمَّا دَعَوَاهُ إِلَى الْإِيمَانِ بِالْبَعْثِ وَهُمَا يَسْتَغِيثَانِ اللَّهَ لَهُ، وَقَالَ السَّعْدِيُّ: هَذِهِ حَالَةُ الْعَاقِّ، وَهِيَ شَرُّ الْحَالَاتِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -248,6 +415,28 @@
           "before": "يوبَّخ الكفار بأنهم أذهبوا طيباتهم في حياتهم الدنيا، ويجزون بسبب استكبارهم في الأرض بغير الحق وخروجهم عن طاعة الله.",
           "after": "يوبَّخ الكفار بأنهم أذهبوا طيباتهم في حياتهم الدنيا، ويُجزَون بسبب تكبّرهم في الأرض دون حق وخروجهم عن طاعة الله.",
           "note": "verse_overlap: 4-word run of verse wording (arrogance on earth without right); rephrased."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاستكبار والفسق",
+          "after": "التَّحْذِيرُ مِنَ الِاسْتِكْبَارِ وَالْفِسْقِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يوبَّخ الكفار بأنهم أذهبوا طيباتهم في حياتهم الدنيا، ويُجزَون بسبب تكبّرهم في الأرض دون حق وخروجهم عن طاعة الله.",
+          "after": "يُوَبَّخُ الْكُفَّارُ بِأَنَّهُمْ أَذْهَبُوا طَيِّبَاتِهِمْ فِي حَيَاتِهِمُ الدُّنْيَا، وَيُجْزَوْنَ بِسَبَبِ تَكَبُّرِهِمْ فِي الْأَرْضِ دُونَ حَقٍّ وَخُرُوجِهِمْ عَنْ طَاعَةِ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -256,7 +445,7 @@
       "claimId": "046-p04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -282,6 +471,28 @@
           "before": "The people of 'Ad were given hearing, sight and hearts, yet these did not help them when they rejected Allah's signs. al-Muyassar: they used them in what angers Allah.",
           "after": "The people of 'Ad were given hearing, sight and hearts, yet these did not help them when they rejected Allah's signs. Al-Muyassar: they used them in what angers Allah.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من تعطيل السمع والبصر والعقل",
+          "after": "التَّحْذِيرُ مِنْ تَعْطِيلِ السَّمْعِ وَالْبَصَرِ وَالْعَقْلِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُعطي قوم عاد سمعًا وأبصارًا وأفئدة فلم تغن عنهم شيئًا إذ جحدوا آيات الله، وقال الميسر: فاستعملوها فيما يسخط الله.",
+          "after": "أُعْطِيَ قَوْمُ عَادٍ سَمْعًا وَأَبْصَارًا وَأَفْئِدَةً فَلَمْ تُغْنِ عَنْهُمْ شَيْئًا إِذْ جَحَدُوا آيَاتِ اللَّهِ، وَقَالَ الْمُيَسَّرُ: فَاسْتَعْمَلُوهَا فِيمَا يُسْخِطُ اللَّهَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

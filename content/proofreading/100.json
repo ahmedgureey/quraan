@@ -15,11 +15,23 @@
       "claimId": "100-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة العاديات سورة مكية. تقسم بالخيل العادية المغيرة صبحًا على أن الإنسان لربه منوع للخير، وأنه على ذلك شاهد، وأنه شديد الحب للمال، وتذكّره بيوم يُبعثر ما في القبور ويُبرز ما في الصدور، والله خبير بهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْعَادِيَاتِ سُورَةٌ مَكِّيَّةٌ. تُقْسِمُ بِالْخَيْلِ الْعَادِيَةِ الْمُغِيرَةِ صُبْحًا عَلَى أَنَّ الْإِنْسَانَ لِرَبِّهِ مَنُوعٌ لِلْخَيْرِ، وَأَنَّهُ عَلَى ذَلِكَ شَاهِدٌ، وَأَنَّهُ شَدِيدُ الْحُبِّ لِلْمَالِ، وَتُذَكِّرُهُ بِيَوْمِ يُبَعْثَرُ مَا فِي الْقُبُورِ وَيُبْرَزُ مَا فِي الصُّدُورِ، وَاللَّهُ خَبِيرٌ بِهِمْ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -67,6 +79,28 @@
           "before": "When Allah brings the dead out of their graves for the reckoning, the intentions and beliefs in hearts, good or evil, will be brought out. Their Lord is fully aware of them that Day and will repay them. al-Sa'di: the secret becomes open and the hidden apparent.",
           "after": "When Allah brings the dead out of their graves for the reckoning, the intentions and beliefs in hearts, good or evil, will be brought out. On that Day Allah is fully aware of their state and will repay them. Al-Sa'di: the secret becomes open and the hidden apparent.",
           "note": "Follows the rephrased Arabic; the old sentence read like a verse translation. Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ما في الصدور يُبرز يوم القيامة",
+          "after": "مَا فِي الصُّدُورِ يُبْرَزُ يَوْمَ الْقِيَامَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إذا أخرج الله الأموات من القبور للحساب أُبرز ما في الصدور من النيات والاعتقادات من خير أو شر، والله يومئذ عليم بأحوالهم فيجازيهم، وقال السعدي: فصار السر علانية والباطن ظاهرًا.",
+          "after": "إِذَا أَخْرَجَ اللَّهُ الْأَمْوَاتَ مِنَ الْقُبُورِ لِلْحِسَابِ أُبْرِزَ مَا فِي الصُّدُورِ مِنَ النِّيَّاتِ وَالِاعْتِقَادَاتِ مِنْ خَيْرٍ أَوْ شَرٍّ، وَاللَّهُ يَوْمَئِذٍ عَلِيمٌ بِأَحْوَالِهِمْ فَيُجَازِيهِمْ، وَقَالَ السَّعْدِيُّ: فَصَارَ السِّرُّ عَلَانِيَةً وَالْبَاطِنُ ظَاهِرًا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -75,7 +109,7 @@
       "claimId": "100-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -102,6 +136,28 @@
           "before": "Man withholds the good his Lord wants from him, is himself witness to it, and out of excessive love of wealth is stingy with it. al-Sa'di: love of wealth led him to abandon obligatory rights and put his desire before his Lord's right, because he looked only at this world.",
           "after": "Man withholds the good his Lord wants from him, is himself witness to it, and out of excessive love of wealth is stingy with it. Al-Sa'di: love of wealth led him to abandon obligatory rights and put his desire before his Lord's right, because he looked only at this world.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من منع حقوق الله وشدة حب المال",
+          "after": "التَّحْذِيرُ مِنْ مَنْعِ حُقُوقِ اللَّهِ وَشِدَّةِ حُبِّ الْمَالِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإنسان منوع للخير الذي يريده منه ربه، وهو على ذلك شاهد، ولفرط حبه للمال يبخل به، وقال السعدي: حبه للمال أوجب له ترك الحقوق الواجبة، فقدّم شهوة نفسه على حق ربه لأنه قصر نظره على هذه الدار.",
+          "after": "الْإِنْسَانُ مَنُوعٌ لِلْخَيْرِ الَّذِي يُرِيدُهُ مِنْهُ رَبُّهُ، وَهُوَ عَلَى ذَلِكَ شَاهِدٌ، وَلِفَرْطِ حُبِّهِ لِلْمَالِ يَبْخَلُ بِهِ، وَقَالَ السَّعْدِيُّ: حُبُّهُ لِلْمَالِ أَوْجَبَ لَهُ تَرْكَ الْحُقُوقِ الْوَاجِبَةِ، فَقَدَّمَ شَهْوَةَ نَفْسِهِ عَلَى حَقِّ رَبِّهِ لِأَنَّهُ قَصَرَ نَظَرَهُ عَلَى هَذِهِ الدَّارِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

@@ -15,18 +15,30 @@
       "claimId": "015-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الحجر سورة مكية. تقرر أن الله حافظ للقرآن، وتذكر خلق آدم وإباء إبليس وتوعّده بإغواء البشر، وأنه لا سلطان له على عباد الله المخلصين، وتقص خبر ضيف إبراهيم وقوم لوط وأصحاب الحجر، وتُختم بالأمر بالتسبيح والصلاة والعبادة حتى الموت. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْحِجْرِ سُورَةٌ مَكِّيَّةٌ. تُقَرِّرُ أَنَّ اللَّهَ حَافِظٌ لِلْقُرْآنِ، وَتَذْكُرُ خَلْقَ آدَمَ وَإِبَاءَ إِبْلِيسَ وَتَوَعُّدَهُ بِإِغْوَاءِ الْبَشَرِ، وَأَنَّهُ لَا سُلْطَانَ لَهُ عَلَى عِبَادِ اللَّهِ الْمُخْلَصِينَ، وَتَقُصُّ خَبَرَ ضَيْفِ إِبْرَاهِيمَ وَقَوْمِ لُوطٍ وَأَصْحَابِ الْحِجْرِ، وَتُخْتَمُ بِالْأَمْرِ بِالتَّسْبِيحِ وَالصَّلَاةِ وَالْعِبَادَةِ حَتَّى الْمَوْتِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "015-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -41,6 +53,28 @@
           "before": "Alle wuxuu Rasuulka ﷺ faray inuu addoommada u sheego inuu yahay Dambi-dhaafe, Naxariis badan u leh kuwa toobad keena, iyo in ciqaabtiisu tahay ciqaab xanuun badan.",
           "after": "Alle wuxuu Rasuulka ﷺ faray inuu addoomihiisa u sheego inuu yahay Dambi-dhaafe, Naxariis badan u leh kuwa toobad keena, iyo in ciqaabtiisu tahay ciqaab xanuun badan.",
           "note": "عباده = His servants ('addoommada' had no possessive)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الرجاء في المغفرة والخوف من العذاب",
+          "after": "الرَّجَاءُ فِي الْمَغْفِرَةِ وَالْخَوْفُ مِنَ الْعَذَابِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أمر الله رسوله ﷺ أن يخبر عباده أنه الغفور الرحيم للتائبين، وأن عذابه هو العذاب الأليم.",
+          "after": "أَمَرَ اللَّهُ رَسُولَهُ ﷺ أَنْ يُخْبِرَ عِبَادَهُ أَنَّهُ الْغَفُورُ الرَّحِيمُ لِلتَّائِبِينَ، وَأَنَّ عَذَابَهُ هُوَ الْعَذَابُ الْأَلِيمُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -87,6 +121,28 @@
           "before": "The Messenger ﷺ is commanded to glorify and praise his Lord, be among those who prostrate, and worship his Lord until certainty — death — comes; this brings ease to the heart (al-Sa'di).",
           "after": "The Messenger ﷺ is commanded to glorify his Lord with praise, to be among those who pray and prostrate, and to keep worshipping his Lord until death (certainty) comes to him; this brings ease to the heart (al-Sa'di).",
           "note": "Follows the reworded Arabic; dashes around 'death' replaced by parentheses."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التسبيح والصلاة والعبادة حتى الموت",
+          "after": "التَّسْبِيحُ وَالصَّلَاةُ وَالْعِبَادَةُ حَتَّى الْمَوْتِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الرسول ﷺ أن ينزّه ربه حامدًا له، وأن يكون من المصلّين الساجدين، وأن يداوم على عبادة ربه إلى أن يأتيه الموت (اليقين)؛ وذلك يشرح الصدر (السعدي).",
+          "after": "أُمِرَ الرَّسُولُ ﷺ أَنْ يُنَزِّهَ رَبَّهُ حَامِدًا لَهُ، وَأَنْ يَكُونَ مِنَ الْمُصَلِّينَ السَّاجِدِينَ، وَأَنْ يُدَاوِمَ عَلَى عِبَادَةِ رَبِّهِ إِلَى أَنْ يَأْتِيَهُ الْمَوْتُ (الْيَقِينُ)؛ وَذَلِكَ يَشْرَحُ الصَّدْرَ (السَّعْدِيُّ).",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -95,18 +151,41 @@
       "claimId": "015-p01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من القنوط من رحمة الله",
+          "after": "التَّحْذِيرُ مِنَ الْقُنُوطِ مِنْ رَحْمَةِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "قال إبراهيم: إنما ييأس من رحمة الله المنحرفون عن صراطه المستقيم.",
+          "after": "قَالَ إِبْرَاهِيمُ: إِنَّمَا يَيْأَسُ مِنْ رَحْمَةِ اللَّهِ الْمُنْحَرِفُونَ عَنْ صِرَاطِهِ الْمُسْتَقِيمِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "015-p02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -121,6 +200,28 @@
           "before": "The Messenger ﷺ is forbidden to cast longing eyes on the enjoyment given to some kinds of disbelievers or to grieve over them, and is commanded to be humble towards the believers.",
           "after": "The Messenger ﷺ is prohibited from casting longing eyes on the enjoyment given to some kinds of disbelievers or grieving over them, and is commanded to be humble towards the believers.",
           "note": "نُهي → 'prohibited' (glossary §5)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن مد العين إلى متاع الكفار",
+          "after": "النَّهْيُ عَنْ مَدِّ الْعَيْنِ إِلَى مَتَاعِ الْكُفَّارِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي الرسول ﷺ أن يمد عينيه إلى ما مُتّع به أصناف من الكفار، وأن يحزن عليهم، وأُمر بالتواضع للمؤمنين.",
+          "after": "نُهِيَ الرَّسُولُ ﷺ أَنْ يَمُدَّ عَيْنَيْهِ إِلَى مَا مُتِّعَ بِهِ أَصْنَافٌ مِنَ الْكُفَّارِ، وَأَنْ يَحْزَنَ عَلَيْهِمْ، وَأُمِرَ بِالتَّوَاضُعِ لِلْمُؤْمِنِينَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

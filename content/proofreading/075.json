@@ -15,18 +15,30 @@
       "claimId": "075-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة القيامة سورة مكية. تقسم بيوم القيامة وبالنفس اللوامة، وترد على منكري البعث، وتصف أهوال ذلك اليوم، وأن الإنسان شاهد على نفسه، وحب العاجلة وترك الآخرة، وحال الاحتضار، وأن الإنسان لا يُترك مهملًا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْقِيَامَةِ سُورَةٌ مَكِّيَّةٌ. تُقْسِمُ بِيَوْمِ الْقِيَامَةِ وَبِالنَّفْسِ اللَّوَّامَةِ، وَتَرُدُّ عَلَى مُنْكِرِي الْبَعْثِ، وَتَصِفُ أَهْوَالَ ذَلِكَ الْيَوْمِ، وَأَنَّ الْإِنْسَانَ شَاهِدٌ عَلَى نَفْسِهِ، وَحُبَّ الْعَاجِلَةِ وَتَرْكَ الْآخِرَةِ، وَحَالَ الِاحْتِضَارِ، وَأَنَّ الْإِنْسَانَ لَا يُتْرَكُ مُهْمَلًا. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "075-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -53,6 +65,28 @@
           "before": "Man is a witness against himself: his limbs testify against him about what he earned, and any excuses he brings will not help him. al-Sa'di: he is his own witness and reckoner.",
           "after": "Man is a witness against himself: his limbs testify against him about what he earned, and any excuses he brings will not help him. Al-Sa'di: he is his own witness and reckoner.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإنسان شاهد على نفسه",
+          "after": "الْإِنْسَانُ شَاهِدٌ عَلَى نَفْسِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإنسان شاهد على نفسه تشهد عليه جوارحه بما اكتسب، ولو جاء بالأعذار لم تنفعه، وقال السعدي: شاهد ومحاسب.",
+          "after": "الْإِنْسَانُ شَاهِدٌ عَلَى نَفْسِهِ تَشْهَدُ عَلَيْهِ جَوَارِحُهُ بِمَا اكْتَسَبَ، وَلَوْ جَاءَ بِالْأَعْذَارِ لَمْ تَنْفَعْهُ، وَقَالَ السَّعْدِيُّ: شَاهِدٌ وَمُحَاسِبٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -61,7 +95,7 @@
       "claimId": "075-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -87,6 +121,28 @@
           "before": "Man is not left neglected, without command, prohibition or reckoning. al-Sa'di: such a thought is false and unworthy of Allah's wisdom.",
           "after": "Man is not left neglected, without command, prohibition or reckoning. Al-Sa'di: such a thought is false and unworthy of Allah's wisdom.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإنسان لا يُترك سدى",
+          "after": "الْإِنْسَانُ لَا يُتْرَكُ سُدًى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا يُترك الإنسان مهملًا لا يؤمر ولا ينهى ولا يحاسب، وقال السعدي: هذا حسبان باطل لا يليق بحكمة الله.",
+          "after": "لَا يُتْرَكُ الْإِنْسَانُ مُهْمَلًا لَا يُؤْمَرُ وَلَا يُنْهَى وَلَا يُحَاسَبُ، وَقَالَ السَّعْدِيُّ: هَذَا حِسْبَانٌ بَاطِلٌ لَا يَلِيقُ بِحِكْمَةِ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -95,7 +151,7 @@
       "claimId": "075-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -123,6 +179,28 @@
           "before": "The deniers rejected resurrection because they love this hasty life and abandon the Hereafter, whose path is obeying Allah. al-Sa'di: this is what caused heedlessness and turning away from Allah's admonition.",
           "after": "The deniers rejected resurrection because they love this fleeting life and abandon the Hereafter, whose path is obeying Allah. Al-Sa'di: this is what caused heedlessness and turning away from Allah's admonition.",
           "note": "العاجلة rendered as in the overview and title (\"fleeting\"). Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من حب العاجلة وترك الآخرة",
+          "after": "التَّحْذِيرُ مِنْ حُبِّ الْعَاجِلَةِ وَتَرْكِ الْآخِرَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سبب تكذيب المكذبين بالبعث حبهم للدنيا العاجلة وتركهم الآخرة التي طريقها طاعة الله، وقال السعدي: هذا الذي أوجب لكم الغفلة والإعراض عن وعظ الله.",
+          "after": "سَبَبُ تَكْذِيبِ الْمُكَذِّبِينَ بِالْبَعْثِ حُبُّهُمْ لِلدُّنْيَا الْعَاجِلَةِ وَتَرْكُهُمُ الْآخِرَةَ الَّتِي طَرِيقُهَا طَاعَةُ اللَّهِ، وَقَالَ السَّعْدِيُّ: هَذَا الَّذِي أَوْجَبَ لَكُمُ الْغَفْلَةَ وَالْإِعْرَاضَ عَنْ وَعْظِ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -168,6 +246,28 @@
           "before": "The disbeliever neither believed nor prayed, but denied and turned away, then went to his family strutting in arrogance. al-Muyassar: he did not perform the obligatory prayers; al-Sa'di: he turned from command and prohibition without fearing his Lord.",
           "after": "The disbeliever neither believed nor prayed, but denied and turned away, then went to his family strutting in arrogance. Al-Muyassar: he did not perform the obligatory prayers; al-Sa'di: he turned from command and prohibition without fearing his Lord.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من التكذيب وترك الصلاة والكبر",
+          "after": "التَّحْذِيرُ مِنَ التَّكْذِيبِ وَتَرْكِ الصَّلَاةِ وَالْكِبْرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لم يصدّق الكافر ولم يصلّ، بل كذّب وأعرض، ثم رجع إلى أهله يختال متكبرًا، وقال الميسر: لم يؤدّ فرائض الصلاة، وقال السعدي: تولّى عن الأمر والنهي غير خائف من ربه.",
+          "after": "لَمْ يُصَدِّقِ الْكَافِرُ وَلَمْ يُصَلِّ، بَلْ كَذَّبَ وَأَعْرَضَ، ثُمَّ رَجَعَ إِلَى أَهْلِهِ يَخْتَالُ مُتَكَبِّرًا، وَقَالَ الْمُيَسَّرُ: لَمْ يُؤَدِّ فَرَائِضَ الصَّلَاةِ، وَقَالَ السَّعْدِيُّ: تَوَلَّى عَنِ الْأَمْرِ وَالنَّهْيِ غَيْرَ خَائِفٍ مِنْ رَبِّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -176,7 +276,7 @@
       "claimId": "075-p03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -203,6 +303,28 @@
           "before": "Man denies resurrection to keep on sinning without restraint. al-Sa'di: his denial is not for lack of evidence but because he wants to deny what lies ahead.",
           "after": "Man denies resurrection to keep on sinning without restraint. Al-Sa'di: his denial is not for lack of evidence but because he wants to deny what lies ahead.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من إنكار البعث للاستمرار في الفجور",
+          "after": "التَّحْذِيرُ مِنْ إِنْكَارِ الْبَعْثِ لِلِاسْتِمْرَارِ فِي الْفُجُورِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يريد الإنسان بإنكار البعث أن يستمر على فجوره دون رادع، وقال السعدي: ليس إنكاره قصورًا في الدليل وإنما قصده أن يكذب بما أمامه.",
+          "after": "يُرِيدُ الْإِنْسَانُ بِإِنْكَارِ الْبَعْثِ أَنْ يَسْتَمِرَّ عَلَى فُجُورِهِ دُونَ رَادِعٍ، وَقَالَ السَّعْدِيُّ: لَيْسَ إِنْكَارُهُ قُصُورًا فِي الدَّلِيلِ وَإِنَّمَا قَصْدُهُ أَنْ يُكَذِّبَ بِمَا أَمَامَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

@@ -15,7 +15,7 @@
       "claimId": "049-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -30,6 +30,17 @@
           "before": "Al-Hujurat is a Madinan Surah. It teaches believers proper conduct towards Allah and His Messenger ﷺ, verifying news brought by a wrongdoer, reconciling believers who fight, and the brotherhood of faith. It forbids mockery, fault-finding, offensive nicknames, suspicion, spying and backbiting, and makes clear that honour with Allah lies in mindfulness of Allah (taqwa). The selected teachings are not a complete list.",
           "after": "Al-Hujurat is a Madinan Surah. It teaches believers proper conduct towards Allah and His Messenger ﷺ, verifying news brought by a wrongdoer, reconciling believers who fight, and the brotherhood of faith. It prohibits mockery, fault-finding, offensive nicknames, suspicion, spying and backbiting, and makes clear that honour with Allah lies in mindfulness of Allah (taqwa). The selected teachings are not a complete list.",
           "note": "Arabic تنهى → \"prohibits\" (glossary §5)."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الحجرات سورة مدنية. تعلّم المؤمنين الأدب مع الله ورسوله ﷺ، والتثبت من خبر الفاسق، والإصلاح بين المؤمنين المتقاتلين، وأخوة الإيمان، وتنهى عن السخرية واللمز والتنابز بالألقاب وسوء الظن والتجسس والغيبة، وتبين أن الكرامة عند الله بالتقوى. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْحُجُرَاتِ سُورَةٌ مَدَنِيَّةٌ. تُعَلِّمُ الْمُؤْمِنِينَ الْأَدَبَ مَعَ اللَّهِ وَرَسُولِهِ ﷺ، وَالتَّثَبُّتَ مِنْ خَبَرِ الْفَاسِقِ، وَالْإِصْلَاحَ بَيْنَ الْمُؤْمِنِينَ الْمُتَقَاتِلِينَ، وَأُخُوَّةَ الْإِيمَانِ، وَتَنْهَى عَنِ السُّخْرِيَةِ وَاللَّمْزِ وَالتَّنَابُزِ بِالْأَلْقَابِ وَسُوءِ الظَّنِّ وَالتَّجَسُّسِ وَالْغِيبَةِ، وَتُبَيِّنُ أَنَّ الْكَرَامَةَ عِنْدَ اللَّهِ بِالتَّقْوَى. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -38,18 +49,41 @@
       "claimId": "049-c01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تقوى الله واتباع أمره",
+          "after": "تَقْوَى اللَّهِ وَاتِّبَاعُ أَمْرِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون بتقوى الله بامتثال أوامره واجتناب نواهيه، فهو سميع لأقوالهم عليم بأفعالهم.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ بِتَقْوَى اللَّهِ بِامْتِثَالِ أَوَامِرِهِ وَاجْتِنَابِ نَوَاهِيهِ، فَهُوَ سَمِيعٌ لِأَقْوَالِهِمْ عَلِيمٌ بِأَفْعَالِهِمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "049-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -87,6 +121,28 @@
           "before": "Mu'miniinta waxaa la faray in marka qof faasiq ahi war u keeno ay hubiyaan runtiisa ka hor intaanay rumaysan, si aanay dad aan dembi lahayn wax ugu gaysan oo kadib u qoomamayn. Al-Muyassar: iyo ka hor intaanay gudbin.",
           "after": "Mu'miniinta waxaa la faray in marka qof faasiq ahi war u keeno ay hubiyaan runtiisa ka hor intaanay rumaysan, si aanay dad aan dambi lahayn wax ugu gaysan oo kadib u qoomamayn. Al-Muyassar: iyo ka hor intaanay gudbin.",
           "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التثبت من الأخبار",
+          "after": "التَّثَبُّتُ مِنَ الْأَخْبَارِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون إذا جاءهم فاسق بخبر أن يتثبتوا من صحته قبل تصديقه، لئلا يصيبوا قومًا أبرياء فيندموا، وزاد الميسر: وقبل نقله.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ إِذَا جَاءَهُمْ فَاسِقٌ بِخَبَرٍ أَنْ يَتَثَبَّتُوا مِنْ صِحَّتِهِ قَبْلَ تَصْدِيقِهِ، لِئَلَّا يُصِيبُوا قَوْمًا أَبْرِيَاءَ فَيَنْدَمُوا، وَزَادَ الْمُيَسَّرُ: وَقَبْلَ نَقْلِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -95,29 +151,75 @@
       "claimId": "049-c03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإصلاح بين المؤمنين",
+          "after": "الْإِصْلَاحُ بَيْنَ الْمُؤْمِنِينَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون إذا اقتتلت طائفتان منهم أن يصلحوا بينهما بدعوتهما إلى حكم الله، فإن بغت إحداهما ففي الآية حكم آخر لم يُلخَّص هنا، فإذا رجعت إلى حكم الله أصلحوا بينهما بالعدل.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ إِذَا اقْتَتَلَتْ طَائِفَتَانِ مِنْهُمْ أَنْ يُصْلِحُوا بَيْنَهُمَا بِدَعْوَتِهِمَا إِلَى حُكْمِ اللَّهِ، فَإِنْ بَغَتْ إِحْدَاهُمَا فَفِي الْآيَةِ حُكْمٌ آخَرُ لَمْ يُلَخَّصْ هُنَا، فَإِذَا رَجَعَتْ إِلَى حُكْمِ اللَّهِ أَصْلَحُوا بَيْنَهُمَا بِالْعَدْلِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "049-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "العدل في الحكم",
+          "after": "الْعَدْلُ فِي الْحُكْمِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون بالعدل في حكمهم، والله يحب العادلين.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ بِالْعَدْلِ فِي حُكْمِهِمْ، وَاللَّهُ يُحِبُّ الْعَادِلِينَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "049-c05",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -143,6 +245,28 @@
           "before": "Believers are brothers in faith, and this brotherhood requires making peace between them. al-Sa'di: it requires loving for one's brother what one loves for oneself.",
           "after": "Believers are brothers in faith, and this brotherhood requires making peace between them. Al-Sa'di: it requires loving for one's brother what one loves for oneself.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المؤمنون إخوة",
+          "after": "الْمُؤْمِنُونَ إِخْوَةٌ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المؤمنون إخوة في الدين، وهذه الأخوة تقتضي الإصلاح بينهم، وقال السعدي: توجب أن يحب لأخيه ما يحب لنفسه.",
+          "after": "الْمُؤْمِنُونَ إِخْوَةٌ فِي الدِّينِ، وَهَذِهِ الْأُخُوَّةُ تَقْتَضِي الْإِصْلَاحَ بَيْنَهُمْ، وَقَالَ السَّعْدِيُّ: تُوجِبُ أَنْ يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -151,18 +275,41 @@
       "claimId": "049-c06",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الكرامة بالتقوى",
+          "after": "الْكَرَامَةُ بِالتَّقْوَى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "خُلق الناس جميعًا من أب واحد وأم واحدة، وجُعلوا شعوبًا وقبائل ليتعارفوا، وأكرمهم عند الله أتقاهم.",
+          "after": "خُلِقَ النَّاسُ جَمِيعًا مِنْ أَبٍ وَاحِدٍ وَأُمٍّ وَاحِدَةٍ، وَجُعِلُوا شُعُوبًا وَقَبَائِلَ لِيَتَعَارَفُوا، وَأَكْرَمُهُمْ عِنْدَ اللَّهِ أَتْقَاهُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "049-c07",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -178,6 +325,28 @@
           "before": "Toobadda dembiyada carrabka",
           "after": "Toobadda dambiyada carrabka",
           "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التوبة من آفات اللسان",
+          "after": "التَّوْبَةُ مِنْ آفَاتِ اللِّسَانِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من لم يتب من السخرية واللمز والتنابز فهو من الظالمين، والله تواب رحيم.",
+          "after": "مَنْ لَمْ يَتُبْ مِنَ السُّخْرِيَةِ وَاللَّمْزِ وَالتَّنَابُزِ فَهُوَ مِنَ الظَّالِمِينَ، وَاللَّهُ تَوَّابٌ رَحِيمٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -186,7 +355,7 @@
       "claimId": "049-c08",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -212,6 +381,28 @@
           "before": "Believers are taught to address the Prophet ﷺ with lowered voices, respect and gentleness. al-Mukhtasar: call him by his prophethood and messengership, not by his name.",
           "after": "Believers are taught to address the Prophet ﷺ with lowered voices, respect and gentleness. Al-Mukhtasar: call him by his prophethood and messengership, not by his name.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الأدب مع الرسول ﷺ",
+          "after": "الْأَدَبُ مَعَ الرَّسُولِ ﷺ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُدّب المؤمنون أن يخاطبوا النبي ﷺ بصوت منخفض وأدب ولين، وقال المختصر: ينادونه بالنبوة والرسالة لا باسمه.",
+          "after": "أُدِّبَ الْمُؤْمِنُونَ أَنْ يُخَاطِبُوا النَّبِيَّ ﷺ بِصَوْتٍ مُنْخَفِضٍ وَأَدَبٍ وَلِينٍ، وَقَالَ الْمُخْتَصَرُ: يُنَادُونَهُ بِالنُّبُوَّةِ وَالرِّسَالَةِ لَا بِاسْمِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -268,6 +459,28 @@
           "before": "Believers are forbidden from putting themselves before Allah and His Messenger in word or deed. al-Muyassar: this warns against innovating in the religion.",
           "after": "Believers are forbidden from putting themselves before Allah and His Messenger in word or deed. Al-Muyassar: this warns against innovating in the religion.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن التقدم على الله ورسوله",
+          "after": "النَّهْيُ عَنِ التَّقَدُّمِ عَلَى اللَّهِ وَرَسُولِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي المؤمنون عن أن يتقدموا على الله ورسوله بقول أو فعل، وقال الميسر: فيه تحذير من الابتداع في الدين.",
+          "after": "نُهِيَ الْمُؤْمِنُونَ عَنْ أَنْ يَتَقَدَّمُوا عَلَى اللَّهِ وَرَسُولِهِ بِقَوْلٍ أَوْ فِعْلٍ، وَقَالَ الْمُيَسَّرُ: فِيهِ تَحْذِيرٌ مِنَ الِابْتِدَاعِ فِي الدِّينِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -276,29 +489,75 @@
       "claimId": "049-p02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن رفع الصوت فوق صوت النبي ﷺ",
+          "after": "النَّهْيُ عَنْ رَفْعِ الصَّوْتِ فَوْقَ صَوْتِ النَّبِيِّ ﷺ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي المؤمنون عن أن تعلو أصواتهم على صوت النبي ﷺ عند مخاطبته، وعن مناداته بصوت عالٍ كما ينادي بعضهم بعضًا، خوفًا من أن يبطل ثواب أعمالهم دون أن يشعروا.",
+          "after": "نُهِيَ الْمُؤْمِنُونَ عَنْ أَنْ تَعْلُوَ أَصْوَاتُهُمْ عَلَى صَوْتِ النَّبِيِّ ﷺ عِنْدَ مُخَاطَبَتِهِ، وَعَنْ مُنَادَاتِهِ بِصَوْتٍ عَالٍ كَمَا يُنَادِي بَعْضُهُمْ بَعْضًا، خَوْفًا مِنْ أَنْ يَبْطُلَ ثَوَابُ أَعْمَالِهِمْ دُونَ أَنْ يَشْعُرُوا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "049-p03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن السخرية",
+          "after": "النَّهْيُ عَنِ السُّخْرِيَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي المؤمنون رجالًا ونساءً أن يسخر بعضهم من بعض، فعسى أن يكون المسخور منه خيرًا عند الله.",
+          "after": "نُهِيَ الْمُؤْمِنُونَ رِجَالًا وَنِسَاءً أَنْ يَسْخَرَ بَعْضُهُمْ مِنْ بَعْضٍ، فَعَسَى أَنْ يَكُونَ الْمَسْخُورُ مِنْهُ خَيْرًا عِنْدَ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "049-p04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -336,6 +595,28 @@
           "before": "Believers are forbidden from finding fault with one another and from calling one another by nicknames they dislike. al-Mukhtasar: your brothers are like yourselves.",
           "after": "Believers are forbidden from finding fault with one another and from calling one another by nicknames they dislike. Al-Mukhtasar: your brothers are like yourselves.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن اللمز والتنابز بالألقاب",
+          "after": "النَّهْيُ عَنِ اللَّمْزِ وَالتَّنَابُزِ بِالْأَلْقَابِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي المؤمنون عن أن يعيب بعضهم بعضًا وأن يتنادوا بالألقاب التي يكرهونها، وقال المختصر: فهم بمنزلة أنفسكم.",
+          "after": "نُهِيَ الْمُؤْمِنُونَ عَنْ أَنْ يَعِيبَ بَعْضُهُمْ بَعْضًا وَأَنْ يَتَنَادَوْا بِالْأَلْقَابِ الَّتِي يَكْرَهُونَهَا، وَقَالَ الْمُخْتَصَرُ: فَهُمْ بِمَنْزِلَةِ أَنْفُسِكُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -344,7 +625,7 @@
       "claimId": "049-p05",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -382,6 +663,28 @@
           "before": "Mu'miniinta waxaa la faray inay ka fogaadaan mala badan oo aan sabab lahayn, maadaama malaha qaarkiis dembi yahay. Al-Muyassar: malaha xun ee mu'miniinta.",
           "after": "Mu'miniinta waxaa la faray inay ka fogaadaan mala badan oo aan sabab lahayn, maadaama malaha qaarkiis dambi yahay. Al-Muyassar: malaha xun ee mu'miniinta.",
           "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن كثير من الظن",
+          "after": "النَّهْيُ عَنْ كَثِيرٍ مِنَ الظَّنِّ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون باجتناب كثير من الظن الذي لا سبب له، فإن بعض الظن إثم، وقال الميسر: ظن السوء بالمؤمنين.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ بِاجْتِنَابِ كَثِيرٍ مِنَ الظَّنِّ الَّذِي لَا سَبَبَ لَهُ، فَإِنَّ بَعْضَ الظَّنِّ إِثْمٌ، وَقَالَ الْمُيَسَّرُ: ظَنُّ السَّوْءِ بِالْمُؤْمِنِينَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -390,18 +693,41 @@
       "claimId": "049-p06",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن التجسس",
+          "after": "النَّهْيُ عَنِ التَّجَسُّسِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي المؤمنون عن تتبع عورات المسلمين.",
+          "after": "نُهِيَ الْمُؤْمِنُونَ عَنْ تَتَبُّعِ عَوْرَاتِ الْمُسْلِمِينَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "049-p07",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -416,6 +742,28 @@
           "before": "Believers are forbidden from mentioning their brother in his absence with what he dislikes. It is likened to eating his dead flesh, and they are commanded to detest it.",
           "after": "Believers are forbidden from mentioning their brother in his absence with what he dislikes. It is likened to eating his flesh when he is dead, and they are commanded to detest it.",
           "note": "\"eating his dead flesh\" is misleading; the likeness is eating the brother's flesh when he is dead."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن الغيبة",
+          "after": "النَّهْيُ عَنِ الْغِيبَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي المؤمنون عن ذكر أخيهم بما يكره في غيبته، وشُبّه ذلك بأكل لحمه ميتًا، وأُمروا أن يكرهوه.",
+          "after": "نُهِيَ الْمُؤْمِنُونَ عَنْ ذِكْرِ أَخِيهِمْ بِمَا يَكْرَهُ فِي غَيْبَتِهِ، وَشُبِّهَ ذَلِكَ بِأَكْلِ لَحْمِهِ مَيْتًا، وَأُمِرُوا أَنْ يَكْرَهُوهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -424,7 +772,7 @@
       "claimId": "049-p08",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -439,6 +787,28 @@
           "before": "Since all people share one origin, al-Mukhtasar draws the lesson that none should boast over another in lineage. al-Muyassar: there is no superiority in lineage.",
           "after": "Since all people share one origin, al-Mukhtasar draws the lesson that none should boast over another in lineage. Al-Muyassar: there is no superiority in lineage.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من التفاخر بالأنساب",
+          "after": "التَّحْذِيرُ مِنَ التَّفَاخُرِ بِالْأَنْسَابِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لما كان أصل الناس واحدًا، استنبط المختصر ألا يفخر بعضهم على بعض في النسب، وقال الميسر: لا تفاضل بينكم في النسب.",
+          "after": "لَمَّا كَانَ أَصْلُ النَّاسِ وَاحِدًا، اسْتَنْبَطَ الْمُخْتَصَرُ أَلَّا يَفْخَرَ بَعْضُهُمْ عَلَى بَعْضٍ فِي النَّسَبِ، وَقَالَ الْمُيَسَّرُ: لَا تَفَاضُلَ بَيْنَكُمْ فِي النَّسَبِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -447,7 +817,7 @@
       "claimId": "049-p09",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -484,6 +854,28 @@
           "before": "The Prophet ﷺ was commanded to answer the desert Arabs who claimed complete faith that they should only say they had entered Islam, since faith had not yet entered their hearts. al-Muyassar: the verse rebukes anyone who displays faith while his deeds testify otherwise.",
           "after": "The Prophet ﷺ was commanded to answer the desert Arabs who claimed complete faith that they should only say they had entered Islam, since faith had not yet entered their hearts. Al-Muyassar: the verse rebukes anyone who displays faith while his deeds testify otherwise.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من ادعاء ما لم يتحقق من الإيمان",
+          "after": "التَّحْذِيرُ مِنِ ادِّعَاءِ مَا لَمْ يَتَحَقَّقْ مِنَ الْإِيمَانِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يردّ على الأعراب الذين ادّعوا الإيمان الكامل بأن يقتصروا على القول بأنهم دخلوا في الإسلام، إذ لم يدخل الإيمان قلوبهم بعد، وقال الميسر: فيها زجر لمن يظهر الإيمان وأعماله تشهد بخلافه.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ أَنْ يَرُدَّ عَلَى الْأَعْرَابِ الَّذِينَ ادَّعَوُا الْإِيمَانَ الْكَامِلَ بِأَنْ يَقْتَصِرُوا عَلَى الْقَوْلِ بِأَنَّهُمْ دَخَلُوا فِي الْإِسْلَامِ، إِذْ لَمْ يَدْخُلِ الْإِيمَانُ قُلُوبَهُمْ بَعْدُ، وَقَالَ الْمُيَسَّرُ: فِيهَا زَجْرٌ لِمَنْ يُظْهِرُ الْإِيمَانَ وَأَعْمَالُهُ تَشْهَدُ بِخِلَافِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

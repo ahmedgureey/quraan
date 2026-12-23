@@ -42,6 +42,17 @@
           "before": "سورة الطلاق سورة مدنية. تبين حدود الله في الطلاق: وقته وإحصاء العدة، وألا تخرج المطلقة من بيتها في العدة، والإمساك بمعروف أو الفراق بمعروف مع إشهاد عدلين، والسكنى والنفقة، وتكرر أن التقوى سبب المخرج والرزق من حيث لا يخطر على البال. ولم تُلخّص تفاصيل الأحكام الفقهية؛ ويُرجع فيها إلى العلماء. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سورة الطلاق سورة مدنية. تبين حدود الله في الطلاق: وقته وإحصاء العدة، وألا تخرج المطلقة من بيتها في العدة، والإمساك بمعروف أو الفراق بمعروف مع إشهاد عدلين، والسكنى والنفقة. وتكرر أن التقوى سبب المخرج والرزق من حيث لا يخطر على البال. ولم تُلخّص تفاصيل الأحكام الفقهية؛ ويُرجع فيها إلى العلماء. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "note": "37-word sentence split."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الطلاق سورة مدنية. تبين حدود الله في الطلاق: وقته وإحصاء العدة، وألا تخرج المطلقة من بيتها في العدة، والإمساك بمعروف أو الفراق بمعروف مع إشهاد عدلين، والسكنى والنفقة. وتكرر أن التقوى سبب المخرج والرزق من حيث لا يخطر على البال. ولم تُلخّص تفاصيل الأحكام الفقهية؛ ويُرجع فيها إلى العلماء. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الطَّلَاقِ سُورَةٌ مَدَنِيَّةٌ. تُبَيِّنُ حُدُودَ اللَّهِ فِي الطَّلَاقِ: وَقْتَهُ وَإِحْصَاءَ الْعِدَّةِ، وَأَلَّا تَخْرُجَ الْمُطَلَّقَةُ مِنْ بَيْتِهَا فِي الْعِدَّةِ، وَالْإِمْسَاكَ بِمَعْرُوفٍ أَوِ الْفِرَاقَ بِمَعْرُوفٍ مَعَ إِشْهَادِ عَدْلَيْنِ، وَالسُّكْنَى وَالنَّفَقَةَ. وَتُكَرِّرُ أَنَّ التَّقْوَى سَبَبُ الْمَخْرَجِ وَالرِّزْقِ مِنْ حَيْثُ لَا يَخْطُرُ عَلَى الْبَالِ. وَلَمْ تُلَخَّصْ تَفَاصِيلُ الْأَحْكَامِ الْفِقْهِيَّةِ؛ وَيُرْجَعُ فِيهَا إِلَى الْعُلَمَاءِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -49,7 +60,7 @@
       "claimId": "065-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -75,6 +86,28 @@
           "before": "The Prophet ﷺ and the believers are commanded, when they intend divorce, to divorce at the proper time for the waiting period, to count the period and to be mindful of Allah. al-Sa'di: do not rush to divorce as soon as a cause appears, without regard to Allah's command.",
           "after": "The Prophet ﷺ and the believers are commanded, when they intend divorce, to divorce at the proper time for the waiting period, to count the period and to be mindful of Allah. Al-Sa'di: do not rush to divorce as soon as a cause appears, without regard to Allah's command.",
           "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الطلاق للعدة وإحصاؤها",
+          "after": "الطَّلَاقُ لِلْعِدَّةِ وَإِحْصَاؤُهَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ والمؤمنون إذا أرادوا الطلاق أن يطلقوا لعدة النساء، ويحصوا العدة، ويتقوا الله، وقال السعدي: ولا تبادروا بالطلاق من حين يوجد سببه من غير مراعاة لأمر الله.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ وَالْمُؤْمِنُونَ إِذَا أَرَادُوا الطَّلَاقَ أَنْ يُطَلِّقُوا لِعِدَّةِ النِّسَاءِ، وَيُحْصُوا الْعِدَّةَ، وَيَتَّقُوا اللَّهَ، وَقَالَ السَّعْدِيُّ: وَلَا تُبَادِرُوا بِالطَّلَاقِ مِنْ حِينِ يُوجَدُ سَبَبُهُ مِنْ غَيْرِ مُرَاعَاةٍ لِأَمْرِ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -82,7 +115,7 @@
       "claimId": "065-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -109,6 +142,28 @@
           "before": "As the waiting period nears its end, they are commanded to retain honourably or part honourably, giving the woman her rights, to call two just witnesses, and the witnesses to testify for Allah's sake. al-Sa'di: retaining must not be to harm or confine her.",
           "after": "As the waiting period nears its end, they are commanded to retain honourably or part honourably, giving the woman her rights, to call two just witnesses, and the witnesses to testify for Allah's sake. Al-Sa'di: retaining must not be to harm or confine her.",
           "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإمساك بمعروف أو الفراق بمعروف مع الإشهاد",
+          "after": "الْإِمْسَاكُ بِمَعْرُوفٍ أَوِ الْفِرَاقُ بِمَعْرُوفٍ مَعَ الْإِشْهَادِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إذا قاربت العدة الانقضاء أُمروا بالإمساك بمعروف أو الفراق بمعروف مع إعطاء الحقوق، وإشهاد ذوي عدل، وإقامة الشهادة لله، وقال السعدي: لا على وجه الضرار وإرادة الشر والحبس.",
+          "after": "إِذَا قَارَبَتِ الْعِدَّةُ الِانْقِضَاءَ أُمِرُوا بِالْإِمْسَاكِ بِمَعْرُوفٍ أَوِ الْفِرَاقِ بِمَعْرُوفٍ مَعَ إِعْطَاءِ الْحُقُوقِ، وَإِشْهَادِ ذَوَيْ عَدْلٍ، وَإِقَامَةِ الشَّهَادَةِ لِلَّهِ، وَقَالَ السَّعْدِيُّ: لَا عَلَى وَجْهِ الضِّرَارِ وَإِرَادَةِ الشَّرِّ وَالْحَبْسِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -116,7 +171,7 @@
       "claimId": "065-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -142,6 +197,28 @@
           "before": "Husbands are commanded to house divorced women where they live, according to their means, to maintain those who are pregnant until they give birth, and to pay those who nurse. Let each spend according to what Allah gave him; Allah does not require of anyone more than He has given him.",
           "after": "Husbands are commanded to house divorced women according to their means, to maintain those who are pregnant until they give birth, and to pay those who nurse. Let each spend according to what Allah gave him; Allah does not require of anyone more than He has given him.",
           "note": "'where they live' is not in the Arabic (only من وجدهم, according to their means); removed so the English matches the Arabic."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "السكنى والنفقة للمطلقة بحسب الوسع",
+          "after": "السُّكْنَى وَالنَّفَقَةُ لِلْمُطَلَّقَةِ بِحَسَبِ الْوُسْعِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الأزواج بإسكان المطلقات من وجدهم، والإنفاق على الحوامل حتى يضعن، وإعطاء المرضعات أجورهن، ولينفق كل بحسب ما أعطاه الله، فالله لا يكلف أحدًا فوق ما أعطاه.",
+          "after": "أُمِرَ الْأَزْوَاجُ بِإِسْكَانِ الْمُطَلَّقَاتِ مِنْ وُجْدِهِمْ، وَالْإِنْفَاقِ عَلَى الْحَوَامِلِ حَتَّى يَضَعْنَ، وَإِعْطَاءِ الْمُرْضِعَاتِ أُجُورَهُنَّ، وَلْيُنْفِقْ كُلٌّ بِحَسَبِ مَا أَعْطَاهُ اللَّهُ، فَاللَّهُ لَا يُكَلِّفُ أَحَدًا فَوْقَ مَا أَعْطَاهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -189,6 +266,28 @@
           "before": "Allah gives whoever fears Him, obeying His commands and avoiding what He forbids, a way out of every hardship, and brings him provision from sources he never imagined; Allah suffices whoever depends on Him in his affairs. al-Mukhtasar: hardship and ease each have a measure; neither lasts.",
           "after": "Allah gives whoever fears Him, obeying His commands and avoiding what He forbids, a way out of every hardship, and brings him provision from sources he never imagined. Allah suffices whoever depends on Him in his affairs. Al-Mukhtasar: hardship and ease each have a measure; neither lasts.",
           "note": "Long sentence split. Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التقوى سبب المخرج والرزق",
+          "after": "التَّقْوَى سَبَبُ الْمَخْرَجِ وَالرِّزْقِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من خاف الله فامتثل أمره واجتنب نهيه جعل الله له مخرجًا من كل ضيق، وساق إليه الرزق من حيث لا يخطر على باله، ومن اعتمد على الله في أموره فهو كافيه. وقال المختصر: للشدة قدر وللرخاء قدر فلا يدوم أحدهما.",
+          "after": "مَنْ خَافَ اللَّهَ فَامْتَثَلَ أَمْرَهُ وَاجْتَنَبَ نَهْيَهُ جَعَلَ اللَّهُ لَهُ مَخْرَجًا مِنْ كُلِّ ضِيقٍ، وَسَاقَ إِلَيْهِ الرِّزْقَ مِنْ حَيْثُ لَا يَخْطُرُ عَلَى بَالِهِ، وَمَنِ اعْتَمَدَ عَلَى اللَّهِ فِي أُمُورِهِ فَهُوَ كَافِيهِ. وَقَالَ الْمُخْتَصَرُ: لِلشِّدَّةِ قَدْرٌ وَلِلرَّخَاءِ قَدْرٌ فَلَا يَدُومُ أَحَدُهُمَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -196,7 +295,7 @@
       "claimId": "065-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -222,6 +321,28 @@
           "before": "It is prohibited to expel divorced women from the homes they live in until their waiting period ends, nor should they leave, unless they commit an evident shameful deed.",
           "after": "It is prohibited to expel divorced women from the homes they live in until their waiting period ends, and they may not leave of their own accord, unless they commit an evident shameful deed.",
           "note": "The Arabic places leaving under the same prohibition (ولا يخرجن بأنفسهن); 'nor should they leave' weakened it and dropped 'of their own accord'."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن إخراج المطلقات من بيوتهن في العدة",
+          "after": "النَّهْيُ عَنْ إِخْرَاجِ الْمُطَلَّقَاتِ مِنْ بُيُوتِهِنَّ فِي الْعِدَّةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي عن إخراج المطلقات من البيوت التي يسكنّها حتى تنقضي عدتهن، ولا يخرجن بأنفسهن، إلا إذا فعلن فعلة منكرة ظاهرة.",
+          "after": "نُهِيَ عَنْ إِخْرَاجِ الْمُطَلَّقَاتِ مِنَ الْبُيُوتِ الَّتِي يَسْكُنَّهَا حَتَّى تَنْقَضِيَ عِدَّتُهُنَّ، وَلَا يَخْرُجْنَ بِأَنْفُسِهِنَّ، إِلَّا إِذَا فَعَلْنَ فَعْلَةً مُنْكَرَةً ظَاهِرَةً.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -229,7 +350,7 @@
       "claimId": "065-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -255,6 +376,28 @@
           "before": "Husbands are prohibited from harming divorced women in housing and maintenance in order to constrain them. al-Sa'di: by word or deed, so that they tire and leave before the period ends.",
           "after": "Husbands are prohibited from harming divorced women in housing and maintenance in order to constrain them. Al-Sa'di: by word or deed, so that they tire and leave before the period ends.",
           "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن مضارة المطلقات للتضييق عليهن",
+          "after": "النَّهْيُ عَنْ مُضَارَّةِ الْمُطَلَّقَاتِ لِلتَّضْيِيقِ عَلَيْهِنَّ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي الأزواج عن مضارة المطلقات في السكنى والنفقة للتضييق عليهن، وقال السعدي: بالقول أو الفعل لأجل أن يمللن فيخرجن قبل تمام العدة.",
+          "after": "نُهِيَ الْأَزْوَاجُ عَنْ مُضَارَّةِ الْمُطَلَّقَاتِ فِي السُّكْنَى وَالنَّفَقَةِ لِلتَّضْيِيقِ عَلَيْهِنَّ، وَقَالَ السَّعْدِيُّ: بِالْقَوْلِ أَوِ الْفِعْلِ لِأَجْلِ أَنْ يَمْلَلْنَ فَيَخْرُجْنَ قَبْلَ تَمَامِ الْعِدَّةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -299,6 +442,28 @@
           "before": "These rulings are the limits Allah has set for His servants; whoever oversteps them wrongs himself and exposes himself to ruin. al-Mukhtasar and al-Muyassar: the divorcing husband does not know — Allah may bring about after the divorce something he did not expect, so that he takes her back.",
           "after": "These rulings are the limits Allah has set for His servants; whoever oversteps them wrongs himself and exposes himself to ruin. Al-Mukhtasar and al-Muyassar: the divorcing husband does not know — Allah may bring about after the divorce something he did not expect, so that he takes her back.",
           "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من تعدي حدود الله",
+          "after": "التَّحْذِيرُ مِنْ تَعَدِّي حُدُودِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "هذه الأحكام حدود الله التي حدّها لعباده، ومن تجاوزها فقد ظلم نفسه وأوردها موارد الهلاك، وقال المختصر والميسر: والمطلِّق لا يدري، فقد يقدّر الله بعد الطلاق ما لا يتوقعه فيراجع زوجته.",
+          "after": "هَذِهِ الْأَحْكَامُ حُدُودُ اللَّهِ الَّتِي حَدَّهَا لِعِبَادِهِ، وَمَنْ تَجَاوَزَهَا فَقَدْ ظَلَمَ نَفْسَهُ وَأَوْرَدَهَا مَوَارِدَ الْهَلَاكِ، وَقَالَ الْمُخْتَصَرُ وَالْمُيَسَّرُ: وَالْمُطَلِّقُ لَا يَدْرِي، فَقَدْ يُقَدِّرُ اللَّهُ بَعْدَ الطَّلَاقِ مَا لَا يَتَوَقَّعُهُ فَيُرَاجِعُ زَوْجَتَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     }

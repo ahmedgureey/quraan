@@ -42,6 +42,17 @@
           "before": "سورة يونس سورة مكية. تقرر صدق القرآن وأن الله وحده الخالق المدبر، وتردّ شبهات المشركين في الوحي والبعث والشفاعة، وتصف حال الإنسان يدعو الله في الضر وينساه بعد كشفه، وسرعة زوال الدنيا، وتقص خبر نوح وموسى وفرعون، وقوم يونس الذين نفعهم إيمانهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سورة يونس سورة مكية. تقرر صدق القرآن وأن الله وحده الخالق المدبر، وتردّ شبهات المشركين في الوحي والبعث والشفاعة، وتصف حال الإنسان حين يدعو الله في الضر ثم ينساه بعد كشفه، وسرعة زوال الدنيا، وتقص خبر نوح وموسى وفرعون، وقوم يونس الذين نفعهم إيمانهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "note": "حال الإنسان يدعو read as an unlinked clause; added حين / ثم."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة يونس سورة مكية. تقرر صدق القرآن وأن الله وحده الخالق المدبر، وتردّ شبهات المشركين في الوحي والبعث والشفاعة، وتصف حال الإنسان حين يدعو الله في الضر ثم ينساه بعد كشفه، وسرعة زوال الدنيا، وتقص خبر نوح وموسى وفرعون، وقوم يونس الذين نفعهم إيمانهم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ يُونُسَ سُورَةٌ مَكِّيَّةٌ. تُقَرِّرُ صِدْقَ الْقُرْآنِ وَأَنَّ اللَّهَ وَحْدَهُ الْخَالِقُ الْمُدَبِّرُ، وَتَرُدُّ شُبُهَاتِ الْمُشْرِكِينَ فِي الْوَحْيِ وَالْبَعْثِ وَالشَّفَاعَةِ، وَتَصِفُ حَالَ الْإِنْسَانِ حِينَ يَدْعُو اللَّهَ فِي الضُّرِّ ثُمَّ يَنْسَاهُ بَعْدَ كَشْفِهِ، وَسُرْعَةَ زَوَالِ الدُّنْيَا، وَتَقُصُّ خَبَرَ نُوحٍ وَمُوسَى وَفِرْعَوْنَ، وَقَوْمِ يُونُسَ الَّذِينَ نَفَعَهُمْ إِيمَانُهُمْ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -50,7 +61,7 @@
       "claimId": "010-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -77,6 +88,28 @@
           "before": "Allah, who brought the heavens and the earth into being and governs the affairs of the universe, is the One truly worthy of your worship; no one intercedes with Him except after He permits — so worship Him alone and take heed.",
           "after": "Allah, who brought the heavens and the earth into being and governs the affairs of the universe, is the One truly worthy of your worship; no one intercedes with Him except after He permits. So worship Him alone and take heed.",
           "note": "Long sentence split at the dash."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "عبادة الله وحده الخالق المدبر",
+          "after": "عِبَادَةُ اللَّهِ وَحْدَهُ الْخَالِقِ الْمُدَبِّرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إن معبودكم بحق هو الله الذي أوجد السماوات والأرض ويدبر شؤون الكون، ولا يشفع أحد عنده إلا بعد أن يأذن له، فأفردوه بالعبادة واتعظوا.",
+          "after": "إِنَّ مَعْبُودَكُمْ بِحَقٍّ هُوَ اللَّهُ الَّذِي أَوْجَدَ السَّمَاوَاتِ وَالْأَرْضَ وَيُدَبِّرُ شُؤُونَ الْكَوْنِ، وَلَا يَشْفَعُ أَحَدٌ عِنْدَهُ إِلَّا بَعْدَ أَنْ يَأْذَنَ لَهُ، فَأَفْرِدُوهُ بِالْعِبَادَةِ وَاتَّعِظُوا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -85,51 +118,143 @@
       "claimId": "010-c02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الاستخلاف في الأرض ابتلاء للعمل",
+          "after": "الِاسْتِخْلَافُ فِي الْأَرْضِ ابْتِلَاءٌ لِلْعَمَلِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جعل الله الناس خلائف في الأرض بعد الأمم المهلكة لينظر كيف يعملون خيرًا أو شرًا فيجازيهم.",
+          "after": "جَعَلَ اللَّهُ النَّاسَ خَلَائِفَ فِي الْأَرْضِ بَعْدَ الْأُمَمِ الْمُهْلَكَةِ لِيَنْظُرَ كَيْفَ يَعْمَلُونَ خَيْرًا أَوْ شَرًّا فَيُجَازِيَهُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "010-c03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الفرح بفضل الله ورحمته: القرآن موعظة وشفاء وهدى",
+          "after": "الْفَرَحُ بِفَضْلِ اللَّهِ وَرَحْمَتِهِ: الْقُرْآنُ مَوْعِظَةٌ وَشِفَاءٌ وَهُدًى",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "القرآن موعظة، وشفاء لأمراض القلوب، وهدى ورحمة للمؤمنين، وأُمر الرسول ﷺ أن يدعو الناس إلى الفرح بفضل الله ورحمته، فذلك خير من متاع الدنيا الذي يجمعونه.",
+          "after": "الْقُرْآنُ مَوْعِظَةٌ، وَشِفَاءٌ لِأَمْرَاضِ الْقُلُوبِ، وَهُدًى وَرَحْمَةٌ لِلْمُؤْمِنِينَ، وَأُمِرَ الرَّسُولُ ﷺ أَنْ يَدْعُوَ النَّاسَ إِلَى الْفَرَحِ بِفَضْلِ اللَّهِ وَرَحْمَتِهِ، فَذَلِكَ خَيْرٌ مِنْ مَتَاعِ الدُّنْيَا الَّذِي يَجْمَعُونَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "010-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أولياء الله هم المؤمنون المتقون",
+          "after": "أَوْلِيَاءُ اللَّهِ هُمُ الْمُؤْمِنُونَ الْمُتَّقُونَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أولياء الله لا يلحقهم خوف ولا حزن، وهم الذين صدّقوا واتقوا الله بامتثال أوامره واجتناب نواهيه.",
+          "after": "أَوْلِيَاءُ اللَّهِ لَا يَلْحَقُهُمْ خَوْفٌ وَلَا حُزْنٌ، وَهُمُ الَّذِينَ صَدَّقُوا وَاتَّقَوُا اللَّهَ بِامْتِثَالِ أَوَامِرِهِ وَاجْتِنَابِ نَوَاهِيهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "010-c05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا إكراه على الإيمان",
+          "after": "لَا إِكْرَاهَ عَلَى الْإِيمَانِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لو أراد الله لآمن أهل الأرض جميعًا، وليس في قدرة الرسول ﷺ أن يُجبر الناس على الإيمان.",
+          "after": "لَوْ أَرَادَ اللَّهُ لَآمَنَ أَهْلُ الْأَرْضِ جَمِيعًا، وَلَيْسَ فِي قُدْرَةِ الرَّسُولِ ﷺ أَنْ يُجْبِرَ النَّاسَ عَلَى الْإِيمَانِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "010-c06",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -144,6 +269,28 @@
           "before": "Rasuulka ﷺ waxaa la faray inuu ku toosnaado diinta Islaamka isagoo ka leexday wax kasta oo kale; al-Muyassar wuxuu sheegay in amarkani u socdo ummadda oo dhan.",
           "after": "Rasuulka ﷺ waxaa la faray inuu ku toosnaado diinta Islaamka isagoo ka leexanaya wax kasta oo kale; al-Muyassar wuxuu sheegay in amarkani u socdo ummadda oo dhan.",
           "note": "'ka leexday' (past) → 'ka leexanaya' (ongoing state, حنيفًا)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إقامة الوجه للدين حنيفًا",
+          "after": "إِقَامَةُ الْوَجْهِ لِلدِّينِ حَنِيفًا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الرسول ﷺ أن يقيم وجهه للدين حنيفًا مستقيمًا عليه، وفي الميسر أن الخطاب للأمة كلها.",
+          "after": "أُمِرَ الرَّسُولُ ﷺ أَنْ يُقِيمَ وَجْهَهُ لِلدِّينِ حَنِيفًا مُسْتَقِيمًا عَلَيْهِ، وَفِي الْمُيَسَّرِ أَنَّ الْخِطَابَ لِلْأُمَّةِ كُلِّهَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -152,7 +299,7 @@
       "claimId": "010-c07",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -167,6 +314,28 @@
           "before": "The Messenger ﷺ is commanded to follow and act on what is revealed to him, and to be patient in obedience, in avoiding sin and with people's harm, until Allah judges.",
           "after": "The Messenger ﷺ is commanded to follow and act on what is revealed to him, and to be patient in obedience, in avoiding sin and in bearing people's harm, until Allah judges.",
           "note": "'patient ... with people's harm' → 'in bearing people's harm' (الصبر على أذى الناس)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "اتباع الوحي والصبر",
+          "after": "اتِّبَاعُ الْوَحْيِ وَالصَّبْرُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الرسول ﷺ باتباع الوحي والعمل به، والصبر على الطاعة وعن المعصية وعلى أذى الناس، حتى يحكم الله.",
+          "after": "أُمِرَ الرَّسُولُ ﷺ بِاتِّبَاعِ الْوَحْيِ وَالْعَمَلِ بِهِ، وَالصَّبْرِ عَلَى الطَّاعَةِ وَعَنِ الْمَعْصِيَةِ وَعَلَى أَذَى النَّاسِ، حَتَّى يَحْكُمَ اللَّهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -190,6 +359,28 @@
           "before": "إذا مسّ الإنسان الضر دعا الله في كل أحواله، فلما كشفه مضى كأن لم يدعه، وفي هذا تحذير من الجحود.",
           "after": "إذا مسّ الإنسان الضر دعا الله في كل أحواله، فلما كشفه الله عنه مضى كأن لم يدعه، وفي هذا تحذير من الجحود.",
           "note": "فلما كشفه made the person the one who removed the harm; the remover is Allah (فلما كشفه الله عنه), as so/en already say."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من نسيان الله بعد كشف الضر",
+          "after": "التَّحْذِيرُ مِنْ نِسْيَانِ اللَّهِ بَعْدَ كَشْفِ الضُّرِّ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إذا مسّ الإنسان الضر دعا الله في كل أحواله، فلما كشفه الله عنه مضى كأن لم يدعه، وفي هذا تحذير من الجحود.",
+          "after": "إِذَا مَسَّ الْإِنْسَانَ الضُّرُّ دَعَا اللَّهَ فِي كُلِّ أَحْوَالِهِ، فَلَمَّا كَشَفَهُ اللَّهُ عَنْهُ مَضَى كَأَنْ لَمْ يَدْعُهُ، وَفِي هَذَا تَحْذِيرٌ مِنَ الْجُحُودِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -198,7 +389,7 @@
       "claimId": "010-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -225,6 +416,28 @@
           "before": "Kadib markii Alle badbaadiyo, waxay dhulka fasaad ku sameeyaan dulmi iyo xadgudub; dadka waxaa loo sheegay in cawaaqibta xadgudubkoodu iyaga keligood ku soo noqonayso.",
           "after": "Kadib markii Alle iyaga badbaadiyo, waxay dhulka fasaad ku sameeyaan dulmi iyo xadgudub; dadka waxaa loo sheegay in cawaaqibta xadgudubkoodu iyaga keligood ku soo noqonayso.",
           "note": "'badbaadiyo' had no object; added 'iyaga' (ينجيهم)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من البغي فإنه على أنفسكم",
+          "after": "التَّحْذِيرُ مِنَ الْبَغْيِ فَإِنَّهُ عَلَى أَنْفُسِكُمْ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بعد أن ينجيهم الله يفسدون في الأرض ظلمًا وعدوانًا، فقيل للناس: إن عاقبة عدوانكم راجعة عليكم وحدكم.",
+          "after": "بَعْدَ أَنْ يُنَجِّيَهُمُ اللَّهُ يُفْسِدُونَ فِي الْأَرْضِ ظُلْمًا وَعُدْوَانًا، فَقِيلَ لِلنَّاسِ: إِنَّ عَاقِبَةَ عُدْوَانِكُمْ رَاجِعَةٌ عَلَيْكُمْ وَحْدَكُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -233,7 +446,7 @@
       "claimId": "010-p03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -260,6 +473,28 @@
           "before": "The life of this world is like plants brought out by rain that flourish, then Allah's command comes upon them suddenly and they become a reaped field — so it passes away.",
           "after": "The life of this world is like plants brought out by rain that flourish, then Allah's command comes upon them suddenly and they become a reaped field. In the same way, it passes away.",
           "note": "Dash replaced by a sentence (فهكذا تزول)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاغترار بالدنيا الزائلة",
+          "after": "التَّحْذِيرُ مِنَ الِاغْتِرَارِ بِالدُّنْيَا الزَّائِلَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "مثل الحياة الدنيا كنبات أخرجه المطر فازدان، ثم أتاه أمر الله فجأة فصار حصيدًا، فهكذا تزول.",
+          "after": "مَثَلُ الْحَيَاةِ الدُّنْيَا كَنَبَاتٍ أَخْرَجَهُ الْمَطَرُ فَازْدَانَ، ثُمَّ أَتَاهُ أَمْرُ اللَّهِ فَجْأَةً فَصَارَ حَصِيدًا، فَهَكَذَا تَزُولُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -268,18 +503,41 @@
       "claimId": "010-p04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من اتباع الظن",
+          "after": "التَّحْذِيرُ مِنِ اتِّبَاعِ الظَّنِّ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أكثر المشركين لا يتبعون إلا ظنًا، والظن لا يقوم مقام العلم بالحق ولا ينفع شيئًا.",
+          "after": "أَكْثَرُ الْمُشْرِكِينَ لَا يَتَّبِعُونَ إِلَّا ظَنًّا، وَالظَّنُّ لَا يَقُومُ مَقَامَ الْعِلْمِ بِالْحَقِّ وَلَا يَنْفَعُ شَيْئًا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "010-p05",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -294,6 +552,28 @@
           "before": "Alle wuxuu canaantay kuwa risiqiisa qaar xarrima qaarna xalaaleeya hawadooda; taasi waa been Alle loo nisbeeyo.",
           "after": "Alle wuxuu canaantay kuwa risiqiisa qaar xarrima qaarna xalaaleeya iyagoo hawadooda raacaya; taasi waa been Alle loo nisbeeyo.",
           "note": "'hawadooda' hung without a verb; بهواه = following their own desire."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من التحليل والتحريم بغير إذن الله",
+          "after": "التَّحْذِيرُ مِنَ التَّحْلِيلِ وَالتَّحْرِيمِ بِغَيْرِ إِذْنِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أنكر الله على من حرّم بعض رزقه وأحلّ بعضه بهواه، وذلك افتراء على الله.",
+          "after": "أَنْكَرَ اللَّهُ عَلَى مَنْ حَرَّمَ بَعْضَ رِزْقِهِ وَأَحَلَّ بَعْضَهُ بِهَوَاهُ، وَذَلِكَ افْتِرَاءٌ عَلَى اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -302,7 +582,7 @@
       "claimId": "010-p06",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -317,6 +597,28 @@
           "before": "The Messenger ﷺ is forbidden to be among those who associate partners with Allah or to call on anything besides Allah that can neither benefit nor harm him; according to al-Muyassar, this is addressed to the whole community.",
           "after": "The Messenger ﷺ is prohibited from being among those who associate partners with Allah or calling on anything besides Allah that can neither benefit nor harm him; according to al-Muyassar, this is addressed to the whole community.",
           "note": "نُهي → 'prohibited' (glossary §5)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن دعاء غير الله",
+          "after": "النَّهْيُ عَنْ دُعَاءِ غَيْرِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي الرسول ﷺ أن يكون من المشركين أو يدعو سوى الله ممن لا يجلب له نفعًا ولا يدفع عنه ضرًّا، وفي الميسر أن الخطاب للأمة كلها.",
+          "after": "نُهِيَ الرَّسُولُ ﷺ أَنْ يَكُونَ مِنَ الْمُشْرِكِينَ أَوْ يَدْعُوَ سِوَى اللَّهِ مِمَّنْ لَا يَجْلِبُ لَهُ نَفْعًا وَلَا يَدْفَعُ عَنْهُ ضَرًّا، وَفِي الْمُيَسَّرِ أَنَّ الْخِطَابَ لِلْأُمَّةِ كُلِّهَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

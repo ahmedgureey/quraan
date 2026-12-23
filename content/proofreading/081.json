@@ -15,18 +15,30 @@
       "claimId": "081-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة التكوير سورة مكية. تصف أهوال يوم القيامة من تكوير الشمس وانكدار النجوم وتسيير الجبال وتسجير البحار، وسؤال الطفلة المدفونة حية، وأن كل نفس تعلم ما قدمت، وتقرر أن القرآن قول رسول كريم، وأنه موعظة لمن شاء أن يستقيم. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ التَّكْوِيرِ سُورَةٌ مَكِّيَّةٌ. تَصِفُ أَهْوَالَ يَوْمِ الْقِيَامَةِ مِنْ تَكْوِيرِ الشَّمْسِ وَانْكِدَارِ النُّجُومِ وَتَسْيِيرِ الْجِبَالِ وَتَسْجِيرِ الْبِحَارِ، وَسُؤَالَ الطِّفْلَةِ الْمَدْفُونَةِ حَيَّةً، وَأَنَّ كُلَّ نَفْسٍ تَعْلَمُ مَا قَدَّمَتْ، وَتُقَرِّرُ أَنَّ الْقُرْآنَ قَوْلُ رَسُولٍ كَرِيمٍ، وَأَنَّهُ مَوْعِظَةٌ لِمَنْ شَاءَ أَنْ يَسْتَقِيمَ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "081-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -53,6 +65,28 @@
           "before": "The Quran is a reminder and admonition for jinn and humans, for whoever wishes to keep to the path of truth. al-Sa'di: through it they remember their Lord and His commands and prohibitions.",
           "after": "The Quran is a reminder and admonition for jinn and humans, for whoever wishes to keep to the path of truth. Al-Sa'di: through it they remember their Lord and His commands and prohibitions.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "القرآن موعظة لمن أراد الاستقامة",
+          "after": "الْقُرْآنُ مَوْعِظَةٌ لِمَنْ أَرَادَ الِاسْتِقَامَةَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "القرآن تذكير وموعظة للجن والإنس، لمن شاء منهم أن يستقيم على طريق الحق، وقال السعدي: يتذكرون به ربهم والأوامر والنواهي.",
+          "after": "الْقُرْآنُ تَذْكِيرٌ وَمَوْعِظَةٌ لِلْجِنِّ وَالْإِنْسِ، لِمَنْ شَاءَ مِنْهُمْ أَنْ يَسْتَقِيمَ عَلَى طَرِيقِ الْحَقِّ، وَقَالَ السَّعْدِيُّ: يَتَذَكَّرُونَ بِهِ رَبَّهُمْ وَالْأَوَامِرَ وَالنَّوَاهِيَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -61,7 +95,7 @@
       "claimId": "081-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -89,6 +123,28 @@
           "before": "When those events occur, every soul will know the good or evil it sent ahead. al-Sa'di: the deeds it sent ahead will be present before it.",
           "after": "When those events occur, every soul will know the good or evil it sent ahead. Al-Sa'di: the deeds it sent ahead will be present before it.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "كل نفس تعلم ما قدمت",
+          "after": "كُلُّ نَفْسٍ تَعْلَمُ مَا قَدَّمَتْ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إذا وقعت تلك الأهوال علمت كل نفس ما قدمت من خير أو شر، وقال السعدي: ما حضر لديها من الأعمال التي قدمتها.",
+          "after": "إِذَا وَقَعَتْ تِلْكَ الْأَهْوَالُ عَلِمَتْ كُلُّ نَفْسٍ مَا قَدَّمَتْ مِنْ خَيْرٍ أَوْ شَرٍّ، وَقَالَ السَّعْدِيُّ: مَا حَضَرَ لَدَيْهَا مِنَ الْأَعْمَالِ الَّتِي قَدَّمَتْهَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -97,7 +153,7 @@
       "claimId": "081-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -123,6 +179,28 @@
           "before": "The girl buried alive will be asked on the Day of Resurrection for what crime she was killed. al-Sa'di: people before Islam buried girls alive for fear of poverty; she had no sin, so the question rebukes her killers. al-Muyassar: it comforts her and shames the one who buried her.",
           "after": "The girl buried alive will be asked on the Day of Resurrection for what crime she was killed. Al-Sa'di: people before Islam buried girls alive for fear of poverty; she had no sin, so the question rebukes her killers. Al-Muyassar: it comforts her and shames the one who buried her.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من وأد البنات",
+          "after": "التَّحْذِيرُ مِنْ وَأْدِ الْبَنَاتِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تُسأل الطفلة المدفونة حية يوم القيامة: بأي جريمة قُتلت؟ وقال السعدي: كانت الجاهلية تدفن البنات أحياء خشية الفقر، ومعلوم أنه لا ذنب لها، ففي هذا توبيخ لقاتليها، وقال الميسر: سؤال تطييب لها وتبكيت لوائدها.",
+          "after": "تُسْأَلُ الطِّفْلَةُ الْمَدْفُونَةُ حَيَّةً يَوْمَ الْقِيَامَةِ: بِأَيِّ جَرِيمَةٍ قُتِلَتْ؟ وَقَالَ السَّعْدِيُّ: كَانَتِ الْجَاهِلِيَّةُ تَدْفِنُ الْبَنَاتِ أَحْيَاءً خَشْيَةَ الْفَقْرِ، وَمَعْلُومٌ أَنَّهُ لَا ذَنْبَ لَهَا، فَفِي هَذَا تَوْبِيخٌ لِقَاتِلِيهَا، وَقَالَ الْمُيَسَّرُ: سُؤَالُ تَطْيِيبٍ لَهَا وَتَبْكِيتٍ لِوَائِدِهَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

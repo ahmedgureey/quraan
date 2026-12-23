@@ -53,6 +53,17 @@
           "before": "As-Sajdah is a Makkan Surah. It affirms that the Quran is from the Lord of the worlds, speaks of the creation of the heavens and of man, the denial of resurrection and the disgrace of the criminals on the Day of Resurrection, and describes the believers who prostrate and pray at night. It mentions Moses and the leaders of the Children of Israel who were patient and certain. The selected teachings are not a complete list.",
           "after": "As-Sajdah is a Makkan Surah. It affirms that the Quran is from the Lord of the worlds. It speaks of the creation of the heavens and of man, the denial of resurrection and the disgrace of the criminals on the Day of Resurrection, and describes the believers who prostrate and pray at night. It mentions Moses and the leaders of the Children of Israel who were patient and certain. The selected teachings are not a complete list.",
           "note": "Split a 47-word sentence."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة السجدة سورة مكية. تقرر أن القرآن منزل من رب العالمين، وتذكر خلق السماوات والإنسان، وإنكار البعث، وذل المجرمين يوم القيامة، وصفات المؤمنين الذين يسجدون ويقومون الليل. وتذكر موسى وأئمة بني إسرائيل الذين صبروا وأيقنوا. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ السَّجْدَةِ سُورَةٌ مَكِّيَّةٌ. تُقَرِّرُ أَنَّ الْقُرْآنَ مُنَزَّلٌ مِنْ رَبِّ الْعَالَمِينَ، وَتَذْكُرُ خَلْقَ السَّمَاوَاتِ وَالْإِنْسَانِ، وَإِنْكَارَ الْبَعْثِ، وَذُلَّ الْمُجْرِمِينَ يَوْمَ الْقِيَامَةِ، وَصِفَاتِ الْمُؤْمِنِينَ الَّذِينَ يَسْجُدُونَ وَيَقُومُونَ اللَّيْلَ. وَتَذْكُرُ مُوسَى وَأَئِمَّةَ بَنِي إِسْرَائِيلَ الَّذِينَ صَبَرُوا وَأَيْقَنُوا. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -61,7 +72,7 @@
       "claimId": "032-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -87,6 +98,28 @@
           "before": "Mu'miniinta dhabta ah waxaa lagu tilmaamay in marka aayaadka lagu waaniyo ay Alle u sujuudaan iyagoo ku tasbiixsanaya ammaantiisa, oo aanay iska weynayn cibaadadiisa.",
           "after": "Mu'miniinta dhabta ah waxaa lagu tilmaamay in marka aayadaha lagu waaniyo ay Alle u sujuudaan iyagoo ku tasbiixsanaya ammaantiisa, oo aanay iska weynayn cibaadadiisa.",
           "note": "Plural aayadaha as elsewhere in the content (G17)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "السجود والتسبيح عند التذكير بالآيات",
+          "after": "السُّجُودُ وَالتَّسْبِيحُ عِنْدَ التَّذْكِيرِ بِالْآيَاتِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "وصف الله المؤمنين حقًا بأنهم إذا وُعظوا بآياته سجدوا له مسبحين بحمده، ولا يستكبرون عن عبادته.",
+          "after": "وَصَفَ اللَّهُ الْمُؤْمِنِينَ حَقًّا بِأَنَّهُمْ إِذَا وُعِظُوا بِآيَاتِهِ سَجَدُوا لَهُ مُسَبِّحِينَ بِحَمْدِهِ، وَلَا يَسْتَكْبِرُونَ عَنْ عِبَادَتِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -95,7 +128,7 @@
       "claimId": "032-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -123,6 +156,28 @@
           "before": "Allah praises the believers who leave their beds to call on Him in fear of His punishment and hope for His mercy, and who spend from what He provided. al-Muyassar and al-Sa'di: this is the night prayer.",
           "after": "Allah praises the believers who leave their beds to call on Him in fear of His punishment and hope for His mercy, and who spend from what He provided. Al-Muyassar and al-Sa'di say this refers to the night prayer.",
           "note": "Sentence-initial name capitalised; telegraphic attribution given a verb."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "قيام الليل والدعاء خوفًا وطمعًا والإنفاق",
+          "after": "قِيَامُ اللَّيْلِ وَالدُّعَاءُ خَوْفًا وَطَمَعًا وَالْإِنْفَاقُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أثنى الله على المؤمنين بأنهم يتركون فرشهم ليدعوه خوفًا من عذابه وطمعًا في رحمته، وينفقون مما رزقهم، وقال الميسر والسعدي: هو صلاة الليل.",
+          "after": "أَثْنَى اللَّهُ عَلَى الْمُؤْمِنِينَ بِأَنَّهُمْ يَتْرُكُونَ فُرُشَهُمْ لِيَدْعُوهُ خَوْفًا مِنْ عَذَابِهِ وَطَمَعًا فِي رَحْمَتِهِ، وَيُنْفِقُونَ مِمَّا رَزَقَهُمْ، وَقَالَ الْمُيَسَّرُ وَالسَّعْدِيُّ: هُوَ صَلَاةُ اللَّيْلِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -131,7 +186,7 @@
       "claimId": "032-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -157,6 +212,28 @@
           "before": "Allah made leaders from the Children of Israel who guided to the truth, because they were patient in obeying His commands, avoiding His prohibitions and bearing harm in calling to Him, and were certain of His signs.",
           "after": "Allah made leaders from the Children of Israel who guided to the truth, because they were patient in obeying His commands, avoiding His prohibitions and bearing harm in calling to Him. They were also certain of His signs.",
           "note": "Split a 37-word sentence."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بالصبر واليقين تُنال الإمامة في الدين",
+          "after": "بِالصَّبْرِ وَالْيَقِينِ تُنَالُ الْإِمَامَةُ فِي الدِّينِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جعل الله من بني إسرائيل أئمة يهدون إلى الحق لما صبروا على امتثال أوامره واجتناب نواهيه والأذى في الدعوة، وكانوا بآياته يوقنون.",
+          "after": "جَعَلَ اللَّهُ مِنْ بَنِي إِسْرَائِيلَ أَئِمَّةً يَهْدُونَ إِلَى الْحَقِّ لَمَّا صَبَرُوا عَلَى امْتِثَالِ أَوَامِرِهِ وَاجْتِنَابِ نَوَاهِيهِ وَالْأَذَى فِي الدَّعْوَةِ، وَكَانُوا بِآيَاتِهِ يُوقِنُونَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -165,18 +242,41 @@
       "claimId": "032-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "شكر نعمة السمع والبصر والعقل",
+          "after": "شُكْرُ نِعْمَةِ السَّمْعِ وَالْبَصَرِ وَالْعَقْلِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ذكّر الله الناس بنعمة الأسماع والأبصار والأفئدة، وعاب عليهم قلة شكرهم لها.",
+          "after": "ذَكَّرَ اللَّهُ النَّاسَ بِنِعْمَةِ الْأَسْمَاعِ وَالْأَبْصَارِ وَالْأَفْئِدَةِ، وَعَابَ عَلَيْهِمْ قِلَّةَ شُكْرِهِمْ لَهَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "032-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -191,6 +291,28 @@
           "before": "Alle wuxuu sheegay inaan cidi ka daalimsanayn qof aayaadkiisa lagu waaniyey kadibna ka jeestay oo aan ka waano qaadan, iyo inuu dambiilayaasha ka aarsanayo.",
           "after": "Alle wuxuu sheegay inaan cidi ka daalimsanayn qof aayadahiisa lagu waaniyey kadibna ka jeestay oo aan ka waano qaadan, iyo inuu dambiilayaasha ka aarsanayo.",
           "note": "Plural aayadaha as elsewhere in the content (G17)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الإعراض عن آيات الله",
+          "after": "التَّحْذِيرُ مِنَ الْإِعْرَاضِ عَنْ آيَاتِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أخبر الله أنه لا أحد أظلم ممن وُعظ بآياته فأعرض عنها ولم يتعظ، وأنه منتقم من المجرمين.",
+          "after": "أَخْبَرَ اللَّهُ أَنَّهُ لَا أَحَدَ أَظْلَمُ مِمَّنْ وُعِظَ بِآيَاتِهِ فَأَعْرَضَ عَنْهَا وَلَمْ يَتَّعِظْ، وَأَنَّهُ مُنْتَقِمٌ مِنَ الْمُجْرِمِينَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -199,7 +321,7 @@
       "claimId": "032-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -227,6 +349,28 @@
           "before": "The criminals will be told to taste the punishment because they were heedless of meeting this Day. al-Muyassar: and immersed in the pleasures of this world.",
           "after": "The criminals will be told to taste the punishment because they were heedless of meeting this Day. Al-Muyassar adds: and because they were immersed in the pleasures of this world.",
           "note": "Sentence-initial name capitalised; telegraphic attribution given a verb."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الغفلة عن لقاء الله",
+          "after": "التَّحْذِيرُ مِنَ الْغَفْلَةِ عَنْ لِقَاءِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يقال للمجرمين: ذوقوا العذاب بسبب غفلتكم عن لقاء هذا اليوم، وقال الميسر: وانغماسكم في لذائذ الدنيا.",
+          "after": "يُقَالُ لِلْمُجْرِمِينَ: ذُوقُوا الْعَذَابَ بِسَبَبِ غَفْلَتِكُمْ عَنْ لِقَاءِ هَذَا الْيَوْمِ، وَقَالَ الْمُيَسَّرُ: وَانْغِمَاسِكُمْ فِي لَذَائِذِ الدُّنْيَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -235,7 +379,7 @@
       "claimId": "032-p03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -262,6 +406,28 @@
           "before": "On the Day of Resurrection the criminals will hang their heads and ask to be returned to the world to do good. al-Sa'di: the time for returning has passed.",
           "after": "On the Day of Resurrection the criminals will hang their heads and ask to be returned to the world to do good. Al-Sa'di says the time for returning has passed.",
           "note": "Sentence-initial name capitalised; telegraphic attribution given a verb."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الندم بعد فوات الأوان",
+          "after": "التَّحْذِيرُ مِنَ النَّدَمِ بَعْدَ فَوَاتِ الْأَوَانِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ينكس المجرمون رؤوسهم يوم القيامة، ويسألون الرجوع إلى الدنيا ليعملوا صالحًا، وقال السعدي: قد فات وقت الرجوع.",
+          "after": "يَنْكُسُ الْمُجْرِمُونَ رُؤُوسَهُمْ يَوْمَ الْقِيَامَةِ، وَيَسْأَلُونَ الرُّجُوعَ إِلَى الدُّنْيَا لِيَعْمَلُوا صَالِحًا، وَقَالَ السَّعْدِيُّ: قَدْ فَاتَ وَقْتُ الرُّجُوعِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -270,11 +436,34 @@
       "claimId": "032-p04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا يستوي المؤمن والفاسق",
+          "after": "لَا يَسْتَوِي الْمُؤْمِنُ وَالْفَاسِقُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله أن المؤمن العامل بأوامره لا يستوي عنده في الجزاء مع الخارج عن طاعته.",
+          "after": "بَيَّنَ اللَّهُ أَنَّ الْمُؤْمِنَ الْعَامِلَ بِأَوَامِرِهِ لَا يَسْتَوِي عِنْدَهُ فِي الْجَزَاءِ مَعَ الْخَارِجِ عَنْ طَاعَتِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -321,6 +510,28 @@
           "before": "Allah states that He makes the deniers taste a lesser punishment before the greater one so that they may return. al-Mukhtasar and al-Muyassar: trials and calamities in this world; al-Sa'di: the punishment of the barzakh, killing, or at death.",
           "after": "Allah states that He makes the deniers taste a lesser punishment before the greater one so that they may return. Al-Mukhtasar and al-Muyassar explain it as trials and calamities in this world; al-Sa'di as the punishment of the barzakh, killing, or what comes at death.",
           "note": "Sentence-initial name capitalised; telegraphic attributions given a verb."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "العذاب الأدنى تنبيه للرجوع",
+          "after": "الْعَذَابُ الْأَدْنَى تَنْبِيهٌ لِلرُّجُوعِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أخبر الله أنه يذيق المكذبين شيئًا من العذاب الأدنى قبل العذاب الأكبر رجاء أن يرجعوا إليه، وفسّره المختصر والميسر بمحن الدنيا ومصائبها، والسعدي بعذاب البرزخ أو القتل أو عند الموت.",
+          "after": "أَخْبَرَ اللَّهُ أَنَّهُ يُذِيقُ الْمُكَذِّبِينَ شَيْئًا مِنَ الْعَذَابِ الْأَدْنَى قَبْلَ الْعَذَابِ الْأَكْبَرِ رَجَاءَ أَنْ يَرْجِعُوا إِلَيْهِ، وَفَسَّرَهُ الْمُخْتَصَرُ وَالْمُيَسَّرُ بِمِحَنِ الدُّنْيَا وَمَصَائِبِهَا، وَالسَّعْدِيُّ بِعَذَابِ الْبَرْزَخِ أَوِ الْقَتْلِ أَوْ عِنْدَ الْمَوْتِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

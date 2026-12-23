@@ -15,11 +15,23 @@
       "claimId": "076-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الإنسان سورة مدنية. تذكر خلق الإنسان وهدايته الطريق ليكون شاكرًا أو كفورًا، وتصف الأبرار بالوفاء بما ألزموا به أنفسهم والخوف من يوم القيامة وإطعام المسكين واليتيم والأسير لوجه الله وجزاءهم، وتأمر النبي ﷺ بالصبر والذكر وصلاة الليل. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْإِنْسَانِ سُورَةٌ مَدَنِيَّةٌ. تَذْكُرُ خَلْقَ الْإِنْسَانِ وَهِدَايَتَهُ الطَّرِيقَ لِيَكُونَ شَاكِرًا أَوْ كَفُورًا، وَتَصِفُ الْأَبْرَارَ بِالْوَفَاءِ بِمَا أَلْزَمُوا بِهِ أَنْفُسَهُمْ وَالْخَوْفِ مِنْ يَوْمِ الْقِيَامَةِ وَإِطْعَامِ الْمِسْكِينِ وَالْيَتِيمِ وَالْأَسِيرِ لِوَجْهِ اللَّهِ وَجَزَاءَهُمْ، وَتَأْمُرُ النَّبِيَّ ﷺ بِالصَّبْرِ وَالذِّكْرِ وَصَلَاةِ اللَّيْلِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": [
         {
           "kind": "religious",
@@ -33,7 +45,7 @@
       "claimId": "076-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -61,6 +73,28 @@
           "before": "The righteous fulfil the acts of obedience they bound themselves to and fear a Day whose evil spreads wide. al-Sa'di: if they fulfil vows that were binding only because they imposed them, they fulfil the original obligations all the more.",
           "after": "The righteous fulfil the acts of obedience they bound themselves to and fear a Day whose evil spreads wide. Al-Sa'di: if they fulfil vows that were binding only because they imposed them, they fulfil the original obligations all the more.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الوفاء بما ألزم به العبد نفسه والخوف من اليوم الآخر",
+          "after": "الْوَفَاءُ بِمَا أَلْزَمَ بِهِ الْعَبْدُ نَفْسَهُ وَالْخَوْفُ مِنَ الْيَوْمِ الْآخِرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الأبرار يوفون بما ألزموا به أنفسهم من الطاعات، ويخافون يومًا شرّه منتشر، وقال السعدي: إذا كانوا يوفون بالنذر وهو لم يجب إلا بإيجابهم، فقيامهم بالفروض الأصلية من باب أولى.",
+          "after": "الْأَبْرَارُ يُوفُونَ بِمَا أَلْزَمُوا بِهِ أَنْفُسَهُمْ مِنَ الطَّاعَاتِ، وَيَخَافُونَ يَوْمًا شَرُّهُ مُنْتَشِرٌ، وَقَالَ السَّعْدِيُّ: إِذَا كَانُوا يُوفُونَ بِالنَّذْرِ وَهُوَ لَمْ يَجِبْ إِلَّا بِإِيجَابِهِمْ، فَقِيَامُهُمْ بِالْفُرُوضِ الْأَصْلِيَّةِ مِنْ بَابِ أَوْلَى.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -69,7 +103,7 @@
       "claimId": "076-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -96,6 +130,28 @@
           "before": "The righteous give food, though they love it and need it, to the poor, the orphan and the captive, seeking only Allah's face and wanting neither reward nor thanks. al-Sa'di: they put love of Allah before love of self.",
           "after": "The righteous give food, though they love it and need it, to the poor, the orphan and the captive, seeking only Allah's face and wanting neither reward nor thanks. Al-Sa'di: they put love of Allah before love of self.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إطعام المسكين واليتيم والأسير لوجه الله",
+          "after": "إِطْعَامُ الْمِسْكِينِ وَالْيَتِيمِ وَالْأَسِيرِ لِوَجْهِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الأبرار يطعمون الطعام مع حبهم له وحاجتهم إليه، المسكين واليتيم والأسير، لا يريدون إلا وجه الله، ولا جزاءً ولا ثناءً، وقال السعدي: قدّموا محبة الله على محبة نفوسهم.",
+          "after": "الْأَبْرَارُ يُطْعِمُونَ الطَّعَامَ مَعَ حُبِّهِمْ لَهُ وَحَاجَتِهِمْ إِلَيْهِ، الْمِسْكِينَ وَالْيَتِيمَ وَالْأَسِيرَ، لَا يُرِيدُونَ إِلَّا وَجْهَ اللَّهِ، وَلَا جَزَاءً وَلَا ثَنَاءً، وَقَالَ السَّعْدِيُّ: قَدَّمُوا مَحَبَّةَ اللَّهِ عَلَى مَحَبَّةِ نُفُوسِهِمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -104,7 +160,7 @@
       "claimId": "076-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -130,6 +186,28 @@
           "before": "Allah rewarded the righteous with Paradise for their patience. al-Mukhtasar and al-Sa'di: patience in obedience, in avoiding sin and with Allah's decree; al-Muyassar: patience in obedience.",
           "after": "Allah rewarded the righteous with Paradise for their patience. Al-Mukhtasar and al-Sa'di: patience in obedience, in avoiding sin and with Allah's decree; al-Muyassar: patience in obedience.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الصبر",
+          "after": "الصَّبْرُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جزى الله الأبرار الجنة بصبرهم، قال المختصر والسعدي: الصبر على الطاعات وعن المعاصي وعلى أقدار الله، وقال الميسر: صبرهم على الطاعة.",
+          "after": "جَزَى اللَّهُ الْأَبْرَارَ الْجَنَّةَ بِصَبْرِهِمْ، قَالَ الْمُخْتَصَرُ وَالسَّعْدِيُّ: الصَّبْرُ عَلَى الطَّاعَاتِ وَعَنِ الْمَعَاصِي وَعَلَى أَقْدَارِ اللَّهِ، وَقَالَ الْمُيَسَّرُ: صَبْرُهُمْ عَلَى الطَّاعَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -138,7 +216,7 @@
       "claimId": "076-c04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -164,6 +242,28 @@
           "before": "Allah showed man the way of guidance and of error, so that he is either a grateful believer or an ungrateful disbeliever. al-Sa'di: people divided into those grateful for Allah's favour and those who reject it.",
           "after": "Allah showed man the way of guidance and of error, so that he is either a grateful believer or an ungrateful disbeliever. Al-Sa'di: people divided into those grateful for Allah's favour and those who reject it.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الشكر",
+          "after": "الشُّكْرُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن الله للإنسان طريق الهدى والضلال، فإما أن يكون مؤمنًا شكورًا وإما كافرًا جحودًا، وقال السعدي: انقسم الناس إلى شاكر لنعمة الله وكافر.",
+          "after": "بَيَّنَ اللَّهُ لِلْإِنْسَانِ طَرِيقَ الْهُدَى وَالضَّلَالِ، فَإِمَّا أَنْ يَكُونَ مُؤْمِنًا شَكُورًا وَإِمَّا كَافِرًا جَحُودًا، وَقَالَ السَّعْدِيُّ: انْقَسَمَ النَّاسُ إِلَى شَاكِرٍ لِنِعْمَةِ اللَّهِ وَكَافِرٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -172,7 +272,7 @@
       "claimId": "076-c05",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -200,6 +300,28 @@
           "before": "The Prophet ﷺ is commanded to be patient with his Lord's judgement, to remember Him morning and evening and to prostrate to Him at night. al-Mukhtasar explains it as the prayers at those times; al-Muyassar: remembrance and supplication morning and evening; al-Sa'di: it includes the prescribed prayers, their voluntary prayers and remembrance.",
           "after": "The Prophet ﷺ is commanded to be patient with his Lord's judgement, to remember Him morning and evening and to prostrate to Him at night. Al-Mukhtasar explains it as the prayers at those times; al-Muyassar: remembrance and supplication morning and evening; al-Sa'di: it includes the prescribed prayers, the voluntary prayers that go with them, and remembrance.",
           "note": "\"their voluntary prayers\" was unclear. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الصبر لحكم الله والذكر وقيام الليل",
+          "after": "الصَّبْرُ لِحُكْمِ اللَّهِ وَالذِّكْرُ وَقِيَامُ اللَّيْلِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ بالصبر لحكم ربه وذكره أول النهار وآخره والسجود له من الليل، ففسّره المختصر بالصلوات في هذه الأوقات، وقال الميسر: ذكره ودعاؤه أول النهار وآخره، وقال السعدي: يدخل فيه الصلوات المكتوبات وما يتبعها من النوافل والذكر.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ بِالصَّبْرِ لِحُكْمِ رَبِّهِ وَذِكْرِهِ أَوَّلَ النَّهَارِ وَآخِرَهُ وَالسُّجُودِ لَهُ مِنَ اللَّيْلِ، فَفَسَّرَهُ الْمُخْتَصَرُ بِالصَّلَوَاتِ فِي هَذِهِ الْأَوْقَاتِ، وَقَالَ الْمُيَسَّرُ: ذِكْرُهُ وَدُعَاؤُهُ أَوَّلَ النَّهَارِ وَآخِرَهُ، وَقَالَ السَّعْدِيُّ: يَدْخُلُ فِيهِ الصَّلَوَاتُ الْمَكْتُوبَاتُ وَمَا يَتْبَعُهَا مِنَ النَّوَافِلِ وَالذِّكْرِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -208,7 +330,7 @@
       "claimId": "076-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -236,6 +358,28 @@
           "before": "The Prophet ﷺ was prohibited from obeying a sinner in the sin he calls to, or a disbeliever in the disbelief he calls to. al-Sa'di: those who stubbornly try to turn him away.",
           "after": "The Prophet ﷺ was prohibited from obeying a sinner in the sin he calls to, or a disbeliever in the disbelief he calls to. Al-Sa'di: those who stubbornly try to turn him away.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من طاعة الآثم والكفور",
+          "after": "التَّحْذِيرُ مِنْ طَاعَةِ الْآثِمِ وَالْكَفُورِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي النبي ﷺ أن يطيع آثمًا فيما يدعو إليه من الإثم أو كافرًا فيما يدعو إليه من الكفر، وقال السعدي: من المعاندين الذين يريدون أن يصدّوه.",
+          "after": "نُهِيَ النَّبِيُّ ﷺ أَنْ يُطِيعَ آثِمًا فِيمَا يَدْعُو إِلَيْهِ مِنَ الْإِثْمِ أَوْ كَافِرًا فِيمَا يَدْعُو إِلَيْهِ مِنَ الْكُفْرِ، وَقَالَ السَّعْدِيُّ: مِنَ الْمُعَانِدِينَ الَّذِينَ يُرِيدُونَ أَنْ يَصُدُّوهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -244,7 +388,7 @@
       "claimId": "076-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -271,6 +415,28 @@
           "before": "The polytheists love this worldly life and neglect working for a heavy Day. al-Sa'di: they prefer what is hasty, rest content with it and neglect deeds.",
           "after": "The polytheists love this worldly life and neglect working for a heavy Day. Al-Sa'di: they prefer this fleeting life, rest content with it and neglect deeds.",
           "note": "العاجلة: \"what is hasty\" was unclear. Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من حب الدنيا وترك العمل ليوم ثقيل",
+          "after": "التَّحْذِيرُ مِنْ حُبِّ الدُّنْيَا وَتَرْكِ الْعَمَلِ لِيَوْمٍ ثَقِيلٍ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المشركون يحبون الحياة الدنيا ويتركون العمل ليوم ثقيل، وقال السعدي: يؤثرون العاجلة ويطمئنون إليها ويهملون العمل.",
+          "after": "الْمُشْرِكُونَ يُحِبُّونَ الْحَيَاةَ الدُّنْيَا وَيَتْرُكُونَ الْعَمَلَ لِيَوْمٍ ثَقِيلٍ، وَقَالَ السَّعْدِيُّ: يُؤْثِرُونَ الْعَاجِلَةَ وَيَطْمَئِنُّونَ إِلَيْهَا وَيُهْمِلُونَ الْعَمَلَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

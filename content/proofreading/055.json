@@ -15,18 +15,30 @@
       "claimId": "055-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الرحمن تبدأ بذكر تعليم الله القرآن، وتعليمه الإنسانَ الإفصاح عمّا في نفسه، وتعدد نعمه في السماء والأرض والبحار وخلق الإنس والجن، مع تكرار تقرير الثقلين بنعم ربهما، وتذكر فناء الخلق والحساب والنار، والجنتين لمن خاف القيام بين يدي ربه. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الرَّحْمَنِ تَبْدَأُ بِذِكْرِ تَعْلِيمِ اللَّهِ الْقُرْآنَ، وَتَعْلِيمِهِ الْإِنْسَانَ الْإِفْصَاحَ عَمَّا فِي نَفْسِهِ، وَتُعَدِّدُ نِعَمَهُ فِي السَّمَاءِ وَالْأَرْضِ وَالْبِحَارِ وَخَلْقِ الْإِنْسِ وَالْجِنِّ، مَعَ تَكْرَارِ تَقْرِيرِ الثَّقَلَيْنِ بِنِعَمِ رَبِّهِمَا، وَتَذْكُرُ فَنَاءَ الْخَلْقِ وَالْحِسَابَ وَالنَّارَ، وَالْجَنَّتَيْنِ لِمَنْ خَافَ الْقِيَامَ بَيْنَ يَدَيْ رَبِّهِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "055-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -52,6 +64,28 @@
           "before": "People are commanded to keep the balance just when they weigh or measure for others. al-Sa'di: with as much justice as they are able.",
           "after": "People are commanded to keep the balance just when they weigh or measure for others. Al-Sa'di: with as much justice as they are able.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إقامة الوزن بالقسط",
+          "after": "إِقَامَةُ الْوَزْنِ بِالْقِسْطِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الناس أن يقيموا الوزن بالعدل إذا وزنوا أو كالوا لغيرهم، وقال السعدي: بالعدل الذي تصل إليه مقدرتكم.",
+          "after": "أُمِرَ النَّاسُ أَنْ يُقِيمُوا الْوَزْنَ بِالْعَدْلِ إِذَا وَزَنُوا أَوْ كَالُوا لِغَيْرِهِمْ، وَقَالَ السَّعْدِيُّ: بِالْعَدْلِ الَّذِي تَصِلُ إِلَيْهِ مَقْدِرَتُكُمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -60,7 +94,7 @@
       "claimId": "055-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -86,6 +120,28 @@
           "before": "Jinn and humans are confronted with their Lord's favours so that they acknowledge them. al-Muyassar and al-Sa'di report that the jinn, when the Prophet ﷺ recited it to them, affirmed that they deny none of His favours and praised Him; al-Muyassar: this is how a servant should respond.",
           "after": "Jinn and humans are confronted with their Lord's favours so that they acknowledge them. Al-Muyassar and al-Sa'di report that the jinn, when the Prophet ﷺ recited it to them, affirmed that they deny none of His favours and praised Him; al-Muyassar: this is how a servant should respond.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الاعتراف بنعم الله وحمده",
+          "after": "الِاعْتِرَافُ بِنِعَمِ اللَّهِ وَحَمْدُهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يُقرَّر الثقلان بنعم ربهما، وذكر الميسر والسعدي أن الجن لما تلاها عليهم النبي ﷺ أقرّوا بأنهم لا يكذبون بشيء من نعم ربهم وحمدوه، وقال الميسر: وهكذا ينبغي للعبد.",
+          "after": "يُقَرَّرُ الثَّقَلَانِ بِنِعَمِ رَبِّهِمَا، وَذَكَرَ الْمُيَسَّرُ وَالسَّعْدِيُّ أَنَّ الْجِنَّ لَمَّا تَلَاهَا عَلَيْهِمُ النَّبِيُّ ﷺ أَقَرُّوا بِأَنَّهُمْ لَا يُكَذِّبُونَ بِشَيْءٍ مِنْ نِعَمِ رَبِّهِمْ وَحَمِدُوهُ، وَقَالَ الْمُيَسَّرُ: وَهَكَذَا يَنْبَغِي لِلْعَبْدِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -94,7 +150,7 @@
       "claimId": "055-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -132,6 +188,28 @@
           "before": "Qofkii ka cabsada inuu Rabbigiis hortiisa istaago, oo sidaas ku adeeca oo dembiyada ka taga, laba Jannadood ayuu leeyahay. Al-Sacdi: mid waa abaalka ka tagidda reebabka, midna fulinta adeecaadka.",
           "after": "Qofkii ka cabsada inuu Rabbigiis hortiisa istaago, oo sidaas ku adeeca oo dambiyada ka taga, laba Jannadood ayuu leeyahay. Al-Sacdi: mid waa abaalka ka tagidda reebabka, midna fulinta adeecaadka.",
           "note": "Coordinator consistency pass: dambi (glossary G67) and keligiis, as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الخوف من مقام الله",
+          "after": "الْخَوْفُ مِنْ مَقَامِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من خاف القيام بين يدي ربه فأطاعه وترك معاصيه فله جنتان، وقال السعدي: إحداهما جزاء ترك المنهيات والأخرى فعل الطاعات.",
+          "after": "مَنْ خَافَ الْقِيَامَ بَيْنَ يَدَيْ رَبِّهِ فَأَطَاعَهُ وَتَرَكَ مَعَاصِيَهُ فَلَهُ جَنَّتَانِ، وَقَالَ السَّعْدِيُّ: إِحْدَاهُمَا جَزَاءُ تَرْكِ الْمَنْهِيَّاتِ وَالْأُخْرَى فِعْلِ الطَّاعَاتِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -140,7 +218,7 @@
       "claimId": "055-c04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -166,6 +244,28 @@
           "before": "Whoever does good, Allah repays him with good. al-Sa'di: whoever worships the Creator well and benefits His servants.",
           "after": "Whoever does good, Allah repays him with good. Al-Sa'di: whoever worships the Creator well and benefits His servants.",
           "note": "Coordinator consistency pass: a scholar name that starts a sentence is capitalised (Al-…), as in the other Surahs."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "جزاء المحسن أن يُحسَن إليه",
+          "after": "جَزَاءُ الْمُحْسِنِ أَنْ يُحْسَنَ إِلَيْهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "ما جزاء من أحسن إلا أن يحسن الله إليه، وقال السعدي: من أحسن في عبادة الخالق ونفع عبيده.",
+          "after": "مَا جَزَاءُ مَنْ أَحْسَنَ إِلَّا أَنْ يُحْسِنَ اللَّهُ إِلَيْهِ، وَقَالَ السَّعْدِيُّ: مَنْ أَحْسَنَ فِي عِبَادَةِ الْخَالِقِ وَنَفَعَ عَبِيدَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -174,11 +274,34 @@
       "claimId": "055-p01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن الطغيان في الميزان وإخساره",
+          "after": "النَّهْيُ عَنِ الطُّغْيَانِ فِي الْمِيزَانِ وَإِخْسَارِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي الناس عن الطغيان في الميزان، وعن إنقاص الوزن والكيل إذا وزنوا أو كالوا لغيرهم.",
+          "after": "نُهِيَ النَّاسُ عَنِ الطُّغْيَانِ فِي الْمِيزَانِ، وَعَنْ إِنْقَاصِ الْوَزْنِ وَالْكَيْلِ إِذَا وَزَنُوا أَوْ كَالُوا لِغَيْرِهِمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     }
   ]

@@ -15,18 +15,30 @@
       "claimId": "077-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة المرسلات سورة مكية. تقسم على أن وعد الله واقع، وتصف يوم الفصل، وإهلاك الأمم السابقة، وخلق الإنسان والأرض، وعذاب المكذبين ونعيم المتقين، وتكرر الوعيد بالهلاك للمكذبين. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْمُرْسَلَاتِ سُورَةٌ مَكِّيَّةٌ. تُقْسِمُ عَلَى أَنَّ وَعْدَ اللَّهِ وَاقِعٌ، وَتَصِفُ يَوْمَ الْفَصْلِ، وَإِهْلَاكَ الْأُمَمِ السَّابِقَةِ، وَخَلْقَ الْإِنْسَانِ وَالْأَرْضِ، وَعَذَابَ الْمُكَذِّبِينَ وَنَعِيمَ الْمُتَّقِينَ، وَتُكَرِّرُ الْوَعِيدَ بِالْهَلَاكِ لِلْمُكَذِّبِينَ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "077-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -52,6 +64,28 @@
           "before": "Those mindful of their Lord, obeying His commands and avoiding what He forbids, are in the shade and springs of Paradise; so are the good-doers rewarded. al-Sa'di: this comes only by fulfilling obligations and leaving what is forbidden.",
           "after": "Those mindful of their Lord, obeying His commands and avoiding what He forbids, are in the shade and springs of Paradise; so are the good-doers rewarded. Al-Sa'di: this comes only by fulfilling obligations and leaving what is forbidden.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التقوى والإحسان سبب الجزاء الحسن",
+          "after": "التَّقْوَى وَالْإِحْسَانُ سَبَبُ الْجَزَاءِ الْحَسَنِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المتقون لربهم بامتثال أوامره واجتناب نواهيه في ظلال الجنة وعيونها، وكذلك يُجزى المحسنون، وقال السعدي: ولا يكونون كذلك إلا بأداء الواجبات وترك المحرمات.",
+          "after": "الْمُتَّقُونَ لِرَبِّهِمْ بِامْتِثَالِ أَوَامِرِهِ وَاجْتِنَابِ نَوَاهِيهِ فِي ظِلَالِ الْجَنَّةِ وَعُيُونِهَا، وَكَذَلِكَ يُجْزَى الْمُحْسِنُونَ، وَقَالَ السَّعْدِيُّ: وَلَا يَكُونُونَ كَذَلِكَ إِلَّا بِأَدَاءِ الْوَاجِبَاتِ وَتَرْكِ الْمُحَرَّمَاتِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -60,7 +94,7 @@
       "claimId": "077-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -86,6 +120,28 @@
           "before": "If they do not believe in the Quran sent down from their Lord, there is no other discourse they will believe. al-Muyassar: it makes everything clear; al-Sa'di: after the clear light there is only darkness.",
           "after": "If they do not believe in the Quran sent down from their Lord, there is no other discourse they will believe. Al-Muyassar: it makes everything clear; al-Sa'di: after the clear light there is only darkness.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإيمان بالقرآن",
+          "after": "الْإِيمَانُ بِالْقُرْآنِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إذا لم يؤمنوا بالقرآن المنزل من ربهم فلا حديث بعده يؤمنون به، وقال الميسر: هو المبين لكل شيء، وقال السعدي: ليس بعد النور المبين إلا الظلمات.",
+          "after": "إِذَا لَمْ يُؤْمِنُوا بِالْقُرْآنِ الْمُنَزَّلِ مِنْ رَبِّهِمْ فَلَا حَدِيثَ بَعْدَهُ يُؤْمِنُونَ بِهِ، وَقَالَ الْمُيَسَّرُ: هُوَ الْمُبَيِّنُ لِكُلِّ شَيْءٍ، وَقَالَ السَّعْدِيُّ: لَيْسَ بَعْدَ النُّورِ الْمُبِينِ إِلَّا الظُّلُمَاتُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -94,7 +150,7 @@
       "claimId": "077-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -120,6 +176,28 @@
           "before": "When the deniers are told to pray to Allah, they do not. al-Muyassar: they do not humble themselves but persist in arrogance; al-Sa'di: prayer is the noblest worship, so what crime is greater than refusing it?",
           "after": "When the deniers are told to pray to Allah, they do not. Al-Muyassar: they do not humble themselves but persist in arrogance; al-Sa'di: prayer is the noblest worship, so what crime is greater than refusing it?",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الامتناع عن الصلاة إذا دُعي إليها",
+          "after": "التَّحْذِيرُ مِنَ الِامْتِنَاعِ عَنِ الصَّلَاةِ إِذَا دُعِيَ إِلَيْهَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إذا قيل للمكذبين صلّوا لله لا يصلّون، وقال الميسر: لا يخشعون بل يصرّون على استكبارهم، وقال السعدي: الصلاة أشرف العبادات، فأي إجرام فوق الامتناع منها؟",
+          "after": "إِذَا قِيلَ لِلْمُكَذِّبِينَ صَلُّوا لِلَّهِ لَا يُصَلُّونَ، وَقَالَ الْمُيَسَّرُ: لَا يَخْشَعُونَ بَلْ يُصِرُّونَ عَلَى اسْتِكْبَارِهِمْ، وَقَالَ السَّعْدِيُّ: الصَّلَاةُ أَشْرَفُ الْعِبَادَاتِ، فَأَيُّ إِجْرَامٍ فَوْقَ الِامْتِنَاعِ مِنْهَا؟",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

@@ -15,18 +15,30 @@
       "claimId": "084-overview",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الانشقاق سورة مكية. تصف انشقاق السماء ومدّ الأرض وطاعتهما لربهما، وتخبر أن الإنسان عامل وملاقٍ ربه، وتذكر من يؤتى كتابه بيمينه ومن يؤتاه وراء ظهره، وتنكر على من لا يؤمن ولا يخضع إذا قرئ عليه القرآن. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الِانْشِقَاقِ سُورَةٌ مَكِّيَّةٌ. تَصِفُ انْشِقَاقَ السَّمَاءِ وَمَدَّ الْأَرْضِ وَطَاعَتَهُمَا لِرَبِّهِمَا، وَتُخْبِرُ أَنَّ الْإِنْسَانَ عَامِلٌ وَمُلَاقٍ رَبَّهُ، وَتَذْكُرُ مَنْ يُؤْتَى كِتَابَهُ بِيَمِينِهِ وَمَنْ يُؤْتَاهُ وَرَاءَ ظَهْرِهِ، وَتُنْكِرُ عَلَى مَنْ لَا يُؤْمِنُ وَلَا يَخْضَعُ إِذَا قُرِئَ عَلَيْهِ الْقُرْآنُ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "084-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -54,6 +66,28 @@
           "before": "Man is doing either good or evil and will meet his Lord on the Day of Resurrection to be recompensed. al-Sa'di: he will not miss his recompense, by His grace if blessed or by His justice.",
           "after": "Man is doing either good or evil and will meet his Lord on the Day of Resurrection to be recompensed. Al-Sa'di: he will not miss his recompense, by His grace if blessed or by His justice.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "كل إنسان عامل وملاقٍ ربه",
+          "after": "كُلُّ إِنْسَانٍ عَامِلٌ وَمُلَاقٍ رَبَّهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإنسان عامل إما خيرًا وإما شرًّا، وملاقٍ ربه يوم القيامة ليجازيه، وقال السعدي: فلا تعدم منه جزاء بالفضل إن كنت سعيدًا أو بالعدل.",
+          "after": "الْإِنْسَانُ عَامِلٌ إِمَّا خَيْرًا وَإِمَّا شَرًّا، وَمُلَاقٍ رَبَّهُ يَوْمَ الْقِيَامَةِ لِيُجَازِيَهُ، وَقَالَ السَّعْدِيُّ: فَلَا تَعْدَمُ مِنْهُ جَزَاءً بِالْفَضْلِ إِنْ كُنْتَ سَعِيدًا أَوْ بِالْعَدْلِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -62,7 +96,7 @@
       "claimId": "084-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -89,6 +123,28 @@
           "before": "Whoever is given his record in his right hand will have an easy reckoning: his deeds are shown to him without his being held to account. al-Muyassar: he believed in his Lord; al-Sa'di: Allah makes him acknowledge his sins and then covers them.",
           "after": "Whoever is given his record in his right hand will have an easy reckoning: his deeds are shown to him without his being held to account. Al-Muyassar: he believed in his Lord; al-Sa'di: Allah makes him acknowledge his sins and then covers them.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الحساب اليسير لمن أوتي كتابه بيمينه",
+          "after": "الْحِسَابُ الْيَسِيرُ لِمَنْ أُوتِيَ كِتَابَهُ بِيَمِينِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من أُعطي صحيفة أعماله بيمينه يحاسب حسابًا سهلًا، يعرض عليه عمله دون مؤاخذة، وقال الميسر: وهو مؤمن بربه، وقال السعدي: يقرره الله بذنوبه ثم يسترها عليه.",
+          "after": "مَنْ أُعْطِيَ صَحِيفَةَ أَعْمَالِهِ بِيَمِينِهِ يُحَاسَبُ حِسَابًا سَهْلًا، يُعْرَضُ عَلَيْهِ عَمَلُهُ دُونَ مُؤَاخَذَةٍ، وَقَالَ الْمُيَسَّرُ: وَهُوَ مُؤْمِنٌ بِرَبِّهِ، وَقَالَ السَّعْدِيُّ: يُقَرِّرُهُ اللَّهُ بِذُنُوبِهِ ثُمَّ يَسْتُرُهَا عَلَيْهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -97,7 +153,7 @@
       "claimId": "084-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -123,6 +179,28 @@
           "before": "The one given his record behind his back lived among his family pleased with his disbelief and sins, and thought he would never return to his Lord. al-Muyassar: self-satisfied and deluded, not thinking of the consequences.",
           "after": "The one given his record behind his back lived among his family pleased with his disbelief and sins, and thought he would never return to his Lord. Al-Muyassar: self-satisfied and deluded, not thinking of the consequences.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الغفلة والظن بعدم الرجوع إلى الله",
+          "after": "التَّحْذِيرُ مِنَ الْغَفْلَةِ وَالظَّنِّ بِعَدَمِ الرُّجُوعِ إِلَى اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من أُعطي صحيفة أعماله من وراء ظهره كان في الدنيا بين أهله فرحًا بما هو عليه من الكفر والمعاصي، وظن أنه لن يرجع إلى ربه، وقال الميسر: مسرورًا مغرورًا لا يفكر في العواقب.",
+          "after": "مَنْ أُعْطِيَ صَحِيفَةَ أَعْمَالِهِ مِنْ وَرَاءِ ظَهْرِهِ كَانَ فِي الدُّنْيَا بَيْنَ أَهْلِهِ فَرِحًا بِمَا هُوَ عَلَيْهِ مِنَ الْكُفْرِ وَالْمَعَاصِي، وَظَنَّ أَنَّهُ لَنْ يَرْجِعَ إِلَى رَبِّهِ، وَقَالَ الْمُيَسَّرُ: مَسْرُورًا مَغْرُورًا لَا يُفَكِّرُ فِي الْعَوَاقِبِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -131,7 +209,7 @@
       "claimId": "084-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -157,6 +235,28 @@
           "before": "The disbelievers do not believe in Allah and the Last Day, and they do not prostrate to their Lord on hearing the Quran. al-Muyassar and al-Sa'di: they do not accept what it brings or follow its commands and prohibitions.",
           "after": "The disbelievers do not believe in Allah and the Last Day, and they do not prostrate to their Lord on hearing the Quran. Al-Muyassar and al-Sa'di: they do not accept what it brings or follow its commands and prohibitions.",
           "note": "Sentence-initial scholar name capitalised (\"Al-\")."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من عدم الإيمان وعدم الخضوع للقرآن",
+          "after": "التَّحْذِيرُ مِنْ عَدَمِ الْإِيمَانِ وَعَدَمِ الْخُضُوعِ لِلْقُرْآنِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الكفار لا يؤمنون بالله واليوم الآخر، ولا يسجدون لربهم عند سماع القرآن، وقال الميسر والسعدي: لا يسلّمون بما جاء فيه ولا ينقادون لأوامره ونواهيه.",
+          "after": "الْكُفَّارُ لَا يُؤْمِنُونَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ، وَلَا يَسْجُدُونَ لِرَبِّهِمْ عِنْدَ سَمَاعِ الْقُرْآنِ، وَقَالَ الْمُيَسَّرُ وَالسَّعْدِيُّ: لَا يُسَلِّمُونَ بِمَا جَاءَ فِيهِ وَلَا يَنْقَادُونَ لِأَوَامِرِهِ وَنَوَاهِيهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

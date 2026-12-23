@@ -15,7 +15,7 @@
       "claimId": "031-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -42,6 +42,17 @@
           "before": "Luqman is a Makkan Surah. It opens by describing the Quran as guidance and mercy for those who do good, warns against those who choose distracting talk to mislead people, and presents Luqman's counsel to his son: the oneness of Allah, kindness to parents, prayer, enjoining good and forbidding evil, patience and humility. It closes with the command to be mindful of Allah and the five matters whose knowledge is Allah's alone. The selected teachings are not a complete list.",
           "after": "Luqman is a Makkan Surah. It opens by describing the Quran as guidance and mercy for those who do good. It warns against those who choose distracting talk to mislead people and presents Luqman's counsel to his son: the oneness of Allah, kindness to parents, prayer, enjoining good and forbidding evil, patience and humility. It closes with the command to be mindful of Allah and the five matters whose knowledge is Allah's alone. The selected teachings are not a complete list.",
           "note": "Split a 48-word sentence."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة لقمان سورة مكية. تبدأ ببيان أن القرآن هدى ورحمة للمحسنين، وتحذر ممن يختار لهو الحديث ليضل الناس، وتعرض وصايا لقمان لابنه: التوحيد، وبر الوالدين، وإقامة الصلاة، والأمر بالمعروف والنهي عن المنكر، والصبر، والتواضع، وتختم بالأمر بالتقوى وذكر الأمور الخمسة التي اختص الله بعلمها. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ لُقْمَانَ سُورَةٌ مَكِّيَّةٌ. تَبْدَأُ بِبَيَانِ أَنَّ الْقُرْآنَ هُدًى وَرَحْمَةٌ لِلْمُحْسِنِينَ، وَتُحَذِّرُ مِمَّنْ يَخْتَارُ لَهْوَ الْحَدِيثِ لِيُضِلَّ النَّاسَ، وَتَعْرِضُ وَصَايَا لُقْمَانَ لِابْنِهِ: التَّوْحِيدَ، وَبِرَّ الْوَالِدَيْنِ، وَإِقَامَةَ الصَّلَاةِ، وَالْأَمْرَ بِالْمَعْرُوفِ وَالنَّهْيَ عَنِ الْمُنْكَرِ، وَالصَّبْرَ، وَالتَّوَاضُعَ، وَتُخْتَمُ بِالْأَمْرِ بِالتَّقْوَى وَذِكْرِ الْأُمُورِ الْخَمْسَةِ الَّتِي اخْتَصَّ اللَّهُ بِعِلْمِهَا. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -50,7 +61,7 @@
       "claimId": "031-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -78,6 +89,28 @@
           "before": "Allah has enjoined on every person kindness and obedience to their parents in what is not sin, mentions the hardship the mother bore in carrying them, and commands gratitude to Allah and then to the parents.",
           "after": "Allah has enjoined on every person kindness and obedience to their parents in what is not sin. He mentions the hardship their mother bore in carrying them, and He commands gratitude to Allah and then to the parents.",
           "note": "Split a 36-word sentence; \"the mother\" → \"their mother\"."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بر الوالدين وشكرهما",
+          "after": "بِرُّ الْوَالِدَيْنِ وَشُكْرُهُمَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أوصى الله الإنسان ببر والديه وطاعتهما فيما لا معصية فيه، وذكر ما لاقته أمه من المشقة في حمله، وأمره بشكر الله ثم شكر والديه.",
+          "after": "أَوْصَى اللَّهُ الْإِنْسَانَ بِبِرِّ وَالِدَيْهِ وَطَاعَتِهِمَا فِيمَا لَا مَعْصِيَةَ فِيهِ، وَذَكَرَ مَا لَاقَتْهُ أُمُّهُ مِنَ الْمَشَقَّةِ فِي حَمْلِهِ، وَأَمَرَهُ بِشُكْرِ اللَّهِ ثُمَّ شُكْرِ وَالِدَيْهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -86,7 +119,7 @@
       "claimId": "031-c02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -101,6 +134,28 @@
           "before": "Even if parents press their child towards shirk, the child is commanded to keep good company with them in this world and to follow the path of those who turn to Allah by affirming His oneness and obeying Him.",
           "after": "Even if parents press their child towards shirk, the child is commanded to keep good company with them in this world. The child is also commanded to follow the path of those who turn to Allah by affirming His oneness and obeying Him.",
           "note": "Split a 39-word sentence."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "مصاحبة الوالدين بالمعروف",
+          "after": "مُصَاحَبَةُ الْوَالِدَيْنِ بِالْمَعْرُوفِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الولد بمصاحبة والديه في الدنيا بالمعروف ولو حرصا على حمله على الشرك، وباتباع طريق من رجع إلى الله بالتوحيد والطاعة.",
+          "after": "أُمِرَ الْوَلَدُ بِمُصَاحَبَةِ وَالِدَيْهِ فِي الدُّنْيَا بِالْمَعْرُوفِ وَلَوْ حَرَصَا عَلَى حَمْلِهِ عَلَى الشِّرْكِ، وَبِاتِّبَاعِ طَرِيقِ مَنْ رَجَعَ إِلَى اللَّهِ بِالتَّوْحِيدِ وَالطَّاعَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -109,7 +164,7 @@
       "claimId": "031-c03",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -149,6 +204,28 @@
           "before": "Luqman counselled his son to perform prayer fully, enjoin good, forbid evil and bear patiently the harm that comes with it. al-Muyassar: with gentleness, kindness and wisdom, as far as one is able.",
           "after": "Luqman counselled his son to establish the prayer completely, enjoin good, forbid evil and bear patiently the harm that comes with it. Al-Muyassar says this is to be done with gentleness, kindness and wisdom, as far as one is able.",
           "note": "Glossary G51; Sentence-initial name capitalised; telegraphic attribution made a full sentence."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إقامة الصلاة والأمر بالمعروف والصبر",
+          "after": "إِقَامَةُ الصَّلَاةِ وَالْأَمْرُ بِالْمَعْرُوفِ وَالصَّبْرُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "وصّى لقمان ابنه بإقامة الصلاة تامة، والأمر بالمعروف والنهي عن المنكر، والصبر على ما يصيبه من الأذى في ذلك، وقال الميسر: بلطف ولين وحكمة بحسب الجهد.",
+          "after": "وَصَّى لُقْمَانُ ابْنَهُ بِإِقَامَةِ الصَّلَاةِ تَامَّةً، وَالْأَمْرِ بِالْمَعْرُوفِ وَالنَّهْيِ عَنِ الْمُنْكَرِ، وَالصَّبْرِ عَلَى مَا يُصِيبُهُ مِنَ الْأَذَى فِي ذَلِكَ، وَقَالَ الْمُيَسَّرُ: بِلُطْفٍ وَلِينٍ وَحِكْمَةٍ بِحَسَبِ الْجُهْدِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -157,18 +234,41 @@
       "claimId": "031-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "القصد في المشي وخفض الصوت",
+          "after": "الْقَصْدُ فِي الْمَشْيِ وَخَفْضُ الصَّوْتِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "وصّى لقمان ابنه بالتوسط والتواضع في المشي، وبخفض الصوت وعدم رفعه رفعًا يؤذي.",
+          "after": "وَصَّى لُقْمَانُ ابْنَهُ بِالتَّوَسُّطِ وَالتَّوَاضُعِ فِي الْمَشْيِ، وَبِخَفْضِ الصَّوْتِ وَعَدَمِ رَفْعِهِ رَفْعًا يُؤْذِي.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "031-c05",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -183,6 +283,28 @@
           "before": "Alle wuxuu Luqmaan siiyey xikmad, wuxuuna faray inuu shukriyo. Faa'iidada shukrigu qofka shukriya ayay ku noqotaa; qofka nimcada diidana Alle waa ka kaaftoon yahay.",
           "after": "Alle wuxuu Luqmaan siiyey xikmad, wuxuuna faray inuu shukriyo. Faa'iidada shukrigu qofka shukriya ayay ku noqotaa; qofka nimcada diidana Alle wuu ka kaaftoon yahay.",
           "note": "waa + yahay mixed two copula patterns."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نفع الشكر عائد إلى الشاكر",
+          "after": "نَفْعُ الشُّكْرِ عَائِدٌ إِلَى الشَّاكِرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "آتى الله لقمان الحكمة وأمره بالشكر، وبيّن أن نفع الشكر يعود على الشاكر، وأن الله غني عمن جحد نعمته.",
+          "after": "آتَى اللَّهُ لُقْمَانَ الْحِكْمَةَ وَأَمَرَهُ بِالشُّكْرِ، وَبَيَّنَ أَنَّ نَفْعَ الشُّكْرِ يَعُودُ عَلَى الشَّاكِرِ، وَأَنَّ اللَّهَ غَنِيٌّ عَمَّنْ جَحَدَ نِعْمَتَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -191,22 +313,68 @@
       "claimId": "031-c06",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إحاطة الله بالأعمال",
+          "after": "إِحَاطَةُ اللَّهِ بِالْأَعْمَالِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "علّم لقمان ابنه أن الحسنة أو السيئة ولو كانت مثل حبة خردل في مكان خفي فإن الله يأتي بها يوم القيامة ويجازي عليها.",
+          "after": "عَلَّمَ لُقْمَانُ ابْنَهُ أَنَّ الْحَسَنَةَ أَوِ السَّيِّئَةَ وَلَوْ كَانَتْ مِثْلَ حَبَّةِ خَرْدَلٍ فِي مَكَانٍ خَفِيٍّ فَإِنَّ اللَّهَ يَأْتِي بِهَا يَوْمَ الْقِيَامَةِ وَيُجَازِي عَلَيْهَا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "031-c07",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إسلام الوجه لله مع الإحسان",
+          "after": "إِسْلَامُ الْوَجْهِ لِلَّهِ مَعَ الْإِحْسَانِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من أخلص عبادته لله وأحسن عمله فقد استمسك بأوثق سبب لا يُخاف انقطاعه.",
+          "after": "مَنْ أَخْلَصَ عِبَادَتَهُ لِلَّهِ وَأَحْسَنَ عَمَلَهُ فَقَدِ اسْتَمْسَكَ بِأَوْثَقِ سَبَبٍ لَا يُخَافُ انْقِطَاعُهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -228,6 +396,28 @@
           "before": "أُمر الناس بتقوى ربهم، والحذر من يوم لا ينفع فيه أبٌ ابنه ولا ابنٌ أباه بشيء.",
           "after": "أُمر الناس بتقوى ربهم، والحذر من يوم لا ينفع فيه أب ابنه ولا ابن أباه بشيء.",
           "note": "Decorative tanween removed; the words are unambiguous without it."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "تقوى الله وخشية يوم القيامة",
+          "after": "تَقْوَى اللَّهِ وَخَشْيَةُ يَوْمِ الْقِيَامَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الناس بتقوى ربهم، والحذر من يوم لا ينفع فيه أب ابنه ولا ابن أباه بشيء.",
+          "after": "أُمِرَ النَّاسُ بِتَقْوَى رَبِّهِمْ، وَالْحَذَرِ مِنْ يَوْمٍ لَا يَنْفَعُ فِيهِ أَبٌ ابْنَهُ وَلَا ابْنٌ أَبَاهُ بِشَيْءٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -236,7 +426,7 @@
       "claimId": "031-p01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -251,6 +441,28 @@
           "before": "Luqman forbade his son to associate anything with Allah, explaining that shirk is a great wrong and the gravest sin.",
           "after": "Luqman prohibited his son from associating anything with Allah, explaining that shirk is a great wrong and the gravest sin.",
           "note": "نهى/نُهي → prohibited (glossary §5)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الشرك",
+          "after": "التَّحْذِيرُ مِنَ الشِّرْكِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نهى لقمان ابنه عن الشرك بالله، وبيّن أنه ظلم عظيم وأعظم الذنوب.",
+          "after": "نَهَى لُقْمَانُ ابْنَهُ عَنِ الشِّرْكِ بِاللَّهِ، وَبَيَّنَ أَنَّهُ ظُلْمٌ عَظِيمٌ وَأَعْظَمُ الذُّنُوبِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -259,7 +471,7 @@
       "claimId": "031-p02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -287,6 +499,28 @@
           "before": "A child is forbidden to obey parents who press them to associate partners with Allah, for there is no obedience to a creature in disobeying the Creator. al-Muyassar adds: or if they command a sin.",
           "after": "A child is prohibited from obeying parents who press them to associate partners with Allah, for there is no obedience to a creature in disobeying the Creator. Al-Muyassar adds: or if they command a sin.",
           "note": "نهى/نُهي → prohibited (glossary §5). Sentence-initial name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا طاعة للوالدين في الشرك",
+          "after": "لَا طَاعَةَ لِلْوَالِدَيْنِ فِي الشِّرْكِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي الولد عن طاعة والديه إن حملاه على الشرك، إذ لا طاعة لمخلوق في معصية الخالق، وزاد الميسر: أو أمراه بمعصية.",
+          "after": "نُهِيَ الْوَلَدُ عَنْ طَاعَةِ وَالِدَيْهِ إِنْ حَمَلَاهُ عَلَى الشِّرْكِ، إِذْ لَا طَاعَةَ لِمَخْلُوقٍ فِي مَعْصِيَةِ الْخَالِقِ، وَزَادَ الْمُيَسَّرُ: أَوْ أَمَرَاهُ بِمَعْصِيَةٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -295,7 +529,7 @@
       "claimId": "031-p03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -310,6 +544,28 @@
           "before": "Luqman forbade his son to turn his face away from people in arrogance or to walk the earth in conceit, for Allah does not love anyone arrogant, self-admiring and boastful.",
           "after": "Luqman prohibited his son from turning his face away from people in arrogance or walking the earth in conceit, for Allah does not love anyone arrogant, self-admiring and boastful.",
           "note": "نهى/نُهي → prohibited (glossary §5)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من التكبر والاختيال",
+          "after": "التَّحْذِيرُ مِنَ التَّكَبُّرِ وَالِاخْتِيَالِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نهى لقمان ابنه عن الإعراض بوجهه عن الناس تكبرًا، وعن المشي في الأرض بطرًا، لأن الله لا يحب المتكبر المعجب بنفسه المتباهي على الناس.",
+          "after": "نَهَى لُقْمَانُ ابْنَهُ عَنِ الْإِعْرَاضِ بِوَجْهِهِ عَنِ النَّاسِ تَكَبُّرًا، وَعَنِ الْمَشْيِ فِي الْأَرْضِ بَطَرًا، لِأَنَّ اللَّهَ لَا يُحِبُّ الْمُتَكَبِّرَ الْمُعْجَبَ بِنَفْسِهِ الْمُتَبَاهِيَ عَلَى النَّاسِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -318,7 +574,7 @@
       "claimId": "031-p04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -347,6 +603,28 @@
           "before": "Whoever chooses distracting talk to turn people from Allah's religion and mocks His verses faces a humiliating punishment. al-Muyassar: anything that distracts from obeying Allah.",
           "after": "Whoever chooses distracting talk to turn people from Allah's religion and mocks His verses faces a humiliating punishment. Al-Muyassar defines it as anything that distracts from obeying Allah.",
           "note": "Sentence-initial name capitalised and given a verb (عرّفه)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من لهو الحديث المضل",
+          "after": "التَّحْذِيرُ مِنْ لَهْوِ الْحَدِيثِ الْمُضِلِّ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من يختار الأحاديث الملهية ليصرف الناس عن دين الله ويتخذ آياته هزوًا فله عذاب مهين، وعرّفه الميسر بكل ما يلهي عن طاعة الله.",
+          "after": "مَنْ يَخْتَارُ الْأَحَادِيثَ الْمُلْهِيَةَ لِيَصْرِفَ النَّاسَ عَنْ دِينِ اللَّهِ وَيَتَّخِذَ آيَاتِهِ هُزُوًا فَلَهُ عَذَابٌ مُهِينٌ، وَعَرَّفَهُ الْمُيَسَّرُ بِكُلِّ مَا يُلْهِي عَنْ طَاعَةِ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -355,18 +633,41 @@
       "claimId": "031-p05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من التقليد الأعمى للآباء",
+          "after": "التَّحْذِيرُ مِنَ التَّقْلِيدِ الْأَعْمَى لِلْآبَاءِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إذا دُعي هؤلاء إلى اتباع الوحي الذي أنزله الله أبوا وتمسكوا بما كان عليه أسلافهم، ولو كان الشيطان يسوقهم بذلك إلى عذاب النار المستعرة.",
+          "after": "إِذَا دُعِيَ هَؤُلَاءِ إِلَى اتِّبَاعِ الْوَحْيِ الَّذِي أَنْزَلَهُ اللَّهُ أَبَوْا وَتَمَسَّكُوا بِمَا كَانَ عَلَيْهِ أَسْلَافُهُمْ، وَلَوْ كَانَ الشَّيْطَانُ يَسُوقُهُمْ بِذَلِكَ إِلَى عَذَابِ النَّارِ الْمُسْتَعِرَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "031-p06",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -397,6 +698,28 @@
           "before": "People are forbidden to be deceived by the life of this world and its pleasures, or to let the Deceiver deceive them about Allah. al-Mukhtasar: Satan; al-Muyassar: deceivers among jinn and humans.",
           "after": "People are prohibited from being deceived by the life of this world and its pleasures, or to let the Deceiver deceive them about Allah. Al-Mukhtasar identifies the Deceiver as Satan; al-Muyassar, as any deceiver among jinn and humans.",
           "note": "نهى/نُهي → prohibited (glossary §5). Sentence-initial name capitalised; كل مخادع → any deceiver."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النهي عن الاغترار بالدنيا والشيطان",
+          "after": "النَّهْيُ عَنِ الِاغْتِرَارِ بِالدُّنْيَا وَالشَّيْطَانِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نُهي الناس عن الاغترار بالحياة الدنيا وشهواتها، وعن أن يخدعهم المخادع بالله، وهو الشيطان عند المختصر، وكل مخادع من الجن والإنس عند الميسر.",
+          "after": "نُهِيَ النَّاسُ عَنِ الِاغْتِرَارِ بِالْحَيَاةِ الدُّنْيَا وَشَهَوَاتِهَا، وَعَنْ أَنْ يَخْدَعَهُمُ الْمُخَادِعُ بِاللَّهِ، وَهُوَ الشَّيْطَانُ عِنْدَ الْمُخْتَصَرِ، وَكُلُّ مُخَادِعٍ مِنَ الْجِنِّ وَالْإِنْسِ عِنْدَ الْمُيَسَّرِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

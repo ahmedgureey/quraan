@@ -15,7 +15,7 @@
       "claimId": "057-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -30,6 +30,17 @@
           "before": "Suuradda Al-Xadiid waa suurad Madani ah. Waxay ku bilaabanaysaa tasbiixda abuurka iyo magacyada Alle, waxayna ugu yeedhaysaa iimaan iyo ka bixinta hantida Alle dadka ku wakiishay. Waxay tilmaamaysaa nuurka mu'miniinta iyo munaafiqiinta laga xidhay, khushuuca qalbiyada, xaqiiqada adduunka, qadarka, iyo rasuullada iyo miisaanka. Waxay ku dhammaanaysaa taqwo iyo laba ajar. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda Al-Xadiid waa suurad Madani ah. Waxay ku bilaabanaysaa tasbiixda abuurka iyo magacyada Alle, waxayna ugu yeedhaysaa iimaanka iyo ka bixinta hantida Alle dadka ku wakiishay. Waxay tilmaamaysaa nuurka mu'miniinta iyo munaafiqiinta laga xidhay, khushuuca qalbiyada, xaqiiqada adduunka, qadarka, iyo rasuullada iyo miisaanka. Waxay ku dhammaanaysaa taqwada iyo labada ajar. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "Definite forms in running text (iimaanka, taqwada, labada ajar), as the Arabic التقوى والأجرين."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الحديد سورة مدنية. تبدأ بتسبيح الخلق وأسماء الله، وتدعو إلى الإيمان والإنفاق مما استخلف الله فيه الناس، وتذكر نور المؤمنين وحجب المنافقين، وخشوع القلوب، وحقيقة الدنيا، والقدر، والرسل والميزان، وتختم بالتقوى والأجرين. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْحَدِيدِ سُورَةٌ مَدَنِيَّةٌ. تَبْدَأُ بِتَسْبِيحِ الْخَلْقِ وَأَسْمَاءِ اللَّهِ، وَتَدْعُو إِلَى الْإِيمَانِ وَالْإِنْفَاقِ مِمَّا اسْتَخْلَفَ اللَّهُ فِيهِ النَّاسَ، وَتَذْكُرُ نُورَ الْمُؤْمِنِينَ وَحَجْبَ الْمُنَافِقِينَ، وَخُشُوعَ الْقُلُوبِ، وَحَقِيقَةَ الدُّنْيَا، وَالْقَدَرَ، وَالرُّسُلَ وَالْمِيزَانَ، وَتُخْتَمُ بِالتَّقْوَى وَالْأَجْرَيْنِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -78,6 +89,28 @@
           "before": "People are commanded to believe in Allah and His Messenger and to spend from the wealth Allah has made them stewards of; whoever combines faith and spending has a great reward. al-Sa'di: so that He may see how they act.",
           "after": "People are commanded to believe in Allah and His Messenger and to spend from the wealth Allah has made them stewards of; whoever combines faith and spending has a great reward. Al-Sa'di: He made them stewards so that He may see how they act.",
           "note": "Al-Sa'di fragment made a full clause as in the revised Arabic. Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإيمان والإنفاق مما استخلف الله فيه",
+          "after": "الْإِيمَانُ وَالْإِنْفَاقُ مِمَّا اسْتَخْلَفَ اللَّهُ فِيهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الناس بالإيمان بالله ورسوله والإنفاق من المال الذي استخلفهم الله فيه، ومن جمع بين الإيمان والإنفاق فله ثواب عظيم، وذكر السعدي أنه استخلفهم فيه لينظر كيف يعملون.",
+          "after": "أُمِرَ النَّاسُ بِالْإِيمَانِ بِاللَّهِ وَرَسُولِهِ وَالْإِنْفَاقِ مِنَ الْمَالِ الَّذِي اسْتَخْلَفَهُمُ اللَّهُ فِيهِ، وَمَنْ جَمَعَ بَيْنَ الْإِيمَانِ وَالْإِنْفَاقِ فَلَهُ ثَوَابٌ عَظِيمٌ، وَذَكَرَ السَّعْدِيُّ أَنَّهُ اسْتَخْلَفَهُمْ فِيهِ لِيَنْظُرَ كَيْفَ يَعْمَلُونَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -85,7 +118,7 @@
       "claimId": "057-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -116,6 +149,28 @@
           "before": "People are commanded to race towards the means of forgiveness and Paradise. al-Muyassar: sincere repentance and avoiding sins; al-Sa'di: repentance, seeking forgiveness and good deeds. Paradise is Allah's grace.",
           "after": "People are commanded to race towards the means of forgiveness and Paradise. Al-Muyassar: sincere repentance and avoiding sins; al-Sa'di: repentance, seeking forgiveness and good deeds, and Paradise is Allah's grace.",
           "note": "In the Arabic 'Paradise is Allah's grace' is part of al-Sa'di's statement; the separate sentence detached it from the attribution. Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "المسابقة إلى المغفرة والجنة",
+          "after": "الْمُسَابَقَةُ إِلَى الْمَغْفِرَةِ وَالْجَنَّةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الناس بالمسابقة إلى أسباب المغفرة والجنة، قال الميسر: التوبة النصوح والابتعاد عن المعاصي، وقال السعدي: التوبة والاستغفار والعمل الصالح، والجنة فضل الله.",
+          "after": "أُمِرَ النَّاسُ بِالْمُسَابَقَةِ إِلَى أَسْبَابِ الْمَغْفِرَةِ وَالْجَنَّةِ، قَالَ الْمُيَسَّرُ: التَّوْبَةُ النَّصُوحُ وَالِابْتِعَادُ عَنِ الْمَعَاصِي، وَقَالَ السَّعْدِيُّ: التَّوْبَةُ وَالِاسْتِغْفَارُ وَالْعَمَلُ الصَّالِحُ، وَالْجَنَّةُ فَضْلُ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -123,17 +178,40 @@
       "claimId": "057-c03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": []
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التقوى والإيمان بالرسول",
+          "after": "التَّقْوَى وَالْإِيمَانُ بِالرَّسُولِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر المؤمنون بتقوى الله والإيمان برسوله، ووُعدوا بنصيبين من الأجر، ونور يهتدون به، ومغفرة لذنوبهم.",
+          "after": "أُمِرَ الْمُؤْمِنُونَ بِتَقْوَى اللَّهِ وَالْإِيمَانِ بِرَسُولِهِ، وَوُعِدُوا بِنَصِيبَيْنِ مِنَ الْأَجْرِ، وَنُورٍ يَهْتَدُونَ بِهِ، وَمَغْفِرَةٍ لِذُنُوبِهِمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ]
     },
     {
       "claimId": "057-c04",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -170,6 +248,28 @@
           "before": "Believers are urged to let their hearts soften and be humbled at the remembrance of Allah and on hearing the Quran. al-Muyassar: the verse urges tenderness and humility; al-Sa'di: Allah reproaches the believers for lacking this.",
           "after": "Believers are urged to let their hearts soften and be humbled at the remembrance of Allah and on hearing the Quran. Al-Muyassar: the verse urges tenderness and humility; al-Sa'di: Allah reproaches the believers for lacking this.",
           "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "خشوع القلوب لذكر الله",
+          "after": "خُشُوعُ الْقُلُوبِ لِذِكْرِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "يُستحثّ المؤمنون على أن تلين قلوبهم وتخشع عند ذكر الله وسماع القرآن، وقال الميسر: في الآية الحث على الرقة والخشوع، وقال السعدي: عاتب الله المؤمنين على عدم ذلك.",
+          "after": "يُسْتَحَثُّ الْمُؤْمِنُونَ عَلَى أَنْ تَلِينَ قُلُوبُهُمْ وَتَخْشَعَ عِنْدَ ذِكْرِ اللَّهِ وَسَمَاعِ الْقُرْآنِ، وَقَالَ الْمُيَسَّرُ: فِي الْآيَةِ الْحَثُّ عَلَى الرِّقَّةِ وَالْخُشُوعِ، وَقَالَ السَّعْدِيُّ: عَاتَبَ اللَّهُ الْمُؤْمِنِينَ عَلَى عَدَمِ ذَلِكَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -216,6 +316,28 @@
           "before": "Every calamity on earth or in oneself is written in the Preserved Tablet before creation, so that people do not grieve over what they missed or exult arrogantly over what they were given. al-Sa'di: rather, they busy themselves thanking the Giver.",
           "after": "Every calamity on earth or in oneself is written in the Preserved Tablet before creation, so that people do not grieve over what they missed or exult arrogantly over what they were given. Al-Sa'di: rather, they busy themselves thanking the Giver.",
           "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الإيمان بالقدر وترك الأسى والبطر",
+          "after": "الْإِيمَانُ بِالْقَدَرِ وَتَرْكُ الْأَسَى وَالْبَطَرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "كل مصيبة في الأرض أو في الأنفس مكتوبة في اللوح المحفوظ قبل الخلق، لكيلا يحزن الناس على ما فاتهم ولا يفرحوا فرح بطر بما آتاهم، وقال السعدي: بل يشتغلون بشكر مَن أولاهم النعم.",
+          "after": "كُلُّ مُصِيبَةٍ فِي الْأَرْضِ أَوْ فِي الْأَنْفُسِ مَكْتُوبَةٌ فِي اللَّوْحِ الْمَحْفُوظِ قَبْلَ الْخَلْقِ، لِكَيْلَا يَحْزَنَ النَّاسُ عَلَى مَا فَاتَهُمْ وَلَا يَفْرَحُوا فَرَحَ بَطَرٍ بِمَا آتَاهُمْ، وَقَالَ السَّعْدِيُّ: بَلْ يَشْتَغِلُونَ بِشُكْرِ مَنْ أَوْلَاهُمُ النِّعَمَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -223,11 +345,34 @@
       "claimId": "057-p01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": []
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من قسوة القلب",
+          "after": "التَّحْذِيرُ مِنْ قَسْوَةِ الْقَلْبِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "حُذّر المؤمنون من التشبه بمن أُعطوا الكتاب قبلهم (قال المختصر والميسر: اليهود والنصارى) في قسوة القلوب، إذ طال عليهم الزمن فقست قلوبهم وخرج كثير منهم عن طاعة الله.",
+          "after": "حُذِّرَ الْمُؤْمِنُونَ مِنَ التَّشَبُّهِ بِمَنْ أُعْطُوا الْكِتَابَ قَبْلَهُمْ (قَالَ الْمُخْتَصَرُ وَالْمُيَسَّرُ: الْيَهُودُ وَالنَّصَارَى) فِي قَسْوَةِ الْقُلُوبِ، إِذْ طَالَ عَلَيْهِمُ الزَّمَنُ فَقَسَتْ قُلُوبُهُمْ وَخَرَجَ كَثِيرٌ مِنْهُمْ عَنْ طَاعَةِ اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ]
     },
     {
       "claimId": "057-p02",
@@ -275,6 +420,28 @@
           "before": "People are commanded to know the reality of this world: bodies play in it and hearts are distracted by it, people adorn themselves, boast and compete in wealth and children; it is like crops that delight the farmers, then dry, yellow and crumble. al-Mukhtasar: whoever prefers its passing enjoyment to the Hereafter is the loser.",
           "after": "People are commanded to know the reality of this world: bodies play in it and hearts are distracted by it, people adorn themselves, boast and compete in wealth and children. It is like crops that delight the farmers, then dry, yellow and crumble. Al-Mukhtasar: whoever prefers its passing enjoyment to the Hereafter is the loser.",
           "note": "Long sentence split in two. Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاغترار بالحياة الدنيا",
+          "after": "التَّحْذِيرُ مِنَ الِاغْتِرَارِ بِالْحَيَاةِ الدُّنْيَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الناس أن يعلموا حقيقة الدنيا: يلعب بها البدن ويلهو بها القلب، ويتزين الناس بها ويتفاخرون ويتباهون بكثرة الأموال والأولاد. ومثلها كزرع أعجب الزراع ثم يبس واصفرّ وصار فتاتًا، وقال المختصر: من آثر متاعها الزائل على الآخرة فهو خاسر.",
+          "after": "أُمِرَ النَّاسُ أَنْ يَعْلَمُوا حَقِيقَةَ الدُّنْيَا: يَلْعَبُ بِهَا الْبَدَنُ وَيَلْهُو بِهَا الْقَلْبُ، وَيَتَزَيَّنُ النَّاسُ بِهَا وَيَتَفَاخَرُونَ وَيَتَبَاهَوْنَ بِكَثْرَةِ الْأَمْوَالِ وَالْأَوْلَادِ. وَمَثَلُهَا كَزَرْعٍ أَعْجَبَ الزُّرَّاعَ ثُمَّ يَبِسَ وَاصْفَرَّ وَصَارَ فُتَاتًا، وَقَالَ الْمُخْتَصَرُ: مَنْ آثَرَ مَتَاعَهَا الزَّائِلَ عَلَى الْآخِرَةِ فَهُوَ خَاسِرٌ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     },
@@ -282,11 +449,34 @@
       "claimId": "057-p03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": []
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من الاختيال والفخر",
+          "after": "التَّحْذِيرُ مِنَ الِاخْتِيَالِ وَالْفَخْرِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لا يحب الله كل متكبر يفخر على الناس بما أعطاه الله.",
+          "after": "لَا يُحِبُّ اللَّهُ كُلَّ مُتَكَبِّرٍ يَفْخَرُ عَلَى النَّاسِ بِمَا أَعْطَاهُ اللَّهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ]
     },
     {
       "claimId": "057-p04",
@@ -330,6 +520,28 @@
           "before": "Those who withhold what they are obliged to give and urge others to be miserly are losers; whoever turns from obeying Allah harms only himself. al-Sa'di: they combine two blameworthy traits.",
           "after": "Those who withhold what they are obliged to give and urge others to be miserly are losers; whoever turns from obeying Allah harms only himself. Al-Sa'di: they combine two blameworthy traits.",
           "note": "Scholar name at the start of a sentence capitalised (Al-)."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من البخل والأمر به",
+          "after": "التَّحْذِيرُ مِنَ الْبُخْلِ وَالْأَمْرِ بِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "من بخلوا بما يجب عليهم بذله وأمروا غيرهم بالبخل فهم خاسرون، ومن أعرض عن طاعة الله فإنما يضر نفسه، وقال السعدي: جمعوا بين الأمرين الذميمين.",
+          "after": "مَنْ بَخِلُوا بِمَا يَجِبُ عَلَيْهِمْ بَذْلُهُ وَأَمَرُوا غَيْرَهُمْ بِالْبُخْلِ فَهُمْ خَاسِرُونَ، وَمَنْ أَعْرَضَ عَنْ طَاعَةِ اللَّهِ فَإِنَّمَا يَضُرُّ نَفْسَهُ، وَقَالَ السَّعْدِيُّ: جَمَعُوا بَيْنَ الْأَمْرَيْنِ الذَّمِيمَيْنِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ]
     }

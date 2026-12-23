@@ -15,7 +15,7 @@
       "claimId": "012-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -41,6 +41,17 @@
           "before": "Yusuf tells the full story of the Prophet Joseph: his dream, his brothers' envy, the well, the house of the 'Aziz and the trial of his wife, prison, interpreting dreams, charge of Egypt's stores, and the family's reunion. It shows the patience of Jacob and Joseph, chastity, reliance on Allah, forgiveness, and never despairing of Allah's mercy; in their stories is a lesson for people of understanding. The selected teachings are not a complete list.",
           "after": "Yusuf tells the full story of the Prophet Joseph: his dream, his brothers' envy, the well, the house of the 'Aziz and the trial caused by his wife, prison, interpreting dreams, charge of Egypt's stores, and the family's reunion. It shows the patience of Jacob and Joseph, chastity, reliance on Allah, forgiveness, and never despairing of Allah's mercy; in their stories is a lesson for people of understanding. The selected teachings are not a complete list.",
           "note": "'the trial of his wife' could be read as the wife being tried; فتنة امرأته = the trial she caused."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة يوسف تقص قصة يوسف عليه السلام كاملة: رؤياه، وحسد إخوته، والجب، وبيت العزيز وفتنة امرأته، والسجن، وتعبير الرؤى، وولايته خزائن مصر، واجتماع الأسرة. وتُبرز صبر يعقوب ويوسف، والعفة، والتوكل، والعفو، وعدم اليأس من رحمة الله، وفي قصصهم عبرة لأولي الألباب. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ يُوسُفَ تَقُصُّ قِصَّةَ يُوسُفَ عَلَيْهِ السَّلَامُ كَامِلَةً: رُؤْيَاهُ، وَحَسَدَ إِخْوَتِهِ، وَالْجُبَّ، وَبَيْتَ الْعَزِيزِ وَفِتْنَةَ امْرَأَتِهِ، وَالسِّجْنَ، وَتَعْبِيرَ الرُّؤَى، وَوِلَايَتَهُ خَزَائِنَ مِصْرَ، وَاجْتِمَاعَ الْأُسْرَةِ. وَتُبْرِزُ صَبْرَ يَعْقُوبَ وَيُوسُفَ، وَالْعِفَّةَ، وَالتَّوَكُّلَ، وَالْعَفْوَ، وَعَدَمَ الْيَأْسِ مِنْ رَحْمَةِ اللَّهِ، وَفِي قَصَصِهِمْ عِبْرَةٌ لِأُولِي الْأَلْبَابِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -49,40 +60,109 @@
       "claimId": "012-c01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "عبادة الله وحده — دعوة يوسف",
+          "after": "عِبَادَةُ اللَّهِ وَحْدَهُ — دَعْوَةُ يُوسُفَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن يوسف في السجن أن ما يُعبد من دون الله أسماء لا حقيقة لها، وأن الله أمر ألا يُعبد إلا هو، وذلك الدين القيم.",
+          "after": "بَيَّنَ يُوسُفُ فِي السِّجْنِ أَنَّ مَا يُعْبَدُ مِنْ دُونِ اللَّهِ أَسْمَاءٌ لَا حَقِيقَةَ لَهَا، وَأَنَّ اللَّهَ أَمَرَ أَلَّا يُعْبَدَ إِلَّا هُوَ، وَذَلِكَ الدِّينُ الْقَيِّمُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "012-c02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الصبر الجميل والشكوى إلى الله وحده",
+          "after": "الصَّبْرُ الْجَمِيلُ وَالشَّكْوَى إِلَى اللَّهِ وَحْدَهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "صبر يعقوب صبرًا جميلًا بلا شكوى إلى الخلق، وأخبر أنه لا يرفع شكوى همّه الشديد وحزنه إلا إلى الله.",
+          "after": "صَبَرَ يَعْقُوبُ صَبْرًا جَمِيلًا بِلَا شَكْوَى إِلَى الْخَلْقِ، وَأَخْبَرَ أَنَّهُ لَا يَرْفَعُ شَكْوَى هَمِّهِ الشَّدِيدِ وَحُزْنِهِ إِلَّا إِلَى اللَّهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "012-c03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "العفة والاستعاذة بالله من الفاحشة",
+          "after": "الْعِفَّةُ وَالِاسْتِعَاذَةُ بِاللَّهِ مِنَ الْفَاحِشَةِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "لما دُعي يوسف إلى الفاحشة استعاذ بالله وامتنع، وذكر السعدي أن صبره هذا صبر اختيار وهو أعظم أجرًا.",
+          "after": "لَمَّا دُعِيَ يُوسُفُ إِلَى الْفَاحِشَةِ اسْتَعَاذَ بِاللَّهِ وَامْتَنَعَ، وَذَكَرَ السَّعْدِيُّ أَنَّ صَبْرَهُ هَذَا صَبْرُ اخْتِيَارٍ وَهُوَ أَعْظَمُ أَجْرًا.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "012-c04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -97,6 +177,28 @@
           "before": "Joseph explained that whoever is mindful of Allah and remains patient will be rewarded, for Allah never lets the reward of those who do good go to nothing.",
           "after": "Joseph explained that whoever is mindful of Allah and remains patient will be rewarded, for Allah never lets the reward of those who do good go to waste.",
           "note": "'go to nothing' is not idiomatic; 'go to waste'."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التقوى والصبر لا يضيع أجرهما",
+          "after": "التَّقْوَى وَالصَّبْرُ لَا يَضِيعُ أَجْرُهُمَا",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "بيّن يوسف أن من اتقى الله وصبر فإن الله لا يُبطل ثواب من أحسن.",
+          "after": "بَيَّنَ يُوسُفُ أَنَّ مَنِ اتَّقَى اللَّهَ وَصَبَرَ فَإِنَّ اللَّهَ لَا يُبْطِلُ ثَوَابَ مَنْ أَحْسَنَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -105,11 +207,34 @@
       "claimId": "012-c05",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "العفو عمّن أساء",
+          "after": "الْعَفْوُ عَمَّنْ أَسَاءَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "قال يوسف لإخوته: لا لوم عليكم ولا عتاب في هذا اليوم، ودعا الله أن يغفر لهم، فهو أعظم من يرحم.",
+          "after": "قَالَ يُوسُفُ لِإِخْوَتِهِ: لَا لَوْمَ عَلَيْكُمْ وَلَا عِتَابَ فِي هَذَا الْيَوْمِ، وَدَعَا اللَّهَ أَنْ يَغْفِرَ لَهُمْ، فَهُوَ أَعْظَمُ مَنْ يَرْحَمُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
@@ -154,6 +279,28 @@
           "before": "The Messenger ﷺ is commanded to declare that his way is calling to Allah on the basis of clear insight, both he and those who follow him.",
           "after": "The Messenger ﷺ is commanded to declare that his way, and the way of those who follow him, is calling to Allah on the basis of clear insight.",
           "note": "Follows the reworded Arabic."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الدعوة إلى الله على بصيرة",
+          "after": "الدَّعْوَةُ إِلَى اللَّهِ عَلَى بَصِيرَةٍ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر الرسول ﷺ أن يعلن أن سبيله وسبيل من اتبعه هي الدعوة إلى الله دعوةً قائمة على بصيرة.",
+          "after": "أُمِرَ الرَّسُولُ ﷺ أَنْ يُعْلِنَ أَنَّ سَبِيلَهُ وَسَبِيلَ مَنِ اتَّبَعَهُ هِيَ الدَّعْوَةُ إِلَى اللَّهِ دَعْوَةً قَائِمَةً عَلَى بَصِيرَةٍ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": [
@@ -169,44 +316,136 @@
       "claimId": "012-p01",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من اليأس من روح الله",
+          "after": "التَّحْذِيرُ مِنَ الْيَأْسِ مِنْ رَوْحِ اللَّهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "قال يعقوب لبنيه: لا تقطعوا رجاءكم من فرج الله ورحمته، فلا يقنط من رحمته إلا الجاحدون.",
+          "after": "قَالَ يَعْقُوبُ لِبَنِيهِ: لَا تَقْطَعُوا رَجَاءَكُمْ مِنْ فَرَجِ اللَّهِ وَرَحْمَتِهِ، فَلَا يَقْنَطُ مِنْ رَحْمَتِهِ إِلَّا الْجَاحِدُونَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "012-p02",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من كيد الشيطان والحسد",
+          "after": "التَّحْذِيرُ مِنْ كَيْدِ الشَّيْطَانِ وَالْحَسَدِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "نهى يعقوب يوسف أن يقص رؤياه على إخوته لئلا يحسدوه ويحتالوا للإضرار به، فالشيطان عدوّ ظاهر العداوة للإنسان.",
+          "after": "نَهَى يَعْقُوبُ يُوسُفَ أَنْ يَقُصَّ رُؤْيَاهُ عَلَى إِخْوَتِهِ لِئَلَّا يَحْسُدُوهُ وَيَحْتَالُوا لِلْإِضْرَارِ بِهِ، فَالشَّيْطَانُ عَدُوٌّ ظَاهِرُ الْعَدَاوَةِ لِلْإِنْسَانِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "012-p03",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من النفس الأمارة بالسوء",
+          "after": "التَّحْذِيرُ مِنَ النَّفْسِ الْأَمَّارَةِ بِالسُّوءِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "النفس كثيرًا ما تدفع صاحبها إلى المعاصي، إلا من رحمه الله وعصمه.",
+          "after": "النَّفْسُ كَثِيرًا مَا تَدْفَعُ صَاحِبَهَا إِلَى الْمَعَاصِي، إِلَّا مَنْ رَحِمَهُ اللَّهُ وَعَصَمَهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     },
     {
       "claimId": "012-p04",
       "result": {
         "so": "ok",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
-      "edits": [],
+      "edits": [
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من خلط الإيمان بالشرك",
+          "after": "التَّحْذِيرُ مِنْ خَلْطِ الْإِيمَانِ بِالشِّرْكِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أكثر الناس يقرون بأن الله الخالق الرازق، وهم مع ذلك يشركون معه غيره في العبادة.",
+          "after": "أَكْثَرُ النَّاسِ يُقِرُّونَ بِأَنَّ اللَّهَ الْخَالِقُ الرَّازِقُ، وَهُمْ مَعَ ذَلِكَ يُشْرِكُونَ مَعَهُ غَيْرَهُ فِي الْعِبَادَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        }
+      ],
       "findings": []
     }
   ]

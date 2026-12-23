@@ -15,7 +15,7 @@
       "claimId": "108-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -30,6 +30,17 @@
           "before": "Suuradda Al-Kawthar waa suurad Makki ah. Alle wuxuu Nebiga ﷺ u sheegayaa inuu siiyey khayr badan, oo uu ka mid yahay webiga Kawthar ee Jannada, wuxuuna faraya inuu nimcadaas ugu mahadnaqo inuu Alle keligiis u tukado oo u gowraco. Waxay sheegaysaa in kan neceb Nebiga ﷺ uu yahay kan khayr kasta ka go'ay. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda Al-Kawthar waa suurad Makki ah. Alle wuxuu Nebiga ﷺ u sheegayaa inuu siiyey khayr badan, oo uu ka mid yahay webiga Kawthar ee Jannada, wuxuuna faraya inuu nimcadaas ugu mahadnaqo inuu Alle keligiis u tukado oo u gawraco. Waxay sheegaysaa in kan neceb Nebiga ﷺ uu yahay kan khayr kasta ka go'ay. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "Spelling gawrac, as in 108-c01."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الكوثر سورة مكية. يخبر الله نبيه ﷺ أنه أعطاه الخير الكثير ومنه نهر الكوثر في الجنة، ويأمره بشكر هذه النعمة بالصلاة والذبح لله وحده، ويخبر أن مبغضه هو المنقطع عن كل خير. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الْكَوْثَرِ سُورَةٌ مَكِّيَّةٌ. يُخْبِرُ اللَّهُ نَبِيَّهُ ﷺ أَنَّهُ أَعْطَاهُ الْخَيْرَ الْكَثِيرَ وَمِنْهُ نَهْرُ الْكَوْثَرِ فِي الْجَنَّةِ، وَيَأْمُرُهُ بِشُكْرِ هَذِهِ النِّعْمَةِ بِالصَّلَاةِ وَالذَّبْحِ لِلَّهِ وَحْدَهُ، وَيُخْبِرُ أَنَّ مُبْغِضَهُ هُوَ الْمُنْقَطِعُ عَنْ كُلِّ خَيْرٍ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -38,7 +49,7 @@
       "claimId": "108-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -75,6 +86,28 @@
           "before": "The Prophet ﷺ was commanded to give thanks for Allah's favour by praying to Him alone and sacrificing in His name, unlike the polytheists who sacrificed to their idols. al-Sa'di: these two acts are named because they are among the best: prayer is the submission of heart and body, and sacrifice gives up wealth the soul loves.",
           "after": "The Prophet ﷺ was commanded to give thanks for Allah's favour by praying to Him alone and sacrificing in His name, unlike the polytheists who sacrificed to their idols. Al-Sa'di: these two acts are named because they are among the best: prayer is the submission of heart and body, and sacrifice gives up wealth the soul loves.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "إخلاص الصلاة والذبح لله وحده",
+          "after": "إِخْلَاصُ الصَّلَاةِ وَالذَّبْحِ لِلَّهِ وَحْدَهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ أن يشكر نعمة الله بالصلاة له وحده والذبح على اسمه، خلافًا لما يفعله المشركون من الذبح لأوثانهم، وقال السعدي: خص هاتين العبادتين لأنهما من أفضل القربات؛ ففي الصلاة خضوع القلب والجوارح، وفي النحر إخراج للمال الذي جُبلت النفوس على محبته.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ أَنْ يَشْكُرَ نِعْمَةَ اللَّهِ بِالصَّلَاةِ لَهُ وَحْدَهُ وَالذَّبْحِ عَلَى اسْمِهِ، خِلَافًا لِمَا يَفْعَلُهُ الْمُشْرِكُونَ مِنَ الذَّبْحِ لِأَوْثَانِهِمْ، وَقَالَ السَّعْدِيُّ: خَصَّ هَاتَيْنِ الْعِبَادَتَيْنِ لِأَنَّهُمَا مِنْ أَفْضَلِ الْقُرُبَاتِ؛ فَفِي الصَّلَاةِ خُضُوعُ الْقَلْبِ وَالْجَوَارِحِ، وَفِي النَّحْرِ إِخْرَاجٌ لِلْمَالِ الَّذِي جُبِلَتِ النُّفُوسُ عَلَى مَحَبَّتِهِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -83,7 +116,7 @@
       "claimId": "108-p01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -109,6 +142,28 @@
           "before": "Whoever hates the Prophet ﷺ is the one cut off from all good and forgotten. al-Muyassar: whoever hates him and the guidance and light he brought; al-Sa'di: whoever hates, blames or belittles him.",
           "after": "Whoever hates the Prophet ﷺ is the one cut off from all good and forgotten. Al-Muyassar: whoever hates him and the guidance and light he brought; al-Sa'di: whoever hates, blames or belittles him.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "التحذير من بغض النبي ﷺ وما جاء به",
+          "after": "التَّحْذِيرُ مِنْ بُغْضِ النَّبِيِّ ﷺ وَمَا جَاءَ بِهِ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "مبغض النبي ﷺ هو المنقطع عن كل خير المنسي، وقال الميسر: مبغضك ومبغض ما جئت به من الهدى والنور، وقال السعدي: مبغضك وذامّك ومنتقصك.",
+          "after": "مُبْغِضُ النَّبِيِّ ﷺ هُوَ الْمُنْقَطِعُ عَنْ كُلِّ خَيْرٍ الْمَنْسِيُّ، وَقَالَ الْمُيَسَّرُ: مُبْغِضُكَ وَمُبْغِضُ مَا جِئْتَ بِهِ مِنَ الْهُدَى وَالنُّورِ، وَقَالَ السَّعْدِيُّ: مُبْغِضُكَ وَذَامُّكَ وَمُنْتَقِصُكَ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []

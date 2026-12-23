@@ -15,7 +15,7 @@
       "claimId": "094-overview",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
       },
@@ -30,6 +30,17 @@
           "before": "Suuradda Ash-Sharx waa suurad Makki ah. Waxay xusuusinaysaa nimcooyinkii Alle ee Nebiga ﷺ: laabtiisa oo la ballaadhiyey, culayskii oo laga qaaday, iyo magaciisa oo kor loo qaaday. Waxay u ballanqaadaysaa in dhibka uu la socdo faraj, waxayna faraysaa in marka shaqada laga dhammeeyo cibaadada lagu dadaalo, Alle keligiisna loo jeesto. Casharrada la doortay ma aha liis dhammaystiran.",
           "after": "Suuradda Ash-Sharx waa suurad Makki ah. Waxay xusuusinaysaa nimcooyinkii Alle ee Nebiga ﷺ: laabtiisa oo la ballaadhiyey, culayskii oo laga qaaday, iyo magaciisa oo kor loo qaaday. Waxay u ballanqaadaysaa in dhibka uu la socdo faraj, waxayna faraysaa in marka uu shaqadiisa ka dhammeeyo uu cibaadada ku dadaalo, Alle keligiisna u jeesto. Casharrada la doortay ma aha liis dhammaystiran.",
           "note": "Arabic addresses the command to the Prophet ﷺ (تأمره); the Somali had made it impersonal."
+        },
+        {
+          "language": "ar",
+          "field": "text",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "سورة الشرح سورة مكية. تذكّر النبي ﷺ بنعم الله عليه من شرح صدره ووضع الحمل عنه ورفع ذكره، وتبشره بأن الفرج يصحب الضيق، وتأمره إذا فرغ من أعماله أن يجتهد في العبادة، ويجعل رغبته إلى الله وحده. والتعاليم المختارة ليست حصرًا لما في السورة.",
+          "after": "سُورَةُ الشَّرْحِ سُورَةٌ مَكِّيَّةٌ. تُذَكِّرُ النَّبِيَّ ﷺ بِنِعَمِ اللَّهِ عَلَيْهِ مِنْ شَرْحِ صَدْرِهِ وَوَضْعِ الْحِمْلِ عَنْهُ وَرَفْعِ ذِكْرِهِ، وَتُبَشِّرُهُ بِأَنَّ الْفَرَجَ يَصْحَبُ الضِّيقَ، وَتَأْمُرُهُ إِذَا فَرَغَ مِنْ أَعْمَالِهِ أَنْ يَجْتَهِدَ فِي الْعِبَادَةِ، وَيَجْعَلَ رَغْبَتَهُ إِلَى اللَّهِ وَحْدَهُ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -38,7 +49,7 @@
       "claimId": "094-c01",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -64,6 +75,28 @@
           "before": "With difficulty and distress come ease and relief. al-Mukhtasar: once you know this, do not let your people's harm frighten you or turn you from calling to Allah; al-Sa'di: great good news, for whenever there is hardship, ease accompanies it.",
           "after": "With difficulty and distress come ease and relief. Al-Mukhtasar: once you know this, do not let your people's harm frighten you or turn you from calling to Allah; al-Sa'di: great good news, for whenever there is hardship, ease accompanies it.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الفرج يصحب الضيق",
+          "after": "الْفَرَجُ يَصْحَبُ الضِّيقَ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "مع الشدة والضيق سهولة وفرج، وقال المختصر: إذا علمت ذلك فلا يهولنك أذى قومك ولا يصدنك عن الدعوة، وقال السعدي: بشارة عظيمة أنه كلما وجد عسر فإن اليسر يقارنه ويصاحبه.",
+          "after": "مَعَ الشِّدَّةِ وَالضِّيقِ سُهُولَةٌ وَفَرَجٌ، وَقَالَ الْمُخْتَصَرُ: إِذَا عَلِمْتَ ذَلِكَ فَلَا يَهُولَنَّكَ أَذَى قَوْمِكَ وَلَا يَصُدَّنَّكَ عَنِ الدَّعْوَةِ، وَقَالَ السَّعْدِيُّ: بِشَارَةٌ عَظِيمَةٌ أَنَّهُ كُلَّمَا وُجِدَ عُسْرٌ فَإِنَّ الْيُسْرَ يُقَارِنُهُ وَيُصَاحِبُهُ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
@@ -72,7 +105,7 @@
       "claimId": "094-c02",
       "result": {
         "so": "corrected",
-        "ar": "ok",
+        "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
       },
@@ -98,6 +131,28 @@
           "before": "The Prophet ﷺ was commanded, when free of his work, to strive in worshipping his Lord and to turn his hopes to Allah alone. al-Sa'di: Allah commanded His Messenger primarily, and the believers as his followers; do not be like those who, when free, turn to play and away from remembering their Lord.",
           "after": "The Prophet ﷺ was commanded, when free of his work, to strive in worshipping his Lord and to turn his hopes to Allah alone. Al-Sa'di: Allah commanded His Messenger primarily, and the believers as his followers; do not be like those who, when free, turn to play and away from remembering their Lord.",
           "note": "Sentence-initial scholar name capitalised."
+        },
+        {
+          "language": "ar",
+          "field": "title",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "الاجتهاد في العبادة والرغبة إلى الله وحده",
+          "after": "الِاجْتِهَادُ فِي الْعِبَادَةِ وَالرَّغْبَةُ إِلَى اللَّهِ وَحْدَهُ",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "ar",
+          "field": "explanation",
+          "types": [
+            "diacritics"
+          ],
+          "severity": "minor",
+          "before": "أُمر النبي ﷺ إذا فرغ من أعماله أن يجتهد في عبادة ربه، ويجعل رغبته إلى الله وحده، وقال السعدي: أمر الله رسوله أصلًا والمؤمنين تبعًا، ولا تكن ممن إذا تفرغوا لعبوا وأعرضوا عن ذكر ربهم.",
+          "after": "أُمِرَ النَّبِيُّ ﷺ إِذَا فَرَغَ مِنْ أَعْمَالِهِ أَنْ يَجْتَهِدَ فِي عِبَادَةِ رَبِّهِ، وَيَجْعَلَ رَغْبَتَهُ إِلَى اللَّهِ وَحْدَهُ، وَقَالَ السَّعْدِيُّ: أَمَرَ اللَّهُ رَسُولَهُ أَصْلًا وَالْمُؤْمِنِينَ تَبَعًا، وَلَا تَكُنْ مِمَّنْ إِذَا تَفَرَّغُوا لَعِبُوا وَأَعْرَضُوا عَنْ ذِكْرِ رَبِّهِمْ.",
+          "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
         }
       ],
       "findings": []
