@@ -425,8 +425,10 @@ void main() {
     final next = find.byKey(const ValueKey('surah-next'));
     await open(t, 113);
     await scrollTo(t, next);
-    expect(find.textContaining('112. الإخلاص'), findsOneWidget);
-    expect(find.textContaining('114. الناس'), findsOneWidget);
+    Finder inside(Finder button, String text) =>
+        find.descendant(of: button, matching: find.textContaining(text));
+    expect(inside(previous, '112. الإخلاص'), findsOneWidget);
+    expect(inside(next, '114. الناس'), findsOneWidget);
     await t.tap(next);
     await settle(t);
     expect(openNumber(t), 114);

@@ -10,6 +10,12 @@ abstract final class AppIcons {
   static const IconData settings = Icons.settings_outlined;
   static const IconData info = Icons.info_outline;
   static const IconData overview = Icons.article_outlined;
+  static const IconData introduction = Icons.auto_stories_outlined;
+  static const IconData themes = Icons.category_outlined;
+  static const IconData lessons = Icons.school_outlined;
+  static const IconData revelationContext = Icons.history_edu_outlined;
+  static const IconData relatedSurahs = Icons.link;
+  static const IconData disputed = Icons.compare_arrows;
   static const IconData commands = Icons.check_circle_outline;
   static const IconData prohibitions = Icons.do_not_disturb_on_outlined;
   static const IconData references = Icons.library_books_outlined;

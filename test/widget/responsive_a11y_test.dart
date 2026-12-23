@@ -141,8 +141,8 @@ void main() {
     await launchApp(t, size: const Size(1280, 800), prefs: prefs('en'));
     expect(t.getSize(find.byKey(const ValueKey('surah-1'))).width, 640);
     await openSurah(t, 1);
-    await scrollTo(t, find.byType(TeachingItem));
-    final item = find.byType(TeachingItem).first;
+    final item = find.byKey(const ValueKey('001-c01'));
+    await scrollTo(t, item);
     await t.ensureVisible(item);
     expect(t.getSize(item).width, lessThanOrEqualTo(640));
   });

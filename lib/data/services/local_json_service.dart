@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import '../content_exception.dart';
 import '../models/content_metadata.dart';
 import '../models/surah.dart';
+import '../models/surah_education.dart';
 import '../models/surah_summary.dart';
 
 /// Reads the bundled content (assets/data) with Flutter's asset bundle and
@@ -53,6 +54,19 @@ class LocalJsonService {
       );
     }
     return surah;
+  }
+
+  /// Loads the educational sections of one Surah.
+  Future<SurahEducation> loadEducation(SurahSummary entry) async {
+    final path = 'education/${entry.id}.json';
+    final education = SurahEducation.fromJson(await _decode(path), path);
+    if (education.number != entry.number) {
+      throw ContentFormatException(
+        'file contains Surah ${education.number}',
+        path: path,
+      );
+    }
+    return education;
   }
 
   Future<Object?> _decode(String relativePath) async {

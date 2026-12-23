@@ -540,4 +540,44 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get scrollToTop => 'Back to top';
+
+  @override
+  String get sectionIntroduction => 'Introduction';
+
+  @override
+  String get introductionSubject => 'Subject';
+
+  @override
+  String get introductionPurpose => 'Purpose';
+
+  @override
+  String get introductionMessage => 'Central message';
+
+  @override
+  String get sectionThemes => 'Key themes';
+
+  @override
+  String get sectionLessons => 'Lessons learned';
+
+  @override
+  String get sectionRevelationContext => 'Revelation context';
+
+  @override
+  String get noRevelationContext =>
+      'No verified specific context is available in the sources consulted.';
+
+  @override
+  String get gradeAuthentic => 'Sound, per the source';
+
+  @override
+  String get gradeReported => 'Reported, not graded';
+
+  @override
+  String get gradeDisputed => 'Accounts differ';
+
+  @override
+  String get gradeWeak => 'Weak, per the source';
+
+  @override
+  String get sectionRelatedSurahs => 'Related Surahs';
 }

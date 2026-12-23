@@ -544,4 +544,44 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get scrollToTop => 'Ku noqo bilowga';
+
+  @override
+  String get sectionIntroduction => 'Hordhac';
+
+  @override
+  String get introductionSubject => 'Mawduuca';
+
+  @override
+  String get introductionPurpose => 'Ujeeddada';
+
+  @override
+  String get introductionMessage => 'Farriinta dhexe';
+
+  @override
+  String get sectionThemes => 'Mawduucyada ugu muhiimsan';
+
+  @override
+  String get sectionLessons => 'Casharrada laga baranayo';
+
+  @override
+  String get sectionRevelationContext => 'Sababta soo degista';
+
+  @override
+  String get noRevelationContext =>
+      'Ilihii la eegay lagama helin sabab gaar ah oo la xaqiijiyay.';
+
+  @override
+  String get gradeAuthentic => 'Waa sax, sida isha';
+
+  @override
+  String get gradeReported => 'Waa la wariyay, lama qiimayn';
+
+  @override
+  String get gradeDisputed => 'Waa la isku khilaafay';
+
+  @override
+  String get gradeWeak => 'Waa daciif, sida isha';
+
+  @override
+  String get sectionRelatedSurahs => 'Suuradaha la xiriira';
 }

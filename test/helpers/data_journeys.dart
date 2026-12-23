@@ -75,6 +75,9 @@ Future<void> openEverySurah(WidgetTester tester, AppLanguage language) async {
             .descendant(of: details, matching: find.byType(Scrollable))
             .first,
       );
+      // Lay out the jump to this heading before scrolling on: otherwise the
+      // next drag adds to it and can pass a heading that follows closely.
+      await tester.pump();
     }
     expect(tester.takeException(), isNull, reason: entry.id);
 

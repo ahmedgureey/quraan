@@ -5,6 +5,7 @@ import '../../core/constants/app_language.dart';
 import '../content_exception.dart';
 import '../models/content_metadata.dart';
 import '../models/surah.dart';
+import '../models/surah_education.dart';
 import '../models/surah_summary.dart';
 import '../models/verification.dart';
 import '../services/local_json_service.dart';
@@ -25,6 +26,17 @@ abstract interface class SurahRepository {
   /// not in this build, [ContentUnverifiedException] when gated, and
   /// [ContentFormatException]/[UnsupportedSchemaException] for bad files.
   Future<Surah> surah(int number);
+
+  /// The Surah's educational sections (introduction, themes, lessons …), or
+  /// `null` when there are none, or when this build may not show them. They
+  /// have their own review record: an approved Surah does not approve them.
+  Future<SurahEducation?> education(int number);
+
+  /// Like [languageApproved], for the educational sections.
+  bool educationLanguageApproved(
+    SurahEducation education,
+    AppLanguage language,
+  );
 
   /// True when the Surah is bundled and may be opened in this build.
   Future<bool> isAvailable(int number);
@@ -119,6 +131,30 @@ class JsonSurahRepository implements SurahRepository {
       allowsUnverified ||
       surah.isPending ||
       (surah.verification.translations[language]?.status.isApproved ?? false);
+
+  @override
+  Future<SurahEducation?> education(int number) async {
+    final entry = (await _loadIndex()).byNumber(number);
+    if (entry == null || !_canOpen(entry)) return null;
+    final SurahEducation education;
+    try {
+      education = await service.loadEducation(entry);
+    } on ContentNotFoundException {
+      return null; // not written yet
+    }
+    return allowsUnverified || education.verification.status.isVerified
+        ? education
+        : null;
+  }
+
+  @override
+  bool educationLanguageApproved(
+    SurahEducation education,
+    AppLanguage language,
+  ) =>
+      allowsUnverified ||
+      (education.verification.translations[language]?.status.isApproved ??
+          false);
 
   @override
   Future<TeachingSearchIndex> teachingSearchIndex(AppLanguage language) =>

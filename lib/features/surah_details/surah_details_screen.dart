@@ -26,22 +26,27 @@ import '../../core/widgets/section_header.dart';
 import '../../core/widgets/state_views.dart';
 import '../../core/widgets/surah_number_badge.dart';
 import '../../core/widgets/teaching_item.dart';
+import '../../data/content_exception.dart';
 import '../../data/models/content_metadata.dart';
 import '../../data/models/reference.dart';
 import '../../data/models/surah.dart';
+import '../../data/models/surah_education.dart';
 import '../../data/models/surah_summary.dart';
 import '../../data/models/teaching.dart';
 import '../../data/models/verification.dart';
+import '../../data/repositories/surah_repository.dart';
 import '../../data/repositories/user_data_repository.dart';
 import '../library/user_data_messages.dart';
 import '../surah_list/surah_formatting.dart';
+import 'education_sections.dart';
 import 'keep_screen_awake.dart';
 import 'reading_frame.dart';
 import 'reading_options_sheet.dart';
 import 'surah_share.dart';
 
-/// The main reading screen (SCREEN_FLOW.md §2.4): header, then Overview,
-/// Commands and Prohibitions as one continuous scroll. Never shows verse text.
+/// The main reading screen (SCREEN_FLOW.md §2.4): header, Overview,
+/// introduction and themes, Commands, Prohibitions, then lessons, revelation
+/// context and related Surahs, as one scroll. Never shows verse text.
 /// All content comes from the repository; this screen never parses JSON.
 class SurahDetailsScreen extends StatefulWidget {
   const SurahDetailsScreen({super.key, required this.args});
@@ -55,6 +60,7 @@ class SurahDetailsScreen extends StatefulWidget {
 /// Everything the screen needs, loaded together.
 typedef _DetailsData = ({
   Surah surah,
+  SurahEducation? education,
   List<SurahSummary> all,
   Map<String, TafsirSource> sources,
 });
@@ -76,17 +82,33 @@ class _SurahDetailsScreenState extends State<SurahDetailsScreen> {
     unawaited(scope.settingsController.rememberLastRead(surah.number));
     unawaited(scope.userData.addRecent(surah.number));
     final all = await repository.listSurahs();
+    final education = await _loadEducation(repository, surah);
     final ids = {
       for (final r in surah.overview.references) r.sourceId,
       for (final t in surah.teachings)
         for (final r in t.references) r.sourceId,
+      for (final r in education?.references ?? <TafsirReference>[]) r.sourceId,
     };
     final sources = <String, TafsirSource>{};
     for (final id in ids) {
       final source = await repository.source(id);
       if (source != null) sources[id] = source;
     }
-    return (surah: surah, all: all, sources: sources);
+    return (surah: surah, education: education, all: all, sources: sources);
+  }
+
+  /// The educational sections are an addition: a missing or broken file
+  /// must never keep the reader from the Surah itself.
+  Future<SurahEducation?> _loadEducation(
+    SurahRepository repository,
+    Surah surah,
+  ) async {
+    if (surah.isPending) return null;
+    try {
+      return await repository.education(surah.number);
+    } on ContentException {
+      return null;
+    }
   }
 
   void _retry() => setState(() => _data = _load());
@@ -351,10 +373,29 @@ class _DetailsViewState extends State<_DetailsView> {
     final approved = AppScope.of(context).surahRepository
         .languageApproved(surah, language);
     final overviewText = approved ? surah.overview.text.of(language) : null;
+    final repository = AppScope.of(context).surahRepository;
+    final education = data.education;
+    final sections = education == null
+        ? null
+        : EducationSections(
+            education: education,
+            language: language,
+            languageApproved: repository.educationLanguageApproved(
+              education,
+              language,
+            ),
+            sourceLabels: sourceLabels,
+            surahs: all,
+          );
     final pending = surah.isPending;
+    // The educational sections have their own review: the notice stays until
+    // both are approved.
+    final status = surah.status.isVerified && education != null
+        ? education.verification.status
+        : surah.status;
     final notice = pending
         ? l10n.contentPendingNotice
-        : switch (surah.status) {
+        : switch (status) {
             VerificationStatus.placeholder => l10n.sampleContentBanner,
             VerificationStatus.draft ||
             VerificationStatus.underReview ||
@@ -431,9 +472,9 @@ class _DetailsViewState extends State<_DetailsView> {
                 title: l10n.sectionOverview,
               ),
               if (pending)
-                _Notice(l10n.contentInPreparation)
+                SectionNotice(l10n.contentInPreparation)
               else if (overviewText == null)
-                _Notice(l10n.translationUnavailable)
+                SectionNotice(l10n.translationUnavailable)
               else
                 ReadingBlock(
                   key: const ValueKey('overview-text'),
@@ -444,7 +485,11 @@ class _DetailsViewState extends State<_DetailsView> {
                           sources: sourceLabels(surah.overview.references),
                         ),
                 ),
-              const _SectionDivider(),
+              const SectionDivider(),
+              if (sections != null) ...[
+                ...sections.opening(l10n),
+                const SectionDivider(),
+              ],
 
               // 2 — Commands and guidance
               ..._TeachingSection(
@@ -458,7 +503,7 @@ class _DetailsViewState extends State<_DetailsView> {
                 languageApproved: approved,
                 sourceLabels: sourceLabels,
               ).blocks(l10n),
-              const _SectionDivider(),
+              const SectionDivider(),
 
               // 3 — Prohibitions and warnings
               ..._TeachingSection(
@@ -474,6 +519,10 @@ class _DetailsViewState extends State<_DetailsView> {
                 languageApproved: approved,
                 sourceLabels: sourceLabels,
               ).blocks(l10n),
+              if (sections != null) ...[
+                const SectionDivider(),
+                ...sections.closing(l10n),
+              ],
             ].indexed)
               ReadableWidth.reading(
                 width: width,
@@ -494,7 +543,7 @@ class _DetailsViewState extends State<_DetailsView> {
             if (!focusMode) ...[
               ReadableWidth.reading(
                 width: width,
-                child: const _SectionDivider(),
+                child: const SectionDivider(),
               ),
               ReadableWidth.reading(
                 width: width,
@@ -505,7 +554,7 @@ class _DetailsViewState extends State<_DetailsView> {
             if (previous != null || next != null) ...[
               ReadableWidth.reading(
                 width: width,
-                child: const _SectionDivider(),
+                child: const SectionDivider(),
               ),
               ReadableWidth.reading(
                 width: width,
@@ -629,11 +678,11 @@ class _TeachingSection {
         countLabel: unfinished ? null : l10n.itemCount(items.length),
       ),
       if (unfinished)
-        _Notice(l10n.contentInPreparation)
+        SectionNotice(l10n.contentInPreparation)
       else if (!languageApproved && items.isNotEmpty)
-        _Notice(l10n.translationUnavailable)
+        SectionNotice(l10n.translationUnavailable)
       else if (items.isEmpty)
-        _Notice(l10n.emptySection)
+        SectionNotice(l10n.emptySection)
       else
         for (final (i, t) in items.indexed) _teaching(l10n, i, t),
     ];
@@ -654,31 +703,6 @@ class _TeachingSection {
       sources: sourceLabels(t.references),
     );
   }
-}
-
-/// Muted explanatory line (empty section, missing translation).
-class _Notice extends StatelessWidget {
-  const _Notice(this.text);
-
-  final String text;
-
-  @override
-  Widget build(BuildContext context) => Semantics(
-    container: true,
-    child: Padding(
-      padding: const EdgeInsetsDirectional.symmetric(horizontal: AppSpacing.xs),
-      child: Text(text, style: context.typography.supporting),
-    ),
-  );
-}
-
-/// Subtle separation between the three reading sections.
-class _SectionDivider extends StatelessWidget {
-  const _SectionDivider();
-
-  @override
-  Widget build(BuildContext context) =>
-      const Divider(height: AppSpacing.sectionGap * 1.5);
 }
 
 class _PrevNext extends StatelessWidget {

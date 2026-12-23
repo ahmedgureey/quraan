@@ -1023,6 +1023,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Back to top'**
   String get scrollToTop;
+
+  /// Surah details: heading of the short introduction (subject, purpose, central message).
+  ///
+  /// In en, this message translates to:
+  /// **'Introduction'**
+  String get sectionIntroduction;
+
+  /// Introduction: label above the general subject of the Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Subject'**
+  String get introductionSubject;
+
+  /// Introduction: label above the main purpose of the Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Purpose'**
+  String get introductionPurpose;
+
+  /// Introduction: label above the central message of the Surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Central message'**
+  String get introductionMessage;
+
+  /// Surah details: heading of the list of main themes.
+  ///
+  /// In en, this message translates to:
+  /// **'Key themes'**
+  String get sectionThemes;
+
+  /// Surah details: heading of the lessons. Each one says whether it is stated explicitly or derived.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons learned'**
+  String get sectionLessons;
+
+  /// Surah details: heading of the reports about the circumstances of revelation (asbab al-nuzul).
+  ///
+  /// In en, this message translates to:
+  /// **'Revelation context'**
+  String get sectionRevelationContext;
+
+  /// Shown when the sources consulted establish no specific occasion of revelation.
+  ///
+  /// In en, this message translates to:
+  /// **'No verified specific context is available in the sources consulted.'**
+  String get noRevelationContext;
+
+  /// Label of a revelation report that the cited source treats as sound. The app does not grade reports itself.
+  ///
+  /// In en, this message translates to:
+  /// **'Sound, per the source'**
+  String get gradeAuthentic;
+
+  /// Label of a revelation report that the cited source gives without grading it.
+  ///
+  /// In en, this message translates to:
+  /// **'Reported, not graded'**
+  String get gradeReported;
+
+  /// Label of a revelation report on which the cited source records different accounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Accounts differ'**
+  String get gradeDisputed;
+
+  /// Label of a revelation report that the cited source calls weak or doubtful.
+  ///
+  /// In en, this message translates to:
+  /// **'Weak, per the source'**
+  String get gradeWeak;
+
+  /// Surah details: heading of related Surahs. Each one says why it is related and opens when tapped.
+  ///
+  /// In en, this message translates to:
+  /// **'Related Surahs'**
+  String get sectionRelatedSurahs;
 }
 
 class _AppLocalizationsDelegate

@@ -3,7 +3,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
 import 'package:hanuunkaquraanka/core/widgets/app_buttons.dart';
-import 'package:hanuunkaquraanka/core/widgets/teaching_item.dart';
 
 import '../helpers/test_app.dart';
 
@@ -33,8 +32,8 @@ void main() {
     ) async {
       await launchApp(tester, prefs: prefs(lang.code));
       await openSurah(tester, 1);
-      await scrollTo(tester, find.byType(TeachingItem));
-      final item = find.byType(TeachingItem).first;
+      final item = find.byKey(const ValueKey('001-c01'));
+      await scrollTo(tester, item);
       await tester.ensureVisible(item);
       await tester.pumpAndSettle();
       final index = find.descendant(of: item, matching: find.text('1.'));

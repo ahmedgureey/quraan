@@ -18,7 +18,8 @@ class TeachingItem extends StatelessWidget {
     super.key,
     required this.index,
     required this.text,
-    required this.kind,
+    this.kind,
+    this.badge,
     required this.verses,
     this.title,
     this.sources = const [],
@@ -38,7 +39,12 @@ class TeachingItem extends StatelessWidget {
 
   /// Renders [text] as a muted notice instead of reading text.
   final bool textIsNotice;
-  final TeachingKind kind;
+
+  /// `null` for items that are neither (a theme, a revelation report).
+  final TeachingKind? kind;
+
+  /// Another label in the place of the kind (e.g. a report's grade).
+  final Widget? badge;
   final List<VerseRange> verses;
   final List<String> sources;
 
@@ -103,7 +109,8 @@ class TeachingItem extends StatelessWidget {
                     runSpacing: AppSpacing.xxs,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      TeachingKindBadge(kind: kind),
+                      if (kind != null) TeachingKindBadge(kind: kind!),
+                      ?badge,
                       if (verses.isNotEmpty)
                         VerseReferenceLabel(ranges: verses),
                     ],
@@ -129,10 +136,33 @@ class TeachingKindBadge extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
+    final isExplicit = kind == TeachingKind.explicit;
+    return LabelBadge(
+      icon: isExplicit ? AppIcons.explicit : AppIcons.derived,
+      label: isExplicit ? l10n.teachingExplicit : l10n.teachingDerived,
+      filled: isExplicit,
+    );
+  }
+}
+
+/// Icon + short text in a small frame, filled or outlined.
+class LabelBadge extends StatelessWidget {
+  const LabelBadge({
+    super.key,
+    required this.icon,
+    required this.label,
+    this.filled = false,
+  });
+
+  final IconData icon;
+  final String label;
+  final bool filled;
+
+  @override
+  Widget build(BuildContext context) {
     final colors = context.colors;
     final scheme = Theme.of(context).colorScheme;
-    final isExplicit = kind == TeachingKind.explicit;
-    final foreground = isExplicit ? colors.onSelected : colors.textSecondary;
+    final foreground = filled ? colors.onSelected : colors.textSecondary;
 
     return Container(
       padding: const EdgeInsetsDirectional.symmetric(
@@ -140,22 +170,18 @@ class TeachingKindBadge extends StatelessWidget {
         vertical: AppSpacing.xxs,
       ),
       decoration: BoxDecoration(
-        color: isExplicit ? colors.selected : null,
-        border: isExplicit ? null : Border.all(color: scheme.outline),
+        color: filled ? colors.selected : null,
+        border: filled ? null : Border.all(color: scheme.outline),
         borderRadius: AppRadius.smAll,
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Icon(
-            isExplicit ? AppIcons.explicit : AppIcons.derived,
-            size: AppIconSize.sm,
-            color: foreground,
-          ),
+          Icon(icon, size: AppIconSize.sm, color: foreground),
           const SizedBox(width: AppSpacing.xxs),
           Flexible(
             child: Text(
-              isExplicit ? l10n.teachingExplicit : l10n.teachingDerived,
+              label,
               style: context.typography.label.copyWith(color: foreground),
             ),
           ),

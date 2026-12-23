@@ -671,5 +671,57 @@
   "scrollToTop": "Back to top",
   "@scrollToTop": {
     "description": "Button that returns to the start of a long Surah page."
+  },
+  "sectionIntroduction": "Introduction",
+  "@sectionIntroduction": {
+    "description": "Surah details: heading of the short introduction (subject, purpose, central message)."
+  },
+  "introductionSubject": "Subject",
+  "@introductionSubject": {
+    "description": "Introduction: label above the general subject of the Surah."
+  },
+  "introductionPurpose": "Purpose",
+  "@introductionPurpose": {
+    "description": "Introduction: label above the main purpose of the Surah."
+  },
+  "introductionMessage": "Central message",
+  "@introductionMessage": {
+    "description": "Introduction: label above the central message of the Surah."
+  },
+  "sectionThemes": "Key themes",
+  "@sectionThemes": {
+    "description": "Surah details: heading of the list of main themes."
+  },
+  "sectionLessons": "Lessons learned",
+  "@sectionLessons": {
+    "description": "Surah details: heading of the lessons. Each one says whether it is stated explicitly or derived."
+  },
+  "sectionRevelationContext": "Revelation context",
+  "@sectionRevelationContext": {
+    "description": "Surah details: heading of the reports about the circumstances of revelation (asbab al-nuzul)."
+  },
+  "noRevelationContext": "No verified specific context is available in the sources consulted.",
+  "@noRevelationContext": {
+    "description": "Shown when the sources consulted establish no specific occasion of revelation."
+  },
+  "gradeAuthentic": "Sound, per the source",
+  "@gradeAuthentic": {
+    "description": "Label of a revelation report that the cited source treats as sound. The app does not grade reports itself."
+  },
+  "gradeReported": "Reported, not graded",
+  "@gradeReported": {
+    "description": "Label of a revelation report that the cited source gives without grading it."
+  },
+  "gradeDisputed": "Accounts differ",
+  "@gradeDisputed": {
+    "description": "Label of a revelation report on which the cited source records different accounts."
+  },
+  "gradeWeak": "Weak, per the source",
+  "@gradeWeak": {
+    "description": "Label of a revelation report that the cited source calls weak or doubtful."
+  },
+  "sectionRelatedSurahs": "Related Surahs",
+  "@sectionRelatedSurahs": {
+    "description": "Surah details: heading of related Surahs. Each one says why it is related and opens when tapped."
   }
 }

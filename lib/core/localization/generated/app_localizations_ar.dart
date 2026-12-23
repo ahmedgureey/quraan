@@ -541,4 +541,44 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get scrollToTop => 'العودة إلى البداية';
+
+  @override
+  String get sectionIntroduction => 'تعريف بالسورة';
+
+  @override
+  String get introductionSubject => 'الموضوع';
+
+  @override
+  String get introductionPurpose => 'المقصد';
+
+  @override
+  String get introductionMessage => 'الرسالة الرئيسة';
+
+  @override
+  String get sectionThemes => 'أبرز الموضوعات';
+
+  @override
+  String get sectionLessons => 'الدروس المستفادة';
+
+  @override
+  String get sectionRevelationContext => 'سبب النزول';
+
+  @override
+  String get noRevelationContext =>
+      'لا يتوفر سبب نزول محدد موثّق في المصادر المعتمدة هنا.';
+
+  @override
+  String get gradeAuthentic => 'صحيح بحسب المصدر';
+
+  @override
+  String get gradeReported => 'مروي دون حكم';
+
+  @override
+  String get gradeDisputed => 'مختلف فيه';
+
+  @override
+  String get gradeWeak => 'ضعيف بحسب المصدر';
+
+  @override
+  String get sectionRelatedSurahs => 'سور ذات صلة';
 }

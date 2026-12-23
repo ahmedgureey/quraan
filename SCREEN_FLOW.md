@@ -82,8 +82,10 @@
 **Responsibility:** present one Surah's teachings clearly, in this order.
 1. **Header**: number, localized name, Arabic name, metadata (revelation type, ayah count).
 2. **Overview** section: paragraph(s) of summary text, with an optional "Sources" expander listing Tafsir references.
+   - **Introduction** and **Key themes** (Phase 26) follow the overview.
 3. **Commands** section: a heading with a count ("Commands · 6"), then a numbered list of items.
 4. **Prohibitions** section: same structure as Commands.
+   - **Lessons**, **Revelation context** (with a grade, or a sentence that none is available) and **Related Surahs** (a button opens the Surah) follow (Phase 26).
 5. **Sources & review** footer: the Tafsir sources used for this Surah and its review status. In production that is always "Reviewed"; the review date is optional (decision).
 6. **My note** (Phase 24): the reader's own note, labelled as theirs, or "Add a note".
 7. **Prev / Next** Surah controls (D-08) with number and name. At Surah 1 and 114 the missing direction is hidden.

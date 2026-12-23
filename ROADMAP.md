@@ -345,7 +345,12 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Focus mode, line spacing, text width, four bundled Arabic fonts, keep screen on, back to top.
 - **Not done:** any check on a phone; iOS code not compiled (no Mac); new Somali and Arabic interface text needs a native reader.
 
-## Phase 26 — NOT authorized (requires owner approval)
+## Phase 26 — Surah Knowledge & Educational Content ✅ done as drafts (2026-12-23)
+**Actual status:** SURAH_EDUCATION_CONTENT_REPORT.md, TAFSIR_SOURCE_REPORT.md, REVELATION_CONTEXT_VERIFICATION.md, EDUCATIONAL_CONTENT_REVIEW_REPORT.md.
+- Introduction, key themes, lessons, revelation context and related Surahs for all 114 Surahs, in three languages, with sources.
+- **Not done:** any human review; a check against an Asbab al-Nuzul work; any check on a phone; iOS build.
+
+## Phase 27 — NOT authorized (requires owner approval)
 
 ## Phase 23 — NOT authorized (requires owner approval)
 

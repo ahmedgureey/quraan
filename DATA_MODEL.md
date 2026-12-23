@@ -428,3 +428,19 @@ Hand-written `fromJson` (no code generation). Parsing is strict and reports the 
 The `user.v1.*` values are read entry by entry: unknown IDs, duplicates and wrong types are skipped and the rest is kept (LOCAL_USER_DATA_REPORT.md).
 
 Religious content is never stored in preferences.
+
+## 11. Educational content (`education/NNN.json`, Phase 26)
+
+A separate file per Surah with its own `schemaVersion` (1). The Surah files are unchanged.
+
+| Field | Content |
+|-------|---------|
+| `id`, `number`, `contentVersion` | As in the Surah file |
+| `introduction` | `subject`, `purpose`, `message` (each so/ar/en) and `references` |
+| `themes[]` | `id` (`NNN-tNN`), `text`, `verses`, `references` |
+| `lessons[]` | `id` (`NNN-lNN`), `basis` (`explicit` or `inferred`), `text`, `verses`, `references` |
+| `revelationContext[]` | `grade` (`authentic`, `reported`, `disputed`, `weak`), `text`, `verses`, `references`; an empty list means none is available |
+| `relatedSurahs[]` | `number`, `basis` (so/ar/en), `references` |
+| `verification` | Same shape and lifecycle as a Surah file (§6) |
+
+References follow §5.2 plus `topic`: what the cited passage says. Model: `surah_education.dart`. Validator: `education_validator.dart`, run by `scripts/validate_content.dart`.
