@@ -694,6 +694,12 @@ class AppLocalizationsSo extends AppLocalizations {
   String get reminderProhibition => 'Allah wuxuu reebay';
 
   @override
+  String get reminderLesson => 'Suuraddu waxay ku baraysaa';
+
+  @override
+  String get reminderWarning => 'Suuraddu waxay kaaga digaysaa';
+
+  @override
   String get reminderDailyOffer => 'I xasuusi maalin kasta';
 
   @override

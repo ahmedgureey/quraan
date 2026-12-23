@@ -12,7 +12,7 @@
   ],
   "properties": {
     "schemaVersion": {
-      "const": 1
+      "const": 2
     },
     "contentVersion": {
       "$ref": "common.schema.json#/$defs/version"
@@ -25,6 +25,7 @@
         "additionalProperties": false,
         "required": [
           "teaching",
+          "basis",
           "verses",
           "text"
         ],
@@ -32,6 +33,12 @@
           "teaching": {
             "type": "string",
             "pattern": "^[0-9]{3}-[cp][0-9]{2}$"
+          },
+          "basis": {
+            "enum": [
+              "explicit",
+              "derived"
+            ]
           },
           "verses": {
             "$ref": "common.schema.json#/$defs/verses"

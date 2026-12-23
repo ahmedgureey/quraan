@@ -68,7 +68,7 @@ class _ReminderOnOpenState extends State<ReminderOnOpen> {
     if (_showing || !_onTop || !AppScope.of(context).remindOnOpen) return;
     _showing = true;
     try {
-      await showAnyReminder(context, quiet: true);
+      await showNextReminder(context, quiet: true);
     } finally {
       _showing = false;
     }

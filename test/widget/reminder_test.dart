@@ -4,8 +4,13 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
 import 'package:hanuunkaquraanka/core/localization/generated/app_localizations.dart';
 import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
+import 'package:hanuunkaquraanka/data/models/localized_text.dart';
+import 'package:hanuunkaquraanka/data/models/reference.dart';
+import 'package:hanuunkaquraanka/data/models/reminder.dart';
+import 'package:hanuunkaquraanka/data/repositories/settings_repository.dart';
 import 'package:hanuunkaquraanka/data/services/reminder_service.dart';
 import 'package:hanuunkaquraanka/features/reminder/reminder_on_open.dart';
+import 'package:hanuunkaquraanka/features/settings/settings_controller.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../helpers/test_app.dart';
@@ -145,6 +150,45 @@ void main() {
         });
       }
     }
+  });
+
+  group('no reminder comes twice', () {
+    Reminder reminder(int n) => Reminder(
+      teaching: '002-c0$n',
+      basis: ReminderBasis.explicit,
+      verses: const [VerseRange(1, 1)],
+      text: const LocalizedText(),
+    );
+    final all = [for (var n = 1; n < 6; n++) reminder(n)];
+    Future<SettingsController> controller() async => SettingsController(
+      SettingsRepository(await SharedPreferences.getInstance()),
+    );
+
+    test('until all have been shown, also after a restart', () async {
+      SharedPreferences.setMockInitialValues({});
+      final shown = <String>[];
+      for (var round = 0; round < 4; round++) {
+        for (var i = 0; i < all.length; i++) {
+          // A new controller each time: the app was closed in between.
+          final c = await controller();
+          shown.add((await c.nextReminder(all)).teaching);
+          c.dispose();
+        }
+        expect(shown.skip(round * all.length).toSet(), hasLength(all.length));
+      }
+      for (var i = 1; i < shown.length; i++) {
+        expect(shown[i], isNot(shown[i - 1]));
+      }
+    });
+
+    test('one alone, and damaged storage', () async {
+      SharedPreferences.setMockInitialValues({PrefKeys.remindersShown: 7});
+      final c = await controller();
+      for (var i = 0; i < 3; i++) {
+        expect(await c.nextReminder([all.first]), all.first);
+      }
+      c.dispose();
+    });
   });
 
   group('the bell on the home screen', () {

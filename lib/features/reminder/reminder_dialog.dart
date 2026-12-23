@@ -1,5 +1,3 @@
-import 'dart:math';
-
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
@@ -15,11 +13,12 @@ import '../../data/models/surah_summary.dart';
 import '../library/user_data_messages.dart';
 import 'daily_reminder.dart';
 
-final _random = Random();
-
-/// Shows any one reminder. [quiet]: the app shows it by itself, so it says
+/// Shows one reminder that the reader has not seen yet. [quiet]: the app shows it by itself, so it says
 /// nothing when there is none, and stays away once another page is open.
-Future<void> showAnyReminder(BuildContext context, {bool quiet = false}) async {
+Future<void> showNextReminder(
+  BuildContext context, {
+  bool quiet = false,
+}) async {
   final l10n = AppLocalizations.of(context);
   final repository = AppScope.of(context).surahRepository;
   try {
@@ -32,7 +31,9 @@ Future<void> showAnyReminder(BuildContext context, {bool quiet = false}) async {
       if (!quiet) showAppMessage(context, l10n.contentInPreparation);
       return;
     }
-    final reminder = reminders[_random.nextInt(reminders.length)];
+    final reminder = await AppScope.of(context).settingsController
+        .nextReminder(reminders);
+    if (!context.mounted) return;
     await showReminderDialog(
       context,
       reminder,

@@ -1,7 +1,10 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 
 import '../../core/constants/app_constants.dart';
 import '../../data/models/app_settings.dart';
+import '../../data/models/reminder.dart';
 import '../../data/repositories/settings_repository.dart';
 
 /// App-wide settings state. Changes apply immediately in memory, then persist.
@@ -15,6 +18,7 @@ class SettingsController extends ChangeNotifier {
       reminderTime = ValueNotifier(_repository.loadReminderTime());
 
   final SettingsRepository _repository;
+  final _random = Random();
   AppSettings _settings;
   bool _lastSaveFailed = false;
 
@@ -28,6 +32,32 @@ class SettingsController extends ChangeNotifier {
   /// is off. Not part of [settings]: it belongs to this device's own schedule,
   /// so neither a reset nor a backup changes it.
   final ValueNotifier<int?> reminderTime;
+
+  late List<String> _remindersShown = _repository.loadRemindersShown();
+
+  /// One of [reminders] that has not been shown yet. When all have been
+  /// shown a new round begins, not with the one shown last. A failed save is
+  /// ignored: it only means one may come back early after a restart.
+  Future<Reminder> nextReminder(List<Reminder> reminders) async {
+    List<Reminder> without(Iterable<String> ids) => [
+      for (final r in reminders)
+        if (!ids.contains(r.teaching)) r,
+    ];
+    var left = without(_remindersShown.toSet());
+    if (left.isEmpty) {
+      left = without(_remindersShown.reversed.take(1));
+      if (left.isEmpty) left = reminders;
+      _remindersShown = const [];
+    }
+    final next = left[_random.nextInt(left.length)];
+    _remindersShown = [..._remindersShown, next.teaching];
+    try {
+      await _repository.saveRemindersShown(_remindersShown);
+    } on Exception {
+      // See above.
+    }
+    return next;
+  }
 
   Future<bool> setReminderTime(int? minutes) async {
     reminderTime.value = minutes;

@@ -10,15 +10,16 @@ import 'review_record_check.dart';
 import 'surah_validator.dart';
 
 /// Structural checks of assets/data/reminders.json. Each reminder must
-/// shorten a teaching that the verses state explicitly, with the same verse
-/// numbers. Whether the wording is right, a qualified person must judge.
+/// shorten a teaching of a Surah file, with the same verse numbers and the
+/// same basis (stated by the verses, or drawn from them), and no two may say
+/// the same. Whether the wording is right, a qualified person must judge.
 final class ReminderValidator {
   ReminderValidator(this.mode);
 
   final ValidationMode mode;
 
   /// Longest text, in characters: a reminder is read at a glance.
-  static const int maxLength = 90;
+  static const int maxLength = 55;
 
   static final RegExp _arabic = RegExp('[\u0621-\u064A]');
   static final RegExp _latin = RegExp('[A-Za-z]');
@@ -50,6 +51,7 @@ final class ReminderValidator {
     }
 
     final seen = <String>{};
+    final texts = <String>{};
     for (final r in file.items) {
       final at = '$path.${r.teaching}';
       if (!seen.add(r.teaching)) error('DUPLICATE_ID', at, 'appears twice');
@@ -57,8 +59,8 @@ final class ReminderValidator {
       if (teaching == null) {
         error('UNKNOWN_TEACHING', at, 'no such teaching in the Surah file');
       } else {
-        if (!teaching.type.isExplicit) {
-          error('NOT_EXPLICIT', at, 'the verses do not state it explicitly');
+        if (teaching.type.isExplicit != r.isExplicit) {
+          error('BASIS_MISMATCH', at, 'not the basis of the teaching');
         }
         if (_label(teaching.verses) != _label(r.verses)) {
           error('INVALID_VERSE_REF', at, 'not the verses of the teaching');
@@ -69,6 +71,9 @@ final class ReminderValidator {
         if (text == null) {
           error('MISSING_TRANSLATION', '$at.${l.code}', 'no text');
           continue;
+        }
+        if (!texts.add(text)) {
+          error('DUPLICATE_TEXT', '$at.${l.code}', 'another one says the same');
         }
         if (text.length > maxLength) {
           error('TEXT_TOO_LONG', '$at.${l.code}', '${text.length} characters');

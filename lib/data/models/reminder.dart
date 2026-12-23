@@ -5,14 +5,19 @@ import 'reference.dart';
 import 'verification.dart';
 
 /// Version of the assets/data/reminders.json format.
-const int kRemindersSchemaVersion = 1;
+const int kRemindersSchemaVersion = 2;
 
-/// One short sentence that reminds the reader of a command or prohibition
-/// in a Surah file. It adds no teaching of its own: [teaching] names the one
+/// Whether the verses themselves state the command or prohibition, or it is
+/// a lesson drawn from them. The app never presents a drawn lesson as a
+/// command of Allah.
+enum ReminderBasis { explicit, derived }
+
+/// One short sentence that reminds the reader of a teaching in a Surah file. It adds no teaching of its own: [teaching] names the one
 /// it shortens, where the explanation and sources stand.
 final class Reminder {
   const Reminder({
     required this.teaching,
+    required this.basis,
     required this.verses,
     required this.text,
   });
@@ -28,6 +33,7 @@ final class Reminder {
     }
     return Reminder(
       teaching: teaching,
+      basis: r.enumValue('basis', ReminderBasis.values.asNameMap()),
       verses: r.list('verses', VerseRange.fromJson),
       text: LocalizedText.fromJson(r.raw('text'), '$path.text'),
     );
@@ -37,11 +43,13 @@ final class Reminder {
 
   /// `NNN-cNN` (command) or `NNN-pNN` (prohibition).
   final String teaching;
+  final ReminderBasis basis;
   final List<VerseRange> verses;
   final LocalizedText text;
 
   int get surahNumber => int.parse(teaching.substring(0, 3));
   bool get isCommand => teaching[4] == 'c';
+  bool get isExplicit => basis == ReminderBasis.explicit;
 }
 
 /// assets/data/reminders.json (DATA_MODEL.md §12). It has its own review

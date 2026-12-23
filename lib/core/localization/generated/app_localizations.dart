@@ -1246,6 +1246,18 @@ abstract class AppLocalizations {
   /// **'Allah forbids'**
   String get reminderProhibition;
 
+  /// Above a short reminder drawn from the verses, not a direct command.
+  ///
+  /// In en, this message translates to:
+  /// **'The Surah teaches'**
+  String get reminderLesson;
+
+  /// Above a short warning drawn from the verses, not a direct prohibition.
+  ///
+  /// In en, this message translates to:
+  /// **'The Surah warns'**
+  String get reminderWarning;
+
   /// Button on a reminder: choose a time for a daily notification.
   ///
   /// In en, this message translates to:

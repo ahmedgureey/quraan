@@ -22,7 +22,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 - Reading experience (Phase 25): focus mode, line spacing, four bundled Arabic fonts, back to top.
 - Educational content per Surah (Phase 26): introduction, key themes, lessons, revelation context and related Surahs, each with sources and behind the same approval gates.
 - Personal features stored on the device only (Phase 24): favorites, bookmarks, recently viewed, reading position and notes; sharing of approved Surah content through the system share sheet; random Surah.
-- Reminders (owner's request, 2026-12-23): a short command or prohibition shown when the app opens, and an optional daily notification at a time the reader chooses, made by the device itself.
+- Reminders (owner's request, 2026-12-23): a very short teaching from any of the 114 Surahs, a new one each time the app opens, and an optional daily notification at a time the reader chooses, made by the device itself.
 - A three-language interface and content, with full Arabic RTL.
 - Light, Dark and System themes, plus adjustable text size.
 - Local search over Surah names, numbers and teaching text.

@@ -14,9 +14,15 @@ import '../library/user_data_messages.dart';
 const _service = ReminderService();
 const _defaultTime = TimeOfDay(hour: 8, minute: 0);
 
-/// "Allah commands" or "Allah forbids".
+/// "Allah commands" or "Allah forbids" only where the verses say so;
+/// otherwise what the Surah teaches or warns of.
 String reminderHeading(AppLocalizations l10n, Reminder reminder) =>
-    reminder.isCommand ? l10n.reminderCommand : l10n.reminderProhibition;
+    switch ((reminder.isExplicit, reminder.isCommand)) {
+      (true, true) => l10n.reminderCommand,
+      (true, false) => l10n.reminderProhibition,
+      (false, true) => l10n.reminderLesson,
+      (false, false) => l10n.reminderWarning,
+    };
 
 /// Where the reminder comes from: Surah name and verse numbers.
 String reminderSource(

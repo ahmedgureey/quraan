@@ -64,6 +64,14 @@ class SettingsRepository {
         : null;
   }
 
+  /// IDs of the reminders already shown; empty when missing or unreadable.
+  List<String> loadRemindersShown() => [
+    ...?_read<List<Object?>>(PrefKeys.remindersShown)?.whereType<String>(),
+  ];
+
+  Future<bool> saveRemindersShown(List<String> ids) =>
+      _prefs.setStringList(PrefKeys.remindersShown, ids);
+
   Future<bool> saveReminderTime(int? minutes) => minutes == null
       ? _prefs.remove(PrefKeys.reminderTime)
       : _prefs.setInt(PrefKeys.reminderTime, minutes);

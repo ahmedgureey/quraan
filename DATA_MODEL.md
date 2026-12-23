@@ -421,6 +421,7 @@ Hand-written `fromJson` (no code generation). Parsing is strict and reports the 
 | ~~`pref.v1.keepAwake`~~ | bool | — | No longer read or written since 2026-12-23. Old backup files with `keepAwake` still open; the value is ignored |
 | `pref.v1.lastReadSurah` | int? | `null` → no "Continue reading" | 1–114; the Surah last opened. Kept by Reset settings; cleared by Reset reading progress |
 | `pref.v1.reminderTime` | int? | `null` → daily reminder off | 0–1439, minutes after midnight. Kept by Reset settings; not in the backup file, because it belongs to this device's schedule |
+| `pref.v1.remindersShown` | StringList | empty | Teaching IDs of the reminders shown in this round, oldest first. A new round begins when all have been shown. Not in the backup file |
 | `user.v1.favorites` | StringList | empty | Surah IDs `001`–`114`, each once; shown in Surah order |
 | `user.v1.bookmarks` | StringList | empty | Surah IDs, newest first |
 | `user.v1.recents` | StringList | empty | Surah IDs, newest first, at most 20 |
@@ -454,14 +455,15 @@ References follow §5.2 plus `topic`: what the cited passage says. Model: `surah
 
 ## 12. Reminders (`reminders.json`, 2026-12-23)
 
-Short sentences shown when the app opens and as the daily notification. A reminder adds no teaching: it shortens an existing one.
+Very short sentences from all 114 Surahs, shown when the app opens and as the daily notification. Source sheet: `content/reminders/reminders.txt`, built by `tool/research/reminder_builder.dart`. A reminder adds no teaching: it shortens an existing one.
 
 | Field | Content |
 |-------|---------|
-| `schemaVersion`, `contentVersion` | 1; raise `contentVersion` with every change to the texts |
-| `items[].teaching` | ID of an **explicit** command or prohibition (`NNN-cNN` / `NNN-pNN`); its explanation and Tafsir sources stay in the Surah file |
+| `schemaVersion`, `contentVersion` | Format version (2); raise `contentVersion` with every change to the texts |
+| `items[].basis` | `explicit` (the verses command or forbid it) or `derived` (a lesson drawn from them), as in the teaching. Only `explicit` ones are headed "Allah commands" / "Allah forbids"; the others "The Surah teaches" / "The Surah warns" |
+| `items[].teaching` | ID of the teaching (`NNN-cNN` / `NNN-pNN`); its explanation and Tafsir sources stay in the Surah file |
 | `items[].verses` | The same verse numbers as that teaching |
-| `items[].text` | so/ar/en, at most 90 characters |
+| `items[].text` | so/ar/en, at most 55 characters, no two alike |
 | `verification` | Same shape and lifecycle as a Surah file (§6), for the file as a whole |
 
 `SurahRepository.reminders(language)` returns only what the build may show: the file verified, the language approved and the reminder's Surah verified. Model: `reminder.dart`. Validator: `reminder_validator.dart`, run by `scripts/validate_content.dart`. The device keeps a copy of 31 texts (one per day of the month) for the notification, replaced each time the app opens.

@@ -20,6 +20,7 @@ The app saves your display settings, and what you create or do in the app so you
 | Focus mode | On or off |
 | Last Surah opened | A number from 1 to 114 , for "Continue reading" |
 | Daily reminder | The time you chose, if you turned the reminder on. The app also keeps the reminder texts of the month for the notification |
+| Reminders shown | Which short reminders you have seen, so that they do not repeat |
 | Favorites | The numbers of the Surahs you marked |
 | Bookmarks | The numbers of the Surahs you bookmarked |
 | Recently viewed | The numbers of the last 20 different Surahs you opened, newest first, without times |

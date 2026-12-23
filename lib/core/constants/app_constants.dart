@@ -49,6 +49,9 @@ abstract final class PrefKeys {
   /// Time of the daily reminder in minutes after midnight; absent when off.
   static const String reminderTime = 'pref.v1.reminderTime';
 
+  /// Teaching IDs of the reminders already shown in this round.
+  static const String remindersShown = 'pref.v1.remindersShown';
+
   // The reader's own data (Phase 24, LOCAL_USER_DATA_REPORT.md). Lists hold
   // Surah IDs ("001"–"114").
   static const String favorites = 'user.v1.favorites';

@@ -63,7 +63,7 @@ class _SurahListScreenState extends State<SurahListScreen> {
             key: const ValueKey('open-reminder'),
             icon: AppIcons.reminder,
             tooltip: l10n.reminderTitle,
-            onPressed: () => unawaited(showAnyReminder(context)),
+            onPressed: () => unawaited(showNextReminder(context)),
           ),
           AppIconButton(
             key: const ValueKey('open-library'),

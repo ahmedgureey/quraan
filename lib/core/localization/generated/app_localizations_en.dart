@@ -691,6 +691,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get reminderProhibition => 'Allah forbids';
 
   @override
+  String get reminderLesson => 'The Surah teaches';
+
+  @override
+  String get reminderWarning => 'The Surah warns';
+
+  @override
   String get reminderDailyOffer => 'Remind me every day';
 
   @override

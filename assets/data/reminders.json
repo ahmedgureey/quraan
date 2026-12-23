@@ -1,9 +1,70 @@
 {
-  "schemaVersion": 1,
-  "contentVersion": 1,
+  "schemaVersion": 2,
+  "contentVersion": 2,
   "items": [
     {
+      "teaching": "001-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 2,
+          "to": 2
+        }
+      ],
+      "text": {
+        "so": "Ilaahay ammaan nimcooyinkiisa dartood.",
+        "ar": "احْمَدِ اللَّهَ عَلَى نِعَمِهِ.",
+        "en": "Praise Allah for His favours."
+      }
+    },
+    {
+      "teaching": "001-c03",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 4,
+          "to": 4
+        }
+      ],
+      "text": {
+        "so": "Maalinta Xisaabta u diyaar garow.",
+        "ar": "اسْتَعِدَّ لِيَوْمِ الْحِسَابِ.",
+        "en": "Prepare for the Day of Judgement."
+      }
+    },
+    {
+      "teaching": "001-c05",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 5,
+          "to": 5
+        }
+      ],
+      "text": {
+        "so": "Kaalmo Ilaahay keliya weydiiso.",
+        "ar": "اطْلُبِ الْعَوْنَ مِنَ اللَّهِ وَحْدَهُ.",
+        "en": "Seek help from Allah alone."
+      }
+    },
+    {
+      "teaching": "002-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 21,
+          "to": 21
+        }
+      ],
+      "text": {
+        "so": "Ilaahay keligiis caabud.",
+        "ar": "اعْبُدِ اللَّهَ وَحْدَهُ.",
+        "en": "Worship Allah alone."
+      }
+    },
+    {
       "teaching": "002-c02",
+      "basis": "explicit",
       "verses": [
         {
           "from": 110,
@@ -11,13 +72,14 @@
         }
       ],
       "text": {
-        "so": "Salaadda si dhammaystiran u tuko, sakada waajibka ahna bixi.",
-        "ar": "حَافِظْ عَلَى صَلَاتِكَ وَأَدِّ زَكَاةَ مَالِكَ.",
-        "en": "Pray your prayers fully and pay the zakah you owe."
+        "so": "Salaadda tuko, sakadana bixi.",
+        "ar": "حَافِظْ عَلَى الصَّلَاةِ وَأَدِّ الزَّكَاةَ.",
+        "en": "Pray, and pay zakah."
       }
     },
     {
       "teaching": "002-c04",
+      "basis": "explicit",
       "verses": [
         {
           "from": 152,
@@ -25,13 +87,14 @@
         }
       ],
       "text": {
-        "so": "Ilaahay xus, nimcooyinkiisana ugu mahadnaq.",
-        "ar": "اذْكُرِ اللَّهَ وَاشْكُرْهُ عَلَى نِعَمِهِ.",
-        "en": "Remember Allah and thank Him for His favours."
+        "so": "Ilaahay xus, una mahadnaq.",
+        "ar": "اذْكُرِ اللَّهَ وَاشْكُرْهُ.",
+        "en": "Remember Allah and thank Him."
       }
     },
     {
       "teaching": "002-c05",
+      "basis": "explicit",
       "verses": [
         {
           "from": 153,
@@ -39,13 +102,112 @@
         }
       ],
       "text": {
-        "so": "Arrimahaaga kaalmo ugu raadso samir iyo salaad.",
-        "ar": "اسْتَعِنْ عَلَى أُمُورِكَ بِالصَّبْرِ وَالصَّلَاةِ.",
-        "en": "Seek help in your affairs through patience and prayer."
+        "so": "Samir iyo salaad kaalmo ku raadso.",
+        "ar": "اسْتَعِنْ بِالصَّبْرِ وَالصَّلَاةِ.",
+        "en": "Seek help in patience and prayer."
+      }
+    },
+    {
+      "teaching": "002-c06",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 183,
+          "to": 185
+        }
+      ],
+      "text": {
+        "so": "Bisha Ramadaan soon.",
+        "ar": "صُمْ شَهْرَ رَمَضَانَ.",
+        "en": "Fast the month of Ramadan."
+      }
+    },
+    {
+      "teaching": "002-c07",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 208,
+          "to": 208
+        }
+      ],
+      "text": {
+        "so": "Islaamka dhammaantiis qaado.",
+        "ar": "خُذْ بِالْإِسْلَامِ كُلِّهِ.",
+        "en": "Follow all of Islam, not only part of it."
+      }
+    },
+    {
+      "teaching": "002-c09",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 254,
+          "to": 254
+        },
+        {
+          "from": 267,
+          "to": 267
+        }
+      ],
+      "text": {
+        "so": "Hantidaada tan wanaagsan wax ka bixi.",
+        "ar": "أَنْفِقْ مِنْ طَيِّبِ مَالِكَ.",
+        "en": "Give from the good part of your wealth."
+      }
+    },
+    {
+      "teaching": "002-c10",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 282,
+          "to": 282
+        }
+      ],
+      "text": {
+        "so": "Deynta qor, markhaatina u yeel.",
+        "ar": "اكْتُبِ الدَّيْنَ وَأَشْهِدْ عَلَيْهِ.",
+        "en": "Write down debts and have them witnessed."
+      }
+    },
+    {
+      "teaching": "002-p04",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 168,
+          "to": 169
+        },
+        {
+          "from": 208,
+          "to": 208
+        }
+      ],
+      "text": {
+        "so": "Shaydaanka ha raacin.",
+        "ar": "لَا تَتَّبِعِ الشَّيْطَانَ.",
+        "en": "Do not follow Satan."
+      }
+    },
+    {
+      "teaching": "002-p05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 173,
+          "to": 173
+        }
+      ],
+      "text": {
+        "so": "Ha cunin bakhtiga, dhiigga iyo hilibka doofaarka.",
+        "ar": "لَا تَأْكُلِ الْخِنْزِيرَ وَالْمَيْتَةَ وَالدَّمَ.",
+        "en": "Do not eat carrion, blood or pork."
       }
     },
     {
       "teaching": "002-p06",
+      "basis": "explicit",
       "verses": [
         {
           "from": 188,
@@ -53,13 +215,29 @@
         }
       ],
       "text": {
-        "so": "Iska ilaali xoolaha xaaraanta ah: xatooyo, khiyaano iyo laaluush.",
-        "ar": "احْذَرِ الْمَالَ الْحَرَامَ: السَّرِقَةَ وَالْغِشَّ وَالرِّشْوَةَ.",
-        "en": "Beware of unlawful wealth: theft, cheating and bribery."
+        "so": "Xoolaha dadka si xaqdarro ah ha u cunin.",
+        "ar": "لَا تَأْكُلْ مَالَ غَيْرِكَ ظُلْمًا.",
+        "en": "Do not take people's wealth wrongfully."
+      }
+    },
+    {
+      "teaching": "002-p08",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 264,
+          "to": 264
+        }
+      ],
+      "text": {
+        "so": "Sadaqadaada ha ku abaal sheegan.",
+        "ar": "لَا تَمُنَّ بِصَدَقَتِكَ.",
+        "en": "Do not remind people of your charity."
       }
     },
     {
       "teaching": "002-p09",
+      "basis": "explicit",
       "verses": [
         {
           "from": 275,
@@ -71,13 +249,153 @@
         }
       ],
       "text": {
-        "so": "Iska ilaali ribada.",
+        "so": "Ribada iska ilaali.",
         "ar": "احْذَرِ الرِّبَا.",
         "en": "Stay away from riba (usury)."
       }
     },
     {
+      "teaching": "002-p10",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 283,
+          "to": 283
+        }
+      ],
+      "text": {
+        "so": "Markhaatiga ha qarin.",
+        "ar": "لَا تَكْتُمِ الشَّهَادَةَ.",
+        "en": "Do not hide testimony."
+      }
+    },
+    {
+      "teaching": "003-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 31,
+          "to": 32
+        }
+      ],
+      "text": {
+        "so": "Rasuulka ﷺ raac, Ilaahay baa ku jeclaan doona.",
+        "ar": "اتَّبِعِ الرَّسُولَ ﷺ تَنَلْ مَحَبَّةَ اللَّهِ.",
+        "en": "Follow the Messenger ﷺ and gain Allah's love."
+      }
+    },
+    {
+      "teaching": "003-c03",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 97,
+          "to": 97
+        }
+      ],
+      "text": {
+        "so": "Xajka gudo haddii aad awooddo.",
+        "ar": "حُجَّ الْبَيْتَ إِنِ اسْتَطَعْتَ.",
+        "en": "Perform Hajj if you are able."
+      }
+    },
+    {
+      "teaching": "003-c04",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 102,
+          "to": 102
+        }
+      ],
+      "text": {
+        "so": "Islaamka ku adkayso ilaa geerida.",
+        "ar": "اثْبُتْ عَلَى الْإِسْلَامِ حَتَّى الْمَوْتِ.",
+        "en": "Hold to Islam until death."
+      }
+    },
+    {
+      "teaching": "003-c05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 103,
+          "to": 103
+        }
+      ],
+      "text": {
+        "so": "Kitaabka iyo Sunnada si wadajir ah u qabsada.",
+        "ar": "تَمَسَّكُوا جَمِيعًا بِالْكِتَابِ وَالسُّنَّةِ.",
+        "en": "Hold fast together to the Book and the Sunnah."
+      }
+    },
+    {
+      "teaching": "003-c06",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 104,
+          "to": 104
+        }
+      ],
+      "text": {
+        "so": "Wanaagga far, xumaantana reeb.",
+        "ar": "مُرْ بِالْخَيْرِ وَانْهَ عَنِ الشَّرِّ.",
+        "en": "Call to good and forbid wrong."
+      }
+    },
+    {
+      "teaching": "003-c07",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 133,
+          "to": 134
+        }
+      ],
+      "text": {
+        "so": "Caradaada celi, dadkana cafi.",
+        "ar": "اكْظِمْ غَضَبَكَ وَاعْفُ عَنِ النَّاسِ.",
+        "en": "Hold back your anger and forgive people."
+      }
+    },
+    {
+      "teaching": "003-c10",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 200,
+          "to": 200
+        }
+      ],
+      "text": {
+        "so": "Ku samir waajibka iyo dhibka.",
+        "ar": "اصْبِرْ عَلَى الطَّاعَةِ وَعِنْدَ الشِّدَّةِ.",
+        "en": "Be patient in duties and in hardship."
+      }
+    },
+    {
+      "teaching": "003-p02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 103,
+          "to": 103
+        },
+        {
+          "from": 105,
+          "to": 105
+        }
+      ],
+      "text": {
+        "so": "Diinta ha ku kala qaybsamina.",
+        "ar": "لَا تَتَفَرَّقُوا فِي دِينِكُمْ.",
+        "en": "Do not split over your religion."
+      }
+    },
+    {
       "teaching": "004-c01",
+      "basis": "explicit",
       "verses": [
         {
           "from": 1,
@@ -85,55 +403,14 @@
         }
       ],
       "text": {
-        "so": "Ilaahay ka cabso, qaraabadana xiriiri.",
-        "ar": "اتَّقِ رَبَّكَ وَصِلْ رَحِمَكَ.",
-        "en": "Be mindful of Allah and keep ties with your relatives."
+        "so": "Qaraabadaada xiriiri.",
+        "ar": "صِلْ رَحِمَكَ.",
+        "en": "Keep ties with your relatives."
       }
     },
     {
-      "teaching": "004-c07",
-      "verses": [
-        {
-          "from": 58,
-          "to": 58
-        }
-      ],
-      "text": {
-        "so": "Amaanada u celi cidda leh, dadkana si caddaalad ah u kala garsoor.",
-        "ar": "أَدِّ الْأَمَانَةَ إِلَى صَاحِبِهَا، وَاحْكُمْ بَيْنَ النَّاسِ بِالْعَدْلِ.",
-        "en": "Return what you were entrusted with, and judge between people with justice."
-      }
-    },
-    {
-      "teaching": "004-c09",
-      "verses": [
-        {
-          "from": 86,
-          "to": 86
-        }
-      ],
-      "text": {
-        "so": "Salaanta ku celi mid ka wanaagsan ama mid la mid ah.",
-        "ar": "رُدَّ التَّحِيَّةَ بِأَحْسَنَ مِنْهَا أَوْ بِمِثْلِهَا.",
-        "en": "Return a greeting with a better one, or one like it."
-      }
-    },
-    {
-      "teaching": "005-c01",
-      "verses": [
-        {
-          "from": 1,
-          "to": 1
-        }
-      ],
-      "text": {
-        "so": "Ballamahaaga iyo heshiisyadaada oofi.",
-        "ar": "أَوْفِ بِعُهُودِكَ وَعُقُودِكَ.",
-        "en": "Keep your promises and your agreements."
-      }
-    },
-    {
-      "teaching": "005-c02",
+      "teaching": "004-c02",
+      "basis": "explicit",
       "verses": [
         {
           "from": 2,
@@ -141,13 +418,164 @@
         }
       ],
       "text": {
-        "so": "Dadka ku kaalmee wanaagga iyo taqwada.",
-        "ar": "تَعَاوَنْ مَعَ النَّاسِ عَلَى الْخَيْرِ وَالتَّقْوَى.",
-        "en": "Help others in goodness and mindfulness of Allah."
+        "so": "Agoonka qaangaaray xoolihiisa u dhiib.",
+        "ar": "أَعْطِ الْيَتِيمَ مَالَهُ إِذَا رَشَدَ.",
+        "en": "Give orphans their wealth when they come of age."
+      }
+    },
+    {
+      "teaching": "004-c05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 19,
+          "to": 19
+        }
+      ],
+      "text": {
+        "so": "Xaaskaaga si wanaagsan ula dhaqan.",
+        "ar": "عَاشِرْ زَوْجَتَكَ بِالْمَعْرُوفِ.",
+        "en": "Live with your wife in kindness."
+      }
+    },
+    {
+      "teaching": "004-c06",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 36,
+          "to": 36
+        }
+      ],
+      "text": {
+        "so": "Deriska iyo masaakiinta u roonow.",
+        "ar": "أَحْسِنْ إِلَى الْجَارِ وَالْمِسْكِينِ.",
+        "en": "Be good to neighbours and the needy."
+      }
+    },
+    {
+      "teaching": "004-c07",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 58,
+          "to": 58
+        }
+      ],
+      "text": {
+        "so": "Amaanada cidda leh u celi.",
+        "ar": "أَدِّ الْأَمَانَةَ إِلَى صَاحِبِهَا.",
+        "en": "Return what you were entrusted with."
+      }
+    },
+    {
+      "teaching": "004-c08",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 59,
+          "to": 59
+        }
+      ],
+      "text": {
+        "so": "Adeec Ilaahay iyo Rasuulka ﷺ.",
+        "ar": "أَطِعِ اللَّهَ وَرَسُولَهُ ﷺ.",
+        "en": "Obey Allah and the Messenger ﷺ."
+      }
+    },
+    {
+      "teaching": "004-c09",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 86,
+          "to": 86
+        }
+      ],
+      "text": {
+        "so": "Salaanta ku celi mid la mid ah ama ka wanaagsan.",
+        "ar": "رُدَّ التَّحِيَّةَ بِمِثْلِهَا أَوْ بِأَحْسَنَ مِنْهَا.",
+        "en": "Return a greeting with its like or better."
+      }
+    },
+    {
+      "teaching": "004-c10",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 135,
+          "to": 135
+        }
+      ],
+      "text": {
+        "so": "Runta ku markhaati fur, xataa naftaada.",
+        "ar": "اشْهَدْ بِالْحَقِّ وَلَوْ عَلَى نَفْسِكَ.",
+        "en": "Testify truthfully, even against yourself."
+      }
+    },
+    {
+      "teaching": "004-p10",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 140,
+          "to": 140
+        }
+      ],
+      "text": {
+        "so": "Ha la fadhiisan kuwa aayadaha ku jees jeesaya.",
+        "ar": "لَا تُجَالِسْ مَنْ يَسْخَرُ بِآيَاتِ اللَّهِ.",
+        "en": "Do not sit with people mocking Allah's verses."
+      }
+    },
+    {
+      "teaching": "005-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 1,
+          "to": 1
+        }
+      ],
+      "text": {
+        "so": "Ballantaada oofi.",
+        "ar": "أَوْفِ بِعُهُودِكَ.",
+        "en": "Keep your promises."
+      }
+    },
+    {
+      "teaching": "005-c02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 2,
+          "to": 2
+        }
+      ],
+      "text": {
+        "so": "Wanaagga isku kaalmeeya.",
+        "ar": "تَعَاوَنُوا عَلَى الْخَيْرِ.",
+        "en": "Help one another in goodness."
+      }
+    },
+    {
+      "teaching": "005-c03",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "text": {
+        "so": "Salaadda ka hor weysayso.",
+        "ar": "تَوَضَّأْ قَبْلَ الصَّلَاةِ.",
+        "en": "Make wudu before prayer."
       }
     },
     {
       "teaching": "005-c04",
+      "basis": "explicit",
       "verses": [
         {
           "from": 8,
@@ -155,13 +583,74 @@
         }
       ],
       "text": {
-        "so": "Caddaalad samee, xataa haddii aad qofka neceb tahay.",
+        "so": "Caddaalad samee, xataa kan aad neceb tahay.",
         "ar": "اعْدِلْ حَتَّى مَعَ مَنْ تُبْغِضُهُ.",
         "en": "Be just, even to someone you dislike."
       }
     },
     {
+      "teaching": "005-c06",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 48,
+          "to": 48
+        }
+      ],
+      "text": {
+        "so": "Wanaagga u tartan.",
+        "ar": "سَابِقْ إِلَى الْخَيْرَاتِ.",
+        "en": "Race to do good."
+      }
+    },
+    {
+      "teaching": "005-c07",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 89,
+          "to": 89
+        }
+      ],
+      "text": {
+        "so": "Dhaartaada ilaali.",
+        "ar": "احْفَظْ يَمِينَكَ.",
+        "en": "Keep your oaths."
+      }
+    },
+    {
+      "teaching": "005-p01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 2,
+          "to": 2
+        }
+      ],
+      "text": {
+        "so": "Dambiga ha isku kaalmaynina.",
+        "ar": "لَا تَتَعَاوَنُوا عَلَى الْمَعْصِيَةِ.",
+        "en": "Do not help one another in sin."
+      }
+    },
+    {
+      "teaching": "005-p05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 87,
+          "to": 87
+        }
+      ],
+      "text": {
+        "so": "Wax Ilaahay xalaaleeyay ha isku xarrimin.",
+        "ar": "لَا تُحَرِّمْ عَلَى نَفْسِكَ الْحَلَالَ.",
+        "en": "Do not forbid yourself what Allah made lawful."
+      }
+    },
+    {
       "teaching": "005-p06",
+      "basis": "explicit",
       "verses": [
         {
           "from": 90,
@@ -169,13 +658,29 @@
         }
       ],
       "text": {
-        "so": "Iska ilaali khamriga iyo khamaarka.",
+        "so": "Khamriga iyo khamaarka iska ilaali.",
         "ar": "اجْتَنِبِ الْخَمْرَ وَالْقِمَارَ.",
         "en": "Stay away from intoxicants and gambling."
       }
     },
     {
+      "teaching": "005-p07",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 101,
+          "to": 101
+        }
+      ],
+      "text": {
+        "so": "Ha weydiin wax aan loo baahnayn.",
+        "ar": "لَا تَسْأَلْ عَمَّا لَا حَاجَةَ لَكَ بِهِ.",
+        "en": "Do not ask about what you do not need."
+      }
+    },
+    {
       "teaching": "006-c04",
+      "basis": "explicit",
       "verses": [
         {
           "from": 151,
@@ -189,7 +694,23 @@
       }
     },
     {
+      "teaching": "006-c05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 152,
+          "to": 152
+        }
+      ],
+      "text": {
+        "so": "Marka aad hadlayso caddaalad ku hadal.",
+        "ar": "اعْدِلْ فِي كَلَامِكَ.",
+        "en": "Be fair when you speak."
+      }
+    },
+    {
       "teaching": "006-p01",
+      "basis": "explicit",
       "verses": [
         {
           "from": 151,
@@ -203,7 +724,68 @@
       }
     },
     {
+      "teaching": "006-p03",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 151,
+          "to": 151
+        }
+      ],
+      "text": {
+        "so": "Falalka foosha xun ha u dhowaan.",
+        "ar": "لَا تَقْرَبِ الْفَوَاحِشَ.",
+        "en": "Do not go near indecency."
+      }
+    },
+    {
+      "teaching": "006-p04",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 151,
+          "to": 151
+        }
+      ],
+      "text": {
+        "so": "Naf xaqdarro ha ku dilin.",
+        "ar": "لَا تَقْتُلْ نَفْسًا ظُلْمًا.",
+        "en": "Do not kill anyone unjustly."
+      }
+    },
+    {
+      "teaching": "006-p05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 152,
+          "to": 152
+        }
+      ],
+      "text": {
+        "so": "Xoolaha agoonta ha ku xad gudbin.",
+        "ar": "لَا تَعْتَدِ عَلَى مَالِ الْيَتِيمِ.",
+        "en": "Do not misuse an orphan's wealth."
+      }
+    },
+    {
+      "teaching": "006-p07",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 108,
+          "to": 108
+        }
+      ],
+      "text": {
+        "so": "Ha caayin waxa mushrikiintu caabudaan.",
+        "ar": "لَا تَسُبَّ مَا يَعْبُدُهُ الْمُشْرِكُونَ.",
+        "en": "Do not insult what the polytheists worship."
+      }
+    },
+    {
       "teaching": "006-p08",
+      "basis": "explicit",
       "verses": [
         {
           "from": 120,
@@ -211,13 +793,134 @@
         }
       ],
       "text": {
-        "so": "Ka tag dambiga, kan muuqda iyo kan qarsoonba.",
+        "so": "Ka tag dambiga qarsoon iyo kan muuqda.",
         "ar": "اتْرُكِ الذَّنْبَ فِي السِّرِّ وَالْعَلَنِ.",
         "en": "Leave sin, open and secret."
       }
     },
     {
+      "teaching": "006-p09",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 121,
+          "to": 121
+        }
+      ],
+      "text": {
+        "so": "Ha cunin hilib aan magaca Ilaahay lagu gawracin.",
+        "ar": "لَا تَأْكُلْ ذَبِيحَةً لَمْ يُسَمَّ اللَّهُ عَلَيْهَا.",
+        "en": "Do not eat meat slaughtered without Allah's name."
+      }
+    },
+    {
+      "teaching": "007-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "text": {
+        "so": "Qur'aanka iyo Sunnada raac.",
+        "ar": "اتَّبِعِ الْقُرْآنَ وَالسُّنَّةَ.",
+        "en": "Follow the Quran and the Sunnah."
+      }
+    },
+    {
+      "teaching": "007-c03",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 31,
+          "to": 31
+        }
+      ],
+      "text": {
+        "so": "Salaadda dhar nadiif ah u xiro.",
+        "ar": "الْبَسْ لِلصَّلَاةِ ثِيَابًا نَظِيفَةً.",
+        "en": "Wear clean clothes for prayer."
+      }
+    },
+    {
+      "teaching": "007-c04",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 55,
+          "to": 56
+        }
+      ],
+      "text": {
+        "so": "Ilaahay si qarsoon oo khushuuc leh u bari.",
+        "ar": "ادْعُ رَبَّكَ فِي السِّرِّ بِخُشُوعٍ.",
+        "en": "Call on Allah humbly and privately."
+      }
+    },
+    {
+      "teaching": "007-c06",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 180,
+          "to": 180
+        }
+      ],
+      "text": {
+        "so": "Ilaahay ku bari magacyadiisa wanaagsan.",
+        "ar": "ادْعُ اللَّهَ بِأَسْمَائِهِ الْحُسْنَى.",
+        "en": "Call on Allah by His beautiful names."
+      }
+    },
+    {
+      "teaching": "007-c07",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 199,
+          "to": 199
+        }
+      ],
+      "text": {
+        "so": "Dadka u fududee, jaahilkana ka jeeso.",
+        "ar": "يَسِّرْ عَلَى النَّاسِ وَأَعْرِضْ عَنِ الْجَاهِلِ.",
+        "en": "Be easy on people and turn from the ignorant."
+      }
+    },
+    {
+      "teaching": "007-c09",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 204,
+          "to": 204
+        }
+      ],
+      "text": {
+        "so": "Marka Qur'aanka la akhriyo, aamus oo dhegayso.",
+        "ar": "أَنْصِتْ عِنْدَ تِلَاوَةِ الْقُرْآنِ.",
+        "en": "When the Quran is recited, be silent and listen."
+      }
+    },
+    {
+      "teaching": "007-p02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 27,
+          "to": 27
+        }
+      ],
+      "text": {
+        "so": "Shaydaanku yaanu ku khiyaamin.",
+        "ar": "لَا يَخْدَعَنَّكَ الشَّيْطَانُ.",
+        "en": "Do not let Satan deceive you."
+      }
+    },
+    {
       "teaching": "007-p03",
+      "basis": "explicit",
       "verses": [
         {
           "from": 31,
@@ -231,7 +934,53 @@
       }
     },
     {
+      "teaching": "007-p05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 56,
+          "to": 56
+        }
+      ],
+      "text": {
+        "so": "Dhulka ha fasaadin.",
+        "ar": "لَا تَنْشُرِ الْفَسَادَ فِي الْأَرْضِ.",
+        "en": "Do not spread corruption on earth."
+      }
+    },
+    {
+      "teaching": "008-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 1,
+          "to": 1
+        }
+      ],
+      "text": {
+        "so": "Walaalahaa la heshii.",
+        "ar": "أَصْلِحْ مَا بَيْنَكَ وَبَيْنَ إِخْوَانِكَ.",
+        "en": "Set things right with your fellow believers."
+      }
+    },
+    {
+      "teaching": "008-p02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 21,
+          "to": 21
+        }
+      ],
+      "text": {
+        "so": "Ha noqon qof waanada maqla oo aan qaadan.",
+        "ar": "لَا تَسْمَعِ النُّصْحَ ثُمَّ تُعْرِضْ عَنْهُ.",
+        "en": "Do not hear good advice and ignore it."
+      }
+    },
+    {
       "teaching": "008-p04",
+      "basis": "explicit",
       "verses": [
         {
           "from": 27,
@@ -245,7 +994,38 @@
       }
     },
     {
+      "teaching": "008-p06",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 46,
+          "to": 46
+        }
+      ],
+      "text": {
+        "so": "Ha is qabsanina, waad daciifaysaan.",
+        "ar": "لَا تَخْتَصِمُوا فَتَضْعُفُوا.",
+        "en": "Do not quarrel: it makes you weak."
+      }
+    },
+    {
+      "teaching": "009-c04",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 51,
+          "to": 51
+        }
+      ],
+      "text": {
+        "so": "Ilaahay isku hallee.",
+        "ar": "تَوَكَّلْ عَلَى رَبِّكَ.",
+        "en": "Rely on Allah."
+      }
+    },
+    {
       "teaching": "009-c08",
+      "basis": "explicit",
       "verses": [
         {
           "from": 119,
@@ -253,13 +1033,74 @@
         }
       ],
       "text": {
-        "so": "Ilaahay ka cabso, lana jir kuwa runta ku sugan.",
-        "ar": "اتَّقِ اللَّهَ وَكُنْ مَعَ أَهْلِ الصِّدْقِ.",
-        "en": "Be mindful of Allah and keep company with truthful people."
+        "so": "La jir dadka runta sheega.",
+        "ar": "كُنْ مَعَ أَهْلِ الصِّدْقِ.",
+        "en": "Keep company with truthful people."
       }
     },
     {
-      "teaching": "016-c05",
+      "teaching": "010-c03",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 57,
+          "to": 58
+        }
+      ],
+      "text": {
+        "so": "Qur'aanka ku farax, waa hanuun iyo daawo.",
+        "ar": "افْرَحْ بِالْقُرْآنِ فَفِيهِ الْهُدَى وَالشِّفَاءُ.",
+        "en": "Rejoice in the Quran: it guides and heals."
+      }
+    },
+    {
+      "teaching": "010-c06",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 105,
+          "to": 105
+        }
+      ],
+      "text": {
+        "so": "Diinta ku toosnow.",
+        "ar": "اسْتَقِمْ عَلَى الدِّينِ.",
+        "en": "Be steadfast in your religion."
+      }
+    },
+    {
+      "teaching": "010-p06",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 105,
+          "to": 106
+        }
+      ],
+      "text": {
+        "so": "Ilaahay mooyee cid kale ha baryin.",
+        "ar": "لَا تَدْعُ غَيْرَ اللَّهِ.",
+        "en": "Do not pray to anyone but Allah."
+      }
+    },
+    {
+      "teaching": "011-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "text": {
+        "so": "Ilaahay dambi dhaaf weydiiso.",
+        "ar": "اسْتَغْفِرِ اللَّهَ مِنْ ذُنُوبِكَ.",
+        "en": "Ask Allah to forgive your sins."
+      }
+    },
+    {
+      "teaching": "011-c04",
+      "basis": "explicit",
       "verses": [
         {
           "from": 114,
@@ -267,13 +1108,269 @@
         }
       ],
       "text": {
-        "so": "Xalaasha cun, Ilaahayna nimcadiisa ugu mahadnaq.",
-        "ar": "كُلْ مِنَ الْحَلَالِ وَاشْكُرِ اللَّهَ عَلَى نِعْمَتِهِ.",
-        "en": "Eat what is lawful and thank Allah for His blessing."
+        "so": "Wanaag samee, wuxuu tirtiraa xumaanta.",
+        "ar": "افْعَلِ الْحَسَنَاتِ فَإِنَّهَا تَمْحُو السَّيِّئَاتِ.",
+        "en": "Do good deeds: they wipe out bad ones."
+      }
+    },
+    {
+      "teaching": "011-p05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 113,
+          "to": 113
+        }
+      ],
+      "text": {
+        "so": "Daalimiinta ha u janjeerin.",
+        "ar": "لَا تَمِلْ إِلَى الظَّالِمِينَ.",
+        "en": "Do not lean towards wrongdoers."
+      }
+    },
+    {
+      "teaching": "012-c06",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 108,
+          "to": 108
+        }
+      ],
+      "text": {
+        "so": "Adigoo aqoon leh dadka Ilaahay ugu yeer.",
+        "ar": "ادْعُ النَّاسَ إِلَى اللَّهِ عَنْ عِلْمٍ.",
+        "en": "Call people to Allah with knowledge."
+      }
+    },
+    {
+      "teaching": "013-c03",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 22,
+          "to": 22
+        }
+      ],
+      "text": {
+        "so": "Xumaanta wanaag ku beddel.",
+        "ar": "قَابِلِ السَّيِّئَةَ بِالْحَسَنَةِ.",
+        "en": "Answer bad with good."
+      }
+    },
+    {
+      "teaching": "013-c04",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 28,
+          "to": 28
+        }
+      ],
+      "text": {
+        "so": "Qalbigaaga ku deji xuska Ilaahay.",
+        "ar": "طَمْئِنْ قَلْبَكَ بِذِكْرِ اللَّهِ.",
+        "en": "Calm your heart by remembering Allah."
+      }
+    },
+    {
+      "teaching": "014-c04",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 31,
+          "to": 31
+        }
+      ],
+      "text": {
+        "so": "Si qarsoon iyo si muuqata wax u bixi.",
+        "ar": "تَصَدَّقْ فِي السِّرِّ وَالْعَلَنِ.",
+        "en": "Give in secret and openly."
+      }
+    },
+    {
+      "teaching": "015-c02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 97,
+          "to": 99
+        }
+      ],
+      "text": {
+        "so": "Ilaahay caabud ilaa geerida.",
+        "ar": "دُمْ عَلَى عِبَادَةِ رَبِّكَ حَتَّى الْمَوْتِ.",
+        "en": "Keep worshipping Allah until death."
+      }
+    },
+    {
+      "teaching": "016-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 90,
+          "to": 90
+        }
+      ],
+      "text": {
+        "so": "Caddaalad iyo wanaag samee.",
+        "ar": "كُنْ عَادِلًا مُحْسِنًا.",
+        "en": "Be just and do good."
+      }
+    },
+    {
+      "teaching": "016-c04",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 98,
+          "to": 98
+        }
+      ],
+      "text": {
+        "so": "Ka hor akhriska Qur'aanka, Ilaahay magan gal.",
+        "ar": "تَعَوَّذْ بِاللَّهِ قَبْلَ قِرَاءَةِ الْقُرْآنِ.",
+        "en": "Seek refuge with Allah before reading the Quran."
+      }
+    },
+    {
+      "teaching": "016-c05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 114,
+          "to": 114
+        }
+      ],
+      "text": {
+        "so": "Xalaal cun, Ilaahayna u mahadnaq.",
+        "ar": "كُلْ مِنَ الْحَلَالِ وَاشْكُرِ اللَّهَ.",
+        "en": "Eat what is lawful and thank Allah."
+      }
+    },
+    {
+      "teaching": "016-c06",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 125,
+          "to": 125
+        }
+      ],
+      "text": {
+        "so": "Dadka xikmad iyo waano wanaagsan ugu yeer.",
+        "ar": "ادْعُ النَّاسَ بِالْحِكْمَةِ وَالنُّصْحِ الْجَمِيلِ.",
+        "en": "Call people with wisdom and kind advice."
+      }
+    },
+    {
+      "teaching": "016-p01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 90,
+          "to": 90
+        }
+      ],
+      "text": {
+        "so": "Dadka ha dulmin.",
+        "ar": "لَا تَظْلِمْ أَحَدًا.",
+        "en": "Do not wrong anyone."
+      }
+    },
+    {
+      "teaching": "016-p02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 91,
+          "to": 92
+        }
+      ],
+      "text": {
+        "so": "Dhaartii aad xoojisay ha jebin.",
+        "ar": "لَا تَنْقُضْ يَمِينًا أَكَّدْتَهَا.",
+        "en": "Do not break an oath you have confirmed."
+      }
+    },
+    {
+      "teaching": "016-p04",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 116,
+          "to": 116
+        }
+      ],
+      "text": {
+        "so": "Aqoon la'aan ha oran waa xalaal ama xaaraan.",
+        "ar": "لَا تُحَلِّلْ وَلَا تُحَرِّمْ بِغَيْرِ عِلْمٍ.",
+        "en": "Do not call things lawful or unlawful unknowingly."
+      }
+    },
+    {
+      "teaching": "017-c02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 24,
+          "to": 24
+        }
+      ],
+      "text": {
+        "so": "Waalidkaa u ducee.",
+        "ar": "ادْعُ لِوَالِدَيْكَ بِالرَّحْمَةِ.",
+        "en": "Pray for mercy on your parents."
+      }
+    },
+    {
+      "teaching": "017-c03",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 26,
+          "to": 26
+        }
+      ],
+      "text": {
+        "so": "Qaraabada xaqooda sii.",
+        "ar": "أَعْطِ قَرِيبَكَ حَقَّهُ.",
+        "en": "Give your relatives their due."
+      }
+    },
+    {
+      "teaching": "017-c05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 53,
+          "to": 53
+        }
+      ],
+      "text": {
+        "so": "Dadka hadal wanaagsan kula hadal.",
+        "ar": "خَاطِبِ النَّاسَ بِأَحْسَنِ الْكَلَامِ.",
+        "en": "Speak to people in the best way."
+      }
+    },
+    {
+      "teaching": "017-c06",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 78,
+          "to": 78
+        }
+      ],
+      "text": {
+        "so": "Salaadda waqtigeeda ku tuko.",
+        "ar": "صَلِّ الصَّلَاةَ فِي وَقْتِهَا.",
+        "en": "Pray each prayer on time."
       }
     },
     {
       "teaching": "017-p01",
+      "basis": "explicit",
       "verses": [
         {
           "from": 23,
@@ -281,13 +1378,14 @@
         }
       ],
       "text": {
-        "so": "Waalidkaa ha canaanan, \"uf\"na ha ku oran.",
-        "ar": "لَا تَنْهَرْ وَالِدَيْكَ وَلَا تَتَأَفَّفْ مِنْهُمَا.",
-        "en": "Do not scold your parents or say \"uff\" to them."
+        "so": "Waalidkaa ha canaanan.",
+        "ar": "لَا تَنْهَرْ وَالِدَيْكَ.",
+        "en": "Do not scold your parents."
       }
     },
     {
       "teaching": "017-p02",
+      "basis": "explicit",
       "verses": [
         {
           "from": 26,
@@ -301,7 +1399,38 @@
       }
     },
     {
+      "teaching": "017-p03",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 29,
+          "to": 29
+        }
+      ],
+      "text": {
+        "so": "Ha bakhaylin, hana xad dhaafin.",
+        "ar": "لَا تَبْخَلْ وَلَا تُسْرِفْ.",
+        "en": "Be neither stingy nor wasteful."
+      }
+    },
+    {
+      "teaching": "017-p04",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 31,
+          "to": 31
+        }
+      ],
+      "text": {
+        "so": "Saboolnimo ka cabsi carruur ha u dilin.",
+        "ar": "لَا تَقْتُلْ وَلَدَكَ خَوْفًا مِنَ الْفَقْرِ.",
+        "en": "Do not kill children for fear of poverty."
+      }
+    },
+    {
       "teaching": "017-p05",
+      "basis": "explicit",
       "verses": [
         {
           "from": 32,
@@ -309,13 +1438,14 @@
         }
       ],
       "text": {
-        "so": "Ha u dhowaan sinada iyo waxyaabaha u horseeda.",
-        "ar": "لَا تَقْرَبِ الزِّنَا وَمَا يُؤَدِّي إِلَيْهِ.",
-        "en": "Do not go near adultery or what leads to it."
+        "so": "Sinada ha u dhowaan.",
+        "ar": "لَا تَقْرَبِ الزِّنَا.",
+        "en": "Do not go near adultery."
       }
     },
     {
       "teaching": "017-p07",
+      "basis": "explicit",
       "verses": [
         {
           "from": 36,
@@ -330,6 +1460,7 @@
     },
     {
       "teaching": "017-p08",
+      "basis": "explicit",
       "verses": [
         {
           "from": 37,
@@ -337,13 +1468,153 @@
         }
       ],
       "text": {
-        "so": "Ha isla weynaan, kibirna ha ku socon.",
-        "ar": "لَا تَمْشِ بَيْنَ النَّاسِ مُتَكَبِّرًا.",
+        "so": "Kibir ha ku socon.",
+        "ar": "لَا تَمْشِ مُتَكَبِّرًا.",
         "en": "Do not walk about in arrogance."
       }
     },
     {
+      "teaching": "018-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 110,
+          "to": 110
+        }
+      ],
+      "text": {
+        "so": "Camalkaaga Ilaahay u daacad yeel.",
+        "ar": "أَخْلِصْ عَمَلَكَ لِلَّهِ.",
+        "en": "Do your deeds sincerely for Allah."
+      }
+    },
+    {
+      "teaching": "018-c02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 23,
+          "to": 24
+        }
+      ],
+      "text": {
+        "so": "Waxaad berri qabanayso \"in shaa Allah\" ku dar.",
+        "ar": "قُلْ «إِنْ شَاءَ اللَّهُ» فِيمَا سَتَفْعَلُهُ غَدًا.",
+        "en": "Say \"if Allah wills\" about your plans."
+      }
+    },
+    {
+      "teaching": "019-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 65,
+          "to": 65
+        }
+      ],
+      "text": {
+        "so": "Cibaadada Ilaahay ku samir.",
+        "ar": "اصْبِرْ عَلَى عِبَادَةِ رَبِّكَ.",
+        "en": "Be patient in worshipping Allah."
+      }
+    },
+    {
+      "teaching": "020-c04",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 130,
+          "to": 130
+        }
+      ],
+      "text": {
+        "so": "Hadalka xun ku samir.",
+        "ar": "اصْبِرْ عَلَى الْكَلَامِ الْمُؤْذِي.",
+        "en": "Be patient with hurtful words."
+      }
+    },
+    {
+      "teaching": "020-c05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 132,
+          "to": 132
+        }
+      ],
+      "text": {
+        "so": "Qoyskaaga salaadda far.",
+        "ar": "أَوْصِ أَهْلَكَ بِالصَّلَاةِ.",
+        "en": "Tell your family to pray."
+      }
+    },
+    {
+      "teaching": "020-p03",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 131,
+          "to": 131
+        }
+      ],
+      "text": {
+        "so": "Raaxada dadka kale ha u hilowin.",
+        "ar": "لَا تَتَطَلَّعْ إِلَى مَتَاعِ غَيْرِكَ.",
+        "en": "Do not long for the comforts others have."
+      }
+    },
+    {
+      "teaching": "021-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 92,
+          "to": 92
+        },
+        {
+          "from": 25,
+          "to": 25
+        }
+      ],
+      "text": {
+        "so": "Rabbigaa waa mid, ee isaga caabud.",
+        "ar": "رَبُّكَ وَاحِدٌ فَاعْبُدْهُ.",
+        "en": "Your Lord is One, so worship Him."
+      }
+    },
+    {
+      "teaching": "022-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 1,
+          "to": 1
+        }
+      ],
+      "text": {
+        "so": "Rabbigaa ka cabso, Qiyaamuhu waa imanayaa.",
+        "ar": "اتَّقِ رَبَّكَ فَالْقِيَامَةُ قَادِمَةٌ.",
+        "en": "Be mindful of your Lord: the Hour is coming."
+      }
+    },
+    {
+      "teaching": "022-c07",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 77,
+          "to": 77
+        }
+      ],
+      "text": {
+        "so": "Khayr samee si aad u liibaanto.",
+        "ar": "افْعَلِ الْخَيْرَ لِتُفْلِحَ.",
+        "en": "Do good so that you may succeed."
+      }
+    },
+    {
       "teaching": "022-p04",
+      "basis": "explicit",
       "verses": [
         {
           "from": 30,
@@ -351,13 +1622,74 @@
         }
       ],
       "text": {
-        "so": "Iska ilaali hadalka beenta ah.",
-        "ar": "اجْتَنِبْ كُلَّ كَلَامٍ كَاذِبٍ.",
+        "so": "Hadalka beenta ah iska ilaali.",
+        "ar": "اجْتَنِبِ الْكَلَامَ الْكَاذِبَ.",
         "en": "Stay away from false speech."
       }
     },
     {
+      "teaching": "023-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 1,
+          "to": 2
+        }
+      ],
+      "text": {
+        "so": "Salaadda khushuuc ku tuko.",
+        "ar": "اخْشَعْ فِي صَلَاتِكَ.",
+        "en": "Be humble in your prayer."
+      }
+    },
+    {
+      "teaching": "024-c02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 22,
+          "to": 22
+        }
+      ],
+      "text": {
+        "so": "Dadka cafi oo u dulqaado.",
+        "ar": "اعْفُ عَنْ غَيْرِكَ وَتَجَاوَزْ.",
+        "en": "Forgive others and overlook their faults."
+      }
+    },
+    {
+      "teaching": "024-c03",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 27,
+          "to": 28
+        }
+      ],
+      "text": {
+        "so": "Ka hor intaadan guri gelin, fasax weydiiso.",
+        "ar": "اسْتَأْذِنْ قَبْلَ دُخُولِ الْبُيُوتِ.",
+        "en": "Ask permission before entering a home."
+      }
+    },
+    {
+      "teaching": "024-c04",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 30,
+          "to": 30
+        }
+      ],
+      "text": {
+        "so": "Indhahaaga xaaraanta ka laabo.",
+        "ar": "غُضَّ بَصَرَكَ عَنِ الْحَرَامِ.",
+        "en": "Lower your gaze from what is unlawful."
+      }
+    },
+    {
       "teaching": "024-c06",
+      "basis": "explicit",
       "verses": [
         {
           "from": 31,
@@ -365,13 +1697,303 @@
         }
       ],
       "text": {
-        "so": "Toobad keen oo Ilaahay u noqo.",
-        "ar": "تُبْ إِلَى اللَّهِ وَارْجِعْ إِلَيْهِ.",
-        "en": "Repent and turn back to Allah."
+        "so": "Ilaahay u toobad keen.",
+        "ar": "تُبْ إِلَى اللَّهِ.",
+        "en": "Repent to Allah."
+      }
+    },
+    {
+      "teaching": "024-p02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 4,
+          "to": 5
+        },
+        {
+          "from": 23,
+          "to": 23
+        }
+      ],
+      "text": {
+        "so": "Qof dhawrsan sino ha ku eedayn.",
+        "ar": "لَا تَتَّهِمْ عَفِيفًا بِالزِّنَا.",
+        "en": "Do not accuse a chaste person of adultery."
+      }
+    },
+    {
+      "teaching": "025-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 63,
+          "to": 63
+        }
+      ],
+      "text": {
+        "so": "Is-hoosaysii, jaahilkana si wanaagsan ugu jawaab.",
+        "ar": "تَوَاضَعْ وَأَحْسِنِ الرَّدَّ عَلَى الْجَاهِلِ.",
+        "en": "Be humble and answer the ignorant well."
+      }
+    },
+    {
+      "teaching": "025-c04",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 67,
+          "to": 67
+        }
+      ],
+      "text": {
+        "so": "Kharashkaaga dhexdhexaad ka dhig.",
+        "ar": "اعْتَدِلْ فِي إِنْفَاقِكَ.",
+        "en": "Spend in moderation."
+      }
+    },
+    {
+      "teaching": "026-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 88,
+          "to": 89
+        }
+      ],
+      "text": {
+        "so": "Qalbi saafi ah Ilaahay ula tag.",
+        "ar": "الْقَ اللَّهَ بِقَلْبٍ نَقِيٍّ.",
+        "en": "Meet Allah with a sound heart."
+      }
+    },
+    {
+      "teaching": "026-c03",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 181,
+          "to": 182
+        }
+      ],
+      "text": {
+        "so": "Miisaanka u buuxi dadka.",
+        "ar": "أَوْفِ الْكَيْلَ وَالْوَزْنَ.",
+        "en": "Give full measure and weight."
+      }
+    },
+    {
+      "teaching": "027-c03",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 19,
+          "to": 19
+        }
+      ],
+      "text": {
+        "so": "Ilaahay weydiiso inuu shukriga kugu kaalmeeyo.",
+        "ar": "اسْأَلِ اللَّهَ أَنْ يُعِينَكَ عَلَى شُكْرِهِ.",
+        "en": "Ask Allah to help you be grateful."
+      }
+    },
+    {
+      "teaching": "027-c04",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 40,
+          "to": 40
+        }
+      ],
+      "text": {
+        "so": "Shukrigaagu adiga ayuu ku anfacaa.",
+        "ar": "شُكْرُكَ يَعُودُ نَفْعُهُ عَلَيْكَ.",
+        "en": "Your gratitude benefits you."
+      }
+    },
+    {
+      "teaching": "028-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 26,
+          "to": 26
+        }
+      ],
+      "text": {
+        "so": "Shaqada xoog iyo amaano ku qabo.",
+        "ar": "اعْمَلْ بِقُوَّةٍ وَأَمَانَةٍ.",
+        "en": "Work with strength and honesty."
+      }
+    },
+    {
+      "teaching": "028-c03",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 54,
+          "to": 55
+        }
+      ],
+      "text": {
+        "so": "Hadalka macno darrada ah ka jeeso.",
+        "ar": "أَعْرِضْ عَنِ الْكَلَامِ الْبَاطِلِ.",
+        "en": "Turn away from idle talk."
+      }
+    },
+    {
+      "teaching": "028-c05",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 77,
+          "to": 77
+        }
+      ],
+      "text": {
+        "so": "Hantidaada aakhiro ku raadso.",
+        "ar": "اطْلُبِ الْآخِرَةَ بِمَالِكَ.",
+        "en": "Seek the Hereafter with your wealth."
+      }
+    },
+    {
+      "teaching": "029-c04",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 46,
+          "to": 46
+        }
+      ],
+      "text": {
+        "so": "Ahlul-Kitaabka si wanaagsan ula dood.",
+        "ar": "جَادِلْ أَهْلَ الْكِتَابِ بِالْحُسْنَى.",
+        "en": "Debate the People of the Book in the best way."
+      }
+    },
+    {
+      "teaching": "029-p01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 8,
+          "to": 8
+        }
+      ],
+      "text": {
+        "so": "Waalidka shirki ha ku adeecin.",
+        "ar": "لَا تُطِعْ وَالِدَيْكَ فِي الشِّرْكِ.",
+        "en": "Do not obey your parents in shirk."
+      }
+    },
+    {
+      "teaching": "030-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 17,
+          "to": 18
+        }
+      ],
+      "text": {
+        "so": "Subax iyo fiid Ilaahay tasbiixso.",
+        "ar": "سَبِّحِ اللَّهَ صَبَاحًا وَمَسَاءً.",
+        "en": "Glorify Allah morning and evening."
+      }
+    },
+    {
+      "teaching": "030-c05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 38,
+          "to": 38
+        }
+      ],
+      "text": {
+        "so": "Miskiinka iyo socotada xaqooda sii.",
+        "ar": "أَعْطِ الْمِسْكِينَ وَالْمُسَافِرَ حَقَّهُمَا.",
+        "en": "Give the needy and the traveller their due."
+      }
+    },
+    {
+      "teaching": "031-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "text": {
+        "so": "Ilaahay u mahadnaq, waalidkaana u mahadnaq.",
+        "ar": "اشْكُرِ اللَّهَ وَاشْكُرْ وَالِدَيْكَ.",
+        "en": "Thank Allah, and thank your parents."
+      }
+    },
+    {
+      "teaching": "031-p06",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 33,
+          "to": 33
+        }
+      ],
+      "text": {
+        "so": "Adduunku yaanu ku khiyaamin.",
+        "ar": "لَا تَخْدَعَنَّكَ الدُّنْيَا.",
+        "en": "Do not let this world deceive you."
+      }
+    },
+    {
+      "teaching": "032-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 16,
+          "to": 16
+        }
+      ],
+      "text": {
+        "so": "Habeenkii kac oo Ilaahay bari.",
+        "ar": "قُمْ بِاللَّيْلِ وَادْعُ رَبَّكَ.",
+        "en": "Rise at night and call on Allah."
+      }
+    },
+    {
+      "teaching": "032-c04",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 9,
+          "to": 9
+        }
+      ],
+      "text": {
+        "so": "Maqalka iyo aragga Ilaahay ugu mahadnaq.",
+        "ar": "اشْكُرِ اللَّهَ عَلَى نِعْمَةِ السَّمْعِ وَالْبَصَرِ.",
+        "en": "Thank Allah for hearing and sight."
+      }
+    },
+    {
+      "teaching": "033-c05",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 36,
+          "to": 36
+        }
+      ],
+      "text": {
+        "so": "Xukunka Ilaahay iyo Rasuulka ﷺ aqbal.",
+        "ar": "ارْضَ بِحُكْمِ اللَّهِ وَرَسُولِهِ.",
+        "en": "Accept the judgement of Allah and His Messenger."
       }
     },
     {
       "teaching": "033-c06",
+      "basis": "explicit",
       "verses": [
         {
           "from": 41,
@@ -379,13 +2001,29 @@
         }
       ],
       "text": {
-        "so": "Ilaahay xus badan ku xus, subax iyo galabba.",
-        "ar": "أَكْثِرْ مِنْ ذِكْرِ اللَّهِ صَبَاحًا وَمَسَاءً.",
-        "en": "Remember Allah often, morning and evening."
+        "so": "Ilaahay in badan xus.",
+        "ar": "أَكْثِرْ مِنْ ذِكْرِ اللَّهِ.",
+        "en": "Remember Allah often."
+      }
+    },
+    {
+      "teaching": "033-c08",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 56,
+          "to": 56
+        }
+      ],
+      "text": {
+        "so": "Nabiga ﷺ ku salli.",
+        "ar": "صَلِّ عَلَى النَّبِيِّ ﷺ.",
+        "en": "Send blessings on the Prophet ﷺ."
       }
     },
     {
       "teaching": "033-c10",
+      "basis": "explicit",
       "verses": [
         {
           "from": 70,
@@ -399,7 +2037,53 @@
       }
     },
     {
-      "teaching": "049-c02",
+      "teaching": "034-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 13,
+          "to": 13
+        }
+      ],
+      "text": {
+        "so": "Shukrigaaga camal ku muuji.",
+        "ar": "أَظْهِرْ شُكْرَكَ بِالْعَمَلِ.",
+        "en": "Show your gratitude through deeds."
+      }
+    },
+    {
+      "teaching": "034-c03",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 39,
+          "to": 39
+        }
+      ],
+      "text": {
+        "so": "Waxaad khayr ku bixiso Ilaahay baa kuu beddela.",
+        "ar": "مَا تُنْفِقُهُ فِي الْخَيْرِ يُعَوِّضُهُ اللَّهُ.",
+        "en": "Allah replaces what you spend in His way."
+      }
+    },
+    {
+      "teaching": "035-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "text": {
+        "so": "Nimcooyinka Ilaahay xusuuso.",
+        "ar": "تَذَكَّرْ نِعَمَ اللَّهِ عَلَيْكَ.",
+        "en": "Remember Allah's blessings on you."
+      }
+    },
+    {
+      "teaching": "035-c02",
+      "basis": "explicit",
       "verses": [
         {
           "from": 6,
@@ -407,13 +2091,344 @@
         }
       ],
       "text": {
-        "so": "War uu qof faasiq ahi keeno hubi ka hor intaadan rumaysan.",
-        "ar": "تَثَبَّتْ مِنْ خَبَرِ الْفَاسِقِ قَبْلَ تَصْدِيقِهِ.",
-        "en": "Check news that a wrongdoer brings before you believe it."
+        "so": "Shaydaanka cadow ka dhigo.",
+        "ar": "عَادِ الشَّيْطَانَ وَقَاوِمْهُ.",
+        "en": "Treat Satan as an enemy."
+      }
+    },
+    {
+      "teaching": "036-c03",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 12,
+          "to": 12
+        }
+      ],
+      "text": {
+        "so": "Raad wanaagsan reeb, camalkaaga waa la qoraa.",
+        "ar": "اتْرُكْ أَثَرًا حَسَنًا فَعَمَلُكَ مَكْتُوبٌ.",
+        "en": "Leave good behind you: your deeds are recorded."
+      }
+    },
+    {
+      "teaching": "036-c05",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 20,
+          "to": 20
+        }
+      ],
+      "text": {
+        "so": "Dadkaaga u naseexee.",
+        "ar": "انْصَحْ قَوْمَكَ.",
+        "en": "Give your people sincere advice."
+      }
+    },
+    {
+      "teaching": "037-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 61,
+          "to": 61
+        }
+      ],
+      "text": {
+        "so": "Jannada u shaqee.",
+        "ar": "اعْمَلْ لِلْجَنَّةِ.",
+        "en": "Work for Paradise."
+      }
+    },
+    {
+      "teaching": "037-c05",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 143,
+          "to": 144
+        }
+      ],
+      "text": {
+        "so": "Barwaaqada Ilaahay ku xus.",
+        "ar": "اذْكُرِ اللَّهَ فِي الرَّخَاءِ.",
+        "en": "Remember Allah in times of ease."
+      }
+    },
+    {
+      "teaching": "038-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 29,
+          "to": 29
+        }
+      ],
+      "text": {
+        "so": "Qur'aanka ka fakar.",
+        "ar": "تَدَبَّرِ الْقُرْآنَ.",
+        "en": "Reflect on the Quran."
+      }
+    },
+    {
+      "teaching": "038-p01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 26,
+          "to": 26
+        }
+      ],
+      "text": {
+        "so": "Hawadaada ha raacin.",
+        "ar": "لَا تَتَّبِعْ هَوَاكَ.",
+        "en": "Do not follow your desires."
+      }
+    },
+    {
+      "teaching": "039-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 53,
+          "to": 54
+        }
+      ],
+      "text": {
+        "so": "Naxariista Ilaahay ha ka quusan.",
+        "ar": "لَا تَيْأَسْ مِنْ رَحْمَةِ رَبِّكَ.",
+        "en": "Do not despair of Allah's mercy."
+      }
+    },
+    {
+      "teaching": "040-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 60,
+          "to": 60
+        }
+      ],
+      "text": {
+        "so": "Ilaahay bari, wuu ku ajiibayaa.",
+        "ar": "ادْعُ اللَّهَ فَإِنَّهُ يُجِيبُ.",
+        "en": "Call on Allah: He answers."
+      }
+    },
+    {
+      "teaching": "041-p01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 37,
+          "to": 37
+        }
+      ],
+      "text": {
+        "so": "Qorraxda iyo dayaxa ha u sujuudin.",
+        "ar": "لَا تَسْجُدْ لِشَيْءٍ مَخْلُوقٍ كَالشَّمْسِ.",
+        "en": "Do not prostrate to the sun or the moon."
+      }
+    },
+    {
+      "teaching": "042-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 47,
+          "to": 47
+        }
+      ],
+      "text": {
+        "so": "Amarka Ilaahay degdeg u fuli.",
+        "ar": "بَادِرْ إِلَى طَاعَةِ رَبِّكَ.",
+        "en": "Hurry to obey your Lord."
+      }
+    },
+    {
+      "teaching": "043-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 13,
+          "to": 14
+        }
+      ],
+      "text": {
+        "so": "Marka aad gaadiid fuusho, Ilaahay xus.",
+        "ar": "اذْكُرِ اللَّهَ عِنْدَ الرُّكُوبِ.",
+        "en": "Remember Allah when you ride."
+      }
+    },
+    {
+      "teaching": "043-c04",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 67,
+          "to": 67
+        }
+      ],
+      "text": {
+        "so": "Saaxiibbo Ilaahay ka cabsada raadso.",
+        "ar": "صَاحِبِ الْمُتَّقِينَ.",
+        "en": "Choose friends who are mindful of Allah."
+      }
+    },
+    {
+      "teaching": "044-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 38,
+          "to": 39
+        }
+      ],
+      "text": {
+        "so": "Abuurka ka fakar, ciyaar looma abuurin.",
+        "ar": "تَفَكَّرْ فِي الْخَلْقِ فَإِنَّهُ لِحِكْمَةٍ.",
+        "en": "Reflect on creation: it was not made in play."
+      }
+    },
+    {
+      "teaching": "044-p01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 19,
+          "to": 19
+        }
+      ],
+      "text": {
+        "so": "Adeecidda Ilaahay ha iska weynayn.",
+        "ar": "لَا تَتَكَبَّرْ عَنْ طَاعَةِ اللَّهِ.",
+        "en": "Do not be too proud to obey Allah."
+      }
+    },
+    {
+      "teaching": "045-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "text": {
+        "so": "Kan ku dhiba iska cafi.",
+        "ar": "اعْفُ عَمَّنْ آذَاكَ.",
+        "en": "Forgive those who hurt you."
+      }
+    },
+    {
+      "teaching": "045-c04",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 15,
+          "to": 15
+        }
+      ],
+      "text": {
+        "so": "Waxaad samayso adigaa ku soo noqda.",
+        "ar": "عَمَلُكَ يَعُودُ إِلَيْكَ.",
+        "en": "What you do comes back to you."
+      }
+    },
+    {
+      "teaching": "046-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 15,
+          "to": 15
+        }
+      ],
+      "text": {
+        "so": "Hooyadaa u roonow.",
+        "ar": "كُنْ بَارًّا بِأُمِّكَ.",
+        "en": "Be good to your mother."
+      }
+    },
+    {
+      "teaching": "047-p01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 33,
+          "to": 33
+        }
+      ],
+      "text": {
+        "so": "Camalkaaga istus ha ku burin.",
+        "ar": "لَا تُفْسِدْ عَمَلَكَ بِالرِّيَاءِ.",
+        "en": "Do not ruin your deeds by showing off."
+      }
+    },
+    {
+      "teaching": "048-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 10,
+          "to": 10
+        }
+      ],
+      "text": {
+        "so": "Ballankii aad Ilaahay la gashay ilaali.",
+        "ar": "اثْبُتْ عَلَى عَهْدِكَ مَعَ اللَّهِ.",
+        "en": "Stay true to your pledge to Allah."
+      }
+    },
+    {
+      "teaching": "048-c04",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 29,
+          "to": 29
+        }
+      ],
+      "text": {
+        "so": "Mu'miniinta u naxariiso.",
+        "ar": "ارْحَمْ إِخْوَانَكَ الْمُؤْمِنِينَ.",
+        "en": "Be merciful to fellow believers."
+      }
+    },
+    {
+      "teaching": "049-c02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "text": {
+        "so": "Warka qof faasiq ahi keeno hubi.",
+        "ar": "تَثَبَّتْ مِنْ خَبَرِ الْفَاسِقِ.",
+        "en": "Check the news a wrongdoer brings."
+      }
+    },
+    {
+      "teaching": "049-c03",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 9,
+          "to": 10
+        }
+      ],
+      "text": {
+        "so": "Walaalaha is haya heshiisii.",
+        "ar": "أَصْلِحْ بَيْنَ الْمُتَخَاصِمِينَ.",
+        "en": "Make peace between those who quarrel."
       }
     },
     {
       "teaching": "049-p03",
+      "basis": "explicit",
       "verses": [
         {
           "from": 11,
@@ -428,6 +2443,7 @@
     },
     {
       "teaching": "049-p04",
+      "basis": "explicit",
       "verses": [
         {
           "from": 11,
@@ -435,13 +2451,14 @@
         }
       ],
       "text": {
-        "so": "Dadka ha ceebayn, naanays ay neceb yihiinna ha ugu yeerin.",
-        "ar": "لَا تَعِبْ أَحَدًا وَلَا تُنَادِهِ بِلَقَبٍ يَكْرَهُهُ.",
-        "en": "Do not find fault with others or call them by names they dislike."
+        "so": "Dadka naanays xun ha ugu yeerin.",
+        "ar": "لَا تُنَادِ أَحَدًا بِلَقَبٍ يَكْرَهُهُ.",
+        "en": "Do not call people names they dislike."
       }
     },
     {
       "teaching": "049-p05",
+      "basis": "explicit",
       "verses": [
         {
           "from": 12,
@@ -456,6 +2473,7 @@
     },
     {
       "teaching": "049-p06",
+      "basis": "explicit",
       "verses": [
         {
           "from": 12,
@@ -463,13 +2481,14 @@
         }
       ],
       "text": {
-        "so": "Muslimiinta ha basaasin, ceebahoodana ha raadin.",
-        "ar": "لَا تَتَجَسَّسْ عَلَى الْمُسْلِمِينَ وَلَا تَتَتَبَّعْ عَوْرَاتِهِمْ.",
-        "en": "Do not spy on Muslims or look for their faults."
+        "so": "Ceebaha Muslimiinta ha raadin.",
+        "ar": "لَا تَتَتَبَّعْ عُيُوبَ الْمُسْلِمِينَ.",
+        "en": "Do not look for the faults of Muslims."
       }
     },
     {
       "teaching": "049-p07",
+      "basis": "explicit",
       "verses": [
         {
           "from": 12,
@@ -477,13 +2496,194 @@
         }
       ],
       "text": {
-        "so": "Iska ilaali xanta.",
+        "so": "Xanta iska ilaali.",
         "ar": "اجْتَنِبِ الْغِيبَةَ.",
         "en": "Stay away from backbiting."
       }
     },
     {
+      "teaching": "050-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 16,
+          "to": 18
+        }
+      ],
+      "text": {
+        "so": "Hadalkaaga ilaali, waa la qoraa.",
+        "ar": "احْفَظْ لِسَانَكَ فَكَلَامُكَ مَكْتُوبٌ.",
+        "en": "Guard your words: they are recorded."
+      }
+    },
+    {
+      "teaching": "051-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 50,
+          "to": 50
+        }
+      ],
+      "text": {
+        "so": "Dambiga ka carar, Ilaahayna u carar.",
+        "ar": "فِرَّ مِنَ الْمَعْصِيَةِ إِلَى الطَّاعَةِ.",
+        "en": "Flee from sin to obeying Allah."
+      }
+    },
+    {
+      "teaching": "052-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 26,
+          "to": 26
+        }
+      ],
+      "text": {
+        "so": "Ilaahay ka cabso, xataa gurigaaga.",
+        "ar": "خَفِ اللَّهَ حَتَّى فِي بَيْتِكَ.",
+        "en": "Fear Allah even at home."
+      }
+    },
+    {
+      "teaching": "053-p01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 32,
+          "to": 32
+        }
+      ],
+      "text": {
+        "so": "Naftaada ha ammaanin.",
+        "ar": "لَا تَمْدَحْ نَفْسَكَ بِالتَّقْوَى.",
+        "en": "Do not praise yourself as pious."
+      }
+    },
+    {
+      "teaching": "054-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 17,
+          "to": 17
+        }
+      ],
+      "text": {
+        "so": "Qur'aanka waa la fududeeyay, ee baro.",
+        "ar": "الْقُرْآنُ مُيَسَّرٌ فَتَعَلَّمْهُ.",
+        "en": "The Quran is made easy, so learn it."
+      }
+    },
+    {
+      "teaching": "054-p03",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 52,
+          "to": 53
+        }
+      ],
+      "text": {
+        "so": "Wax kasta oo aad samayso waa la qoraa.",
+        "ar": "كُلُّ مَا تَعْمَلُهُ مُسَجَّلٌ.",
+        "en": "Everything you do is written down."
+      }
+    },
+    {
+      "teaching": "055-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 8,
+          "to": 9
+        }
+      ],
+      "text": {
+        "so": "Si caddaalad ah wax u miisaan.",
+        "ar": "زِنْ بِالْعَدْلِ.",
+        "en": "Weigh with justice."
+      }
+    },
+    {
+      "teaching": "056-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 70,
+          "to": 70
+        }
+      ],
+      "text": {
+        "so": "Biyaha macaan Ilaahay ugu mahadnaq.",
+        "ar": "اشْكُرِ اللَّهَ عَلَى الْمَاءِ الْعَذْبِ.",
+        "en": "Thank Allah for fresh water."
+      }
+    },
+    {
+      "teaching": "057-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 7,
+          "to": 7
+        }
+      ],
+      "text": {
+        "so": "Wax ka bixi waxa Ilaahay kuu dhiibay.",
+        "ar": "أَنْفِقْ مِمَّا اسْتَأْمَنَكَ اللَّهُ عَلَيْهِ.",
+        "en": "Give from what Allah entrusted to you."
+      }
+    },
+    {
+      "teaching": "057-c02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 21,
+          "to": 21
+        }
+      ],
+      "text": {
+        "so": "Dambi dhaafka iyo Jannada u tartan.",
+        "ar": "سَارِعْ إِلَى التَّوْبَةِ وَطَرِيقِ الْجَنَّةِ.",
+        "en": "Race towards forgiveness and Paradise."
+      }
+    },
+    {
+      "teaching": "058-c02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 11,
+          "to": 11
+        }
+      ],
+      "text": {
+        "so": "Fadhiga dadka ugu ballaari.",
+        "ar": "أَفْسِحْ لِغَيْرِكَ فِي الْمَجْلِسِ.",
+        "en": "Make room for others in gatherings."
+      }
+    },
+    {
+      "teaching": "058-p01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 9,
+          "to": 9
+        }
+      ],
+      "text": {
+        "so": "Dambi ha ku faqin.",
+        "ar": "لَا تَتَحَدَّثْ سِرًّا بِالْإِثْمِ.",
+        "en": "Do not talk in secret about sin."
+      }
+    },
+    {
       "teaching": "059-c01",
+      "basis": "explicit",
       "verses": [
         {
           "from": 18,
@@ -491,13 +2691,89 @@
         }
       ],
       "text": {
-        "so": "Ilaahay ka cabso, naftaadana la xisaabtan.",
-        "ar": "اتَّقِ اللَّهَ وَحَاسِبْ نَفْسَكَ.",
-        "en": "Be mindful of Allah and take yourself to account."
+        "so": "Naftaada la xisaabtan.",
+        "ar": "حَاسِبْ نَفْسَكَ.",
+        "en": "Take yourself to account."
+      }
+    },
+    {
+      "teaching": "059-p01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 19,
+          "to": 19
+        }
+      ],
+      "text": {
+        "so": "Ilaahay ha illaawin.",
+        "ar": "لَا تَنْسَ رَبَّكَ.",
+        "en": "Do not forget Allah."
+      }
+    },
+    {
+      "teaching": "060-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 8,
+          "to": 8
+        }
+      ],
+      "text": {
+        "so": "U wanaag fal kan nabad kugula nool.",
+        "ar": "أَحْسِنْ إِلَى مَنْ يُسَالِمُكَ.",
+        "en": "Be kind to those who live in peace with you."
+      }
+    },
+    {
+      "teaching": "061-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "text": {
+        "so": "Diinta Ilaahay u gargaar.",
+        "ar": "انْصُرْ دِينَ اللَّهِ.",
+        "en": "Support the religion of Allah."
+      }
+    },
+    {
+      "teaching": "062-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 9,
+          "to": 9
+        }
+      ],
+      "text": {
+        "so": "Salaadda Jimcaha mudnaan sii.",
+        "ar": "قَدِّمْ صَلَاةَ الْجُمُعَةِ عَلَى أَشْغَالِكَ.",
+        "en": "Put the Friday prayer first."
+      }
+    },
+    {
+      "teaching": "062-p01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 9,
+          "to": 9
+        }
+      ],
+      "text": {
+        "so": "Marka Jimcaha loo addimo, wax ha iibin.",
+        "ar": "لَا تَبِعْ وَلَا تَشْتَرِ عِنْدَ أَذَانِ الْجُمُعَةِ.",
+        "en": "Do not trade after the call to Friday prayer."
       }
     },
     {
       "teaching": "063-c01",
+      "basis": "explicit",
       "verses": [
         {
           "from": 10,
@@ -505,9 +2781,959 @@
         }
       ],
       "text": {
-        "so": "Khayr wax ku bixi inta aanay geeridu kuu iman.",
-        "ar": "أَنْفِقْ فِي الْخَيْرِ قَبْلَ أَنْ يُدْرِكَكَ الْمَوْتُ.",
-        "en": "Spend in good causes before death comes to you."
+        "so": "Wax bixi inta aanay geeridu iman.",
+        "ar": "تَصَدَّقْ قَبْلَ أَنْ يُدْرِكَكَ الْمَوْتُ.",
+        "en": "Give before death comes to you."
+      }
+    },
+    {
+      "teaching": "063-p01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 9,
+          "to": 9
+        }
+      ],
+      "text": {
+        "so": "Hantidu xuska Ilaahay yaanay kaa mashquulin.",
+        "ar": "لَا يَشْغَلْكَ مَالُكَ عَنْ ذِكْرِ رَبِّكَ.",
+        "en": "Do not let wealth distract you from Allah."
+      }
+    },
+    {
+      "teaching": "064-c02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 16,
+          "to": 16
+        }
+      ],
+      "text": {
+        "so": "Ilaahay ka cabso intaad karto.",
+        "ar": "اتَّقِ اللَّهَ قَدْرَ اسْتِطَاعَتِكَ.",
+        "en": "Be mindful of Allah as much as you can."
+      }
+    },
+    {
+      "teaching": "065-p02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "text": {
+        "so": "Xaaskii aad furtay ha dhibin.",
+        "ar": "لَا تُؤْذِ مُطَلَّقَتَكَ.",
+        "en": "Do not harm the wife you divorced."
+      }
+    },
+    {
+      "teaching": "066-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "text": {
+        "so": "Naftaada iyo qoyskaaga Naarta ka ilaali.",
+        "ar": "احْمِ نَفْسَكَ وَأَهْلَكَ مِنَ النَّارِ.",
+        "en": "Protect yourself and your family from the Fire."
+      }
+    },
+    {
+      "teaching": "066-c02",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 8,
+          "to": 8
+        }
+      ],
+      "text": {
+        "so": "Toobad run ah keen.",
+        "ar": "تُبْ تَوْبَةً صَادِقَةً.",
+        "en": "Repent sincerely."
+      }
+    },
+    {
+      "teaching": "067-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 2,
+          "to": 2
+        }
+      ],
+      "text": {
+        "so": "Noloshu waa imtixaan, ee camalkaaga wanaaji.",
+        "ar": "الْحَيَاةُ اخْتِبَارٌ فَأَحْسِنْ عَمَلَكَ.",
+        "en": "Life is a test, so do your deeds well."
+      }
+    },
+    {
+      "teaching": "067-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 12,
+          "to": 12
+        }
+      ],
+      "text": {
+        "so": "Ilaahay ka cabso marka aad keligaa tahay.",
+        "ar": "اخْشَ اللَّهَ حِينَ تَكُونُ وَحْدَكَ.",
+        "en": "Fear Allah when you are alone."
+      }
+    },
+    {
+      "teaching": "068-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 4,
+          "to": 4
+        }
+      ],
+      "text": {
+        "so": "Akhlaaq wanaagsan yeelo.",
+        "ar": "تَحَلَّ بِالْأَخْلَاقِ الْحَسَنَةِ.",
+        "en": "Have good character."
+      }
+    },
+    {
+      "teaching": "068-p01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 10,
+          "to": 12
+        }
+      ],
+      "text": {
+        "so": "Dhaarta badan iyo isku dirka iska ilaali.",
+        "ar": "احْذَرْ كَثْرَةَ الْحَلِفِ وَالنَّمِيمَةَ.",
+        "en": "Beware of many oaths and tale-bearing."
+      }
+    },
+    {
+      "teaching": "069-p01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 33,
+          "to": 34
+        }
+      ],
+      "text": {
+        "so": "Quudinta miskiinka ha dayacin.",
+        "ar": "لَا تُهْمِلْ إِطْعَامَ الْفُقَرَاءِ.",
+        "en": "Do not neglect feeding the poor."
+      }
+    },
+    {
+      "teaching": "070-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 24,
+          "to": 25
+        }
+      ],
+      "text": {
+        "so": "Hantidaada qayb uga yeel dadka baahan.",
+        "ar": "اجْعَلْ فِي مَالِكَ نَصِيبًا لِلْمُحْتَاجِ.",
+        "en": "Set aside part of your wealth for the needy."
+      }
+    },
+    {
+      "teaching": "071-c05",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 28,
+          "to": 28
+        }
+      ],
+      "text": {
+        "so": "Mu'miniinta oo dhan u ducee.",
+        "ar": "ادْعُ لِلْمُؤْمِنِينَ جَمِيعًا.",
+        "en": "Pray for all the believers."
+      }
+    },
+    {
+      "teaching": "072-p01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 18,
+          "to": 18
+        }
+      ],
+      "text": {
+        "so": "Masaajidka Ilaahay mooyee cid kale ha ku baryin.",
+        "ar": "لَا تَدْعُ فِي الْمَسَاجِدِ إِلَّا اللَّهَ.",
+        "en": "In mosques, call on no one but Allah."
+      }
+    },
+    {
+      "teaching": "073-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 20,
+          "to": 20
+        }
+      ],
+      "text": {
+        "so": "Habeenkii tuko intii kuu fudud.",
+        "ar": "صَلِّ بِاللَّيْلِ قَدْرَ مَا يَسْهُلُ عَلَيْكَ.",
+        "en": "Pray at night as much as is easy for you."
+      }
+    },
+    {
+      "teaching": "074-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 4,
+          "to": 4
+        }
+      ],
+      "text": {
+        "so": "Naftaada iyo dharkaaga nadiifi.",
+        "ar": "طَهِّرْ نَفْسَكَ وَثِيَابَكَ.",
+        "en": "Purify yourself and your clothes."
+      }
+    },
+    {
+      "teaching": "074-c04",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 7,
+          "to": 7
+        }
+      ],
+      "text": {
+        "so": "Ilaahay dartiis u samir.",
+        "ar": "اصْبِرْ مِنْ أَجْلِ اللَّهِ.",
+        "en": "Be patient for Allah's sake."
+      }
+    },
+    {
+      "teaching": "075-p01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 20,
+          "to": 21
+        }
+      ],
+      "text": {
+        "so": "Adduunka aakhiro ha ka hormarin.",
+        "ar": "لَا تُقَدِّمِ الدُّنْيَا عَلَى الْآخِرَةِ.",
+        "en": "Do not put this world before the Hereafter."
+      }
+    },
+    {
+      "teaching": "076-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 8,
+          "to": 9
+        }
+      ],
+      "text": {
+        "so": "Miskiinka quudi, mahadnaqna ha ka sugin.",
+        "ar": "أَطْعِمِ الْفَقِيرَ وَلَا تَنْتَظِرْ مِنْهُ شُكْرًا.",
+        "en": "Feed the poor and expect no thanks."
+      }
+    },
+    {
+      "teaching": "077-p01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 48,
+          "to": 48
+        }
+      ],
+      "text": {
+        "so": "Marka salaadda laguugu yeero, ha diidin.",
+        "ar": "لَا تَرْفُضِ الصَّلَاةَ إِذَا دُعِيتَ إِلَيْهَا.",
+        "en": "Do not refuse when you are called to prayer."
+      }
+    },
+    {
+      "teaching": "078-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 39,
+          "to": 39
+        }
+      ],
+      "text": {
+        "so": "Camal wanaagsan Rabbigaa ugu dhowow.",
+        "ar": "تَقَرَّبْ إِلَى رَبِّكَ بِالْعَمَلِ الصَّالِحِ.",
+        "en": "Draw near to your Lord with good deeds."
+      }
+    },
+    {
+      "teaching": "079-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 40,
+          "to": 41
+        }
+      ],
+      "text": {
+        "so": "Naftaada hawada ka celi.",
+        "ar": "امْنَعْ نَفْسَكَ مِنَ الشَّهَوَاتِ الْمُحَرَّمَةِ.",
+        "en": "Hold yourself back from unlawful desires."
+      }
+    },
+    {
+      "teaching": "080-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 24,
+          "to": 24
+        }
+      ],
+      "text": {
+        "so": "Ka fakar sida cuntadaadu ku timid.",
+        "ar": "تَأَمَّلْ كَيْفَ جَاءَكَ طَعَامُكَ.",
+        "en": "Think about how your food came to you."
+      }
+    },
+    {
+      "teaching": "081-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "text": {
+        "so": "Waxaad hormarsatay waad ogaan doontaa.",
+        "ar": "سَتَعْرِفُ كُلَّ مَا عَمِلْتَهُ.",
+        "en": "You will know all that you have done."
+      }
+    },
+    {
+      "teaching": "082-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 10,
+          "to": 12
+        }
+      ],
+      "text": {
+        "so": "Malaa'ig ayaa camalkaaga qorta.",
+        "ar": "الْمَلَائِكَةُ يَكْتُبُونَ أَعْمَالَكَ.",
+        "en": "Angels write down your deeds."
+      }
+    },
+    {
+      "teaching": "083-p01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 1,
+          "to": 6
+        }
+      ],
+      "text": {
+        "so": "Miisaanka dadka ha ku khiyaamin.",
+        "ar": "لَا تَغُشَّ النَّاسَ فِي الْمِيزَانِ.",
+        "en": "Do not cheat people when weighing."
+      }
+    },
+    {
+      "teaching": "083-p02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "text": {
+        "so": "Dambigu qalbiga wuu daboolaa.",
+        "ar": "الذُّنُوبُ تُغَطِّي الْقَلْبَ.",
+        "en": "Sins cover the heart."
+      }
+    },
+    {
+      "teaching": "084-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "text": {
+        "so": "Rabbigaa waad la kulmi doontaa.",
+        "ar": "سَوْفَ تَلْقَى رَبَّكَ.",
+        "en": "You will meet your Lord."
+      }
+    },
+    {
+      "teaching": "085-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "text": {
+        "so": "Ilaahay wuu u dambi dhaafaa kan toobad keena.",
+        "ar": "اللَّهُ يَغْفِرُ لِلتَّائِبِينَ.",
+        "en": "Allah forgives those who repent."
+      }
+    },
+    {
+      "teaching": "086-p01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 9,
+          "to": 10
+        }
+      ],
+      "text": {
+        "so": "Waxa qalbigaaga ku qarsoon waa la muujin doonaa.",
+        "ar": "مَا تُخْفِيهِ فِي قَلْبِكَ سَيُكْشَفُ.",
+        "en": "What you hide in your heart will be exposed."
+      }
+    },
+    {
+      "teaching": "087-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 14,
+          "to": 15
+        }
+      ],
+      "text": {
+        "so": "Naftaada daahiri, Rabbigaana xus.",
+        "ar": "زَكِّ نَفْسَكَ وَاذْكُرْ رَبَّكَ.",
+        "en": "Purify your soul and remember your Lord."
+      }
+    },
+    {
+      "teaching": "088-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 17,
+          "to": 20
+        }
+      ],
+      "text": {
+        "so": "Cirka, buuraha iyo dhulka ka fakar.",
+        "ar": "تَأَمَّلِ السَّمَاءَ وَالْجِبَالَ وَالْأَرْضَ.",
+        "en": "Reflect on the sky, the mountains and the earth."
+      }
+    },
+    {
+      "teaching": "089-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 15,
+          "to": 17
+        }
+      ],
+      "text": {
+        "so": "Hodannimada iyo saboolnimadu waa imtixaan.",
+        "ar": "الْغِنَى وَالْفَقْرُ كِلَاهُمَا اخْتِبَارٌ.",
+        "en": "Wealth and poverty are both tests."
+      }
+    },
+    {
+      "teaching": "089-p03",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 20,
+          "to": 20
+        }
+      ],
+      "text": {
+        "so": "Xoolaha si xad dhaaf ah ha u jeclaan.",
+        "ar": "لَا تُفْرِطْ فِي حُبِّ الْمَالِ.",
+        "en": "Do not love wealth too much."
+      }
+    },
+    {
+      "teaching": "090-c03",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 17,
+          "to": 17
+        }
+      ],
+      "text": {
+        "so": "Samirka iyo naxariista isku waaniya.",
+        "ar": "أَوْصُوا بَعْضَكُمْ بِالصَّبْرِ وَالرَّحْمَةِ.",
+        "en": "Urge one another to patience and mercy."
+      }
+    },
+    {
+      "teaching": "091-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 8,
+          "to": 9
+        }
+      ],
+      "text": {
+        "so": "Naftaada dambiga ka nadiifi.",
+        "ar": "نَقِّ نَفْسَكَ مِنَ الذُّنُوبِ.",
+        "en": "Cleanse your soul of sin."
+      }
+    },
+    {
+      "teaching": "092-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 18,
+          "to": 20
+        }
+      ],
+      "text": {
+        "so": "Ilaahay dartiis oo keliya wax u bixi.",
+        "ar": "أَعْطِ لِوَجْهِ اللَّهِ وَحْدَهُ.",
+        "en": "Give for Allah's sake alone."
+      }
+    },
+    {
+      "teaching": "093-p01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 9,
+          "to": 9
+        }
+      ],
+      "text": {
+        "so": "Agoonka ha dhibin.",
+        "ar": "لَا تُسِئْ إِلَى الْيَتِيمِ.",
+        "en": "Do not mistreat the orphan."
+      }
+    },
+    {
+      "teaching": "093-p02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 10,
+          "to": 10
+        }
+      ],
+      "text": {
+        "so": "Qofka wax ku weydiista ha canaanan.",
+        "ar": "لَا تَزْجُرْ مَنْ يَسْأَلُكَ.",
+        "en": "Do not scold someone who asks for help."
+      }
+    },
+    {
+      "teaching": "094-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 5,
+          "to": 6
+        }
+      ],
+      "text": {
+        "so": "Dhibka waxaa la socda fudayd.",
+        "ar": "مَعَ الشِّدَّةِ يَأْتِي الْفَرَجُ.",
+        "en": "With hardship comes relief."
+      }
+    },
+    {
+      "teaching": "095-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 4,
+          "to": 4
+        },
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "text": {
+        "so": "Iimaanka iyo camalka wanaagsan ajarkoodu ma go'o.",
+        "ar": "ثَوَابُ الْإِيمَانِ وَالْعَمَلِ الصَّالِحِ دَائِمٌ.",
+        "en": "Faith and good deeds bring a lasting reward."
+      }
+    },
+    {
+      "teaching": "096-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 1,
+          "to": 5
+        }
+      ],
+      "text": {
+        "so": "Magaca Ilaahay wax ku akhri oo ku baro.",
+        "ar": "تَعَلَّمْ مُسْتَعِينًا بِاسْمِ اللَّهِ.",
+        "en": "Read and learn in Allah's name."
+      }
+    },
+    {
+      "teaching": "096-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 19,
+          "to": 19
+        }
+      ],
+      "text": {
+        "so": "Sujuud Ilaahay ugu dhowow.",
+        "ar": "تَقَرَّبْ إِلَى اللَّهِ بِالسُّجُودِ.",
+        "en": "Draw near to Allah by prostrating."
+      }
+    },
+    {
+      "teaching": "097-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "text": {
+        "so": "Habeenka Laylatul-Qadr cibaado ku jir.",
+        "ar": "أَحْيِ لَيْلَةَ الْقَدْرِ بِالْعِبَادَةِ.",
+        "en": "Spend the Night of Decree in worship."
+      }
+    },
+    {
+      "teaching": "098-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 5,
+          "to": 5
+        }
+      ],
+      "text": {
+        "so": "Cibaadadaada Ilaahay keliya u yeel.",
+        "ar": "أَخْلِصْ عِبَادَتَكَ لِلَّهِ وَحْدَهُ.",
+        "en": "Keep your worship for Allah alone."
+      }
+    },
+    {
+      "teaching": "099-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 7,
+          "to": 7
+        }
+      ],
+      "text": {
+        "so": "Khayrka yar ha dhayalsan, waad arki doontaa.",
+        "ar": "لَا تَسْتَصْغِرْ خَيْرًا فَسَوْفَ تَرَاهُ.",
+        "en": "Do not belittle a small good deed: you will see it."
+      }
+    },
+    {
+      "teaching": "099-p01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 6,
+          "to": 6
+        },
+        {
+          "from": 8,
+          "to": 8
+        }
+      ],
+      "text": {
+        "so": "Xumaanta yar ha dhayalsan, waad arki doontaa.",
+        "ar": "لَا تَسْتَصْغِرْ شَرًّا فَسَوْفَ تَرَاهُ.",
+        "en": "Do not belittle a small bad deed: you will see it."
+      }
+    },
+    {
+      "teaching": "100-p01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 6,
+          "to": 8
+        }
+      ],
+      "text": {
+        "so": "Jacaylka xoolaha khayrka yaanu kaa celin.",
+        "ar": "لَا يَمْنَعْكَ حُبُّ الْمَالِ مِنَ الْبَذْلِ.",
+        "en": "Do not let love of wealth keep you from giving."
+      }
+    },
+    {
+      "teaching": "101-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 6,
+          "to": 7
+        }
+      ],
+      "text": {
+        "so": "Miisaankaaga wanaag ku cuslee.",
+        "ar": "ثَقِّلْ مِيزَانَكَ بِالْحَسَنَاتِ.",
+        "en": "Make your scale heavy with good deeds."
+      }
+    },
+    {
+      "teaching": "102-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 8,
+          "to": 8
+        }
+      ],
+      "text": {
+        "so": "Nimcada u mahadnaq, waa lagu weydiin doonaa.",
+        "ar": "اشْكُرِ النِّعَمَ فَسَوْفَ تُسْأَلُ عَنْهَا.",
+        "en": "Be grateful: you will be asked about blessings."
+      }
+    },
+    {
+      "teaching": "103-c03",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "text": {
+        "so": "Xaqa isku waaniya.",
+        "ar": "لِيُوصِ بَعْضُكُمْ بَعْضًا بِالْحَقِّ.",
+        "en": "Urge one another to the truth."
+      }
+    },
+    {
+      "teaching": "104-p02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 2,
+          "to": 3
+        }
+      ],
+      "text": {
+        "so": "Xooluhu kuma waarinayaan.",
+        "ar": "الْمَالُ لَا يَمْنَعُ الْمَوْتَ.",
+        "en": "Wealth will not save you from death."
+      }
+    },
+    {
+      "teaching": "105-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 1,
+          "to": 1
+        },
+        {
+          "from": 5,
+          "to": 5
+        }
+      ],
+      "text": {
+        "so": "Awoodda Ilaahay cibro ka qaado.",
+        "ar": "اعْتَبِرْ بِقُدْرَةِ اللَّهِ.",
+        "en": "Take a lesson from Allah's power."
+      }
+    },
+    {
+      "teaching": "106-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 3,
+          "to": 4
+        }
+      ],
+      "text": {
+        "so": "Cuntada iyo nabadda Ilaahay ugu mahadnaq.",
+        "ar": "اشْكُرِ اللَّهَ عَلَى الطَّعَامِ وَالْأَمَانِ.",
+        "en": "Thank Allah for food and safety."
+      }
+    },
+    {
+      "teaching": "107-c02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 2,
+          "to": 3
+        },
+        {
+          "from": 7,
+          "to": 7
+        }
+      ],
+      "text": {
+        "so": "Waxyaabaha yaryar dadka amaahi.",
+        "ar": "أَعِرِ النَّاسَ الْأَشْيَاءَ الْيَسِيرَةَ.",
+        "en": "Lend people small things."
+      }
+    },
+    {
+      "teaching": "107-p02",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 4,
+          "to": 5
+        }
+      ],
+      "text": {
+        "so": "Salaadda ha dayacin.",
+        "ar": "لَا تَتَهَاوَنْ بِالصَّلَاةِ.",
+        "en": "Do not neglect the prayer."
+      }
+    },
+    {
+      "teaching": "108-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 2,
+          "to": 2
+        }
+      ],
+      "text": {
+        "so": "Salaadda iyo gowraca Ilaahay keliya u yeel.",
+        "ar": "اجْعَلْ صَلَاتَكَ وَذَبْحَكَ لِلَّهِ وَحْدَهُ.",
+        "en": "Pray and sacrifice for Allah alone."
+      }
+    },
+    {
+      "teaching": "109-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 1,
+          "to": 3
+        },
+        {
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "text": {
+        "so": "Tawxiidka ku adkayso.",
+        "ar": "اثْبُتْ عَلَى التَّوْحِيدِ.",
+        "en": "Hold firm to worshipping Allah alone."
+      }
+    },
+    {
+      "teaching": "110-c01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "text": {
+        "so": "Marka aad guul hesho, Ilaahay u mahadnaq.",
+        "ar": "اشْكُرْ رَبَّكَ عِنْدَ النَّجَاحِ.",
+        "en": "When you succeed, thank Allah."
+      }
+    },
+    {
+      "teaching": "111-p01",
+      "basis": "derived",
+      "verses": [
+        {
+          "from": 1,
+          "to": 2
+        }
+      ],
+      "text": {
+        "so": "Nabiga ﷺ ha la collaytamin.",
+        "ar": "لَا تُعَادِ الرَّسُولَ ﷺ.",
+        "en": "Do not be an enemy of the Messenger ﷺ."
+      }
+    },
+    {
+      "teaching": "112-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 1,
+          "to": 1
+        }
+      ],
+      "text": {
+        "so": "Rumee in Ilaahay keligii yahay.",
+        "ar": "آمِنْ بِوَحْدَانِيَّةِ اللَّهِ.",
+        "en": "Believe that Allah is One."
+      }
+    },
+    {
+      "teaching": "113-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 1,
+          "to": 2
+        }
+      ],
+      "text": {
+        "so": "Shar kasta Ilaahay ka magan gal.",
+        "ar": "اسْتَعِذْ بِاللَّهِ مِنْ كُلِّ شَرٍّ.",
+        "en": "Seek refuge with Allah from every evil."
+      }
+    },
+    {
+      "teaching": "114-c01",
+      "basis": "explicit",
+      "verses": [
+        {
+          "from": 1,
+          "to": 3
+        }
+      ],
+      "text": {
+        "so": "Waswaaska Shaydaanka Ilaahay ka magan gal.",
+        "ar": "اسْتَعِذْ بِاللَّهِ مِنْ وَسْوَسَةِ الشَّيْطَانِ.",
+        "en": "Seek refuge with Allah from Satan's whispers."
       }
     }
   ],
@@ -523,20 +3749,20 @@
       "so": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 1,
-        "sourceHash": "fnv1a64:6f20f9bfb0a0f5f1"
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:399e03973cd6156a"
       },
       "ar": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 1,
-        "sourceHash": "fnv1a64:6f20f9bfb0a0f5f1"
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:399e03973cd6156a"
       },
       "en": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 1,
-        "sourceHash": "fnv1a64:6f20f9bfb0a0f5f1"
+        "sourceContentVersion": 2,
+        "sourceHash": "fnv1a64:399e03973cd6156a"
       }
     }
   }

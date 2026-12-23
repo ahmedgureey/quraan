@@ -1,8 +1,10 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_language.dart';
+import 'package:hanuunkaquraanka/core/localization/generated/app_localizations.dart';
 import 'package:hanuunkaquraanka/data/content_exception.dart';
 import 'package:hanuunkaquraanka/data/models/reminder.dart';
 import 'package:hanuunkaquraanka/data/models/verification.dart';
@@ -48,6 +50,19 @@ void main() {
     expect(readSchemas().validate('reminders.schema.json', fresh()), isEmpty);
   });
 
+  test('every Surah has one, and lessons are not called commands', () {
+    final items = ReminderFile.fromJson(fresh(), 'x').items;
+    expect(items.map((r) => r.surahNumber).toSet(), hasLength(114));
+    final l10n = lookupAppLocalizations(const Locale('en'));
+    for (final r in items) {
+      expect(
+        reminderHeading(l10n, r).startsWith('Allah'),
+        r.isExplicit,
+        reason: r.teaching,
+      );
+    }
+  });
+
   test('it is an unreviewed AI-assisted draft', () {
     final v = ReminderFile.fromJson(fresh(), 'x').verification;
     expect(v.status, VerificationStatus.draft);
@@ -68,14 +83,13 @@ void main() {
       'UNKNOWN_TEACHING',
       'TRANSLATION_SOURCE_CHANGED',
     });
-    // 002-c01's neighbour in a Surah: a lesson that is only derived.
-    final derived = RegExp(
-      r'"id": "(\d{3}-[cp]\d{2})",\s*"order": \d+,\s*'
-      r'"type": "derived',
-    ).firstMatch(surahs['surahs/002.json']!)!.group(1);
     expect(
-      codes((j) => item(j, 0)['teaching'] = derived),
-      contains('NOT_EXPLICIT'),
+      codes((j) => item(j, 0)['basis'] = 'explicit'),
+      contains('BASIS_MISMATCH'),
+    );
+    expect(
+      codes((j) => item(j, 0)['text'] = item(j, 1)['text']),
+      contains('DUPLICATE_TEXT'),
     );
     expect(
       codes(
