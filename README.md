@@ -1,4 +1,4 @@
-# Hanunka Quranka
+# Hanuun Quraan
 
 Offline Android/iOS app summarising the key teachings (overview, commands, prohibitions) of the 114 Surahs of the Holy Quran in **Somali, Arabic and English**.
 

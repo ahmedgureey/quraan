@@ -1,4 +1,4 @@
-# DESIGN_SYSTEM — Hanunka Quranka
+# DESIGN_SYSTEM — Hanuun Quraan
 
 > Status: **Phase 3: implemented; refined in Phase 17 (DESIGN_SYSTEM_REFINEMENT_REPORT.md).** Last updated: 2026-12-21.
 > Source of truth in code: `lib/core/theme/` (tokens and themes) and `lib/core/widgets/` (components).

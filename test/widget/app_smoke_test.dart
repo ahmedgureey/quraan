@@ -16,7 +16,7 @@ void main() {
     expect(find.byType(SplashScreen), findsOneWidget);
     expect(find.byType(BrandMark), findsOneWidget);
     expect(find.byType(Text), findsNWidgets(2));
-    expect(find.text('Hanunka Quranka'), findsOneWidget);
+    expect(find.text('Hanuun Quraan'), findsOneWidget);
     expect(find.text('Key teachings of the 114 Surahs'), findsOneWidget);
     expect(find.byType(LanguageSelector), findsNothing);
     expect(find.bySubtype<ButtonStyleButton>(), findsNothing);

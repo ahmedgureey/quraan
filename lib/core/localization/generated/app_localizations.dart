@@ -103,7 +103,7 @@ abstract class AppLocalizations {
   /// Temporary app name (decision D-01 pending).
   ///
   /// In en, this message translates to:
-  /// **'Hanunka Quranka'**
+  /// **'Hanuun Quraan'**
   String get appTitle;
 
   /// Generic loading label.
@@ -409,7 +409,7 @@ abstract class AppLocalizations {
   /// About: purpose text.
   ///
   /// In en, this message translates to:
-  /// **'Hanunka Quranka helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.'**
+  /// **'Hanuun Quraan helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.'**
   String get aboutPurposeBody;
 
   /// About: heading for the three sections.

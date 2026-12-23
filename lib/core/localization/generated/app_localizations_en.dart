@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Hanunka Quranka';
+  String get appTitle => 'Hanuun Quraan';
 
   @override
   String get loading => 'Loading…';
@@ -202,7 +202,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutPurposeBody =>
-      'Hanunka Quranka helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.';
+      'Hanuun Quraan helps you understand the key teachings of each of the 114 Surahs of the Holy Quran in a short, clear form, in Somali, Arabic and English.';
 
   @override
   String get aboutSectionsTitle => 'What each Surah contains';

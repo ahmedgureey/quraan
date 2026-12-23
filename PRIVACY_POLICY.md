@@ -1,4 +1,4 @@
-# Privacy Policy: Hanunka Quranka
+# Privacy Policy: Hanuun Quraan
 
 Last updated: 2026-12-23. This policy describes the app as built and inspected in Phase 21 (see PRIVACY_AUDIT_REPORT.md), with "Continue reading", teaching search and the personal features of Phase 24 and the reading options of Phase 25 and the backup file of Phase 27 and the daily reminder added afterwards. It is not legal advice. The owner should have it reviewed before publishing it in an app store.
 
@@ -68,7 +68,7 @@ The app requests no other device permission: no camera, microphone, location, co
 - **My library** lets you remove a favorite or bookmark and clear the recently viewed list. A note is deleted from its own screen.
 - **My library → Backup and restore** (shown only if there is data that could not be read) lets you copy or delete that data. "Replace my data" there deletes your present data and puts a backup in its place.
 - To remove everything:
-  - **Android:** Settings → Apps → Hanunka Quranka → Storage → Clear storage, or uninstall the app.
+  - **Android:** Settings → Apps → Hanuun Quraan → Storage → Clear storage, or uninstall the app.
   - **iOS:** delete the app.
 
 ## Changes

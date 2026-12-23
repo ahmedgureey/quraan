@@ -1,6 +1,6 @@
 # TRANSLATION_REVIEW_GUIDELINES — for translators and language reviewers
 
-For the people who will translate, check and approve the Somali, Arabic and English content of Hanunka Quranka. Written 2026-12-18 at the end of Phase 12. Read with: MULTILINGUAL_GLOSSARY.md, CONTENT_GUIDELINES.md (§5 classification, §9 flags, §13–§15), CONTENT_VERIFICATION_WORKFLOW.md (§14) and DATA_MODEL.md (§5.3, §7.2).
+For the people who will translate, check and approve the Somali, Arabic and English content of Hanuun Quraan. Written 2026-12-18 at the end of Phase 12. Read with: MULTILINGUAL_GLOSSARY.md, CONTENT_GUIDELINES.md (§5 classification, §9 flags, §13–§15), CONTENT_VERIFICATION_WORKFLOW.md (§14) and DATA_MODEL.md (§5.3, §7.2).
 
 > **Current state.** All three languages of all 114 Surahs are AI-assisted drafts:
 > - The Arabic master text has not been approved by a scholar (B-01).

@@ -1,4 +1,4 @@
-# TAFSIR_SOURCES — Hanunka Quranka
+# TAFSIR_SOURCES — Hanuun Quraan
 
 Status: **Phase 8 draft.** The four works below are the approved source list set by the owner. **No exact edition has been selected yet** (blocker B-03). Every edition detail marked *candidate — to be confirmed* is a lead for the owner and the reviewers to check against a physical or authentic digital copy. It is **not** recorded in `metadata.json` until confirmed.
 

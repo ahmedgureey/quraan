@@ -1,4 +1,4 @@
-# SCREEN_FLOW — Hanunka Quranka
+# SCREEN_FLOW — Hanuun Quraan
 
 > Status: **Phase 1 draft — awaiting owner approval.** Visual design is **not** final. This document defines structure, behaviour and states only.
 

@@ -1,4 +1,4 @@
-# CONTENT_VERIFICATION_WORKFLOW — Hanunka Quranka
+# CONTENT_VERIFICATION_WORKFLOW — Hanuun Quraan
 
 Status: **Phase 8 draft for owner approval** (Phase 11 audit added in §13). This defines how a Surah's content moves from empty to approved, who signs each step, and how the app proves an approval still matches the content. **No content has gone through the human steps yet** (no reviewer appointed, B-01). All 114 Surahs are AI-assisted drafts with an AI-assisted source audit (Phase 11).
 

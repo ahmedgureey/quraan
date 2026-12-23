@@ -10,7 +10,7 @@ class AppLocalizationsSo extends AppLocalizations {
   AppLocalizationsSo([String locale = 'so']) : super(locale);
 
   @override
-  String get appTitle => 'Hanunka Quranka';
+  String get appTitle => 'Hanuun Quraan';
 
   @override
   String get loading => 'Waa la soo rarayaa…';
@@ -201,7 +201,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get aboutPurposeBody =>
-      'Hanunka Quranka wuxuu kaa caawinayaa inaad fahanto casharrada ugu muhiimsan ee mid kasta oo ka mid ah 114-ka suuradood ee Qur\'aanka Kariimka ah, si kooban oo cad, Af-Soomaali, Carabi iyo Ingiriis.';
+      'Hanuun Quraan wuxuu kaa caawinayaa inaad fahanto casharrada ugu muhiimsan ee mid kasta oo ka mid ah 114-ka suuradood ee Qur\'aanka Kariimka ah, si kooban oo cad, Af-Soomaali, Carabi iyo Ingiriis.';
 
   @override
   String get aboutSectionsTitle => 'Waxa suurad kastaa ka kooban tahay';

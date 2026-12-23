@@ -1,4 +1,4 @@
-# CONTENT_GUIDELINES — Hanunka Quranka
+# CONTENT_GUIDELINES — Hanuun Quraan
 
 Status: **Phase 8 methodology, draft for owner and scholar approval** (lessons from the Phase 11 audit in §15). These rules govern every piece of religious content in the app. All 114 Surahs now hold AI-assisted drafts written under them (Phases 9–10), audited by AI in Phase 11; none is reviewed by a scholar.
 

@@ -162,7 +162,7 @@ String buildProductionTracker({
   ];
 
   return '''
-# CONTENT_PRODUCTION_TRACKER — Hanunka Quranka
+# CONTENT_PRODUCTION_TRACKER — Hanuun Quraan
 
 > **Generated** by `dart run scripts/content_tracker.dart` from `assets/data/` and the development validator. Do not edit by hand; hand-written outstanding issues live in `content/tracker_notes.json`. A test fails if this file is out of date.
 >

@@ -1,4 +1,4 @@
-# DATA_MODEL — Hanunka Quranka
+# DATA_MODEL — Hanuun Quraan
 
 > Status: **Implemented in Phase 5, extended in Phases 6 and 8** (schema version **1**, full 114-Surah index; Phase 8 added review history, content versions and approval fingerprints as additive fields). Last updated: 2026-12-02.
 > Code: `lib/data/` (models, service, repository, validator) · Content: `assets/data/` · Validator CLI: `scripts/validate_content.dart`.
