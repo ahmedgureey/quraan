@@ -3,7 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/app/app.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
-import 'package:hanuunkaquraanka/core/theme/app_spacing.dart';
+import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
 import 'package:hanuunkaquraanka/core/widgets/app_top_bar.dart';
 import 'package:hanuunkaquraanka/core/widgets/readable_width.dart';
 import 'package:hanuunkaquraanka/core/widgets/section_header.dart';
@@ -280,14 +280,12 @@ void main() {
       await launchApp(t, prefs: prefs());
       await openSettings(t);
       await tapControl(t, 'line-height-increase');
-      await tapControl(t, 'reading-width-narrow');
       await tapControl(t, 'arabic-font-scheherazade');
       await tapControl(t, 'focus-mode');
       await tapControl(t, 'keep-awake');
       const chosen = ReadingPreferences(
         arabicFont: ArabicFont.scheherazade,
         lineHeight: 1.15,
-        width: ReadingWidth.narrow,
         focusMode: true,
         keepAwake: true,
       );
@@ -356,43 +354,26 @@ void main() {
     });
   });
 
-  group('reading width', () {
-    for (final (size, widths) in [
-      // Phone: the margins change.
-      (kIphonePro, [393 - 64.0, 393 - 32.0, 393 - 16.0]),
-      // Smallest phone: narrow adds no margin, lines would be too short.
-      (kSmallAndroid, [320 - 32.0, 320 - 32.0, 320 - 16.0]),
-      // Tablet: the longest line changes and always has a limit.
-      (const Size(1280, 800), [520 - 64.0, 640 - 32.0, 720 - 16.0]),
-    ]) {
-      testWidgets('at ${size.width.toInt()} dp', (t) async {
-        for (final (i, w) in ReadingWidth.values.indexed) {
-          await t.pumpWidget(const SizedBox());
-          await launchApp(
-            t,
-            size: size,
-            prefs: prefs('en', {PrefKeys.readingWidth: w.name}),
-          );
-          await openSurah(t, 1);
-          final r = t.getRect(key('overview-text'));
-          expect(r.width, widths[i], reason: w.name);
-          expect(r.center.dx, closeTo(size.width / 2, 0.01));
-        }
-      });
-    }
+  testWidgets('reading lines have a limit on a tablet', (t) async {
+    await launchApp(t, size: const Size(1280, 800), prefs: prefs('en'));
+    await openSurah(t, 1);
+    final r = t.getRect(key('overview-text'));
+    expect(r.width, 640 - 32.0);
+    expect(r.center.dx, closeTo(640, 0.01));
+  });
 
-    testWidgets('large text on a phone: narrow adds no margin', (t) async {
-      await launchApp(
-        t,
-        prefs: prefs('en', {
-          PrefKeys.readingWidth: 'narrow',
-          PrefKeys.textScale: 1.6,
-        }),
-      );
-      await openSurah(t, 1);
-      await scrollTo(t, key('overview-text'));
-      expect(t.getRect(key('overview-text')).width, 393 - 32);
-    });
+  testWidgets('removed at the owner\'s request: text width, the Privacy row '
+      'and the licences button', (t) async {
+    await launchApp(t, prefs: prefs('en'));
+    await openSettings(t);
+    await scrollTo(t, key('settings-sources'));
+    expect(find.text('Privacy'), findsNothing);
+    expect(find.text('Text width'), findsNothing);
+    await t.tap(key('settings-about'));
+    await settle(t);
+    expect(find.text('Open-source licenses'), findsNothing);
+    // What the app stores is still explained here.
+    expect(find.byIcon(AppIcons.offline, skipOffstage: false), findsOneWidget);
   });
 
   group('back to top', () {
@@ -483,7 +464,9 @@ void main() {
       await tapControl(t, 'close-reading-options');
       expect(calls, [true]);
       // The note editor covers the Surah.
-      await openMenu(t, 'menu-note');
+      await scrollTo(t, key('surah-note-edit'));
+      await t.tap(key('surah-note-edit'));
+      await t.pumpAndSettle();
       expect(calls, [true, false]);
       await tapBack(t);
       await t.pumpAndSettle();
@@ -585,7 +568,6 @@ void main() {
           PrefKeys.themeMode: theme,
           PrefKeys.textScale: 1.6,
           PrefKeys.lineHeight: 1.5,
-          PrefKeys.readingWidth: ReadingWidth.values[i % 3].name,
           PrefKeys.arabicFont: ArabicFont.values[i % 4].name,
         }),
       );
@@ -656,11 +638,6 @@ void main() {
       handle.dispose();
     });
   }
-
-  test('layout limits', () {
-    expect(AppLayout.wideContentWidth, lessThanOrEqualTo(720));
-    expect(AppLayout.narrowContentWidth, lessThan(AppLayout.maxContentWidth));
-  });
 }
 
 /// Back works from the app bar or, when it is hidden, from the system.

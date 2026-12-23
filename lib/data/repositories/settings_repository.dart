@@ -31,11 +31,6 @@ class SettingsRepository {
       lineHeight: kLineHeightSteps.contains(lineHeight)
           ? lineHeight!
           : defaults.lineHeight,
-      width:
-          ReadingWidth.values.asNameMap()[_read<String>(
-            PrefKeys.readingWidth,
-          )] ??
-          defaults.width,
       focusMode: _read<bool>(PrefKeys.focusMode) ?? defaults.focusMode,
       keepAwake: _read<bool>(PrefKeys.keepAwake) ?? defaults.keepAwake,
     );
@@ -76,7 +71,6 @@ class SettingsRepository {
     final saved = await Future.wait([
       _prefs.setString(PrefKeys.arabicFont, reading.arabicFont.name),
       _prefs.setDouble(PrefKeys.lineHeight, reading.lineHeight),
-      _prefs.setString(PrefKeys.readingWidth, reading.width.name),
       _prefs.setBool(PrefKeys.focusMode, reading.focusMode),
       _prefs.setBool(PrefKeys.keepAwake, reading.keepAwake),
     ]);
@@ -104,7 +98,6 @@ class SettingsRepository {
         PrefKeys.textScale,
         PrefKeys.arabicFont,
         PrefKeys.lineHeight,
-        PrefKeys.readingWidth,
         PrefKeys.focusMode,
         PrefKeys.keepAwake,
       ])

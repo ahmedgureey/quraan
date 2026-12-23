@@ -93,7 +93,7 @@
 
 **Focus mode** (Phase 25) hides the app bar and My note; a bar with Back, reading options and Exit returns on scrolling up or tapping. "Back to top" appears after more than a screen.
 
-App bar: favorite, bookmark, and a menu with Note and Share. The page opens where the reader stopped, unless a search result asks for a teaching.
+App bar: favorite, bookmark, and a menu with Reading options, Focus mode and Share. The note opens from the button at the end of the page (its menu entry was removed at the owner's request, 2026-12-23). The page opens where the reader stopped, unless a search result asks for a teaching.
 
 **Item anatomy (command or prohibition):**
 ```
@@ -128,7 +128,7 @@ App bar: favorite, bookmark, and a menu with Note and Share. The page opens wher
 - Theme: segmented control or radio — System, Light, Dark.
 - Text size: a slider with discrete steps and a live preview paragraph rendered in the current language.
 - Reset to defaults (with confirmation dialog) (D-09): theme, text size and reading options; the language is kept.
-- Reading options (Phase 25): line spacing, text width, Arabic font, focus mode, keep screen on. The same controls open over a Surah.
+- Reading options (Phase 25): line spacing, Arabic font, focus mode, keep screen on. The same controls open over a Surah.
 - Reset reading progress (with confirmation): last opened Surah and place in every Surah.
 - Backup and restore → `/backup` (Phase 27).
 - About → `/about`.
@@ -142,7 +142,7 @@ App bar: favorite, bookmark, and a menu with Note and Share. The page opens wher
 - **Disclaimer.**
 - **Privacy**: "This app works entirely offline and collects no data."
 - Versions: app `x.y.z+b`, content `contentVersion`, schema `schemaVersion`.
-- Open-source licenses → `showLicensePage`.
+- ~~Open-source licenses → `showLicensePage`~~ (removed at the owner's request, 2026-12-23).
 
 ### 2.8 My library (Phase 24)
 Four tabs: Favorites (Surah order), Bookmarks and Recently viewed (newest first), Notes. A row opens the Surah (a note row opens the note). Remove buttons offer Undo; clearing the history asks first. Every tab has an empty state.

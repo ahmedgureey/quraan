@@ -50,7 +50,6 @@ void main() {
     reading: ReadingPreferences(
       arabicFont: ArabicFont.amiri,
       lineHeight: 1.5,
-      width: ReadingWidth.wide,
       keepAwake: true,
     ),
   );
@@ -96,6 +95,17 @@ void main() {
       same(UserBackup.decode([0xEF, 0xBB, 0xBF, ...bytes]));
       same(UserBackup.decode(utf8.encode(jsonEncode(fileJson())))); // re-spaced
       expect(backup().fileName, matches(r'^hanuunka-quraanka-2026-12-2\d'));
+    });
+
+    test('a file from before the text width was removed still opens', () {
+      same(
+        UserBackup.decode(
+          forged(
+            (d) => (d['preferences']! as Map<String, Object?>)['readingWidth'] =
+                'wide',
+          ),
+        ),
+      );
     });
 
     test('an empty app can be backed up and read back', () {

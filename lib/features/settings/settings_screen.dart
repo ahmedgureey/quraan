@@ -175,12 +175,6 @@ class SettingsScreen extends StatelessWidget {
                             onTap: () => openAbout(AboutSection.sources),
                           ),
                           SettingsRow(
-                            key: const ValueKey('settings-privacy'),
-                            icon: AppIcons.privacy,
-                            title: l10n.settingsPrivacy,
-                            onTap: () => openAbout(AboutSection.privacy),
-                          ),
-                          SettingsRow(
                             icon: AppIcons.version,
                             title: l10n.settingsVersion,
                             value: '$kAppVersion ($kAppBuildNumber)',

@@ -220,8 +220,8 @@ void main() {
 
       await tap('toggle-favorite');
       await tap('toggle-bookmark');
-      await tap('surah-menu');
-      await tap('menu-note');
+      await scrollTo(t, find.byKey(const ValueKey('surah-note-edit')));
+      await tap('surah-note-edit');
       await t.enterText(find.byKey(const ValueKey('note-field')), 'tijaabo');
       await t.pump();
       await tap('note-save');

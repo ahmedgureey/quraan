@@ -219,9 +219,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get settingsSources => 'مصادر التفسير';
 
   @override
-  String get settingsPrivacy => 'الخصوصية';
-
-  @override
   String get settingsVersion => 'الإصدار';
 
   @override
@@ -288,9 +285,6 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get aboutDisclaimerBody =>
       'يقدّم هذا التطبيق تعاليم ملخّصة، وليس بديلًا عن القرآن الكريم ولا عن كتب التفسير الكاملة ولا عن العلماء المؤهلين.';
-
-  @override
-  String get aboutLicenses => 'تراخيص البرمجيات مفتوحة المصدر';
 
   @override
   String get errorSurahUnavailable => 'محتوى هذه السورة غير متاح بعد.';
@@ -491,18 +485,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get lineHeightIncrease => 'زيادة تباعد الأسطر';
-
-  @override
-  String get readingWidth => 'عرض النص';
-
-  @override
-  String get readingWidthNarrow => 'ضيق';
-
-  @override
-  String get readingWidthStandard => 'عادي';
-
-  @override
-  String get readingWidthWide => 'واسع';
 
   @override
   String get arabicFont => 'الخط العربي';

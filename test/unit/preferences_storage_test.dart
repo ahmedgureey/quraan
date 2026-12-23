@@ -42,7 +42,6 @@ void main() {
     const chosen = ReadingPreferences(
       arabicFont: ArabicFont.amiri,
       lineHeight: 1.3,
-      width: ReadingWidth.wide,
       focusMode: true,
       keepAwake: true,
     );
@@ -52,7 +51,6 @@ void main() {
     final damaged = await _repo({
       PrefKeys.arabicFont: 'comic',
       PrefKeys.lineHeight: 7.5,
-      PrefKeys.readingWidth: 3,
       PrefKeys.focusMode: 'yes',
       PrefKeys.keepAwake: true,
     });
@@ -83,7 +81,6 @@ void main() {
       PrefKeys.textScale: 1.6,
       PrefKeys.lineHeight: 1.5,
       PrefKeys.arabicFont: 'sans',
-      PrefKeys.readingWidth: 'wide',
       PrefKeys.focusMode: true,
       PrefKeys.keepAwake: true,
     });

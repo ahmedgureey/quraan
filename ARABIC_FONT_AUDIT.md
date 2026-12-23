@@ -20,7 +20,7 @@ The owner approved downloading the two new families on 2026-12-22. They were fet
 | ScheherazadeNew-Regular.ttf | 331,504 | `794bac8dc9e83d1d620bc471ea694f5f31d0965ce8006490a79dfc51a2d283b3` |
 | ScheherazadeNew-SemiBold.ttf | 589,896 | `155056d27ea5a34ab739170abeff8d45b44a494e39be329f0a4d1e6cbd173390` |
 
-This adds about 1.77 MB of uncompressed font files. Licence texts are in `assets/fonts/licenses/` and registered for the app's licence page.
+This adds about 1.77 MB of uncompressed font files. Licence texts are in `assets/fonts/licenses/` and registered with Flutter's `LicenseRegistry` (the button that showed them was removed on 2026-12-23; the texts must stay bundled).
 
 ## 2. Automated checks (every weight of all four fonts)
 

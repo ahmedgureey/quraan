@@ -210,9 +210,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get settingsSources => 'Tixraacyada tafsiirka';
 
   @override
-  String get settingsPrivacy => 'Sir-ilaalinta';
-
-  @override
   String get settingsVersion => 'Nuqulka';
 
   @override
@@ -280,9 +277,6 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String get aboutDisclaimerBody =>
       'App-kan wuxuu bixiyaa casharro la soo koobay. Ma aha beddelka Qur\'aanka Kariimka ah, kutubta tafsiirka oo dhammaystiran, ama culimada u qalma.';
-
-  @override
-  String get aboutLicenses => 'Ruqsadaha barnaamijyada furan';
 
   @override
   String get errorSurahUnavailable =>
@@ -492,18 +486,6 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get lineHeightIncrease => 'Kordhi kala fogaanta sadarrada';
-
-  @override
-  String get readingWidth => 'Ballaca qoraalka';
-
-  @override
-  String get readingWidthNarrow => 'Cidhiidhi';
-
-  @override
-  String get readingWidthStandard => 'Caadi';
-
-  @override
-  String get readingWidthWide => 'Ballaaran';
 
   @override
   String get arabicFont => 'Farta Carabiga';

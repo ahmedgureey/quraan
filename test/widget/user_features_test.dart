@@ -203,7 +203,16 @@ void main() {
     testWidgets('write, see, edit, delete; each on its own Surah', (t) async {
       await launchApp(t, prefs: prefs('so'));
       await open(t, 112);
-      await openMenu(t, 'menu-note');
+      // The note opens from the page only, not from the menu.
+      await t.tap(find.byKey(const ValueKey('surah-menu')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const ValueKey('menu-share')), findsOneWidget);
+      expect(find.byIcon(AppIcons.note), findsNothing);
+      await t.tapAt(const Offset(5, 400));
+      await t.pumpAndSettle();
+      await scrollTo(t, find.byKey(const ValueKey('surah-note-edit')));
+      await t.tap(find.byKey(const ValueKey('surah-note-edit')));
+      await t.pumpAndSettle();
       expect(find.byType(NoteScreen), findsOneWidget);
       const arabic = 'ملاحظة تجريبية';
       await t.enterText(find.byKey(const ValueKey('note-field')), arabic);
@@ -247,7 +256,9 @@ void main() {
     testWidgets('leaving with unsaved text asks first', (t) async {
       await launchApp(t, prefs: prefs());
       await open(t, 112);
-      await openMenu(t, 'menu-note');
+      await scrollTo(t, find.byKey(const ValueKey('surah-note-edit')));
+      await t.tap(find.byKey(const ValueKey('surah-note-edit')));
+      await t.pumpAndSettle();
       await t.enterText(find.byKey(const ValueKey('note-field')), 'draft');
       await t.pump();
       await back(t);

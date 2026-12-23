@@ -28,9 +28,6 @@ enum ArabicFont {
   static const String sample = 'الخَطُّ العَرَبِيُّ';
 }
 
-/// Widest line of reading content, with the page gutter that goes with it.
-enum ReadingWidth { narrow, standard, wide }
-
 /// How Surah content is shown while reading (Phase 25). The text size is
 /// older and lives next to this in `AppSettings`.
 @immutable
@@ -38,7 +35,6 @@ final class ReadingPreferences {
   const ReadingPreferences({
     this.arabicFont = ArabicFont.naskh,
     this.lineHeight = 1.0,
-    this.width = ReadingWidth.standard,
     this.focusMode = false,
     this.keepAwake = false,
   });
@@ -47,7 +43,6 @@ final class ReadingPreferences {
 
   /// One of [kLineHeightSteps].
   final double lineHeight;
-  final ReadingWidth width;
 
   /// Hides everything around the Surah that is not needed to read it.
   final bool focusMode;
@@ -58,13 +53,11 @@ final class ReadingPreferences {
   ReadingPreferences copyWith({
     ArabicFont? arabicFont,
     double? lineHeight,
-    ReadingWidth? width,
     bool? focusMode,
     bool? keepAwake,
   }) => ReadingPreferences(
     arabicFont: arabicFont ?? this.arabicFont,
     lineHeight: lineHeight ?? this.lineHeight,
-    width: width ?? this.width,
     focusMode: focusMode ?? this.focusMode,
     keepAwake: keepAwake ?? this.keepAwake,
   );
@@ -74,11 +67,9 @@ final class ReadingPreferences {
       other is ReadingPreferences &&
       other.arabicFont == arabicFont &&
       other.lineHeight == lineHeight &&
-      other.width == width &&
       other.focusMode == focusMode &&
       other.keepAwake == keepAwake;
 
   @override
-  int get hashCode =>
-      Object.hash(arabicFont, lineHeight, width, focusMode, keepAwake);
+  int get hashCode => Object.hash(arabicFont, lineHeight, focusMode, keepAwake);
 }

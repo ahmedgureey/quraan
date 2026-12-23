@@ -211,9 +211,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsSources => 'Tafsir sources';
 
   @override
-  String get settingsPrivacy => 'Privacy';
-
-  @override
   String get settingsVersion => 'Version';
 
   @override
@@ -281,9 +278,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get aboutDisclaimerBody =>
       'This app provides summarized teachings. It is not a replacement for the Quran, complete books of Tafsir, or qualified scholars.';
-
-  @override
-  String get aboutLicenses => 'Open-source licenses';
 
   @override
   String get errorSurahUnavailable =>
@@ -489,18 +483,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get lineHeightIncrease => 'Increase line spacing';
-
-  @override
-  String get readingWidth => 'Text width';
-
-  @override
-  String get readingWidthNarrow => 'Narrow';
-
-  @override
-  String get readingWidthStandard => 'Standard';
-
-  @override
-  String get readingWidthWide => 'Wide';
 
   @override
   String get arabicFont => 'Arabic font';

@@ -424,12 +424,6 @@ abstract class AppLocalizations {
   /// **'Tafsir sources'**
   String get settingsSources;
 
-  /// Settings row: privacy.
-  ///
-  /// In en, this message translates to:
-  /// **'Privacy'**
-  String get settingsPrivacy;
-
   /// Settings row / About: app version label.
   ///
   /// In en, this message translates to:
@@ -549,12 +543,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This app provides summarized teachings. It is not a replacement for the Quran, complete books of Tafsir, or qualified scholars.'**
   String get aboutDisclaimerBody;
-
-  /// About: button opening open-source licenses.
-  ///
-  /// In en, this message translates to:
-  /// **'Open-source licenses'**
-  String get aboutLicenses;
 
   /// A Surah is not bundled or not yet approved for this build.
   ///
@@ -933,30 +921,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Increase line spacing'**
   String get lineHeightIncrease;
-
-  /// Reading control: how wide the column of reading text may be.
-  ///
-  /// In en, this message translates to:
-  /// **'Text width'**
-  String get readingWidth;
-
-  /// Text width option: shorter lines.
-  ///
-  /// In en, this message translates to:
-  /// **'Narrow'**
-  String get readingWidthNarrow;
-
-  /// Text width option: the default.
-  ///
-  /// In en, this message translates to:
-  /// **'Standard'**
-  String get readingWidthStandard;
-
-  /// Text width option: longer lines.
-  ///
-  /// In en, this message translates to:
-  /// **'Wide'**
-  String get readingWidthWide;
 
   /// Reading control: list of fonts for Arabic text.
   ///

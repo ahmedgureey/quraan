@@ -41,7 +41,6 @@ abstract final class PrefKeys {
   // Reading experience (Phase 25).
   static const String arabicFont = 'pref.v1.arabicFont';
   static const String lineHeight = 'pref.v1.lineHeight';
-  static const String readingWidth = 'pref.v1.readingWidth';
   static const String focusMode = 'pref.v1.focusMode';
   static const String keepAwake = 'pref.v1.keepAwake';
 

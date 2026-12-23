@@ -94,7 +94,6 @@ final class UserBackup {
       'textScale': settings.textScale,
       'arabicFont': settings.reading.arabicFont.name,
       'lineHeight': settings.reading.lineHeight,
-      'readingWidth': settings.reading.width.name,
       'focusMode': settings.reading.focusMode,
       'keepAwake': settings.reading.keepAwake,
     },
@@ -240,13 +239,14 @@ abstract final class _Reader {
   static AppSettings settings(Object? value) {
     const where = 'preferences';
     if (value is! Map<String, Object?>) _fail(where);
-    keys(value, {
+    // Files made before 2026-12-23 also hold a text width, an option that
+    // was removed: such a file still opens and the value is ignored.
+    keys({...value}..remove('readingWidth'), {
       'language',
       'themeMode',
       'textScale',
       'arabicFont',
       'lineHeight',
-      'readingWidth',
       'focusMode',
       'keepAwake',
     }, where);
@@ -276,7 +276,6 @@ abstract final class _Reader {
       reading: ReadingPreferences(
         arabicFont: one(ArabicFont.values, 'arabicFont'),
         lineHeight: step(kLineHeightSteps, 'lineHeight'),
-        width: one(ReadingWidth.values, 'readingWidth'),
         focusMode: flag('focusMode'),
         keepAwake: flag('keepAwake'),
       ),

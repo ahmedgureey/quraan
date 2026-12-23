@@ -89,7 +89,7 @@ void main() {
       'en',
       'light',
       const Size(1024, 768),
-      <String, Object>{PrefKeys.readingWidth: 'wide'},
+      <String, Object>{},
     ),
   ]) {
     testWidgets(name, (t) async {

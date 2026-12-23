@@ -65,7 +65,7 @@ Measured examples (light): textPrimary/background 14.7:1 · textSecondary/backgr
 | **Noto Naskh Arabic** (`AppFonts.arabicReading`) | Regular, SemiBold | Arabic long-form reading, Arabic Surah names in every language | SIL OFL 1.1, © The Noto Project Authors |
 
 - The reader may choose **Amiri** or **Scheherazade New** (or Noto Sans Arabic) for Arabic reading text (Phase 25, ARABIC_FONT_AUDIT.md).
-- License texts: one `*-OFL.txt` per project in `assets/fonts/licenses/`. They are registered with `LicenseRegistry` (`lib/core/theme/font_licenses.dart`) so they appear on Flutter's license page (About → licenses, Phase 4+).
+- License texts: one `*-OFL.txt` per project in `assets/fonts/licenses/`. They are registered with `LicenseRegistry` (`lib/core/theme/font_licenses.dart`) and stay bundled with the app; the About button that opened Flutter's license page was removed at the owner's request (2026-12-23).
 - Total size is about 4.3 MB (12 static TTFs). Static files are used rather than variable fonts so weights render predictably on all engines. **Subsetting** (e.g. Latin + Arabic ranges only) is a Phase 7 size optimisation.
 - `google_fonts` (runtime download) is forbidden. A test asserts it is absent.
 
@@ -113,7 +113,6 @@ Usage: `context.typography.body`, never ad-hoc `TextStyle(fontSize: …)`.
 | `AppBorderWidth.hairline / focus` | 1 / 2 |
 | `AppElevation.none / overlay` | 0 / 3 (overlays only: dialogs, menus) |
 | `AppLayout.maxContentWidth` | 640 (≈ 65–75 characters per line) |
-| `AppLayout.narrowContentWidth / wideContentWidth` | 520 / 720 (the reader's choice on Surah Details) |
 | `AppLayout.minTouchTarget` | 48 (Android 48dp, exceeds iOS 44pt) |
 | `AppLayout.minSupportedWidth` | 320 (overflow tests run at this width) |
 | `AppLayout.surahBadgeSize` | 44 |

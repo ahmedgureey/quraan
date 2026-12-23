@@ -30,7 +30,6 @@ abstract final class AppIcons {
   static const IconData lineHeight = Icons.format_line_spacing;
   static const IconData less = Icons.remove;
   static const IconData plus = Icons.add;
-  static const IconData readingWidth = Icons.width_normal_outlined;
   static const IconData font = Icons.font_download_outlined;
   static const IconData focusMode = Icons.fullscreen;
   static const IconData exitFocusMode = Icons.fullscreen_exit;
@@ -48,8 +47,6 @@ abstract final class AppIcons {
   static const IconData unselected = Icons.radio_button_unchecked;
   static const IconData verification = Icons.fact_check_outlined;
   static const IconData offline = Icons.cloud_off_outlined;
-  static const IconData privacy = Icons.lock_outline;
-  static const IconData licenses = Icons.policy_outlined;
   static const IconData version = Icons.tag;
 
   /// Previous / next Surah. Both mirror automatically in RTL.

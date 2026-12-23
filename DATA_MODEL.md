@@ -417,7 +417,6 @@ Hand-written `fromJson` (no code generation). Parsing is strict and reports the 
 | `pref.v1.textScale` | double | `1.0` | one of the discrete steps |
 | `pref.v1.arabicFont` | String | `naskh` | `naskh` \| `amiri` \| `scheherazade` \| `sans` |
 | `pref.v1.lineHeight` | double | `1.0` | `0.9` \| `1.0` \| `1.15` \| `1.3` \| `1.5`, times the designed line height |
-| `pref.v1.readingWidth` | String | `standard` | `narrow` \| `standard` \| `wide` |
 | `pref.v1.focusMode` | bool | `false` | |
 | `pref.v1.keepAwake` | bool | `false` | Acts only while a Surah is on screen |
 | `pref.v1.lastReadSurah` | int? | `null` → no "Continue reading" | 1–114; the Surah last opened. Kept by Reset settings; cleared by Reset reading progress |
@@ -434,7 +433,7 @@ Religious content is never stored in preferences.
 
 ### 10.1 Backup file (Phase 27)
 
-UTF-8 JSON, written and read by `UserBackup` (`lib/data/models/user_backup.dart`): a format name, `version`, the creation time, `data` (the lists, positions, notes, last Surah and preferences above) and a `checksum` of `data`. Decoding is strict: any unknown field or invalid value refuses the whole file. See BACKUP_RESTORE_REPORT.md.
+UTF-8 JSON, written and read by `UserBackup` (`lib/data/models/user_backup.dart`): a format name, `version`, the creation time, `data` (the lists, positions, notes, last Surah and preferences above) and a `checksum` of `data`. Decoding is strict: any unknown field or invalid value refuses the whole file (except `readingWidth`, from an option removed on 2026-12-23, which is ignored). See BACKUP_RESTORE_REPORT.md.
 
 ## 11. Educational content (`education/NNN.json`, Phase 26)
 

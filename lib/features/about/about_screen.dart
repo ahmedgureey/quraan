@@ -7,7 +7,6 @@ import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
-import '../../core/widgets/app_buttons.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/brand_mark.dart';
@@ -16,7 +15,7 @@ import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/section_header.dart';
 
 /// Sections Settings can deep-link to.
-enum AboutSection { sources, privacy }
+enum AboutSection { sources }
 
 /// Purpose, structure, methodology, verification policy, privacy, disclaimer
 /// and version (SCREEN_FLOW.md §2.7). States honestly that no religious
@@ -158,13 +157,10 @@ class _AboutScreenState extends State<AboutScreen> {
                   body: l10n.aboutVerificationBody,
                 ),
 
-                KeyedSubtree(
-                  key: _sectionKeys[AboutSection.privacy],
-                  child: _Block(
-                    icon: AppIcons.offline,
-                    title: l10n.aboutOfflineTitle,
-                    body: l10n.aboutOfflineBody,
-                  ),
+                _Block(
+                  icon: AppIcons.offline,
+                  title: l10n.aboutOfflineTitle,
+                  body: l10n.aboutOfflineBody,
                 ),
 
                 SectionHeader(
@@ -172,18 +168,6 @@ class _AboutScreenState extends State<AboutScreen> {
                   title: l10n.aboutDisclaimerTitle,
                 ),
                 ContentNotice(message: l10n.aboutDisclaimerBody),
-                const _Gap(),
-
-                AppSecondaryButton(
-                  icon: AppIcons.licenses,
-                  label: l10n.aboutLicenses,
-                  expand: true,
-                  onPressed: () => showLicensePage(
-                    context: context,
-                    applicationName: l10n.appTitle,
-                    applicationVersion: '$kAppVersion ($kAppBuildNumber)',
-                  ),
-                ),
               ],
             ),
           ),

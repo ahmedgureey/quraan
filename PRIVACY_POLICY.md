@@ -17,7 +17,6 @@ The app saves your display settings, and what you create or do in the app so you
 | Reading text size | A percentage, for example 115% |
 | Arabic font | One of the fonts in the app |
 | Line spacing | A percentage, for example 115% |
-| Text width | Narrow, Standard, Wide |
 | Focus mode | On or off |
 | Keep screen on | On or off |
 | Last Surah opened | A number from 1 to 114 , for "Continue reading" |

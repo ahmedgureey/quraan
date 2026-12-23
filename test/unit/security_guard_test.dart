@@ -180,7 +180,6 @@ void main() {
         'PrefKeys.textScale',
         'PrefKeys.arabicFont',
         'PrefKeys.lineHeight',
-        'PrefKeys.readingWidth',
         'PrefKeys.focusMode',
         'PrefKeys.keepAwake',
         'PrefKeys.lastReadSurah',
@@ -195,7 +194,6 @@ void main() {
       for (final item in [
         'Arabic font',
         'Line spacing',
-        'Text width',
         'Focus mode',
         'Keep screen on',
         'Last Surah opened',

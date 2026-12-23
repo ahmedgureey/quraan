@@ -312,6 +312,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 ## 30. Reading experience rules (Phase 25)
 
 - Preferences are `ReadingPreferences` (`lib/core/constants/reading_preferences.dart`) inside `AppSettings`; both Settings and the sheet on a Surah use the one `ReadingOptions` widget.
+- The text width option, the Privacy row in Settings and the licences button in About were removed at the owner's request (2026-12-23). Do not add them back unasked. The font licence files stay bundled (OFL), and About keeps its text on offline use and stored data.
 - Reading styles reach content only through `ReadingTextScale` → `ReadingTypography`; `context.typography` picks them up. Never build a `ThemeData` for them.
 - A new Arabic font needs an open licence that allows bundling, its licence file registered, a row in ARABIC_FONT_AUDIT.md and an entry in `arabic_fonts_test.dart`. Do not subset or modify fonts with Reserved Font Names.
 - The "draft, not approved" notices on the Surah list and Surah pages were removed at the owner's request (2026-12-23). Do not add them back unasked. The approval gates stay, so unreviewed text must never reach a release build.

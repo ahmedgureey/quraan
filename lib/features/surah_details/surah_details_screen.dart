@@ -175,7 +175,7 @@ class _DetailsViewState extends State<_DetailsView> {
   final _anchors = <String, GlobalKey>{};
 
   /// Where the reader last stopped, also at the end of the page. Changing
-  /// the text size, font, line height or width moves every block; this is
+  /// the text size, font or line height moves every block; this is
   /// the place to return to.
   ReadingPosition? _place;
   (double, ReadingPreferences)? _style;
@@ -408,7 +408,6 @@ class _DetailsViewState extends State<_DetailsView> {
 
     final reading = ReadingScale.preferencesOf(context);
     final focusMode = reading.focusMode;
-    final width = reading.width;
 
     final frame = ReadingFrame(
       title: name,
@@ -534,8 +533,7 @@ class _DetailsViewState extends State<_DetailsView> {
                 ...sections.closing(l10n),
               ],
             ].indexed)
-              ReadableWidth.reading(
-                width: width,
+              ReadableWidth(
                 key: switch (block.key) {
                   ValueKey<String>(:final value) => _anchors.putIfAbsent(
                     value,
@@ -551,23 +549,13 @@ class _DetailsViewState extends State<_DetailsView> {
               ),
 
             if (!focusMode) ...[
-              ReadableWidth.reading(
-                width: width,
-                child: const SectionDivider(),
-              ),
-              ReadableWidth.reading(
-                width: width,
-                child: _NoteBlock(number: surah.number),
-              ),
+              const ReadableWidth(child: SectionDivider()),
+              ReadableWidth(child: _NoteBlock(number: surah.number)),
             ],
 
             if (previous != null || next != null) ...[
-              ReadableWidth.reading(
-                width: width,
-                child: const SectionDivider(),
-              ),
-              ReadableWidth.reading(
-                width: width,
+              const ReadableWidth(child: SectionDivider()),
+              ReadableWidth(
                 child: _PrevNext(
                   previous: previous,
                   next: next,
@@ -802,8 +790,8 @@ class _PrevNext extends StatelessWidget {
   }
 }
 
-/// App-bar actions of a Surah: favorite, bookmark, and a menu with the note
-/// and sharing. Listens to the reader's data, so only these rebuild.
+/// App-bar actions of a Surah: favorite, bookmark, and a menu with the
+/// reading options, focus mode and sharing. Listens to the reader's data, so only these rebuild.
 class _SurahActions extends StatelessWidget {
   const _SurahActions({
     required this.number,
@@ -868,12 +856,6 @@ class _SurahActions extends StatelessWidget {
                   AppIcons.focusMode,
                   l10n.focusMode,
                   onFocusMode,
-                ),
-                _menuItem(
-                  'menu-note',
-                  AppIcons.note,
-                  userData.note(number) == null ? l10n.addNote : l10n.editNote,
-                  () => openNote(context, number),
                 ),
                 _menuItem(
                   'menu-share',

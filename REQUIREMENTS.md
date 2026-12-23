@@ -19,7 +19,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 - An Android and iOS app built with Flutter/Dart.
 - 114 Surah entries, each with an overview, commands, prohibitions, verse-number references and Tafsir source references.
 - Nine screens: Splash, Language Selection, Surah List, Surah Details, Search, Settings, About, and (Phase 24) My library and the note editor.
-- Reading experience (Phase 25): focus mode, line spacing, text width, four bundled Arabic fonts, keep screen on, back to top.
+- Reading experience (Phase 25): focus mode, line spacing, four bundled Arabic fonts, keep screen on, back to top.
 - Educational content per Surah (Phase 26): introduction, key themes, lessons, revelation context and related Surahs, each with sources and behind the same approval gates.
 - Personal features stored on the device only (Phase 24): favorites, bookmarks, recently viewed, reading position and notes; sharing of approved Surah content through the system share sheet; random Surah.
 - A three-language interface and content, with full Arabic RTL.
@@ -103,7 +103,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 - **FR-A3** States the content review policy and a religious disclaimer: "a summary aid, not a substitute for the Quran, full Tafsir, or scholars."
 - **FR-A4** Shows the app version, content version and schema version.
 - **FR-A5** Privacy statement: no data collected, fully offline.
-- **FR-A6** Credits for reviewers, if they consent (decision D-10), and open-source licenses (Flutter `showLicensePage`).
+- **FR-A6** Credits for reviewers, if they consent (decision D-10), and open-source licenses (the button was removed at the owner's request on 2026-12-23; the licence texts stay bundled).
 
 ### 4.7 Content verification and release gate
 - **FR-V1** Every Surah record has a verification status: `draft`, `ai_draft`, `source_checked`, `scholar_reviewed`, `translation_reviewed` or `approved` (see DATA_MODEL.md §6).

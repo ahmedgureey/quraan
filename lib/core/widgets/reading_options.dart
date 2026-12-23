@@ -76,23 +76,6 @@ class ReadingOptions extends StatelessWidget {
         const SizedBox(height: AppSpacing.sm),
         _Group(
           children: [
-            SettingsRow(icon: AppIcons.readingWidth, title: l10n.readingWidth),
-            for (final (width, label) in [
-              (ReadingWidth.narrow, l10n.readingWidthNarrow),
-              (ReadingWidth.standard, l10n.readingWidthStandard),
-              (ReadingWidth.wide, l10n.readingWidthWide),
-            ])
-              ChoiceRow(
-                key: ValueKey('reading-width-${width.name}'),
-                label: label,
-                selected: p.width == width,
-                onTap: () => onChanged(p.copyWith(width: width)),
-              ),
-          ],
-        ),
-        const SizedBox(height: AppSpacing.sm),
-        _Group(
-          children: [
             SettingsRow(
               icon: AppIcons.font,
               title: l10n.arabicFont,
