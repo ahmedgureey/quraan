@@ -6,7 +6,7 @@ It records the forms the 114 drafts actually use after the Phase 12 review (coun
 
 **How to use it:**
 - Translate from the **Arabic** (the canonical text), never from Somali into English or the reverse.
-- Choose the term by the Arabic word actually used. Example: نبي → *Nebi / Prophet*; رسول → *Rasuul / Messenger*.
+- Choose the term by the Arabic word actually used. Example: نبي → *Nabi / Prophet*; رسول → *Rasuul / Messenger*.
 - A missing term is proposed here first. Do not coin a new one inside content.
 
 ## 1. Conventions
@@ -48,7 +48,7 @@ It records the forms the 114 drafts actually use after the Phase 12 review (coun
 | G16 | القرآن | Qur'aanka | the Quran | |
 | G17 | سورة / آية | suurad / aayad | Surah / verse | UI uses "Āyah" in labels (LOCALIZATION_REPORT §4); content uses "verse" |
 | G18 | الرسول / الرسل | Rasuulka ﷺ / rasuullada | the Messenger ﷺ / the messengers | By the Arabic word used |
-| G19 | النبي / الأنبياء | Nebiga ﷺ / nebiyada | the Prophet ﷺ / the prophets | Somali spelling *Nebi*, not *Nabi* |
+| G19 | النبي / الأنبياء | Nabiga ﷺ / nabiyada | the Prophet ﷺ / the prophets | Somali spelling *Nabi*, not *Nebi* (owner, 2026-12-23) |
 | G20 | أهل الكتاب | Ahlul-Kitaabka | the People of the Book | Not *Ehlu-Kitaab* / *Ehlul-* |
 | G21 | القدر | qadarka | divine decree | |
 | G22 | الصمد | As-Samad | as-Samad | Gloss as agreed by the four sources (ISLAMIC_TERMINOLOGY_GLOSSARY #19) |

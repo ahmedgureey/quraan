@@ -243,13 +243,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sourceMukhtasar => 'Al-Mukhtasar fi Tafsir al-Quran';
 
   @override
-  String get aboutVerificationTitle => 'Content verification';
-
-  @override
-  String get aboutVerificationBody =>
-      'Religious content is published only after it has been checked against its sources and reviewed by a qualified scholar of Tafsir. This version contains sample placeholder text only; no religious content has been reviewed yet.';
-
-  @override
   String get aboutOfflineTitle => 'Offline and private';
 
   @override

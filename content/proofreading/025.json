@@ -52,6 +52,17 @@
           "before": "سورة الفرقان سورة مكية. تبدأ بتعظيم من نزّل القرآن فارقًا بين الحق والباطل، وترد على شبهات الكفار في القرآن والرسول، وتذكر الأمم المهلكة وآيات الله، وتختم بصفات عباد الرحمن. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ الْفُرْقَانِ سُورَةٌ مَكِّيَّةٌ. تَبْدَأُ بِتَعْظِيمِ مَنْ نَزَّلَ الْقُرْآنَ فَارِقًا بَيْنَ الْحَقِّ وَالْبَاطِلِ، وَتَرُدُّ عَلَى شُبُهَاتِ الْكُفَّارِ فِي الْقُرْآنِ وَالرَّسُولِ، وَتَذْكُرُ الْأُمَمَ الْمُهْلَكَةَ وَآيَاتِ اللَّهِ، وَتُخْتَمُ بِصِفَاتِ عِبَادِ الرَّحْمَنِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Furqaan waa suurad Makki ah. Waxay ku bilaabanaysaa weynaynta Kan soo dejiyey Qur'aanka kala saara xaqa iyo baadilka. Waxay ka jawaabaysaa eedaymaha gaalada ee Qur'aanka iyo Rasuulka, waxay sheegaysaa ummadihii la halaagay iyo calaamooyinka Alle, waxayna ku dhammaanaysaa sifooyinka \"addoomada Raxmaanka\". Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Furqaan waa suurad Makki ah. Waxay ku bilaabanaysaa weynaynta Kan soo dejiyay Qur'aanka kala saara xaqa iyo baadilka. Waxay ka jawaabaysaa eedaymaha gaalada ee Qur'aanka iyo Rasuulka, waxay sheegaysaa ummadihii la halaagay iyo calaamooyinka Alle, waxayna ku dhammaanaysaa sifooyinka \"addoomada Raxmaanka\". Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -365,7 +376,7 @@
     {
       "claimId": "025-p01",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -404,6 +415,17 @@
           "before": "من صفات عباد الرحمن أنهم لا يعبدون مع الله غيره، ولا يقتلون نفسًا حرّم قتلها إلا بحق، ولا يزنون، وتوعّد الله فاعل ذلك بالعذاب إلا من تاب.",
           "after": "مِنْ صِفَاتِ عِبَادِ الرَّحْمَنِ أَنَّهُمْ لَا يَعْبُدُونَ مَعَ اللَّهِ غَيْرَهُ، وَلَا يَقْتُلُونَ نَفْسًا حَرَّمَ قَتْلَهَا إِلَّا بِحَقٍّ، وَلَا يَزْنُونَ، وَتَوَعَّدَ اللَّهُ فَاعِلَ ذَلِكَ بِالْعَذَابِ إِلَّا مَنْ تَابَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Addoomada Raxmaanku Alle wax kale lama caabudaan, ma dilaan naf uu Alle xarrimay dilkeeda xaq mooyee, mana sinaystaan; qofkii sameeya Alle wuxuu ugu goodiyey ciqaab, kuwa toobad keena mooyee.",
+          "after": "Addoomada Raxmaanku Alle wax kale lama caabudaan, ma dilaan naf uu Alle xarrimay dilkeeda xaq mooyee, mana sinaystaan; qofkii sameeya Alle wuxuu ugu goodiyay ciqaab, kuwa toobad keena mooyee.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -518,6 +540,17 @@
           "before": "يندم الظالم يوم القيامة ندمًا شديدًا على مصاحبته من صرفه عن الحق، وقال الميسر: في ذلك تحذير من مصاحبة قرين السوء.",
           "after": "يَنْدَمُ الظَّالِمُ يَوْمَ الْقِيَامَةِ نَدَمًا شَدِيدًا عَلَى مُصَاحَبَتِهِ مَنْ صَرَفَهُ عَنِ الْحَقِّ، وَقَالَ الْمُيَسَّرُ: فِي ذَلِكَ تَحْذِيرٌ مِنْ مُصَاحَبَةِ قَرِينِ السَّوْءِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Maalinta Qiyaamaha daalimku aad buu uga qoomamayn doonaa inuu la saaxiibay qofkii xaqa ka leexiyey. Al-Muyassar wuxuu yiri: tani waa digniin ka dhan ah saaxiibka xun.",
+          "after": "Maalinta Qiyaamaha daalimku aad buu uga qoomamayn doonaa inuu la saaxiibay qofkii xaqa ka leexiyay. Al-Muyassar wuxuu yiri: tani waa digniin ka dhan ah saaxiibka xun.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -589,6 +622,17 @@
           "before": "شكا الرسول ﷺ أن قومه تركوا القرآن وأعرضوا عنه، وقال الميسر: في ذلك تخويف شديد لمن هجر القرآن فلم يتدبره ولم يعمل به ولم يبلغه.",
           "after": "شَكَا الرَّسُولُ ﷺ أَنَّ قَوْمَهُ تَرَكُوا الْقُرْآنَ وَأَعْرَضُوا عَنْهُ، وَقَالَ الْمُيَسَّرُ: فِي ذَلِكَ تَخْوِيفٌ شَدِيدٌ لِمَنْ هَجَرَ الْقُرْآنَ فَلَمْ يَتَدَبَّرْهُ وَلَمْ يَعْمَلْ بِهِ وَلَمْ يُبَلِّغْهُ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Rasuulku ﷺ wuxuu ka cabanayay in qowmkiisu Qur'aanka ka tageen oo ka jeesteen. Al-Muyassar wuxuu yiri: tani waa cabsi-gelin weyn oo loogu talagalay qofkii ka taga Qur'aanka, oo aan ka fiirsan, aan ku dhaqmin, aanna gaadhsiin.",
+          "after": "Rasuulku ﷺ wuxuu ka cabanayay in qowmkiisu Qur'aanka ka tageen oo ka jeesteen. Al-Muyassar wuxuu yiri: tani waa cabsi-gelin weyn oo loogu talagalay qofkii ka taga Qur'aanka, oo aan ka fiirsan, aan ku dhaqmin, aanna gaarsiin.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

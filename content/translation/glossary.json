@@ -3,7 +3,7 @@
   "note": "Machine-checkable part of MULTILINGUAL_GLOSSARY.md. 'avoid' patterns are case-insensitive regular expressions matched on whole words; each hit is reported by scripts/translation_review.dart as a TERMINOLOGY warning. Change only together with MULTILINGUAL_GLOSSARY.md.",
   "terms": [
     { "id": "T01", "ar": "الله", "so": "Alle", "en": "Allah", "avoid": { "so": ["Ilaahay", "Eebbe"], "en": [] } },
-    { "id": "T02", "ar": "النبي", "so": "Nebiga", "en": "the Prophet", "avoid": { "so": ["Nabiga", "Nabi"], "en": [] } },
+    { "id": "T02", "ar": "النبي", "so": "Nabiga", "en": "the Prophet", "avoid": { "so": ["Nebiga", "Nebi"], "en": [] } },
     { "id": "T03", "ar": "الزكاة", "so": "sakada", "en": "zakah", "avoid": { "so": ["zakaad", "zakada", "sakaad"], "en": ["zakat"] } },
     { "id": "T04", "ar": "أهل الكتاب", "so": "Ahlul-Kitaabka", "en": "the People of the Book", "avoid": { "so": ["Ehlu-?l?-?Kitaab\\w*", "Ehlul-Kitaab\\w*", "Ahlu-Kitaab\\w*"], "en": [] } },
     { "id": "T05", "ar": "يوم الدين", "so": "Maalinta Abaal-marinta", "en": "the Day of Judgement", "avoid": { "so": [], "en": ["Judgment"] } },

@@ -14,7 +14,7 @@
     {
       "claimId": "046-overview",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -30,6 +30,17 @@
           "before": "سورة الأحقاف سورة مكية. تبين أن الخلق لحكمة، وتنكر دعاء من لا يستجيب، وتذكر الذين استقاموا، والإحسان إلى الوالدين ودعاء من بلغ أشده، والولد العاق، وهودًا وقوم عاد، ونفرًا من الجن استمعوا القرآن وأنذروا قومهم، وتختم بصبر أولي العزم من الرسل. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ الْأَحْقَافِ سُورَةٌ مَكِّيَّةٌ. تُبَيِّنُ أَنَّ الْخَلْقَ لِحِكْمَةٍ، وَتُنْكِرُ دُعَاءَ مَنْ لَا يَسْتَجِيبُ، وَتَذْكُرُ الَّذِينَ اسْتَقَامُوا، وَالْإِحْسَانَ إِلَى الْوَالِدَيْنِ وَدُعَاءَ مَنْ بَلَغَ أَشُدَّهُ، وَالْوَلَدَ الْعَاقَّ، وَهُودًا وَقَوْمَ عَادٍ، وَنَفَرًا مِنَ الْجِنِّ اسْتَمَعُوا الْقُرْآنَ وَأَنْذَرُوا قَوْمَهُمْ، وَتُخْتَمُ بِصَبْرِ أُولِي الْعَزْمِ مِنَ الرُّسُلِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Axqaaf waa suurad Makki ah. Waxay caddaynaysaa in abuurku ujeeddo leeyahay, waxayna ku canaanaysaa kuwa barya wax aan ka jawaabin. Waxay sheegaysaa kuwa toosnaada, wanaagga waalidka iyo baryada qofka qaangaadhay, wiilka waalidkiis caasiyey, Huud iyo qowmkii Caad, iyo koox jinni ah oo Qur'aanka dhegaystay oo qowmkoodii u digay. Waxay ku dhammaanaysaa samirka rasuullada go'aanka adag. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Axqaaf waa suurad Makki ah. Waxay caddaynaysaa in abuurku ujeeddo leeyahay, waxayna ku canaanaysaa kuwa barya wax aan ka jawaabin. Waxay sheegaysaa kuwa toosnaada, wanaagga waalidka iyo baryada qofka qaangaaray, wiilka waalidkiis caasiyay, Huud iyo qowmkii Caad, iyo koox jinni ah oo Qur'aanka dhegaystay oo qowmkoodii u digay. Waxay ku dhammaanaysaa samirka rasuullada go'aanka adag. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -98,6 +109,17 @@
           "before": "وصّى الله الإنسان وصية مؤكدة بالإحسان إلى والديه في حياتهما وبعد موتهما، وخاصة أمه التي حملته ووضعته بمشقة، وقال الميسر: حقها على ولدها أعظم من حق الأب.",
           "after": "وَصَّى اللَّهُ الْإِنْسَانَ وَصِيَّةً مُؤَكَّدَةً بِالْإِحْسَانِ إِلَى وَالِدَيْهِ فِي حَيَاتِهِمَا وَبَعْدَ مَوْتِهِمَا، وَخَاصَّةً أُمَّهُ الَّتِي حَمَلَتْهُ وَوَضَعَتْهُ بِمَشَقَّةٍ، وَقَالَ الْمُيَسَّرُ: حَقُّهَا عَلَى وَلَدِهَا أَعْظَمُ مِنْ حَقِّ الْأَبِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu aadanaha ku adkeeyey inuu u wanaag falo waalidkiis noloshooda iyo geeridooda kadib, gaar ahaan hooyadiis oo dhib ku uurqaadday, dhibna ku dhashay. Al-Muyassar: xaqa hooyadu wuu ka weyn yahay kan aabbaha.",
+          "after": "Alle wuxuu aadanaha ku adkeeyay inuu u wanaag falo waalidkiis noloshooda iyo geeridooda kadib, gaar ahaan hooyadiis oo dhib ku uurqaadday, dhibna ku dhashay. Al-Muyassar: xaqa hooyadu wuu ka weyn yahay kan aabbaha.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -105,7 +127,7 @@
     {
       "claimId": "046-c02",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -132,6 +154,28 @@
           "before": "المؤمن إذا بلغ أشده سأل الله أن يوفقه لشكر نعمته عليه وعلى والديه، ولعمل صالح يرضاه، وأن يصلح له ذريته، وأعلن توبته إليه.",
           "after": "الْمُؤْمِنُ إِذَا بَلَغَ أَشُدَّهُ سَأَلَ اللَّهَ أَنْ يُوَفِّقَهُ لِشُكْرِ نِعْمَتِهِ عَلَيْهِ وَعَلَى وَالِدَيْهِ، وَلِعَمَلٍ صَالِحٍ يَرْضَاهُ، وَأَنْ يُصْلِحَ لَهُ ذُرِّيَّتَهُ، وَأَعْلَنَ تَوْبَتَهُ إِلَيْهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Baryada qofka qaangaadhay: shukri, camal wanaagsan iyo toobad",
+          "after": "Baryada qofka qaangaaray: shukri, camal wanaagsan iyo toobad",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Qofka mu'minka ah marka uu xooggiisa gaadho wuxuu Alle ka baryaa inuu u suurtageliyo ka mahadnaqidda nimcadiisa uu u galladay isaga iyo waalidkiis, iyo camal wanaagsan oo uu ka raalli yahay, iyo inuu caruurtiisa u wanaajiyo; wuxuuna u caddeeyaa toobaddiisa.",
+          "after": "Qofka mu'minka ah marka uu xooggiisa gaaro wuxuu Alle ka baryaa inuu u suurtageliyo ka mahadnaqidda nimcadiisa uu u galladay isaga iyo waalidkiis, iyo camal wanaagsan oo uu ka raalli yahay, iyo inuu caruurtiisa u wanaajiyo; wuxuuna u caddeeyaa toobaddiisa.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -223,6 +267,28 @@
           "before": "دعا النفر من الجن قومهم إلى إجابة النبي ﷺ والإيمان به، ليغفر الله لهم ذنوبهم ويجيرهم من عذاب أليم.",
           "after": "دَعَا النَّفَرُ مِنَ الْجِنِّ قَوْمَهُمْ إِلَى إِجَابَةِ النَّبِيِّ ﷺ وَالْإِيمَانِ بِهِ، لِيَغْفِرَ اللَّهُ لَهُمْ ذُنُوبَهُمْ وَيُجِيرَهُمْ مِنْ عَذَابٍ أَلِيمٍ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Ka jawaabidda kan Alle u yeedha",
+          "after": "Ka jawaabidda kan Alle u yeera",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Kooxdii jinniga ahayd waxay qowmkoodii ugu yeedheen inay ka jawaabaan Nebiga ﷺ oo rumeeyaan, si Alle u dhaafo dambiyadooda una badbaadiyo cadaab xanuun badan.",
+          "after": "Kooxdii jinniga ahayd waxay qowmkoodii ugu yeereen inay ka jawaabaan Nabiga ﷺ oo rumeeyaan, si Alle u dhaafo dambiyadooda una badbaadiyo cadaab xanuun badan.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -230,7 +296,7 @@
     {
       "claimId": "046-c05",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -279,6 +345,17 @@
           "before": "أُمر النبي ﷺ أن يصبر على تكذيب قومه صبرَ الرسل أصحاب العزم، وألا يستعجل لهم العذاب.",
           "after": "أُمِرَ النَّبِيُّ ﷺ أَنْ يَصْبِرَ عَلَى تَكْذِيبِ قَوْمِهِ صَبْرَ الرُّسُلِ أَصْحَابِ الْعَزْمِ، وَأَلَّا يَسْتَعْجِلَ لَهُمُ الْعَذَابَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku samro beeninta qowmkiisa sidii ay u samreen rasuullada go'aanka adag, oo aanu cadaabka u degdegin.",
+          "after": "Nabiga ﷺ waxaa la faray inuu ku samro beeninta qowmkiisa sidii ay u samreen rasuullada go'aanka adag, oo aanu cadaabka u degdegin.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -392,6 +469,17 @@
           "before": "ذُكر الولد الذي تأفف من والديه لما دعواه إلى الإيمان بالبعث وهما يستغيثان الله له، وقال السعدي: هذه حالة العاق، وهي شر الحالات.",
           "after": "ذُكِرَ الْوَلَدُ الَّذِي تَأَفَّفَ مِنْ وَالِدَيْهِ لَمَّا دَعَوَاهُ إِلَى الْإِيمَانِ بِالْبَعْثِ وَهُمَا يَسْتَغِيثَانِ اللَّهَ لَهُ، وَقَالَ السَّعْدِيُّ: هَذِهِ حَالَةُ الْعَاقِّ، وَهِيَ شَرُّ الْحَالَاتِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Waxaa la sheegay wiilkii waalidkiis quudhsi kula hadlay markay ugu yeedheen inuu rumeeyo soo-bixinta, iyagoo Alle uga gargaar baryaya. Al-Sacdi: tani waa xaaladda caasiga, waana xaaladda ugu xun.",
+          "after": "Waxaa la sheegay wiilkii waalidkiis quursi kula hadlay markay ugu yeereen inuu rumeeyo soo-bixinta, iyagoo Alle uga gargaar baryaya. Al-Sacdi: tani waa xaaladda caasiga, waana xaaladda ugu xun.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -493,6 +581,17 @@
           "before": "أُعطي قوم عاد سمعًا وأبصارًا وأفئدة فلم تغن عنهم شيئًا إذ جحدوا آيات الله، وقال الميسر: فاستعملوها فيما يسخط الله.",
           "after": "أُعْطِيَ قَوْمُ عَادٍ سَمْعًا وَأَبْصَارًا وَأَفْئِدَةً فَلَمْ تُغْنِ عَنْهُمْ شَيْئًا إِذْ جَحَدُوا آيَاتِ اللَّهِ، وَقَالَ الْمُيَسَّرُ: فَاسْتَعْمَلُوهَا فِيمَا يُسْخِطُ اللَّهَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Qowmkii Caad waxaa la siiyey maqal, arag iyo qalbi, laakiin waxba uma tarin markay aayadaha Alle diideen. Al-Muyassar: waxay u isticmaaleen waxa Alle ka cadhaysiiya.",
+          "after": "Qowmkii Caad waxaa la siiyay maqal, arag iyo qalbi, laakiin waxba uma tarin markay aayadaha Alle diideen. Al-Muyassar: waxay u isticmaaleen waxa Alle ka caraysiiya.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

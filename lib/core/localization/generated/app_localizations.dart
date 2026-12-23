@@ -481,18 +481,6 @@ abstract class AppLocalizations {
   /// About: heading.
   ///
   /// In en, this message translates to:
-  /// **'Content verification'**
-  String get aboutVerificationTitle;
-
-  /// About: verification policy and honest current status.
-  ///
-  /// In en, this message translates to:
-  /// **'Religious content is published only after it has been checked against its sources and reviewed by a qualified scholar of Tafsir. This version contains sample placeholder text only; no religious content has been reviewed yet.'**
-  String get aboutVerificationBody;
-
-  /// About: heading.
-  ///
-  /// In en, this message translates to:
   /// **'Offline and private'**
   String get aboutOfflineTitle;
 

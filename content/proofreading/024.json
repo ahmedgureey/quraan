@@ -14,7 +14,7 @@
     {
       "claimId": "024-overview",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -41,6 +41,17 @@
           "before": "سورة النور سورة مدنية أوجب الله العمل بأحكامها. تتناول حد الزنا والقذف، واللعان، وحادثة الإفك وما فيها من عبر، والاستئذان، وغض البصر وحفظ الفروج، والنكاح، ومثل نور الله، وطاعة الله ورسوله. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ النُّورِ سُورَةٌ مَدَنِيَّةٌ أَوْجَبَ اللَّهُ الْعَمَلَ بِأَحْكَامِهَا. تَتَنَاوَلُ حَدَّ الزِّنَا وَالْقَذْفِ، وَاللِّعَانَ، وَحَادِثَةَ الْإِفْكِ وَمَا فِيهَا مِنْ عِبَرٍ، وَالِاسْتِئْذَانَ، وَغَضَّ الْبَصَرِ وَحِفْظَ الْفُرُوجِ، وَالنِّكَاحَ، وَمَثَلَ نُورِ اللَّهِ، وَطَاعَةَ اللَّهِ وَرَسُولِهِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda An-Nuur waa suurad Madani ah oo Alle waajibiyey ku dhaqanka axkaamteeda. Waxay ka hadlaysaa ciqaabta sinada iyo qadhafka, li'aanka, dhacdadii beenta (al-ifk) iyo casharradeeda, fasax-weydiisiga guryaha, indho-dhawrka iyo cismada, guurka, tusaalaha nuurka Alle, iyo adeecidda Alle iyo Rasuulka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda An-Nuur waa suurad Madani ah oo Alle waajibiyay ku dhaqanka axkaamteeda. Waxay ka hadlaysaa ciqaabta sinada iyo qadhafka, li'aanka, dhacdadii beenta (al-ifk) iyo casharradeeda, fasax-weydiisiga guryaha, indho-dhawrka iyo cismada, guurka, tusaalaha nuurka Alle, iyo adeecidda Alle iyo Rasuulka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -100,6 +111,17 @@
           "before": "كان على المؤمنين حين سمعوا الإفك أن يظنوا بإخوانهم خيرًا ويقولوا هذا إفك مبين، وقال السعدي: أرشد الله عباده عند سماع مثل هذا الكلام.",
           "after": "كَانَ عَلَى الْمُؤْمِنِينَ حِينَ سَمِعُوا الْإِفْكَ أَنْ يَظُنُّوا بِإِخْوَانِهِمْ خَيْرًا وَيَقُولُوا هَذَا إِفْكٌ مُبِينٌ، وَقَالَ السَّعْدِيُّ: أَرْشَدَ اللَّهُ عِبَادَهُ عِنْدَ سَمَاعِ مِثْلِ هَذَا الْكَلَامِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Markii mu'miniintu maqleen beentii, waxay ahayd inay walaalahood u maleeyaan wanaag oo ay yidhaahdaan: tani waa been cad. Al-Sacdi wuxuu yiri: Alle wuxuu addoomihiisa ku hanuuniyey sidan markii ay maqlaan hadal noocan ah.",
+          "after": "Markii mu'miniintu maqleen beentii, waxay ahayd inay walaalahood u maleeyaan wanaag oo ay yiraahdaan: tani waa been cad. Al-Sacdi wuxuu yiri: Alle wuxuu addoomihiisa ku hanuuniyay sidan markii ay maqlaan hadal noocan ah.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -621,6 +643,17 @@
           "before": "من اتهم العفيفين بالفاحشة دون أربعة شهود عُوقب ورُدّت شهادته، ومن تاب منهم وأصلح غفر الله له، وذكر المختصر والسعدي أن شهادته تُقبل حينئذ. ومن قذف المؤمنات العفيفات الغافلات طُرد من رحمة الله في دنياه وآخرته.",
           "after": "مَنِ اتَّهَمَ الْعَفِيفِينَ بِالْفَاحِشَةِ دُونَ أَرْبَعَةِ شُهُودٍ عُوقِبَ وَرُدَّتْ شَهَادَتُهُ، وَمَنْ تَابَ مِنْهُمْ وَأَصْلَحَ غَفَرَ اللَّهُ لَهُ، وَذَكَرَ الْمُخْتَصَرُ وَالسَّعْدِيُّ أَنَّ شَهَادَتَهُ تُقْبَلُ حِينَئِذٍ. وَمَنْ قَذَفَ الْمُؤْمِنَاتِ الْعَفِيفَاتِ الْغَافِلَاتِ طُرِدَ مِنْ رَحْمَةِ اللَّهِ فِي دُنْيَاهُ وَآخِرَتِهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Kuwa ku eedeeya dad cafiif ah sino, oo aan keenin afar markhaati, waxaa lagu xukumay ciqaab, markhaatigoodana lama aqbalo. Kuwa toobad keena oo wanaajiya Alle wuu u dambi dhaafaa; al-Mukhtasar iyo al-Sacdi waxay sheegeen in markaas markhaatigooda la aqbalo. Kuwa ku eedeeya haweenka mu'miniinta ah ee cafiifka ah ee aan waxba ka ogayn waxaa laga fogeeyey naxariista Alle adduunka iyo aakhiraba.",
+          "after": "Kuwa ku eedeeya dad cafiif ah sino, oo aan keenin afar markhaati, waxaa lagu xukumay ciqaab, markhaatigoodana lama aqbalo. Kuwa toobad keena oo wanaajiya Alle wuu u dambi dhaafaa; al-Mukhtasar iyo al-Sacdi waxay sheegeen in markaas markhaatigooda la aqbalo. Kuwa ku eedeeya haweenka mu'miniinta ah ee cafiifka ah ee aan waxba ka ogayn waxaa laga fogeeyay naxariista Alle adduunka iyo aakhiraba.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": [
@@ -635,7 +668,7 @@
     {
       "claimId": "024-p03",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -662,6 +695,17 @@
           "before": "عاب الله على من تناقلوا الإفك وتكلموا بما لا علم لهم به، ظانين أنه أمر يسير وهو عند الله كبير.",
           "after": "عَابَ اللَّهُ عَلَى مَنْ تَنَاقَلُوا الْإِفْكَ وَتَكَلَّمُوا بِمَا لَا عِلْمَ لَهُمْ بِهِ، ظَانِّينَ أَنَّهُ أَمْرٌ يَسِيرٌ وَهُوَ عِنْدَ اللَّهِ كَبِيرٌ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu ku canaantay kuwii beentii kala gudbiyey oo ka hadlay wax aanay aqoon u lahayn, iyagoo u maleynaya wax fudud, iyadoo ay Alle agtiisa ku weyn tahay.",
+          "after": "Alle wuxuu ku canaantay kuwii beentii kala gudbiyay oo ka hadlay wax aanay aqoon u lahayn, iyagoo u maleynaya wax fudud, iyadoo ay Alle agtiisa ku weyn tahay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -669,7 +713,7 @@
     {
       "claimId": "024-p04",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -708,6 +752,17 @@
           "before": "توعّد الله من يحبون انتشار المنكرات، ومنها القذف، بين المؤمنين بعذاب موجع في الدنيا والآخرة.",
           "after": "تَوَعَّدَ اللَّهُ مَنْ يُحِبُّونَ انْتِشَارَ الْمُنْكَرَاتِ، وَمِنْهَا الْقَذْفُ، بَيْنَ الْمُؤْمِنِينَ بِعَذَابٍ مُوجِعٍ فِي الدُّنْيَا وَالْآخِرَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu cadaab xanuun badan oo adduunka iyo aakhiraba ah ugu goodiyey kuwa jecel in xumaanuhu, oo uu qadhafku ka mid yahay, ku faafaan mu'miniinta dhexdooda.",
+          "after": "Alle wuxuu cadaab xanuun badan oo adduunka iyo aakhiraba ah ugu goodiyay kuwa jecel in xumaanuhu, oo uu qadhafku ka mid yahay, ku faafaan mu'miniinta dhexdooda.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

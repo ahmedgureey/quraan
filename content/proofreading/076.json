@@ -14,7 +14,7 @@
     {
       "claimId": "076-overview",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -30,6 +30,17 @@
           "before": "سورة الإنسان سورة مدنية. تذكر خلق الإنسان وهدايته الطريق ليكون شاكرًا أو كفورًا، وتصف الأبرار بالوفاء بما ألزموا به أنفسهم والخوف من يوم القيامة وإطعام المسكين واليتيم والأسير لوجه الله وجزاءهم، وتأمر النبي ﷺ بالصبر والذكر وصلاة الليل. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ الْإِنْسَانِ سُورَةٌ مَدَنِيَّةٌ. تَذْكُرُ خَلْقَ الْإِنْسَانِ وَهِدَايَتَهُ الطَّرِيقَ لِيَكُونَ شَاكِرًا أَوْ كَفُورًا، وَتَصِفُ الْأَبْرَارَ بِالْوَفَاءِ بِمَا أَلْزَمُوا بِهِ أَنْفُسَهُمْ وَالْخَوْفِ مِنْ يَوْمِ الْقِيَامَةِ وَإِطْعَامِ الْمِسْكِينِ وَالْيَتِيمِ وَالْأَسِيرِ لِوَجْهِ اللَّهِ وَجَزَاءَهُمْ، وَتَأْمُرُ النَّبِيَّ ﷺ بِالصَّبْرِ وَالذِّكْرِ وَصَلَاةِ اللَّيْلِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Insaan waa suurad Madani ah. Waxay xusaysaa abuurka bini-aadamka iyo in loo muujiyey jidka hanuunka si uu u noqdo mahadnaq ama gaal. Waxay sifaynaysaa kuwa wanaagsan: inay oofiyaan waxay naftooda ku waajibiyeen, Maalinta Qiyaamaha ka cabsadaan, oo masaakiinta, agoonta iyo maxaabiista Alle dartiis u quudiyaan, iyo abaalgudkooda. Waxay Nebiga ﷺ faraysaa samir, xusidda Alle iyo salaadda habeenka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Insaan waa suurad Madani ah. Waxay xusaysaa abuurka bini-aadamka iyo in loo muujiyay jidka hanuunka si uu u noqdo mahadnaq ama gaal. Waxay sifaynaysaa kuwa wanaagsan: inay oofiyaan waxay naftooda ku waajibiyeen, Maalinta Qiyaamaha ka cabsadaan, oo masaakiinta, agoonta iyo maxaabiista Alle dartiis u quudiyaan, iyo abaalgudkooda. Waxay Nabiga ﷺ faraysaa samir, xusidda Alle iyo salaadda habeenka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": [
@@ -95,6 +106,17 @@
           "before": "الأبرار يوفون بما ألزموا به أنفسهم من الطاعات، ويخافون يومًا شرّه منتشر، وقال السعدي: إذا كانوا يوفون بالنذر وهو لم يجب إلا بإيجابهم، فقيامهم بالفروض الأصلية من باب أولى.",
           "after": "الْأَبْرَارُ يُوفُونَ بِمَا أَلْزَمُوا بِهِ أَنْفُسَهُمْ مِنَ الطَّاعَاتِ، وَيَخَافُونَ يَوْمًا شَرُّهُ مُنْتَشِرٌ، وَقَالَ السَّعْدِيُّ: إِذَا كَانُوا يُوفُونَ بِالنَّذْرِ وَهُوَ لَمْ يَجِبْ إِلَّا بِإِيجَابِهِمْ، فَقِيَامُهُمْ بِالْفُرُوضِ الْأَصْلِيَّةِ مِنْ بَابِ أَوْلَى.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Oofinta waxa addoonku naftiisa ku waajibiyey iyo ka cabsiga Maalinta Aakhiro",
+          "after": "Oofinta waxa addoonku naftiisa ku waajibiyay iyo ka cabsiga Maalinta Aakhiro",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -208,6 +230,17 @@
           "before": "جزى الله الأبرار الجنة بصبرهم، قال المختصر والسعدي: الصبر على الطاعات وعن المعاصي وعلى أقدار الله، وقال الميسر: صبرهم على الطاعة.",
           "after": "جَزَى اللَّهُ الْأَبْرَارَ الْجَنَّةَ بِصَبْرِهِمْ، قَالَ الْمُخْتَصَرُ وَالسَّعْدِيُّ: الصَّبْرُ عَلَى الطَّاعَاتِ وَعَنِ الْمَعَاصِي وَعَلَى أَقْدَارِ اللَّهِ، وَقَالَ الْمُيَسَّرُ: صَبْرُهُمْ عَلَى الطَّاعَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu kuwa wanaagsan ugu abaal mariyey Jannada samirkooda dartiis. Al-Mukhtasar iyo al-Sacdi: samir adeecidda, samir ka-fogaanshaha dambiyada, iyo samir qaddarka Alle; al-Muyassar: samirka adeecidda.",
+          "after": "Alle wuxuu kuwa wanaagsan ugu abaal mariyay Jannada samirkooda dartiis. Al-Mukhtasar iyo al-Sacdi: samir adeecidda, samir ka-fogaanshaha dambiyada, iyo samir qaddarka Alle; al-Muyassar: samirka adeecidda.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -264,6 +297,17 @@
           "before": "بيّن الله للإنسان طريق الهدى والضلال، فإما أن يكون مؤمنًا شكورًا وإما كافرًا جحودًا، وقال السعدي: انقسم الناس إلى شاكر لنعمة الله وكافر.",
           "after": "بَيَّنَ اللَّهُ لِلْإِنْسَانِ طَرِيقَ الْهُدَى وَالضَّلَالِ، فَإِمَّا أَنْ يَكُونَ مُؤْمِنًا شَكُورًا وَإِمَّا كَافِرًا جَحُودًا، وَقَالَ السَّعْدِيُّ: انْقَسَمَ النَّاسُ إِلَى شَاكِرٍ لِنِعْمَةِ اللَّهِ وَكَافِرٍ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu bini-aadamka u muujiyey jidka hanuunka iyo kan lumidda, si uu ama u noqdo mu'min mahadnaq ah ama gaal diida. Al-Sacdi: dadku waxay u qaybsameen mid ku mahadnaqa nimcada Alle iyo mid ka gaaloobay.",
+          "after": "Alle wuxuu bini-aadamka u muujiyay jidka hanuunka iyo kan lumidda, si uu ama u noqdo mu'min mahadnaq ah ama gaal diida. Al-Sacdi: dadku waxay u qaybsameen mid ku mahadnaqa nimcada Alle iyo mid ka gaaloobay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -322,6 +366,17 @@
           "before": "أُمر النبي ﷺ بالصبر لحكم ربه وذكره أول النهار وآخره والسجود له من الليل، ففسّره المختصر بالصلوات في هذه الأوقات، وقال الميسر: ذكره ودعاؤه أول النهار وآخره، وقال السعدي: يدخل فيه الصلوات المكتوبات وما يتبعها من النوافل والذكر.",
           "after": "أُمِرَ النَّبِيُّ ﷺ بِالصَّبْرِ لِحُكْمِ رَبِّهِ وَذِكْرِهِ أَوَّلَ النَّهَارِ وَآخِرَهُ وَالسُّجُودِ لَهُ مِنَ اللَّيْلِ، فَفَسَّرَهُ الْمُخْتَصَرُ بِالصَّلَوَاتِ فِي هَذِهِ الْأَوْقَاتِ، وَقَالَ الْمُيَسَّرُ: ذِكْرُهُ وَدُعَاؤُهُ أَوَّلَ النَّهَارِ وَآخِرَهُ، وَقَالَ السَّعْدِيُّ: يَدْخُلُ فِيهِ الصَّلَوَاتُ الْمَكْتُوبَاتُ وَمَا يَتْبَعُهَا مِنَ النَّوَافِلِ وَالذِّكْرِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu u samro xukunka Rabbigiis, isagana xuso subax iyo galab, habeenkana u sujuudo oo tukado. Al-Mukhtasar wuxuu ku macneeyey salaadaha waqtiyadaas; al-Muyassar: xuska iyo ducada subax iyo galab; al-Sacdi: waxaa ku jira salaadaha waajibka ah, sunnooyinkooda iyo xuska.",
+          "after": "Nabiga ﷺ waxaa la faray inuu u samro xukunka Rabbigiis, isagana xuso subax iyo galab, habeenkana u sujuudo oo tukado. Al-Mukhtasar wuxuu ku macneeyay salaadaha waqtiyadaas; al-Muyassar: xuska iyo ducada subax iyo galab; al-Sacdi: waxaa ku jira salaadaha waajibka ah, sunnooyinkooda iyo xuska.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -380,6 +435,17 @@
           "before": "نُهي النبي ﷺ أن يطيع آثمًا فيما يدعو إليه من الإثم أو كافرًا فيما يدعو إليه من الكفر، وقال السعدي: من المعاندين الذين يريدون أن يصدّوه.",
           "after": "نُهِيَ النَّبِيُّ ﷺ أَنْ يُطِيعَ آثِمًا فِيمَا يَدْعُو إِلَيْهِ مِنَ الْإِثْمِ أَوْ كَافِرًا فِيمَا يَدْعُو إِلَيْهِ مِنَ الْكُفْرِ، وَقَالَ السَّعْدِيُّ: مِنَ الْمُعَانِدِينَ الَّذِينَ يُرِيدُونَ أَنْ يَصُدُّوهُ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa laga reebay inuu dambiile ku adeeco dambiga uu ugu yeedhayo, ama gaal ku adeeco gaalnimada uu ugu yeedhayo. Al-Sacdi: kuwa cinaadka ah ee doonaya inay isaga leexiyaan.",
+          "after": "Nabiga ﷺ waxaa laga reebay inuu dambiile ku adeeco dambiga uu ugu yeerayo, ama gaal ku adeeco gaalnimada uu ugu yeerayo. Al-Sacdi: kuwa cinaadka ah ee doonaya inay isaga leexiyaan.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

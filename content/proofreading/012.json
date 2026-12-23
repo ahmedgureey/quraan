@@ -52,6 +52,17 @@
           "before": "سورة يوسف تقص قصة يوسف عليه السلام كاملة: رؤياه، وحسد إخوته، والجب، وبيت العزيز وفتنة امرأته، والسجن، وتعبير الرؤى، وولايته خزائن مصر، واجتماع الأسرة. وتُبرز صبر يعقوب ويوسف، والعفة، والتوكل، والعفو، وعدم اليأس من رحمة الله، وفي قصصهم عبرة لأولي الألباب. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ يُوسُفَ تَقُصُّ قِصَّةَ يُوسُفَ عَلَيْهِ السَّلَامُ كَامِلَةً: رُؤْيَاهُ، وَحَسَدَ إِخْوَتِهِ، وَالْجُبَّ، وَبَيْتَ الْعَزِيزِ وَفِتْنَةَ امْرَأَتِهِ، وَالسِّجْنَ، وَتَعْبِيرَ الرُّؤَى، وَوِلَايَتَهُ خَزَائِنَ مِصْرَ، وَاجْتِمَاعَ الْأُسْرَةِ. وَتُبْرِزُ صَبْرَ يَعْقُوبَ وَيُوسُفَ، وَالْعِفَّةَ، وَالتَّوَكُّلَ، وَالْعَفْوَ، وَعَدَمَ الْيَأْسِ مِنْ رَحْمَةِ اللَّهِ، وَفِي قَصَصِهِمْ عِبْرَةٌ لِأُولِي الْأَلْبَابِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Yuusuf waxay ka sheekaynaysaa qisadii Nebi Yuusuf oo dhammaystiran: riyadiisa, xaasidnimadii walaalihiis, ceelka, gurigii Caziizka iyo fitnadii xaaskiisa, xabsiga, tafsiirka riyooyinka, maamulka kaydka Masar, iyo isu-imaatinka qoyska. Waxay muujinaysaa samirkii Yacquub iyo Yuusuf, dhawrsanaanta, tawakkulka, cafiska iyo in aan laga quusan naxariista Alle. Qisooyinkooda waxaa ku jira cibra kuwa caqliga leh. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Yuusuf waxay ka sheekaynaysaa qisadii Nabi Yuusuf oo dhammaystiran: riyadiisa, xaasidnimadii walaalihiis, ceelka, gurigii Caziizka iyo fitnadii xaaskiisa, xabsiga, tafsiirka riyooyinka, maamulka kaydka Masar, iyo isu-imaatinka qoyska. Waxay muujinaysaa samirkii Yacquub iyo Yuusuf, dhawrsanaanta, tawakkulka, cafiska iyo in aan laga quusan naxariista Alle. Qisooyinkooda waxaa ku jira cibra kuwa caqliga leh. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -59,7 +70,7 @@
     {
       "claimId": "012-c01",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -86,6 +97,17 @@
           "before": "بيّن يوسف في السجن أن ما يُعبد من دون الله أسماء لا حقيقة لها، وأن الله أمر ألا يُعبد إلا هو، وذلك الدين القيم.",
           "after": "بَيَّنَ يُوسُفُ فِي السِّجْنِ أَنَّ مَا يُعْبَدُ مِنْ دُونِ اللَّهِ أَسْمَاءٌ لَا حَقِيقَةَ لَهَا، وَأَنَّ اللَّهَ أَمَرَ أَلَّا يُعْبَدَ إِلَّا هُوَ، وَذَلِكَ الدِّينُ الْقَيِّمُ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Xabsiga dhexdiisa Yuusuf wuxuu caddeeyey in waxa kale ee la caabudo ay yihiin magacyo aan xaqiiq lahayn, iyo in Alle amray in Isaga keligiis la caabudo; taasi waa diinta toosan.",
+          "after": "Xabsiga dhexdiisa Yuusuf wuxuu caddeeyay in waxa kale ee la caabudo ay yihiin magacyo aan xaqiiq lahayn, iyo in Alle amray in Isaga keligiis la caabudo; taasi waa diinta toosan.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -93,7 +115,7 @@
     {
       "claimId": "012-c02",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -120,6 +142,17 @@
           "before": "صبر يعقوب صبرًا جميلًا بلا شكوى إلى الخلق، وأخبر أنه لا يرفع شكوى همّه الشديد وحزنه إلا إلى الله.",
           "after": "صَبَرَ يَعْقُوبُ صَبْرًا جَمِيلًا بِلَا شَكْوَى إِلَى الْخَلْقِ، وَأَخْبَرَ أَنَّهُ لَا يَرْفَعُ شَكْوَى هَمِّهِ الشَّدِيدِ وَحُزْنِهِ إِلَّا إِلَى اللَّهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Yacquub wuxuu ku samray samir qurux badan oo aan cabasho dadka loo jeedin, wuxuuna caddeeyey inuu cabashada walwalkiisa culus iyo murugadiisa u gudbinayo Alle keligiis.",
+          "after": "Yacquub wuxuu ku samray samir qurux badan oo aan cabasho dadka loo jeedin, wuxuuna caddeeyay inuu cabashada walwalkiisa culus iyo murugadiisa u gudbinayo Alle keligiis.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -161,7 +194,7 @@
     {
       "claimId": "012-c04",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -199,6 +232,17 @@
           "before": "بيّن يوسف أن من اتقى الله وصبر فإن الله لا يُبطل ثواب من أحسن.",
           "after": "بَيَّنَ يُوسُفُ أَنَّ مَنِ اتَّقَى اللَّهَ وَصَبَرَ فَإِنَّ اللَّهَ لَا يُبْطِلُ ثَوَابَ مَنْ أَحْسَنَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Yuusuf wuxuu caddeeyey in qofkii Alle ka cabsada oo samra uu ajar helayo, maxaa yeelay Alle ma khasaariyo abaalka kuwa wanaagga sameeya.",
+          "after": "Yuusuf wuxuu caddeeyay in qofkii Alle ka cabsada oo samra uu ajar helayo, maxaa yeelay Alle ma khasaariyo abaalka kuwa wanaagga sameeya.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -206,7 +250,7 @@
     {
       "claimId": "012-c05",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -233,6 +277,17 @@
           "before": "قال يوسف لإخوته: لا لوم عليكم ولا عتاب في هذا اليوم، ودعا الله أن يغفر لهم، فهو أعظم من يرحم.",
           "after": "قَالَ يُوسُفُ لِإِخْوَتِهِ: لَا لَوْمَ عَلَيْكُمْ وَلَا عِتَابَ فِي هَذَا الْيَوْمِ، وَدَعَا اللَّهَ أَنْ يَغْفِرَ لَهُمْ، فَهُوَ أَعْظَمُ مَنْ يَرْحَمُ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Cafiska kuwa ku dulmiyey",
+          "after": "Cafiska kuwa ku dulmiyay",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

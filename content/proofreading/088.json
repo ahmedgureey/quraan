@@ -14,7 +14,7 @@
     {
       "claimId": "088-overview",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -30,6 +30,17 @@
           "before": "سورة الغاشية سورة مكية. تصف يوم القيامة ووجوه أهل العذاب ووجوه أهل النعيم، وتدعو إلى التأمل في الإبل والسماء والجبال والأرض، وتأمر النبي ﷺ بالتذكير وأنه ليس مسيطرًا عليهم، وأن من تولى وكفر فله العذاب الأكبر. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ الْغَاشِيَةِ سُورَةٌ مَكِّيَّةٌ. تَصِفُ يَوْمَ الْقِيَامَةِ وَوُجُوهَ أَهْلِ الْعَذَابِ وَوُجُوهَ أَهْلِ النَّعِيمِ، وَتَدْعُو إِلَى التَّأَمُّلِ فِي الْإِبِلِ وَالسَّمَاءِ وَالْجِبَالِ وَالْأَرْضِ، وَتَأْمُرُ النَّبِيَّ ﷺ بِالتَّذْكِيرِ وَأَنَّهُ لَيْسَ مُسَيْطِرًا عَلَيْهِمْ، وَأَنَّ مَنْ تَوَلَّى وَكَفَرَ فَلَهُ الْعَذَابُ الْأَكْبَرُ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Ghaashiyah waa suurad Makki ah. Waxay sharraxaysaa Maalinta Qiyaamaha, wejiyada cadaabka ku jira iyo wejiyada nimcada ku jira. Waxay dadka ugu baaqaysaa inay ka fiirsadaan geela, samada, buuraha iyo dhulka. Waxay Nebiga ﷺ faraysaa inuu waaniyo, iyadoo aanu ahayn mid ku khasba, waxayna sheegaysaa in kan ka jeesta oo gaaloobo uu u sugan yahay cadaabka ugu weyn. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Ghaashiyah waa suurad Makki ah. Waxay sharraxaysaa Maalinta Qiyaamaha, wejiyada cadaabka ku jira iyo wejiyada nimcada ku jira. Waxay dadka ugu baaqaysaa inay ka fiirsadaan geela, samada, buuraha iyo dhulka. Waxay Nabiga ﷺ faraysaa inuu waaniyo, iyadoo aanu ahayn mid ku khasba, waxayna sheegaysaa in kan ka jeesta oo gaaloobo uu u sugan yahay cadaabka ugu weyn. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -86,6 +97,17 @@
           "before": "دُعي الناس إلى التأمل في الإبل كيف خلقها الله وسخرها، والسماء كيف رفعها، والجبال كيف نصبها وثبت بها الأرض، والأرض كيف بسطها، وقال السعدي: حثّ للمكذبين ولغيرهم أن يتفكروا في مخلوقات الله الدالة على توحيده.",
           "after": "دُعِيَ النَّاسُ إِلَى التَّأَمُّلِ فِي الْإِبِلِ كَيْفَ خَلَقَهَا اللَّهُ وَسَخَّرَهَا، وَالسَّمَاءِ كَيْفَ رَفَعَهَا، وَالْجِبَالِ كَيْفَ نَصَبَهَا وَثَبَّتَ بِهَا الْأَرْضَ، وَالْأَرْضِ كَيْفَ بَسَطَهَا، وَقَالَ السَّعْدِيُّ: حَثٌّ لِلْمُكَذِّبِينَ وَلِغَيْرِهِمْ أَنْ يَتَفَكَّرُوا فِي مَخْلُوقَاتِ اللَّهِ الدَّالَّةِ عَلَى تَوْحِيدِهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa lagu baaqay inay ka fiirsadaan sida Alle u abuuray geela oo uu bini-aadamka ugu sakhiray, samada sida uu kor ugu qaaday, buuraha sida uu dhulka ugu xasiliyey, iyo dhulka sida uu u fidiyey. Al-Sacdi: waa dhiirri gelin loo jeediyey beeniyeyaasha iyo dadka kale inay ka fikiraan abuurka Alle ee tilmaamaya tawxiidkiisa.",
+          "after": "Dadka waxaa lagu baaqay inay ka fiirsadaan sida Alle u abuuray geela oo uu bini-aadamka ugu sakhiray, samada sida uu kor ugu qaaday, buuraha sida uu dhulka ugu xasiliyay, iyo dhulka sida uu u fidiyay. Al-Sacdi: waa dhiirri gelin loo jeediyay beeniyeyaasha iyo dadka kale inay ka fikiraan abuurka Alle ee tilmaamaya tawxiidkiisa.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -155,6 +177,17 @@
           "before": "أُمر النبي ﷺ بالتذكير، فهو مذكّر وليس مسلطًا يُكره الناس على الإيمان، وتوفيقهم بيد الله وحده، وقال السعدي: إذا قمت بما عليك فلا لوم عليك بعد ذلك.",
           "after": "أُمِرَ النَّبِيُّ ﷺ بِالتَّذْكِيرِ، فَهُوَ مُذَكِّرٌ وَلَيْسَ مُسَلَّطًا يُكْرِهُ النَّاسَ عَلَى الْإِيمَانِ، وَتَوْفِيقُهُمْ بِيَدِ اللَّهِ وَحْدَهُ، وَقَالَ السَّعْدِيُّ: إِذَا قُمْتَ بِمَا عَلَيْكَ فَلَا لَوْمَ عَلَيْكَ بَعْدَ ذَلِكَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu waaniyo; isagu waa xusuusiye keliya, kuma khasbo iimaanka, hanuunkuna wuxuu ku jiraa gacanta Alle keligiis. Al-Sacdi: haddii uu guto waxa ku waajib ah, eed kuma jirto.",
+          "after": "Nabiga ﷺ waxaa la faray inuu waaniyo; isagu waa xusuusiye keliya, kuma khasbo iimaanka, hanuunkuna wuxuu ku jiraa gacanta Alle keligiis. Al-Sacdi: haddii uu guto waxa ku waajib ah, eed kuma jirto.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

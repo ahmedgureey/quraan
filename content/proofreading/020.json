@@ -14,7 +14,7 @@
     {
       "claimId": "020-overview",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -30,6 +30,17 @@
           "before": "سورة طه سورة مكية. تبيّن أن القرآن لم ينزل لشقاء النبي ﷺ بل تذكرة لمن يخشى، وتقص خبر موسى مفصّلًا: النداء بطوى، والإرسال إلى فرعون، وإيمان السحرة، وفتنة العجل، وتذكر قصة آدم وإبليس، وتُختم بالأمر بالصبر والصلاة. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ طه سُورَةٌ مَكِّيَّةٌ. تُبَيِّنُ أَنَّ الْقُرْآنَ لَمْ يَنْزِلْ لِشَقَاءِ النَّبِيِّ ﷺ بَلْ تَذْكِرَةً لِمَنْ يَخْشَى، وَتَقُصُّ خَبَرَ مُوسَى مُفَصَّلًا: النِّدَاءَ بِطُوًى، وَالْإِرْسَالَ إِلَى فِرْعَوْنَ، وَإِيمَانَ السَّحَرَةِ، وَفِتْنَةَ الْعِجْلِ، وَتَذْكُرُ قِصَّةَ آدَمَ وَإِبْلِيسَ، وَتُخْتَمُ بِالْأَمْرِ بِالصَّبْرِ وَالصَّلَاةِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Daahaa waa suurad Makki ah. Waxay sheegaysaa in Qur'aanka aan loo soo dejin si Nebiga ﷺ loo dhibo, ee uu xusuusin u yahay kuwa Alle ka cabsada. Waxay si faahfaahsan uga sheekaynaysaa Muuse: wacyigii Duwaa, u dirista Fircoon, saaxiriintii rumeeyey, iyo fitnadii weylka. Waxay xusaysaa qisada Aadam iyo Ibliis, waxayna ku dhammaanaysaa amarka samirka iyo salaadda. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Daahaa waa suurad Makki ah. Waxay sheegaysaa in Qur'aanka aan loo soo dejin si Nabiga ﷺ loo dhibo, ee uu xusuusin u yahay kuwa Alle ka cabsada. Waxay si faahfaahsan uga sheekaynaysaa Muuse: wacyigii Duwaa, u dirista Fircoon, saaxiriintii rumeeyay, iyo fitnadii weylka. Waxay xusaysaa qisada Aadam iyo Ibliis, waxayna ku dhammaanaysaa amarka samirka iyo salaadda. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -116,7 +127,7 @@
     {
       "claimId": "020-c03",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -154,6 +165,17 @@
           "before": "نُهي النبي ﷺ عن العجلة بالقرآن قبل أن يكتمل نزول الوحي عليه، وأُمر أن يسأل ربه أن يزيده علمًا.",
           "after": "نُهِيَ النَّبِيُّ ﷺ عَنِ الْعَجَلَةِ بِالْقُرْآنِ قَبْلَ أَنْ يَكْتَمِلَ نُزُولُ الْوَحْيِ عَلَيْهِ، وَأُمِرَ أَنْ يَسْأَلَ رَبَّهُ أَنْ يَزِيدَهُ عِلْمًا.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa loo diiday inuu ku degdego Qur'aanka ka hor inta aan waxyigiisu dhammaan, waxaana la faray inuu Rabbigiis weydiisto inuu cilmi u kordhiyo.",
+          "after": "Nabiga ﷺ waxaa loo diiday inuu ku degdego Qur'aanka ka hor inta aan waxyigiisu dhammaan, waxaana la faray inuu Rabbigiis weydiisto inuu cilmi u kordhiyo.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -161,7 +183,7 @@
     {
       "claimId": "020-c04",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -199,6 +221,17 @@
           "before": "أُمر النبي ﷺ بالصبر على ما يقوله المكذبون، وأن يسبّح ربه حامدًا له قبل شروق الشمس وقبل مغيبها وفي ساعات الليل، وفسّره المختصر والميسر بالصلوات.",
           "after": "أُمِرَ النَّبِيُّ ﷺ بِالصَّبْرِ عَلَى مَا يَقُولُهُ الْمُكَذِّبُونَ، وَأَنْ يُسَبِّحَ رَبَّهُ حَامِدًا لَهُ قَبْلَ شُرُوقِ الشَّمْسِ وَقَبْلَ مَغِيبِهَا وَفِي سَاعَاتِ اللَّيْلِ، وَفَسَّرَهُ الْمُخْتَصَرُ وَالْمُيَسَّرُ بِالصَّلَوَاتِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu ku samro hadalka beeniyayaasha, uuna Rabbigiis ku tasbiixsado mahaddiisa — ka hor qorrax-soo-baxa iyo ka hor qorrax-dhaca iyo saacadaha habeenka; al-Mukhtasar iyo al-Muyassar waxay ku fasireen salaadaha.",
+          "after": "Nabiga ﷺ waxaa la faray inuu ku samro hadalka beeniyayaasha, uuna Rabbigiis ku tasbiixsado mahaddiisa — ka hor qorrax-soo-baxa iyo ka hor qorrax-dhaca iyo saacadaha habeenka; al-Mukhtasar iyo al-Muyassar waxay ku fasireen salaadaha.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -206,7 +239,7 @@
     {
       "claimId": "020-c05",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -244,6 +277,17 @@
           "before": "أُمر النبي ﷺ أن يأمر أهله بأداء الصلاة وأن يصبر على المداومة عليها، والعاقبة الحسنة لأهل التقوى.",
           "after": "أُمِرَ النَّبِيُّ ﷺ أَنْ يَأْمُرَ أَهْلَهُ بِأَدَاءِ الصَّلَاةِ وَأَنْ يَصْبِرَ عَلَى الْمُدَاوَمَةِ عَلَيْهَا، وَالْعَاقِبَةُ الْحَسَنَةُ لِأَهْلِ التَّقْوَى.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa la faray inuu qoyskiisa ku amro salaadda, isaguna ku samro oogiddeeda; cidda taqwada leh ayaa cidhib wanaagsan leh.",
+          "after": "Nabiga ﷺ waxaa la faray inuu qoyskiisa ku amro salaadda, isaguna ku samro oogiddeeda; cidda taqwada leh ayaa cirib wanaagsan leh.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -251,7 +295,7 @@
     {
       "claimId": "020-p01",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -301,6 +345,28 @@
           "before": "طُلب من بني إسرائيل أن يأكلوا من الطيب الذي رزقهم الله ولا يتجاوزوا فيه الحد، وإلا نزل بهم غضب الله، ومن نزل به غضبه فقد هلك.",
           "after": "طُلِبَ مِنْ بَنِي إِسْرَائِيلَ أَنْ يَأْكُلُوا مِنَ الطَّيِّبِ الَّذِي رَزَقَهُمُ اللَّهُ وَلَا يَتَجَاوَزُوا فِيهِ الْحَدَّ، وَإِلَّا نَزَلَ بِهِمْ غَضَبُ اللَّهِ، وَمَنْ نَزَلَ بِهِ غَضَبُهُ فَقَدْ هَلَكَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Digniin: xadgudubka nicmada",
+          "after": "Digniin: xadgudubka nimcada",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Banii Israa'iil waxaa loo sheegay inay cunaan waxa wanaagsan ee loo bixiyey hana ku xadgudbin — haddii kale cadhada Alle ayaa ku dhacaysa, qofkii ay ku dhacdana wuu halaagmay.",
+          "after": "Banii Israa'iil waxaa loo sheegay inay cunaan waxa wanaagsan ee loo bixiyay hana ku xadgudbin — haddii kale carada Alle ayaa ku dhacaysa, qofkii ay ku dhacdana wuu halaagmay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -308,7 +374,7 @@
     {
       "claimId": "020-p02",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -346,6 +412,17 @@
           "before": "من أعرض عن ذكر الله (أي كتابه) عاش عيشة ضيقة، ويُبعث يوم القيامة فاقدًا بصره.",
           "after": "مَنْ أَعْرَضَ عَنْ ذِكْرِ اللَّهِ (أَيْ كِتَابِهِ) عَاشَ عِيشَةً ضَيِّقَةً، وَيُبْعَثُ يَوْمَ الْقِيَامَةِ فَاقِدًا بَصَرَهُ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Qofkii ka jeesta xusidda Alle — Kitaabkiisa — wuxuu yeelanayaa nolol cidhiidhi ah, Maalinta Qiyaamahana isagoo indha la' ayaa la soo kicinayaa.",
+          "after": "Qofkii ka jeesta xusidda Alle — Kitaabkiisa — wuxuu yeelanayaa nolol ciriiri ah, Maalinta Qiyaamahana isagoo indha la' ayaa la soo kicinayaa.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -353,7 +430,7 @@
     {
       "claimId": "020-p03",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -402,6 +479,28 @@
           "before": "نُهي النبي ﷺ أن يتطلع بعينيه إلى ما أُعطيه بعض المكذبين من بهجة الحياة الدنيا وزينتها اختبارًا لهم، فما عند ربه من رزق أفضل وأدوم.",
           "after": "نُهِيَ النَّبِيُّ ﷺ أَنْ يَتَطَلَّعَ بِعَيْنَيْهِ إِلَى مَا أُعْطِيَهُ بَعْضُ الْمُكَذِّبِينَ مِنْ بَهْجَةِ الْحَيَاةِ الدُّنْيَا وَزِينَتِهَا اخْتِبَارًا لَهُمْ، فَمَا عِنْدَ رَبِّهِ مِنْ رِزْقٍ أَفْضَلُ وَأَدْوَمُ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Ha u hilowin raaxada adduunka ee la siiyey beeniyayaasha",
+          "after": "Ha u hilowin raaxada adduunka ee la siiyay beeniyayaasha",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Nebiga ﷺ waxaa loo diiday inuu indhihiisa u fidiyo raaxada adduunka ee kooxo ka mid ah beeniyayaasha la siiyey si loo imtixaamo; risiqa Rabbigiisa ayaa ka khayr badan oo hadha.",
+          "after": "Nabiga ﷺ waxaa loo diiday inuu indhihiisa u fidiyo raaxada adduunka ee kooxo ka mid ah beeniyayaasha la siiyay si loo imtixaamo; risiqa Rabbigiisa ayaa ka khayr badan oo hara.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

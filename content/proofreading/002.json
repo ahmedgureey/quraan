@@ -70,7 +70,7 @@
     {
       "claimId": "002-c01",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -97,6 +97,17 @@
           "before": "ينادي الله الناس جميعًا أن يعبدوه وحده، لأنه خلقهم وخلق من قبلهم، رجاء أن يتقوا عذابه بامتثال أوامره واجتناب نواهيه.",
           "after": "يُنَادِي اللَّهُ النَّاسَ جَمِيعًا أَنْ يَعْبُدُوهُ وَحْدَهُ، لِأَنَّهُ خَلَقَهُمْ وَخَلَقَ مَنْ قَبْلَهُمْ، رَجَاءَ أَنْ يَتَّقُوا عَذَابَهُ بِامْتِثَالِ أَوَامِرِهِ وَاجْتِنَابِ نَوَاهِيهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu dadka oo dhan ugu yeerayaa inay Isaga keligiis caabudaan, maxaa yeelay Isaga ayaa abuuray iyaga iyo kuwii ka horreeyey, si ay naftooda uga ilaaliyaan ciqaabtiisa iyagoo fulinaya amarradiisa kana fogaanaya waxa uu reebay.",
+          "after": "Alle wuxuu dadka oo dhan ugu yeerayaa inay Isaga keligiis caabudaan, maxaa yeelay Isaga ayaa abuuray iyaga iyo kuwii ka horreeyay, si ay naftooda uga ilaaliyaan ciqaabtiisa iyagoo fulinaya amarradiisa kana fogaanaya waxa uu reebay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -176,6 +187,28 @@
           "before": "أُمر المؤمنون أن يعلنوا إيمانهم بالله وبالقرآن وبما أُنزل على إبراهيم وموسى وعيسى وسائر الأنبياء، لا يفرّقون بين أحد منهم، وأن يكونوا منقادين لله وحده.",
           "after": "أُمِرَ الْمُؤْمِنُونَ أَنْ يُعْلِنُوا إِيمَانَهُمْ بِاللَّهِ وَبِالْقُرْآنِ وَبِمَا أُنْزِلَ عَلَى إِبْرَاهِيمَ وَمُوسَى وَعِيسَى وَسَائِرِ الْأَنْبِيَاءِ، لَا يُفَرِّقُونَ بَيْنَ أَحَدٍ مِنْهُمْ، وَأَنْ يَكُونُوا مُنْقَادِينَ لِلَّهِ وَحْدَهُ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Rumaynta nebiyada oo dhan iyo waxa loo soo dejiyey",
+          "after": "Rumaynta nabiyada oo dhan iyo waxa loo soo dejiyay",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa la faray inay caddeeyaan inay rumaysan yihiin Alle, Qur'aanka iyo waxa loo soo dejiyey Ibraahiim, Muuse, Ciise iyo nebiyada kale oo dhan, iyagoon kala soocin midkoodna, oo ay Alle keligiis u hoggaansamaan.",
+          "after": "Mu'miniinta waxaa la faray inay caddeeyaan inay rumaysan yihiin Alle, Qur'aanka iyo waxa loo soo dejiyay Ibraahiim, Muuse, Ciise iyo nabiyada kale oo dhan, iyagoon kala soocin midkoodna, oo ay Alle keligiis u hoggaansamaan.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -233,6 +266,17 @@
           "before": "أمر الله المؤمنين بذكره بقلوبهم وجوارحهم، ووعدهم أن يذكرهم، وأمرهم بشكر نعمه قولًا وعملًا، ونهاهم عن جحودها أو استعمالها فيما حرّم.",
           "after": "أَمَرَ اللَّهُ الْمُؤْمِنِينَ بِذِكْرِهِ بِقُلُوبِهِمْ وَجَوَارِحِهِمْ، وَوَعَدَهُمْ أَنْ يَذْكُرَهُمْ، وَأَمَرَهُمْ بِشُكْرِ نِعَمِهِ قَوْلًا وَعَمَلًا، وَنَهَاهُمْ عَنْ جُحُودِهَا أَوِ اسْتِعْمَالِهَا فِيمَا حَرَّمَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu mu'miniinta faray inay Isaga ku xusaan qalbiyadooda iyo xubnahooda, wuxuuna u ballanqaaday inuu iyaga xusi doono, wuxuuna faray inay hadal iyo ficil ugu mahadnaqaan nicmooyinkiisa, wuxuuna ka reebay inay dafiraan ama u isticmaalaan waxa uu xarrimay.",
+          "after": "Alle wuxuu mu'miniinta faray inay Isaga ku xusaan qalbiyadooda iyo xubnahooda, wuxuuna u ballanqaaday inuu iyaga xusi doono, wuxuuna faray inay hadal iyo ficil ugu mahadnaqaan nimcooyinkiisa, wuxuuna ka reebay inay dafiraan ama u isticmaalaan waxa uu xarrimay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -274,7 +318,7 @@
     {
       "claimId": "002-c06",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -301,6 +345,17 @@
           "before": "فرض الله الصيام على المؤمنين كما فرضه على من قبلهم ليتقوه، وأوجب صيام رمضان على المقيم الصحيح، ورخّص للمريض الذي يشق عليه الصوم وللمسافر في الفطر مع قضاء الأيام، فالله يريد بعباده اليسر.",
           "after": "فَرَضَ اللَّهُ الصِّيَامَ عَلَى الْمُؤْمِنِينَ كَمَا فَرَضَهُ عَلَى مَنْ قَبْلَهُمْ لِيَتَّقُوهُ، وَأَوْجَبَ صِيَامَ رَمَضَانَ عَلَى الْمُقِيمِ الصَّحِيحِ، وَرَخَّصَ لِلْمَرِيضِ الَّذِي يَشُقُّ عَلَيْهِ الصَّوْمُ وَلِلْمُسَافِرِ فِي الْفِطْرِ مَعَ قَضَاءِ الْأَيَّامِ، فَاللَّهُ يُرِيدُ بِعِبَادِهِ الْيُسْرَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu mu'miniinta ku waajibiyey soonka sidii loogu waajibiyey kuwii ka horreeyey, si ay Alle uga cabsadaan. Soonka Ramadaan waa waajib qofka deggan ee caafimaadka qaba; bukaanka uu soonku ku adag yahay iyo musaafurku way afuri karaan, maalmahaasna mar kale ayay soomaan. Alle wuxuu addoomihiisa u doonayaa fudayd.",
+          "after": "Alle wuxuu mu'miniinta ku waajibiyay soonka sidii loogu waajibiyay kuwii ka horreeyay, si ay Alle uga cabsadaan. Soonka Ramadaan waa waajib qofka deggan ee caafimaadka qaba; bukaanka uu soonku ku adag yahay iyo musaafurku way afuri karaan, maalmahaasna mar kale ayay soomaan. Alle wuxuu addoomihiisa u doonayaa fudayd.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -376,7 +431,7 @@
     {
       "claimId": "002-c09",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -414,6 +469,17 @@
           "before": "أمر الله المؤمنين أن ينفقوا مما رزقهم من المال الحلال الطيب قبل يوم القيامة الذي لا تجارة فيه ولا صداقة تنفع، وأن يقصدوا الطيب لا الرديء.",
           "after": "أَمَرَ اللَّهُ الْمُؤْمِنِينَ أَنْ يُنْفِقُوا مِمَّا رَزَقَهُمْ مِنَ الْمَالِ الْحَلَالِ الطَّيِّبِ قَبْلَ يَوْمِ الْقِيَامَةِ الَّذِي لَا تِجَارَةَ فِيهِ وَلَا صَدَاقَةَ تَنْفَعُ، وَأَنْ يَقْصِدُوا الطَّيِّبَ لَا الرَّدِيءَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu mu'miniinta faray inay wax ka bixiyaan xoolaha xalaasha ah ee wanaagsan ee uu siiyey, ka hor Maalinta Qiyaamaha oo aan lahayn ganacsi iyo saaxiibtinimo wax tarta, iyo inay bixiyaan kan wanaagsan ee aanay bixin kan xun.",
+          "after": "Alle wuxuu mu'miniinta faray inay wax ka bixiyaan xoolaha xalaasha ah ee wanaagsan ee uu siiyay, ka hor Maalinta Qiyaamaha oo aan lahayn ganacsi iyo saaxiibtinimo wax tarta, iyo inay bixiyaan kan wanaagsan ee aanay bixin kan xun.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -574,7 +640,7 @@
     {
       "claimId": "002-p03",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -613,6 +679,28 @@
           "before": "توعّدت السورة الذين يُخفون البينات والهدى التي أنزلها الله بعد أن بيّنها للناس بالطرد من رحمته، إلا من تاب وأصلح وبيّن ما كتمه، فإن الله يتوب عليه.",
           "after": "تَوَعَّدَتِ السُّورَةُ الَّذِينَ يُخْفُونَ الْبَيِّنَاتِ وَالْهُدَى الَّتِي أَنْزَلَهَا اللَّهُ بَعْدَ أَنْ بَيَّنَهَا لِلنَّاسِ بِالطَّرْدِ مِنْ رَحْمَتِهِ، إِلَّا مَنْ تَابَ وَأَصْلَحَ وَبَيَّنَ مَا كَتَمَهُ، فَإِنَّ اللَّهَ يَتُوبُ عَلَيْهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Digniin ka dhan ah qarinta waxa Alle soo dejiyey",
+          "after": "Digniin ka dhan ah qarinta waxa Alle soo dejiyay",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuraddu waxay ugu goodisay kuwa qariya caddaymaha iyo hanuunka Alle soo dejiyey, kadib markii uu dadka u caddeeyey, in laga fogeeyo naxariistiisa — marka laga reebo kuwa toobad keena, wax hagaajiya oo caddeeya waxay qarin jireen; Alle toobaddooda wuu aqbalaa.",
+          "after": "Suuraddu waxay ugu goodisay kuwa qariya caddaymaha iyo hanuunka Alle soo dejiyay, kadib markii uu dadka u caddeeyay, in laga fogeeyo naxariistiisa — marka laga reebo kuwa toobad keena, wax hagaajiya oo caddeeya waxay qarin jireen; Alle toobaddooda wuu aqbalaa.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -760,6 +848,17 @@
           "before": "نهى الله الأزواج أن يراجعوا زوجاتهم بعد الطلاق بقصد الإضرار بهن والاعتداء على حقوقهن، كما كان يُفعل في الجاهلية، ومن صنع ذلك كان هو الظالم لنفسه.",
           "after": "نَهَى اللَّهُ الْأَزْوَاجَ أَنْ يُرَاجِعُوا زَوْجَاتِهِمْ بَعْدَ الطَّلَاقِ بِقَصْدِ الْإِضْرَارِ بِهِنَّ وَالِاعْتِدَاءِ عَلَى حُقُوقِهِنَّ، كَمَا كَانَ يُفْعَلُ فِي الْجَاهِلِيَّةِ، وَمَنْ صَنَعَ ذَلِكَ كَانَ هُوَ الظَّالِمَ لِنَفْسِهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu ragga ka reebay inay xaasaskooda furriinka kadib dib ugu celiyaan iyagoo ula jeeda inay dhibaateeyaan oo xuquuqdooda ku xadgudbaan, sidii xilligii jaahiliyadda la samayn jiray. Kii sidaas sameeya naftiisa ayuu dulmiyey.",
+          "after": "Alle wuxuu ragga ka reebay inay xaasaskooda furriinka kadib dib ugu celiyaan iyagoo ula jeeda inay dhibaateeyaan oo xuquuqdooda ku xadgudbaan, sidii xilligii jaahiliyadda la samayn jiray. Kii sidaas sameeya naftiisa ayuu dulmiyay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -806,6 +905,17 @@
           "before": "نهى الله المؤمنين أن يُبطلوا ثواب صدقاتهم بالمنّ على من أعطوه أو إيذائه، فذلك يشبه حال من ينفق رياءً فيذهب ثواب عمله.",
           "after": "نَهَى اللَّهُ الْمُؤْمِنِينَ أَنْ يُبْطِلُوا ثَوَابَ صَدَقَاتِهِمْ بِالْمَنِّ عَلَى مَنْ أَعْطَوْهُ أَوْ إِيذَائِهِ، فَذَلِكَ يُشْبِهُ حَالَ مَنْ يُنْفِقُ رِيَاءً فَيَذْهَبُ ثَوَابُ عَمَلِهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu mu'miniinta ka reebay inay abaalka sadaqadooda ku baabi'iyaan ku-xusuusinta qofka la siiyey wanaagga ay u galeen ama dhibaateyntiisa; taasi waxay u eg tahay qofka wax u bixiya in dadku arkaan, kaas oo abaalkiisu lumo.",
+          "after": "Alle wuxuu mu'miniinta ka reebay inay abaalka sadaqadooda ku baabi'iyaan ku-xusuusinta qofka la siiyay wanaagga ay u galeen ama dhibaateyntiisa; taasi waxay u eg tahay qofka wax u bixiya in dadku arkaan, kaas oo abaalkiisu lumo.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -813,7 +923,7 @@
     {
       "claimId": "002-p09",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -862,6 +972,17 @@
           "before": "جعل الله البيع حلالًا والربا حرامًا، وأمر المؤمنين بترك ما بقي لهم منه، فمن تاب فله رأس ماله لا يَظلم ولا يُظلم، ومن أصرّ فقد توعّده الله بحرب منه ومن رسوله.",
           "after": "جَعَلَ اللَّهُ الْبَيْعَ حَلَالًا وَالرِّبَا حَرَامًا، وَأَمَرَ الْمُؤْمِنِينَ بِتَرْكِ مَا بَقِيَ لَهُمْ مِنْهُ، فَمَنْ تَابَ فَلَهُ رَأْسُ مَالِهِ لَا يَظْلِمُ وَلَا يُظْلَمُ، وَمَنْ أَصَرَّ فَقَدْ تَوَعَّدَهُ اللَّهُ بِحَرْبٍ مِنْهُ وَمِنْ رَسُولِهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu xalaaleeyey ganacsiga, ribadana wuu xarrimay, wuxuuna mu'miniinta faray inay ka tagaan ribada weli loogu hadhay. Qofkii toobad keena raasumaalkiisa ayuu leeyahay, isagoon dulmiyin lana dulmiyin; kii ku adkaysta waxaa loogu goodiyey dagaal xagga Alle iyo Rasuulkiisa ka yimaada.",
+          "after": "Alle wuxuu xalaaleeyay ganacsiga, ribadana wuu xarrimay, wuxuuna mu'miniinta faray inay ka tagaan ribada weli loogu haray. Qofkii toobad keena raasumaalkiisa ayuu leeyahay, isagoon dulmiyin lana dulmiyin; kii ku adkaysta waxaa loogu goodiyay dagaal xagga Alle iyo Rasuulkiisa ka yimaada.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

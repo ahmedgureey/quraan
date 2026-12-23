@@ -14,7 +14,7 @@
     {
       "claimId": "066-overview",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -41,6 +41,17 @@
           "before": "سورة التحريم سورة مدنية. تبدأ بحادثة في بيت النبي ﷺ تختلف التفاسير في تفصيلها، وتبين أن الله شرع تحلة الأيمان، وتأمر المؤمنين بوقاية أنفسهم وأهليهم من النار وبالتوبة النصوح، وتختم بأمثلة: امرأتي نوح ولوط، وامرأة فرعون، ومريم. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ التَّحْرِيمِ سُورَةٌ مَدَنِيَّةٌ. تَبْدَأُ بِحَادِثَةٍ فِي بَيْتِ النَّبِيِّ ﷺ تَخْتَلِفُ التَّفَاسِيرُ فِي تَفْصِيلِهَا، وَتُبَيِّنُ أَنَّ اللَّهَ شَرَعَ تَحِلَّةَ الْأَيْمَانِ، وَتَأْمُرُ الْمُؤْمِنِينَ بِوِقَايَةِ أَنْفُسِهِمْ وَأَهْلِيهِمْ مِنَ النَّارِ وَبِالتَّوْبَةِ النَّصُوحِ، وَتُخْتَمُ بِأَمْثِلَةٍ: امْرَأَتَيْ نُوحٍ وَلُوطٍ، وَامْرَأَةِ فِرْعَوْنَ، وَمَرْيَمَ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda At-Taxriim waa suurad Madani ah. Waxay ku bilaabanaysaa dhacdo ku saabsan reerka Nebiga ﷺ, oo ay tafsiirradu ku kala duwan yihiin faahfaahinteeda, iyo in Alle sharciyey kafaaradda dhaarta. Waxay mu'miniinta faraysaa inay naftooda iyo qoysaskooda ka ilaaliyaan Naarta, oo ay toobad daacad ah keenaan. Waxay ku dhammaanaysaa tusaalooyin: haweenkii Nuux iyo Luud, haweeneydii Fircoon iyo Maryan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda At-Taxriim waa suurad Madani ah. Waxay ku bilaabanaysaa dhacdo ku saabsan reerka Nabiga ﷺ, oo ay tafsiirradu ku kala duwan yihiin faahfaahinteeda, iyo in Alle sharciyay kafaaradda dhaarta. Waxay mu'miniinta faraysaa inay naftooda iyo qoysaskooda ka ilaaliyaan Naarta, oo ay toobad daacad ah keenaan. Waxay ku dhammaanaysaa tusaalooyin: haweenkii Nuux iyo Luud, haweeneydii Fircoon iyo Maryan. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ]
     },
@@ -258,6 +269,17 @@
           "before": "ضرب الله مثلًا للمؤمنين امرأة فرعون التي سألت بيتًا في الجنة والنجاة من فرعون وعمله، ومريم التي حفظت عفتها وآمنت بكلمات ربها وكانت مطيعة لربها. وقال المختصر والميسر: صلتهم بالكافرين لا تضرهم ما داموا مستقيمين.",
           "after": "ضَرَبَ اللَّهُ مَثَلًا لِلْمُؤْمِنِينَ امْرَأَةَ فِرْعَوْنَ الَّتِي سَأَلَتْ بَيْتًا فِي الْجَنَّةِ وَالنَّجَاةَ مِنْ فِرْعَوْنَ وَعَمَلِهِ، وَمَرْيَمَ الَّتِي حَفِظَتْ عِفَّتَهَا وَآمَنَتْ بِكَلِمَاتِ رَبِّهَا وَكَانَتْ مُطِيعَةً لِرَبِّهَا. وَقَالَ الْمُخْتَصَرُ وَالْمُيَسَّرُ: صِلَتُهُمْ بِالْكَافِرِينَ لَا تَضُرُّهُمْ مَا دَامُوا مُسْتَقِيمِينَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu mu'miniinta tusaale ugu soo qaatay haweeneydii Fircoon, oo weydiisatay guri Jannada ah iyo inay ka badbaado Fircoon iyo camalkiisa, iyo Maryan oo xifdisay sharafteeda, rumaysay ereyada Rabbigeed, adeecdayna. Al-Mukhtasar iyo al-Muyassar: xidhiidhka ay gaalada la lahaayeen waxba uma dhimin inta ay toosnaayeen.",
+          "after": "Alle wuxuu mu'miniinta tusaale ugu soo qaatay haweeneydii Fircoon, oo weydiisatay guri Jannada ah iyo inay ka badbaado Fircoon iyo camalkiisa, iyo Maryan oo xifdisay sharafteeda, rumaysay ereyada Rabbigeed, adeecdayna. Al-Mukhtasar iyo al-Muyassar: xiriirka ay gaalada la lahaayeen waxba uma dhimin inta ay toosnaayeen.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ]
     },
@@ -313,6 +335,17 @@
           "before": "كانت امرأتا نوح ولوط تحت عبدين صالحين فخانتاهما في الدين، فلم تنفعهما تلك الصلة، وقال السعدي: اتصال الكافر بالمؤمن لا يفيده شيئًا.",
           "after": "كَانَتِ امْرَأَتَا نُوحٍ وَلُوطٍ تَحْتَ عَبْدَيْنِ صَالِحَيْنِ فَخَانَتَاهُمَا فِي الدِّينِ، فَلَمْ تَنْفَعْهُمَا تِلْكَ الصِّلَةُ، وَقَالَ السَّعْدِيُّ: اتِّصَالُ الْكَافِرِ بِالْمُؤْمِنِ لَا يُفِيدُهُ شَيْئًا.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Haweenkii Nuux iyo Luud waxay ahaayeen xaasaska laba addoon oo wanaagsan, laakiin diinta ayay ku khiyaameen, xidhiidhkaasina waxba uma tarin. Al-Sacdi: xidhiidhka gaalka iyo mu'minku gaalka waxba uma taro.",
+          "after": "Haweenkii Nuux iyo Luud waxay ahaayeen xaasaska laba addoon oo wanaagsan, laakiin diinta ayay ku khiyaameen, xiriirkaasina waxba uma tarin. Al-Sacdi: xiriirka gaalka iyo mu'minku gaalka waxba uma taro.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ]
     }

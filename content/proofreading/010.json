@@ -185,7 +185,7 @@
     {
       "claimId": "010-c04",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -212,6 +212,17 @@
           "before": "أولياء الله لا يلحقهم خوف ولا حزن، وهم الذين صدّقوا واتقوا الله بامتثال أوامره واجتناب نواهيه.",
           "after": "أَوْلِيَاءُ اللَّهِ لَا يَلْحَقُهُمْ خَوْفٌ وَلَا حُزْنٌ، وَهُمُ الَّذِينَ صَدَّقُوا وَاتَّقَوُا اللَّهَ بِامْتِثَالِ أَوَامِرِهِ وَاجْتِنَابِ نَوَاهِيهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Awliyada Alle cabsi iyo murugo midna ma qabaan; waa kuwa rumeeyey oo Alle ka cabsada iyagoo fulinaya amarradiisa kana fogaanaya waxa uu reebay.",
+          "after": "Awliyada Alle cabsi iyo murugo midna ma qabaan; waa kuwa rumeeyay oo Alle ka cabsada iyagoo fulinaya amarradiisa kana fogaanaya waxa uu reebay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

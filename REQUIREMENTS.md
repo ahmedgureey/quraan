@@ -100,7 +100,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 ### 4.6 About
 - **FR-A1** Shows the app's purpose and how to use it.
 - **FR-A2** Lists the Tafsir sources used, with editions.
-- **FR-A3** States the content review policy and a religious disclaimer: "a summary aid, not a substitute for the Quran, full Tafsir, or scholars."
+- **FR-A3** States a religious disclaimer (the content review policy was removed at the owner's request on 2026-12-23): "a summary aid, not a substitute for the Quran, full Tafsir, or scholars."
 - **FR-A4** Shows the app version, content version and schema version.
 - **FR-A5** Privacy statement: no data collected, fully offline.
 - **FR-A6** Credits for reviewers, if they consent (decision D-10), and open-source licenses (the button was removed at the owner's request on 2026-12-23; the licence texts stay bundled).
@@ -141,7 +141,7 @@ The product is accepted for release when **all** of these are true and have been
 6. All screens are verified in so/ar/en × light/dark × text scale 100 %/200 %, with RTL correct in Arabic.
 7. `flutter analyze` shows 0 issues, all automated tests pass, and the integration test passes on both platforms.
 8. TalkBack (Android) and VoiceOver (iOS) can complete the journey: language → list → details → search → settings.
-9. The About screen lists sources, the review policy, the disclaimer and versions.
+9. The About screen lists sources and the disclaimer (the review policy was removed at the owner's request, 2026-12-23).
 10. The store privacy declarations (Google Data Safety, Apple Privacy Nutrition Label) state "no data collected", and that matches the actual behaviour.
 
 ## 7. Assumptions

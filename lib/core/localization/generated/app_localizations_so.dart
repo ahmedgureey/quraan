@@ -242,13 +242,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get sourceMukhtasar => 'Al-Mukhtasar fii Tafsiir Al-Qur\'aan';
 
   @override
-  String get aboutVerificationTitle => 'Hubinta waxyaabaha';
-
-  @override
-  String get aboutVerificationBody =>
-      'Waxyaabaha diiniga ah waxaa la daabacaa oo keliya marka la barbardhigo tixraacyadooda oo uu dib u eego aqoonyahan u qalma tafsiirka. Nuqulkan wuxuu ka kooban yahay qoraal tusaale ah oo ku-meel-gaar ah oo keliya; weli waxyaabo diini ah dib looma eegin.';
-
-  @override
   String get aboutOfflineTitle => 'Internet la\'aan iyo sir-ilaalin';
 
   @override
@@ -427,7 +420,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get userDataSaveFailed => 'Tan laguma kaydin karin qalabkaaga.';
 
   @override
-  String get randomSurah => 'Fur suurad kedis ah';
+  String get randomSurah => 'Fur Suurada';
 
   @override
   String get resetProgress => 'Dib u bilow horumarka akhriska';

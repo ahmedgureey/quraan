@@ -250,13 +250,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get sourceMukhtasar => 'المختصر في تفسير القرآن الكريم';
 
   @override
-  String get aboutVerificationTitle => 'التحقق من المحتوى';
-
-  @override
-  String get aboutVerificationBody =>
-      'لا يُنشر المحتوى الديني إلا بعد مطابقته بمصادره ومراجعته من قِبَل عالم مؤهل في التفسير. يحتوي هذا الإصدار على نصوص تجريبية مؤقتة فقط، ولم يُراجَع أي محتوى ديني بعد.';
-
-  @override
   String get aboutOfflineTitle => 'يعمل دون إنترنت ويحفظ خصوصيتك';
 
   @override

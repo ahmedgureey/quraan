@@ -70,3 +70,12 @@ Open glossary questions affecting Somali: TQ-01 (Alle vs Ilaahay), TQ-04 (aayad)
 - The AI can find grammatical and orthographic errors and meaning drift against the Arabic. It cannot reliably judge whether a phrase sounds natural to Somali readers in different regions.
 - Northern vs southern usage and *dh/r* variants were not normalised beyond the glossary.
 - Every edit (before and after) is in `reports/proofreading/NNN.md`, so a native editor can review the changes rather than the whole text.
+
+## 5. One spelling per word (2026-12-23, owner's choice)
+
+The owner chose one form for words that were written two ways: *nimco* (not nicmo), *Nabiga* (not Nebiga), *dambi* (not dembi), *weydii* (not weyddii), *abaalmarin* (not abaal-marin), past tense *-ay* (not -ey), and *r* for *dh* in words such as *yeer, gaar, xir, yiri, caro, ciriiri*. A few misspellings were corrected too (ammaanay, farriin, aayaddan, ummad, Suuraddu, and "barto" for "baarto" in the introduction of 071).
+
+- 521 Surah texts in 109 Surahs (each has an entry in `content/proofreading/`) and 123 educational texts changed.
+- A comparison with the previous commit found no change outside Somali text and `contentVersion`, and the same number of words in every text.
+- This replaces "*dh/r* variants were not normalised" in §4.
+- Done by an AI and **not reviewed by a native Somali editor**. Open: *amaanada / ammaanada* (trust) still appears both ways.

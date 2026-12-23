@@ -54,6 +54,17 @@
           "before": "سورة النساء سورة مدنية كثيرة الأحكام. تبدأ بتقوى الله وصلة الأرحام، وتبيّن حقوق اليتامى والنساء، وأحكام النكاح والمواريث والأسرة، وتأمر بالعدل وأداء الأمانات وطاعة الله ورسوله، وتتحدث عن الجهاد والهجرة وصلاة السفر والخوف، والمنافقين وأهل الكتاب. والتعاليم المختارة ليست حصرًا، والأحكام الفقهية تحتاج إلى تفصيل أهل العلم.",
           "after": "سُورَةُ النِّسَاءِ سُورَةٌ مَدَنِيَّةٌ كَثِيرَةُ الْأَحْكَامِ. تَبْدَأُ بِتَقْوَى اللَّهِ وَصِلَةِ الْأَرْحَامِ، وَتُبَيِّنُ حُقُوقَ الْيَتَامَى وَالنِّسَاءِ، وَأَحْكَامَ النِّكَاحِ وَالْمَوَارِيثِ وَالْأُسْرَةِ، وَتَأْمُرُ بِالْعَدْلِ وَأَدَاءِ الْأَمَانَاتِ وَطَاعَةِ اللَّهِ وَرَسُولِهِ، وَتَتَحَدَّثُ عَنِ الْجِهَادِ وَالْهِجْرَةِ وَصَلَاةِ السَّفَرِ وَالْخَوْفِ، وَالْمُنَافِقِينَ وَأَهْلِ الْكِتَابِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا، وَالْأَحْكَامُ الْفِقْهِيَّةُ تَحْتَاجُ إِلَى تَفْصِيلِ أَهْلِ الْعِلْمِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda An-Nisaa' waa suurad Madani ah oo xukunno badan ka hadasha. Waxay ku bilaabantaa taqwada Alle iyo xidhiidhka qaraabada, waxayna caddaynaysaa xuquuqda agoonta iyo dumarka, iyo xukunnada guurka, dhaxalka iyo qoyska. Waxay faraysaa caddaalad, amaano-celin iyo adeecidda Alle iyo Rasuulka, waxayna ka hadlaysaa jihaadka, hijrada, salaadda safarka iyo cabsida, munaafiqiinta iyo Ahlul-Kitaabka. Casharrada la doortay ma aha liis dhammaystiran; xukunnada fiqhiga waxay u baahan yihiin faahfaahinta culimada.",
+          "after": "Suuradda An-Nisaa' waa suurad Madani ah oo xukunno badan ka hadasha. Waxay ku bilaabantaa taqwada Alle iyo xiriirka qaraabada, waxayna caddaynaysaa xuquuqda agoonta iyo dumarka, iyo xukunnada guurka, dhaxalka iyo qoyska. Waxay faraysaa caddaalad, amaano-celin iyo adeecidda Alle iyo Rasuulka, waxayna ka hadlaysaa jihaadka, hijrada, salaadda safarka iyo cabsida, munaafiqiinta iyo Ahlul-Kitaabka. Casharrada la doortay ma aha liis dhammaystiran; xukunnada fiqhiga waxay u baahan yihiin faahfaahinta culimada.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -61,7 +72,7 @@
     {
       "claimId": "004-c01",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -88,6 +99,28 @@
           "before": "أُمر الناس جميعًا بتقوى ربهم الذي خلقهم من نفس واحدة، والحذر من قطع الأرحام.",
           "after": "أُمِرَ النَّاسُ جَمِيعًا بِتَقْوَى رَبِّهِمُ الَّذِي خَلَقَهُمْ مِنْ نَفْسٍ وَاحِدَةٍ، وَالْحَذَرِ مِنْ قَطْعِ الْأَرْحَامِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Cabsida Alle iyo ilaalinta xidhiidhka qaraabada",
+          "after": "Cabsida Alle iyo ilaalinta xiriirka qaraabada",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Dadka oo dhan waxaa la faray inay ka cabsadaan Rabbigooda ee ka abuuray naf keliya, kana digtoonaadaan goynta xidhiidhka qaraabada.",
+          "after": "Dadka oo dhan waxaa la faray inay ka cabsadaan Rabbigooda ee ka abuuray naf keliya, kana digtoonaadaan goynta xiriirka qaraabada.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -95,7 +128,7 @@
     {
       "claimId": "004-c02",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -122,6 +155,17 @@
           "before": "أُمر الأوصياء أن يعطوا اليتامى أموالهم كاملة إذا بلغوا ورشدوا، ولا يستبدلوا الرديء بجيّدها.",
           "after": "أُمِرَ الْأَوْصِيَاءُ أَنْ يُعْطُوا الْيَتَامَى أَمْوَالَهُمْ كَامِلَةً إِذَا بَلَغُوا وَرَشَدُوا، وَلَا يَسْتَبْدِلُوا الرَّدِيءَ بِجَيِّدِهَا.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Ilaaliyeyaasha agoonta waxaa la faray inay xoolahooda si buuxda u siiyaan marka ay qaangaadhaan oo garaad yeeshaan, oo aanay xoolahooda wanaagsan ku beddelin kuwo xun.",
+          "after": "Ilaaliyeyaasha agoonta waxaa la faray inay xoolahooda si buuxda u siiyaan marka ay qaangaaraan oo garaad yeeshaan, oo aanay xoolahooda wanaagsan ku beddelin kuwo xun.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -167,6 +211,17 @@
           "before": "نزلت الآية فيمن خاف ألا يعدل في اليتيمات اللاتي تحت ولايته، فأُرشد إلى نكاح غيرهن من النساء. وأبيح للرجل نكاح ما طاب له من النساء إلى أربع، فإن خاف ألا يعدل بينهن اقتصر على واحدة.",
           "after": "نَزَلَتِ الْآيَةُ فِيمَنْ خَافَ أَلَّا يَعْدِلَ فِي الْيَتِيمَاتِ اللَّاتِي تَحْتَ وِلَايَتِهِ، فَأُرْشِدَ إِلَى نِكَاحِ غَيْرِهِنَّ مِنَ النِّسَاءِ. وَأُبِيحَ لِلرَّجُلِ نِكَاحُ مَا طَابَ لَهُ مِنَ النِّسَاءِ إِلَى أَرْبَعٍ، فَإِنْ خَافَ أَلَّا يَعْدِلَ بَيْنَهُنَّ اقْتَصَرَ عَلَى وَاحِدَةٍ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Aayaddu waxay ku saabsan tahay ragga ka baqay inaanay caddaalad u samayn gabdhaha agoonta ah ee ay mas'uulka ka yihiin, waxaana loo tilmaamay inay guursadaan haween kale. Ninka waxaa loo banneeyey inuu guursado haweenka uu jecel yahay ilaa afar; laakiin haddii uu ka baqo inaanu dhexdooda caddaalad ku samayn karin, wuxuu ku ekaadaa mid keliya.",
+          "after": "Aayaddu waxay ku saabsan tahay ragga ka baqay inaanay caddaalad u samayn gabdhaha agoonta ah ee ay mas'uulka ka yihiin, waxaana loo tilmaamay inay guursadaan haween kale. Ninka waxaa loo banneeyay inuu guursado haweenka uu jecel yahay ilaa afar; laakiin haddii uu ka baqo inaanu dhexdooda caddaalad ku samayn karin, wuxuu ku ekaadaa mid keliya.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": [
@@ -181,7 +236,7 @@
     {
       "claimId": "004-c04",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -208,6 +263,17 @@
           "before": "فرض الله أنصبة المواريث للأولاد والوالدين والأزواج، وتُقسم التركة بعد الوصية والدَّين.",
           "after": "فَرَضَ اللَّهُ أَنْصِبَةَ الْمَوَارِيثِ لِلْأَوْلَادِ وَالْوَالِدَيْنِ وَالْأَزْوَاجِ، وَتُقْسَمُ التَّرِكَةُ بَعْدَ الْوَصِيَّةِ وَالدَّيْنِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Qaybinta dhaxalka sida Alle u dejiyey",
+          "after": "Qaybinta dhaxalka sida Alle u dejiyay",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -625,7 +691,7 @@
     {
       "claimId": "004-p05",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -663,6 +729,17 @@
           "before": "نُهي المؤمنون عن الصلاة وهم سكارى أو جنب حتى يغتسلوا، ويُشرع التيمم عند فقد الماء؛ وكان ذلك قبل تحريم الخمر مطلقًا.",
           "after": "نُهِيَ الْمُؤْمِنُونَ عَنِ الصَّلَاةِ وَهُمْ سُكَارَى أَوْ جُنُبٌ حَتَّى يَغْتَسِلُوا، وَيُشْرَعُ التَّيَمُّمُ عِنْدَ فَقْدِ الْمَاءِ؛ وَكَانَ ذَلِكَ قَبْلَ تَحْرِيمِ الْخَمْرِ مُطْلَقًا.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa laga reebay inay tukadaan iyagoo sakhraansan ama janaabo qaba ilaa ay maydhaan; tayammum ayaa la sameeyaa marka biyo la waayo. Tani waxay ahayd ka hor xarrimidda khamriga gebi ahaanba.",
+          "after": "Mu'miniinta waxaa laga reebay inay tukadaan iyagoo sakhraansan ama janaabo qaba ilaa ay mayraan; tayammum ayaa la sameeyaa marka biyo la waayo. Tani waxay ahayd ka hor xarrimidda khamriga gebi ahaanba.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -760,7 +837,7 @@
     {
       "claimId": "004-p08",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -798,6 +875,17 @@
           "before": "من قتل مؤمنًا متعمدًا بغير حق فجزاؤه جهنم وغضب الله وعذاب عظيم.",
           "after": "مَنْ قَتَلَ مُؤْمِنًا مُتَعَمِّدًا بِغَيْرِ حَقٍّ فَجَزَاؤُهُ جَهَنَّمُ وَغَضَبُ اللَّهِ وَعَذَابٌ عَظِيمٌ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Qofkii si ula kac ah oo xaq darro ah u dila mu'min, abaalkiisu waa Jahannamo, cadhada Alle iyo cadaab weyn.",
+          "after": "Qofkii si ula kac ah oo xaq darro ah u dila mu'min, abaalkiisu waa Jahannamo, carada Alle iyo cadaab weyn.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": [
@@ -812,7 +900,7 @@
     {
       "claimId": "004-p09",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -850,6 +938,28 @@
           "before": "أُمر المؤمنون إذا خرجوا للجهاد في سبيل الله بالتثبت، ونُهوا أن يقولوا لمن أظهر علامات الإسلام: لست مؤمنًا، طلبًا لعرض الدنيا.",
           "after": "أُمِرَ الْمُؤْمِنُونَ إِذَا خَرَجُوا لِلْجِهَادِ فِي سَبِيلِ اللَّهِ بِالتَّثَبُّتِ، وَنُهُوا أَنْ يَقُولُوا لِمَنْ أَظْهَرَ عَلَامَاتِ الْإِسْلَامِ: لَسْتَ مُؤْمِنًا، طَلَبًا لِعَرَضِ الدُّنْيَا.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Ha u odhanina qofka Islaamka muujiya \"mu'min ma tihid\"",
+          "after": "Ha u oranina qofka Islaamka muujiya \"mu'min ma tihid\"",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta marka ay u baxaan jihaad jidka Alle waxaa la faray inay hubiyaan, waxaana laga reebay inay ku yidhaahdaan qofka muujiya calaamado Islaam \"mu'min ma tihid\" iyagoo raadinaya dan adduun.",
+          "after": "Mu'miniinta marka ay u baxaan jihaad jidka Alle waxaa la faray inay hubiyaan, waxaana laga reebay inay ku yiraahdaan qofka muujiya calaamado Islaam \"mu'min ma tihid\" iyagoo raadinaya dan adduun.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

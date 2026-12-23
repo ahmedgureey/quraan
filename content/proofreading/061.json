@@ -53,6 +53,17 @@
           "before": "سورة الصف سورة مدنية. تبدأ بتسبيح الخلق، وتنكر على من يقول ما لا يفعل، وتذكر موسى وقومه، وبشارة عيسى برسول يأتي من بعده، وظهور دين الله. وتدعو إلى تجارة منجية هي الإيمان والجهاد في سبيل الله، وتختم بالأمر بأن يكونوا أنصار الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ الصَّفِّ سُورَةٌ مَدَنِيَّةٌ. تَبْدَأُ بِتَسْبِيحِ الْخَلْقِ، وَتُنْكِرُ عَلَى مَنْ يَقُولُ مَا لَا يَفْعَلُ، وَتَذْكُرُ مُوسَى وَقَوْمَهُ، وَبِشَارَةَ عِيسَى بِرَسُولٍ يَأْتِي مِنْ بَعْدِهِ، وَظُهُورَ دِينِ اللَّهِ. وَتَدْعُو إِلَى تِجَارَةٍ مُنْجِيَةٍ هِيَ الْإِيمَانُ وَالْجِهَادُ فِي سَبِيلِ اللَّهِ، وَتُخْتَمُ بِالْأَمْرِ بِأَنْ يَكُونُوا أَنْصَارَ اللَّهِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda As-Saf waa suurad Madani ah. Waxay ku bilaabanaysaa tasbiixda abuurka, waxayna canaanaysaa qofka sheega wax uusan samayn. Waxay xusaysaa Muuse iyo qowmkiisii, iyo bishaaradii Ciise ee rasuul gadaashiis iman doona, iyo in diinta Alle ay ka adkaan doonto. Waxay u yeedhaysaa \"ganacsi\" badbaadiya: iimaanka iyo ku dadaalidda jidka Alle, waxayna ku dhammaanaysaa amarka ah inay noqdaan gargaarayaasha Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda As-Saf waa suurad Madani ah. Waxay ku bilaabanaysaa tasbiixda abuurka, waxayna canaanaysaa qofka sheega wax uusan samayn. Waxay xusaysaa Muuse iyo qowmkiisii, iyo bishaaradii Ciise ee rasuul gadaashiis iman doona, iyo in diinta Alle ay ka adkaan doonto. Waxay u yeeraysaa \"ganacsi\" badbaadiya: iimaanka iyo ku dadaalidda jidka Alle, waxayna ku dhammaanaysaa amarka ah inay noqdaan gargaarayaasha Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ]
     },
@@ -242,6 +253,17 @@
           "before": "يحب الله من يقاتلون في سبيله وهم صفوف متلاصقة كالبناء المتين، وقال السعدي: صفا متراصا متساويا من غير خلل، به يحصل التعاضد.",
           "after": "يُحِبُّ اللَّهُ مَنْ يُقَاتِلُونَ فِي سَبِيلِهِ وَهُمْ صُفُوفٌ مُتَلَاصِقَةٌ كَالْبِنَاءِ الْمَتِينِ، وَقَالَ السَّعْدِيُّ: صَفًّا مُتَرَاصًّا مُتَسَاوِيًا مِنْ غَيْرِ خَلَلٍ، بِهِ يَحْصُلُ التَّعَاضُدُ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Midnimada iyo isku xidhnaanta saffafka",
+          "after": "Midnimada iyo isku xirnaanta saffafka",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": [
@@ -322,7 +344,7 @@
     {
       "claimId": "061-p02",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -360,6 +382,17 @@
           "before": "لا أحد أشد ظلمًا ممن اختلق على الله الكذب وجعل له شركاء، مع أنه مدعوّ إلى الإسلام.",
           "after": "لَا أَحَدَ أَشَدُّ ظُلْمًا مِمَّنِ اخْتَلَقَ عَلَى اللَّهِ الْكَذِبَ وَجَعَلَ لَهُ شُرَكَاءَ، مَعَ أَنَّهُ مَدْعُوٌّ إِلَى الْإِسْلَامِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Ma jiro qof ka dulmi badan kan Alle been ka sheega oo shariig u yeela, isagoo Islaamka loogu yeedhayo.",
+          "after": "Ma jiro qof ka dulmi badan kan Alle been ka sheega oo shariig u yeela, isagoo Islaamka loogu yeerayo.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": [
@@ -437,6 +470,17 @@
           "before": "آذى قوم موسى نبيهم وهم يعلمون أنه رسول الله، فلما مالوا عن الحق أمال الله قلوبهم عنه، وقال الميسر: عقوبة لهم على زيغهم الذي اختاروه لأنفسهم.",
           "after": "آذَى قَوْمُ مُوسَى نَبِيَّهُمْ وَهُمْ يَعْلَمُونَ أَنَّهُ رَسُولُ اللَّهِ، فَلَمَّا مَالُوا عَنِ الْحَقِّ أَمَالَ اللَّهُ قُلُوبَهُمْ عَنْهُ، وَقَالَ الْمُيَسَّرُ: عُقُوبَةً لَهُمْ عَلَى زَيْغِهِمُ الَّذِي اخْتَارُوهُ لِأَنْفُسِهِمْ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Qowmkii Muuse way dhibeen Nebigooda iyagoo og inuu Rasuulka Alle yahay; leexashadii ay xaqa ka doorteen darteed ayuu Alle qalbiyadooda u leexiyey. Al-Muyassar: ciqaab u ah leexashadii ay naftooda u doorteen.",
+          "after": "Qowmkii Muuse way dhibeen Nabigooda iyagoo og inuu Rasuulka Alle yahay; leexashadii ay xaqa ka doorteen darteed ayuu Alle qalbiyadooda u leexiyay. Al-Muyassar: ciqaab u ah leexashadii ay naftooda u doorteen.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": [

@@ -14,7 +14,7 @@
     {
       "claimId": "007-overview",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -30,6 +30,17 @@
           "before": "سورة الأعراف سورة مكية. تأمر باتباع ما أنزل الله، وتقص خبر آدم وإبليس وتحذير بني آدم من الشيطان، وتصف مشاهد الآخرة وأهل الأعراف، وتقص أخبار نوح وهود وصالح ولوط وشعيب وموسى، وسنة الله في الأمم المكذبة، وتُختم بالأسماء الحسنى وأدب معاملة الناس والاستماع للقرآن وذكر الله. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ الْأَعْرَافِ سُورَةٌ مَكِّيَّةٌ. تَأْمُرُ بِاتِّبَاعِ مَا أَنْزَلَ اللَّهُ، وَتَقُصُّ خَبَرَ آدَمَ وَإِبْلِيسَ وَتَحْذِيرَ بَنِي آدَمَ مِنَ الشَّيْطَانِ، وَتَصِفُ مَشَاهِدَ الْآخِرَةِ وَأَهْلَ الْأَعْرَافِ، وَتَقُصُّ أَخْبَارَ نُوحٍ وَهُودٍ وَصَالِحٍ وَلُوطٍ وَشُعَيْبٍ وَمُوسَى، وَسُنَّةَ اللَّهِ فِي الْأُمَمِ الْمُكَذِّبَةِ، وَتُخْتَمُ بِالْأَسْمَاءِ الْحُسْنَى وَأَدَبِ مُعَامَلَةِ النَّاسِ وَالِاسْتِمَاعِ لِلْقُرْآنِ وَذِكْرِ اللَّهِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Acraaf waa suurad Makki ah. Waxay ku amraysaa raacidda waxa Alle soo dejiyey, waxayna sheegaysaa qisadii Aadam iyo Ibliis iyo sida Bani Aadam looga digay Shaydaanka. Waxay muujinaysaa muuqaallada aakhirada iyo dadka Al-Acraaf, waxayna ka sheekaynaysaa nebiyadii Nuux, Huud, Saalix, Luud, Shucayb iyo Muuse, iyo sida Alle ula dhaqmo qoomamka beeniya. Waxay ku dhammaanaysaa magacyada Alle ee wanaagsan, anshaxa la-dhaqanka dadka, dhegaysiga Qur'aanka iyo xusidda Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Al-Acraaf waa suurad Makki ah. Waxay ku amraysaa raacidda waxa Alle soo dejiyay, waxayna sheegaysaa qisadii Aadam iyo Ibliis iyo sida Bani Aadam looga digay Shaydaanka. Waxay muujinaysaa muuqaallada aakhirada iyo dadka Al-Acraaf, waxayna ka sheekaynaysaa nabiyadii Nuux, Huud, Saalix, Luud, Shucayb iyo Muuse, iyo sida Alle ula dhaqmo qoomamka beeniya. Waxay ku dhammaanaysaa magacyada Alle ee wanaagsan, anshaxa la-dhaqanka dadka, dhegaysiga Qur'aanka iyo xusidda Alle. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -37,7 +48,7 @@
     {
       "claimId": "007-c01",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -64,6 +75,28 @@
           "before": "أُمر الناس باتباع ما أنزل إليهم من ربهم من الكتاب والسنة، بامتثال الأوامر واجتناب النواهي.",
           "after": "أُمِرَ النَّاسُ بِاتِّبَاعِ مَا أُنْزِلَ إِلَيْهِمْ مِنْ رَبِّهِمْ مِنَ الْكِتَابِ وَالسُّنَّةِ، بِامْتِثَالِ الْأَوَامِرِ وَاجْتِنَابِ النَّوَاهِي.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Raacidda waxa Alle soo dejiyey",
+          "after": "Raacidda waxa Alle soo dejiyay",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa la faray inay raacaan waxa Rabbigood u soo dejiyey — Kitaabka iyo Sunnada — oo fuliyaan amarradiisa kana fogaadaan waxa uu reebay.",
+          "after": "Dadka waxaa la faray inay raacaan waxa Rabbigood u soo dejiyay — Kitaabka iyo Sunnada — oo fuliyaan amarradiisa kana fogaadaan waxa uu reebay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -71,7 +104,7 @@
     {
       "claimId": "007-c02",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -98,6 +131,17 @@
           "before": "أنعم الله على الناس بلباس يستر العورات ولباس للزينة، ولباس التقوى بفعل الأوامر واجتناب النواهي خير من ذلك.",
           "after": "أَنْعَمَ اللَّهُ عَلَى النَّاسِ بِلِبَاسٍ يَسْتُرُ الْعَوْرَاتِ وَلِبَاسٍ لِلزِّينَةِ، وَلِبَاسُ التَّقْوَى بِفِعْلِ الْأَوَامِرِ وَاجْتِنَابِ النَّوَاهِي خَيْرٌ مِنْ ذَلِكَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu dadka siiyey dhar cawrada qariya iyo dhar qurux ah, laakiin dharka taqwada — fulinta amarrada iyo ka fogaanshaha xaaraanta — ayaa ka khayr badan.",
+          "after": "Alle wuxuu dadka siiyay dhar cawrada qariya iyo dhar qurux ah, laakiin dharka taqwada — fulinta amarrada iyo ka fogaanshaha xaaraanta — ayaa ka khayr badan.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -105,7 +149,7 @@
     {
       "claimId": "007-c03",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -143,6 +187,17 @@
           "before": "أُمر بنو آدم بستر العورات والتزين باللباس النظيف عند الصلاة، والأكل والشرب من الطيبات المباحة.",
           "after": "أُمِرَ بَنُو آدَمَ بِسَتْرِ الْعَوْرَاتِ وَالتَّزَيُّنِ بِاللِّبَاسِ النَّظِيفِ عِنْدَ الصَّلَاةِ، وَالْأَكْلِ وَالشُّرْبِ مِنَ الطَّيِّبَاتِ الْمُبَاحَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Bani Aadam waxaa la faray inay xidhaan dhar cawrada qariya oo nadiif ah marka ay tukanayaan, oo ay cunaan oo cabbaan waxyaabaha wanaagsan ee Alle xalaaleeyey.",
+          "after": "Bani Aadam waxaa la faray inay xiraan dhar cawrada qariya oo nadiif ah marka ay tukanayaan, oo ay cunaan oo cabbaan waxyaabaha wanaagsan ee Alle xalaaleeyay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -580,6 +635,17 @@
           "before": "نُهي الناس عن اتباع أولياء غير الله كالشياطين وعلماء السوء، تاركين ما أُنزل إليهم.",
           "after": "نُهِيَ النَّاسُ عَنِ اتِّبَاعِ أَوْلِيَاءَ غَيْرِ اللَّهِ كَالشَّيَاطِينِ وَعُلَمَاءِ السُّوءِ، تَارِكِينَ مَا أُنْزِلَ إِلَيْهِمْ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Dadka waxaa laga reebay inay raacaan ilaaliyeyaal kale — shayaadiin ama culimo xun — iyagoo ka tagaya waxa Alle soo dejiyey.",
+          "after": "Dadka waxaa laga reebay inay raacaan ilaaliyeyaal kale — shayaadiin ama culimo xun — iyagoo ka tagaya waxa Alle soo dejiyay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": [
@@ -594,7 +660,7 @@
     {
       "claimId": "007-p02",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -621,6 +687,17 @@
           "before": "نُهي بنو آدم أن يفتنهم الشيطان بتزيين المعصية كما فتن أبويهم آدم وحواء.",
           "after": "نُهِيَ بَنُو آدَمَ أَنْ يَفْتِنَهُمُ الشَّيْطَانُ بِتَزْيِينِ الْمَعْصِيَةِ كَمَا فَتَنَ أَبَوَيْهِمْ آدَمَ وَحَوَّاءَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Bani Aadam waxaa laga reebay inay u oggolaadaan in Shaydaanku khiyaaneeyo isagoo macsiyadda u qurxinaya, sidii uu u khiyaaneeyey waalidkood Aadam iyo Xaawa.",
+          "after": "Bani Aadam waxaa laga reebay inay u oggolaadaan in Shaydaanku khiyaaneeyo isagoo macsiyadda u qurxinaya, sidii uu u khiyaaneeyay waalidkood Aadam iyo Xaawa.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": [
@@ -703,7 +780,7 @@
     {
       "claimId": "007-p05",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -730,6 +807,17 @@
           "before": "نُهي عن الإفساد في الأرض بالمعاصي بعد أن أصلحها الله ببعثة الرسل.",
           "after": "نُهِيَ عَنِ الْإِفْسَادِ فِي الْأَرْضِ بِالْمَعَاصِي بَعْدَ أَنْ أَصْلَحَهَا اللَّهُ بِبِعْثَةِ الرُّسُلِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Waxaa laga reebay in dhulka lagu fasaadiyo macsiyadaha kadib markii Alle ku hagaajiyey diritaanka rasuullada.",
+          "after": "Waxaa laga reebay in dhulka lagu fasaadiyo macsiyadaha kadib markii Alle ku hagaajiyay diritaanka rasuullada.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -771,7 +859,7 @@
     {
       "claimId": "007-p07",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -798,6 +886,17 @@
           "before": "من أُمهل وأُنعم عليه وهو مكذّب فهو مستدرَج، ولا يغترّ بالأمن من استدراج الله وعقوبته إلا أهل الخسران.",
           "after": "مَنْ أُمْهِلَ وَأُنْعِمَ عَلَيْهِ وَهُوَ مُكَذِّبٌ فَهُوَ مُسْتَدْرَجٌ، وَلَا يَغْتَرُّ بِالْأَمْنِ مِنِ اسْتِدْرَاجِ اللَّهِ وَعُقُوبَتِهِ إِلَّا أَهْلُ الْخُسْرَانِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Kuwa nicmooyinka lagu sii daayo iyagoo beeninaya waa la sii jiidayaa; cidna kuma kadsoomo inay ka nabad-gasho sii-jiidista Alle iyo ciqaabtiisa, marka laga reebo kuwa khasaaray.",
+          "after": "Kuwa nimcooyinka lagu sii daayo iyagoo beeninaya waa la sii jiidayaa; cidna kuma kadsoomo inay ka nabad-gasho sii-jiidista Alle iyo ciqaabtiisa, marka laga reebo kuwa khasaaray.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

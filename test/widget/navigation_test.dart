@@ -198,7 +198,9 @@ void main() {
     });
   });
 
-  testWidgets('About states content is not yet reviewed', (tester) async {
+  testWidgets('About keeps the disclaimer, without the verification section', (
+    tester,
+  ) async {
     await launchApp(tester, prefs: _en);
     await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();
@@ -211,10 +213,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('settings-about')));
     await tester.pumpAndSettle();
-    expect(
-      find.textContaining('no religious content has been reviewed yet'),
-      findsOneWidget,
-    );
+    expect(find.text('Content verification'), findsNothing);
     expect(
       find.textContaining('not a replacement for the Quran'),
       findsOneWidget,

@@ -140,7 +140,7 @@ App bar: favorite, bookmark, and a menu with Reading options, Focus mode and Sha
 **Responsibility:** transparency and trust.
 - App purpose and short usage guide.
 - **Sources**: the four Tafsir works with edition details (from `sources.json`).
-- **Review policy**: how content was prepared and verified, AI-assistance disclosure if applicable (to be confirmed with the owner), and how to report an error (contact method: decision; an email shown as text that opens nothing automatically, or none).
+- Review policy: removed at the owner's request (2026-12-23).
 - **Disclaimer.**
 - **Privacy**: "This app works entirely offline and collects no data."
 - Versions: app `x.y.z+b`, content `contentVersion`, schema `schemaVersion`.

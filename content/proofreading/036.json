@@ -43,6 +43,17 @@
           "before": "سورة يس سورة مكية. تقرر رسالة النبي ﷺ وأن الإنذار ينفع من اتبع القرآن، وتذكر قصة أصحاب القرية والرسل والرجل الذي جاء من أقصى المدينة ناصحًا قومه، وآيات الله في الأرض والسماء والبحر، والبعث والحساب، وعهد الله إلى بني آدم ألا يطيعوا الشيطان، وأدلة البعث. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ يس سُورَةٌ مَكِّيَّةٌ. تُقَرِّرُ رِسَالَةَ النَّبِيِّ ﷺ وَأَنَّ الْإِنْذَارَ يَنْفَعُ مَنِ اتَّبَعَ الْقُرْآنَ، وَتَذْكُرُ قِصَّةَ أَصْحَابِ الْقَرْيَةِ وَالرُّسُلِ وَالرَّجُلِ الَّذِي جَاءَ مِنْ أَقْصَى الْمَدِينَةِ نَاصِحًا قَوْمَهُ، وَآيَاتِ اللَّهِ فِي الْأَرْضِ وَالسَّمَاءِ وَالْبَحْرِ، وَالْبَعْثَ وَالْحِسَابَ، وَعَهْدَ اللَّهِ إِلَى بَنِي آدَمَ أَلَّا يُطِيعُوا الشَّيْطَانَ، وَأَدِلَّةَ الْبَعْثِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Yaa-Siin waa suurad Makki ah. Waxay caddaysaa risaaladda Nebiga ﷺ iyo in waanadu anfacdo kuwa Qur'aanka raaca. Waxay sheegtaa qisada magaaladii iyo rasuulladii loo diray iyo ninkii ka yimid darafka fog ee magaalada ee qowmkiisa la taliyey. Waxay kale oo ay sheegtaa calaamooyinka Alle ee dhulka, cirka iyo badda, soo-bixinta iyo xisaabta, ballankii Alle la galay Banii Aadam ee ahaa in aan shaydaanka la adeecin, iyo caddaynta soo-bixinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Yaa-Siin waa suurad Makki ah. Waxay caddaysaa risaaladda Nabiga ﷺ iyo in waanadu anfacdo kuwa Qur'aanka raaca. Waxay sheegtaa qisada magaaladii iyo rasuulladii loo diray iyo ninkii ka yimid darafka fog ee magaalada ee qowmkiisa la taliyay. Waxay kale oo ay sheegtaa calaamooyinka Alle ee dhulka, cirka iyo badda, soo-bixinta iyo xisaabta, ballankii Alle la galay Banii Aadam ee ahaa in aan shaydaanka la adeecin, iyo caddaynta soo-bixinta. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -84,7 +95,7 @@
     {
       "claimId": "036-c02",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -111,6 +122,17 @@
           "before": "بيّن الله أن الإنذار ينفع من صدّق بالقرآن واتبعه، وخاف ربه في الخلوة حيث لا يراه أحد، وبشّره بالمغفرة والأجر الكريم.",
           "after": "بَيَّنَ اللَّهُ أَنَّ الْإِنْذَارَ يَنْفَعُ مَنْ صَدَّقَ بِالْقُرْآنِ وَاتَّبَعَهُ، وَخَافَ رَبَّهُ فِي الْخَلْوَةِ حَيْثُ لَا يَرَاهُ أَحَدٌ، وَبَشَّرَهُ بِالْمَغْفِرَةِ وَالْأَجْرِ الْكَرِيمِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu caddeeyey in waanadu anfacdo qofka Qur'aanka rumeeya oo raaca, Rabbigiisna ka cabsada markuu keligiis yahay oo aan cidi arkayn; qofkaas waxaa loogu bishaareeyey dambi-dhaaf iyo ajar sharaf leh.",
+          "after": "Alle wuxuu caddeeyay in waanadu anfacdo qofka Qur'aanka rumeeya oo raaca, Rabbigiisna ka cabsada markuu keligiis yahay oo aan cidi arkayn; qofkaas waxaa loogu bishaareeyay dambi-dhaaf iyo ajar sharaf leh.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -234,6 +256,17 @@
           "before": "ذكّر الله الناس بما خلق لهم من الثمار التي لم تعملها أيديهم، ومن الأنعام ومنافعها، وعاب عليهم ترك الشكر، وقال المختصر: شكره بعبادته وحده.",
           "after": "ذَكَّرَ اللَّهُ النَّاسَ بِمَا خَلَقَ لَهُمْ مِنَ الثِّمَارِ الَّتِي لَمْ تَعْمَلْهَا أَيْدِيهِمْ، وَمِنَ الْأَنْعَامِ وَمَنَافِعِهَا، وَعَابَ عَلَيْهِمْ تَرْكَ الشُّكْرِ، وَقَالَ الْمُخْتَصَرُ: شُكْرُهُ بِعِبَادَتِهِ وَحْدَهُ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu dadka xusuusiyey mirihii uu u abuuray ee aanay gacmahoodu samayn, iyo xoolaha iyo waxtarkooda, wuxuuna ku canaantay inaanay shukrin. Al-Mukhtasar: shukrigiisu waa in isaga keligiis la caabudo.",
+          "after": "Alle wuxuu dadka xusuusiyay mirihii uu u abuuray ee aanay gacmahoodu samayn, iyo xoolaha iyo waxtarkooda, wuxuuna ku canaantay inaanay shukrin. Al-Mukhtasar: shukrigiisu waa in isaga keligiis la caabudo.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -365,7 +398,7 @@
     {
       "claimId": "036-p03",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -392,6 +425,17 @@
           "before": "لما دُعي الكفار إلى الإنفاق على الفقراء من المال الذي أعطاهم الله، احتجوا بأن الله لو شاء لأطعم الفقير.",
           "after": "لَمَّا دُعِيَ الْكُفَّارُ إِلَى الْإِنْفَاقِ عَلَى الْفُقَرَاءِ مِنَ الْمَالِ الَّذِي أَعْطَاهُمُ اللَّهُ، احْتَجُّوا بِأَنَّ اللَّهَ لَوْ شَاءَ لَأَطْعَمَ الْفَقِيرَ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Markii gaalada lagu boorriyey inay faqiirka wax ugu bixiyaan maalka Alle siiyey, waxay ku doodeen in haddii Alle doono uu isagu quudin lahaa faqiirka.",
+          "after": "Markii gaalada lagu boorriyay inay faqiirka wax ugu bixiyaan maalka Alle siiyay, waxay ku doodeen in haddii Alle doono uu isagu quudin lahaa faqiirka.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -444,7 +488,7 @@
     {
       "claimId": "036-p05",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -471,6 +515,17 @@
           "before": "أخبر الله أنه يوم القيامة يُختم على أفواه المجرمين فلا ينطقون، وتتكلم الأيدي وتشهد الأرجل على ما اقترفوه في الدنيا.",
           "after": "أَخْبَرَ اللَّهُ أَنَّهُ يَوْمَ الْقِيَامَةِ يُخْتَمُ عَلَى أَفْوَاهِ الْمُجْرِمِينَ فَلَا يَنْطِقُونَ، وَتَتَكَلَّمُ الْأَيْدِي وَتَشْهَدُ الْأَرْجُلُ عَلَى مَا اقْتَرَفُوهُ فِي الدُّنْيَا.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu sheegay in Maalinta Qiyaamaha afafka dambiilayaasha la xidhi doono oo aanay hadlin, gacmuhuna hadli doonaan, cagahuna marag ka furi doonaan waxay adduunka ku kasbadeen.",
+          "after": "Alle wuxuu sheegay in Maalinta Qiyaamaha afafka dambiilayaasha la xiri doono oo aanay hadlin, gacmuhuna hadli doonaan, cagahuna marag ka furi doonaan waxay adduunka ku kasbadeen.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

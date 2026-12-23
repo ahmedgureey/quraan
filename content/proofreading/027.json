@@ -298,7 +298,7 @@
     {
       "claimId": "027-p01",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -325,6 +325,17 @@
           "before": "أخبر الله أن المكذبين بالآخرة زُيّنت لهم أعمالهم السيئة فهم حائرون، لهم أشد العذاب، وهم أعظم الناس خسارة في الآخرة.",
           "after": "أَخْبَرَ اللَّهُ أَنَّ الْمُكَذِّبِينَ بِالْآخِرَةِ زُيِّنَتْ لَهُمْ أَعْمَالُهُمُ السَّيِّئَةُ فَهُمْ حَائِرُونَ، لَهُمْ أَشَدُّ الْعَذَابِ، وَهُمْ أَعْظَمُ النَّاسِ خَسَارَةً فِي الْآخِرَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu sheegay in kuwa beeniya aakhirada loo qurxiyey camalladooda xun oo ay wareersan yihiin; waxaa u sugnaaday cadaabka ugu daran, aakhiradana waa kuwa ugu khasaaraha badan.",
+          "after": "Alle wuxuu sheegay in kuwa beeniya aakhirada loo qurxiyay camalladooda xun oo ay wareersan yihiin; waxaa u sugnaaday cadaabka ugu daran, aakhiradana waa kuwa ugu khasaaraha badan.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -411,7 +422,7 @@
     {
       "claimId": "027-p04",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -449,6 +460,17 @@
           "before": "احتج الله على المشركين بأنه وحده الذي يستجيب للمكروب حين يدعوه ويرفع عنه الضر، فكيف يُعبد معه غيره؟",
           "after": "احْتَجَّ اللَّهُ عَلَى الْمُشْرِكِينَ بِأَنَّهُ وَحْدَهُ الَّذِي يَسْتَجِيبُ لِلْمَكْرُوبِ حِينَ يَدْعُوهُ وَيَرْفَعُ عَنْهُ الضُّرَّ، فَكَيْفَ يُعْبَدُ مَعَهُ غَيْرُهُ؟",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu mushrikiinta xujo kaga dhigay in isaga keligiis uu ka jawaabo qofka cidhiidhiga ku jira marka uu baryo, dhibkana ka qaado; ee sidee wax kale loola caabudaa?",
+          "after": "Alle wuxuu mushrikiinta xujo kaga dhigay in isaga keligiis uu ka jawaabo qofka ciriiriga ku jira marka uu baryo, dhibkana ka qaado; ee sidee wax kale loola caabudaa?",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

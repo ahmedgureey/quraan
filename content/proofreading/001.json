@@ -64,6 +64,17 @@
           "before": "سورة الفاتحة أول سور المصحف، وتُقرأ في كل ركعة من الصلاة. تبدأ بحمد الله والثناء عليه بأسمائه وصفاته، وتذكّر بأنه وحده مالك يوم الجزاء. ثم تعلّم العبد أن يخصّ الله وحده بالعبادة والاستعانة، وأن يسأله الهداية إلى الطريق المستقيم، طريق من أنعم الله عليهم، وأن يجنّبه طريق من عرف الحق فتركه ومن ضلّ عنه.",
           "after": "سُورَةُ الْفَاتِحَةِ أَوَّلُ سُوَرِ الْمُصْحَفِ، وَتُقْرَأُ فِي كُلِّ رَكْعَةٍ مِنَ الصَّلَاةِ. تَبْدَأُ بِحَمْدِ اللَّهِ وَالثَّنَاءِ عَلَيْهِ بِأَسْمَائِهِ وَصِفَاتِهِ، وَتُذَكِّرُ بِأَنَّهُ وَحْدَهُ مَالِكُ يَوْمِ الْجَزَاءِ. ثُمَّ تُعَلِّمُ الْعَبْدَ أَنْ يَخُصَّ اللَّهَ وَحْدَهُ بِالْعِبَادَةِ وَالِاسْتِعَانَةِ، وَأَنْ يَسْأَلَهُ الْهِدَايَةَ إِلَى الطَّرِيقِ الْمُسْتَقِيمِ، طَرِيقِ مَنْ أَنْعَمَ اللَّهُ عَلَيْهِمْ، وَأَنْ يُجَنِّبَهُ طَرِيقَ مَنْ عَرَفَ الْحَقَّ فَتَرَكَهُ وَمَنْ ضَلَّ عَنْهُ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Al-Faatixah waa suuradda ugu horreysa Qur'aanka, waxaana lagu akhriyaa rakcad kasta oo salaadda ah. Waxay ku bilaabantaa ammaanta Alle iyadoo lagu xusayo magacyadiisa iyo sifooyinkiisa, waxayna xusuusinaysaa inuu Isaga keligiis iska leeyahay Maalinta Abaal-marinta. Kadib waxay addoonka baraysaa inuu Alle keligiis caabudo oo keligiis kaalmo weyddiisto, iyo inuu ka baryo inuu ku hanuuniyo jidka toosan — jidka kuwa Alle nicmadiisa siiyey — kana fogeeyo jidka kuwa xaqa gartay oo ka tegey iyo kuwa ka lumay.",
+          "after": "Suuradda Al-Faatixah waa suuradda ugu horreysa Qur'aanka, waxaana lagu akhriyaa rakcad kasta oo salaadda ah. Waxay ku bilaabantaa ammaanta Alle iyadoo lagu xusayo magacyadiisa iyo sifooyinkiisa, waxayna xusuusinaysaa inuu Isaga keligiis iska leeyahay Maalinta Abaalmarinta. Kadib waxay addoonka baraysaa inuu Alle keligiis caabudo oo keligiis kaalmo weydiisto, iyo inuu ka baryo inuu ku hanuuniyo jidka toosan — jidka kuwa Alle nimcadiisa siiyay — kana fogeeyo jidka kuwa xaqa gartay oo ka tegey iyo kuwa ka lumay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -128,7 +139,7 @@
     {
       "claimId": "001-c02",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -166,6 +177,17 @@
           "before": "الحمد كله لله وحده، فهو المستحق للثناء بصفات الكمال وبنعمه على خلقه، وفي هذا الثناء أمر ضمني لعباده أن يحمدوه.",
           "after": "الْحَمْدُ كُلُّهُ لِلَّهِ وَحْدَهُ، فَهُوَ الْمُسْتَحِقُّ لِلثَّنَاءِ بِصِفَاتِ الْكَمَالِ وَبِنِعَمِهِ عَلَى خَلْقِهِ، وَفِي هَذَا الثَّنَاءِ أَمْرٌ ضِمْنِيٌّ لِعِبَادِهِ أَنْ يَحْمَدُوهُ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Ammaanta oo dhan waxaa iska leh Alle keligiis: waa u qalmaa sifooyinkiisa kaamilka ah iyo nicmooyinka uu abuurta siiyey dartood. Ammaantani waxay si dadban u faraysaa addoomadiisa inay ammaanaan.",
+          "after": "Ammaanta oo dhan waxaa iska leh Alle keligiis: waa u qalmaa sifooyinkiisa kaamilka ah iyo nimcooyinka uu abuurta siiyay dartood. Ammaantani waxay si dadban u faraysaa addoomadiisa inay ammaanaan.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -173,7 +195,7 @@
     {
       "claimId": "001-c03",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -200,6 +222,28 @@
           "before": "الله وحده مالك يوم القيامة، يوم يُجازى الناس بأعمالهم خيرها وشرها، وتذكّر هذا اليوم يحث على الاستعداد له بالعمل الصالح والكف عن المعاصي.",
           "after": "اللَّهُ وَحْدَهُ مَالِكُ يَوْمِ الْقِيَامَةِ، يَوْمِ يُجَازَى النَّاسُ بِأَعْمَالِهِمْ خَيْرِهَا وَشَرِّهَا، وَتَذَكُّرُ هَذَا الْيَوْمِ يَحُثُّ عَلَى الِاسْتِعْدَادِ لَهُ بِالْعَمَلِ الصَّالِحِ وَالْكَفِّ عَنِ الْمَعَاصِي.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Xusuusashada Maalinta Abaal-marinta iyo u diyaargaroobideeda",
+          "after": "Xusuusashada Maalinta Abaalmarinta iyo u diyaargaroobideeda",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle keligiis ayaa iska leh Maalinta Qiyaamaha, maalinta dadka lagu abaal-marinayo camalladooda, kuwa wanaagsan iyo kuwa xunba. Xusuusashada maalintaas waxay dhiirrigelisaa in loogu diyaargaroobo camal wanaagsan iyo ka joogsiga dambiyada.",
+          "after": "Alle keligiis ayaa iska leh Maalinta Qiyaamaha, maalinta dadka lagu abaalmarinayo camalladooda, kuwa wanaagsan iyo kuwa xunba. Xusuusashada maalintaas waxay dhiirrigelisaa in loogu diyaargaroobo camal wanaagsan iyo ka joogsiga dambiyada.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -252,7 +296,7 @@
     {
       "claimId": "001-c05",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -279,6 +323,28 @@
           "before": "يطلب العبد العون من الله وحده في جميع أموره، معتمدًا عليه في جلب النفع ودفع الضر، إذ لا يقدر على فعل الطاعات وترك المعاصي إلا بإعانة الله.",
           "after": "يَطْلُبُ الْعَبْدُ الْعَوْنَ مِنَ اللَّهِ وَحْدَهُ فِي جَمِيعِ أُمُورِهِ، مُعْتَمِدًا عَلَيْهِ فِي جَلْبِ النَّفْعِ وَدَفْعِ الضُّرِّ، إِذْ لَا يَقْدِرُ عَلَى فِعْلِ الطَّاعَاتِ وَتَرْكِ الْمَعَاصِي إِلَّا بِإِعَانَةِ اللَّهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "title",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Kaalmo weyddiisashada Alle keligiis",
+          "after": "Kaalmo weydiisashada Alle keligiis",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Addoonku arrimihiisa oo dhan wuxuu kaalmo ka weyddiistaa Alle keligiis, isagoo ku tiirsan inuu u keeno waxa dan u ah kana celiyo waxa dhibaya, maxaa yeelay qofna ma samayn karo waxa Alle lagu adeeco, kamana tegi karo dambiyada kaalmada Alle la'aanteed.",
+          "after": "Addoonku arrimihiisa oo dhan wuxuu kaalmo ka weydiistaa Alle keligiis, isagoo ku tiirsan inuu u keeno waxa dan u ah kana celiyo waxa dhibaya, maxaa yeelay qofna ma samayn karo waxa Alle lagu adeeco, kamana tegi karo dambiyada kaalmada Alle la'aanteed.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -286,7 +352,7 @@
     {
       "claimId": "001-c06",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -324,6 +390,17 @@
           "before": "يدعو العبد ربه أن يدله على الطريق المستقيم، وهو الإسلام، ويوفقه للعمل به ويثبته عليه، وهو طريق الأنبياء والصدّيقين والشهداء والصالحين. وهذا دعاء لا أمر موجّه إلى الناس، ويحتاج إليه العبد في كل ركعة.",
           "after": "يَدْعُو الْعَبْدُ رَبَّهُ أَنْ يَدُلَّهُ عَلَى الطَّرِيقِ الْمُسْتَقِيمِ، وَهُوَ الْإِسْلَامُ، وَيُوَفِّقَهُ لِلْعَمَلِ بِهِ وَيُثَبِّتَهُ عَلَيْهِ، وَهُوَ طَرِيقُ الْأَنْبِيَاءِ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ. وَهَذَا دُعَاءٌ لَا أَمْرٌ مُوَجَّهٌ إِلَى النَّاسِ، وَيَحْتَاجُ إِلَيْهِ الْعَبْدُ فِي كُلِّ رَكْعَةٍ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Addoonku wuxuu Rabbigiis ka baryayaa inuu ku hanuuniyo jidka toosan — oo ah Islaamka — kuna waafajiyo ku camal falkiisa kuna adkeeyo; waa jidka nebiyada, siddiiqiinta, shuhadada iyo kuwa wanaagsan. Tani waa baryo ee ma aha amar dadka loo jeediyey, addoonkuna wuxuu ugu baahan yahay rakcad kasta.",
+          "after": "Addoonku wuxuu Rabbigiis ka baryayaa inuu ku hanuuniyo jidka toosan — oo ah Islaamka — kuna waafajiyo ku camal falkiisa kuna adkeeyo; waa jidka nabiyada, siddiiqiinta, shuhadada iyo kuwa wanaagsan. Tani waa baryo ee ma aha amar dadka loo jeediyay, addoonkuna wuxuu ugu baahan yahay rakcad kasta.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -377,7 +454,7 @@
     {
       "claimId": "001-p02",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -404,6 +481,17 @@
           "before": "يسأل العبد ربه أن يجنبه طريق الذين عرفوا الحق ولم يعملوا به فاستحقوا غضب الله، وفيه تحذير من العلم بلا عمل.",
           "after": "يَسْأَلُ الْعَبْدُ رَبَّهُ أَنْ يُجَنِّبَهُ طَرِيقَ الَّذِينَ عَرَفُوا الْحَقَّ وَلَمْ يَعْمَلُوا بِهِ فَاسْتَحَقُّوا غَضَبَ اللَّهِ، وَفِيهِ تَحْذِيرٌ مِنَ الْعِلْمِ بِلَا عَمَلٍ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Addoonku wuxuu Rabbigiis ka baryayaa inuu ka fogeeyo jidka kuwii xaqa gartay laakiin aan ku camal falin, sidaasna ku mutaystay cadhada Alle. Waxay ka digaysaa cilmi aan camal lahayn.",
+          "after": "Addoonku wuxuu Rabbigiis ka baryayaa inuu ka fogeeyo jidka kuwii xaqa gartay laakiin aan ku camal falin, sidaasna ku mutaystay carada Alle. Waxay ka digaysaa cilmi aan camal lahayn.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

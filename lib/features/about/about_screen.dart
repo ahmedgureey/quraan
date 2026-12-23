@@ -116,12 +116,6 @@ class AboutScreen extends StatelessWidget {
                 ),
 
                 _Block(
-                  icon: AppIcons.verification,
-                  title: l10n.aboutVerificationTitle,
-                  body: l10n.aboutVerificationBody,
-                ),
-
-                _Block(
                   icon: AppIcons.offline,
                   title: l10n.aboutOfflineTitle,
                   body: l10n.aboutOfflineBody,

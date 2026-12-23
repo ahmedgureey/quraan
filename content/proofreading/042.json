@@ -52,6 +52,17 @@
           "before": "سورة الشورى سورة مكية. تذكر الوحي وعظمة الله، وأن الدين المشروع للأنبياء جميعًا واحد أُمر بإقامته وعدم التفرق فيه، ورد الاختلاف إلى الله، والرزق والمصائب، وصفات المؤمنين: التوكل واجتناب الكبائر والعفو والصلاة والشورى والإنفاق، وتختم بالدعوة إلى الاستجابة لله قبل مجيء يوم لا يمكن ردّه. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ الشُّورَى سُورَةٌ مَكِّيَّةٌ. تَذْكُرُ الْوَحْيَ وَعَظَمَةَ اللَّهِ، وَأَنَّ الدِّينَ الْمَشْرُوعَ لِلْأَنْبِيَاءِ جَمِيعًا وَاحِدٌ أُمِرَ بِإِقَامَتِهِ وَعَدَمِ التَّفَرُّقِ فِيهِ، وَرَدَّ الِاخْتِلَافِ إِلَى اللَّهِ، وَالرِّزْقَ وَالْمَصَائِبَ، وَصِفَاتِ الْمُؤْمِنِينَ: التَّوَكُّلَ وَاجْتِنَابَ الْكَبَائِرِ وَالْعَفْوَ وَالصَّلَاةَ وَالشُّورَى وَالْإِنْفَاقَ، وَتُخْتَمُ بِالدَّعْوَةِ إِلَى الِاسْتِجَابَةِ لِلَّهِ قَبْلَ مَجِيءِ يَوْمٍ لَا يُمْكِنُ رَدُّهُ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda Ash-Shuuraa waa suurad Makki ah. Waxay sheegtaa waxyiga iyo weynaanta Alle, in diinta loo jideeyey dhammaan nebiyada ay tahay mid, oo la faray in la oogo oo aan lagu kala qaybsamin, in khilaafka loo celiyo Alle, iyo rizqiga iyo musiibooyinka. Waxay kale oo ay sheegtaa sifooyinka mu'miniinta: tawakkulka, ka fogaanshaha dambiyada waaweyn, cafiska, salaadda, tashiga iyo bixinta. Waxay ku dhammaataa ugu yeedhidda in Alle loo jawaabo ka hor maalin aan dib loo celin karin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda Ash-Shuuraa waa suurad Makki ah. Waxay sheegtaa waxyiga iyo weynaanta Alle, in diinta loo jideeyay dhammaan nabiyada ay tahay mid, oo la faray in la oogo oo aan lagu kala qaybsamin, in khilaafka loo celiyo Alle, iyo rizqiga iyo musiibooyinka. Waxay kale oo ay sheegtaa sifooyinka mu'miniinta: tawakkulka, ka fogaanshaha dambiyada waaweyn, cafiska, salaadda, tashiga iyo bixinta. Waxay ku dhammaataa ugu yeeridda in Alle loo jawaabo ka hor maalin aan dib loo celin karin. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -104,7 +115,7 @@
     {
       "claimId": "042-c02",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -142,6 +153,17 @@
           "before": "شرع الله للناس الدين الذي وصّى به نوحًا وإبراهيم وموسى وعيسى، والذي أوحاه إلى نبيه ﷺ، وخلاصته: أن يقيموا الدين ولا يتفرقوا فيه.",
           "after": "شَرَعَ اللَّهُ لِلنَّاسِ الدِّينَ الَّذِي وَصَّى بِهِ نُوحًا وَإِبْرَاهِيمَ وَمُوسَى وَعِيسَى، وَالَّذِي أَوْحَاهُ إِلَى نَبِيِّهِ ﷺ، وَخُلَاصَتُهُ: أَنْ يُقِيمُوا الدِّينَ وَلَا يَتَفَرَّقُوا فِيهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle wuxuu dadka u jideeyey diintii uu u dardaarmay Nuux, Ibraahiim, Muuse iyo Ciise, iyo tii uu u waxyooday Nebigiisa ﷺ; nuxurkeeduna waa in diinta la oogo oo aan lagu kala qaybsamin.",
+          "after": "Alle wuxuu dadka u jideeyay diintii uu u dardaarmay Nuux, Ibraahiim, Muuse iyo Ciise, iyo tii uu u waxyooday Nabigiisa ﷺ; nuxurkeeduna waa in diinta la oogo oo aan lagu kala qaybsamin.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": [
@@ -190,7 +212,7 @@
     {
       "claimId": "042-c04",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -217,6 +239,17 @@
           "before": "نعيم الآخرة الدائم مُعدّ للمؤمنين المعتمدين على ربهم وحده، الذين يبتعدون عن كبائر الذنوب وقبائح المعاصي، ويصفحون عمّن أساء إليهم إذا غضبوا.",
           "after": "نَعِيمُ الْآخِرَةِ الدَّائِمُ مُعَدٌّ لِلْمُؤْمِنِينَ الْمُعْتَمِدِينَ عَلَى رَبِّهِمْ وَحْدَهُ، الَّذِينَ يَبْتَعِدُونَ عَنْ كَبَائِرِ الذُّنُوبِ وَقَبَائِحِ الْمَعَاصِي، وَيَصْفَحُونَ عَمَّنْ أَسَاءَ إِلَيْهِمْ إِذَا غَضِبُوا.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Nimcada aakhirada ee waaraysa waxaa loo diyaariyey mu'miniinta Rabbigood keligiis isku halleeya, ka fogaada dambiyada waaweyn iyo dambiyada foosha xun, oo markay cadhoodaan cafiya kuwii xumeeyey.",
+          "after": "Nimcada aakhirada ee waaraysa waxaa loo diyaariyay mu'miniinta Rabbigood keligiis isku halleeya, ka fogaada dambiyada waaweyn iyo dambiyada foosha xun, oo markay caroodaan cafiya kuwii xumeeyay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -224,7 +257,7 @@
     {
       "claimId": "042-c05",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "corrected",
         "crossLanguage": "consistent"
@@ -273,6 +306,17 @@
           "before": "أُثني على المؤمنين بإجابتهم دعوة ربهم، وإقامتهم الصلاة، وتشاورهم فيما بينهم في شؤونهم، وإنفاقهم مما رزقهم الله.",
           "after": "أُثْنِيَ عَلَى الْمُؤْمِنِينَ بِإِجَابَتِهِمْ دَعْوَةَ رَبِّهِمْ، وَإِقَامَتِهِمُ الصَّلَاةَ، وَتَشَاوُرِهِمْ فِيمَا بَيْنَهُمْ فِي شُؤُونِهِمْ، وَإِنْفَاقِهِمْ مِمَّا رَزَقَهُمُ اللَّهُ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Mu'miniinta waxaa lagu ammaanay inay Rabbigood u jawaabeen, salaadda ooganeen, arrimahoodu tashi dhexdooda ah yihiin, waxa Alle siiyeyna ay ka bixiyaan.",
+          "after": "Mu'miniinta waxaa lagu ammaanay inay Rabbigood u jawaabeen, salaadda ooganeen, arrimahoodu tashi dhexdooda ah yihiin, waxa Alle siiyayna ay ka bixiyaan.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -363,6 +407,17 @@
           "before": "من الدين المشروع للأنبياء جميعًا ترك التفرق فيه، وقال الميسر: إقامته بالتوحيد وطاعة الله.",
           "after": "مِنَ الدِّينِ الْمَشْرُوعِ لِلْأَنْبِيَاءِ جَمِيعًا تَرْكُ التَّفَرُّقِ فِيهِ، وَقَالَ الْمُيَسَّرُ: إِقَامَتُهُ بِالتَّوْحِيدِ وَطَاعَةِ اللَّهِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Diinta loo jideeyey nebiyada oo dhan waxaa ku jira in aan lagu kala qaybsamin. Al-Muyassar: diinta waxaa lagu oogaa tawxiidka iyo adeecidda Alle.",
+          "after": "Diinta loo jideeyay nabiyada oo dhan waxaa ku jira in aan lagu kala qaybsamin. Al-Muyassar: diinta waxaa lagu oogaa tawxiidka iyo adeecidda Alle.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": [
@@ -433,7 +488,7 @@
     {
       "claimId": "042-p03",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -460,6 +515,17 @@
           "before": "ما يصيب الناس من مصيبة في أنفسهم وأموالهم فبما كسبت أيديهم من الذنوب، ويعفو الله عن كثير.",
           "after": "مَا يُصِيبُ النَّاسَ مِنْ مُصِيبَةٍ فِي أَنْفُسِهِمْ وَأَمْوَالِهِمْ فَبِمَا كَسَبَتْ أَيْدِيهِمْ مِنَ الذُّنُوبِ، وَيَعْفُو اللَّهُ عَنْ كَثِيرٍ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Musiibada qofka gaadha naftiisa ama xoolihiisa waxay ka timaaddaa dambiyada uu kasbaday, Allena wax badan ayuu dhaafaa.",
+          "after": "Musiibada qofka gaara naftiisa ama xoolihiisa waxay ka timaaddaa dambiyada uu kasbaday, Allena wax badan ayuu dhaafaa.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []

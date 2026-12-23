@@ -14,7 +14,7 @@
     {
       "claimId": "095-overview",
       "result": {
-        "so": "ok",
+        "so": "corrected",
         "ar": "corrected",
         "en": "ok",
         "crossLanguage": "consistent"
@@ -41,6 +41,17 @@
           "before": "سورة التين سورة مكية. تقسم بالتين والزيتون وطور سيناء والبلد الأمين مكة، على أن الله خلق الإنسان في أحسن صورة، ثم يُردّ إلى الأسفل، ويُستثنى من ذلك أهل الإيمان والعمل الصالح، وتسأل الإنسان عما يحمله على التكذيب بيوم الجزاء. والتعاليم المختارة ليست حصرًا لما في السورة.",
           "after": "سُورَةُ التِّينِ سُورَةٌ مَكِّيَّةٌ. تُقْسِمُ بِالتِّينِ وَالزَّيْتُونِ وَطُورِ سَيْنَاءَ وَالْبَلَدِ الْأَمِينِ مَكَّةَ، عَلَى أَنَّ اللَّهَ خَلَقَ الْإِنْسَانَ فِي أَحْسَنِ صُورَةٍ، ثُمَّ يُرَدُّ إِلَى الْأَسْفَلِ، وَيُسْتَثْنَى مِنْ ذَلِكَ أَهْلُ الْإِيمَانِ وَالْعَمَلِ الصَّالِحِ، وَتَسْأَلُ الْإِنْسَانَ عَمَّا يَحْمِلُهُ عَلَى التَّكْذِيبِ بِيَوْمِ الْجَزَاءِ. وَالتَّعَالِيمُ الْمُخْتَارَةُ لَيْسَتْ حَصْرًا لِمَا فِي السُّورَةِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "text",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Suuradda At-Tiin waa suurad Makki ah. Waxay ku dhaartaa tiinka iyo saytuunka, Buur Siinaa iyo magaalada aaminka ah ee Makka, in Alle bini-aadamka ku abuuray qaab ugu wanaagsan, kadibna loo celiyo meesha ugu hoosaysa, marka laga reebo kuwa rumeeyey oo camal wanaagsan falay. Waxay bini-aadamka weydiinaysaa waxa ku kalifaya beeninta Maalinta Abaalgudka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "after": "Suuradda At-Tiin waa suurad Makki ah. Waxay ku dhaartaa tiinka iyo saytuunka, Buur Siinaa iyo magaalada aaminka ah ee Makka, in Alle bini-aadamka ku abuuray qaab ugu wanaagsan, kadibna loo celiyo meesha ugu hoosaysa, marka laga reebo kuwa rumeeyay oo camal wanaagsan falay. Waxay bini-aadamka weydiinaysaa waxa ku kalifaya beeninta Maalinta Abaalgudka. Casharrada la doortay ma aha liis dhammaystiran.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
@@ -97,6 +108,17 @@
           "before": "خلق الله الإنسان في أعدل خلق، والذين آمنوا بالله وعملوا الصالحات لهم ثواب دائم غير مقطوع وإن هرموا، وقال السعدي: هذه النعمة العظيمة ينبغي القيام بشكرها، وأكثر الخلق منحرفون عن شكر المنعم.",
           "after": "خَلَقَ اللَّهُ الْإِنْسَانَ فِي أَعْدَلِ خَلْقٍ، وَالَّذِينَ آمَنُوا بِاللَّهِ وَعَمِلُوا الصَّالِحَاتِ لَهُمْ ثَوَابٌ دَائِمٌ غَيْرُ مَقْطُوعٍ وَإِنْ هَرِمُوا، وَقَالَ السَّعْدِيُّ: هَذِهِ النِّعْمَةُ الْعَظِيمَةُ يَنْبَغِي الْقِيَامُ بِشُكْرِهَا، وَأَكْثَرُ الْخَلْقِ مُنْحَرِفُونَ عَنْ شُكْرِ الْمُنْعِمِ.",
           "note": "Full vocalisation (tashkeel) by an AI at the owner's request, 2026-12-23. Marks only: no letter, word or punctuation changed. Not checked by a human specialist."
+        },
+        {
+          "language": "so",
+          "field": "explanation",
+          "types": [
+            "spelling"
+          ],
+          "severity": "minor",
+          "before": "Alle bini-aadamka wuxuu ku abuuray qaab ugu wanaagsan, kuwa rumeeya Alle oo camallo wanaagsan fala waxaa u sugan abaalgud joogto ah oo aan go'ayn, xataa haddii ay gaboobaan. Al-Sacdi: nimcadan weyn waxaa habboon in lagu mahadnaqo; inta badan abuurkuna way ka leexdeen ku mahadnaqidda kan nimcada bixiyey.",
+          "after": "Alle bini-aadamka wuxuu ku abuuray qaab ugu wanaagsan, kuwa rumeeya Alle oo camallo wanaagsan fala waxaa u sugan abaalgud joogto ah oo aan go'ayn, xataa haddii ay gaboobaan. Al-Sacdi: nimcadan weyn waxaa habboon in lagu mahadnaqo; inta badan abuurkuna way ka leexdeen ku mahadnaqidda kan nimcada bixiyay.",
+          "note": "Spelling only, chosen by the owner, 2026-12-23: one form for words written two ways (nimco, Nabiga, dambi, weydii, abaalmarin, -ay for -ey, r for dh) and a few misspellings. No word added, removed or moved. By an AI; not checked by a human language reviewer."
         }
       ],
       "findings": []
