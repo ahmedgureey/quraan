@@ -1,0 +1,494 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Definitions shared by the content schemas",
+  "$defs": {
+    "surahId": {
+      "type": "string",
+      "pattern": "^(00[1-9]|0[1-9][0-9]|10[0-9]|11[0-4])$"
+    },
+    "surahNumber": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 114
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "sourceId": {
+      "enum": [
+        "saadi",
+        "ibn-kathir",
+        "muyassar",
+        "mukhtasar"
+      ]
+    },
+    "verificationStatus": {
+      "enum": [
+        "placeholder",
+        "draft",
+        "under_review",
+        "revision_required",
+        "verified"
+      ]
+    },
+    "translationStatus": {
+      "enum": [
+        "not_translated",
+        "translated",
+        "language_reviewed",
+        "meaning_reviewed",
+        "approved"
+      ]
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+    },
+    "reviewerId": {
+      "type": "string",
+      "pattern": "^R-[0-9]{2,}$"
+    },
+    "contentHash": {
+      "type": "string",
+      "pattern": "^fnv1a64:[0-9a-f]{16}$"
+    },
+    "localizedText": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "so",
+        "ar",
+        "en"
+      ],
+      "properties": {
+        "so": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ar": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "en": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "description": "All three keys are required; null means not translated yet."
+    },
+    "fullText": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "so",
+        "ar",
+        "en"
+      ],
+      "properties": {
+        "so": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "ar": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "en": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      }
+    },
+    "verseRange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from",
+        "to"
+      ],
+      "properties": {
+        "from": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 286
+        },
+        "to": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 286
+        }
+      }
+    },
+    "verses": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/verseRange"
+      }
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceId",
+        "surah",
+        "status"
+      ],
+      "properties": {
+        "sourceId": {
+          "$ref": "common.schema.json#/$defs/sourceId"
+        },
+        "surah": {
+          "$ref": "common.schema.json#/$defs/surahNumber"
+        },
+        "verses": {
+          "$ref": "common.schema.json#/$defs/verseRange"
+        },
+        "location": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {
+            "volume": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            },
+            "page": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            },
+            "section": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "edition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "digitalReference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "$ref": "common.schema.json#/$defs/verificationStatus"
+        }
+      }
+    },
+    "topicReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceId",
+        "surah",
+        "verses",
+        "status",
+        "topic"
+      ],
+      "properties": {
+        "sourceId": {
+          "$ref": "common.schema.json#/$defs/sourceId"
+        },
+        "surah": {
+          "$ref": "common.schema.json#/$defs/surahNumber"
+        },
+        "verses": {
+          "$ref": "common.schema.json#/$defs/verseRange"
+        },
+        "location": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {
+            "volume": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            },
+            "page": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            },
+            "section": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "edition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "digitalReference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "$ref": "common.schema.json#/$defs/verificationStatus"
+        },
+        "topic": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      }
+    },
+    "translationRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/translationStatus"
+        },
+        "aiAssisted": {
+          "type": "boolean"
+        },
+        "sourceContentVersion": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "sourceHash": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^fnv1a64:[0-9a-f]{16}$"
+        }
+      }
+    },
+    "reviewEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "date",
+        "status",
+        "reviewerId",
+        "role",
+        "contentVersion"
+      ],
+      "properties": {
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "status": {
+          "type": "string"
+        },
+        "reviewerId": {
+          "$ref": "#/$defs/reviewerId"
+        },
+        "role": {
+          "enum": [
+            "author",
+            "source_checker",
+            "scholar",
+            "translator",
+            "language_reviewer"
+          ]
+        },
+        "contentVersion": {
+          "$ref": "#/$defs/version"
+        },
+        "language": {
+          "enum": [
+            "so",
+            "ar",
+            "en",
+            null
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "corrections": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      },
+      "if": {
+        "required": [
+          "language"
+        ],
+        "properties": {
+          "language": {
+            "type": "string"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "$ref": "#/$defs/translationStatus"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "status": {
+            "$ref": "#/$defs/verificationStatus"
+          }
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "aiAssisted",
+        "translations"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/verificationStatus"
+        },
+        "aiAssisted": {
+          "type": "boolean"
+        },
+        "reviewedBy": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "approvedContentVersion": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "approvedContentHash": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "translations": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "so",
+            "ar",
+            "en"
+          ],
+          "properties": {
+            "so": {
+              "$ref": "#/$defs/translationRecord"
+            },
+            "ar": {
+              "$ref": "#/$defs/translationRecord"
+            },
+            "en": {
+              "$ref": "#/$defs/translationRecord"
+            }
+          }
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reviewEvent"
+          }
+        }
+      },
+      "$comment": "Approval fields and the verified status belong together. The validator checks that they are true.",
+      "if": {
+        "properties": {
+          "status": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "reviewedBy",
+          "reviewedAt",
+          "approvedContentVersion",
+          "approvedContentHash",
+          "history"
+        ],
+        "properties": {
+          "reviewedBy": {
+            "$ref": "#/$defs/reviewerId"
+          },
+          "reviewedAt": {
+            "$ref": "#/$defs/date"
+          },
+          "approvedContentVersion": {
+            "type": "integer"
+          },
+          "approvedContentHash": {
+            "$ref": "#/$defs/contentHash"
+          },
+          "history": {
+            "minItems": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "reviewedBy": {
+            "type": "null"
+          },
+          "reviewedAt": {
+            "type": "null"
+          },
+          "approvedContentVersion": {
+            "type": "null"
+          },
+          "approvedContentHash": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  }
+}

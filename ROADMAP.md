@@ -350,7 +350,12 @@ Pilot Surahs (1, 2, 103, 112) are reviewed and reused, not regenerated. In batch
 - Introduction, key themes, lessons, revelation context and related Surahs for all 114 Surahs, in three languages, with sources.
 - **Not done:** any human review; a check against an Asbab al-Nuzul work; any check on a phone; iOS build.
 
-## Phase 27 — NOT authorized (requires owner approval)
+## Phase 27 — Technical Reliability, Validation & Maintenance ✅ done (2026-12-23)
+**Actual status:** LOCAL_DATA_INTEGRITY_REPORT.md, JSON_SCHEMA_VALIDATION_REPORT.md, APP_RELIABILITY_REPORT.md, APP_SIZE_REPORT.md, BATTERY_OPTIMIZATION_REPORT.md, BACKUP_RESTORE_REPORT.md, PHASE_27_TEST_REPORT.md.
+- JSON Schemas, integrity and completeness checkers, recovery from damaged content and storage, local backup and restore, an idle limit for "keep screen on".
+- **Not done:** any check on a phone; iOS code not compiled (no Mac); battery not measured; new Somali and Arabic interface text needs a native reader.
+
+## Phase 28 — NOT authorized (requires owner approval)
 
 ## Phase 23 — NOT authorized (requires owner approval)
 

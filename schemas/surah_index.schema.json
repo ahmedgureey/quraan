@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "surah_index.schema.json",
+  "title": "assets/data/surah_index.json (DATA_MODEL.md §4)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "surahs"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 2
+    },
+    "surahs": {
+      "type": "array",
+      "minItems": 114,
+      "maxItems": 114,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "number",
+          "names",
+          "revelation",
+          "ayahCount",
+          "path",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/surahId"
+          },
+          "number": {
+            "$ref": "common.schema.json#/$defs/surahNumber"
+          },
+          "names": {
+            "$ref": "common.schema.json#/$defs/fullText"
+          },
+          "revelation": {
+            "enum": [
+              "makki",
+              "madani"
+            ]
+          },
+          "ayahCount": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 286
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^surahs/[0-9]{3}\\.json$"
+          },
+          "status": {
+            "$ref": "common.schema.json#/$defs/verificationStatus"
+          },
+          "contentStatus": {
+            "enum": [
+              "available",
+              "pending"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -21,6 +21,14 @@ class _BrokenStore extends InMemorySharedPreferencesStore {
   Future<bool> remove(String key) => throw Exception('disk error');
 }
 
+class _RefusesCopies extends InMemorySharedPreferencesStore {
+  _RefusesCopies(super.data) : super.withData();
+  @override
+  Future<bool> setValue(String type, String key, Object value) async =>
+      !key.contains(PrefKeys.recoveryPrefix) &&
+      await super.setValue(type, key, value);
+}
+
 void main() {
   Future<UserDataRepository> repo([
     Map<String, Object> prefs = const {},
@@ -179,10 +187,90 @@ void main() {
     }
     expect(c.notes, {2: 'kept'});
     for (final bad in ['{', '[]', 'null', '']) {
-      expect((await repo({PrefKeys.positions: bad})).loadPositions(), isEmpty);
+      expect((await repo({PrefKeys.positions: bad})).load().positions, isEmpty);
     }
     // And it can be written again.
     expect(await c.setBookmark(5, on: true), isTrue);
+  });
+
+  group('damaged values are never lost (Phase 27)', () {
+    final damaged = {
+      PrefKeys.favorites: ['002', 'x'],
+      PrefKeys.positions: '{"002":["a",0.5],',
+      PrefKeys.note('003'): 42,
+    };
+    Future<SharedPreferences> stored() => SharedPreferences.getInstance();
+    String copy(String key) => '${PrefKeys.recoveryPrefix}$key';
+
+    test('reading changes nothing; the first write keeps a copy', () async {
+      final c = await controller(damaged);
+      final prefs = await stored();
+      expect(prefs.getKeys(), damaged.keys.toSet());
+      expect(c.unreadableData, contains('["002","x"]'));
+
+      expect(await c.setFavorite(5, on: true), isTrue);
+      expect(await c.setNote(3, 'new'), isTrue);
+      expect(await c.setPosition(4, (anchor: 'b', fraction: 0)), isTrue);
+      expect(prefs.get(PrefKeys.favorites), ['005', '002']);
+      expect(prefs.get(copy(PrefKeys.favorites)), '["002","x"]');
+      expect(prefs.get(copy(PrefKeys.note('003'))), '42');
+      expect(
+        prefs.get(copy(PrefKeys.positions)),
+        contains(r'{\"002\":[\"a\",0.5],'),
+      );
+
+      // Still offered after a restart, and written only once.
+      final again = await restart();
+      expect(again.unreadableData, contains('["002","x"]'));
+      await again.setFavorite(6, on: true);
+      expect(prefs.get(copy(PrefKeys.favorites)), '["002","x"]');
+    });
+
+    test('a second damage does not replace the first copy', () async {
+      final c = await controller({
+        ...damaged,
+        copy(PrefKeys.favorites): '["first"]',
+      });
+      await c.setFavorite(5, on: true);
+      expect(c.unreadableData, allOf(contains('first'), contains('"x"')));
+    });
+
+    test('only the reader deletes them; the valid part stays', () async {
+      final c = await controller(damaged);
+      await c.setNote(3, 'new');
+      expect(await c.deleteUnreadableData(), isTrue);
+      expect(c.unreadableData, isNull);
+      final again = await restart();
+      expect(again.unreadableData, isNull);
+      expect(again.favorites, [2]);
+      expect(again.notes, {3: 'new'});
+    });
+
+    test('no copy possible: the damaged value is not overwritten', () async {
+      final store = _RefusesCopies({
+        for (final e in damaged.entries) 'flutter.${e.key}': e.value,
+      });
+      SharedPreferences.resetStatic();
+      SharedPreferencesStorePlatform.instance = store;
+      final c = UserDataController(
+        UserDataRepository(await SharedPreferences.getInstance()),
+      );
+      addTearDown(c.dispose);
+      expect(await c.setFavorite(5, on: true), isFalse);
+      final all = await store.getAll();
+      expect(all['flutter.${PrefKeys.favorites}'], ['002', 'x']);
+    });
+
+    test('valid, missing and repeated values are not "damaged"', () async {
+      final c = await controller({
+        PrefKeys.favorites: ['002', '002'],
+        PrefKeys.bookmarks: <String>[],
+        PrefKeys.positions: '{}',
+        PrefKeys.note('002'): '  ',
+      });
+      expect(c.unreadableData, isNull);
+      expect(c.favorites, [2]);
+    });
   });
 
   test('a failed save is reported; a note is not shown as saved', () async {

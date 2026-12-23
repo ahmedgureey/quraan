@@ -161,16 +161,29 @@ void main() {
       await a;
     });
 
-    test('a failed build is forgotten so Retry works', () async {
+    test('an unreadable Surah is left out, named, and tried again', () async {
       final r = repo();
       bundle.files.remove('assets/data/surahs/003.json');
-      await expectLater(
-        r.teachingSearchIndex(AppLanguage.en),
-        throwsA(isA<ContentNotFoundException>()),
-      );
+      final partial = await r.teachingSearchIndex(AppLanguage.en);
+      expect(partial.length, 6);
+      expect(partial.unreadable, {3});
       bundle.files['assets/data/surahs/003.json'] = enc(
         surah(number: 3, ayahCount: 200),
       );
+      final whole = await r.teachingSearchIndex(AppLanguage.en);
+      expect(whole.length, 9);
+      expect(whole.unreadable, isEmpty);
+    });
+
+    test('a failed build is forgotten so Retry works', () async {
+      final r = repo();
+      final files = {...bundle.files};
+      bundle.files.removeWhere((path, _) => path.contains('/surahs/'));
+      await expectLater(
+        r.teachingSearchIndex(AppLanguage.en),
+        throwsA(isA<ContentException>()),
+      );
+      bundle.files.addAll(files);
       expect((await r.teachingSearchIndex(AppLanguage.en)).length, 9);
     });
   });

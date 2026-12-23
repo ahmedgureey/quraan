@@ -1,3 +1,4 @@
+import '../content_exception.dart';
 import 'content_metadata.dart';
 import 'json_reader.dart';
 import 'localized_text.dart';
@@ -93,7 +94,7 @@ final class SurahSummary {
 
 /// assets/data/surah_index.json.
 final class SurahIndex {
-  const SurahIndex(this.surahs);
+  const SurahIndex(this.surahs, {this.problems = const []});
 
   factory SurahIndex.fromJson(Object? json, String path) {
     final r = JsonReader(json, path);
@@ -101,8 +102,49 @@ final class SurahIndex {
     return SurahIndex(r.list('surahs', SurahSummary.fromJson));
   }
 
+  /// For the running app: one damaged entry must not take the whole app down.
+  /// Entries that cannot be trusted are left out and named in [problems];
+  /// each Surah is listed at most once, in canonical order. Throws when
+  /// nothing is readable. The validator uses the strict [SurahIndex.fromJson].
+  factory SurahIndex.tolerant(Object? json, String path) {
+    final r = JsonReader(json, path);
+    checkSchemaVersion(r);
+    final problems = <ContentException>[];
+    final byNumber = <int, SurahSummary>{};
+    for (final (i, entry) in r.list('surahs', (v, _) => v).indexed) {
+      final at = '$path.surahs[$i]';
+      try {
+        final s = SurahSummary.fromJson(entry, at);
+        if (s.number < 1 ||
+            s.id != SurahSummary.idFor(s.number) ||
+            s.path != 'surahs/${s.id}.json') {
+          throw ContentFormatException(
+            'number ${s.number}, id "${s.id}" and path "${s.path}" disagree',
+            path: at,
+          );
+        }
+        if (byNumber.containsKey(s.number)) {
+          throw ContentFormatException(
+            'Surah ${s.number} is listed twice',
+            path: at,
+          );
+        }
+        byNumber[s.number] = s;
+      } on ContentException catch (e) {
+        problems.add(e);
+      }
+    }
+    if (byNumber.isEmpty && problems.isNotEmpty) throw problems.first;
+    return SurahIndex([
+      for (final n in byNumber.keys.toList()..sort()) byNumber[n]!,
+    ], problems: problems);
+  }
+
   /// In canonical order (validated).
   final List<SurahSummary> surahs;
+
+  /// Entries left out by [SurahIndex.tolerant].
+  final List<ContentException> problems;
 
   SurahSummary? byNumber(int number) {
     for (final s in surahs) {

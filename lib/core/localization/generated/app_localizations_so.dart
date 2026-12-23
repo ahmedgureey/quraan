@@ -17,7 +17,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get contentLoadError =>
-      'Waxyaabaha app-ka lama soo rari karin. Fadlan dib u rakib app-ka.';
+      'Waxyaabaha app-ka lama soo rari karin. Fadlan cusboonaysii app-ka. Haddii dib loo rakibo, qoraalladaada iyo liisaskaagu way tirtirmayaan.';
 
   @override
   String get retry => 'Isku day mar kale';
@@ -295,7 +295,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get errorContentInvalid =>
-      'Waxyaabahan lama akhrin karo. Fadlan cusboonaysii ama dib u rakib app-ka.';
+      'Waxyaabahan lama akhrin karo. Fadlan cusboonaysii app-ka. Ka hor intaadan dib u rakibin, kayd ka samee Dejinta.';
 
   @override
   String get errorContentVersion =>
@@ -536,7 +536,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get keepAwakeInfo =>
-      'Marka suurad furan tahay oo keliya. Batari badan ayay isticmaashaa.';
+      'Marka suurad furan tahay oo keliya, iyo 10 daqiiqo kadib taabashadii ugu dambaysay. Batari badan ayay isticmaashaa.';
 
   @override
   String get keepAwakeUnavailable =>
@@ -584,4 +584,162 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get sectionRelatedSurahs => 'Suuradaha la xiriira';
+
+  @override
+  String get partFailed =>
+      'Qaybtan lama soo bandhigi karin. Dib u noqo oo isku day mar kale.';
+
+  @override
+  String listIncomplete(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count suuradood lama akhrin karin, liiskana kuma jiraan. Fadlan cusboonaysii app-ka.',
+      one: '1 suurad lama akhrin karin, liiskana kuma jirto. Fadlan cusboonaysii app-ka.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String searchIncomplete(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Qoraalka $count suuradood lama akhrin karin, lagamana raadin.',
+      one: 'Qoraalka 1 suurad lama akhrin karin, lagamana raadin.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get surahIncomplete =>
+      'Qayb ka mid ah boggan lama akhrin karin, way maqan tahay ama way dhiman tahay. Fadlan cusboonaysii app-ka.';
+
+  @override
+  String get storageUnavailable =>
+      'Xogta ku kaydsan qalabkan lama furi karin. Lama tirtirin. Isbeddellada aad hadda samayso lama kaydinayo. Xir app-ka oo mar kale fur.';
+
+  @override
+  String get backupTitle => 'Kaydinta iyo soo celinta';
+
+  @override
+  String get backupIntro =>
+      'Kaydku wuxuu ka kooban yahay suuradaha aad jeceshahay, kuwa calaamadaysan, kuwa dhawaan la furay, meelaha aad ka joogsatay, qoraalladaada iyo dejinta. Waa hal fayl oo lagu kaydiyo meesha aad doorato. App-ku meelna uma diro.';
+
+  @override
+  String get backupPlainText =>
+      'Qof kasta oo faylka furaa wuu akhrin karaa qoraalladaada.';
+
+  @override
+  String get backupSaveTitle => 'Kaydi';
+
+  @override
+  String get backupSave => 'Samee kayd';
+
+  @override
+  String get backupSaved => 'Kaydka waa la sameeyay.';
+
+  @override
+  String get backupSaveFailed => 'Kaydka lama samayn karin.';
+
+  @override
+  String get backupUnavailable =>
+      'Qalabkani ma laha shaashad faylasha laga doorto.';
+
+  @override
+  String get backupRestoreTitle => 'Soo celi';
+
+  @override
+  String get backupRestoreInfo =>
+      'Marka hore waxaad arkaysaa waxa faylka ku jira. Waxba isma beddelaan ilaa aad doorato. Kaydku marnaba ma beddelo waxa suuradaha app-ka ku jira.';
+
+  @override
+  String get backupOpen => 'Dooro faylka kaydka';
+
+  @override
+  String get backupOpenFailed => 'Faylka lama furi karin.';
+
+  @override
+  String get backupNotABackup =>
+      'Faylkani ma aha kaydka app-kan. Waxba lama beddelin.';
+
+  @override
+  String get backupNewerVersion =>
+      'Kaydkan waxaa sameeyay nuqul ka cusub app-kan. Fadlan cusboonaysii app-ka. Waxba lama beddelin.';
+
+  @override
+  String get backupDamaged =>
+      'Kaydkani wuu dhaawacan yahay lamana isticmaali karo. Waxba lama beddelin.';
+
+  @override
+  String backupFrom(String date) {
+    return 'Kaydka $date';
+  }
+
+  @override
+  String get readingPlaces => 'Meelaha akhriska';
+
+  @override
+  String backupDifferingNotes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count suuradood qoraalladaada halkan ku jira way ka duwan yihiin kuwa faylka. \"Ku dar\" wuxuu haynayaa kuwa halkan.',
+      one: '1 suurad qoraalkaaga halkan ku jira wuu ka duwan yahay kan faylka. \"Ku dar\" wuxuu haynayaa kan halkan.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get backupMergeInfo =>
+      'Ku dar: waxa halkan ka maqan ayaa xogtaada lagu daraa. Qoraalladaada, meelaha akhriska iyo dejinta qalabkan sidooda ayay ahaanayaan.';
+
+  @override
+  String get backupMerge => 'Ku dar xogtayda';
+
+  @override
+  String get backupReplaceInfo =>
+      'Beddel: wuxuu tirtiraa xogtaada iyo dejintaada qalabkan, wuxuuna geliyaa kuwa faylka.';
+
+  @override
+  String get backupReplace => 'Beddel xogtayda';
+
+  @override
+  String get backupReplaceTitle => 'Ma beddeshaa xogtaada?';
+
+  @override
+  String get backupReplaceMessage =>
+      'Suuradaha aad jeceshahay, kuwa calaamadaysan, taariikhda, meelaha akhriska, qoraallada iyo dejinta qalabkan waa la tirtirayaa, waxaana lagu beddelayaa kuwa faylka. Dib looma soo celin karo.';
+
+  @override
+  String get backupRestored => 'Kaydka waa la soo celiyay.';
+
+  @override
+  String get backupRestoreFailed =>
+      'Kaydka lama soo celin karin. Hubi in xogtaadu sidii hore tahay.';
+
+  @override
+  String get unreadableTitle => 'Xogta kaydsan qaarkeed lama akhrin karin';
+
+  @override
+  String get unreadableInfo =>
+      'App-ku xogtan sideedii ayuu u hayaa, mana tirtirin. Waxaad u koobi garayn kartaa qoraal ahaan, tusaale si aad u hesho erayadii qoraal aad qortay.';
+
+  @override
+  String get unreadableCopy => 'Koobi garee qoraal ahaan';
+
+  @override
+  String get unreadableDelete => 'Tirtir xogta aan la akhrin karin';
+
+  @override
+  String get unreadableDeleteMessage =>
+      'Xogta aan la akhrin karin oo keliya ayaa la tirtirayaa. Wax kasta oo aad app-ka ku aragto way sii jirayaan. Dib looma soo celin karo.';
+
+  @override
+  String get copiedMessage => 'Waa la koobi gareeyay.';
+
+  @override
+  String get copyFailed => 'Qoraalka lama koobi garayn karin.';
 }

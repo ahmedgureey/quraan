@@ -12,6 +12,7 @@ import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/app_dialog.dart';
 import '../../core/widgets/app_top_bar.dart';
+import '../../core/widgets/content_notice.dart';
 import '../../core/widgets/language_option_tile.dart';
 import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/reading_options.dart';
@@ -47,7 +48,16 @@ class SettingsScreen extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      if (controller.lastSaveFailed)
+                      if (!AppScope.of(context).storageAvailable)
+                        Padding(
+                          padding: const EdgeInsetsDirectional.only(
+                            top: AppSpacing.sm,
+                          ),
+                          child: ContentNotice(
+                            message: l10n.storageUnavailable,
+                          ),
+                        )
+                      else if (controller.lastSaveFailed)
                         Padding(
                           padding: const EdgeInsetsDirectional.only(
                             top: AppSpacing.sm,
@@ -132,6 +142,14 @@ class SettingsScreen extends StatelessWidget {
                             ),
                           );
                         },
+                      ),
+
+                      SettingsRow(
+                        key: const ValueKey('settings-backup'),
+                        icon: AppIcons.backup,
+                        title: l10n.backupTitle,
+                        onTap: () =>
+                            Navigator.of(context).pushNamed(AppRoutes.backup),
                       ),
 
                       SettingsGroupLabel(l10n.settingsAppInfo),

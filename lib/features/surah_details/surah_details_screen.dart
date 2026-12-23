@@ -34,7 +34,6 @@ import '../../data/models/surah_education.dart';
 import '../../data/models/surah_summary.dart';
 import '../../data/models/teaching.dart';
 import '../../data/models/verification.dart';
-import '../../data/repositories/surah_repository.dart';
 import '../../data/repositories/user_data_repository.dart';
 import '../library/user_data_messages.dart';
 import '../surah_list/surah_formatting.dart';
@@ -63,6 +62,10 @@ typedef _DetailsData = ({
   SurahEducation? education,
   List<SurahSummary> all,
   Map<String, TafsirSource> sources,
+
+  /// Part of the page (educational sections, names of the sources) could
+  /// not be read; the page says so.
+  bool incomplete,
 });
 
 class _SurahDetailsScreenState extends State<SurahDetailsScreen> {
@@ -82,7 +85,17 @@ class _SurahDetailsScreenState extends State<SurahDetailsScreen> {
     unawaited(scope.settingsController.rememberLastRead(surah.number));
     unawaited(scope.userData.addRecent(surah.number));
     final all = await repository.listSurahs();
-    final education = await _loadEducation(repository, surah);
+    // The Surah itself never waits for a repair of its additions: a broken
+    // education file or metadata.json is shown as a notice.
+    var incomplete = false;
+    SurahEducation? education;
+    try {
+      if (!surah.isPending) {
+        education = await repository.education(surah.number);
+      }
+    } on ContentException {
+      incomplete = true;
+    }
     final ids = {
       for (final r in surah.overview.references) r.sourceId,
       for (final t in surah.teachings)
@@ -90,25 +103,21 @@ class _SurahDetailsScreenState extends State<SurahDetailsScreen> {
       for (final r in education?.references ?? <TafsirReference>[]) r.sourceId,
     };
     final sources = <String, TafsirSource>{};
-    for (final id in ids) {
-      final source = await repository.source(id);
-      if (source != null) sources[id] = source;
-    }
-    return (surah: surah, education: education, all: all, sources: sources);
-  }
-
-  /// The educational sections are an addition: a missing or broken file
-  /// must never keep the reader from the Surah itself.
-  Future<SurahEducation?> _loadEducation(
-    SurahRepository repository,
-    Surah surah,
-  ) async {
-    if (surah.isPending) return null;
     try {
-      return await repository.education(surah.number);
+      for (final id in ids) {
+        final source = await repository.source(id);
+        if (source != null) sources[id] = source;
+      }
     } on ContentException {
-      return null;
+      incomplete = true;
     }
+    return (
+      surah: surah,
+      education: education,
+      all: all,
+      sources: sources,
+      incomplete: incomplete,
+    );
   }
 
   void _retry() => setState(() => _data = _load());
@@ -461,6 +470,13 @@ class _DetailsViewState extends State<_DetailsView> {
                 ContentNotice(
                   key: const ValueKey('content-status-notice'),
                   message: notice,
+                ),
+              ],
+              if (data.incomplete) ...[
+                const SizedBox(height: AppSpacing.sm),
+                ContentNotice(
+                  key: const ValueKey('content-incomplete-notice'),
+                  message: l10n.surahIncomplete,
                 ),
               ],
               const SizedBox(height: AppSpacing.xl),

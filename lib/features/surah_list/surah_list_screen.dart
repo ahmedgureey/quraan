@@ -32,17 +32,23 @@ class SurahListScreen extends StatefulWidget {
 
 class _SurahListScreenState extends State<SurahListScreen> {
   Future<List<SurahSummary>>? _surahs;
+  int _unreadable = 0;
   final _random = Random();
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    _surahs ??= AppScope.of(context).surahRepository.listSurahs();
+    _surahs ??= _load();
   }
 
-  void _retry() => setState(
-    () => _surahs = AppScope.of(context).surahRepository.listSurahs(),
-  );
+  Future<List<SurahSummary>> _load() async {
+    final repository = AppScope.of(context).surahRepository;
+    final surahs = await repository.listSurahs();
+    _unreadable = (await repository.indexProblems()).length;
+    return surahs;
+  }
+
+  void _retry() => setState(() => _surahs = _load());
 
   @override
   Widget build(BuildContext context) {
@@ -140,6 +146,26 @@ class _SurahListScreenState extends State<SurahListScreen> {
                         )
                       else
                         const SizedBox(height: AppSpacing.xs),
+                      for (final (key, message) in [
+                        if (_unreadable > 0)
+                          (
+                            'index-incomplete',
+                            l10n.listIncomplete(_unreadable),
+                          ),
+                        if (!AppScope.of(context).storageAvailable)
+                          ('storage-unavailable', l10n.storageUnavailable),
+                      ])
+                        Padding(
+                          padding: const EdgeInsetsDirectional.only(
+                            bottom: AppSpacing.sm,
+                          ),
+                          child: ReadableWidth(
+                            child: ContentNotice(
+                              key: ValueKey(key),
+                              message: message,
+                            ),
+                          ),
+                        ),
                       ValueListenableBuilder<int?>(
                         valueListenable: lastRead,
                         builder: (context, number, _) {

@@ -83,6 +83,17 @@ class SettingsRepository {
     return saved.every((s) => s);
   }
 
+  /// Stores every setting and the last read Surah (restoring a backup).
+  /// Stops at the first value that cannot be stored.
+  Future<bool> saveAll(AppSettings settings, int? lastRead) async =>
+      (settings.language == null || await saveLanguage(settings.language!)) &&
+      await saveThemeMode(settings.themeMode) &&
+      await saveTextScale(settings.textScale) &&
+      await saveReading(settings.reading) &&
+      (lastRead == null
+          ? await clearLastReadSurah()
+          : await saveLastReadSurah(lastRead));
+
   /// Removes the saved theme, text size and reading options so they fall
   /// back to defaults.
   /// The language is kept (resetting it would reopen first-run selection).

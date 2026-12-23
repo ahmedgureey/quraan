@@ -17,7 +17,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get contentLoadError =>
-      'The app content could not be loaded. Please reinstall the app.';
+      'The app content could not be loaded. Please update the app. Reinstalling it deletes your notes and lists.';
 
   @override
   String get retry => 'Retry';
@@ -296,7 +296,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get errorContentInvalid =>
-      'This content could not be read. Please update or reinstall the app.';
+      'This content could not be read. Please update the app. Before reinstalling it, save a backup in Settings.';
 
   @override
   String get errorContentVersion =>
@@ -532,7 +532,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get keepAwake => 'Keep screen on';
 
   @override
-  String get keepAwakeInfo => 'Only while a Surah is open. Uses more battery.';
+  String get keepAwakeInfo =>
+      'Only while a Surah is open, and for 10 minutes after your last touch. Uses more battery.';
 
   @override
   String get keepAwakeUnavailable =>
@@ -580,4 +581,163 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sectionRelatedSurahs => 'Related Surahs';
+
+  @override
+  String get partFailed =>
+      'This part could not be shown. Go back and try again.';
+
+  @override
+  String listIncomplete(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count Surahs could not be read and are not in the list. Please update the app.',
+      one: '1 Surah could not be read and is not in the list. Please update the app.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String searchIncomplete(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'The text of $count Surahs could not be read and was not searched.',
+      one: 'The text of 1 Surah could not be read and was not searched.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get surahIncomplete =>
+      'Part of this page could not be read and is missing or incomplete. Please update the app.';
+
+  @override
+  String get storageUnavailable =>
+      'The saved data on this device could not be opened. It has not been deleted. Changes you make now are not kept. Close the app and open it again.';
+
+  @override
+  String get backupTitle => 'Backup and restore';
+
+  @override
+  String get backupIntro =>
+      'A backup holds your favorites, bookmarks, recently viewed Surahs, places in the Surahs, notes and settings. It is one file, kept where you choose. The app does not send it anywhere.';
+
+  @override
+  String get backupPlainText =>
+      'Anyone who opens the file can read your notes.';
+
+  @override
+  String get backupSaveTitle => 'Save';
+
+  @override
+  String get backupSave => 'Save a backup';
+
+  @override
+  String get backupSaved => 'Backup saved.';
+
+  @override
+  String get backupSaveFailed => 'The backup could not be saved.';
+
+  @override
+  String get backupUnavailable =>
+      'This device has no screen for choosing files.';
+
+  @override
+  String get backupRestoreTitle => 'Restore';
+
+  @override
+  String get backupRestoreInfo =>
+      'First you see what is in the file. Nothing changes until you choose. A backup never changes the Surah content of the app.';
+
+  @override
+  String get backupOpen => 'Choose a backup file';
+
+  @override
+  String get backupOpenFailed => 'The file could not be opened.';
+
+  @override
+  String get backupNotABackup =>
+      'This file is not a backup of this app. Nothing was changed.';
+
+  @override
+  String get backupNewerVersion =>
+      'This backup was made by a newer version of the app. Please update the app. Nothing was changed.';
+
+  @override
+  String get backupDamaged =>
+      'This backup is damaged and cannot be used. Nothing was changed.';
+
+  @override
+  String backupFrom(String date) {
+    return 'Backup of $date';
+  }
+
+  @override
+  String get readingPlaces => 'Places in Surahs';
+
+  @override
+  String backupDifferingNotes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'For $count Surahs, your note here differs from the one in the file. \"Add\" keeps the ones here.',
+      one: 'For 1 Surah, your note here differs from the one in the file. \"Add\" keeps the one here.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get backupMergeInfo =>
+      'Add: puts what is missing here into your data. Your notes, places and settings on this device stay as they are.';
+
+  @override
+  String get backupMerge => 'Add to my data';
+
+  @override
+  String get backupReplaceInfo =>
+      'Replace: deletes your data and settings on this device and puts those of the file in their place.';
+
+  @override
+  String get backupReplace => 'Replace my data';
+
+  @override
+  String get backupReplaceTitle => 'Replace your data?';
+
+  @override
+  String get backupReplaceMessage =>
+      'Your favorites, bookmarks, history, reading places, notes and settings on this device will be deleted and replaced by those in the file. This cannot be undone.';
+
+  @override
+  String get backupRestored => 'Backup restored.';
+
+  @override
+  String get backupRestoreFailed =>
+      'The backup could not be restored. Check that your data is as it was before.';
+
+  @override
+  String get unreadableTitle => 'Some saved data could not be read';
+
+  @override
+  String get unreadableInfo =>
+      'The app kept this data as it is and did not delete it. You can copy it as text, for example to find the words of a note.';
+
+  @override
+  String get unreadableCopy => 'Copy as text';
+
+  @override
+  String get unreadableDelete => 'Delete unreadable data';
+
+  @override
+  String get unreadableDeleteMessage =>
+      'Only the unreadable data is deleted. Everything you see in the app stays. This cannot be undone.';
+
+  @override
+  String get copiedMessage => 'Copied.';
+
+  @override
+  String get copyFailed => 'The text could not be copied.';
 }

@@ -57,4 +57,8 @@ abstract final class PrefKeys {
 
   /// One key per note, so one damaged value never costs the others.
   static String note(String surahId) => 'user.v1.note.$surahId';
+
+  /// Before the key of a `user.v1.` value that could not be read, in front of
+  /// the copy that is kept of it (Phase 27).
+  static const String recoveryPrefix = 'recovery.v1.';
 }

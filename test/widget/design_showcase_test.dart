@@ -59,8 +59,17 @@ void main() {
       find.byKey(const ValueKey('settings-design-showcase')),
       200,
     );
+    await tester.ensureVisible(
+      find.byKey(const ValueKey('settings-design-showcase')),
+    );
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('settings-design-showcase')));
     await tester.pumpAndSettle();
+    expect(
+      find.byKey(const ValueKey('settings-design-showcase')),
+      findsNothing,
+      reason: 'the showcase covers Settings',
+    );
     expect(find.text('Design system (DEV ONLY)'), findsOneWidget);
   });
 }

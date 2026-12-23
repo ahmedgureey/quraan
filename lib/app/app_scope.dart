@@ -12,6 +12,7 @@ class AppScope extends InheritedWidget {
     required this.settingsController,
     required this.surahRepository,
     required this.userData,
+    this.storageAvailable = true,
     required super.child,
   });
 
@@ -20,6 +21,10 @@ class AppScope extends InheritedWidget {
 
   /// Favorites, bookmarks, history, reading positions and notes.
   final UserDataController userData;
+
+  /// False when the device's storage could not be opened: saved data is
+  /// neither shown nor touched, and changes last only until the app closes.
+  final bool storageAvailable;
 
   static AppScope of(BuildContext context) {
     final scope = context.dependOnInheritedWidgetOfExactType<AppScope>();
@@ -31,5 +36,6 @@ class AppScope extends InheritedWidget {
   bool updateShouldNotify(AppScope oldWidget) =>
       settingsController != oldWidget.settingsController ||
       surahRepository != oldWidget.surahRepository ||
-      userData != oldWidget.userData;
+      userData != oldWidget.userData ||
+      storageAvailable != oldWidget.storageAvailable;
 }

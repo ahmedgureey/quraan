@@ -66,6 +66,10 @@ abstract final class AppIcons {
   static const IconData note = Icons.edit_note;
   static const IconData share = Icons.share_outlined;
   static const IconData random = Icons.shuffle;
+  static const IconData backup = Icons.save_outlined;
+  static const IconData backupSave = Icons.download_outlined;
+  static const IconData backupOpen = Icons.folder_open_outlined;
+  static const IconData copy = Icons.copy_outlined;
   static const IconData delete = Icons.delete_outline;
   static const IconData more = Icons.more_vert;
   static const IconData warning = Icons.warning_amber_outlined;

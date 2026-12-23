@@ -9,6 +9,7 @@ import 'package:hanuunkaquraanka/features/surah_details/surah_details_screen.dar
 import 'package:hanuunkaquraanka/features/surah_list/surah_list_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../helpers/fake_backup_files.dart';
 import '../helpers/test_app.dart';
 
 /// Phase 19: the whole app with every network door closed. Any attempt to
@@ -240,6 +241,35 @@ void main() {
       await tap('random-surah');
       await settle(t);
       expect(find.byType(SurahDetailsScreen), findsOneWidget);
+      expect(t.takeException(), isNull);
+    });
+  });
+
+  testWidgets('backup and restore, with no network', (t) async {
+    final files = FakeBackupFiles(t);
+    await offline(() async {
+      await launchApp(
+        t,
+        prefs: {
+          PrefKeys.languageCode: 'so',
+          PrefKeys.favorites: ['002'],
+        },
+      );
+      await t.tap(find.byIcon(AppIcons.settings).first);
+      await t.pumpAndSettle();
+      await tapKey(t, 'settings-backup');
+      await t.tap(find.byKey(const ValueKey('backup-save')));
+      await t.pumpAndSettle();
+      expect(files.saved, isNotNull);
+      files.toOpen = files.saved;
+      await t.pump(const Duration(seconds: 5)); // the message closes
+      await t.pumpAndSettle();
+      await tapKey(t, 'backup-open');
+      await t.scrollUntilVisible(
+        find.byKey(const ValueKey('backup-merge')),
+        100,
+        scrollable: find.byType(Scrollable).last,
+      );
       expect(t.takeException(), isNull);
     });
   });

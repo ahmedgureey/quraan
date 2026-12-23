@@ -44,18 +44,23 @@ final class TeachingHit {
 /// Matching uses the same [normalizeForSearch] as Surah names: case,
 /// Arabic diacritics, letter variants, spaces and punctuation are ignored.
 final class TeachingSearchIndex {
-  TeachingSearchIndex(Iterable<TeachingDocument> documents)
-    : _entries = [
-        for (final d in documents)
-          (
-            document: d,
-            title: d.title == null ? null : _Normalized(d.title!),
-            text: _Normalized(d.text),
-          ),
-      ];
+  TeachingSearchIndex(
+    Iterable<TeachingDocument> documents, {
+    this.unreadable = const {},
+  }) : _entries = [
+         for (final d in documents)
+           (
+             document: d,
+             title: d.title == null ? null : _Normalized(d.title!),
+             text: _Normalized(d.text),
+           ),
+       ];
 
   /// Shorter queries would match almost every text.
   static const int minQueryLength = 3;
+
+  /// Surahs whose file could not be read, so their text is not searched.
+  final Set<int> unreadable;
 
   final List<
     ({TeachingDocument document, _Normalized? title, _Normalized text})

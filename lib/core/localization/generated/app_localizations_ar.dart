@@ -17,7 +17,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get contentLoadError =>
-      'تعذّر تحميل محتوى التطبيق. يُرجى إعادة تثبيت التطبيق.';
+      'تعذّر تحميل محتوى التطبيق. يُرجى تحديث التطبيق. إعادة تثبيته تحذف ملاحظاتك وقوائمك.';
 
   @override
   String get retry => 'إعادة المحاولة';
@@ -302,7 +302,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get errorContentInvalid =>
-      'تعذّرت قراءة هذا المحتوى. يُرجى تحديث التطبيق أو إعادة تثبيته.';
+      'تعذّرت قراءة هذا المحتوى. يُرجى تحديث التطبيق. وقبل إعادة تثبيته احفظ نسخة احتياطية من الإعدادات.';
 
   @override
   String get errorContentVersion =>
@@ -533,7 +533,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get keepAwake => 'إبقاء الشاشة مضاءة';
 
   @override
-  String get keepAwakeInfo => 'أثناء فتح السورة فقط، ويستهلك البطارية أكثر.';
+  String get keepAwakeInfo =>
+      'أثناء فتح السورة فقط، ولمدة 10 دقائق بعد آخر لمسة. ويستهلك البطارية أكثر.';
 
   @override
   String get keepAwakeUnavailable =>
@@ -581,4 +582,166 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get sectionRelatedSurahs => 'سور ذات صلة';
+
+  @override
+  String get partFailed => 'تعذّر عرض هذا الجزء. ارجع وحاول مرة أخرى.';
+
+  @override
+  String listIncomplete(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'تعذّرت قراءة $count سورة فلم تظهر في القائمة. يُرجى تحديث التطبيق.',
+      few: 'تعذّرت قراءة $count سور فلم تظهر في القائمة. يُرجى تحديث التطبيق.',
+      two: 'تعذّرت قراءة سورتين فلم تظهرا في القائمة. يُرجى تحديث التطبيق.',
+      one: 'تعذّرت قراءة سورة واحدة فلم تظهر في القائمة. يُرجى تحديث التطبيق.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String searchIncomplete(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'تعذّرت قراءة نص $count سورة فلم يشملها البحث.',
+      few: 'تعذّرت قراءة نص $count سور فلم يشملها البحث.',
+      two: 'تعذّرت قراءة نص سورتين فلم يشملهما البحث.',
+      one: 'تعذّرت قراءة نص سورة واحدة فلم يشمله البحث.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get surahIncomplete =>
+      'تعذّرت قراءة جزء من هذه الصفحة، فهو ناقص أو غير ظاهر. يُرجى تحديث التطبيق.';
+
+  @override
+  String get storageUnavailable =>
+      'تعذّر فتح البيانات المحفوظة على هذا الجهاز، ولم تُحذف. لن تُحفظ التغييرات التي تجريها الآن. أغلق التطبيق وافتحه من جديد.';
+
+  @override
+  String get backupTitle => 'النسخ الاحتياطي والاستعادة';
+
+  @override
+  String get backupIntro =>
+      'تحتوي النسخة الاحتياطية على المفضلة والعلامات والسور التي شوهدت مؤخرًا ومواضع القراءة والملاحظات والإعدادات. وهي ملف واحد يُحفظ حيث تختار، ولا يرسله التطبيق إلى أي جهة.';
+
+  @override
+  String get backupPlainText => 'يمكن لأي شخص يفتح الملف أن يقرأ ملاحظاتك.';
+
+  @override
+  String get backupSaveTitle => 'الحفظ';
+
+  @override
+  String get backupSave => 'حفظ نسخة احتياطية';
+
+  @override
+  String get backupSaved => 'حُفظت النسخة الاحتياطية.';
+
+  @override
+  String get backupSaveFailed => 'تعذّر حفظ النسخة الاحتياطية.';
+
+  @override
+  String get backupUnavailable => 'لا توجد في هذا الجهاز شاشة لاختيار الملفات.';
+
+  @override
+  String get backupRestoreTitle => 'الاستعادة';
+
+  @override
+  String get backupRestoreInfo =>
+      'سترى أولًا محتوى الملف، ولا يتغير شيء حتى تختار. ولا تغيّر النسخة الاحتياطية محتوى السور في التطبيق أبدًا.';
+
+  @override
+  String get backupOpen => 'اختيار ملف نسخة احتياطية';
+
+  @override
+  String get backupOpenFailed => 'تعذّر فتح الملف.';
+
+  @override
+  String get backupNotABackup =>
+      'هذا الملف ليس نسخة احتياطية من هذا التطبيق. لم يتغير شيء.';
+
+  @override
+  String get backupNewerVersion =>
+      'أُنشئت هذه النسخة بإصدار أحدث من التطبيق. يُرجى تحديث التطبيق. لم يتغير شيء.';
+
+  @override
+  String get backupDamaged =>
+      'هذه النسخة الاحتياطية تالفة ولا يمكن استخدامها. لم يتغير شيء.';
+
+  @override
+  String backupFrom(String date) {
+    return 'نسخة بتاريخ $date';
+  }
+
+  @override
+  String get readingPlaces => 'مواضع القراءة';
+
+  @override
+  String backupDifferingNotes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'ملاحظاتك هنا على $count سورة تختلف عما في الملف. «الإضافة» تُبقي ما هنا.',
+      few:
+          'ملاحظاتك هنا على $count سور تختلف عما في الملف. «الإضافة» تُبقي ما هنا.',
+      two: 'ملاحظتاك هنا على سورتين تختلفان عما في الملف. «الإضافة» تُبقي ما هنا.',
+      one: 'ملاحظتك هنا على سورة واحدة تختلف عن التي في الملف. «الإضافة» تُبقي التي هنا.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get backupMergeInfo =>
+      'الإضافة: تضيف إلى بياناتك ما ليس فيها، وتبقى ملاحظاتك ومواضع القراءة والإعدادات على هذا الجهاز كما هي.';
+
+  @override
+  String get backupMerge => 'إضافة إلى بياناتي';
+
+  @override
+  String get backupReplaceInfo =>
+      'الاستبدال: يحذف بياناتك وإعداداتك على هذا الجهاز ويضع ما في الملف مكانها.';
+
+  @override
+  String get backupReplace => 'استبدال بياناتي';
+
+  @override
+  String get backupReplaceTitle => 'هل تريد استبدال بياناتك؟';
+
+  @override
+  String get backupReplaceMessage =>
+      'ستُحذف المفضلة والعلامات والسجل ومواضع القراءة والملاحظات والإعدادات على هذا الجهاز ويحل محلها ما في الملف. لا يمكن التراجع عن ذلك.';
+
+  @override
+  String get backupRestored => 'استُعيدت النسخة الاحتياطية.';
+
+  @override
+  String get backupRestoreFailed =>
+      'تعذّرت استعادة النسخة الاحتياطية. تأكد من أن بياناتك كما كانت.';
+
+  @override
+  String get unreadableTitle => 'تعذّرت قراءة بعض البيانات المحفوظة';
+
+  @override
+  String get unreadableInfo =>
+      'احتفظ التطبيق بهذه البيانات كما هي ولم يحذفها. يمكنك نسخها كنص، مثلًا للعثور على كلمات ملاحظة.';
+
+  @override
+  String get unreadableCopy => 'نسخ كنص';
+
+  @override
+  String get unreadableDelete => 'حذف البيانات غير المقروءة';
+
+  @override
+  String get unreadableDeleteMessage =>
+      'تُحذف البيانات غير المقروءة فقط، ويبقى كل ما تراه في التطبيق. لا يمكن التراجع عن ذلك.';
+
+  @override
+  String get copiedMessage => 'تم النسخ.';
+
+  @override
+  String get copyFailed => 'تعذّر نسخ النص.';
 }

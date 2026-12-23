@@ -10,19 +10,60 @@ import '../../data/repositories/user_data_repository.dart';
 /// was not. Kept apart from the settings: a change here rebuilds only the
 /// widgets that listen to it, never the whole app.
 class UserDataController extends ChangeNotifier {
-  UserDataController(this._repository)
-    : _favorites = _repository.loadFavorites(),
-      _bookmarks = _repository.loadBookmarks(),
-      _recents = _repository.loadRecents(),
-      _positions = _repository.loadPositions(),
-      _notes = _repository.loadNotes();
+  UserDataController(this._repository) {
+    _show(_repository.load());
+  }
 
   final UserDataRepository _repository;
-  List<int> _favorites;
-  List<int> _bookmarks;
-  List<int> _recents;
-  Map<int, ReadingPosition> _positions;
-  Map<int, String> _notes;
+  late List<int> _favorites;
+  late List<int> _bookmarks;
+  late List<int> _recents;
+  late Map<int, ReadingPosition> _positions;
+  late Map<int, String> _notes;
+
+  void _show(UserData data) {
+    _favorites = [...data.favorites];
+    _bookmarks = [...data.bookmarks];
+    _recents = [...data.recents];
+    _positions = {...data.positions};
+    _notes = {
+      for (final n in data.notes.keys.toList()..sort()) n: data.notes[n]!,
+    };
+  }
+
+  /// A copy of everything, for a backup.
+  UserData get data => (
+    favorites: [..._favorites],
+    bookmarks: [..._bookmarks],
+    recents: [..._recents],
+    positions: {..._positions},
+    notes: {..._notes},
+  );
+
+  /// Puts [next] in place of everything (restoring a backup). If anything
+  /// cannot be stored, what was there before is put back and the result is
+  /// false.
+  Future<bool> replaceAll(UserData next) async {
+    final previous = data;
+    if (await _saved(() => _repository.replaceAll(previous, next))) {
+      _show(next);
+      notifyListeners();
+      return true;
+    }
+    await _saved(() => _repository.replaceAll(next, previous));
+    notifyListeners();
+    return false;
+  }
+
+  /// Saved values that could not be read, as raw text, or null.
+  String? get unreadableData => _repository.unreadableData();
+
+  /// Only when the reader asks for it, in a confirmed dialog.
+  Future<bool> deleteUnreadableData() async {
+    final deleted = await _saved(() => _repository.deleteUnreadable(data));
+    notifyListeners();
+    return deleted;
+  }
 
   /// Favorite Surahs, in Surah order.
   List<int> get favorites => [..._favorites]..sort();

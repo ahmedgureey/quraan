@@ -49,6 +49,7 @@
 | `/about` | — | Settings | — |
 | `/library` | — | List | — |
 | `/note` | `number: int` | Details, Library (Notes) | — |
+| `/backup` | — | Settings, Library (when data could not be read) | — |
 
 ## 2. Screens
 
@@ -129,6 +130,7 @@ App bar: favorite, bookmark, and a menu with Note and Share. The page opens wher
 - Reset to defaults (with confirmation dialog) (D-09): theme, text size and reading options; the language is kept.
 - Reading options (Phase 25): line spacing, text width, Arabic font, focus mode, keep screen on. The same controls open over a Surah.
 - Reset reading progress (with confirmation): last opened Surah and place in every Surah.
+- Backup and restore → `/backup` (Phase 27).
 - About → `/about`.
 - **Error state:** if saving fails, keep the in-memory value and show a SnackBar warning.
 
@@ -147,6 +149,9 @@ Four tabs: Favorites (Surah order), Bookmarks and Recently viewed (newest first)
 
 ### 2.9 Note editor (Phase 24)
 Plain text, any language, direction follows the text, up to 5,000 characters. Save, delete (confirmed), and a warning before leaving with unsaved text. If saving fails the text stays on screen.
+
+### 2.10 Backup and restore (Phase 27)
+Save a backup file, or open one: the file is checked, a summary is shown, then the reader adds it to the present data or replaces the data (confirmed). If saved data could not be read, a notice lets the reader copy or delete it. Errors say that nothing was changed.
 
 ## 3. User journeys
 

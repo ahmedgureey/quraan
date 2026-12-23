@@ -1,12 +1,20 @@
 package com.example.hanuunkaquraanka
 
+import android.app.Activity
 import android.content.Intent
+import android.net.Uri
 import android.view.WindowManager
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
+import java.io.ByteArrayOutputStream
+import kotlin.concurrent.thread
 
 class MainActivity : FlutterActivity() {
+    private var backupResult: MethodChannel.Result? = null
+    private var backupBytes: ByteArray? = null
+    private var backupLimit = 0
+
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         // Counterpart of lib/data/services/share_service.dart.
@@ -46,5 +54,107 @@ class MainActivity : FlutterActivity() {
                     result.success(null)
                 }
             }
+        // Counterpart of lib/data/services/backup_file_service.dart. The
+        // system's file screen gives access to the one file the reader picks,
+        // so no storage permission is needed.
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "hanuunkaquraanka/backup")
+            .setMethodCallHandler { call, result ->
+                when {
+                    call.method != "save" && call.method != "open" -> result.notImplemented()
+                    backupResult != null -> result.error("busy", null, null)
+                    call.method == "save" -> {
+                        backupBytes = call.argument<ByteArray>("bytes")
+                        pickBackup(
+                            Intent(Intent.ACTION_CREATE_DOCUMENT)
+                                .setType("application/json")
+                                .putExtra(Intent.EXTRA_TITLE, call.argument<String>("name")),
+                            SAVE_BACKUP,
+                            result,
+                        )
+                    }
+                    else -> {
+                        backupLimit = call.arguments as? Int ?: 0
+                        // Any type: many file apps do not know .json. The app
+                        // checks the content itself.
+                        pickBackup(
+                            Intent(Intent.ACTION_OPEN_DOCUMENT).setType("*/*"),
+                            OPEN_BACKUP,
+                            result,
+                        )
+                    }
+                }
+            }
+    }
+
+    private fun pickBackup(intent: Intent, code: Int, result: MethodChannel.Result) {
+        intent.addCategory(Intent.CATEGORY_OPENABLE).putExtra(Intent.EXTRA_LOCAL_ONLY, true)
+        backupResult = result
+        try {
+            startActivityForResult(intent, code)
+        } catch (e: RuntimeException) {
+            backupResult = null
+            backupBytes = null
+            result.error("no_file_screen", null, null)
+        }
+    }
+
+    @Deprecated("FlutterActivity has no newer way")
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        if (requestCode != SAVE_BACKUP && requestCode != OPEN_BACKUP) {
+            @Suppress("DEPRECATION")
+            super.onActivityResult(requestCode, resultCode, data)
+            return
+        }
+        val result = backupResult
+        val bytes = backupBytes
+        backupResult = null
+        backupBytes = null
+        val uri = data?.data
+        if (result == null) return
+        if (resultCode != Activity.RESULT_OK || uri == null) {
+            result.success(if (requestCode == SAVE_BACKUP) false else null)
+            return
+        }
+        thread {
+            try {
+                val value: Any =
+                    if (requestCode == SAVE_BACKUP) {
+                        writeBackup(uri, bytes!!)
+                        true
+                    } else {
+                        readBackup(uri, backupLimit)
+                    }
+                runOnUiThread { result.success(value) }
+            } catch (e: BackupTooLarge) {
+                runOnUiThread { result.error("too_large", null, null) }
+            } catch (e: Exception) {
+                runOnUiThread { result.error("file_failed", null, null) }
+            }
+        }
+    }
+
+    private fun writeBackup(uri: Uri, bytes: ByteArray) {
+        // "wt": an older, longer backup must not show through at the end.
+        contentResolver.openOutputStream(uri, "wt")!!.use { it.write(bytes) }
+    }
+
+    private fun readBackup(uri: Uri, limit: Int): ByteArray {
+        contentResolver.openInputStream(uri)!!.use { input ->
+            val out = ByteArrayOutputStream()
+            val buffer = ByteArray(64 * 1024)
+            while (true) {
+                val n = input.read(buffer)
+                if (n < 0) return out.toByteArray()
+                if (out.size() + n > limit) throw BackupTooLarge()
+                out.write(buffer, 0, n)
+            }
+        }
+    }
+
+    private class BackupTooLarge : Exception()
+
+    private companion object {
+        const val SAVE_BACKUP = 4101
+        const val OPEN_BACKUP = 4102
     }
 }

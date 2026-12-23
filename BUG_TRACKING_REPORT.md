@@ -2,7 +2,7 @@
 
 Date: 2026-12-22. Found by exploratory probes (temporary widget tests, removed after use) and by reviewing the search and data-loading code.
 
-**Summary:** 4 bugs found and fixed: 0 critical, 0 high, 1 medium, 3 low. **No open bugs from this phase.** Known limitations that are not code bugs are listed in §3.
+**Summary:** 4 bugs found and fixed: 0 critical, 0 high, 1 medium, 3 low. **No open bugs from this phase.** BUG-05 (Phase 25) and BUG-06 to BUG-10 (Phase 27) were added later and are fixed. Known limitations that are not code bugs are listed in §3.
 
 ## 1. Bugs
 
@@ -65,6 +65,66 @@ Date: 2026-12-22. Found by exploratory probes (temporary widget tests, removed a
 | Root cause | `ReadingFrame` called `setState` from a scroll notification that Flutter also sends during layout |
 | Fix | During layout the rebuild waits for the end of the frame (`lib/features/surah_details/reading_frame.dart`) |
 | Retest | All 114 Surahs in so, ar and en. Pass |
+
+### BUG-06: damaged saved data was lost on the next save (High, fixed in Phase 27)
+
+| Field | Detail |
+|-------|--------|
+| Feature | Favorites, bookmarks, notes, positions |
+| Steps | Have a partly unreadable saved value; add a favorite |
+| Expected | The unreadable part is kept somewhere |
+| Actual | It was overwritten without a word |
+| Root cause | Reading skipped bad entries, and writing stored only what had been read |
+| Fix | The original is copied to `recovery.v1.<key>` before the first write; the reader can copy or delete it |
+| Retest | `user_data_test.dart` "damaged values are never lost". Pass |
+
+### BUG-07: one damaged index entry closed the whole app (Medium, fixed in Phase 27)
+
+| Field | Detail |
+|-------|--------|
+| Feature | Surah list |
+| Steps | Damage one entry of `surah_index.json` |
+| Expected | The other Surahs open |
+| Actual | Error screen, no Surah could be opened |
+| Root cause | The index was parsed all or nothing |
+| Fix | `SurahIndex.tolerant` and a notice |
+| Retest | `crash_recovery_test.dart` "damaged index entries". Pass |
+
+### BUG-08: one damaged Surah file stopped text search (Medium, fixed in Phase 27)
+
+| Field | Detail |
+|-------|--------|
+| Feature | Search |
+| Steps | Damage one Surah file; search for a word |
+| Expected | Results from the others |
+| Actual | Error for every search |
+| Root cause | The search index needed every file |
+| Fix | Unreadable Surahs are left out and counted in a notice |
+| Retest | `repository_test.dart`, `crash_recovery_test.dart`. Pass |
+
+### BUG-09: a missing part of a Surah was not mentioned (Low, fixed in Phase 27)
+
+| Field | Detail |
+|-------|--------|
+| Feature | Surah details |
+| Steps | Damage `metadata.json` or an educational file; open the Surah |
+| Expected | The Surah opens and says that something is missing |
+| Actual | It opened without the part and said nothing |
+| Root cause | The error was swallowed |
+| Fix | Notice `content-incomplete-notice` |
+| Retest | `crash_recovery_test.dart` "damaged metadata.json". Pass |
+
+### BUG-10: the app did not start if the storage could not be opened (Medium, fixed in Phase 27)
+
+| Field | Detail |
+|-------|--------|
+| Feature | Start |
+| Steps | Make `SharedPreferences.getInstance` fail or hang |
+| Expected | The app opens and says that nothing is kept |
+| Actual | No screen |
+| Root cause | `main` waited for the storage without a fallback |
+| Fix | `openPreferences`: two attempts, then a store that refuses every write |
+| Retest | `user_backup_test.dart` "opening the storage", `crash_recovery_test.dart`. Pass |
 
 ## 2. Probed and found correct (no bug)
 

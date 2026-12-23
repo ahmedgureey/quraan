@@ -80,6 +80,32 @@ class SettingsController extends ChangeNotifier {
     _repository.resetDisplaySettings,
   );
 
+  /// Takes over the preferences of a backup, or keeps the present ones and
+  /// returns false when they cannot be stored. A backup without a language
+  /// keeps the present one.
+  Future<bool> restore(AppSettings next, int? lastRead) async {
+    final before = _settings;
+    final beforeRead = lastReadSurah.value;
+    final merged = next.copyWith(language: next.language ?? before.language);
+    try {
+      if (await _repository.saveAll(merged, lastRead)) {
+        lastReadSurah.value = lastRead;
+        _settings = merged;
+        _lastSaveFailed = false;
+        notifyListeners();
+        return true;
+      }
+      await _repository.saveAll(before, beforeRead);
+    } on Exception {
+      try {
+        await _repository.saveAll(before, beforeRead);
+      } on Exception {
+        // The values on screen stay the old ones; the caller reports it.
+      }
+    }
+    return false;
+  }
+
   Future<void> _update(AppSettings next, Future<bool> Function() save) async {
     _settings = next;
     notifyListeners();

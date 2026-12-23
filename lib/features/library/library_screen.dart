@@ -76,6 +76,18 @@ class _LibraryScreenState extends State<LibraryScreen> {
                   Tab(key: const ValueKey('tab-notes'), text: l10n.notesTitle),
                 ],
               ),
+              ListenableBuilder(
+                listenable: userData,
+                builder: (context, _) => userData.unreadableData == null
+                    ? const SizedBox.shrink()
+                    : TextButton.icon(
+                        key: const ValueKey('library-unreadable'),
+                        icon: const Icon(AppIcons.warning),
+                        label: Text(l10n.unreadableTitle),
+                        onPressed: () =>
+                            Navigator.of(context).pushNamed(AppRoutes.backup),
+                      ),
+              ),
               Expanded(
                 child: FutureBuilder<List<SurahSummary>>(
                   future: _surahs,

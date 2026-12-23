@@ -21,11 +21,15 @@ class HanuunkaApp extends StatelessWidget {
     required this.settingsController,
     required this.surahRepository,
     required this.userData,
+    this.storageAvailable = true,
   });
 
   final SettingsController settingsController;
   final SurahRepository surahRepository;
   final UserDataController userData;
+
+  /// See [AppScope.storageAvailable].
+  final bool storageAvailable;
 
   @override
   Widget build(BuildContext context) {
@@ -33,6 +37,7 @@ class HanuunkaApp extends StatelessWidget {
       settingsController: settingsController,
       surahRepository: surahRepository,
       userData: userData,
+      storageAvailable: storageAvailable,
       child: ListenableBuilder(
         listenable: settingsController,
         builder: (context, _) {

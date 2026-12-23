@@ -1,6 +1,6 @@
 # Privacy Policy: Hanuunka Quraanka
 
-Last updated: 2026-12-22. This policy describes the app as built and inspected in Phase 21 (see PRIVACY_AUDIT_REPORT.md), with "Continue reading", teaching search and the personal features of Phase 24 and the reading options of Phase 25 added afterwards. It is not legal advice. The owner should have it reviewed before publishing it in an app store.
+Last updated: 2026-12-23. This policy describes the app as built and inspected in Phase 21 (see PRIVACY_AUDIT_REPORT.md), with "Continue reading", teaching search and the personal features of Phase 24 and the reading options of Phase 25 and the backup file of Phase 27 added afterwards. It is not legal advice. The owner should have it reviewed before publishing it in an app store.
 
 ## What the app collects
 
@@ -26,6 +26,7 @@ The app saves your display settings, and what you create or do in the app so you
 | Recently viewed | The numbers of the last 20 different Surahs you opened, newest first, without times |
 | Reading position | For each Surah you left part-way, the place on the page |
 | Personal notes | The text you write about a Surah |
+| Unreadable data | A copy of any item above that the app could not read, so that nothing you wrote is lost |
 
 They are stored only in the app's private storage on your device, not encrypted by the app itself: Android SharedPreferences, iOS user defaults.
 - **Android:** they are not included in Google backup or device-to-device transfer.
@@ -33,7 +34,16 @@ They are stored only in the app's private storage on your device, not encrypted 
 
 What you type in Search is kept only while the Search screen is open. It is never saved. Searching the teachings happens on the device, in the app's own content.
 
-Notes are your own words. Do not write passwords or other secrets in them. If you uninstall the app or clear its storage, they are gone: there is no copy elsewhere (except your own iOS backup, above).
+Notes are your own words. Do not write passwords or other secrets in them. If you uninstall the app or clear its storage, they are gone: there is no copy elsewhere, except your own iOS backup (above) and any backup file you saved (below).
+
+## Backup file
+
+**Settings → Backup and restore** saves your lists, reading positions, notes and settings as one file, only when you ask for it.
+- You choose the place in your device's own file screen. The app does not upload the file or keep a copy of it.
+- The file is plain text, not encrypted: anyone who opens it can read your notes.
+- On Android the app asks the file screen for places on the device only. On iOS the file screen also shows iCloud Drive and other services you have set up; if you choose one of them, that service stores the file under its own terms.
+- The file stays after you uninstall the app. Delete it yourself when you no longer need it.
+- To restore, you pick one file. The app reads only that file.
 
 ## Transmission and third parties
 
@@ -47,13 +57,14 @@ The operating system may collect its own diagnostics (for example crash reports 
 
 ## Device permissions
 
-The app requests **no** device permissions ("Keep screen on" does not need one and works only while a Surah is open): no camera, microphone, location, contacts, photos, storage, Bluetooth or notifications.
+The app requests **no** device permissions ("Keep screen on" does not need one and works only while a Surah is open): no camera, microphone, location, contacts, photos, storage (a backup file is chosen in the system's own file screen), Bluetooth or notifications.
 
 ## How to clear your data
 
 - **Settings → Reset settings** restores appearance, text size and the reading options to their defaults. Your language, lists, notes and reading progress are kept.
 - **Settings → Reset reading progress** forgets the last Surah opened and your place in every Surah.
 - **My library** lets you remove a favorite or bookmark and clear the recently viewed list. A note is deleted from its own screen.
+- **Settings → Backup and restore** lets you copy or delete data that could not be read (shown only if there is any). "Replace my data" there deletes your present data and puts a backup in its place.
 - To remove everything:
   - **Android:** Settings → Apps → Hanuunka Quraanka → Storage → Clear storage, or uninstall the app.
   - **iOS:** delete the app.

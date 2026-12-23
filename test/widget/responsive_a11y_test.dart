@@ -54,7 +54,14 @@ void main() {
     for (final theme in ['light', 'dark']) {
       testWidgets('guidelines on every screen: ${lang.code} $theme', (t) async {
         final handle = t.ensureSemantics();
-        await launchApp(t, prefs: prefs(lang.code, theme));
+        await launchApp(
+          t,
+          prefs: {
+            ...prefs(lang.code, theme),
+            // Shows the "could not be read" part of the backup screen.
+            PrefKeys.favorites: ['x'],
+          },
+        );
         await expectGuidelines(t, 'list');
         await openSurah(t, 2);
         await expectGuidelines(t, 'details top');
@@ -75,6 +82,11 @@ void main() {
         await t.drag(find.byType(Scrollable).first, const Offset(0, -500));
         await t.pumpAndSettle();
         await expectGuidelines(t, 'settings bottom');
+        await tapKey(t, 'settings-backup');
+        await expectGuidelines(t, 'backup');
+        await t.drag(find.byType(Scrollable).last, const Offset(0, -500));
+        await t.pumpAndSettle();
+        await expectGuidelines(t, 'backup bottom');
         handle.dispose();
       });
     }

@@ -40,6 +40,18 @@ void main() {
       expect(manifest.contains('android:scheme'), isFalse);
     });
 
+    test('the backup file is chosen in the system file screen', () {
+      final activity = read(
+        'android/app/src/main/kotlin/com/example/hanuunkaquraanka/'
+        'MainActivity.kt',
+      );
+      expect(activity, contains('ACTION_CREATE_DOCUMENT'));
+      expect(activity, contains('ACTION_OPEN_DOCUMENT'));
+      expect(activity, contains('EXTRA_LOCAL_ONLY, true'));
+      // No shared-storage paths.
+      expect(activity.contains('Environment'), isFalse);
+    });
+
     test('backup and device transfer are off', () {
       expect(manifest, contains('android:allowBackup="false"'));
       expect(manifest, contains('@xml/data_extraction_rules'));
@@ -177,6 +189,7 @@ void main() {
         'PrefKeys.recents',
         'PrefKeys.positions',
         'PrefKeys.note(surahIdOf(number))',
+        'copy', // recovery.v1.<one of the keys above>
       });
       final policy = File('PRIVACY_POLICY.md').readAsStringSync();
       for (final item in [
@@ -191,6 +204,7 @@ void main() {
         'Recently viewed',
         'Reading position',
         'Personal notes',
+        'Unreadable data',
       ]) {
         expect(policy, contains(item));
       }

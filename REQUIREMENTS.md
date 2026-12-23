@@ -173,3 +173,4 @@ The product is accepted for release when **all** of these are true and have been
 | D-14 | Digits in the Arabic UI (Western 0-9 vs Eastern Arabic ٠-٩) | Western digits everywhere; owner to confirm |
 | D-15 | Error-report contact shown in About (email as plain text, or none) | Plain-text contact address supplied by the owner |
 | D-16 | Location of these docs | Placed in the Flutter project root (`hanuunkaquraanka/`), the de-facto project root; move if the owner prefers the outer folder |
+| D-17 | Backup of the reader's data (Phase 27, requested by the owner) | A local, unencrypted JSON file chosen in the system file screen; add or replace; no upload |

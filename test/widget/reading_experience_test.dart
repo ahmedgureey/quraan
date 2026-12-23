@@ -521,6 +521,34 @@ void main() {
       expect(calls, [true, false, true]);
     });
 
+    testWidgets('released after 10 minutes without a touch, back on touch', (
+      t,
+    ) async {
+      final calls = native(t);
+      await launchApp(t, prefs: prefs('en', {PrefKeys.keepAwake: true}));
+      await openSurah(t, 1);
+      await t.pump(const Duration(minutes: 9));
+      expect(calls, [true]);
+      // A touch starts the time again.
+      await t.tapAt(const Offset(200, 400));
+      await t.pump(const Duration(minutes: 9));
+      expect(calls, [true]);
+      await t.pump(const Duration(minutes: 1, seconds: 1));
+      expect(calls, [true, false]);
+      await t.drag(find.byType(Scrollable).first, const Offset(0, -100));
+      await t.pumpAndSettle();
+      expect(calls, [true, false, true]);
+      // A key counts too.
+      await t.pump(const Duration(minutes: 11));
+      expect(calls.last, false);
+      await t.sendKeyEvent(LogicalKeyboardKey.arrowDown);
+      expect(calls.last, true);
+      // Closing the page leaves no timer behind (the test would fail).
+      await tapBack(t);
+      await t.pumpAndSettle();
+      expect(calls.last, false);
+    });
+
     testWidgets('the switch works while reading', (t) async {
       final calls = native(t);
       await launchApp(t, prefs: prefs());

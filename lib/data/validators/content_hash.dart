@@ -76,6 +76,10 @@ Object? _canonical(Object? node) => switch (node) {
   _ => node,
 };
 
+/// Fingerprint of any text (backup files): finds damage, proves nothing
+/// about who wrote it.
+String textHash(String text) => 'fnv1a64:${_fnv1a64(utf8.encode(text))}';
+
 String _fnv1a64(List<int> bytes) {
   const two32 = 0x100000000;
   // Offset basis 0xcbf29ce484222325; prime 0x100000001b3 = 2^40 + 0x1b3.

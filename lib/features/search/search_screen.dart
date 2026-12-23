@@ -12,6 +12,7 @@ import '../../core/theme/app_theme.dart';
 import '../../core/utils/text_normalizer.dart';
 import '../../core/widgets/app_search_field.dart';
 import '../../core/widgets/app_top_bar.dart';
+import '../../core/widgets/content_notice.dart';
 import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/state_views.dart';
 import '../../core/widgets/surah_list_item.dart';
@@ -133,6 +134,11 @@ final class _Status extends _Row {
   final bool loading;
 }
 
+final class _Incomplete extends _Row {
+  const _Incomplete(this.count);
+  final int count;
+}
+
 class _Results extends StatelessWidget {
   const _Results({
     required this.query,
@@ -165,7 +171,14 @@ class _Results extends StatelessWidget {
     final loading = wantsText && textIndex == null && !teachings.hasError;
     final failed = wantsText && teachings.hasError;
 
-    if (surahs.isEmpty && hits.isEmpty && !loading && !failed) {
+    // Never let an incomplete search look like a complete one.
+    final unreadable = wantsText ? textIndex?.unreadable.length ?? 0 : 0;
+
+    if (surahs.isEmpty &&
+        hits.isEmpty &&
+        !loading &&
+        !failed &&
+        unreadable == 0) {
       return EmptyView(
         icon: AppIcons.search,
         title: l10n.searchNoResultsTitle,
@@ -181,6 +194,7 @@ class _Results extends StatelessWidget {
     // Headings appear only when both kinds of result can be on screen.
     final twoSections = hits.isNotEmpty || loading || failed;
     final rows = <_Row>[
+      if (unreadable > 0) _Incomplete(unreadable),
       if (twoSections && surahs.isNotEmpty) _Heading(l10n.searchSectionSurahs),
       for (final s in surahs) _SurahRow(s),
       if (twoSections) _Heading(l10n.searchSectionTeachings),
@@ -214,6 +228,12 @@ class _Results extends StatelessWidget {
         final row = rows[i - 1];
         final divided = i > 1 && rows[i - 2] is! _Heading;
         return switch (row) {
+          _Incomplete(:final count) => ReadableWidth(
+            child: Padding(
+              padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.xs),
+              child: ContentNotice(message: l10n.searchIncomplete(count)),
+            ),
+          ),
           _Heading(:final text) => _SectionLabel(text),
           _SurahRow(:final surah) => _Divided(
             divided: divided,

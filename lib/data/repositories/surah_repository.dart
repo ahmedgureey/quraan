@@ -22,6 +22,10 @@ abstract interface class SurahRepository {
   /// All Surahs in the index, in canonical order (index file only).
   Future<List<SurahSummary>> listSurahs();
 
+  /// Index entries that could not be read and are missing from [listSurahs].
+  /// Screens must tell the reader when there are any.
+  Future<List<ContentException>> indexProblems();
+
   /// Full content of one Surah. Throws [ContentNotFoundException] when it is
   /// not in this build, [ContentUnverifiedException] when gated, and
   /// [ContentFormatException]/[UnsupportedSchemaException] for bad files.
@@ -113,6 +117,10 @@ class JsonSurahRepository implements SurahRepository {
   Future<List<SurahSummary>> listSurahs() async => (await _loadIndex()).surahs;
 
   @override
+  Future<List<ContentException>> indexProblems() async =>
+      (await _loadIndex()).problems;
+
+  @override
   Future<bool> isAvailable(int number) async {
     final entry = (await _loadIndex()).byNumber(number);
     return entry != null && _canOpen(entry);
@@ -159,7 +167,11 @@ class JsonSurahRepository implements SurahRepository {
   @override
   Future<TeachingSearchIndex> teachingSearchIndex(AppLanguage language) =>
       _teachingIndexes[language] ??= _buildTeachingIndex(language).then(
-        (index) => index,
+        (index) {
+          // Incomplete: try the unreadable files again next time.
+          if (index.unreadable.isNotEmpty) _teachingIndexes.remove(language);
+          return index;
+        },
         onError: (Object e, StackTrace s) {
           _teachingIndexes.remove(language); // so Retry works
           Error.throwWithStackTrace(e, s);
@@ -168,12 +180,27 @@ class JsonSurahRepository implements SurahRepository {
 
   /// Reads every Surah file once (about 48 ms for all 114 in AOT, Phase 20)
   /// without filling the LRU cache, and keeps only the text of [language].
+  /// A file that cannot be read is left out and named in the index.
   Future<TeachingSearchIndex> _buildTeachingIndex(AppLanguage language) async {
     final entries = [
       for (final e in (await _loadIndex()).surahs)
         if (_canOpen(e) && !e.isPending) e,
     ];
-    final surahs = await Future.wait(entries.map(service.loadSurah));
+    final unreadable = <int>{};
+    final loaded = await Future.wait(
+      entries.map((entry) async {
+        try {
+          return await service.loadSurah(entry);
+        } on ContentException {
+          unreadable.add(entry.number);
+          return null;
+        }
+      }),
+    );
+    final surahs = loaded.nonNulls;
+    if (surahs.isEmpty && unreadable.isNotEmpty) {
+      throw const ContentFormatException('no Surah file could be read');
+    }
     return TeachingSearchIndex([
       for (final surah in surahs)
         if ((allowsUnverified || surah.status.isVerified) &&
@@ -198,7 +225,7 @@ class JsonSurahRepository implements SurahRepository {
                   text: text,
                 ),
         ],
-    ]);
+    ], unreadable: unreadable);
   }
 
   @override

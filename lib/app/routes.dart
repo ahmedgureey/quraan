@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../core/constants/build_flags.dart';
 import '../features/about/about_screen.dart';
+import '../features/backup/backup_screen.dart';
 import '../features/dev_showcase/design_showcase_screen.dart';
 import '../features/language/language_screen.dart';
 import '../features/library/library_screen.dart';
@@ -29,6 +30,9 @@ abstract final class AppRoutes {
   /// The note editor of one Surah ([SurahRouteArgs]).
   static const String note = '/note';
 
+  /// Backup and restore of the reader's own data (Phase 27).
+  static const String backup = '/backup';
+
   /// Development only (see [kDesignShowcaseEnabled]).
   static const String designShowcase = '/dev/design-system';
 }
@@ -55,6 +59,7 @@ Widget _pageFor(RouteSettings settings) => switch (settings.name) {
     number: (settings.arguments! as SurahRouteArgs).number,
   ),
   AppRoutes.settings => const SettingsScreen(),
+  AppRoutes.backup => const BackupScreen(),
   AppRoutes.about => AboutScreen(
     initialSection: settings.arguments is AboutSection
         ? settings.arguments! as AboutSection

@@ -115,7 +115,7 @@ abstract class AppLocalizations {
   /// Splash error when bundled assets fail to load.
   ///
   /// In en, this message translates to:
-  /// **'The app content could not be loaded. Please reinstall the app.'**
+  /// **'The app content could not be loaded. Please update the app. Reinstalling it deletes your notes and lists.'**
   String get contentLoadError;
 
   /// Retry button.
@@ -571,7 +571,7 @@ abstract class AppLocalizations {
   /// A content file could not be read (malformed or invalid).
   ///
   /// In en, this message translates to:
-  /// **'This content could not be read. Please update or reinstall the app.'**
+  /// **'This content could not be read. Please update the app. Before reinstalling it, save a backup in Settings.'**
   String get errorContentInvalid;
 
   /// A content file uses a newer schema than this app supports.
@@ -1009,7 +1009,7 @@ abstract class AppLocalizations {
   /// Under the keep-screen-on switch.
   ///
   /// In en, this message translates to:
-  /// **'Only while a Surah is open. Uses more battery.'**
+  /// **'Only while a Surah is open, and for 10 minutes after your last touch. Uses more battery.'**
   String get keepAwakeInfo;
 
   /// Message when keep-screen-on is chosen but the device does not support it.
@@ -1101,6 +1101,234 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Related Surahs'**
   String get sectionRelatedSurahs;
+
+  /// In place of a part of a screen that failed to build.
+  ///
+  /// In en, this message translates to:
+  /// **'This part could not be shown. Go back and try again.'**
+  String get partFailed;
+
+  /// Above the Surah list when entries of the index are damaged.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 Surah could not be read and is not in the list. Please update the app.} other{{count} Surahs could not be read and are not in the list. Please update the app.}}'**
+  String listIncomplete(int count);
+
+  /// Above the search results when some Surah files are damaged.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{The text of 1 Surah could not be read and was not searched.} other{The text of {count} Surahs could not be read and was not searched.}}'**
+  String searchIncomplete(int count);
+
+  /// On a Surah whose educational sections or source names could not be read.
+  ///
+  /// In en, this message translates to:
+  /// **'Part of this page could not be read and is missing or incomplete. Please update the app.'**
+  String get surahIncomplete;
+
+  /// Notice when the device storage cannot be opened.
+  ///
+  /// In en, this message translates to:
+  /// **'The saved data on this device could not be opened. It has not been deleted. Changes you make now are not kept. Close the app and open it again.'**
+  String get storageUnavailable;
+
+  /// Title of the backup screen and its row in Settings.
+  ///
+  /// In en, this message translates to:
+  /// **'Backup and restore'**
+  String get backupTitle;
+
+  /// Explains what a backup is.
+  ///
+  /// In en, this message translates to:
+  /// **'A backup holds your favorites, bookmarks, recently viewed Surahs, places in the Surahs, notes and settings. It is one file, kept where you choose. The app does not send it anywhere.'**
+  String get backupIntro;
+
+  /// Warning: the backup file is not encrypted.
+  ///
+  /// In en, this message translates to:
+  /// **'Anyone who opens the file can read your notes.'**
+  String get backupPlainText;
+
+  /// Heading above the save-backup button.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get backupSaveTitle;
+
+  /// Button: choose where to save a backup file.
+  ///
+  /// In en, this message translates to:
+  /// **'Save a backup'**
+  String get backupSave;
+
+  /// Message after a backup was written.
+  ///
+  /// In en, this message translates to:
+  /// **'Backup saved.'**
+  String get backupSaved;
+
+  /// Message when writing the backup failed.
+  ///
+  /// In en, this message translates to:
+  /// **'The backup could not be saved.'**
+  String get backupSaveFailed;
+
+  /// Message when no file picker exists.
+  ///
+  /// In en, this message translates to:
+  /// **'This device has no screen for choosing files.'**
+  String get backupUnavailable;
+
+  /// Heading above the restore-backup button.
+  ///
+  /// In en, this message translates to:
+  /// **'Restore'**
+  String get backupRestoreTitle;
+
+  /// Explains restoring before a file is chosen.
+  ///
+  /// In en, this message translates to:
+  /// **'First you see what is in the file. Nothing changes until you choose. A backup never changes the Surah content of the app.'**
+  String get backupRestoreInfo;
+
+  /// Button: open a backup file.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a backup file'**
+  String get backupOpen;
+
+  /// Message when the chosen file cannot be read.
+  ///
+  /// In en, this message translates to:
+  /// **'The file could not be opened.'**
+  String get backupOpenFailed;
+
+  /// Message for a wrong file.
+  ///
+  /// In en, this message translates to:
+  /// **'This file is not a backup of this app. Nothing was changed.'**
+  String get backupNotABackup;
+
+  /// Message for a backup with a newer format.
+  ///
+  /// In en, this message translates to:
+  /// **'This backup was made by a newer version of the app. Please update the app. Nothing was changed.'**
+  String get backupNewerVersion;
+
+  /// Message for a backup that fails validation.
+  ///
+  /// In en, this message translates to:
+  /// **'This backup is damaged and cannot be used. Nothing was changed.'**
+  String get backupDamaged;
+
+  /// Heading of the preview of an opened backup.
+  ///
+  /// In en, this message translates to:
+  /// **'Backup of {date}'**
+  String backupFrom(String date);
+
+  /// Label of the number of saved reading positions in a backup.
+  ///
+  /// In en, this message translates to:
+  /// **'Places in Surahs'**
+  String get readingPlaces;
+
+  /// Warning in the preview: notes that exist in both places.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{For 1 Surah, your note here differs from the one in the file. \"Add\" keeps the one here.} other{For {count} Surahs, your note here differs from the one in the file. \"Add\" keeps the ones here.}}'**
+  String backupDifferingNotes(int count);
+
+  /// Explains merging a backup.
+  ///
+  /// In en, this message translates to:
+  /// **'Add: puts what is missing here into your data. Your notes, places and settings on this device stay as they are.'**
+  String get backupMergeInfo;
+
+  /// Button: merge the backup into the data on this device.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to my data'**
+  String get backupMerge;
+
+  /// Explains replacing the data with a backup.
+  ///
+  /// In en, this message translates to:
+  /// **'Replace: deletes your data and settings on this device and puts those of the file in their place.'**
+  String get backupReplaceInfo;
+
+  /// Button: replace all data on this device with the backup.
+  ///
+  /// In en, this message translates to:
+  /// **'Replace my data'**
+  String get backupReplace;
+
+  /// Title of the confirmation before replacing.
+  ///
+  /// In en, this message translates to:
+  /// **'Replace your data?'**
+  String get backupReplaceTitle;
+
+  /// Text of the confirmation before replacing.
+  ///
+  /// In en, this message translates to:
+  /// **'Your favorites, bookmarks, history, reading places, notes and settings on this device will be deleted and replaced by those in the file. This cannot be undone.'**
+  String get backupReplaceMessage;
+
+  /// Message after a restore.
+  ///
+  /// In en, this message translates to:
+  /// **'Backup restored.'**
+  String get backupRestored;
+
+  /// Message when a restore failed and the old data was put back.
+  ///
+  /// In en, this message translates to:
+  /// **'The backup could not be restored. Check that your data is as it was before.'**
+  String get backupRestoreFailed;
+
+  /// Heading and link: damaged saved data was found.
+  ///
+  /// In en, this message translates to:
+  /// **'Some saved data could not be read'**
+  String get unreadableTitle;
+
+  /// Explains the kept unreadable data.
+  ///
+  /// In en, this message translates to:
+  /// **'The app kept this data as it is and did not delete it. You can copy it as text, for example to find the words of a note.'**
+  String get unreadableInfo;
+
+  /// Button: copy the unreadable data to the clipboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy as text'**
+  String get unreadableCopy;
+
+  /// Button and dialog title: delete the unreadable data.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete unreadable data'**
+  String get unreadableDelete;
+
+  /// Confirmation before deleting unreadable data.
+  ///
+  /// In en, this message translates to:
+  /// **'Only the unreadable data is deleted. Everything you see in the app stays. This cannot be undone.'**
+  String get unreadableDeleteMessage;
+
+  /// Message after copying text.
+  ///
+  /// In en, this message translates to:
+  /// **'Copied.'**
+  String get copiedMessage;
+
+  /// Message when copying failed.
+  ///
+  /// In en, this message translates to:
+  /// **'The text could not be copied.'**
+  String get copyFailed;
 }
 
 class _AppLocalizationsDelegate

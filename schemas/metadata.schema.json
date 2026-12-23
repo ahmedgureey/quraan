@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "metadata.schema.json",
+  "title": "assets/data/metadata.json (DATA_MODEL.md §3)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "contentVersion",
+    "languages",
+    "numberingStandard",
+    "expectedSurahCount",
+    "sources"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 2
+    },
+    "contentVersion": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "surahMetadataSources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "url",
+          "usedFor"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "usedFor": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "surahMetadataVerifiedAt": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "so",
+          "ar",
+          "en"
+        ]
+      }
+    },
+    "numberingStandard": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "expectedSurahCount": {
+      "const": 114
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/sourceId"
+          },
+          "title": {
+            "$ref": "common.schema.json#/$defs/fullText"
+          },
+          "author": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "edition": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "placeholder": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

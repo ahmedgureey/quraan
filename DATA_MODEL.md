@@ -249,6 +249,8 @@ Rules (enforced by the validator):
 
 ## 7. Validation (`scripts/validate_content.dart`)
 
+The shape of every file is also described by the JSON Schemas in `schemas/` (Phase 27, JSON_SCHEMA_VALIDATION_REPORT.md), checked by `scripts/check_data_integrity.dart`.
+
 ```
 dart run scripts/validate_content.dart                # development mode
 dart run scripts/validate_content.dart --production   # release gate (exit code 1 on any error)
@@ -424,10 +426,15 @@ Hand-written `fromJson` (no code generation). Parsing is strict and reports the 
 | `user.v1.recents` | StringList | empty | Surah IDs, newest first, at most 20 |
 | `user.v1.positions` | String (JSON) | empty | `{"018": ["<block id>", 0.0–1.0]}`: the block at the top of the screen and how far into it |
 | `user.v1.note.<id>` | String | no note | One key per Surah; plain text, up to 5,000 characters |
+| `recovery.v1.<key>[.n]` | String | no copy | A `user.v1.*` value that could not be read, copied before the first new write (Phase 27). Only the reader deletes it |
 
 The `user.v1.*` values are read entry by entry: unknown IDs, duplicates and wrong types are skipped and the rest is kept (LOCAL_USER_DATA_REPORT.md).
 
 Religious content is never stored in preferences.
+
+### 10.1 Backup file (Phase 27)
+
+UTF-8 JSON, written and read by `UserBackup` (`lib/data/models/user_backup.dart`): a format name, `version`, the creation time, `data` (the lists, positions, notes, last Surah and preferences above) and a `checksum` of `data`. Decoding is strict: any unknown field or invalid value refuses the whole file. See BACKUP_RESTORE_REPORT.md.
 
 ## 11. Educational content (`education/NNN.json`, Phase 26)
 

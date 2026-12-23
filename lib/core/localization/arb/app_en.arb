@@ -8,7 +8,7 @@
   "@loading": {
     "description": "Generic loading label."
   },
-  "contentLoadError": "The app content could not be loaded. Please reinstall the app.",
+  "contentLoadError": "The app content could not be loaded. Please update the app. Reinstalling it deletes your notes and lists.",
   "@contentLoadError": {
     "description": "Splash error when bundled assets fail to load."
   },
@@ -355,7 +355,7 @@
   "@errorSurahUnavailable": {
     "description": "A Surah is not bundled or not yet approved for this build."
   },
-  "errorContentInvalid": "This content could not be read. Please update or reinstall the app.",
+  "errorContentInvalid": "This content could not be read. Please update the app. Before reinstalling it, save a backup in Settings.",
   "@errorContentInvalid": {
     "description": "A content file could not be read (malformed or invalid)."
   },
@@ -660,7 +660,7 @@
   "@keepAwake": {
     "description": "Switch in the reading controls: the screen does not turn off while a Surah is open."
   },
-  "keepAwakeInfo": "Only while a Surah is open. Uses more battery.",
+  "keepAwakeInfo": "Only while a Surah is open, and for 10 minutes after your last touch. Uses more battery.",
   "@keepAwakeInfo": {
     "description": "Under the keep-screen-on switch."
   },
@@ -723,5 +723,177 @@
   "sectionRelatedSurahs": "Related Surahs",
   "@sectionRelatedSurahs": {
     "description": "Surah details: heading of related Surahs. Each one says why it is related and opens when tapped."
+  },
+  "partFailed": "This part could not be shown. Go back and try again.",
+  "@partFailed": {
+    "description": "In place of a part of a screen that failed to build."
+  },
+  "listIncomplete": "{count, plural, =1{1 Surah could not be read and is not in the list. Please update the app.} other{{count} Surahs could not be read and are not in the list. Please update the app.}}",
+  "@listIncomplete": {
+    "description": "Above the Surah list when entries of the index are damaged.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchIncomplete": "{count, plural, =1{The text of 1 Surah could not be read and was not searched.} other{The text of {count} Surahs could not be read and was not searched.}}",
+  "@searchIncomplete": {
+    "description": "Above the search results when some Surah files are damaged.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "surahIncomplete": "Part of this page could not be read and is missing or incomplete. Please update the app.",
+  "@surahIncomplete": {
+    "description": "On a Surah whose educational sections or source names could not be read."
+  },
+  "storageUnavailable": "The saved data on this device could not be opened. It has not been deleted. Changes you make now are not kept. Close the app and open it again.",
+  "@storageUnavailable": {
+    "description": "Notice when the device storage cannot be opened."
+  },
+  "backupTitle": "Backup and restore",
+  "@backupTitle": {
+    "description": "Title of the backup screen and its row in Settings."
+  },
+  "backupIntro": "A backup holds your favorites, bookmarks, recently viewed Surahs, places in the Surahs, notes and settings. It is one file, kept where you choose. The app does not send it anywhere.",
+  "@backupIntro": {
+    "description": "Explains what a backup is."
+  },
+  "backupPlainText": "Anyone who opens the file can read your notes.",
+  "@backupPlainText": {
+    "description": "Warning: the backup file is not encrypted."
+  },
+  "backupSaveTitle": "Save",
+  "@backupSaveTitle": {
+    "description": "Heading above the save-backup button."
+  },
+  "backupSave": "Save a backup",
+  "@backupSave": {
+    "description": "Button: choose where to save a backup file."
+  },
+  "backupSaved": "Backup saved.",
+  "@backupSaved": {
+    "description": "Message after a backup was written."
+  },
+  "backupSaveFailed": "The backup could not be saved.",
+  "@backupSaveFailed": {
+    "description": "Message when writing the backup failed."
+  },
+  "backupUnavailable": "This device has no screen for choosing files.",
+  "@backupUnavailable": {
+    "description": "Message when no file picker exists."
+  },
+  "backupRestoreTitle": "Restore",
+  "@backupRestoreTitle": {
+    "description": "Heading above the restore-backup button."
+  },
+  "backupRestoreInfo": "First you see what is in the file. Nothing changes until you choose. A backup never changes the Surah content of the app.",
+  "@backupRestoreInfo": {
+    "description": "Explains restoring before a file is chosen."
+  },
+  "backupOpen": "Choose a backup file",
+  "@backupOpen": {
+    "description": "Button: open a backup file."
+  },
+  "backupOpenFailed": "The file could not be opened.",
+  "@backupOpenFailed": {
+    "description": "Message when the chosen file cannot be read."
+  },
+  "backupNotABackup": "This file is not a backup of this app. Nothing was changed.",
+  "@backupNotABackup": {
+    "description": "Message for a wrong file."
+  },
+  "backupNewerVersion": "This backup was made by a newer version of the app. Please update the app. Nothing was changed.",
+  "@backupNewerVersion": {
+    "description": "Message for a backup with a newer format."
+  },
+  "backupDamaged": "This backup is damaged and cannot be used. Nothing was changed.",
+  "@backupDamaged": {
+    "description": "Message for a backup that fails validation."
+  },
+  "backupFrom": "Backup of {date}",
+  "@backupFrom": {
+    "description": "Heading of the preview of an opened backup.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "readingPlaces": "Places in Surahs",
+  "@readingPlaces": {
+    "description": "Label of the number of saved reading positions in a backup."
+  },
+  "backupDifferingNotes": "{count, plural, =1{For 1 Surah, your note here differs from the one in the file. \"Add\" keeps the one here.} other{For {count} Surahs, your note here differs from the one in the file. \"Add\" keeps the ones here.}}",
+  "@backupDifferingNotes": {
+    "description": "Warning in the preview: notes that exist in both places.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupMergeInfo": "Add: puts what is missing here into your data. Your notes, places and settings on this device stay as they are.",
+  "@backupMergeInfo": {
+    "description": "Explains merging a backup."
+  },
+  "backupMerge": "Add to my data",
+  "@backupMerge": {
+    "description": "Button: merge the backup into the data on this device."
+  },
+  "backupReplaceInfo": "Replace: deletes your data and settings on this device and puts those of the file in their place.",
+  "@backupReplaceInfo": {
+    "description": "Explains replacing the data with a backup."
+  },
+  "backupReplace": "Replace my data",
+  "@backupReplace": {
+    "description": "Button: replace all data on this device with the backup."
+  },
+  "backupReplaceTitle": "Replace your data?",
+  "@backupReplaceTitle": {
+    "description": "Title of the confirmation before replacing."
+  },
+  "backupReplaceMessage": "Your favorites, bookmarks, history, reading places, notes and settings on this device will be deleted and replaced by those in the file. This cannot be undone.",
+  "@backupReplaceMessage": {
+    "description": "Text of the confirmation before replacing."
+  },
+  "backupRestored": "Backup restored.",
+  "@backupRestored": {
+    "description": "Message after a restore."
+  },
+  "backupRestoreFailed": "The backup could not be restored. Check that your data is as it was before.",
+  "@backupRestoreFailed": {
+    "description": "Message when a restore failed and the old data was put back."
+  },
+  "unreadableTitle": "Some saved data could not be read",
+  "@unreadableTitle": {
+    "description": "Heading and link: damaged saved data was found."
+  },
+  "unreadableInfo": "The app kept this data as it is and did not delete it. You can copy it as text, for example to find the words of a note.",
+  "@unreadableInfo": {
+    "description": "Explains the kept unreadable data."
+  },
+  "unreadableCopy": "Copy as text",
+  "@unreadableCopy": {
+    "description": "Button: copy the unreadable data to the clipboard."
+  },
+  "unreadableDelete": "Delete unreadable data",
+  "@unreadableDelete": {
+    "description": "Button and dialog title: delete the unreadable data."
+  },
+  "unreadableDeleteMessage": "Only the unreadable data is deleted. Everything you see in the app stays. This cannot be undone.",
+  "@unreadableDeleteMessage": {
+    "description": "Confirmation before deleting unreadable data."
+  },
+  "copiedMessage": "Copied.",
+  "@copiedMessage": {
+    "description": "Message after copying text."
+  },
+  "copyFailed": "The text could not be copied.",
+  "@copyFailed": {
+    "description": "Message when copying failed."
   }
 }

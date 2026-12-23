@@ -1,0 +1,323 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "surah.schema.json",
+  "title": "assets/data/surahs/NNN.json (DATA_MODEL.md §5)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "number",
+    "names",
+    "revelation",
+    "ayahCount",
+    "contentVersion",
+    "overview",
+    "commands",
+    "prohibitions",
+    "verification"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 2
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/surahId"
+    },
+    "number": {
+      "$ref": "common.schema.json#/$defs/surahNumber"
+    },
+    "names": {
+      "$ref": "common.schema.json#/$defs/fullText"
+    },
+    "revelation": {
+      "enum": [
+        "makki",
+        "madani"
+      ]
+    },
+    "ayahCount": {
+      "type": "integer",
+      "minimum": 3,
+      "maximum": 286
+    },
+    "contentVersion": {
+      "$ref": "common.schema.json#/$defs/version"
+    },
+    "contentStatus": {
+      "enum": [
+        "available",
+        "pending"
+      ]
+    },
+    "emptySections": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "commands",
+          "prohibitions"
+        ]
+      }
+    },
+    "overview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "references"
+      ],
+      "properties": {
+        "text": {
+          "$ref": "common.schema.json#/$defs/localizedText"
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/reference"
+          }
+        }
+      }
+    },
+    "commands": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "$ref": "#/$defs/command"
+      }
+    },
+    "prohibitions": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "$ref": "#/$defs/prohibition"
+      }
+    },
+    "verification": {
+      "$ref": "common.schema.json#/$defs/verification"
+    }
+  },
+  "if": {
+    "required": [
+      "contentStatus"
+    ],
+    "properties": {
+      "contentStatus": {
+        "const": "pending"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "overview": {
+        "properties": {
+          "text": {
+            "properties": {
+              "so": {
+                "type": "null"
+              },
+              "ar": {
+                "type": "null"
+              },
+              "en": {
+                "type": "null"
+              }
+            }
+          },
+          "references": {
+            "maxItems": 0
+          }
+        }
+      },
+      "commands": {
+        "maxItems": 0
+      },
+      "prohibitions": {
+        "maxItems": 0
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "overview": {
+        "properties": {
+          "references": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "command": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "type",
+        "title",
+        "explanation",
+        "verses",
+        "references",
+        "verification"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[0-9]{3}-c[0-9]{2}$"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "type": {
+          "enum": [
+            "explicit_command",
+            "derived_guidance"
+          ]
+        },
+        "nature": {
+          "enum": [
+            "obligation",
+            "recommendation",
+            "belief",
+            "moral_lesson",
+            null
+          ]
+        },
+        "title": {
+          "$ref": "common.schema.json#/$defs/localizedText"
+        },
+        "explanation": {
+          "$ref": "common.schema.json#/$defs/localizedText"
+        },
+        "verses": {
+          "$ref": "common.schema.json#/$defs/verses"
+        },
+        "references": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "common.schema.json#/$defs/reference"
+          }
+        },
+        "verification": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "$ref": "common.schema.json#/$defs/verificationStatus"
+            },
+            "flags": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "disputed",
+                  "legal_ruling",
+                  "context_sensitive"
+                ]
+              }
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "prohibition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "type",
+        "title",
+        "explanation",
+        "verses",
+        "references",
+        "verification"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[0-9]{3}-p[0-9]{2}$"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "type": {
+          "enum": [
+            "explicit_prohibition",
+            "derived_warning"
+          ]
+        },
+        "nature": {
+          "enum": [
+            "prohibition",
+            "disliked",
+            "warning",
+            "moral_lesson",
+            null
+          ]
+        },
+        "title": {
+          "$ref": "common.schema.json#/$defs/localizedText"
+        },
+        "explanation": {
+          "$ref": "common.schema.json#/$defs/localizedText"
+        },
+        "verses": {
+          "$ref": "common.schema.json#/$defs/verses"
+        },
+        "references": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "common.schema.json#/$defs/reference"
+          }
+        },
+        "verification": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "$ref": "common.schema.json#/$defs/verificationStatus"
+            },
+            "flags": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "disputed",
+                  "legal_ruling",
+                  "context_sensitive"
+                ]
+              }
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

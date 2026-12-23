@@ -3,7 +3,7 @@
 Hanuunka Quraanka is an **offline** Flutter app for Android and iOS. It summarises the key teachings (overview, up to 10 commands, up to 10 prohibitions) of all 114 Surahs in **Somali, Arabic and English**.
 
 Read these first: `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `ROADMAP.md`, `DESIGN_SYSTEM.md`. Before touching religious content, also read `CONTENT_GUIDELINES.md`, `CONTENT_VERIFICATION_WORKFLOW.md` and `TAFSIR_SOURCES.md`.
-Current phase: **Phase 26 (Surah knowledge and educational content) complete; awaiting owner approval. Phase 23 was skipped by the owner; Phases 23 and 27 are NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md); Phase 18 covered responsive layout and accessibility (ACCESSIBILITY_AUDIT_REPORT.md); Phase 19 audited and tested offline operation (OFFLINE_AUDIT_REPORT.md); Phase 20 optimised theme rebuilds and Surah Details rendering (PERFORMANCE_OPTIMIZATION_REPORT.md); Phase 21 audited security and privacy (SECURITY_REPORT.md, PRIVACY_POLICY.md); Phase 22 tested the whole app and fixed 4 bugs (TEST_REPORT.md, BUG_TRACKING_REPORT.md); Phase 24 added favorites, bookmarks, history, reading position, notes, sharing and random Surah (USER_FEATURES_REPORT.md); Phase 25 added focus mode, line spacing, text width, Arabic font choice, keep screen on and back to top (READING_EXPERIENCE_REPORT.md); Phase 26 added draft introductions, themes, lessons, revelation context and related Surahs (SURAH_EDUCATION_CONTENT_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
+Current phase: **Phase 27 (technical reliability, validation and maintenance) complete; awaiting owner approval. Phase 23 was skipped by the owner; Phases 23 and 28 are NOT authorized.** All 114 Surahs hold AI-assisted drafts (Phase 10), audited by AI (Phase 11), translation-reviewed by AI (Phase 12) and proofread by AI (Phase 13). Phase 14 connected them to the app with an approval gate per Surah and per language (DATA_INTEGRATION_REPORT.md); Phase 15 completed Surah search and navigation (SEARCH_IMPLEMENTATION_REPORT.md); Phase 16 completed settings and the reading text size (SETTINGS_IMPLEMENTATION_REPORT.md); Phase 17 polished the UI (UI_UX_AUDIT_REPORT.md); Phase 18 covered responsive layout and accessibility (ACCESSIBILITY_AUDIT_REPORT.md); Phase 19 audited and tested offline operation (OFFLINE_AUDIT_REPORT.md); Phase 20 optimised theme rebuilds and Surah Details rendering (PERFORMANCE_OPTIMIZATION_REPORT.md); Phase 21 audited security and privacy (SECURITY_REPORT.md, PRIVACY_POLICY.md); Phase 22 tested the whole app and fixed 4 bugs (TEST_REPORT.md, BUG_TRACKING_REPORT.md); Phase 24 added favorites, bookmarks, history, reading position, notes, sharing and random Surah (USER_FEATURES_REPORT.md); Phase 25 added focus mode, line spacing, text width, Arabic font choice, keep screen on and back to top (READING_EXPERIENCE_REPORT.md); Phase 26 added draft introductions, themes, lessons, revelation context and related Surahs (SURAH_EDUCATION_CONTENT_REPORT.md); Phase 27 added JSON Schemas, integrity and completeness checkers, recovery from damaged data and storage, and a local backup file (PHASE_27_TEST_REPORT.md). Nothing is reviewed by a human; every Surah stays `draft`, every language `translated`, so a release build shows no religious text. On-device checks are pending (no emulator or device). Never start a new phase without explicit owner approval.
 
 ---
 
@@ -53,17 +53,18 @@ lib/
     content_exception.dart      # typed content errors (pure Dart)
     models/                     # immutable pure-Dart models, strict hand-written fromJson
     repositories/               # settings_repository, surah_repository (JsonSurahRepository + search)
-    services/                   # local_json_service (asset bundle + jsonDecode)
-    validators/                 # surah_validator (pure Dart, used by scripts/ and tests)
+    services/                   # local_json_service (asset bundle + jsonDecode), preferences_opener, native channels
+    validators/                 # surah_validator, json_schema, data_integrity, content_completeness (pure Dart, used by scripts/ and tests)
   features/
-    splash/  language/  surah_list/  surah_details/  search/  settings/  about/  library/
+    splash/  language/  surah_list/  surah_details/  search/  settings/  about/  library/  backup/
       <feature>_screen.dart
       <feature>_controller.dart # only if the screen has logic beyond simple state
       widgets/                  # only when the feature needs private widgets
 assets/
   data/     metadata.json  surah_index.json  surahs/001.json…114.json
   fonts/    (+ OFL license files)   icons/   images/
-scripts/    validate_content.dart   (pure-Dart validator CLI; see DATA_MODEL.md §7)
+schemas/    JSON Schemas of the content files (not bundled)
+scripts/    validate_content.dart, check_data_integrity.dart, check_completeness.dart   (pure-Dart CLIs; see DATA_MODEL.md §7)
 test/       unit/  widget/  helpers/  (Phase 3: content/  fixtures/content/)
 integration_test/
 ```
@@ -136,6 +137,8 @@ Adding **any** other package needs owner approval and a row in this table. It mu
   flutter analyze
   flutter test
   dart run scripts/validate_content.dart          # add --production for the release gate
+  dart run scripts/check_data_integrity.dart
+  dart run scripts/check_completeness.dart        # --details lists every item
   flutter test integration_test -d <device>   # needs a device/emulator; the same journeys run in test/widget/data_journeys_test.dart
   ```
 - When a test can't be run in the current environment (e.g. iOS on Windows), state it explicitly in the report.
@@ -295,7 +298,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 ## 28. Testing and bug rules (Phase 22)
 
 - Record every bug in BUG_TRACKING_REPORT.md (ID, steps, expected, actual, severity, root cause, fix, retest) and add a test that fails without the fix.
-- Search ignores a leading "Surah" word (en/so/ar) and treats only an all-digit query as a number. `LocalJsonService.loadIndex` rejects duplicate or out-of-order Surahs; keep the validator's detailed codes by not moving that check into the model.
+- Search ignores a leading "Surah" word (en/so/ar) and treats only an all-digit query as a number. The app lists each Surah once and in order whatever the index says (`SurahIndex.tolerant`, Phase 27); the strict `SurahIndex.fromJson` stays for the validator.
 - The Phase 22 user journeys live in `test/widget/user_journeys_test.dart` (J1–J3) and `offline_mode_test.dart` (J4–J5). `integration_test/` has never run on a device; say so until it has.
 - Do not start Phase 23 before the owner approves it.
 
@@ -320,4 +323,14 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Every statement needs a reference with a `topic` to a passage actually read. Mark a lesson `explicit` only when the verses say it; otherwise `inferred`.
 - Revelation context: only what a cited source reports, with the grade that source supports (`authentic`, `reported`, `disputed`, `weak`). Never raise a grade from general knowledge. No separate Asbab al-Nuzul work has been consulted; say so until one has. Update REVELATION_CONTEXT_VERIFICATION.md with every change.
 - The content passes the same gates as the Surah (verified file, approved language); a missing or broken file never blocks the Surah.
-- Do not start Phase 27 before the owner approves it.
+
+## 32. Reliability and backup rules (Phase 27)
+
+- `schemas/` describes the content format. Change a schema together with the Dart model, the validator and DATA_MODEL.md. Our validator throws on a keyword it does not know: add support, never remove the check.
+- The checkers only report. Never fill an "undecided" section to make the list shorter, and keep missing content apart from unapproved content.
+- One damaged file must not take the rest of the app with it, and must never be hidden: show a notice. Damage never opens an approval gate.
+- Never overwrite or delete a saved value that could not be read: `UserDataRepository` first copies it to `recovery.v1.<key>`, and only the reader deletes that copy.
+- A backup holds the reader's data and settings only, never Surah content. A new kind of saved user data goes into `UserBackup` (raise its version if old apps could not read the file), its strict decoding, both restore modes and the putting-back of data after a failure.
+- The backup file goes through `BackupFileService` and the system file screen. Change Dart, `MainActivity.kt` and `AppDelegate.swift` together. No storage permission, no upload.
+- No repeating timer or background work. `KeepScreenAwake` releases the screen after 10 idle minutes.
+- Do not start Phase 23 or 28 before the owner approves it.
