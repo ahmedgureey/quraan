@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher logo, from docs/branding/logos/logo-kitaabka.svg. The canvas (1512) keeps the drawing inside the
+     circle that every launcher shape shows. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1512"
+    android:viewportHeight="1512">
+    <group
+        android:translateX="244"
+        android:translateY="251">
+        <path
+            android:fillColor="#F8F6F0"
+            android:pathData="M242,880V470C242,320 400,250 512,130C624,250 782,320 782,470V880Z" />
+        <path
+            android:fillColor="#A3802F"
+            android:pathData="M505,430H519L556,706H468Z" />
+        <path
+            android:fillColor="#A3802F"
+            android:pathData="M512,249L534.3,271.3H565.7V302.7L588,325L565.7,347.3V378.7H534.3L512,401L489.7,378.7H458.3V347.3L436,325L458.3,302.7V271.3H489.7Z" />
+        <path
+            android:fillColor="#0E5A48"
+            android:pathData="M504,701C450.3,641.2 364.3,636.6 289,655V795C364.3,776.6 450.3,781.2 504,841Z" />
+        <path
+            android:fillColor="#0E5A48"
+            android:pathData="M520,701C573.8,641.2 659.8,636.6 735,655V795C659.8,776.6 573.8,781.2 520,841Z" />
+    </group>
+</vector>

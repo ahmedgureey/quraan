@@ -223,8 +223,9 @@ void main() {
       );
       await tapKey(t, 'note-save');
       expect(find.byType(NoteScreen), findsNothing);
-      await scrollTo(t, find.byKey(const ValueKey('surah-note')));
-      expect(find.text(arabic), findsOneWidget);
+      // The page offers the note but does not show its text.
+      expect(find.text('Wax ka beddel qoraalka'), findsOneWidget);
+      expect(find.text(arabic, skipOffstage: false), findsNothing);
 
       await restart(t);
       await open(t, 103);

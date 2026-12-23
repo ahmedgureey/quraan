@@ -11,7 +11,7 @@ Date: 2026-12-22. Phase 24 was authorized directly by the owner; Phase 23 was no
 | Recently viewed | Every opened Surah goes to the top of the list, once. Limit: 20. "Clear history" asks first. |
 | Reading progress | "Continue reading" (existing) remembers the last Surah. New: each Surah reopens at the place where reading stopped. |
 | Reset | Settings → "Reset reading progress" clears both, after confirmation. Favorites, bookmarks and notes stay. |
-| Personal notes | One plain-text note per Surah, up to 5,000 characters, in any language; direction follows the text. Shown after the content under "My note", so it is not mistaken for the summary. Deleting and leaving with unsaved text both ask first. |
+| Personal notes | One plain-text note per Surah, up to 5,000 characters, in any language; direction follows the text. Opened from a button after the content; its text is shown on the note's page and in My library (until 2026-12-23 also on the Surah page). Deleting and leaving with unsaved text both ask first. |
 | Share Surah | Menu on a Surah. The reader picks overview, commands or prohibitions, then the device's share screen opens. |
 | Previous / next | The buttons now show number and name ("113. Al-Falaq"). None before 1 or after 114. The language is kept. |
 | Random Surah | Button on the Surah list. All 114 are equally likely; a repeat is possible. |

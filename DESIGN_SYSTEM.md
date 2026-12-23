@@ -8,7 +8,7 @@
 
 1. **Content first.** The teachings are the interface. Chrome is quiet: flat surfaces, no shadows, no gradients.
 2. **Calm and timeless.** Deep emerald, sage and warm off-white, with gold used sparingly as a highlight. No trend effects.
-3. **One restrained motif.** A thin eight-pointed star outline (two overlapping squares) frames the Surah number and the brand mark, and shows faintly in the corner of the emerald `HeroPanel`. It is the only Islamic ornament. There are no background patterns.
+3. **One restrained motif.** A thin eight-pointed star outline (two overlapping squares) frames the Surah number, and shows faintly in the corner of the emerald `HeroPanel`. It is the only Islamic ornament. There are no background patterns.
 4. **Separate items on cards, long text on the page** (redesign of 2026-12-23). A Surah row, a teaching or a group of settings sits on one `AppCard`: white surface, 16 px corners, hairline edge, no shadow. Overview paragraphs stay on the page background. Sections are separated by headings with an icon tile and by whitespace.
 5. **One emerald panel per screen at most** (`HeroPanel`): the Surah's header, or "Continue reading" on the list.
 6. **Meaning never by colour alone.** Every semantic distinction (explicit vs derived, section type, selected state) also has an icon and/or text.
@@ -30,7 +30,7 @@ All values are defined once in `lib/core/theme/app_colors.dart` (`AppPalette` ra
 | `secondaryContainer` | `#E2EAE4` | `#26372E` | Reserved |
 | `accent` | `#7F5F18` warm gold | `#D8B565` | Small gold **text/icons** (teaching numbers, showcase labels) |
 | `accentDecorative` | `#A3802F` | `#C9A653` | Ornament **only**: star outline |
-| `hero` | `#0E5A48` | `#143C31` | Emerald panel (`HeroPanel`), fill of the brand mark |
+| `hero` | `#0E5A48` | `#143C31` | Emerald panel (`HeroPanel`) |
 | `onHero` / `onHeroMuted` | `#FFFFFF` / `#CFE5DC` | `#E9F3EE` / `#B4CDC2` | Main / secondary text on `hero` |
 | `heroAccent` | `#E3C67C` | `#D8B565` | Gold on `hero` |
 | `background` | `#F8F6F0` warm off-white | `#0E1512` deep charcoal green | Page background |
@@ -270,10 +270,11 @@ Sections differ by **icon + heading text**. They do not differ by background col
 | Radio rows for theme mode instead of segmented buttons | Long Somali labels ("Nidaamka", etc.) and 2× text never truncate. |
 | Sources collapsed by default | References stay one tap away without interrupting reading. |
 | Cards for teachings, none for paragraphs | Up to ten teachings in a row are easier to tell apart on cards; long paragraphs read best without a box. Replaces the earlier card-less layout, at the owner's request for a more professional design (2026-12-23). |
-| Eight-pointed star only on the badge, brand mark and hero panel | A single, recognisable Islamic cue, not wallpaper patterns. |
+| Eight-pointed star only on the badge, logo and hero panel | A single, recognisable Islamic cue, not wallpaper patterns. |
 
 ## 13. Open items
 - Native-speaker review of Somali and Arabic UI strings (provisional).
 - Font subsetting to reduce app size (Phase 7).
 - Real-device visual check of Arabic line heights on Android and iOS (R-04). Not yet done: no device is available.
 - App icon and native splash use the palette (Phase 7).
+- Logo (chosen by the owner, 2026-12-23): `docs/branding/logos/logo-kitaabka.svg`, a straight path from an open book to a star in a mihrab arch. `BrandMark` draws it in the app with fixed colours in both themes; the launcher icons (Android legacy, adaptive and themed; iOS; web) come from the same drawing. Change them together.

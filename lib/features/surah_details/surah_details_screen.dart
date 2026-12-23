@@ -14,7 +14,6 @@ import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
-import '../../core/utils/text_direction.dart';
 import '../../core/widgets/app_buttons.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/app_top_bar.dart';
@@ -889,8 +888,8 @@ class _SurahActions extends StatelessWidget {
   );
 }
 
-/// The reader's own note, after the content and clearly labelled as theirs,
-/// so it is never taken for part of the Surah's summary.
+/// Opens the reader's own note about this Surah. The text itself is shown on
+/// the note's page and in My library, not here.
 class _NoteBlock extends StatelessWidget {
   const _NoteBlock({required this.number});
 
@@ -902,39 +901,12 @@ class _NoteBlock extends StatelessWidget {
     final userData = AppScope.of(context).userData;
     return ListenableBuilder(
       listenable: userData,
-      builder: (context, _) {
-        final note = userData.note(number);
-        return Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            if (note != null) ...[
-              SectionHeader(icon: AppIcons.note, title: l10n.noteTitle),
-              AppCard(
-                padding: const EdgeInsetsDirectional.all(AppSpacing.md),
-                child: Semantics(
-                  container: true,
-                  child: Text(
-                    note,
-                    key: const ValueKey('surah-note'),
-                    style: context.typography.body,
-                    textDirection: directionOfText(
-                      note,
-                      Directionality.of(context),
-                    ),
-                  ),
-                ),
-              ),
-              const SizedBox(height: AppSpacing.sm),
-            ],
-            AppSecondaryButton(
-              key: const ValueKey('surah-note-edit'),
-              icon: AppIcons.note,
-              label: note == null ? l10n.addNote : l10n.editNote,
-              onPressed: () => openNote(context, number),
-            ),
-          ],
-        );
-      },
+      builder: (context, _) => AppSecondaryButton(
+        key: const ValueKey('surah-note-edit'),
+        icon: AppIcons.note,
+        label: userData.note(number) == null ? l10n.addNote : l10n.editNote,
+        onPressed: () => openNote(context, number),
+      ),
     );
   }
 }

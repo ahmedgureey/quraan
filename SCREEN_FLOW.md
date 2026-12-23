@@ -88,7 +88,7 @@
 4. **Prohibitions** section: same structure as Commands.
    - **Lessons**, **Revelation context** (with a grade, or a sentence that none is available) and **Related Surahs** (a button opens the Surah) follow (Phase 26).
 5. **Sources & review** footer: the Tafsir sources used for this Surah and its review status. In production that is always "Reviewed"; the review date is optional (decision).
-6. **My note** (Phase 24): the reader's own note, labelled as theirs, or "Add a note".
+6. **My note** (Phase 24): a button that opens the reader's own note ("Add a note" or "Edit note"). The note's text is no longer shown on the Surah page (owner's request, 2026-12-23); it is read on its own page and in My library.
 7. **Prev / Next** Surah controls (D-08) with number and name. At Surah 1 and 114 the missing direction is hidden.
 
 **Focus mode** (Phase 25) hides the app bar and My note; a bar with Back, reading options and Exit returns on scrolling up or tapping. "Back to top" appears after more than a screen.
