@@ -1,9 +1,6 @@
-import 'dart:math';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
-import 'package:hanuunkaquraanka/core/utils/random_surah.dart';
 import 'package:hanuunkaquraanka/core/utils/text_direction.dart';
 import 'package:hanuunkaquraanka/data/repositories/user_data_repository.dart';
 import 'package:hanuunkaquraanka/features/library/user_data_controller.dart';
@@ -284,21 +281,6 @@ void main() {
     expect(await c.setNote(2, 'text'), isFalse);
     expect(c.note(2), isNull);
     expect(await c.setNote(2, ''), isFalse, reason: 'delete throws');
-  });
-
-  test('random Surah: always 1–114, all equally likely', () {
-    final random = Random(1);
-    const draws = 114 * 2000;
-    final counts = List.filled(115, 0);
-    for (var i = 0; i < draws; i++) {
-      counts[randomSurahNumber(random)]++;
-    }
-    expect(counts[0], 0);
-    // Chi-squared with 113 degrees of freedom: above 173 has p < 0.0003.
-    final chi2 = counts
-        .skip(1)
-        .fold(0.0, (sum, c) => sum + pow(c - 2000, 2) / 2000);
-    expect(chi2, lessThan(173));
   });
 
   test('note direction follows the text, then the app', () {

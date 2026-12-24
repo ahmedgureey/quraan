@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 5,
-  "contentVersion": 6,
+  "contentVersion": 7,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -336,7 +336,69 @@
       }
     }
   ],
-  "prohibitions": [],
+  "prohibitions": [
+    {
+      "id": "097-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: ka qadista khayrka Laylatul-Qadr",
+        "ar": "التَّحْذِيرُ مِنَ الْحِرْمَانِ مِنْ خَيْرِ لَيْلَةِ الْقَدْرِ",
+        "en": "Warning against missing the good of the Night of Decree"
+      },
+      "explanation": {
+        "so": "Camalka wanaagsan ee habeenkaas la qabto wuu ka khayr badan yahay camalka kun bilood oo aanay ku jirin. Ibnu Kathiir wuxuu aayaddan ku soo xigtay xadiis sheegaya in qofkii khayrka habeenkaas laga qadiyay uu dhab ahaan qaday.",
+        "ar": "الْعَمَلُ الصَّالِحُ فِي هَذِهِ اللَّيْلَةِ أَفْضَلُ مِنَ الْعَمَلِ فِي أَلْفِ شَهْرٍ لَيْسَتْ فِيهَا. وَأَوْرَدَ ابْنُ كَثِيرٍ عِنْدَ هَذِهِ الْآيَةِ حَدِيثًا مَعْنَاهُ أَنَّ مَنْ فَاتَهُ خَيْرُ تِلْكَ اللَّيْلَةِ فَهُوَ الْمَحْرُومُ حَقًّا.",
+        "en": "A good deed on this night is better than the deeds of a thousand months without it. Under this verse Ibn Kathir cites a hadith meaning that whoever is deprived of the good of that night is truly deprived."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "muyassar",
+          "surah": 97,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/97:3/tafsirs/ar-tafsir-muyassar (verse 97:3; accessed 2026-12-24)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 97,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/97:3/tafsirs/ar-tafsir-ibn-kathir (verse 97:3; accessed 2026-12-24)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed), 2026-12-24, drafted at the owner's request to fill the empty section: derived: the Surah states no prohibition; the warning comes from the hadith Ibn Kathir cites under 97:3 (Ahmad, al-Nasa'i). The grade of the hadith was not checked."
+      }
+    }
+  ],
   "verification": {
     "status": "draft",
     "aiAssisted": true,
@@ -348,20 +410,20 @@
       "so": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:84e003bf7875c820"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:255b2503678b7cc2"
       },
       "ar": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:84e003bf7875c820"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:255b2503678b7cc2"
       },
       "en": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:84e003bf7875c820"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:255b2503678b7cc2"
       }
     },
     "history": []

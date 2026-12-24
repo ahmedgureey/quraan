@@ -72,7 +72,7 @@
 
 ### 2.3 Surah List (Home)
 **Responsibility:** browse all 114 Surahs and act as the main hub.
-- App bar: title, Reminder (a bell that shows one short reminder at once), My library, Search and Settings actions. Header: "Continue reading" and "Open a random Surah".
+- App bar: title, Reminder (a bell that shows one short reminder at once), My library, Search and Settings actions. Header: "Continue reading" and the heading "Open a Surah" (text only).
 - A `ListView.builder` (lazy) with 114 rows. Each row shows the number badge, localized name, Arabic name (always shown, in the Arabic font), and a secondary line with revelation type and ayah count (D-07).
 - Tap → `/surah?number=n`.
 - Scroll position is kept when returning from details.
@@ -93,9 +93,9 @@
 6. **My note** (Phase 24): a button that opens the reader's own note ("Add a note" or "Edit note"). The note's text is no longer shown on the Surah page (owner's request, 2026-12-23); it is read on its own page and in My library.
 7. **Prev / Next** Surah controls (D-08) with number and name. At Surah 1 and 114 the missing direction is hidden.
 
-**Focus mode** (Phase 25) hides the app bar and My note; a bar with Back, reading options and Exit returns on scrolling up or tapping. "Back to top" appears after more than a screen.
+**Focus mode** (Phase 25, called "Full screen" in the UI) hides the app bar and My note; a bar with Back, reading options and Exit returns on scrolling up or tapping. "Back to top" appears after more than a screen.
 
-App bar: favorite, bookmark, and a menu with Reading options, Focus mode and Share. The note opens from the button at the end of the page (its menu entry was removed at the owner's request, 2026-12-23). The page opens where the reader stopped, unless a search result asks for a teaching.
+App bar: favorite, bookmark, and a menu with Reading options, Full screen, Share and the three languages (the one in use has a tick; the page changes in place). The note opens from the button at the end of the page (its menu entry was removed at the owner's request, 2026-12-23). The page opens where the reader stopped, unless a search result asks for a teaching.
 
 **Item anatomy (command or prohibition):**
 ```

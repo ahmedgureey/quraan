@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 4,
-  "contentVersion": 6,
+  "contentVersion": 7,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -195,7 +195,69 @@
       }
     }
   ],
-  "prohibitions": [],
+  "prohibitions": [
+    {
+      "id": "106-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: shirkiga iyo caasinta Alle ee nimcada siiyay",
+        "ar": "التَّحْذِيرُ مِنَ الشِّرْكِ وَعِصْيَانِ الْمُنْعِمِ",
+        "en": "Warning against shirk and disobeying the One who gives blessings"
+      },
+      "explanation": {
+        "so": "Al-Mukhtasar: Alle keligiis ha la caabudo, cidna yaan lala wadaajin. Ibnu Kathiir: qofkii amarkan adeeca Alle wuxuu isugu daraa amniga adduunka iyo kan aakhiro, qofkii caasiyana labadaba waa laga qaadaa.",
+        "ar": "فِي الْمُخْتَصَرِ: يُعْبَدُ اللَّهُ وَحْدَهُ وَلَا يُشْرَكُ بِهِ أَحَدٌ. وَيَذْكُرُ ابْنُ كَثِيرٍ أَنَّ مَنْ أَطَاعَ هَذَا الْأَمْرَ جُمِعَ لَهُ أَمْنُ الدُّنْيَا وَأَمْنُ الْآخِرَةِ، وَأَنَّ مَنْ عَصَى حُرِمَ مِنْهُمَا.",
+        "en": "Al-Mukhtasar: Allah alone is to be worshipped, with no one associated with Him. Ibn Kathir: whoever obeys this command is given safety in this world and in the Hereafter; whoever disobeys has both taken away."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 4
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "mukhtasar",
+          "surah": 106,
+          "verses": {
+            "from": 3,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/106 (verse 106:3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 106,
+          "verses": {
+            "from": 4,
+            "to": 4
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/106:4/tafsirs/ar-tafsir-ibn-kathir (verse 106:4; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed), 2026-12-24, drafted at the owner's request to fill the empty section: derived: the verse states a command (worship the Lord of this House); the warning is its opposite as al-Mukhtasar (106:3) and Ibn Kathir (106:4) state it."
+      }
+    }
+  ],
   "verification": {
     "status": "draft",
     "aiAssisted": true,
@@ -207,20 +269,20 @@
       "so": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:57766ddf1039ad7c"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:a7ca495597e52129"
       },
       "ar": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:57766ddf1039ad7c"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:a7ca495597e52129"
       },
       "en": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:57766ddf1039ad7c"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:a7ca495597e52129"
       }
     },
     "history": []

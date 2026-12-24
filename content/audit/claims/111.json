@@ -3,8 +3,8 @@
   "auditDate": "2026-12-18",
   "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
   "contentVersionAudited": 1,
-  "contentVersionAfter": 2,
-  "canonicalHashAfter": "fnv1a64:275e24ec708b3bb8",
+  "contentVersionAfter": 7,
+  "canonicalHashAfter": "fnv1a64:37265ca2f7dc7025",
   "claims": [
     {
       "claimId": "111-overview",
@@ -195,6 +195,60 @@
       },
       "scholarQuestion": null,
       "notes": ""
+    },
+    {
+      "claimId": "111-c01",
+      "section": "commands",
+      "original": {
+        "type": "derived_guidance",
+        "nature": null,
+        "flags": [],
+        "verses": "3-5",
+        "title": {
+          "ar": "الْإِيمَانُ بِمَا أَخْبَرَ اللَّهُ بِهِ: آيَةٌ ظَاهِرَةٌ",
+          "en": "Believing what Allah has told: a clear sign"
+        },
+        "text": {
+          "ar": "يُبَيِّنُ السَّعْدِيُّ أَنَّ السُّورَةَ نَزَلَتْ وَأَبُو لَهَبٍ وَزَوْجَتُهُ حَيَّانِ، فَأَخْبَرَتْ بِعَذَابِهِمَا، وَيَلْزَمُ مِنْهُ أَنَّهُمَا لَنْ يُسْلِمَا، فَكَانَ الْأَمْرُ كَذَلِكَ. وَنَقَلَ ابْنُ كَثِيرٍ عَنِ الْعُلَمَاءِ أَنَّ فِي ذَلِكَ دَلِيلًا وَاضِحًا عَلَى النُّبُوَّةِ.",
+          "en": "Al-Sa'di: the Surah came down while Abu Lahab and his wife were alive and told of their punishment, which means they would not accept Islam; and so it happened. Ibn Kathir reports from the scholars that this is clear evidence of prophethood."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "saadi",
+          "cited": "111:5",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 111:5",
+          "result": "verified",
+          "evidence": "A dazzling sign: the Surah was revealed before the two had died and told that they would be punished, which entails they would not accept Islam; it happened as Allah told."
+        },
+        {
+          "index": 1,
+          "sourceId": "ibn-kathir",
+          "cited": "111:5",
+          "location": "Quran.com ar-tafsir-ibn-kathir, entry 111:5",
+          "result": "verified",
+          "evidence": "The scholars said: in this Surah is an evident miracle and clear proof of prophethood, since neither of the two came to believe."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived; the verses do not state it as a command or prohibition."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": "Is this sign a suitable lesson for the guidance section of 111?",
+      "notes": "Added 2026-12-24 at the owner's request; compared with the cached sources by the same AI that drafted it, so this is not an independent check."
     }
   ],
   "surahFindings": {

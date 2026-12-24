@@ -3,8 +3,8 @@
   "auditDate": "2026-12-18",
   "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
   "contentVersionAudited": 1,
-  "contentVersionAfter": 2,
-  "canonicalHashAfter": "fnv1a64:aca0aad90906f7d5",
+  "contentVersionAfter": 7,
+  "canonicalHashAfter": "fnv1a64:5312faf1d887dcb5",
   "claims": [
     {
       "claimId": "094-overview",
@@ -234,6 +234,60 @@
       "correction": null,
       "scholarQuestion": null,
       "notes": "al-Sa'di records a second view (strive in supplication after prayer); not drafted, acceptable."
+    },
+    {
+      "claimId": "094-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "7-8",
+        "title": {
+          "ar": "التَّحْذِيرُ مِنْ إِضَاعَةِ الْفَرَاغِ فِي اللَّعِبِ وَالْإِعْرَاضِ عَنِ اللَّهِ",
+          "en": "Warning against wasting free time in play and turning away from Allah"
+        },
+        "text": {
+          "ar": "يُحَذِّرُ السَّعْدِيُّ مِنْ حَالِ الَّذِينَ إِذَا خَلَوْا مِنْ أَشْغَالِهِمُ انْصَرَفُوا إِلَى اللَّعِبِ وَأَعْرَضُوا عَنْ رَبِّهِمْ وَذِكْرِهِ، وَذَلِكَ خَسَارَةٌ. وَفِي التَّفْسِيرِ الْمُيَسَّرِ: مَنِ انْتَهَى مِنْ أُمُورِ الدُّنْيَا فَلْيَجْتَهِدْ فِي الْعِبَادَةِ.",
+          "en": "Al-Sa'di warns against being like those who, once free of their work, turn to play and away from their Lord and His remembrance; that is a loss. Al-Muyassar: when worldly affairs are finished, one should strive in worship."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "saadi",
+          "cited": "94:8",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 94:8",
+          "result": "verified",
+          "evidence": "Do not be among those who, when free, play and turn away from their Lord and His remembrance, and so are losers."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "94:7",
+          "location": "Quran.com ar-tafsir-muyassar, entry 94:7",
+          "result": "verified",
+          "evidence": "When free of worldly affairs and work, strive in worship and desire what is with your Lord alone."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived; the verses do not state it as a command or prohibition."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": "094-c02 mentions the same caution briefly; here it is the subject."
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Added 2026-12-24 at the owner's request; compared with the cached sources by the same AI that drafted it, so this is not an independent check."
     }
   ],
   "surahFindings": {

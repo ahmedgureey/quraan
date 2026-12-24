@@ -417,7 +417,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get userDataSaveFailed => 'This could not be saved on your device.';
 
   @override
-  String get randomSurah => 'Open a random Surah';
+  String get openSurahHeading => 'Open a Surah';
 
   @override
   String get resetProgress => 'Reset reading progress';
@@ -465,10 +465,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get arabicFont => 'Arabic font';
 
   @override
-  String get focusMode => 'Focus mode';
+  String get focusMode => 'Full screen';
 
   @override
-  String get exitFocusMode => 'Exit focus mode';
+  String get exitFocusMode => 'Exit full screen';
 
   @override
   String get scrollToTop => 'Back to top';

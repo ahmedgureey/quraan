@@ -21,14 +21,14 @@ AI proofreading records: `content/proofreading/`; every correction: LANGUAGE_COR
 
 | Measure | Somali | Arabic (master) | English |
 |---------|-------:|----------------:|--------:|
-| Claims compared with the Arabic | 986 | 986 | 986 |
-| Equivalent / OK (no issue) | 374 | 885 | 464 |
+| Claims compared with the Arabic | 993 | 993 | 993 |
+| Equivalent / OK (no issue) | 381 | 892 | 471 |
 | Corrected | 611 | 0 | 522 |
 | Open (needs a person) | 1 | 101 | 0 |
 | Issues fixed | 748 | 0 | 642 |
 | Issues open | 1 | 110 | 0 |
 
-Issues: 1501 (917 major, 584 minor). Claims with an unresolved religious issue: 41. Glossary "avoid" forms still in the text: 0. Stale source links: 0.
+Issues: 1501 (917 major, 584 minor). Claims with an unresolved religious issue: 44. Glossary "avoid" forms still in the text: 0. Stale source links: 0.
 
 Issue types:
 
@@ -147,24 +147,24 @@ Language columns: translation status · claims equivalent (ar: ok) / corrected /
 | 91 | Ash-Shams | 4 | translated · 1/3/0 | translated · 4/0/0 | translated · 1/3/0 | 7 (6 major) | 0 | 0 | 0 | current | 6 |
 | 92 | Al-Layl | 4 | translated · 2/2/0 | translated · 3/0/1 | translated · 0/4/0 | 7 (4 major) | 1 | 1 | 0 | current | 6 |
 | 93 | Ad-Duhaa | 4 | translated · 1/3/0 | translated · 4/0/0 | translated · 0/4/0 | 7 (5 major) | 0 | 0 | 0 | current | 5 |
-| 94 | Ash-Sharh | 3 | translated · 2/1/0 | translated · 3/0/0 | translated · 1/2/0 | 3 (2 major) | 0 | 0 | 0 | current | 6 |
+| 94 | Ash-Sharh | 4 | translated · 3/1/0 | translated · 4/0/0 | translated · 2/2/0 | 3 (2 major) | 0 | 0 | 0 | current | 7 |
 | 95 | At-Tin | 3 | translated · 2/1/0 | translated · 2/0/1 | translated · 3/0/0 | 1 (2 major) | 1 | 0 | 0 | current | 5 |
 | 96 | Al-'Alaq | 6 | translated · 2/4/0 | translated · 6/0/0 | translated · 1/5/0 | 9 (6 major) | 0 | 0 | 0 | current | 6 |
-| 97 | Al-Qadr | 3 | translated · 1/2/0 | translated · 3/0/0 | translated · 1/2/0 | 5 (2 major) | 0 | 0 | 0 | current | 6 |
+| 97 | Al-Qadr | 4 | translated · 2/2/0 | translated · 4/0/0 | translated · 2/2/0 | 5 (2 major) | 0 | 1 | 0 | current | 7 |
 | 98 | Al-Bayyinah | 4 | translated · 1/3/0 | translated · 3/0/1 | translated · 1/3/0 | 7 (3 major) | 1 | 1 | 0 | current | 6 |
 | 99 | Az-Zalzalah | 4 | translated · 4/0/0 | translated · 4/0/0 | translated · 4/0/0 | 0 (0 major) | 0 | 0 | 0 | current | 6 |
 | 100 | Al-'Adiyat | 3 | translated · 2/1/0 | translated · 3/0/0 | translated · 3/0/0 | 1 (0 major) | 0 | 0 | 0 | current | 5 |
 | 101 | Al-Qari'ah | 3 | translated · 3/0/0 | translated · 3/0/0 | translated · 3/0/0 | 0 (0 major) | 0 | 0 | 0 | current | 5 |
 | 102 | At-Takathur | 3 | translated · 0/3/0 | translated · 3/0/0 | translated · 1/2/0 | 5 (3 major) | 0 | 0 | 0 | current | 5 |
 | 103 | Al-'Asr | 6 | translated · 5/1/0 | translated · 6/0/0 | translated · 5/1/0 | 2 (2 major) | 0 | 0 | 0 | current | 4 |
-| 104 | Al-Humazah | 3 | translated · 0/3/0 | translated · 3/0/0 | translated · 2/1/0 | 4 (3 major) | 0 | 0 | 0 | current | 6 |
+| 104 | Al-Humazah | 4 | translated · 1/3/0 | translated · 4/0/0 | translated · 3/1/0 | 4 (3 major) | 0 | 0 | 0 | current | 7 |
 | 105 | Al-Fil | 3 | translated · 2/1/0 | translated · 3/0/0 | translated · 1/2/0 | 4 (1 major) | 0 | 0 | 0 | current | 6 |
-| 106 | Quraysh | 2 | translated · 1/1/0 | translated · 2/0/0 | translated · 0/2/0 | 3 (3 major) | 0 | 0 | 0 | current | 6 |
+| 106 | Quraysh | 3 | translated · 2/1/0 | translated · 3/0/0 | translated · 1/2/0 | 3 (3 major) | 0 | 0 | 0 | current | 7 |
 | 107 | Al-Ma'un | 7 | translated · 1/6/0 | translated · 6/0/1 | translated · 5/2/0 | 10 (10 major) | 1 | 0 | 0 | current | 5 |
 | 108 | Al-Kawthar | 3 | translated · 1/2/0 | translated · 3/0/0 | translated · 1/2/0 | 4 (4 major) | 0 | 0 | 0 | current | 5 |
-| 109 | Al-Kafirun | 2 | translated · 1/1/0 | translated · 2/0/0 | translated · 0/2/0 | 3 (3 major) | 0 | 0 | 0 | current | 6 |
-| 110 | An-Nasr | 2 | translated · 0/2/0 | translated · 2/0/0 | translated · 0/2/0 | 5 (3 major) | 0 | 0 | 0 | current | 6 |
-| 111 | Al-Masad | 2 | translated · 0/2/0 | translated · 1/0/1 | translated · 0/2/0 | 4 (3 major) | 1 | 0 | 0 | current | 6 |
+| 109 | Al-Kafirun | 3 | translated · 2/1/0 | translated · 3/0/0 | translated · 1/2/0 | 3 (3 major) | 0 | 0 | 0 | current | 7 |
+| 110 | An-Nasr | 3 | translated · 1/2/0 | translated · 3/0/0 | translated · 1/2/0 | 5 (3 major) | 0 | 1 | 0 | current | 7 |
+| 111 | Al-Masad | 3 | translated · 1/2/0 | translated · 2/0/1 | translated · 1/2/0 | 4 (3 major) | 1 | 1 | 0 | current | 7 |
 | 112 | Al-Ikhlas | 5 | translated · 4/1/0 | translated · 5/0/0 | translated · 4/1/0 | 2 (2 major) | 0 | 1 | 0 | current | 5 |
 | 113 | Al-Falaq | 3 | translated · 2/0/1 | translated · 3/0/0 | translated · 2/1/0 | 1 (1 major) | 1 | 2 | 0 | current | 6 |
 | 114 | An-Nas | 4 | translated · 2/2/0 | translated · 4/0/0 | translated · 4/0/0 | 2 (2 major) | 0 | 1 | 0 | current | 5 |

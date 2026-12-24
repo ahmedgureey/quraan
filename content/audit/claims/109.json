@@ -3,8 +3,8 @@
   "auditDate": "2026-12-18",
   "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
   "contentVersionAudited": 1,
-  "contentVersionAfter": 2,
-  "canonicalHashAfter": "fnv1a64:7ddc547ee1495410",
+  "contentVersionAfter": 7,
+  "canonicalHashAfter": "fnv1a64:4ecf1309be786c76",
   "claims": [
     {
       "claimId": "109-overview",
@@ -259,6 +259,60 @@
       },
       "scholarQuestion": null,
       "notes": ""
+    },
+    {
+      "claimId": "109-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "2-3",
+        "title": {
+          "ar": "التَّحْذِيرُ مِنْ خَلْطِ الْعِبَادَةِ بِالشِّرْكِ",
+          "en": "Warning against mixing worship with shirk"
+        },
+        "text": {
+          "ar": "يُبَيِّنُ السَّعْدِيُّ أَنَّ عِبَادَةَ اللَّهِ إِذَا اقْتَرَنَتْ بِالشِّرْكِ لَا تُسَمَّى عِبَادَةً لِفَقْدِ الْإِخْلَاصِ. وَفِي التَّفْسِيرِ الْمُيَسَّرِ أَنَّ اللَّهَ وَحْدَهُ هُوَ الْمُسْتَحِقُّ لِلْعِبَادَةِ، دُونَ الْأَصْنَامِ وَالْآلِهَةِ الزَّائِفَةِ.",
+          "en": "Al-Sa'di: worship of Allah that is joined with shirk is not called worship, because sincerity is missing. Al-Muyassar: Allah alone deserves worship, not idols and false gods."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "saadi",
+          "cited": "109:2-3",
+          "location": "Quran.com ar-tafseer-al-saddi, entries 109:2-3",
+          "result": "verified",
+          "evidence": "Disown what they worshipped besides Allah; their worship of Him joined with shirk is not called worship, for lack of sincerity."
+        },
+        {
+          "index": 1,
+          "sourceId": "muyassar",
+          "cited": "109:2-3",
+          "location": "Quran.com ar-tafsir-muyassar, entries 109:2-3",
+          "result": "verified",
+          "evidence": "I do not worship the idols and false gods you worship; Allah alone deserves worship."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived; the verses do not state it as a command or prohibition."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Added 2026-12-24 at the owner's request; compared with the cached sources by the same AI that drafted it, so this is not an independent check."
     }
   ],
   "surahFindings": {

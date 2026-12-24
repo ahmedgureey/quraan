@@ -7,6 +7,7 @@ abstract final class AppIcons {
   static const IconData search = Icons.search;
   static const IconData clear = Icons.close;
   static const IconData language = Icons.translate;
+  static const IconData selected = Icons.check;
   static const IconData settings = Icons.settings_outlined;
   static const IconData info = Icons.info_outline;
   static const IconData overview = Icons.article_outlined;
@@ -55,7 +56,6 @@ abstract final class AppIcons {
   static const IconData reminder = Icons.notifications_outlined;
   static const IconData note = Icons.edit_note;
   static const IconData share = Icons.share_outlined;
-  static const IconData random = Icons.shuffle;
   static const IconData backup = Icons.save_outlined;
   static const IconData backupSave = Icons.download_outlined;
   static const IconData backupOpen = Icons.folder_open_outlined;

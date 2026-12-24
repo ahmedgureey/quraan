@@ -3,8 +3,8 @@
   "auditDate": "2026-12-18",
   "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
   "contentVersionAudited": 1,
-  "contentVersionAfter": 2,
-  "canonicalHashAfter": "fnv1a64:d72a0b16cf82613b",
+  "contentVersionAfter": 7,
+  "canonicalHashAfter": "fnv1a64:43edcaecc6873929",
   "claims": [
     {
       "claimId": "110-overview",
@@ -180,6 +180,52 @@
       "correction": null,
       "scholarQuestion": null,
       "notes": ""
+    },
+    {
+      "claimId": "110-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "3",
+        "title": {
+          "ar": "التَّحْذِيرُ مِنْ مُخَالَفَةِ أَمْرِ اللَّهِ",
+          "en": "Warning against going against Allah's command"
+        },
+        "text": {
+          "ar": "يَذْكُرُ السَّعْدِيُّ أَنَّ النَّصْرَ اسْتَمَرَّ لِهَذِهِ الْأُمَّةِ حَتَّى وَقَعَتْ فِيهَا مُخَالَفَةُ أَمْرِ اللَّهِ، فَابْتُلِيَتْ بِالْفُرْقَةِ وَتَشَتُّتِ شَأْنِهَا، وَمَعَ ذَلِكَ فَرَحْمَةُ اللَّهِ بِهَا وَاسِعَةٌ.",
+          "en": "Al-Sa'di: help continued for this community until some of it went against Allah's command; it was then tested with division and scattered affairs. Even so, Allah's mercy to it is vast."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "saadi",
+          "cited": "110:3",
+          "location": "Quran.com ar-tafseer-al-saddi, entry 110:3",
+          "result": "verified",
+          "evidence": "Allah's help continued until the community went against Allah's command; He tested them with division and scattered affairs; yet His mercy and kindness to it are beyond imagining."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived; the verses do not state it as a command or prohibition."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": "Is al-Sa'di's historical reflection under 110:3 a suitable basis for a warning in this Surah?",
+      "notes": "Added 2026-12-24 at the owner's request; compared with the cached sources by the same AI that drafted it, so this is not an independent check."
     }
   ],
   "surahFindings": {

@@ -154,15 +154,8 @@ void main() {
       expect(rows.map((r) => r.number), [for (var n = 1; n <= 114; n++) n]);
       expect(rows.expand((r) => r.missing), isEmpty);
       expect(rows.where((r) => r.isApproved), isEmpty);
-      // Empty sections nobody has confirmed: for a reviewer, not a gap to
-      // fill.
-      expect(
-        [
-          for (final r in rows)
-            if (r.undecided.isNotEmpty) r.number,
-        ],
-        [94, 97, 104, 106, 109, 110, 111],
-      );
+      // The owner had the last empty sections drafted (2026-12-24).
+      expect(rows.where((r) => r.undecided.isNotEmpty), isEmpty);
     });
 
     test('unapproved content is not called missing', () {

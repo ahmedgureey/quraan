@@ -515,9 +515,9 @@
   "@userDataSaveFailed": {
     "description": "Message when a favorite, bookmark or note could not be stored."
   },
-  "randomSurah": "Open a random Surah",
-  "@randomSurah": {
-    "description": "Button on the Surah list that opens a Surah chosen at random."
+  "openSurahHeading": "Open a Surah",
+  "@openSurahHeading": {
+    "description": "Heading above the list of Surahs. Text only, not a button."
   },
   "resetProgress": "Reset reading progress",
   "@resetProgress": {
@@ -575,13 +575,13 @@
   "@arabicFont": {
     "description": "Reading control: list of fonts for Arabic text."
   },
-  "focusMode": "Focus mode",
+  "focusMode": "Full screen",
   "@focusMode": {
-    "description": "Switch in the reading controls and menu item on a Surah: hides everything not needed for reading."
+    "description": "Menu item on a Surah: hides everything not needed for reading."
   },
-  "exitFocusMode": "Exit focus mode",
+  "exitFocusMode": "Exit full screen",
   "@exitFocusMode": {
-    "description": "Button in the focus-mode bar."
+    "description": "Button in the full-screen reading bar."
   },
   "scrollToTop": "Back to top",
   "@scrollToTop": {

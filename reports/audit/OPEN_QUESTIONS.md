@@ -106,8 +106,11 @@
 - **092-c02:** Should al-Sa'di's point on 92:18 (voluntary spending that causes an obligation such as a debt or maintenance to be neglected is not legislated) be restored, with a legal_ruling flag and a second approved source?
 - **Surah 92:** Whether to restore al-Sa'di's fiqh point on 92:18 with a legal_ruling flag.
 - **Surah 93:** Commands in 93:9-11 are addressed to the Prophet; whether they apply to every believer is a question for the scholar (section 5 rule 5).
+- **097-p01:** Is the hadith cited by Ibn Kathir under 97:3 (Ahmad, al-Nasa'i) sound enough for this warning?
 - **098-c01:** Should 98:5 (worship Allah sincerely, pray, give zakat) stay derived_guidance, given it reports what the People of the Book were commanded, or be classed as an explicit command for believers?
 - **Surah 107:** 107: the commands (c01, c02) mirror the prohibitions (p01-p04). Both rest on al-Sa'di's summary; scholar may prefer to keep only one side.
+- **110-p01:** Is al-Sa'di's historical reflection under 110:3 a suitable basis for a warning in this Surah?
+- **111-c01:** Is this sign a suitable lesson for the guidance section of 111?
 - **112-c01:** Should 112-c01 stay explicit_command although the imperative "Say" is addressed to the Messenger ﷺ (al-Mukhtasar, al-Muyassar)? May it be presented as applying to every believer?
 - **113-c01:** Should 113-c01 stay explicit_command although "Say" is addressed to the Messenger ﷺ per al-Mukhtasar and al-Muyassar?
 - **113-p01:** Does an approved source draw from 113:5 a warning against being an envier? If not, should 113-p01 stay as a warning about the envier's harm, move to commands as seeking refuge, or be removed?

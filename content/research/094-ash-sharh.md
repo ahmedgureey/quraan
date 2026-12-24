@@ -38,3 +38,7 @@
 
 1. Should the prohibitions section be declared empty for this Surah?
 2. Should c02 be explicit, given al-Saʿdi's wording?
+
+## Addition 2026-12-24 (owner's request)
+
+The owner asked for the empty section to be filled from the sources. Drafted: **094-p01** "Warning against wasting free time in play and turning away from Allah" (verses 7-8). Derived: the verses state a command to the Prophet ﷺ; the warning is al-Sa'di's (94:8). It overlaps with 094-c02, which mentions the same caution. Entries read: saadi 94:8, muyassar 94:7. This replaces the "section is left empty" note above. A scholar decides whether it stays.

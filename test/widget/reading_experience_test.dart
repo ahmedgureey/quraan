@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hanuunkaquraanka/app/app.dart';
 import 'package:hanuunkaquraanka/core/constants/app_constants.dart';
+import 'package:hanuunkaquraanka/core/localization/app_locales.dart';
 import 'package:hanuunkaquraanka/core/theme/app_icons.dart';
 import 'package:hanuunkaquraanka/core/widgets/app_top_bar.dart';
 import 'package:hanuunkaquraanka/core/widgets/readable_width.dart';
@@ -33,6 +34,29 @@ void main() {
     await tapKey(t, 'surah-menu');
     await tapKey(t, item);
   }
+
+  testWidgets('the Surah menu changes the language in place', (t) async {
+    await launchApp(t, prefs: prefs());
+    await openSurah(t, 112);
+    for (final language in [AppLanguage.ar, AppLanguage.en, AppLanguage.so]) {
+      await openMenu(t, 'menu-language-${language.code}');
+      expect(
+        AppLocales.of(t.element(find.byType(SurahDetailsScreen))),
+        language,
+      );
+      await tapKey(t, 'surah-menu');
+      expect(
+        find.descendant(
+          of: key('menu-language-${language.code}'),
+          matching: find.byIcon(AppIcons.selected),
+        ),
+        findsOneWidget,
+      );
+      expect(find.byIcon(AppIcons.selected), findsOneWidget);
+      await t.tapAt(const Offset(5, 300));
+      await t.pumpAndSettle();
+    }
+  });
 
   /// In the open sheet, or in Settings.
   Future<void> tapControl(WidgetTester t, String k) async {
@@ -171,7 +195,7 @@ void main() {
       await launchApp(t, prefs: prefs('en', {PrefKeys.focusMode: true}));
       await openSurah(t, 2);
       final exit = find.semantics.byPredicate(
-        (n) => n.tooltip == 'Exit focus mode',
+        (n) => n.tooltip == 'Exit full screen',
       );
       expect(exit, findsOneWidget);
       await drag(t, -500);
@@ -441,7 +465,10 @@ void main() {
       await openMenu(t, 'menu-reading-options');
       expect(t.takeException(), isNull);
       await tapKey(t, 'close-reading-options');
-      await openMenu(t, 'menu-focus-mode');
+      await tapKey(t, 'surah-menu');
+      expect(key('menu-language-en'), findsOneWidget);
+      expect(t.takeException(), isNull);
+      await tapKey(t, 'menu-focus-mode');
       expect(reading(t).focusMode, isTrue);
       expect(t.takeException(), isNull);
       await scrollTo(t, key('surah-next'));

@@ -3,8 +3,8 @@
   "auditDate": "2026-12-18",
   "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
   "contentVersionAudited": 1,
-  "contentVersionAfter": 2,
-  "canonicalHashAfter": "fnv1a64:1ce5b9fad6060a7d",
+  "contentVersionAfter": 7,
+  "canonicalHashAfter": "fnv1a64:900a08f51d72e062",
   "claims": [
     {
       "claimId": "106-overview",
@@ -179,6 +179,60 @@
       },
       "scholarQuestion": null,
       "notes": ""
+    },
+    {
+      "claimId": "106-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "3-4",
+        "title": {
+          "ar": "التَّحْذِيرُ مِنَ الشِّرْكِ وَعِصْيَانِ الْمُنْعِمِ",
+          "en": "Warning against shirk and disobeying the One who gives blessings"
+        },
+        "text": {
+          "ar": "فِي الْمُخْتَصَرِ: يُعْبَدُ اللَّهُ وَحْدَهُ وَلَا يُشْرَكُ بِهِ أَحَدٌ. وَيَذْكُرُ ابْنُ كَثِيرٍ أَنَّ مَنْ أَطَاعَ هَذَا الْأَمْرَ جُمِعَ لَهُ أَمْنُ الدُّنْيَا وَأَمْنُ الْآخِرَةِ، وَأَنَّ مَنْ عَصَى حُرِمَ مِنْهُمَا.",
+          "en": "Al-Mukhtasar: Allah alone is to be worshipped, with no one associated with Him. Ibn Kathir: whoever obeys this command is given safety in this world and in the Hereafter; whoever disobeys has both taken away."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "mukhtasar",
+          "cited": "106:3",
+          "location": "QuranEnc arabic_mokhtasar, entry 106:3",
+          "result": "verified",
+          "evidence": "Let them worship Allah, the Lord of this Sacred House, alone, and associate no one with Him."
+        },
+        {
+          "index": 1,
+          "sourceId": "ibn-kathir",
+          "cited": "106:4",
+          "location": "Quran.com ar-tafsir-ibn-kathir, entry 106:4",
+          "result": "verified",
+          "evidence": "Whoever responds to this command, Allah joins for him the safety of this world and the Hereafter; whoever disobeys Him has both taken away."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived; the verses do not state it as a command or prohibition."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": null,
+      "notes": "Added 2026-12-24 at the owner's request; compared with the cached sources by the same AI that drafted it, so this is not an independent check."
     }
   ],
   "surahFindings": {

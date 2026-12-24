@@ -18,6 +18,7 @@ import '../../core/widgets/app_buttons.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/content_notice.dart';
+import '../../core/widgets/locale_tagged.dart';
 import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/reading_block.dart';
 import '../../core/widgets/reading_text_scale.dart';
@@ -805,7 +806,9 @@ class _SurahActions extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final userData = AppScope.of(context).userData;
+    final scope = AppScope.of(context);
+    final userData = scope.userData;
+    final current = AppLocales.of(context);
     return ListenableBuilder(
       listenable: userData,
       builder: (context, _) {
@@ -862,6 +865,15 @@ class _SurahActions extends StatelessWidget {
                   l10n.shareSurah,
                   onShare,
                 ),
+                const PopupMenuDivider(),
+                for (final language in AppLanguage.values)
+                  _languageItem(
+                    language,
+                    selected: language == current,
+                    onSelected: () => unawaited(
+                      scope.settingsController.setLanguage(language),
+                    ),
+                  ),
               ],
             ),
           ],
@@ -869,6 +881,36 @@ class _SurahActions extends StatelessWidget {
       },
     );
   }
+
+  /// A language in its own script; the one in use has a tick.
+  static PopupMenuItem<VoidCallback> _languageItem(
+    AppLanguage language, {
+    required bool selected,
+    required VoidCallback onSelected,
+  }) => PopupMenuItem(
+    key: ValueKey('menu-language-${language.code}'),
+    value: onSelected,
+    child: Semantics(
+      checked: selected,
+      inMutuallyExclusiveGroup: true,
+      child: Row(
+        children: [
+          Icon(
+            selected ? AppIcons.selected : AppIcons.language,
+            size: AppIconSize.md,
+          ),
+          const SizedBox(width: AppSpacing.sm),
+          Expanded(
+            child: LocaleTagged(
+              text: language.nativeName,
+              locale: language.locale,
+              child: Text(language.nativeName),
+            ),
+          ),
+        ],
+      ),
+    ),
+  );
 
   static PopupMenuItem<VoidCallback> _menuItem(
     String key,

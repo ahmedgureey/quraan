@@ -11,16 +11,16 @@ Section columns count claim results **before** correction. "Incorrect refs" coun
 | Measure | Count |
 |---------|------:|
 | Surahs with an audit record | 114 / 114 |
-| Claims audited | 986 |
+| Claims audited | 993 |
 | — overviews | 114 |
-| — commands and guidance | 484 |
-| — prohibitions and warnings | 388 |
-| Claims: supporting text found (`verified`) | 782 |
+| — commands and guidance | 486 |
+| — prohibitions and warnings | 393 |
+| Claims: supporting text found (`verified`) | 789 |
 | Claims: partially supported | 201 |
 | Claims: unsupported | 0 |
 | Claims: incorrect reference | 3 |
-| References judged | 3820 |
-| — verified | 3581 |
+| References judged | 3833 |
+| — verified | 3594 |
 | — partially verified | 229 |
 | — unsupported | 9 |
 | — incorrect reference | 1 |
@@ -37,8 +37,8 @@ Section columns count claim results **before** correction. "Incorrect refs" coun
 | — action `recommend_removal` | 0 |
 | — action `none_insufficient_evidence` | 3 |
 | Source differences recorded | 127 (material: 26) |
-| Open scholar questions | 106 |
-| Unresolved issues (questions + removals recommended + no-evidence) | 109 |
+| Open scholar questions | 109 |
+| Unresolved issues (questions + removals recommended + no-evidence) | 112 |
 
 ## Matrix
 
@@ -137,24 +137,24 @@ Section columns count claim results **before** correction. "Incorrect refs" coun
 | 91 | Ash-Shams (الشمس) | 1 supported | 1 supported | 2 supported | 4 | 4 | 0 | 0 | 0 | none | 1 applied, 0 open | not reviewed (B-01) |
 | 92 | Al-Layl (الليل) | 1 partial | 1 supported, 1 partial | 1 supported | 4 | 2 | 2 | 0 | 0 | none | 1 applied, 2 open | not reviewed (B-01) |
 | 93 | Ad-Duhaa (الضحى) | 1 partial | 1 supported | 2 supported | 4 | 3 | 1 | 0 | 0 | none | 0 applied, 1 open | not reviewed (B-01) |
-| 94 | Ash-Sharh (الشرح) | 1 partial | 2 supported | empty (undeclared) | 3 | 2 | 1 | 0 | 0 | none | 1 applied, 0 open | not reviewed (B-01) |
+| 94 | Ash-Sharh (الشرح) | 1 partial | 2 supported | 1 supported | 4 | 3 | 1 | 0 | 0 | none | 1 applied, 0 open | not reviewed (B-01) |
 | 95 | At-Tin (التين) | 1 supported | 1 supported | 1 supported | 3 | 3 | 0 | 0 | 0 | none | 0 applied, 0 open | not reviewed (B-01) |
 | 96 | Al-'Alaq (العلق) | 1 supported | 3 supported | 1 supported, 1 partial | 6 | 5 | 1 | 0 | 0 | none | 1 applied, 0 open | not reviewed (B-01) |
-| 97 | Al-Qadr (القدر) | 1 partial | 2 supported | empty (undeclared) | 3 | 2 | 1 | 0 | 0 | none | 1 applied, 0 open | not reviewed (B-01) |
+| 97 | Al-Qadr (القدر) | 1 partial | 2 supported | 1 supported | 4 | 3 | 1 | 0 | 0 | none | 1 applied, 1 open | not reviewed (B-01) |
 | 98 | Al-Bayyinah (البينة) | 1 partial | 2 supported | 1 supported | 4 | 3 | 1 | 0 | 0 | none | 3 applied, 1 open | not reviewed (B-01) |
 | 99 | Az-Zalzalah (الزلزلة) | 1 partial | 2 supported | 1 supported | 4 | 3 | 1 | 0 | 0 | none | 1 applied, 0 open | not reviewed (B-01) |
 | 100 | Al-'Adiyat (العاديات) | 1 partial | 1 supported | 1 supported | 3 | 2 | 1 | 0 | 0 | none | 1 applied, 0 open | not reviewed (B-01) |
 | 101 | Al-Qari'ah (القارعة) | 1 partial | 1 supported | 1 wrong ref | 3 | 1 | 1 | 0 | 0 | none | 2 applied, 0 open | not reviewed (B-01) |
 | 102 | At-Takathur (التكاثر) | 1 supported | 1 supported | 1 supported | 3 | 3 | 0 | 0 | 0 | none | 0 applied, 0 open | not reviewed (B-01) |
 | 103 | Al-'Asr (العصر) | 1 supported | 4 supported | 1 supported | 6 | 6 | 0 | 0 | 0 | none | 0 applied, 0 open | not reviewed (B-01) |
-| 104 | Al-Humazah (الهمزة) | 1 partial | empty (undeclared) | 2 supported | 3 | 2 | 1 | 0 | 0 | none | 1 applied, 0 open | not reviewed (B-01) |
+| 104 | Al-Humazah (الهمزة) | 1 partial | 1 supported | 2 supported | 4 | 3 | 1 | 0 | 0 | none | 1 applied, 0 open | not reviewed (B-01) |
 | 105 | Al-Fil (الفيل) | 1 partial | 1 wrong ref | 1 partial | 3 | 0 | 2 | 0 | 0 | none | 3 applied, 0 open | not reviewed (B-01) |
-| 106 | Quraysh (قريش) | 1 supported | 1 supported | empty (undeclared) | 2 | 2 | 0 | 0 | 0 | none | 2 applied, 0 open | not reviewed (B-01) |
+| 106 | Quraysh (قريش) | 1 supported | 1 supported | 1 supported | 3 | 3 | 0 | 0 | 0 | none | 2 applied, 0 open | not reviewed (B-01) |
 | 107 | Al-Ma'un (الماعون) | 1 supported | 2 supported | 4 supported | 7 | 7 | 0 | 0 | 0 | none | 0 applied, 1 open | not reviewed (B-01) |
 | 108 | Al-Kawthar (الكوثر) | 1 supported | 1 supported | 1 supported | 3 | 3 | 0 | 0 | 0 | none | 0 applied, 0 open | not reviewed (B-01) |
-| 109 | Al-Kafirun (الكافرون) | 1 partial | 1 partial | empty (undeclared) | 2 | 0 | 2 | 0 | 0 | none | 2 applied, 0 open | not reviewed (B-01) |
-| 110 | An-Nasr (النصر) | 1 partial | 1 supported | empty (undeclared) | 2 | 1 | 1 | 0 | 0 | none | 1 applied, 0 open | not reviewed (B-01) |
-| 111 | Al-Masad (المسد) | 1 partial | empty (undeclared) | 1 partial | 2 | 0 | 2 | 0 | 0 | none | 2 applied, 0 open | not reviewed (B-01) |
+| 109 | Al-Kafirun (الكافرون) | 1 partial | 1 partial | 1 supported | 3 | 1 | 2 | 0 | 0 | none | 2 applied, 0 open | not reviewed (B-01) |
+| 110 | An-Nasr (النصر) | 1 partial | 1 supported | 1 supported | 3 | 2 | 1 | 0 | 0 | none | 1 applied, 1 open | not reviewed (B-01) |
+| 111 | Al-Masad (المسد) | 1 partial | 1 supported | 1 partial | 3 | 1 | 2 | 0 | 0 | none | 2 applied, 1 open | not reviewed (B-01) |
 | 112 | Al-Ikhlas (الإخلاص) | 1 supported | 2 supported | 2 supported | 5 | 5 | 0 | 0 | 0 | none | 0 applied, 1 open | not reviewed (B-01) |
 | 113 | Al-Falaq (الفلق) | 1 partial | 1 supported | 1 partial | 3 | 1 | 2 | 0 | 0 | none | 2 applied, 2 open | not reviewed (B-01) |
 | 114 | An-Nas (الناس) | 1 supported | 2 supported | 1 supported | 4 | 4 | 0 | 0 | 0 | none | 0 applied, 1 open | not reviewed (B-01) |

@@ -35,3 +35,7 @@
 ## 6. Questions for the scholar
 
 1. Should the prohibitions section be declared empty?
+
+## Addition 2026-12-24 (owner's request)
+
+The owner asked for the empty section to be filled from the sources. Drafted: **106-p01** "Warning against shirk and disobeying the One who gives blessings" (verses 3-4). Derived: the verse states a command (worship the Lord of this House); the warning is its opposite as al-Mukhtasar (106:3) and Ibn Kathir (106:4) state it. Entries read: mukhtasar 106:3, ibn-kathir 106:4. This replaces the "section is left empty" note above. A scholar decides whether it stays.

@@ -208,7 +208,7 @@ void main() {
     });
   });
 
-  testWidgets('favorites, notes, share dialog and random, with no network', (
+  testWidgets('favorites, notes, share dialog and library, with no network', (
     t,
   ) async {
     await offline(() async {
@@ -234,14 +234,6 @@ void main() {
       await tap('open-library');
       expect(find.byKey(const ValueKey('favorites-112')), findsOneWidget);
       await systemBack(t);
-      t
-          .state<ScrollableState>(find.byType(Scrollable).first)
-          .position
-          .jumpTo(0);
-      await t.pumpAndSettle();
-      await tap('random-surah');
-      await settle(t);
-      expect(find.byType(SurahDetailsScreen), findsOneWidget);
       expect(t.takeException(), isNull);
     });
   });

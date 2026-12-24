@@ -3,8 +3,8 @@
   "auditDate": "2026-12-18",
   "auditor": "AI-assisted audit (Claude); not a human or scholarly review",
   "contentVersionAudited": 1,
-  "contentVersionAfter": 2,
-  "canonicalHashAfter": "fnv1a64:e153d3d5fa3184fc",
+  "contentVersionAfter": 7,
+  "canonicalHashAfter": "fnv1a64:19a27f6e46ca5d6e",
   "claims": [
     {
       "claimId": "097-overview",
@@ -258,6 +258,60 @@
       "correction": null,
       "scholarQuestion": null,
       "notes": ""
+    },
+    {
+      "claimId": "097-p01",
+      "section": "prohibitions",
+      "original": {
+        "type": "derived_warning",
+        "nature": "warning",
+        "flags": [],
+        "verses": "3",
+        "title": {
+          "ar": "التَّحْذِيرُ مِنَ الْحِرْمَانِ مِنْ خَيْرِ لَيْلَةِ الْقَدْرِ",
+          "en": "Warning against missing the good of the Night of Decree"
+        },
+        "text": {
+          "ar": "الْعَمَلُ الصَّالِحُ فِي هَذِهِ اللَّيْلَةِ أَفْضَلُ مِنَ الْعَمَلِ فِي أَلْفِ شَهْرٍ لَيْسَتْ فِيهَا. وَأَوْرَدَ ابْنُ كَثِيرٍ عِنْدَ هَذِهِ الْآيَةِ حَدِيثًا مَعْنَاهُ أَنَّ مَنْ فَاتَهُ خَيْرُ تِلْكَ اللَّيْلَةِ فَهُوَ الْمَحْرُومُ حَقًّا.",
+          "en": "A good deed on this night is better than the deeds of a thousand months without it. Under this verse Ibn Kathir cites a hadith meaning that whoever is deprived of the good of that night is truly deprived."
+        }
+      },
+      "references": [
+        {
+          "index": 0,
+          "sourceId": "muyassar",
+          "cited": "97:3",
+          "location": "Quran.com ar-tafsir-muyassar, entry 97:3",
+          "result": "verified",
+          "evidence": "Good deeds in it are better than the deeds of a thousand months without a Night of Decree."
+        },
+        {
+          "index": 1,
+          "sourceId": "ibn-kathir",
+          "cited": "97:3",
+          "location": "Quran.com ar-tafsir-ibn-kathir, entry 97:3",
+          "result": "verified",
+          "evidence": "Cites from Ahmad (also al-Nasa'i), from Abu Hurayrah: in Ramadan is a night better than a thousand months; whoever is deprived of its good is deprived."
+        }
+      ],
+      "additionalSourcesChecked": [],
+      "classification": {
+        "result": "correct",
+        "note": "Derived; the verses do not state it as a command or prohibition."
+      },
+      "context": {
+        "result": "preserved",
+        "note": ""
+      },
+      "repetition": {
+        "result": "none",
+        "with": [],
+        "note": ""
+      },
+      "result": "verified",
+      "correction": null,
+      "scholarQuestion": "Is the hadith cited by Ibn Kathir under 97:3 (Ahmad, al-Nasa'i) sound enough for this warning?",
+      "notes": "Added 2026-12-24 at the owner's request; compared with the cached sources by the same AI that drafted it, so this is not an independent check."
     }
   ],
   "surahFindings": {

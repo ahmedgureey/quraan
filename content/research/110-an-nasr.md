@@ -35,3 +35,7 @@
 ## 6. Questions for the scholar
 
 1. Should the prohibitions section be declared empty?
+
+## Addition 2026-12-24 (owner's request)
+
+The owner asked for the empty section to be filled from the sources. Drafted: **110-p01** "Warning against going against Allah's command" (verses 3). Derived: the Surah states no prohibition; the warning is al-Sa'di's reflection under 110:3 and rests on that one source. Entries read: saadi 110:3. This replaces the "section is left empty" note above. A scholar decides whether it stays.

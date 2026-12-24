@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 9,
-  "contentVersion": 6,
+  "contentVersion": 7,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -132,7 +132,69 @@
       }
     ]
   },
-  "commands": [],
+  "commands": [
+    {
+      "id": "104-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Hantida oo khayrka iyo xiriirinta qaraabada lagu bixiyo",
+        "ar": "إِنْفَاقُ الْمَالِ فِي الْخَيْرِ وَصِلَةِ الْأَرْحَامِ",
+        "en": "Spending wealth on good causes and family ties"
+      },
+      "explanation": {
+        "so": "Al-Sacdi: qofka halkan lagu cambaareeyay wuxuu ku mashquulsan yahay urursiga xoolaha, mana rabo inuu ku bixiyo dariiqyada khayrka iyo xiriirinta qaraabada; mana oga in bakhaylnimadu cimriga gaabiso, samafalkuna kordhiyo. Casharku waa in hantida wanaag lagu bixiyo.",
+        "ar": "يُبَيِّنُ السَّعْدِيُّ أَنَّ الْمَذْمُومَ هُنَا مَشْغُولٌ بِجَمْعِ الْمَالِ، لَا يَرْغَبُ فِي بَذْلِهِ فِي وُجُوهِ الْخَيْرِ وَصِلَةِ الْأَرْحَامِ، وَلَا يَعْلَمُ أَنَّ الْبُخْلَ يُقَصِّرُ الْعُمُرَ وَأَنَّ الْبِرَّ يَزِيدُ فِيهِ. فَيُسْتَفَادُ مِنْهُ الْحَثُّ عَلَى بَذْلِ الْمَالِ فِي الْخَيْرِ.",
+        "en": "Al-Sa'di: the person censured here is busy amassing wealth and has no wish to spend it on good causes and family ties, not knowing that stinginess shortens life and goodness lengthens it. The lesson is to spend wealth on what is good."
+      },
+      "verses": [
+        {
+          "from": 2,
+          "to": 3
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "saadi",
+          "surah": 104,
+          "verses": {
+            "from": 2,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/104:2/tafsirs/ar-tafseer-al-saddi (verses 104:2-3; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "mukhtasar",
+          "surah": 104,
+          "verses": {
+            "from": 2,
+            "to": 3
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Mukhtasar fi Tafsir al-Quran (Arabic), QuranEnc: https://quranenc.com/ar/browse/arabic_mokhtasar/104 (verses 104:2-3; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed), 2026-12-24, drafted at the owner's request to fill the empty section: derived: the Surah censures the hoarder and states no command; the guidance to spend is inferred from al-Sa'di's description (104:2-3)."
+      }
+    }
+  ],
   "prohibitions": [
     {
       "id": "104-p01",
@@ -300,20 +362,20 @@
       "so": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:441681846d7b9908"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:2124419cf6bc3691"
       },
       "ar": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:441681846d7b9908"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:2124419cf6bc3691"
       },
       "en": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:441681846d7b9908"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:2124419cf6bc3691"
       }
     },
     "history": []

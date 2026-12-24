@@ -1,5 +1,4 @@
 import 'dart:async';
-import 'dart:math';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -10,7 +9,7 @@ import '../../core/localization/app_locales.dart';
 import '../../core/localization/generated/app_localizations.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_spacing.dart';
-import '../../core/utils/random_surah.dart';
+import '../../core/theme/app_theme.dart';
 import '../../core/widgets/app_buttons.dart';
 import '../../core/widgets/app_top_bar.dart';
 import '../../core/widgets/content_notice.dart';
@@ -33,7 +32,6 @@ class SurahListScreen extends StatefulWidget {
 class _SurahListScreenState extends State<SurahListScreen> {
   Future<List<SurahSummary>>? _surahs;
   int _unreadable = 0;
-  final _random = Random();
 
   @override
   void didChangeDependencies() {
@@ -180,17 +178,12 @@ class _SurahListScreenState extends State<SurahListScreen> {
                           horizontal: AppSpacing.pageGutter,
                           vertical: AppSpacing.xs,
                         ),
-                        child: Align(
-                          alignment: AlignmentDirectional.centerStart,
-                          child: FilledButton.tonalIcon(
-                            key: const ValueKey('random-surah'),
-                            icon: const Icon(
-                              AppIcons.random,
-                              size: AppIconSize.md,
-                            ),
-                            label: Text(l10n.randomSurah),
-                            onPressed: () =>
-                                openSurah(context, randomSurahNumber(_random)),
+                        child: Semantics(
+                          header: true,
+                          child: Text(
+                            l10n.openSurahHeading,
+                            key: const ValueKey('surah-list-heading'),
+                            style: context.typography.rowTitle,
                           ),
                         ),
                       ),

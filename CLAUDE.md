@@ -199,7 +199,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Content follows `CONTENT_GUIDELINES.md` (selection, explicit vs derived classification, `nature`, flags, style, AI policy), `TAFSIR_SOURCES.md` (only `saadi`, `ibn-kathir`, `muyassar`, `mukhtasar`) and `ISLAMIC_TERMINOLOGY_GLOSSARY.md`. Start new files from `SURAH_CONTENT_TEMPLATE.json`.
 - The lifecycle is `placeholder → draft → under_review ⇄ revision_required → verified`, recorded append-only in `verification.history` (`CONTENT_VERIFICATION_WORKFLOW.md`). Only a human scholar sets `verified`.
 - Every change to reviewable content increments `contentVersion` and clears the approval fields. The content fingerprint (`lib/data/validators/content_hash.dart`) makes edits after approval fail validation.
-- An empty section is "In preparation" unless declared in `emptySections` by a reviewer. Never declare one without a real review, and never pad short Surahs.
+- An empty section is "In preparation" unless declared in `emptySections` by a reviewer. Never declare one without a real review, and never pad short Surahs. The seven sections that were empty (094, 097, 104, 106, 109, 110, 111) were drafted at the owner's request on 2026-12-24, one derived teaching each from a Tafsir passage actually read; a scholar decides whether they stay.
 - Edition details stay `null` until a person confirms them from the actual book. The candidates in TAFSIR_SOURCES.md §4 are not facts.
 - Placeholder or sample data must stay labelled (`PLACEHOLDER` / `KU-MEEL-GAAR` / `مؤقت`) and must never claim a review.
 
@@ -317,12 +317,14 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - Reading styles reach content only through `ReadingTextScale` → `ReadingTypography`; `context.typography` picks them up. Never build a `ThemeData` for them.
 - A new Arabic font needs an open licence that allows bundling, its licence file registered, a row in ARABIC_FONT_AUDIT.md and an entry in `arabic_fonts_test.dart`. Do not subset or modify fonts with Reserved Font Names.
 - The "draft, not approved" notices on the Surah list and Surah pages were removed at the owner's request (2026-12-23). Do not add them back unasked. The approval gates stay, so unreviewed text must never reach a release build.
-- The "Content verification" section of About was removed at the owner's request (2026-12-23). Do not add it back unasked. The random-Surah button reads "Fur Suurada" in Somali (owner's wording).
+- The "Content verification" section of About was removed at the owner's request (2026-12-23). Do not add it back unasked. "Fur Suurada" / "افتح سورة" / "Open a Surah" above the list is a heading, not a button: the random Surah was removed at the owner's request (2026-12-24).
 - Focus mode never hides references, the explicit/derived label or previous/next, and its exit never hides from screen-reader users.
 - Also removed at the owner's request (2026-12-23), do not add back unasked: the focus mode and keep-screen-on switches in the reading options (focus mode stays in the Surah menu; keeping the screen on is gone, native code included), the Settings rows "Backup and restore" and "Tafsir sources" (the sources stay in About), and the first-run language screen.
 - First run: the splash shows only the logo, the name and one line for `SplashScreen.firstRunTime`, saves the device's language (Somali if unsupported) and opens the Surah list. Later runs do not wait. The language is changed in Settings.
 - Settings is one page without scrolling at normal text size on a 360x800 phone, in Arabic on 412x915 (owner's request, 2026-12-23; `settings_one_page_test.dart`): keep it compact. Its Contact card shows the owner's WhatsApp number and email (`app_constants.dart`); a tap opens WhatsApp or the email app (Gmail first) through our own channel (`ContactService`, `MainActivity.kt`, `AppDelegate.swift`: change the three together), and copies the text where there is no such app. No package, no web link, no copy icon.
 - The app's name is "Hanuun Quraan" (owner, 2026-12-23), in Arabic هداية القرآن. The package ID, channel names and the backup file's `format` value keep the old spelling: changing `format` would make older backup files unreadable.
+- The label under the app icon (AndroidManifest, `CFBundleDisplayName`) has a hair space, U+200A, instead of a normal one, so the whole name has more room (owner, 2026-12-24). Inside the app the space is normal.
+- Focus mode is called "Shaashad buuxda" / "ملء الشاشة" / "Full screen" in the UI (owner, 2026-12-24). The Surah menu also changes the language, with one tap.
 - Previous and next Surah are always the same size when side by side (`responsive_a11y_test.dart`).
 
 ## 31. Educational content rules (Phase 26)

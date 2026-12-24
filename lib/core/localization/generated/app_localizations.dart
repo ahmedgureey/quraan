@@ -796,11 +796,11 @@ abstract class AppLocalizations {
   /// **'This could not be saved on your device.'**
   String get userDataSaveFailed;
 
-  /// Button on the Surah list that opens a Surah chosen at random.
+  /// Heading above the list of Surahs. Text only, not a button.
   ///
   /// In en, this message translates to:
-  /// **'Open a random Surah'**
-  String get randomSurah;
+  /// **'Open a Surah'**
+  String get openSurahHeading;
 
   /// Settings row and title of its confirmation dialog.
   ///
@@ -886,16 +886,16 @@ abstract class AppLocalizations {
   /// **'Arabic font'**
   String get arabicFont;
 
-  /// Switch in the reading controls and menu item on a Surah: hides everything not needed for reading.
+  /// Menu item on a Surah: hides everything not needed for reading.
   ///
   /// In en, this message translates to:
-  /// **'Focus mode'**
+  /// **'Full screen'**
   String get focusMode;
 
-  /// Button in the focus-mode bar.
+  /// Button in the full-screen reading bar.
   ///
   /// In en, this message translates to:
-  /// **'Exit focus mode'**
+  /// **'Exit full screen'**
   String get exitFocusMode;
 
   /// Button that returns to the start of a long Surah page.

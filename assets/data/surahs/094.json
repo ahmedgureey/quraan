@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 8,
-  "contentVersion": 6,
+  "contentVersion": 7,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -288,7 +288,69 @@
       }
     }
   ],
-  "prohibitions": [],
+  "prohibitions": [
+    {
+      "id": "094-p01",
+      "order": 1,
+      "type": "derived_warning",
+      "nature": "warning",
+      "title": {
+        "so": "Digniin: firaaqada oo ciyaar iyo ka jeedsiga Alle lagu lumiyo",
+        "ar": "التَّحْذِيرُ مِنْ إِضَاعَةِ الْفَرَاغِ فِي اللَّعِبِ وَالْإِعْرَاضِ عَنِ اللَّهِ",
+        "en": "Warning against wasting free time in play and turning away from Allah"
+      },
+      "explanation": {
+        "so": "Al-Sacdi wuxuu ka digayaa in qofku noqdo kuwa marka ay shuqulka ka firaaqoobaan ciyaar ku mashquula oo ka jeedsada Rabbigood iyo xuskiisa, taasina waa khasaare. Al-Muyassar: marka arrimaha adduunka laga dhammaado, cibaadada ha lagu dadaalo.",
+        "ar": "يُحَذِّرُ السَّعْدِيُّ مِنْ حَالِ الَّذِينَ إِذَا خَلَوْا مِنْ أَشْغَالِهِمُ انْصَرَفُوا إِلَى اللَّعِبِ وَأَعْرَضُوا عَنْ رَبِّهِمْ وَذِكْرِهِ، وَذَلِكَ خَسَارَةٌ. وَفِي التَّفْسِيرِ الْمُيَسَّرِ: مَنِ انْتَهَى مِنْ أُمُورِ الدُّنْيَا فَلْيَجْتَهِدْ فِي الْعِبَادَةِ.",
+        "en": "Al-Sa'di warns against being like those who, once free of their work, turn to play and away from their Lord and His remembrance; that is a loss. Al-Muyassar: when worldly affairs are finished, one should strive in worship."
+      },
+      "verses": [
+        {
+          "from": 7,
+          "to": 8
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "saadi",
+          "surah": 94,
+          "verses": {
+            "from": 8,
+            "to": 8
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/94:8/tafsirs/ar-tafseer-al-saddi (verse 94:8; accessed 2026-12-24)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "muyassar",
+          "surah": 94,
+          "verses": {
+            "from": 7,
+            "to": 7
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Al-Tafsir al-Muyassar (Arabic), Quran.com: https://quran.com/94:7/tafsirs/ar-tafsir-muyassar (verse 94:7; accessed 2026-12-24)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed), 2026-12-24, drafted at the owner's request to fill the empty section: derived: the verses state a command to the Prophet ﷺ; the warning is al-Sa'di's (94:8). It overlaps with 094-c02, which mentions the same caution."
+      }
+    }
+  ],
   "verification": {
     "status": "draft",
     "aiAssisted": true,
@@ -300,20 +362,20 @@
       "so": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:b757803d9dfab563"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:bf698e774e50017f"
       },
       "ar": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:b757803d9dfab563"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:bf698e774e50017f"
       },
       "en": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:b757803d9dfab563"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:bf698e774e50017f"
       }
     },
     "history": []

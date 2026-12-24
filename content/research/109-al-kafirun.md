@@ -36,3 +36,7 @@
 
 1. Should c01 be explicit, like 112-c01?
 2. Should the prohibitions section be declared empty, or a warning against shirk be drafted?
+
+## Addition 2026-12-24 (owner's request)
+
+The owner asked for the empty section to be filled from the sources. Drafted: **109-p01** "Warning against mixing worship with shirk" (verses 2-3). Derived: the Surah is a declaration, not a prohibition; the warning rests on al-Sa'di 109:3. It is about worship and is not drafted as a judgement on particular people. Entries read: saadi 109:2-3, muyassar 109:2-3. This replaces the "section is left empty" note above. A scholar decides whether it stays.

@@ -420,7 +420,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get userDataSaveFailed => 'تعذّر الحفظ على جهازك.';
 
   @override
-  String get randomSurah => 'افتح سورة عشوائية';
+  String get openSurahHeading => 'افتح سورة';
 
   @override
   String get resetProgress => 'إعادة ضبط تقدّم القراءة';
@@ -467,10 +467,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get arabicFont => 'الخط العربي';
 
   @override
-  String get focusMode => 'وضع التركيز';
+  String get focusMode => 'ملء الشاشة';
 
   @override
-  String get exitFocusMode => 'الخروج من وضع التركيز';
+  String get exitFocusMode => 'الخروج من ملء الشاشة';
 
   @override
   String get scrollToTop => 'العودة إلى البداية';

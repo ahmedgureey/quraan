@@ -35,3 +35,7 @@
 ## 6. Questions for the scholar
 
 1. Should the commands section be declared empty?
+
+## Addition 2026-12-24 (owner's request)
+
+The owner asked for the empty section to be filled from the sources. Drafted: **111-c01** "Believing what Allah has told: a clear sign" (verses 3-5). Derived: the Surah states no command; the guidance to believe is inferred from the sign al-Sa'di and Ibn Kathir describe under 111:5. It concerns two named people and is no ground for judging anyone today. Entries read: saadi 111:5, ibn-kathir 111:5. This replaces the "section is left empty" note above. A scholar decides whether it stays.

@@ -9,7 +9,7 @@
   },
   "revelation": "makki",
   "ayahCount": 5,
-  "contentVersion": 6,
+  "contentVersion": 7,
   "contentStatus": "available",
   "overview": {
     "text": {
@@ -132,7 +132,69 @@
       }
     ]
   },
-  "commands": [],
+  "commands": [
+    {
+      "id": "111-c01",
+      "order": 1,
+      "type": "derived_guidance",
+      "nature": null,
+      "title": {
+        "so": "Rumaynta wixii Alle sheegay: calaamad cad",
+        "ar": "الْإِيمَانُ بِمَا أَخْبَرَ اللَّهُ بِهِ: آيَةٌ ظَاهِرَةٌ",
+        "en": "Believing what Allah has told: a clear sign"
+      },
+      "explanation": {
+        "so": "Al-Sacdi: suuraddu waxay soo degtay iyadoo Abuu Lahab iyo xaaskiisu nool yihiin, waxayna sheegtay cadaabkooda, taasoo ka dhigan inaanay islaami doonin; sidii ayaana dhacday. Ibnu Kathiir wuxuu culimada ka soo xigtay in ay taasi tahay caddayn muujinaysa nabinnimada.",
+        "ar": "يُبَيِّنُ السَّعْدِيُّ أَنَّ السُّورَةَ نَزَلَتْ وَأَبُو لَهَبٍ وَزَوْجَتُهُ حَيَّانِ، فَأَخْبَرَتْ بِعَذَابِهِمَا، وَيَلْزَمُ مِنْهُ أَنَّهُمَا لَنْ يُسْلِمَا، فَكَانَ الْأَمْرُ كَذَلِكَ. وَنَقَلَ ابْنُ كَثِيرٍ عَنِ الْعُلَمَاءِ أَنَّ فِي ذَلِكَ دَلِيلًا وَاضِحًا عَلَى النُّبُوَّةِ.",
+        "en": "Al-Sa'di: the Surah came down while Abu Lahab and his wife were alive and told of their punishment, which means they would not accept Islam; and so it happened. Ibn Kathir reports from the scholars that this is clear evidence of prophethood."
+      },
+      "verses": [
+        {
+          "from": 3,
+          "to": 5
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "saadi",
+          "surah": 111,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir al-Sa'di (Arabic), Quran.com: https://quran.com/111:5/tafsirs/ar-tafseer-al-saddi (verse 111:5; accessed 2026-12-18)",
+          "status": "draft"
+        },
+        {
+          "sourceId": "ibn-kathir",
+          "surah": 111,
+          "verses": {
+            "from": 5,
+            "to": 5
+          },
+          "location": {
+            "volume": null,
+            "page": null,
+            "section": null
+          },
+          "edition": null,
+          "digitalReference": "Tafsir Ibn Kathir (Arabic), Quran.com: https://quran.com/111:5/tafsirs/ar-tafsir-ibn-kathir (verse 111:5; accessed 2026-12-18)",
+          "status": "draft"
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "flags": [],
+        "notes": "AI research note (unreviewed), 2026-12-24, drafted at the owner's request to fill the empty section: derived: the Surah states no command; the guidance to believe is inferred from the sign al-Sa'di and Ibn Kathir describe under 111:5. It concerns two named people and is no ground for judging anyone today."
+      }
+    }
+  ],
   "prohibitions": [
     {
       "id": "111-p01",
@@ -223,20 +285,20 @@
       "so": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:177071f9854d932e"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:7458be6d466885ad"
       },
       "ar": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:177071f9854d932e"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:7458be6d466885ad"
       },
       "en": {
         "status": "translated",
         "aiAssisted": true,
-        "sourceContentVersion": 5,
-        "sourceHash": "fnv1a64:177071f9854d932e"
+        "sourceContentVersion": 7,
+        "sourceHash": "fnv1a64:7458be6d466885ad"
       }
     },
     "history": []

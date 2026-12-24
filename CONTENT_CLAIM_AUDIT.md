@@ -11,16 +11,16 @@ One row per audited claim. "Refs" = references judged verified / partially verif
 | Measure | Count |
 |---------|------:|
 | Surahs with an audit record | 114 / 114 |
-| Claims audited | 986 |
+| Claims audited | 993 |
 | — overviews | 114 |
-| — commands and guidance | 484 |
-| — prohibitions and warnings | 388 |
-| Claims: supporting text found (`verified`) | 782 |
+| — commands and guidance | 486 |
+| — prohibitions and warnings | 393 |
+| Claims: supporting text found (`verified`) | 789 |
 | Claims: partially supported | 201 |
 | Claims: unsupported | 0 |
 | Claims: incorrect reference | 3 |
-| References judged | 3820 |
-| — verified | 3581 |
+| References judged | 3833 |
+| — verified | 3594 |
 | — partially verified | 229 |
 | — unsupported | 9 |
 | — incorrect reference | 1 |
@@ -37,8 +37,8 @@ One row per audited claim. "Refs" = references judged verified / partially verif
 | — action `recommend_removal` | 0 |
 | — action `none_insufficient_evidence` | 3 |
 | Source differences recorded | 127 (material: 26) |
-| Open scholar questions | 106 |
-| Unresolved issues (questions + removals recommended + no-evidence) | 109 |
+| Open scholar questions | 109 |
+| Unresolved issues (questions + removals recommended + no-evidence) | 112 |
 
 ## Claims
 
@@ -959,6 +959,7 @@ One row per audited claim. "Refs" = references judged verified / partially verif
 | [094-overview](reports/audit/094.md) | overview | partially_verified | 6/0/0/0/0 | not_applicable | preserved | none | reference_fixed |
 | [094-c01](reports/audit/094.md) | commands | verified | 3/0/0/0/0 | correct | preserved | none | — |
 | [094-c02](reports/audit/094.md) | commands | verified | 3/0/0/0/0 | correct | preserved | none | — |
+| [094-p01](reports/audit/094.md) | prohibitions | verified | 2/0/0/0/0 | correct | preserved | none | — |
 | [095-overview](reports/audit/095.md) | overview | verified | 6/0/0/0/0 | not_applicable | preserved | none | — |
 | [095-c01](reports/audit/095.md) | commands | verified | 5/0/0/0/0 | correct | preserved | none | — |
 | [095-p01](reports/audit/095.md) | prohibitions | verified | 4/0/0/0/0 | correct | preserved | none | — |
@@ -971,6 +972,7 @@ One row per audited claim. "Refs" = references judged verified / partially verif
 | [097-overview](reports/audit/097.md) | overview | partially_verified | 9/0/0/0/0 | not_applicable | preserved | none | reference_fixed |
 | [097-c01](reports/audit/097.md) | commands | verified | 3/0/0/0/0 | correct | preserved | none | — |
 | [097-c02](reports/audit/097.md) | commands | verified | 3/0/0/0/0 | correct | preserved | none | — |
+| [097-p01](reports/audit/097.md) | prohibitions | verified | 2/0/0/0/0 | correct | preserved | none | — |
 | [098-overview](reports/audit/098.md) | overview | partially_verified | 6/0/0/0/0 | not_applicable | preserved | none | reference_fixed |
 | [098-c01](reports/audit/098.md) | commands | verified | 3/0/0/0/0 | needs_scholar | preserved | none | — |
 | [098-c02](reports/audit/098.md) | commands | verified | 3/0/0/0/0 | correct | preserved | none | edited |
@@ -997,11 +999,13 @@ One row per audited claim. "Refs" = references judged verified / partially verif
 | [104-overview](reports/audit/104.md) | overview | partially_verified | 6/0/0/0/0 | not_applicable | preserved | none | reference_fixed |
 | [104-p01](reports/audit/104.md) | prohibitions | verified | 3/0/0/0/0 | correct | preserved | none | — |
 | [104-p02](reports/audit/104.md) | prohibitions | verified | 3/0/0/0/0 | correct | preserved | none | — |
+| [104-c01](reports/audit/104.md) | commands | verified | 2/0/0/0/0 | correct | preserved | none | — |
 | [105-overview](reports/audit/105.md) | overview | partially_verified | 9/0/0/0/0 | not_applicable | preserved | none | reference_fixed |
 | [105-c01](reports/audit/105.md) | commands | incorrect_reference | 2/1/0/0/0 | correct | preserved | none | reference_fixed |
 | [105-p01](reports/audit/105.md) | prohibitions | partially_verified | 6/0/0/0/0 | correct | overgeneralised | none | edited |
 | [106-overview](reports/audit/106.md) | overview | verified | 6/0/0/0/0 | not_applicable | preserved | none | edited |
 | [106-c01](reports/audit/106.md) | commands | verified | 3/0/0/0/0 | correct | preserved | none | edited |
+| [106-p01](reports/audit/106.md) | prohibitions | verified | 2/0/0/0/0 | correct | preserved | none | — |
 | [107-overview](reports/audit/107.md) | overview | verified | 6/0/0/0/0 | not_applicable | preserved | none | — |
 | [107-c01](reports/audit/107.md) | commands | verified | 2/1/0/0/0 | correct | preserved | overlap | — |
 | [107-c02](reports/audit/107.md) | commands | verified | 2/3/0/0/0 | correct | preserved | overlap | — |
@@ -1014,10 +1018,13 @@ One row per audited claim. "Refs" = references judged verified / partially verif
 | [108-p01](reports/audit/108.md) | prohibitions | verified | 3/0/0/0/0 | correct | preserved | none | — |
 | [109-overview](reports/audit/109.md) | overview | partially_verified | 9/0/0/0/0 | not_applicable | preserved | none | reference_fixed |
 | [109-c01](reports/audit/109.md) | commands | partially_verified | 6/0/0/0/0 | correct | preserved | none | reference_fixed |
+| [109-p01](reports/audit/109.md) | prohibitions | verified | 2/0/0/0/0 | correct | preserved | none | — |
 | [110-overview](reports/audit/110.md) | overview | partially_verified | 5/1/0/0/0 | not_applicable | misleading | none | edited |
 | [110-c01](reports/audit/110.md) | commands | verified | 3/0/0/0/0 | correct | preserved | none | — |
+| [110-p01](reports/audit/110.md) | prohibitions | verified | 1/0/0/0/0 | correct | preserved | none | — |
 | [111-overview](reports/audit/111.md) | overview | partially_verified | 6/0/0/0/0 | not_applicable | preserved | none | reference_fixed |
 | [111-p01](reports/audit/111.md) | prohibitions | partially_verified | 3/0/0/0/0 | correct | overgeneralised | none | edited |
+| [111-c01](reports/audit/111.md) | commands | verified | 2/0/0/0/0 | correct | preserved | none | — |
 | [112-overview](reports/audit/112.md) | overview | verified | 3/0/0/0/0 | not_applicable | preserved | none | — |
 | [112-c01](reports/audit/112.md) | commands | verified | 2/1/0/0/0 | needs_scholar | preserved | none | — |
 | [112-c02](reports/audit/112.md) | commands | verified | 3/1/0/0/0 | correct | preserved | none | — |

@@ -37,3 +37,7 @@
 
 1. Should the prohibitions section be declared empty?
 2. Should a recommendation (seeking the night in worship) be drafted, and from which source?
+
+## Addition 2026-12-24 (owner's request)
+
+The owner asked for the empty section to be filled from the sources. Drafted: **097-p01** "Warning against missing the good of the Night of Decree" (verses 3). Derived: the Surah states no prohibition; the warning comes from the hadith Ibn Kathir cites under 97:3 (Ahmad, al-Nasa'i). The grade of the hadith was not checked. Entries read: muyassar 97:3, ibn-kathir 97:3. This replaces the "section is left empty" note above. A scholar decides whether it stays.

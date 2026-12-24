@@ -22,7 +22,7 @@ import '../data/fixtures.dart' as fx;
 import '../helpers/test_app.dart';
 
 /// Phase 24: favorites, bookmarks, history, reading position, notes,
-/// sharing, prev/next and random Surah, on the real bundled content.
+/// sharing, and prev/next, on the real bundled content.
 void main() {
   Map<String, Object> prefs([String lang = 'en']) => {
     PrefKeys.languageCode: lang,
@@ -456,15 +456,20 @@ void main() {
     expect(previous, findsNothing);
   });
 
-  testWidgets('random Surah opens a details screen', (t) async {
-    await launchApp(t, prefs: prefs());
-    for (var i = 0; i < 3; i++) {
-      await tapKey(t, 'random-surah');
+  testWidgets('the heading of the list is text: a tap opens nothing', (
+    t,
+  ) async {
+    for (final (lang, text) in [
+      ('so', 'Fur Suurada'),
+      ('ar', 'افتح سورة'),
+      ('en', 'Open a Surah'),
+    ]) {
+      await launchApp(t, prefs: {PrefKeys.languageCode: lang});
+      expect(find.text(text), findsOneWidget);
+      await t.tap(find.text(text));
       await settle(t);
-      expect(openNumber(t), inInclusiveRange(1, 114));
-      expect(find.byKey(const ValueKey('toggle-favorite')), findsOneWidget);
-      await back(t);
       expect(find.byType(SurahListScreen), findsOneWidget);
+      expect(find.byType(SurahDetailsScreen), findsNothing);
     }
   });
 

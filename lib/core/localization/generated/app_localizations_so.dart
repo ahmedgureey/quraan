@@ -420,7 +420,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get userDataSaveFailed => 'Tan laguma kaydin karin qalabkaaga.';
 
   @override
-  String get randomSurah => 'Fur Suurada';
+  String get openSurahHeading => 'Fur Suurada';
 
   @override
   String get resetProgress => 'Dib u bilow horumarka akhriska';
@@ -468,10 +468,10 @@ class AppLocalizationsSo extends AppLocalizations {
   String get arabicFont => 'Farta Carabiga';
 
   @override
-  String get focusMode => 'Habka diiradda';
+  String get focusMode => 'Shaashad buuxda';
 
   @override
-  String get exitFocusMode => 'Ka bax habka diiradda';
+  String get exitFocusMode => 'Ka bax shaashadda buuxda';
 
   @override
   String get scrollToTop => 'Ku noqo bilowga';

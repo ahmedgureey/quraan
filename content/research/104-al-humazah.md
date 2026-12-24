@@ -36,3 +36,7 @@
 ## 6. Questions for the scholar
 
 1. Should the commands section be declared empty?
+
+## Addition 2026-12-24 (owner's request)
+
+The owner asked for the empty section to be filled from the sources. Drafted: **104-c01** "Spending wealth on good causes and family ties" (verses 2-3). Derived: the Surah censures the hoarder and states no command; the guidance to spend is inferred from al-Sa'di's description (104:2-3). Entries read: saadi 104:2-3, mukhtasar 104:2-3. This replaces the "section is left empty" note above. A scholar decides whether it stays.
