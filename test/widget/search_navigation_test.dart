@@ -36,8 +36,8 @@ void main() {
     tester,
   ) async {
     await openSearch(tester, 'en');
-    // Empty query: the hint state, no results.
-    expect(find.text('Find a Surah'), findsOneWidget);
+    // Empty query: the topics, no results.
+    expect(find.text('Topics'), findsOneWidget);
     await type(tester, 'b');
     expect(result(2), findsOneWidget); // Al-Baqarah
     await type(tester, 'baqa');
@@ -60,7 +60,7 @@ void main() {
     }
   });
 
-  testWidgets('no results shows the empty state; clear restores the hint', (
+  testWidgets('no results shows the empty state; clear restores the topics', (
     tester,
   ) async {
     await openSearch(tester, 'en');
@@ -69,7 +69,7 @@ void main() {
     expect(find.textContaining('qqqzz'), findsWidgets);
     await tester.tap(find.byTooltip('Clear search'));
     await tester.pump();
-    expect(find.text('Find a Surah'), findsOneWidget);
+    expect(find.text('Topics'), findsOneWidget);
     expect(find.byTooltip('Clear search'), findsNothing);
   });
 
@@ -138,7 +138,7 @@ void main() {
       Directionality.of(tester.element(find.byType(SearchScreen))),
       TextDirection.rtl,
     );
-    expect(find.text('ابحث عن سورة'), findsOneWidget);
+    expect(find.text('المواضيع'), findsOneWidget);
     await type(tester, 'Al-Ikhlas'); // Latin query in the Arabic UI
     expect(result(112), findsOneWidget);
     expect(

@@ -56,12 +56,12 @@ lib/
     services/                   # local_json_service (asset bundle + jsonDecode), preferences_opener, native channels
     validators/                 # surah_validator, json_schema, data_integrity, content_completeness (pure Dart, used by scripts/ and tests)
   features/
-    splash/  surah_list/  surah_details/  search/  settings/  about/  library/  backup/  reminder/
+    splash/  surah_list/  surah_details/  search/  settings/  about/  library/  backup/  reminder/  topics/
       <feature>_screen.dart
       <feature>_controller.dart # only if the screen has logic beyond simple state
       widgets/                  # only when the feature needs private widgets
 assets/
-  data/     metadata.json  surah_index.json  reminders.json  surahs/001.json…114.json
+  data/     metadata.json  surah_index.json  reminders.json  topics.json  surahs/001.json…114.json
   fonts/    (+ OFL license files)   icons/   images/
 schemas/    JSON Schemas of the content files (not bundled)
 scripts/    validate_content.dart, check_data_integrity.dart, check_completeness.dart   (pure-Dart CLIs; see DATA_MODEL.md §7)
@@ -325,6 +325,7 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - The app's name is "Hanuun Quraan" (owner, 2026-12-23), in Arabic هداية القرآن. The package ID, channel names and the backup file's `format` value keep the old spelling: changing `format` would make older backup files unreadable.
 - The label under the app icon (AndroidManifest, `CFBundleDisplayName`) has a hair space, U+200A, instead of a normal one, so the whole name has more room (owner, 2026-12-24). Inside the app the space is normal.
 - Focus mode is called "Shaashad buuxda" / "ملء الشاشة" / "Full screen" in the UI (owner, 2026-12-24). The Surah menu also changes the language, with one tap.
+- In Somali the device is always "taleefanka", not "qalabka" or "aaladda" (owner, 2026-12-26).
 - Previous and next Surah are always the same size when side by side (`responsive_a11y_test.dart`).
 
 ## 31. Educational content rules (Phase 26)
@@ -353,3 +354,9 @@ Adding **any** other package needs owner approval and a row in this table. It mu
 - The daily notification is local: `ReminderService`, `Reminders.kt` + `MainActivity.kt`, `AppDelegate.swift` (change them together). Off by default; permission is asked only after the reader chooses a time. One inexact alarm on Android (no exact-alarm permission), 31 monthly repeating notifications on iOS. No service, no push, no package.
 - The device keeps a copy of the texts; `refreshReminder` replaces it when the app opens or the language changes, and removes it when nothing may be shown.
 - In Settings the names of the language and theme groups are for screen readers only: their height makes room for the reminder row on the one page.
+
+## 34. Topic rules (owner's request, 2026-12-26)
+
+- The 25 topics and their names were approved by the owner. Edit `content/topics/topics.txt` and run `dart run tool/research/topic_builder.dart`, not `assets/data/topics.json` (DATA_MODEL.md §13). Putting a teaching under a topic is a judgement about its meaning: the file stays `draft` until a person knowledgeable in Tafsir approves it, and never changes a teaching's text.
+- Tag by the teaching's own subject, at most three topics; leave it out rather than force it into one. A new teaching needs a decision in the sheet; a removed one must leave it (the validator reports it).
+- The topics stand on the search screen while nothing is typed (`TopicGrid`); `TopicScreen` lists the teachings and opens them with `openSurah(focusItemId:)`. The search field does not take the focus by itself, or the keyboard would cover the topics.

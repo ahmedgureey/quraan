@@ -1,5 +1,6 @@
 // Pure Dart (no Flutter import), like surah_search_index.dart.
 import '../../core/utils/text_normalizer.dart';
+import '../models/reference.dart';
 
 /// Where a searchable text sits in a Surah.
 enum TeachingSection { overview, commands, prohibitions }
@@ -12,6 +13,7 @@ final class TeachingDocument {
     required this.text,
     this.itemId,
     this.title,
+    this.verses = const [],
   });
 
   final int surahNumber;
@@ -21,6 +23,9 @@ final class TeachingDocument {
   final String? itemId;
   final String? title;
   final String text;
+
+  /// The teaching's verse numbers; empty for the overview.
+  final List<VerseRange> verses;
 }
 
 /// A match: the document and where the query was found, as offsets in the
@@ -68,6 +73,13 @@ final class TeachingSearchIndex {
   _entries;
 
   int get length => _entries.length;
+
+  /// The teachings with these [ids], in the order of the index. Those that
+  /// this build may not show, or could not read, are left out.
+  List<TeachingDocument> teachings(Set<String> ids) => [
+    for (final e in _entries)
+      if (ids.contains(e.document.itemId)) e.document,
+  ];
 
   /// Every matching document once (title first), in Surah and reading order.
   List<TeachingHit> search(String query) {

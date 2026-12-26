@@ -8,6 +8,7 @@ import '../models/reminder.dart';
 import '../models/surah.dart';
 import '../models/surah_education.dart';
 import '../models/surah_summary.dart';
+import '../models/topic.dart';
 import '../models/verification.dart';
 import '../services/local_json_service.dart';
 import 'teaching_search_index.dart';
@@ -47,6 +48,12 @@ abstract interface class SurahRepository {
   /// order. Empty until they are approved: the file, the language and the
   /// Surah each reminder comes from all pass the usual gates.
   Future<List<Reminder>> reminders(AppLanguage language);
+
+  /// The topics that this build may show in [language], in file order. Empty
+  /// until the file and the language are approved; topics without a Surah
+  /// that may be opened are left out. The teachings themselves come from
+  /// [teachingSearchIndex], with its gates.
+  Future<List<Topic>> topics(AppLanguage language);
 
   /// True when the Surah is bundled and may be opened in this build.
   Future<bool> isAvailable(int number);
@@ -170,15 +177,32 @@ class JsonSurahRepository implements SurahRepository {
       (education.verification.translations[language]?.status.isApproved ??
           false);
 
+  /// The gate of a file that has one review record for all its texts.
+  bool _fileApproved(Verification v, AppLanguage language) =>
+      allowsUnverified ||
+      (v.status.isVerified &&
+          (v.translations[language]?.status.isApproved ?? false));
+
+  @override
+  Future<List<Topic>> topics(AppLanguage language) async {
+    final file = await service.loadTopics();
+    if (!_fileApproved(file.verification, language)) return const [];
+    final open = {
+      for (final s in (await _loadIndex()).surahs)
+        if (_canOpen(s)) s.id,
+    };
+    return [
+      for (final t in file.topics)
+        if (t.name.of(language) != null &&
+            t.teachings.any((id) => open.contains(id.substring(0, 3))))
+          t,
+    ];
+  }
+
   @override
   Future<List<Reminder>> reminders(AppLanguage language) async {
     final file = await service.loadReminders();
-    final v = file.verification;
-    if (!allowsUnverified &&
-        !(v.status.isVerified &&
-            (v.translations[language]?.status.isApproved ?? false))) {
-      return const [];
-    }
+    if (!_fileApproved(file.verification, language)) return const [];
     final index = await _loadIndex();
     return [
       for (final r in file.items)
@@ -246,6 +270,7 @@ class JsonSurahRepository implements SurahRepository {
                   section: section,
                   itemId: t.id,
                   title: t.title.of(language),
+                  verses: t.verses,
                   text: text,
                 ),
         ],

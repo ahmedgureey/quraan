@@ -12,6 +12,7 @@ import '../features/settings/settings_screen.dart';
 import '../features/splash/splash_screen.dart';
 import '../features/surah_details/surah_details_screen.dart';
 import '../features/surah_list/surah_list_screen.dart';
+import '../features/topics/topic_screen.dart';
 
 /// Route names. See SCREEN_FLOW.md §1. A single flat stack rooted at the
 /// Surah list: no tabs, no bottom navigation.
@@ -22,6 +23,9 @@ abstract final class AppRoutes {
   static const String search = '/search';
   static const String settings = '/settings';
   static const String about = '/about';
+
+  /// The teachings of one topic; the argument is the topic's ID.
+  static const String topic = '/topic';
 
   /// Favorites, bookmarks, recently viewed and notes (Phase 24).
   static const String library = '/library';
@@ -53,6 +57,9 @@ Widget _pageFor(RouteSettings settings) => switch (settings.name) {
   AppRoutes.surah when settings.arguments is SurahRouteArgs =>
     SurahDetailsScreen(args: settings.arguments! as SurahRouteArgs),
   AppRoutes.search => const SearchScreen(),
+  AppRoutes.topic when settings.arguments is String => TopicScreen(
+    topicId: settings.arguments! as String,
+  ),
   AppRoutes.library => const LibraryScreen(),
   AppRoutes.note when settings.arguments is SurahRouteArgs => NoteScreen(
     number: (settings.arguments! as SurahRouteArgs).number,
@@ -88,6 +95,12 @@ void openNote(BuildContext context, int number) {
   if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
   Navigator.of(context)
       .pushNamed(AppRoutes.note, arguments: SurahRouteArgs(number: number));
+}
+
+/// Opens the teachings of the topic with this [id].
+void openTopic(BuildContext context, String id) {
+  if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
+  Navigator.of(context).pushNamed(AppRoutes.topic, arguments: id);
 }
 
 /// Opens Surah [number] from a list (Surah list, search results). Does

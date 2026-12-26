@@ -72,6 +72,10 @@ abstract final class AppLayout {
   /// Tinted square behind an icon (settings rows, section headings).
   static const double iconTileSize = 36;
 
+  /// Narrowest topic tile at normal text size: the longest word of a topic
+  /// name fits, and two tiles fit side by side on a 360 dp phone.
+  static const double topicTileMinWidth = 160;
+
   /// Circle behind the icon of an empty or error state.
   static const double stateIconSize = 80;
 }

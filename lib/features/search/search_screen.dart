@@ -18,13 +18,15 @@ import '../../core/widgets/readable_width.dart';
 import '../../core/widgets/state_views.dart';
 import '../../core/widgets/surah_list_item.dart';
 import '../../data/models/surah_summary.dart';
+import '../../data/models/topic.dart';
 import '../../data/repositories/surah_repository.dart';
 import '../surah_list/surah_formatting.dart';
+import '../topics/topic_grid.dart';
 
-/// Search (SCREEN_FLOW.md §2.5): Surahs by number or name in so/ar/en, and
-/// the overviews and teachings by their text in the current language. All
-/// offline and in memory. Results update on every keystroke; the query stays
-/// when returning from a Surah.
+/// Search (SCREEN_FLOW.md §2.5): the topics until something is typed, then
+/// Surahs by number or name in so/ar/en, and the overviews and teachings by
+/// their text in the current language. All offline and in memory. Results
+/// update on every keystroke; the query stays when returning from a Surah.
 class SearchScreen extends StatefulWidget {
   const SearchScreen({super.key});
 
@@ -37,7 +39,10 @@ class _SearchScreenState extends State<SearchScreen> {
 
   /// Built in the background on open, so name search never waits for it.
   Future<TeachingSearchIndex>? _teachings;
-  AppLanguage? _teachingsLanguage;
+  Future<List<Topic>>? _topics;
+
+  /// Of [_teachings] and [_topics].
+  AppLanguage? _language;
   String _query = '';
 
   @override
@@ -46,10 +51,56 @@ class _SearchScreenState extends State<SearchScreen> {
     final repository = AppScope.of(context).surahRepository;
     _index ??= repository.listSurahs().then(SurahSearchIndex.new);
     final language = AppLocales.of(context);
-    if (_teachingsLanguage != language) {
-      _teachingsLanguage = language;
+    if (_language != language) {
+      _language = language;
+      _topics = repository.topics(language);
       _teachings = repository.teachingSearchIndex(language);
     }
+  }
+
+  void _retry() => setState(() {
+    _index = null;
+    _language = null;
+    didChangeDependencies();
+  });
+
+  /// All three futures stay mounted, so neither the first character nor
+  /// clearing the field shows a loading frame.
+  Widget _body() => FutureBuilder<List<Topic>>(
+    future: _topics,
+    builder: (context, topics) => FutureBuilder<SurahSearchIndex>(
+      future: _index,
+      builder: (context, index) => FutureBuilder<TeachingSearchIndex>(
+        future: _teachings,
+        builder: (context, teachings) {
+          final starting = _query.trim().isEmpty;
+          final error = starting ? topics.error : index.error;
+          if (error != null) {
+            return ErrorView(
+              message: contentErrorMessage(AppLocalizations.of(context), error),
+              onRetry: _retry,
+            );
+          }
+          if (starting) return _start(context, topics.data);
+          final surahs = index.data;
+          if (surahs == null) return const LoadingView();
+          return _Results(query: _query, index: surahs, teachings: teachings);
+        },
+      ),
+    ),
+  );
+
+  /// Before anything is typed: the topics, or a hint when this build may not
+  /// show them.
+  Widget _start(BuildContext context, List<Topic>? topics) {
+    if (topics == null) return const LoadingView();
+    if (topics.isNotEmpty) return TopicGrid(topics: topics);
+    final l10n = AppLocalizations.of(context);
+    return EmptyView(
+      icon: AppIcons.search,
+      title: l10n.searchInitialTitle,
+      message: l10n.searchInitialMessage,
+    );
   }
 
   @override
@@ -68,41 +119,11 @@ class _SearchScreenState extends State<SearchScreen> {
               child: ReadableWidth(
                 child: AppSearchField(
                   key: const ValueKey('search-field'),
-                  autofocus: true,
                   onChanged: (value) => setState(() => _query = value),
                 ),
               ),
             ),
-            Expanded(
-              child: FutureBuilder<SurahSearchIndex>(
-                future: _index,
-                builder: (context, snapshot) {
-                  if (snapshot.hasError) {
-                    return ErrorView(
-                      message: contentErrorMessage(
-                        AppLocalizations.of(context),
-                        snapshot.error!,
-                      ),
-                      onRetry: () => setState(() {
-                        _index = null;
-                        _teachingsLanguage = null;
-                        didChangeDependencies();
-                      }),
-                    );
-                  }
-                  final index = snapshot.data;
-                  if (index == null) return const LoadingView();
-                  return FutureBuilder<TeachingSearchIndex>(
-                    future: _teachings,
-                    builder: (context, teachings) => _Results(
-                      query: _query,
-                      index: index,
-                      teachings: teachings,
-                    ),
-                  );
-                },
-              ),
-            ),
+            Expanded(child: _body()),
           ],
         ),
       ),
@@ -155,13 +176,6 @@ class _Results extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final trimmed = query.trim();
-    if (trimmed.isEmpty) {
-      return EmptyView(
-        icon: AppIcons.search,
-        title: l10n.searchInitialTitle,
-        message: l10n.searchInitialMessage,
-      );
-    }
     final surahs = index.search(trimmed);
     final textIndex = teachings.data;
     final hits = textIndex?.search(trimmed) ?? const <TeachingHit>[];

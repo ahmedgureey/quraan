@@ -197,7 +197,8 @@ void main() {
           await tester.tap(find.byTooltip(l10n.searchTitle));
           await tester.pumpAndSettle();
           expect(dirOf(tester, SearchScreen), expected);
-          expect(find.text(l10n.searchInitialTitle), findsOneWidget);
+          expect(find.text(l10n.topicsHeading), findsOneWidget);
+          expectOnlyOwnLanguage('search');
           await tapBack(tester);
           await tester.pumpAndSettle();
 

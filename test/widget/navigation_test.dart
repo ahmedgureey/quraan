@@ -103,7 +103,7 @@ void main() {
       tester,
     ) async {
       await openSearch(tester);
-      expect(find.text('Find a Surah'), findsOneWidget);
+      expect(find.text('Topics'), findsOneWidget);
 
       await tester.enterText(find.byType(TextField), 'baqara');
       await tester.pump();
@@ -122,7 +122,7 @@ void main() {
 
       await tester.tap(find.byTooltip('Clear search'));
       await tester.pump();
-      expect(find.text('Find a Surah'), findsOneWidget);
+      expect(find.text('Topics'), findsOneWidget);
 
       await tester.enterText(find.byType(TextField), 'zzz');
       await tester.pump();

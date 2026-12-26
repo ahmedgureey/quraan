@@ -11,6 +11,7 @@
 | Dataset metadata and Tafsir source register | JSON | `assets/data/metadata.json` | lazily, when a reference is first shown |
 | Surah index (list, search, availability) | JSON | `assets/data/surah_index.json` | at start-up (small) |
 | Per-Surah content | JSON, one file per Surah | `assets/data/surahs/001.json` … `114.json` | on demand, LRU-cached |
+| Topics (§13) | JSON | `assets/data/topics.json` | when Search opens |
 | UI strings | ARB (gen-l10n) | `lib/core/localization/arb/app_{so,ar,en}.arb` | compiled in |
 | User settings | key-value | `shared_preferences` | at start-up |
 
@@ -467,3 +468,17 @@ Very short sentences from all 114 Surahs, shown when the app opens and as the da
 | `verification` | Same shape and lifecycle as a Surah file (§6), for the file as a whole |
 
 `SurahRepository.reminders(language)` returns only what the build may show: the file verified, the language approved and the reminder's Surah verified. Model: `reminder.dart`. Validator: `reminder_validator.dart`, run by `scripts/validate_content.dart`. The device keeps a copy of 31 texts (one per day of the month) for the notification, replaced each time the app opens.
+
+## 13. Topics (`topics.json`, 2026-12-26)
+
+The 25 topics approved by the owner (prayer, parents …) and the teachings about each, from all Surahs. Source sheet: `content/topics/topics.txt` (`id|so|ar|en|teaching IDs`), built by `tool/research/topic_builder.dart`. The file holds no teaching text: only names and IDs.
+
+| Field | Content |
+|-------|---------|
+| `schemaVersion`, `contentVersion` | Format version (1); the builder raises `contentVersion` with every change |
+| `topics[].id` | Kebab-case; also the key of its icon in `AppIcons.topics` |
+| `topics[].name` | so/ar/en, no two alike |
+| `topics[].teachings` | Existing teaching IDs (`NNN-cNN` / `NNN-pNN`), once each, in Surah order |
+| `verification` | Same shape and lifecycle as a Surah file (§6), for the file as a whole |
+
+A teaching is in at most three topics, and in none when none fits: 134 of the 879 teachings have no topic (e.g. fasting, hajj, alliances). `SurahRepository.topics(language)` returns only what the build may show (file verified, language approved, at least one Surah that may be opened); the teachings come from `teachingSearchIndex`, with its gates. Model: `topic.dart`. Validator: `topic_validator.dart`, run by `scripts/validate_content.dart`. Schema: `schemas/topics.schema.json`.

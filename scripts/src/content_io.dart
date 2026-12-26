@@ -8,6 +8,7 @@ import 'package:hanuunkaquraanka/data/validators/education_validator.dart';
 import 'package:hanuunkaquraanka/data/validators/json_schema.dart';
 import 'package:hanuunkaquraanka/data/validators/reminder_validator.dart';
 import 'package:hanuunkaquraanka/data/validators/surah_validator.dart';
+import 'package:hanuunkaquraanka/data/validators/topic_validator.dart';
 
 String rootFrom(List<String> args) =>
     args
@@ -61,7 +62,7 @@ ValidationReport validateContent(
     ),
   );
   if (index == null) return report;
-  // Educational sections (Phase 26) and reminders. A broken index is
+  // Educational sections (Phase 26), reminders and topics. A broken index is
   // reported above.
   try {
     final education = EducationValidator(mode).validate(
@@ -70,10 +71,13 @@ ValidationReport validateContent(
     );
     final reminders = ReminderValidator(mode)
         .validate(text('reminders.json'), folder('surahs'));
+    final topics = TopicValidator(mode)
+        .validate(text('topics.json'), folder('surahs'));
     return ValidationReport([
       ...report.issues,
       ...education.issues,
       ...reminders.issues,
+      ...topics.issues,
     ], report.surahCount);
   } on FormatException {
     return report;

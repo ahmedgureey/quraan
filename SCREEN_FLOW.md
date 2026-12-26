@@ -46,6 +46,7 @@
 | `/search` | — | List | — |
 | `/settings` | — | List | — |
 | `/about` | — | Settings | — |
+| `/topic` | `id: String` | Search | — |
 | `/library` | — | List | — |
 | `/note` | `number: int` | Details, Library (Notes) | — |
 | `/backup` | — | Library (when data could not be read) | — |
@@ -115,8 +116,8 @@ App bar: favorite, bookmark, and a menu with Reading options, Full screen, Share
 
 ### 2.5 Search
 **Responsibility:** find Surahs and teachings.
-- An auto-focused search field with a clear button. Input is debounced (~200 ms).
-- **Empty query:** hint text such as "Search by Surah name, number, or topic". No history (it would need storage, and it isn't in scope).
+- A search field with a clear button. It takes no focus by itself (2026-12-26), so the keyboard does not cover the topics. Input is debounced (~200 ms).
+- **Empty query:** the 25 topics as tiles, two in a row on a phone (one at very large text). A tap opens §2.11. When the build may not show topics: a hint. No history (it would need storage, and it isn't in scope).
 - **Index not ready:** a small progress indicator. Typing is still allowed, and name/number matches work right away because `index.json` is already loaded.
 - **Results:** two sections.
   - *Surahs*: number, names, and which field matched.
@@ -156,6 +157,9 @@ Plain text, any language, direction follows the text, up to 5,000 characters. Sa
 
 ### 2.10 Backup and restore (Phase 27)
 Save a backup file, or open one: the file is checked, a summary is shown, then the reader adds it to the present data or replaces the data (confirmed). If saved data could not be read, a notice lets the reader copy or delete it. Errors say that nothing was changed.
+
+### 2.11 Topic (2026-12-26)
+The teachings of one topic from all Surahs, in Surah order: title, Surah and verse numbers. A tap opens the teaching in its Surah; Back returns to the same place. If a Surah file could not be read, a notice says that part is missing.
 
 ## 3. User journeys
 

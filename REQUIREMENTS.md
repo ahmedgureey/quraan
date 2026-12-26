@@ -18,7 +18,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 ### 2.1 In scope
 - An Android and iOS app built with Flutter/Dart.
 - 114 Surah entries, each with an overview, commands, prohibitions, verse-number references and Tafsir source references.
-- Eight screens: Splash, Surah List, Surah Details, Search, Settings, About, and (Phase 24) My library and the note editor.
+- Nine screens: Splash, Surah List, Surah Details, Search, Topic (2026-12-26), Settings, About, and (Phase 24) My library and the note editor.
 - Reading experience (Phase 25): full-screen reading (focus mode), language choice in the Surah menu, line spacing, four bundled Arabic fonts, back to top.
 - Educational content per Surah (Phase 26): introduction, key themes, lessons, revelation context and related Surahs, each with sources and behind the same approval gates.
 - Personal features stored on the device only (Phase 24): favorites, bookmarks, recently viewed, reading position and notes; sharing of approved Surah content through the system share sheet. (The random Surah was removed at the owner's request, 2026-12-24.)
@@ -89,6 +89,7 @@ All content is available in **Somali (Af-Soomaali)**, **Arabic (العربية)*
 - **FR-Q3** Results are grouped as "Surahs" and "Teachings". A teaching result opens the Surah scrolled to that item.
 - **FR-Q4** Shows empty-query, no-results and loading states.
 - **FR-Q5** Search runs fully offline, on an in-memory index built from bundled assets.
+- **FR-Q6** Until something is typed, Search shows 25 topics (owner's request, 2026-12-26). A topic lists its teachings from all Surahs, and each opens in its Surah.
 
 ### 4.5 Settings
 - **FR-T1** Language: Somali, Arabic or English.

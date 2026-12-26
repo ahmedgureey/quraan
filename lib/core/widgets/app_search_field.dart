@@ -9,13 +9,11 @@ class AppSearchField extends StatefulWidget {
     super.key,
     required this.onChanged,
     this.controller,
-    this.autofocus = false,
     this.hintText,
   });
 
   final ValueChanged<String> onChanged;
   final TextEditingController? controller;
-  final bool autofocus;
 
   /// Defaults to the localized search hint.
   final String? hintText;
@@ -45,7 +43,6 @@ class _AppSearchFieldState extends State<AppSearchField> {
     final l10n = AppLocalizations.of(context);
     return TextField(
       controller: _controller,
-      autofocus: widget.autofocus,
       textInputAction: TextInputAction.search,
       onChanged: (value) {
         widget.onChanged(value);

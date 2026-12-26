@@ -173,6 +173,9 @@ class AppLocalizationsEn extends AppLocalizations {
       'Type a Surah name in Somali, Arabic or English, its number, or a word from the teachings.';
 
   @override
+  String get topicsHeading => 'Topics';
+
+  @override
   String get searchNoResultsTitle => 'No results';
 
   @override
@@ -228,7 +231,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutMethodBody =>
-      'Content is to be prepared from these trusted works of Tafsir, and every point will cite its sources:';
+      'Content was prepared from these trusted works of Tafsir, and every point cites its sources:';
 
   @override
   String get sourceSaadi => 'Tafsir al-Sa\'di';

@@ -65,4 +65,33 @@ abstract final class AppIcons {
   static const IconData delete = Icons.delete_outline;
   static const IconData more = Icons.more_vert;
   static const IconData warning = Icons.warning_amber_outlined;
+
+  /// By topic ID (assets/data/topics.json).
+  static const Map<String, IconData> topics = {
+    'tawhid': Icons.looks_one_outlined,
+    'prayer': Icons.mosque_outlined,
+    'charity': Icons.volunteer_activism_outlined,
+    'quran': Icons.menu_book_outlined,
+    'remembrance': Icons.nights_stay_outlined,
+    'messenger': Icons.signpost_outlined,
+    'taqwa': Icons.shield_outlined,
+    'patience': Icons.hourglass_empty,
+    'gratitude': Icons.wb_sunny_outlined,
+    'repentance': Icons.replay,
+    'trust': Icons.anchor,
+    'arrogance': Icons.trending_down,
+    'parents': Icons.people_outline,
+    'family': Icons.home_outlined,
+    'orphans': Icons.soup_kitchen_outlined,
+    'brotherhood': Icons.handshake_outlined,
+    'justice': Icons.balance_outlined,
+    'trusts': Icons.key_outlined,
+    'speech': Icons.record_voice_over_outlined,
+    'wealth': Icons.payments_outlined,
+    'food': Icons.restaurant,
+    'chastity': Icons.visibility_off_outlined,
+    'good-deeds': Icons.eco_outlined,
+    'hereafter': Icons.public,
+    'satan': Icons.dangerous_outlined,
+  };
 }

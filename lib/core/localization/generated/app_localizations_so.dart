@@ -172,6 +172,9 @@ class AppLocalizationsSo extends AppLocalizations {
       'Qor magaca suuradda (Af-Soomaali, Carabi ama Ingiriis), lambarkeeda, ama eray ka mid ah casharrada.';
 
   @override
+  String get topicsHeading => 'Mawduucyo';
+
+  @override
   String get searchNoResultsTitle => 'Natiijo lama helin';
 
   @override
@@ -227,7 +230,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get aboutMethodBody =>
-      'Waxyaabaha waxaa laga diyaarin doonaa kutubta tafsiirka ee la isku halleyn karo ee soo socda, qodob kastana wuxuu sheegi doonaa tixraaciisa:';
+      'Waxyaabaha waxaa laga diyaariyay kutubta tafsiirka ee la isku halleyn karo ee soo socda, qodob kastana wuxuu sheegayaa tixraaciisa:';
 
   @override
   String get sourceSaadi => 'Tafsiirka As-Sacdi';
@@ -246,7 +249,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get aboutOfflineBody =>
-      'App-ku si buuxda ayuu u shaqeeyaa internet la\'aan. Uma baahna isdiiwaangelin, ma laha xayeysiis, raadraac ama falanqayn, mana ururiyo xog shakhsi ah. Dejintaada, liisaskaaga iyo qoraalladaadu waxay ku jiraan qalabkaaga.';
+      'App-ku si buuxda ayuu u shaqeeyaa internet la\'aan. Uma baahna isdiiwaangelin, ma laha xayeysiis, raadraac ama falanqayn, mana ururiyo xog shakhsi ah. Dejintaada, liisaskaaga iyo qoraalladaadu waxay ku jiraan taleefankaaga.';
 
   @override
   String get aboutDisclaimerTitle => 'Muhiim';
@@ -385,7 +388,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get noteStorageInfo =>
-      'Waxaa lagu kaydiyaa qalabkan oo keliya. Haddii app-ka la tirtiro, qoraalladuna way tirtirmayaan.';
+      'Waxaa lagu kaydiyaa taleefankan oo keliya. Haddii app-ka la tirtiro, qoraalladuna way tirtirmayaan.';
 
   @override
   String get saveAction => 'Kaydi';
@@ -417,7 +420,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get discardAction => 'Ka tag';
 
   @override
-  String get userDataSaveFailed => 'Tan laguma kaydin karin qalabkaaga.';
+  String get userDataSaveFailed => 'Tan laguma kaydin karin taleefankaaga.';
 
   @override
   String get openSurahHeading => 'Fur Suurada';
@@ -549,7 +552,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get storageUnavailable =>
-      'Xogta ku kaydsan qalabkan lama furi karin. Lama tirtirin. Isbeddellada aad hadda samayso lama kaydinayo. Xir app-ka oo mar kale fur.';
+      'Xogta ku kaydsan taleefankan lama furi karin. Lama tirtirin. Isbeddellada aad hadda samayso lama kaydinayo. Xir app-ka oo mar kale fur.';
 
   @override
   String get backupTitle => 'Kaydinta iyo soo celinta';
@@ -576,7 +579,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get backupUnavailable =>
-      'Qalabkani ma laha shaashad faylasha laga doorto.';
+      'Taleefankani ma laha shaashad faylasha laga doorto.';
 
   @override
   String get backupRestoreTitle => 'Soo celi';
@@ -625,14 +628,14 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get backupMergeInfo =>
-      'Ku dar: waxa halkan ka maqan ayaa xogtaada lagu daraa. Qoraalladaada, meelaha akhriska iyo dejinta qalabkan sidooda ayay ahaanayaan.';
+      'Ku dar: waxa halkan ka maqan ayaa xogtaada lagu daraa. Qoraalladaada, meelaha akhriska iyo dejinta taleefankan sidooda ayay ahaanayaan.';
 
   @override
   String get backupMerge => 'Ku dar xogtayda';
 
   @override
   String get backupReplaceInfo =>
-      'Beddel: wuxuu tirtiraa xogtaada iyo dejintaada qalabkan, wuxuuna geliyaa kuwa faylka.';
+      'Beddel: wuxuu tirtiraa xogtaada iyo dejintaada taleefankan, wuxuuna geliyaa kuwa faylka.';
 
   @override
   String get backupReplace => 'Beddel xogtayda';
@@ -642,7 +645,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get backupReplaceMessage =>
-      'Suuradaha aad jeceshahay, kuwa calaamadaysan, taariikhda, meelaha akhriska, qoraallada iyo dejinta qalabkan waa la tirtirayaa, waxaana lagu beddelayaa kuwa faylka. Dib looma soo celin karo.';
+      'Suuradaha aad jeceshahay, kuwa calaamadaysan, taariikhda, meelaha akhriska, qoraallada iyo dejinta taleefankan waa la tirtirayaa, waxaana lagu beddelayaa kuwa faylka. Dib looma soo celin karo.';
 
   @override
   String get backupRestored => 'Kaydka waa la soo celiyay.';
@@ -743,5 +746,5 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get reminderFailed =>
-      'Xasuusinta maalinlaha ah kama shaqayso aaladdan.';
+      'Xasuusinta maalinlaha ah kama shaqayso taleefankan.';
 }

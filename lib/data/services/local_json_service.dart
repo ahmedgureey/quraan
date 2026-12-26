@@ -8,6 +8,7 @@ import '../models/reminder.dart';
 import '../models/surah.dart';
 import '../models/surah_education.dart';
 import '../models/surah_summary.dart';
+import '../models/topic.dart';
 
 /// Reads the bundled content (assets/data) with Flutter's asset bundle and
 /// native `jsonDecode`, then parses it into typed models. Never touches the
@@ -24,6 +25,7 @@ class LocalJsonService {
   static const String metadataFile = 'metadata.json';
   static const String indexFile = 'surah_index.json';
   static const String remindersFile = 'reminders.json';
+  static const String topicsFile = 'topics.json';
 
   Future<ContentMetadata> loadMetadata() async =>
       ContentMetadata.fromJson(await _decode(metadataFile), metadataFile);
@@ -34,6 +36,9 @@ class LocalJsonService {
 
   Future<ReminderFile> loadReminders() async =>
       ReminderFile.fromJson(await _decode(remindersFile), remindersFile);
+
+  Future<TopicFile> loadTopics() async =>
+      TopicFile.fromJson(await _decode(topicsFile), topicsFile);
 
   /// Loads one Surah file using the path from its index entry.
   Future<Surah> loadSurah(SurahSummary entry) async {

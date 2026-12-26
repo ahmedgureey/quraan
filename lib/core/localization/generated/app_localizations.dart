@@ -370,6 +370,12 @@ abstract class AppLocalizations {
   /// **'Type a Surah name in Somali, Arabic or English, its number, or a word from the teachings.'**
   String get searchInitialMessage;
 
+  /// Heading above the topics on the search screen (prayer, parents …).
+  ///
+  /// In en, this message translates to:
+  /// **'Topics'**
+  String get topicsHeading;
+
   /// Search: no results title.
   ///
   /// In en, this message translates to:
@@ -451,7 +457,7 @@ abstract class AppLocalizations {
   /// About: methodology text (intended sources).
   ///
   /// In en, this message translates to:
-  /// **'Content is to be prepared from these trusted works of Tafsir, and every point will cite its sources:'**
+  /// **'Content was prepared from these trusted works of Tafsir, and every point cites its sources:'**
   String get aboutMethodBody;
 
   /// Tafsir source name.

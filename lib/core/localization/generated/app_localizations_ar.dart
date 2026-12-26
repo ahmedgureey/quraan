@@ -177,6 +177,9 @@ class AppLocalizationsAr extends AppLocalizations {
       'اكتب اسم السورة بالعربية أو الصومالية أو الإنجليزية، أو رقمها، أو كلمة من التعاليم.';
 
   @override
+  String get topicsHeading => 'المواضيع';
+
+  @override
   String get searchNoResultsTitle => 'لا توجد نتائج';
 
   @override
@@ -235,7 +238,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get aboutMethodBody =>
-      'سيُعدّ المحتوى اعتمادًا على كتب التفسير المعتمدة الآتية، مع ذكر المصدر لكل عنصر:';
+      'أُعِدّ المحتوى اعتمادًا على كتب التفسير المعتمدة الآتية، مع ذكر المصدر لكل عنصر:';
 
   @override
   String get sourceSaadi => 'تفسير السعدي (تيسير الكريم الرحمن)';
